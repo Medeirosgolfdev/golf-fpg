@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T02:51:09.775Z",
+  "geradoEm": "2026-11-29T21:05:45.897Z",
   "fed": "52884",
   "uskidsIds": [
     "630106",
@@ -9,11 +9,17 @@
   "totalCompanheirosUnicos": 204,
   "cobertura": {
     "fpg": {
-      "rondasJogadas": 143,
+      "rondasJogadas": 144,
       "rondasComDraw": 133,
-      "torneiosJogados": 106,
+      "torneiosJogados": 107,
       "torneiosComDraw": 103,
       "torneiosComDrawDetalhe": [
+        {
+          "torneioId": "192-10028",
+          "nome": "PJA Race to Dunas",
+          "data": "2026-11-28",
+          "rondas": 1
+        },
         {
           "torneioId": "000-10947",
           "nome": "Final Drive Tour – Oeiras Green Valley / Academia",
@@ -733,8 +739,8 @@
       "startHole": 1,
       "campo": "Terras da Comporta Dunas Golf Course",
       "jogadorScore": {
-        "gross": 68,
-        "toPar": -3
+        "gross": 72,
+        "toPar": 1
       },
       "companheiros": [
         {
@@ -743,8 +749,8 @@
           "clube": "Estoril",
           "pais": null,
           "score": {
-            "gross": 72,
-            "toPar": 1
+            "gross": 75,
+            "toPar": 4
           }
         },
         {
@@ -753,8 +759,8 @@
           "clube": "Belas",
           "pais": null,
           "score": {
-            "gross": 70,
-            "toPar": -1
+            "gross": 71,
+            "toPar": 0
           }
         }
       ]

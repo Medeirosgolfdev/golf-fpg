@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-11-27T21:06:28.327Z",
-  "total": 1949,
+  "scrapedAt": "2026-11-29T21:05:41.359Z",
+  "total": 1953,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -748188,6 +748188,785 @@
         "players": []
       },
       "draws": {}
+    },
+    {
+      "ccode": "988",
+      "tcode": "10313",
+      "name": "Torn. Drive Challenge_Prep. 2027 Sub10- Amendoeira",
+      "date": "2026-11-29",
+      "expectedYear": "2026",
+      "campo": "Faldo Course",
+      "admissions": {
+        "name": "Torn. Drive Challenge_Prep. 2027 Sub10- Amendoeira",
+        "date": "2026-11-29",
+        "totalInscritos": 5,
+        "reservas": 0,
+        "status": "Inscrições fechadas",
+        "rounds": 1,
+        "tcode": "10313",
+        "ccode": "988",
+        "players": [
+          {
+            "pos": 1,
+            "fed": "51880",
+            "nome": "Rafael Ribeiro Crisóstomo",
+            "clube": "Vilamoura, C. G",
+            "hcp": 33.5,
+            "vacf": 106.5,
+            "registo": "2026/11/16 23:17",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "59438",
+            "nome": "Winston Schroder",
+            "clube": "Vila Sol",
+            "hcp": 34.4,
+            "vacf": 110.2,
+            "registo": "2026/11/02 16:41",
+            "status": "confirmed"
+          },
+          {
+            "pos": 3,
+            "fed": "58831",
+            "nome": "Afonso Furtado de Oliveira",
+            "clube": "Floresta Parque",
+            "hcp": 44.3,
+            "vacf": 118.2,
+            "registo": "2026/11/21 11:10",
+            "status": "confirmed"
+          },
+          {
+            "pos": 4,
+            "fed": "58020",
+            "nome": "Rodrigo Cruz",
+            "clube": "Amendoeira",
+            "hcp": 54,
+            "vacf": 137,
+            "registo": "2026/11/10 08:08",
+            "status": "confirmed"
+          },
+          {
+            "pos": 5,
+            "fed": "60437",
+            "nome": "Rafael Sá de Daniel",
+            "clube": "Espiche",
+            "hcp": 54,
+            "vacf": null,
+            "registo": "2026/11/05 19:02",
+            "status": "confirmed"
+          }
+        ]
+      },
+      "draws": {
+        "1": {
+          "name": "Torn. Drive Challenge_Prep. 2027 Sub10- Amendoeira",
+          "date": "2026-11-29",
+          "campo": "Faldo Course",
+          "clube": "Federação Portuguesa de Golfe - DRIVE",
+          "totalJogadores": 5,
+          "groups": [
+            {
+              "teeTime": "13:10",
+              "startHole": 1,
+              "tee": "Roxas",
+              "players": [
+                {
+                  "nome": "Rafael Ribeiro Crisóstomo",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                },
+                {
+                  "nome": "Winston Schroder",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Afonso Furtado de Oliveira",
+                  "fed": null,
+                  "clube": "Floresta Parque"
+                }
+              ]
+            },
+            {
+              "teeTime": "13:20",
+              "startHole": 1,
+              "tee": "Roxas",
+              "players": [
+                {
+                  "nome": "Rafael Sá de Daniel",
+                  "fed": null,
+                  "clube": "Espiche"
+                },
+                {
+                  "nome": "Rodrigo Cruz",
+                  "fed": null,
+                  "clube": "Amendoeira"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ccode": "988",
+      "tcode": "10312",
+      "name": "Torn. Drive Challenge_Prep. 2027 Sub12- Amendoeira",
+      "date": "2026-11-29",
+      "expectedYear": "2026",
+      "campo": "Faldo Course",
+      "admissions": {
+        "name": "Torn. Drive Challenge_Prep. 2027 Sub12- Amendoeira",
+        "date": "2026-11-29",
+        "totalInscritos": 14,
+        "reservas": 0,
+        "status": "Inscrições fechadas",
+        "rounds": 1,
+        "tcode": "10312",
+        "ccode": "988",
+        "players": [
+          {
+            "pos": 1,
+            "fed": "51804",
+            "nome": "Joe Short",
+            "clube": "Vila Sol",
+            "hcp": 8.3,
+            "vacf": 79.6,
+            "registo": "2026/11/10 17:51",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "53838",
+            "nome": "Gabriel Costa",
+            "clube": "Amendoeira",
+            "hcp": 12,
+            "vacf": 82.5,
+            "registo": "2026/11/05 16:28",
+            "status": "confirmed"
+          },
+          {
+            "pos": 3,
+            "fed": "54264",
+            "nome": "Harry Seabrook",
+            "clube": "Assoc. Qta.Lago",
+            "hcp": 11.3,
+            "vacf": 85.4,
+            "registo": "2026/10/31 11:11",
+            "status": "confirmed"
+          },
+          {
+            "pos": 4,
+            "fed": "59128",
+            "nome": "Thiago Gonzalez Bernases",
+            "clube": "RIO",
+            "hcp": 12.5,
+            "vacf": 88.8,
+            "registo": "2026/10/29 10:38",
+            "status": "confirmed"
+          },
+          {
+            "pos": 5,
+            "fed": "57110",
+            "nome": "Karol Reiff",
+            "clube": "Vila Sol",
+            "hcp": 29.1,
+            "vacf": 101.6,
+            "registo": "2026/11/11 20:56",
+            "status": "confirmed"
+          },
+          {
+            "pos": 6,
+            "fed": "55579",
+            "nome": "Thomas Starreveld",
+            "clube": "Assoc. Qta.Lago",
+            "hcp": 32.8,
+            "vacf": 103.7,
+            "registo": "2026/10/29 19:40",
+            "status": "confirmed"
+          },
+          {
+            "pos": 7,
+            "fed": "50955",
+            "nome": "Mateus Miguel Estevão",
+            "clube": "Vilamoura, C. G",
+            "hcp": 40.9,
+            "vacf": 111.4,
+            "registo": "2026/11/07 10:14",
+            "status": "confirmed"
+          },
+          {
+            "pos": 8,
+            "fed": "54263",
+            "nome": "Poppy Seabrook",
+            "clube": "Assoc. Qta.Lago",
+            "hcp": 41.2,
+            "vacf": 112,
+            "registo": "2026/10/31 11:12",
+            "status": "confirmed"
+          },
+          {
+            "pos": 9,
+            "fed": "56008",
+            "nome": "Vicente Lima",
+            "clube": "Lisbon SC",
+            "hcp": 40.8,
+            "vacf": 112.3,
+            "registo": "2026/11/06 16:34",
+            "status": "confirmed"
+          },
+          {
+            "pos": 10,
+            "fed": "51341",
+            "nome": "Martim Lage Guerreiro",
+            "clube": "Vilamoura, C. G",
+            "hcp": 42.6,
+            "vacf": 113.8,
+            "registo": "2026/11/01 22:25",
+            "status": "confirmed"
+          },
+          {
+            "pos": 11,
+            "fed": "59274",
+            "nome": "Afonso Martins Bruno",
+            "clube": "Quinta do Peru",
+            "hcp": 41.1,
+            "vacf": 114.7,
+            "registo": "2026/11/09 15:27",
+            "status": "confirmed"
+          },
+          {
+            "pos": 12,
+            "fed": "59275",
+            "nome": "Tomás Martins Bruno",
+            "clube": "Quinta do Peru",
+            "hcp": 42.9,
+            "vacf": 116.4,
+            "registo": "2026/11/09 15:27",
+            "status": "confirmed"
+          },
+          {
+            "pos": 13,
+            "fed": "54204",
+            "nome": "Daniel David Roque",
+            "clube": "ACP Golfe",
+            "hcp": 39.3,
+            "vacf": null,
+            "registo": "2026/11/08 12:33",
+            "status": "confirmed"
+          },
+          {
+            "pos": 14,
+            "fed": "55906",
+            "nome": "Matias Horta",
+            "clube": "Assoc. Qta.Lago",
+            "hcp": 41.7,
+            "vacf": null,
+            "registo": "2026/11/21 13:36",
+            "status": "confirmed"
+          }
+        ]
+      },
+      "draws": {
+        "1": {
+          "name": "Torn. Drive Challenge_Prep. 2027 Sub12- Amendoeira",
+          "date": "2026-11-29",
+          "campo": "Faldo Course",
+          "clube": "Federação Portuguesa de Golfe - DRIVE",
+          "totalJogadores": 14,
+          "groups": [
+            {
+              "teeTime": "12:20",
+              "startHole": 1,
+              "tee": "Verdes",
+              "players": [
+                {
+                  "nome": "Joe Short",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Harry Seabrook",
+                  "fed": null,
+                  "clube": "Assoc. Qta.Lago"
+                },
+                {
+                  "nome": "Gabriel Costa",
+                  "fed": null,
+                  "clube": "Amendoeira"
+                }
+              ]
+            },
+            {
+              "teeTime": "12:30",
+              "startHole": 1,
+              "tee": "Verdes",
+              "players": [
+                {
+                  "nome": "Thiago Gonzalez Bernases",
+                  "fed": null,
+                  "clube": "RIO"
+                },
+                {
+                  "nome": "Karol Reiff",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Thomas Starreveld",
+                  "fed": null,
+                  "clube": "Assoc. Qta.Lago"
+                }
+              ]
+            },
+            {
+              "teeTime": "12:40",
+              "startHole": 1,
+              "tee": "Verdes",
+              "players": [
+                {
+                  "nome": "Daniel David Roque",
+                  "fed": null,
+                  "clube": "ACP Golfe"
+                },
+                {
+                  "nome": "Vicente Lima",
+                  "fed": null,
+                  "clube": "Lisbon SC"
+                },
+                {
+                  "nome": "Mateus Miguel Estevão",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                }
+              ]
+            },
+            {
+              "teeTime": "12:50",
+              "startHole": 1,
+              "tee": "Verdes",
+              "players": [
+                {
+                  "nome": "Afonso Martins Bruno",
+                  "fed": null,
+                  "clube": "Quinta do Peru"
+                },
+                {
+                  "nome": "Poppy Seabrook",
+                  "fed": null,
+                  "clube": "Assoc. Qta.Lago"
+                },
+                {
+                  "nome": "Matias Horta",
+                  "fed": null,
+                  "clube": "Assoc. Qta.Lago"
+                }
+              ]
+            },
+            {
+              "teeTime": "13:00",
+              "startHole": 1,
+              "tee": "Verdes",
+              "players": [
+                {
+                  "nome": "Martim Lage Guerreiro",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                },
+                {
+                  "nome": "Tomás Martins Bruno",
+                  "fed": null,
+                  "clube": "Quinta do Peru"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ccode": "988",
+      "tcode": "10311",
+      "name": "Torn. Drive Challenge_Prep. 2027 Sub14- Amendoeira",
+      "date": "2026-11-29",
+      "expectedYear": "2026",
+      "campo": "Faldo Course",
+      "admissions": {
+        "name": "Torn. Drive Challenge_Prep. 2027 Sub14- Amendoeira",
+        "date": "2026-11-29",
+        "totalInscritos": 7,
+        "reservas": 0,
+        "status": "Inscrições fechadas",
+        "rounds": 1,
+        "tcode": "10311",
+        "ccode": "988",
+        "players": [
+          {
+            "pos": 1,
+            "fed": "59439",
+            "nome": "Benton Schroder",
+            "clube": "Vilamoura, C. G",
+            "hcp": 13.2,
+            "vacf": 86,
+            "registo": "2026/11/01 22:01",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "53304",
+            "nome": "Francisca Ribeiro Fragoso",
+            "clube": "Vilamoura, C. G",
+            "hcp": 15.3,
+            "vacf": 86.8,
+            "registo": "2026/10/31 21:29",
+            "status": "confirmed"
+          },
+          {
+            "pos": 3,
+            "fed": "50761",
+            "nome": "Peter Yao",
+            "clube": "Vilamoura, C. G",
+            "hcp": 18.8,
+            "vacf": 90.5,
+            "registo": "2026/11/06 21:45",
+            "status": "confirmed"
+          },
+          {
+            "pos": 4,
+            "fed": "55398",
+            "nome": "Cole Wall",
+            "clube": "Vila Sol",
+            "hcp": 18.5,
+            "vacf": 92.2,
+            "registo": "2026/11/02 08:18",
+            "status": "confirmed"
+          },
+          {
+            "pos": 5,
+            "fed": "52069",
+            "nome": "Marek Pejas",
+            "clube": "Vilamoura, C. G",
+            "hcp": 14.5,
+            "vacf": 93.5,
+            "registo": "2026/11/22 15:42",
+            "status": "confirmed"
+          },
+          {
+            "pos": 6,
+            "fed": "50349",
+            "nome": "Vicente Fernandes Fernandes",
+            "clube": "Amendoeira",
+            "hcp": 35.7,
+            "vacf": 107.5,
+            "registo": "2026/11/22 18:18",
+            "status": "confirmed"
+          },
+          {
+            "pos": 7,
+            "fed": "59387",
+            "nome": "George Feilzer",
+            "clube": "Vila Sol",
+            "hcp": 35.7,
+            "vacf": 122.7,
+            "registo": "2026/11/04 10:06",
+            "status": "confirmed"
+          }
+        ]
+      },
+      "draws": {
+        "1": {
+          "name": "Torn. Drive Challenge_Prep. 2027 Sub14- Amendoeira",
+          "date": "2026-11-29",
+          "campo": "Faldo Course",
+          "clube": "Federação Portuguesa de Golfe - DRIVE",
+          "totalJogadores": 7,
+          "groups": [
+            {
+              "teeTime": "11:40",
+              "startHole": 1,
+              "tee": "Vermelhas",
+              "players": [
+                {
+                  "nome": "Benton Schroder",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                },
+                {
+                  "nome": "Marek Pejas",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                },
+                {
+                  "nome": "Francisca Ribeiro Fragoso",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G",
+                  "tee": "Verdes"
+                }
+              ]
+            },
+            {
+              "teeTime": "11:50",
+              "startHole": 1,
+              "tee": "Vermelhas",
+              "players": [
+                {
+                  "nome": "Cole Wall",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Peter Yao",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                }
+              ]
+            },
+            {
+              "teeTime": "12:00",
+              "startHole": 1,
+              "tee": "Vermelhas",
+              "players": [
+                {
+                  "nome": "George Feilzer",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Vicente Fernandes Fernandes",
+                  "fed": null,
+                  "clube": "Amendoeira"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ccode": "988",
+      "tcode": "10310",
+      "name": "Torn. Drive Challenge_Prep. 2027 Sub18- Amendoeira",
+      "date": "2026-11-29",
+      "expectedYear": "2026",
+      "campo": "Faldo Course",
+      "admissions": {
+        "name": "Torn. Drive Challenge_Prep. 2027 Sub18- Amendoeira",
+        "date": "2026-11-29",
+        "totalInscritos": 11,
+        "reservas": 0,
+        "status": "Inscrições fechadas",
+        "rounds": 1,
+        "tcode": "10310",
+        "ccode": "988",
+        "players": [
+          {
+            "pos": 1,
+            "fed": "50247",
+            "nome": "Beau Delfortrie",
+            "clube": "Vila Sol",
+            "hcp": 8.9,
+            "vacf": 78.5,
+            "registo": "2026/11/11 19:09",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "54845",
+            "nome": "José Silva",
+            "clube": "Amendoeira",
+            "hcp": 7.7,
+            "vacf": 79.3,
+            "registo": "2026/11/22 18:01",
+            "status": "confirmed"
+          },
+          {
+            "pos": 3,
+            "fed": "48990",
+            "nome": "Ethan Hutchinson",
+            "clube": "Vilamoura, C. G",
+            "hcp": 10.1,
+            "vacf": 83.3,
+            "registo": "2026/11/19 15:40",
+            "status": "confirmed"
+          },
+          {
+            "pos": 4,
+            "fed": "46459",
+            "nome": "William O`connor",
+            "clube": "Vilamoura, C. G",
+            "hcp": 13.5,
+            "vacf": 87.2,
+            "registo": "2026/10/30 18:51",
+            "status": "confirmed"
+          },
+          {
+            "pos": 5,
+            "fed": "56491",
+            "nome": "Luke Samanek",
+            "clube": "Vila Sol",
+            "hcp": 14.9,
+            "vacf": 87.8,
+            "registo": "2026/11/02 05:45",
+            "status": "confirmed"
+          },
+          {
+            "pos": 6,
+            "fed": "50628",
+            "nome": "Carlotta Balzer",
+            "clube": "Amendoeira",
+            "hcp": 16.5,
+            "vacf": 88,
+            "registo": "2026/11/10 18:22",
+            "status": "confirmed"
+          },
+          {
+            "pos": 7,
+            "fed": "56765",
+            "nome": "Ethan Van Vuuren Maciel",
+            "clube": "Vila Sol",
+            "hcp": 15.3,
+            "vacf": 88.1,
+            "registo": "2026/11/01 22:10",
+            "status": "confirmed"
+          },
+          {
+            "pos": 8,
+            "fed": "58327",
+            "nome": "Luca Passarella Bueno",
+            "clube": "Vilamoura, C. G",
+            "hcp": 23.5,
+            "vacf": 96,
+            "registo": "2026/11/22 17:49",
+            "status": "confirmed"
+          },
+          {
+            "pos": 9,
+            "fed": "51916",
+            "nome": "Jasper Mclaren",
+            "clube": "Vila Sol",
+            "hcp": 27.6,
+            "vacf": 102.1,
+            "registo": "2026/11/22 14:06",
+            "status": "confirmed"
+          },
+          {
+            "pos": 10,
+            "fed": "57368",
+            "nome": "Sidharth Gauba",
+            "clube": "Vila Sol",
+            "hcp": 24.8,
+            "vacf": 103.7,
+            "registo": "2026/11/18 19:54",
+            "status": "confirmed"
+          },
+          {
+            "pos": 11,
+            "fed": "58762",
+            "nome": "Francisco Van Hylçkama Vlieg",
+            "clube": "Vila Sol",
+            "hcp": 52.8,
+            "vacf": 127.9,
+            "registo": "2026/11/13 20:17",
+            "status": "confirmed"
+          }
+        ]
+      },
+      "draws": {
+        "1": {
+          "name": "Torn. Drive Challenge_Prep. 2027 Sub18- Amendoeira",
+          "date": "2026-11-29",
+          "campo": "Faldo Course",
+          "clube": "Federação Portuguesa de Golfe - DRIVE",
+          "totalJogadores": 11,
+          "groups": [
+            {
+              "teeTime": "11:00",
+              "startHole": 1,
+              "tee": "Amarelas",
+              "players": [
+                {
+                  "nome": "José Silva",
+                  "fed": null,
+                  "clube": "Amendoeira"
+                },
+                {
+                  "nome": "Beau Delfortrie",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Ethan Hutchinson",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                }
+              ]
+            },
+            {
+              "teeTime": "11:10",
+              "startHole": 1,
+              "tee": "Amarelas",
+              "players": [
+                {
+                  "nome": "William O`connor",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                },
+                {
+                  "nome": "Luke Samanek",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Ethan Van Vuuren Maciel",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                }
+              ]
+            },
+            {
+              "teeTime": "11:20",
+              "startHole": 1,
+              "tee": "Amarelas",
+              "players": [
+                {
+                  "nome": "Luca Passarella Bueno",
+                  "fed": null,
+                  "clube": "Vilamoura, C. G"
+                },
+                {
+                  "nome": "Sidharth Gauba",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Carlotta Balzer",
+                  "fed": null,
+                  "clube": "Amendoeira",
+                  "tee": "Vermelhas"
+                }
+              ]
+            },
+            {
+              "teeTime": "11:30",
+              "startHole": 1,
+              "tee": "Amarelas",
+              "players": [
+                {
+                  "nome": "Jasper McLaren",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                },
+                {
+                  "nome": "Francisco Van Hylçkama Vlieg",
+                  "fed": null,
+                  "clube": "Vila Sol"
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "ccode": "987",
