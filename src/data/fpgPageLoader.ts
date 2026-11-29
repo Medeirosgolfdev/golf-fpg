@@ -37,6 +37,7 @@ import { yearMatchesFilter, type DriveData, type FileMeta, type TournPill } from
 import { isDriveOrAquapor, isHiddenNonManuelDrive, tournamentHasManuel, matchesTournamentSearch } from "./fpgUtils";
 import { isClubesMatchPlay } from "./clubesFormats";
 import { stripAccents } from "../utils/normName";
+import { somaDe } from "../utils/mathUtils";
 
 /* ── Nomes e draws ────────────────────────────────────────────────────── */
 
@@ -538,6 +539,12 @@ export function useFpgPjaExtra(): FpgPjaExtra {
 const roundCount = (t: Tournament) =>
   Math.max(0, ...(t.players || []).map(p => p.roundScores?.length ?? 0));
 
+/** Com as mesmas rondas, ganha a versão com mais cartões buraco a buraco
+ *  (Grande Final PJA 2026: a R2 provisória do Golf GameBook só tem o total;
+ *  a da FPG, quando chegar ao 002, traz os cartões e tem de a substituir). */
+const completude = (t: Tournament) =>
+  roundCount(t) * 1e6 + somaDe(t.players || [], p => (p.roundScores || []).filter(r => r.scores?.some(s => s > 0)).length);
+
 /**
  * Lista unificada que alimenta o tab "Todos" (antes do `buildDisplayList`):
  *  - tournaments (pull-torneios + clubes) — UMA entrada por ccode/tcode, a mais completa
@@ -555,7 +562,7 @@ export function dedupDisplayTournaments(tournaments: Tournament[], jovensTournam
   for (const t of tournaments) {
     const k = keyOf(t);
     const ex = dedupMap.get(k);
-    if (!ex || roundCount(t) > roundCount(ex)) dedupMap.set(k, t);
+    if (!ex || completude(t) > completude(ex)) dedupMap.set(k, t);
   }
   for (const j of jovensTournaments) {
     const k = keyOf(j);

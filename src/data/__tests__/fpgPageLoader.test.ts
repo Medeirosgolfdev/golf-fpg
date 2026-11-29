@@ -31,6 +31,24 @@ describe("dedupDisplayTournaments (displayList)", () => {
     expect(out[0]).toBe(final);
   });
 
+  it("mesmas rondas → ganha a versão com cartões buraco a buraco (provisória só com totais perde)", () => {
+    const comCartao = (n: number) => {
+      const p = mkP("A", n);
+      p.roundScores!.forEach(r => { r.scores = Array(18).fill(4); });
+      return p;
+    };
+    const provisoria = mkP("A", 2);
+    provisoria.roundScores![0].scores = Array(18).fill(4); // R1 da FPG, R2 só total
+    const oficial = comCartao(2);
+    const a = mkT({ name: "Final", ccode: "192", tcode: "10028", players: [provisoria] });
+    const b = mkT({ name: "Final", ccode: "192", tcode: "10028", players: [oficial] });
+    expect(dedupDisplayTournaments([a, b], [])[0]).toBe(b);
+    expect(dedupDisplayTournaments([b, a], [])[0]).toBe(b);
+    // só a R1 oficial (FPG ainda sem a R2) → fica a provisória, que tem 2 rondas
+    const soR1 = mkT({ name: "Final", ccode: "192", tcode: "10028", players: [comCartao(1)] });
+    expect(dedupDisplayTournaments([a, soR1], [])[0]).toBe(a);
+  });
+
   it("a versão jovem enxerta inscrições/draws/extraLinks na versão com resultados", () => {
     const res = mkT({ name: "Miramar U25", ccode: "200", tcode: "2", players: [mkP("A", 1)] });
     const jov = mkT({ name: "Miramar U25", ccode: "200", tcode: "2", _admissions: adm, _draws: draw,

@@ -152,8 +152,10 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
        a promoção grava-o no 000 só com o D1, o update-classif no 002 com o D2).
        Fica a cópia com mais voltas JOGADAS — e, empatadas, a com mais jogadores
        com score —, como o dedupDisplayTournaments da app principal. Antes
-       ganhava a primeira lida e o D2 nunca entrava. */
-    function jogadas(t){var n=0,c=0;(t.players||[]).forEach(function(p){var rs=p.roundScores;var l=rs?rs.length:0;if(l>n)n=l;if(l>0)c++;});return n*1000+c;}
+       ganhava a primeira lida e o D2 nunca entrava. Com as mesmas voltas,
+       ganha a que tem mais cartões buraco a buraco (a R2 provisória só com
+       totais cede à da FPG quando esta chegar). */
+    function jogadas(t){var n=0,c=0,k=0;(t.players||[]).forEach(function(p){var rs=p.roundScores;var l=rs?rs.length:0;if(l>n)n=l;if(l>0)c++;(rs||[]).forEach(function(r){if(r&&r.scores&&r.scores.some(function(s){return s>0;}))k++;});});return n*1e6+k*1000+c;}
     var idx=new Map(),list=[];
     all.forEach(function(t){if(!isPJA(t))return;if((t.date||"").slice(0,4)!==YEAR)return;
       var k=(t.ccode||"?")+"/"+(t.tcode==null?"?":t.tcode)+"/"+(t.date||"?");
