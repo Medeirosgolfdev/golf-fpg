@@ -24,7 +24,15 @@ describe("buildPins — top 5 do Nacional + 5 HCP mais baixos de cada escalão",
     expect(pins.get("57904")?.origem).toBe("hcp");
     expect(pins.get("51804")?.origem).toBe("hcp");
     expect(pins.has("48046")).toBe(false);
-    expect(pins.has("53838")).toBe(false);
+    // O Gabriel Costa (12.0) não entra pelo HCP — só como escolhido à mão (teste abaixo).
+    expect(pins.get("53838")?.origem).toBe("escolha");
+  });
+
+  it("o Gabriel Costa (53838) entra como escolhido à mão, no Sub-12 M", () => {
+    // Está no universo com 12.0 — fora dos 5 HCP mais baixos.
+    expect(pins.get("53838")).toMatchObject({ origem: "escolha", group: pins.get("51804")!.group });
+    // Mesmo sem estar no universo (lista filtrada/sem dados) continua fixado.
+    expect(buildPins([]).get("53838")?.origem).toBe("escolha");
   });
 
   it("quem está nas duas listas conta uma vez; o Nacional fica mesmo com HCP alto", () => {
