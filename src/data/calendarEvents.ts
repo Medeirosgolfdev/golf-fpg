@@ -279,6 +279,19 @@ export const EVENTS: CalEvent[] = [
   ev("drive_tour", "4º Torneio Drive Tour Tejo",  new Date(2026,3,12), "Lisbon SC",      "Strokeplay e Medal"),
   // Final Nacional
   ev("drive_final", "Final Drive Tour",            new Date(2026,10,7), "Oeiras Green Valley (Lisboa)", "Strokeplay e Medal", new Date(2026,10,8)),
+  // 2027 — competicoes.fpg.pt, categoria Drive Tour (API lida a 30/11/2026).
+  // Ainda sem o Drive Tour Madeira nem a Final. Títulos como na FPG (os slugs
+  // de alguns dizem outra região — vale o título).
+  ev("drive_tour", "1º Torneio Drive Tour Tejo",  new Date(2027,0,17), "Montado Golf Resort", "Strokeplay e Medal"),
+  ev("drive_tour", "2º Torneio Drive Tour Sul",   new Date(2027,1,6),  "Quinta do Vale",      "Strokeplay e Medal"),
+  ev("drive_tour", "2º Torneio Drive Tour Tejo",  new Date(2027,2,7),  "Oeiras Green Valley", "Strokeplay e Medal"),
+  ev("drive_tour", "3º Torneio Drive Tour Sul",   new Date(2027,2,27), "Penina Resort Course", "Strokeplay e Medal"),
+  ev("drive_tour", "2º Torneio Drive Tour Norte", new Date(2027,2,30), "CG Miramar",          "Strokeplay e Medal"),
+  ev("drive_tour", "3º Torneio Drive Tour Tejo",  new Date(2027,3,3),  "Dolce Campo Real",    "Strokeplay e Medal", new Date(2027,3,4)),
+  ev("drive_tour", "3º Torneio Drive Tour Norte", new Date(2027,3,3),  "Vidago Palace",       "Strokeplay e Medal", new Date(2027,3,4)),
+  ev("drive_tour", "4º Torneio Drive Tour Tejo",  new Date(2027,5,4),  "Oeiras Green Valley", "Strokeplay e Medal", new Date(2027,5,6)),
+  ev("drive_tour", "5º Torneio Drive Tour Sul",   new Date(2027,7,4),  "Boavista",            "Strokeplay e Medal", new Date(2027,7,5)),
+  ev("drive_tour", "5º Torneio Drive Tour Tejo",  new Date(2027,8,3),  "Quinta do Peru",      "Strokeplay e Medal", new Date(2027,8,4)),
 
   /* ══════════════════════════════════════
      DRIVE TOUR MADEIRA — esmeralda
@@ -348,14 +361,11 @@ export const EVENTS: CalEvent[] = [
      FPG — Campeonatos Internacionais (adultos; o U14 está no Destaque)
      ══════════════════════════════════════ */
   ev("fpg_intl", "64º Open de Portugal PGA",    new Date(2026,8,17), "Aroeira I",     "Strokeplay", new Date(2026,8,20)),
-  // 2027 — Calendário Geral FPG 2027.
-  ev("fpg_intl", "97º Internacional Amador de Senhoras", new Date(2027,0,27), "Penina Hotel & Golf Resort", "", new Date(2027,0,30)),
-  ev("fpg_intl", "34th International Portuguese Senior Ladies", new Date(2027,0,27), "Millennium Pinhal", "", new Date(2027,0,29)),
-  ev("fpg_intl", "97º Internacional Amador de Homens", new Date(2027,1,10), "Amendoeira Resort", "", new Date(2027,1,13)),
+  // 2027 — Calendário Geral FPG 2027. Só o Open de Portugal: os outros
+  // internacionais de adultos (Amadores de Senhoras e de Homens, Senior Ladies,
+  // European Senior Ladies, Hotel Planner Tour, Mid-Amateur) saíram a pedido
+  // dela (30/11/2026: «estas podes mesmo apagar»).
   ev("fpg_intl", "65º Open de Portugal",        new Date(2027,4,13), "Oitavos Dunes", "Strokeplay", new Date(2027,4,16)),
-  ev("fpg_intl", "European Senior Ladies' Team Championship", new Date(2027,7,31), "Estela GC", "", new Date(2027,8,4)),
-  ev("fpg_intl", "Hotel Planner Tour",          new Date(2027,8,16), "PGA Aroeira 1", "Strokeplay", new Date(2027,8,19)),
-  ev("fpg_intl", "10º Portuguese International Mid-Amateur", new Date(2027,9,30), "TBA", "", new Date(2027,10,1)),
 
   /* ══════════════════════════════════════
      FPG — Circuito Mid-Amateur & Sénior (2027)
