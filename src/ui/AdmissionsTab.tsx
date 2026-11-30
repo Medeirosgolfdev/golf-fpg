@@ -359,8 +359,13 @@ export default function AdmissionsTab({
           highlight={manuel}
         />
       );
-      const nameWithTags = p.tags?.length
-        ? <span className="inline-flex items-center gap-4">{nameNode}{p.tags.map(t => <span key={t} className="chip fs-10">{t}</span>)}</span>
+      // Convocado da Selecção que entrou por wild card: ao lado do nome só
+      // «Selecção Nacional» — o wild card já está na coluna Status (Mariana,
+      // 30/11/2026: «só selecção chega»). A etiqueta fica nos dados.
+      const selecao = !!p.tags?.some(t => /^selec[çc][ãa]o nacional$/i.test(t));
+      const tagsNome = (p.tags ?? []).filter(t => !(selecao && /^wild ?card$/i.test(t)));
+      const nameWithTags = tagsNome.length
+        ? <span className="inline-flex items-center gap-4">{nameNode}{tagsNome.map(t => <span key={t} className="chip fs-10">{t}</span>)}</span>
         : nameNode;
       return {
         key: `${p.fed ?? p.nome}-${i}`,
