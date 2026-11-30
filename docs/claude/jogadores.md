@@ -59,6 +59,20 @@ Depois das correcções 2026-04-14/15:
 - A `FederadoRoundsTable` renderiza as 200 primeiras rondas (ordenáveis) com data, torneio, campo, buracos,
   HCP, stableford, score differential, origem
 
+### Lista `/jogadores` — filtros de escolha múltipla (30/11/2026)
+
+Pedido dela para escolher miúdos a convidar para o PJA. **Escalão** = linha
+`FilterPillRow` (vários de uma vez); **Clube** = a caixa junta um de cada vez e os
+escolhidos ficam em pílulas por baixo (clicar tira). Mais: **Méd. 5 SD (do/ao)**,
+**Rondas mín. (total/ano)** e **Jogou campo ≥ metros** — este lê `maxMeters12m` do
+`player-stats.json` (tee mais comprido numa volta de 18 nos últimos 12 meses,
+gravado pelo `enrich-players.js` a partir do `data.json`). SD, rondas e metros só
+existem para quem tem análise gerada (jogadores seguidos); quem não tem o valor
+sai da lista quando o filtro está preenchido. Ela recusou um filtro «não jogou o
+PJA» («não faz sentido»). Ordem: com «⭐ … no topo» ligado e ordem por Nome, os
+fixados de `constants/pinnedPlayers.ts` vêm primeiro (Manuel, Gastão, top 5 do
+Nacional de Jovens 2026 por escalão) e só depois o alfabético.
+
 ### Lista `/jogadores` — activos e INACTIVOS (02/11/2026)
 
 A `JogadoresListPage` mostra os federados activos (`federados.json`, ~18,4 mil)
