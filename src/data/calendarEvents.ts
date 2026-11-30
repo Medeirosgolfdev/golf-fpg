@@ -70,6 +70,8 @@ export const CAL_DEFS: CalDef[] = [
   // Cor própria (laranja), fora da rampa vermelha: o vermelho é das provas em
   // que ele vai jogar; o PJT é um circuito a considerar (pedido dela, 30/11/2026).
   { id: "dest_pjt",       name: "Portugal Junior Tour",    group: "DESTAQUE", color: C.cal.dest_pjt },
+  // Idem para o Global Junior Golf (amarelo-mostarda), pedido dela no mesmo dia.
+  { id: "dest_gjg",       name: "Global Junior Golf",      group: "DESTAQUE", color: C.cal.dest_gjg },
 
   // ── Fora das provas: identidade própria, de propósito ──
   { id: "pessoal",        name: "🎂 Pessoal",              group: "DESTAQUE", color: C.cal.pessoal },
@@ -93,6 +95,8 @@ export const CAL_DEFS: CalDef[] = [
   { id: "viag_paris_set",   name: "✈ Paris + Comporta (Set)",              group: "VIAGENS" },
   { id: "viag_malaga_nov",  name: "✈ Málaga Nov · Spanish Open",           group: "VIAGENS" },
   { id: "viag_miami_dez",   name: "✈ Miami Dez · Holiday Classic",         group: "VIAGENS" },
+  { id: "viag_mun_roma",    name: "✈ Roma Fev 2027 · MUN (Manuel, escola)", group: "VIAGENS" },
+  { id: "viag_andorra_fev", name: "✈ Andorra Fev 2027 · El Tarter (prov.)", group: "VIAGENS" },
   { id: "viag_alg_fev",     name: "✈ Algarve (Fev)",                       group: "VIAGENS" },
   { id: "viag_malaga",      name: "✈ Málaga (Fev)",                        group: "VIAGENS" },
   { id: "viag_roma",        name: "✈ Roma (Mar)",                          group: "VIAGENS" },
@@ -387,8 +391,23 @@ export const EVENTS: CalEvent[] = [
   ev("dest_intl", "3rd Portuguese International U14 Championship",     new Date(2027,11,3), "TBA",                         "Strokeplay", new Date(2027,11,5)),
   ev("dest_intl", "Greatgolf Junior Open — Luis Figo Foundation",      new Date(2026,1,15), "Vilamoura",                   "Strokeplay", new Date(2026,1,17)),
   ev("dest_intl", "World Kids Golf 2026 by Amendoeira",                new Date(2026,6,29), "Amendoeira",                  "3R Strokeplay (jantar de encerramento)", new Date(2026,6,31)),
-  // Global Junior Golf — 6.ª etapa do tour, 1.ª edição na Madeira (5769 m; WAGR e JGR).
-  ev("dest_intl", "GJG Madeira Juniors International 2027",            new Date(2027,1,25), "Palheiro Golf",               "Strokeplay · WAGR & JGR", new Date(2027,1,28)),
+
+  /* ══════════════════════════════════════
+     Global Junior Golf Tour — provas em Portugal, 2027 (cor própria).
+     Páginas e info sheets lidos a 30/11/2026 (docs/torneios-intl-2027).
+     Aqui ficam os dias de torneio; a volta de treino da véspera vai na
+     modalidade. Todas WAGR & JGR, escalões U14 · U18 · 23.
+     ══════════════════════════════════════ */
+  ev("dest_gjg", "GJG Algarve Season Opener 2027",        new Date(2027,0,3),  "Quinta de Cima (Quinta da Ria)", "Strokeplay · WAGR & JGR · treino 2/01",  new Date(2027,0,5)),
+  ev("dest_gjg", "GJG Lisboa Junior Games 2027",          new Date(2027,1,1),  "Montado",                 "Strokeplay · WAGR & JGR · treino 31/01", new Date(2027,1,3)),
+  ev("dest_gjg", "GJG Blue Carpet Junior Classics 2027",  new Date(2027,1,5),  "Montado",                 "Strokeplay · WAGR & JGR · treino 4/02",  new Date(2027,1,7)),
+  ev("dest_gjg", "GJG Portuguese Juniors International 2027", new Date(2027,1,9), "Praia d'El Rey",       "Strokeplay · WAGR & JGR · treino 8/02",  new Date(2027,1,11)),
+  ev("dest_gjg", "#WeAreGlobalJuniorGolf Open 2027",      new Date(2027,1,13), "West Cliffs",             "Strokeplay · WAGR & JGR · treino 12/02", new Date(2027,1,15)),
+  ev("dest_gjg", "GJG OoM Junior Open 2027",              new Date(2027,1,16), "Royal Óbidos",            "Strokeplay · WAGR & JGR",                new Date(2027,1,19)),
+  // 1.ª edição na Madeira (5769 m). Treino + jantar obrigatório a 25/02.
+  ev("dest_gjg", "GJG Madeira Juniors International 2027", new Date(2027,1,26), "Palheiro Golf",          "Strokeplay · WAGR & JGR · treino 25/02", new Date(2027,1,28)),
+  ev("dest_gjg", "GJG Spring Junior Games 2027",          new Date(2027,2,26), "PGA Aroeira 2",           "Strokeplay · WAGR & JGR · treino 25/03", new Date(2027,2,28)),
+  ev("dest_gjg", "GJG Juniors International 2027",        new Date(2027,2,30), "PGA Aroeira 1",           "Strokeplay · WAGR & JGR · treino 29/03", new Date(2027,3,1)),
 
   /* ══════════════════════════════════════
      DESTAQUE — Camp. Nacional Sub14 & 18 (laranja)
@@ -554,6 +573,20 @@ export const EVENTS: CalEvent[] = [
   ev("viag_roma", "✈ TP836 LIS → FCO 14:40–18:45",               new Date(2026,2,12), "TAP", "XUZ0XS"),
   ev("viag_roma", "✈ TP833 FCO → LIS 12:15–14:25",               new Date(2026,2,16), "TAP", "XUZ0XS"),
   ev("viag_roma", "✈ TP1693 LIS → FNC 18:35–20:25",              new Date(2026,2,16), "TAP", "XUZ0XS"),
+
+  // ── Roma, Fev 2027 — viagem do MUN Club da ISS (Change the World MUN Rome) ──
+  // Só o Manuel, com a escola. Hotel 3–8/02, conferência 4–6/02; voos
+  // Funchal–Lisboa–Roma ainda sem números (emails do António Mesquita de
+  // 28/09/2026 e da escola de 03/11/2026). Autorização dos dois pais a
+  // assinar na escola na semana de 9/01/2027.
+  ev("viag_mun_roma", "✈ Viagem MUN Roma (Change the World MUN)", new Date(2027,1,3), "Roma", "conferência 4–6/02", new Date(2027,1,8)),
+
+  // ── Andorra, Fev 2027 — PROVISÓRIO (pedido dela, 30/11/2026) ──
+  // Booking.com, W Isard Lodge (El Tarter), 8 noites, 10 adultos; confirmação
+  // de 22/11/2026 enviada para o email da Beta Sol. Cancelamento grátis até
+  // 6/01/2027. Sem voos. ⚠ Começa a 6/02, com o Manuel ainda no MUN em Roma (até 8/02).
+  { ...ev("viag_andorra_fev", "🏔 El Tarter (Andorra) — W Isard Lodge (provisório)", new Date(2027,1,6), "El Tarter, Andorra", "check-in 16:00 · check-out 10:00", new Date(2027,1,14)),
+    note: "Provisório. Começa a 6/02 e o Manuel só volta de Roma (MUN) a 8/02" },
 
   // ── Algarve Março/Abril (XVCBD2) ──
   ev("viag_alg_mar", "✈ TP1694 FNC → LIS 21:15–23:00",           new Date(2026,2,27), "TAP", "XVCBD2"),
