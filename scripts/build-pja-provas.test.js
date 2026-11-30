@@ -1,0 +1,188 @@
+import { describe, it, expect } from "vitest";
+import { createRequire } from "module";
+import { EVENTS } from "../src/data/calendarEvents";
+import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco } from "../ranking-pja/provas.mjs";
+
+const require = createRequire(import.meta.url);
+const b = require("./build-pja-provas.js");
+const { PROVAS, CIRCUITOS } = require("./pja-provas-2027.config.cjs");
+
+const tee = (nome, sexo, metros, par, extra = {}) => ({
+  teeName: nome, sex: sexo, scorecardMeta: { teeColor: "#fff" },
+  ratings: { holes18: { par: par.reduce((a, x) => a + x, 0), courseRating: extra.cr ?? 70, slopeRating: extra.slope ?? 125 } },
+  holes: metros.map((d, i) => ({ hole: i + 1, par: par[i], si: i + 1, distance: d })),
+  distances: { total: metros.reduce((a, x) => a + x, 0) },
+});
+const PAR = [4, 4, 3, 5, 4, 4, 3, 5, 4, 4, 4, 3, 5, 4, 4, 3, 5, 4];
+const M_BR = [350, 360, 160, 480, 340, 330, 150, 470, 360, 350, 360, 160, 480, 340, 330, 150, 470, 360];
+const M_AM = M_BR.map((x) => x - 30);
+
+describe("build-pja-provas — campos", () => {
+  const campo = b.campoDoMaster({ courseKey: "x", master: { name: "Campo X", tees: [tee("BRANCAS", "M", M_BR, PAR), tee("AMARELAS", "M", M_AM, PAR), tee("AMARELAS", "F", M_AM, PAR, { cr: 76 })] } });
+
+  it("junta M e F do mesmo tee físico numa só marca", () => {
+    expect(campo.tees.map((t) => t.nome)).toEqual(["Brancas", "Amarelas"]);
+    expect(Object.keys(campo.tees[1].sexos).sort()).toEqual(["F", "M"]);
+    expect(campo.par).toBe(72);
+  });
+
+  it("dá a marca do escalão com o rating do sexo, e diz quando o campo não a tem", () => {
+    expect(b.marcaNoCampo(campo, "Amarelas", "F")).toMatchObject({ nome: "Amarelas", cr: 76, par: 72 });
+    expect(b.marcaNoCampo(campo, "brancas", "F")).toMatchObject({ nome: "Brancas", semRating: true, cr: null });
+    expect(b.marcaNoCampo(campo, "Azuis", "F")).toEqual({ nome: "Azuis", falta: true });
+    expect(b.marcaNoCampo(campo, "Brancas", "M").cor).toBe("#fff");
+  });
+
+  it("casa uma volta com a marca pelos metros de cada buraco (5 m de tolerância)", () => {
+    const idx = b.indiceDeMarcas({ x: campo });
+    expect(b.casarVolta(M_BR, idx)).toMatchObject({ key: "x", tee: "Brancas" });
+    expect(b.casarVolta(M_AM.map((x, i) => (i === 3 ? x + 4 : x)), idx)).toMatchObject({ tee: "Amarelas" });
+    expect(b.casarVolta(M_AM.map((x, i) => (i === 3 ? x + 9 : x)), idx)).toBeNull();
+    expect(b.casarVolta(M_BR.slice(0, 9), idx)).toBeNull();
+  });
+
+  it("só conta cartões completos", () => {
+    expect(b.cartaoCompleto({ scores: PAR, pars: PAR })).toBe(true);
+    expect(b.cartaoCompleto({ scores: PAR.map((x, i) => (i === 5 ? 0 : x)), pars: PAR })).toBe(false);
+  });
+
+  it("dificuldade, referências e marcas por sexo da edição anterior", () => {
+    const idx = b.indiceDeMarcas({ x: campo });
+    const volta = (scores, meters) => ({ scores, pars: PAR, meters });
+    const torneios = [
+      { name: "Taça Teste 2025", ccode: "1", tcode: "1", date: "2025-05-01", players: [{ fedCode: "10", roundScores: [volta(PAR.map((x) => x + 1), M_BR)] }] },
+      { name: "Taça Teste 2026", ccode: "1", tcode: "2", date: "2026-05-01", players: [
+        { fedCode: "1", roundScores: [volta(PAR, M_BR)] },
+        { fedCode: "2", roundScores: [volta(PAR.map((x, i) => (i === 0 ? x + 2 : x)), M_AM)] },
+      ] },
+    ];
+    const sexo = (f) => ({ 1: "M", 2: "F", 10: "M" }[f]);
+    const r = b.juntarProvas(torneios, idx, sexo, [/taça teste/i]);
+    expect(r.dif.x.Brancas.n).toBe(2);
+    expect(r.dif.x.Brancas.soma[0]).toBe(1);
+    expect(r.dif.x.Amarelas.soma[0]).toBe(2);
+    expect([...r.refs.x.Brancas.values()].map((e) => e.melhor).sort()).toEqual([72, 90]);
+    expect(b.marcasObservadas(r.obs["0|x"])).toEqual({ ano: 2026, M: { tee: "Brancas", n: 1 }, F: { tee: "Amarelas", n: 1 } });
+  });
+});
+
+describe("build-pja-provas — fichas GJG e utilitários", () => {
+  it("escalão pelo ano de nascimento (a regra do ranking PJA)", () => {
+    expect(b.escalaoNoAno("2014-04-29", 2026)).toBe("sub12");
+    expect(b.escalaoNoAno("2013-01-01", 2026)).toBe("sub14");
+    expect(b.escalaoNoAno("2008-12-31", 2026)).toBe("sub18");
+    expect(b.escalaoNoAno("2000-01-01", 2026)).toBeNull();
+    expect(b.escalaoNoAno(null, 2026)).toBeNull();
+  });
+
+  it("nomes das provas do PJA de 2026", () => {
+    expect(b.nomeProvaPJA({ name: "Greatgolf Junior Open w/ Luis Figo Foundation -U14" }, "GG_U14")).toBe("Greatgolf Junior Open");
+    expect(b.nomeProvaPJA({ name: "Amendoeira World Kids Golfe 2026 Sub 12" }, "PJA_EXCL")).toBe("Amendoeira World Kids Golf");
+    expect(b.nomeProvaPJA({ name: "PJA Race to Dunas" }, "PJA_EXCL")).toBe("PJA Race to Dunas (Grande Final)");
+  });
+
+  it("marcas da ficha: nomes em inglês, «incl. U14» vale para todos", () => {
+    const f = { distancias: [
+      { ano: 2027, escalao: "Rapazes (incl. U14)", tee: "White", metros: 6367, par: 72, cr: 73, slope: 133 },
+      { ano: 2027, escalao: "Raparigas U14 (= raparigas)", tee: "Tee 51 (Azuis)", metros: 5048 },
+      { ano: 2026, escalao: "Rapazes", tee: "Pretas", metros: 6500 },
+    ] };
+    const m = b.marcasDaFicha(f);
+    expect(m.sub12m.nome).toBe("Brancas");
+    expect(m.sub18m.metros).toBe(6367);
+    expect(m.sub14f.nome).toBe("Azuis");
+    expect(m.sub18f.nome).toBe("Azuis");
+  });
+
+  it("taxa da ficha só com euros", () => {
+    expect(b.precoDaFicha({ elegibilidade: "Prazo 31/12. Taxa 375 € pagos ao clube. HCP 7." })).toBe("Taxa 375 € pagos ao clube.");
+    expect(b.precoDaFicha({ elegibilidade: "Taxa/pacotes num PDF à parte — não lido. Outra coisa." })).toBeNull();
+    expect(b.precoDaFicha({ elegibilidade: { x: 1 } })).toBeNull();
+  });
+
+  it("condições da ficha sem frases de trabalho", () => {
+    expect(b.condicoesPublicas("Prazo 31/12/2026. Taxa/pacotes num PDF à parte — não lido. HCP: rapazes 7.")).toBe("Prazo 31/12/2026. HCP: rapazes 7.");
+    expect(b.condicoesPublicas(null)).toBeNull();
+  });
+
+  it("dias de prova", () => {
+    expect(b.diasEntre("2027-01-17", "2027-01-17")).toBe(1);
+    expect(b.diasEntre("2027-03-30", "2027-04-01")).toBe(3);
+  });
+});
+
+describe("pja-provas-2027.config — datas iguais às do calendário da app", () => {
+  const iso = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const CAL = { dt: ["drive_tour"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"] };
+
+  it.each(PROVAS.filter((p) => !p.semDatas).map((p) => [p.nome + " " + p.ini, p]))("%s", (_, p) => {
+    expect(CIRCUITOS[p.circ]).toBeTruthy();
+    const ev = EVENTS.find((e) => CAL[p.circ].includes(e.calId) && iso(e.date) === p.ini);
+    expect(ev, "sem evento no calendário a " + p.ini).toBeTruthy();
+    expect(iso(ev.endDate || ev.date)).toBe(p.fim);
+  });
+});
+
+describe("ranking-pja/provas.mjs — contas da página", () => {
+  it("o que falta ao green", () => {
+    expect(faltaAoGreen(150, 3, 180, 140)).toEqual({ saida: 150, longo: false });
+    expect(faltaAoGreen(200, 3, 180, 140)).toEqual({ saida: 200, longo: true });
+    expect(faltaAoGreen(360, 4, 200, 140)).toEqual({ aposDrive: 160, longo: true });
+    expect(faltaAoGreen(480, 5, 200, 140)).toEqual({ aposDrive: 280, aposSegunda: 140, longo: false });
+    expect(faltaAoGreen(360, 4, 0, 0)).toBeNull();
+  });
+
+  it("atacar e defender pela média real", () => {
+    const media = new Array(18).fill(0.5); media[2] = -0.1; media[6] = 0.1; media[9] = 0.2; media[13] = 1.4; media[10] = 1.1; media[4] = 0.9;
+    expect(atacarDefender(media)).toEqual({ atacar: [3, 7, 10], defender: [14, 11, 5] });
+  });
+
+  it("médias por tipo de buraco e o mais comprido", () => {
+    expect(resumoDistancias(M_BR, PAR)).toMatchObject({ par3: 155, par5: 475, maisComprido: { buraco: 4, metros: 480, par: 5 } });
+  });
+
+  it("vazios sempre no fim, nas duas direcções", () => {
+    const rows = [{ v: 2 }, { v: null }, { v: 5 }];
+    expect(ordenar(rows, "v", "asc").map((r) => r.v)).toEqual([2, 5, null]);
+    expect(ordenar(rows, "v", "desc").map((r) => r.v)).toEqual([5, 2, null]);
+  });
+
+  it("domingo de uma volta, dias da semana, preço curto e texto sobre a marca", () => {
+    expect(diasDaSemana("2027-01-17", "2027-01-17")).toBe("dom");
+    expect(diasDaSemana("2027-04-03", "2027-04-04")).toBe("sáb–dom");
+    expect(umaVoltaAoDomingo({ ini: "2027-01-17", dias: 1 })).toBe(true);
+    expect(umaVoltaAoDomingo({ ini: "2027-02-06", dias: 1 })).toBe(false); // sábado
+    expect(umaVoltaAoDomingo({ ini: "2027-04-03", dias: 2 })).toBe(false);
+    expect(precoCurto("Taxa 375 € pagos ao Montado (350 € …)")).toBe("375 €");
+    expect(precoCurto("Gratuito em 2026; quem cancela paga 10 €.")).toBe("Gratuito"); // a multa não é o preço
+    expect(precoCurto("Gratuito")).toBe("Gratuito");
+    expect(precoCurto(null)).toBeNull();
+    expect(textoSobre("#ffffff")).toBe("#111827");
+    expect(textoSobre("#0000ff")).toBe("#fff");
+  });
+
+  it("marcas prováveis do campo: Vermelhas, Amarelas e Brancas, da mais curta para a mais comprida", () => {
+    const tees = [{ nome: "Brancas" }, { nome: "Azuis" }, { nome: "Verdes" }, { nome: "Vermelhas" }, { nome: "Amarelas" }, { nome: "Roxas" }];
+    expect(marcasProvaveis(tees).map((t) => t.nome)).toEqual(["Vermelhas", "Amarelas", "Brancas"]);
+    expect(marcasProvaveis([{ nome: "Amarelas" }, { nome: "Vermelhas" }]).map((t) => t.nome)).toEqual(["Vermelhas", "Amarelas"]);
+  });
+
+  it("endereço para partilhar: escrever e ler devolvem o mesmo estado", () => {
+    const e = { vista: "lista", esc: ["sub12", "sub14"], circ: ["dt", "cpg"], prova: "dt-2027-01-17-1-torneio-drive-tour-tejo", aba: "refs", marca: "Amarelas" };
+    const h = escreverEndereco(e);
+    expect(h).toBe("#provas?esc=sub12,sub14&circ=dt,cpg&prova=dt-2027-01-17-1-torneio-drive-tour-tejo&aba=refs&marca=Amarelas");
+    expect(lerEndereco(h)).toEqual({ esc: "sub12,sub14", circ: "dt,cpg", prova: e.prova, aba: "refs", marca: "Amarelas" });
+    expect(escreverEndereco({ vista: "frequencia", esc: [], circ: [] })).toBe("#provas?vista=frequencia");
+    expect(escreverEndereco({ vista: "lista", esc: [], circ: [] })).toBe("#provas");
+    expect(lerEndereco("#provas=nac-2027-04-30-campeonato-nacional-de-jovens")).toEqual({ prova: "nac-2027-04-30-campeonato-nacional-de-jovens" });
+    expect(lerEndereco("#ranking")).toEqual({});
+  });
+
+  it("formatos", () => {
+    expect(fmtTP(0)).toBe("E");
+    expect(fmtTP(2.34)).toBe("+2.3");
+    expect(fmtTP(-1)).toBe("−1");
+    expect(fmtDatas("2027-03-30", "2027-04-01")).toBe("30 mar – 1 abr 2027");
+    expect(fmtDatas("2027-01-17", "2027-01-17")).toBe("17 jan 2027");
+  });
+});

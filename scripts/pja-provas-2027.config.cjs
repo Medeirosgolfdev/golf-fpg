@@ -1,0 +1,271 @@
+/**
+ * pja-provas-2027.config.cjs — as provas do separador «⛳ Provas 2027» do site
+ * do ranking PJA (ranking-pja.vercel.app) e o que os regulamentos dizem.
+ *
+ * Fonte única destes dados: o `scripts/build-pja-provas.js` lê este ficheiro e
+ * junta-lhe os campos (master-courses.json), as provas já jogadas e os
+ * jogadores do PJA; a página só mostra. As datas têm de bater com o
+ * `src/data/calendarEvents.ts` (o teste `build-pja-provas.test.js` confere).
+ *
+ * Textos públicos: registo formal, só o facto. Onde o regulamento de 2027
+ * ainda não saiu, diz-se de que ano é o texto.
+ *
+ * Marcas por escalão: chaves `sub12m`, `sub12f`, `sub14m`, `sub14f`, `sub16m`,
+ * `sub16f`, `sub18m`, `sub18f` (m = rapazes, f = raparigas). `null` = a confirmar.
+ * Em vez de um mapa pode vir `observado: true`: as marcas saem da edição
+ * anterior no mesmo campo (homens → rapazes, senhoras → raparigas), lidas nos
+ * cartões e no sexo de cada federado.
+ */
+"use strict";
+
+const FPG = "https://competicoes.fpg.pt/evento/";
+const UP = "https://competicoes.fpg.pt/wp-content/uploads/";
+
+const TODOS = (m, f) => ({ sub12m: m, sub14m: m, sub16m: m, sub18m: m, sub12f: f, sub14f: f, sub16f: f, sub18f: f });
+
+/** O que vale para todas as provas de um circuito. */
+const CIRCUITOS = {
+  dt: {
+    nome: "Drive Tour",
+    regulamento: { url: UP + "2026/11/Drive-Tour-_-Termos-de-Competicao.pdf", rotulo: "Termos de Competição 2027", ano: 2027 },
+    quem: "Jogadores amadores Sub 18 filiados na FPG, com índice de handicap até 27,0. O Sub 16 joga no escalão Sub 18.",
+    classificacoes: "Geral, Raparigas, Sub 18, Sub 14 e Sub 12 (sem distinção de género, excepto a de Raparigas).",
+    precoPorDias: { 1: "15 €", 2: "30 €", 3: "35 €" },
+    inscricao: "Online, na página da prova em competicoes.fpg.pt, até às 12:00 do dia indicado no formulário. Pagamento por referência Multibanco até às 12:00 da quarta-feira anterior ao torneio.",
+    regras: [
+      "Stroke play, com resultado máximo de 10 pancadas por buraco.",
+      "Com mais inscritos do que vagas, têm prioridade os jogadores dos clubes da região do torneio; depois, os de VAC-F mais baixo.",
+      "Não são permitidos caddies.",
+      "É obrigatório ter a quota da FPG em dia e o Exame Médico-Desportivo válido.",
+      "Ranking por região: cada jogador conta numa só região (a escolha faz-se até 1 de Fevereiro de 2027; sem escolha, conta a região do clube). A Final Nacional junta os 15 primeiros de cada região com pelo menos 3 torneios.",
+    ],
+    marcas: { sub12m: "Vermelhas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcasFonte: "Termos de Competição 2027",
+    marcasFonteCurta: "Marcas do regulamento 2027",
+    voltasFonte: "Termos 2027",
+  },
+  cpg: {
+    nome: "Circuito Portugal Golf",
+    regulamento: null,
+    quem: "O regulamento de 2027 ainda não foi publicado. No 1.º torneio (Morgado do Reguengo) a FPG abriu classificações Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas. Em 2026 (Circuito AQUAPOR) o circuito era aberto a amadores com VAC-F até 82,0.",
+    classificacoes: "No 1.º torneio: Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas (códigos das provas na FPG); nos outros ainda não foram publicadas.",
+    formato: "Em 2026: 36 buracos em stroke play, 18 por dia.",
+    preco: "Em 2026: 35 € até aos 24 anos · 70 € a partir dos 25.",
+    precoCurto: "35 € (2026)",
+    inscricao: "Online, na página da prova na FPG. Em 2026 fechavam na segunda-feira da semana da prova, às 12:00, e pagava-se até às 12:00 de quarta-feira.",
+    regras: [
+      "Em 2026 havia vagas reservadas a 2 homens e 2 senhoras dos Açores e a 2 homens e 2 senhoras da Madeira, para quem tem clube de filiação e residência na região, por ordem de VAC-F.",
+      "Em 2026 o field era de 78 a 96 jogadores (metade homens, metade senhoras); com mais inscritos, saíam os VAC-F mais altos.",
+      "Em 2026 ficavam impedidos os jogadores que não devolveram o cartão ou faltaram sem justificação num torneio anterior do circuito.",
+    ],
+    voltas: 2,
+    voltasFonte: "como em 2026",
+    // O regulamento de 2027 ainda não saiu e o de 2026 não diz as marcas: ficam
+    // por confirmar (nunca as de outro circuito — ela, 30/11/2026: «onde é que
+    // tiraste a info que vai ser das vermelhas e das amarelas»).
+    marcas: null,
+    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado e o de 2026 não indicava as marcas",
+    marcasFonteCurta: "Marcas por confirmar",
+  },
+  rn: {
+    nome: "Ranking Nacional",
+    regulamento: null,
+    quem: "Regulamento de 2027 por publicar. Na edição de 2026, os rapazes jogaram com os homens e as raparigas com as senhoras (cartões da prova).",
+    formato: null,
+    preco: null,
+    inscricao: "Regulamento de 2027 por publicar: ver a página da prova.",
+    regras: [],
+    observado: true,
+    marcasFonte: "Como na edição anterior (a confirmar no regulamento de 2027)",
+    marcasFonteCurta: "Marcas da edição anterior",
+  },
+  nac: {
+    nome: "Nacionais de jovens",
+    regulamento: null,
+    regras: [],
+  },
+  gjg: {
+    nome: "Global Junior Golf",
+    regulamento: null,
+    quem: "Circuito internacional Global Junior Golf, pontuável para o WAGR. Escalões U14 (12 a 14 anos), 15–18 e 19–23. É preciso ser membro da GJG e de um clube registado.",
+    formato: "54 buracos em stroke play (18 por dia), com volta de treino na véspera.",
+    inscricao: "Na conta de jogador da GJG; confirmação até 3 dias antes. A taxa paga-se ao clube anfitrião.",
+    regras: [],
+    marcasFonte: "Ficha da prova (GJG)",
+    marcasFonteCurta: "Marcas da ficha da prova",
+    voltas: 3,
+    voltasFonte: "ficha da prova",
+  },
+  pja: {
+    nome: "PJA",
+    regulamento: null,
+    quem: "Torneio que contou para o ranking PJA em 2026.",
+    voltasFonte: "como em 2026",
+    inscricao: "Na página da prova em competicoes.fpg.pt ou no clube organizador.",
+    regras: [],
+    marcasFonte: "Marcas jogadas por cada escalão na edição de 2026, lidas nos cartões (a confirmar no regulamento de 2027)",
+    marcasFonteCurta: "Marcas jogadas em 2026",
+  },
+  pjt: {
+    nome: "Portugal Junior Tour",
+    regulamento: null,
+    quem: "Circuito Portugal Junior Tour 2026/27. Classificação geral dos 15 aos 23 anos, que conta para o WAGR; os Sub-14 jogam uma competição à parte, que só conta para o EGR. Handicap máximo: 10,0 na geral e 18,0 no Sub-14. Prémios U23, U18, U16 e U14.",
+    formato: "54 buracos em stroke play (18 por dia), com volta de treino oficial na véspera.",
+    preco: "275 € por prova: volta de treino oficial, 3 voltas, course guide, 2 fichas de bolas por dia, trolley manual e fruta/água. Desistência até 2 semanas antes do treino: devolvem 50%.",
+    precoCurto: "275 €",
+    regulamento: { url: "https://portugaljuniortour.pt/events/international-palmares-junior-classic/terms", rotulo: "Termos dos Classics (PJT)", ano: 2027 },
+    inscricao: "No site do circuito (portugaljuniortour.pt), até às 18:00 do dia de fecho.",
+    voltas: 3,
+    voltasFonte: "termos do PJT",
+    regras: [],
+    marcas: null,
+    marcasFonte: "Por confirmar",
+    marcasFonteCurta: "Marcas por confirmar",
+  },
+};
+
+/**
+ * As provas. `campo` = courseKey do master-courses.json (null = campo por
+ * confirmar). `anterior` (só onde `observado`) = expressão que encontra a
+ * edição anterior nas provas já jogadas no mesmo campo.
+ */
+const PROVAS = [
+  // ── Drive Tour 2027 (o que a FPG publicou até 30/11/2026) ──
+  { circ: "dt", nome: "1.º Torneio Drive Tour Tejo", ini: "2027-01-17", fim: "2027-01-17", campo: "montado", local: "Montado Golf Resort", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-montado-golf-resort/" },
+  { circ: "dt", nome: "2.º Torneio Drive Tour Sul", ini: "2027-02-06", fim: "2027-02-06", campo: "quinta-do-vale", local: "Quinta do Vale", regiao: "Sul", link: FPG + "2o-torneio-drive-tour-sul-quinta-do-vale/" },
+  { circ: "dt", nome: "2.º Torneio Drive Tour Tejo", ini: "2027-03-07", fim: "2027-03-07", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-oeiras-green-valley/" },
+  { circ: "dt", nome: "3.º Torneio Drive Tour Sul", ini: "2027-03-27", fim: "2027-03-27", campo: "penina-resort-course", local: "Penina Resort Course", regiao: "Sul", link: FPG + "1o-torneio-drive-tour-tejo-penina-resort-course/" },
+  { circ: "dt", nome: "2.º Torneio Drive Tour Norte", ini: "2027-03-30", fim: "2027-03-30", campo: "miramar", local: "CG Miramar", regiao: "Norte", link: FPG + "2o-torneio-drive-tour-tejo-cg-miramar/" },
+  { circ: "dt", nome: "3.º Torneio Drive Tour Tejo", ini: "2027-04-03", fim: "2027-04-04", campo: "campo-real", local: "Dolce Campo Real", regiao: "Tejo", link: FPG + "3o-torneio-drive-tour-tejo-dolce-campo-real/" },
+  { circ: "dt", nome: "3.º Torneio Drive Tour Norte", ini: "2027-04-03", fim: "2027-04-04", campo: "vidago-palace", local: "Vidago Palace", regiao: "Norte", link: FPG + "3o-torneio-drive-tour-tejo-vidago-palace/" },
+  { circ: "dt", nome: "4.º Torneio Drive Tour Tejo", ini: "2027-06-04", fim: "2027-06-06", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "4o-torneio-drive-tour-tejo-oeiras-green-valley/" },
+  { circ: "dt", nome: "5.º Torneio Drive Tour Sul", ini: "2027-08-04", fim: "2027-08-05", campo: "boavista", local: "Boavista", regiao: "Sul", link: FPG + "5o-torneio-drive-tour-boavista/" },
+  { circ: "dt", nome: "5.º Torneio Drive Tour Tejo", ini: "2027-09-03", fim: "2027-09-04", campo: "quinta-do-peru", local: "Quinta do Peru", regiao: "Tejo", link: FPG + "5o-torneio-drive-tour-tejo-quinta-do-peru/" },
+
+  // ── Circuito Portugal Golf (ex-AQUAPOR) ──
+  { circ: "cpg", nome: "1.º Torneio do Circuito Portugal Golf", ini: "2027-01-09", fim: "2027-01-10", campo: "morgado-golf", local: "Morgado do Reguengo", link: FPG + "1o-torneio-do-circuito-portugal-golfe-morgado-do-reguengo/",
+    ref2026: { url: UP + "2025/09/1o-Torneio-do-Circuito-AQUAPOR-2026.pdf", rotulo: "Termos 2026 (AQUAPOR, Morgado)" }, anterior: "aquapor|circuito portugal" },
+  { circ: "cpg", nome: "2.º Torneio do Circuito Portugal Golf", ini: "2027-02-20", fim: "2027-02-21", campo: "quinta-do-peru", local: "Quinta do Peru", link: FPG + "1o-torneio-do-circuito-portugal-golfe-morgado-do-reguengo-2/",
+    ref2026: { url: UP + "2025/09/2o-Torneio-do-Circuito-AQUAPOR-2026-1.pdf", rotulo: "Termos 2026 (AQUAPOR, Quinta do Peru)" }, anterior: "aquapor|circuito portugal" },
+  { circ: "cpg", nome: "3.º Torneio do Circuito Portugal Golf", ini: "2027-04-17", fim: "2027-04-18", campo: "oporto", local: "Oporto GC", link: FPG + "3o-torneio-do-circuito-portugal-golfe-oporto/",
+    ref2026: { url: UP + "2025/09/1o-Torneio-do-Circuito-AQUAPOR-2026.pdf", rotulo: "Termos 2026 do circuito (AQUAPOR, Morgado)" }, anterior: "aquapor|circuito portugal" },
+  { circ: "cpg", nome: "4.º Torneio do Circuito Portugal Golf", ini: "2027-05-08", fim: "2027-05-09", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "4o-torneio-do-circuito-portugal-golfe/",
+    ref2026: { url: UP + "2025/09/3o-Torneio-do-Circuito-AQUAPOR-2026-1.pdf", rotulo: "Termos 2026 (AQUAPOR, Vidago Palace)" }, anterior: "aquapor|circuito portugal" },
+  { circ: "cpg", nome: "5.º Torneio do Circuito Portugal Golf", ini: "2027-07-13", fim: "2027-07-14", campo: "penina-golf-course", local: "Penina", link: FPG + "5o-torneio-do-circuito-portugal-golfe-penina/",
+    aviso: "O calendário da FPG diz «Penina» e o título da página da prova diz «Penina Resort». A Penina tem dois campos de 18 buracos; aqui mostra-se o campo principal (Championship) até a FPG confirmar.",
+    ref2026: { url: UP + "2025/09/1o-Torneio-do-Circuito-AQUAPOR-2026.pdf", rotulo: "Termos 2026 do circuito (AQUAPOR, Morgado)" }, anterior: "aquapor|circuito portugal" },
+  { circ: "cpg", nome: "6.º Torneio do Circuito Portugal Golf", ini: "2027-11-20", fim: "2027-11-21", campo: "belas", local: "Belas Clube de Campo", link: FPG + "6o-torneio-do-circuito-portugal-golfe-belas/",
+    ref2026: { url: UP + "2025/09/6o-Torneio-do-Circuito-AQUAPOR-2026-2.pdf", rotulo: "Termos 2026 (AQUAPOR, Belas)" }, anterior: "aquapor|circuito portugal" },
+
+  // ── Torneios do Ranking Nacional (* elegível WAGR) ──
+  { circ: "rn", nome: "Taça Kendall", ini: "2027-04-24", fim: "2027-04-25", campo: "oporto", local: "Oporto GC", link: FPG + "taca-kendall-oporto-gc-2/", anterior: "kendall",
+    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 24–25 de Abril; a página da prova na FPG indica 23–24 de Abril." },
+  { circ: "rn", nome: "Lisbon Cup", wagr: true, ini: "2027-05-14", fim: "2027-05-16", campo: "lisbon-sports-club", local: "Lisbon Sports Club", link: FPG + "110o-lisbon-cup/", anterior: "lisbon cup",
+    regulamento: { url: UP + "2025/09/TERMOSDECOMPETICAOLISBONCUP2026.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
+    quem: "Em 2026: índice de handicap até 17,1 (homens) e 16,0 (senhoras); até 40 vagas para quem não é sócio do Lisbon Sports Club.",
+    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 14–16 de Maio; a página da prova na FPG indica 15–16 de Maio.",
+    formato: "Em 2026: 36 buracos em stroke play, em 2 dias. Para 2027 o calendário geral da FPG indica 3 dias e a página da prova 2 dias.",
+    preco: "Em 2026, não sócios: 20 € até aos 24 anos · 60 € a partir dos 25.",
+    precoCurto: "20 € (2026)",
+    inscricao: "Em 2026: na secretaria do Lisbon Sports Club (geral@lisbonclub.com · 214 310 077) ou no site do clube, até às 17:00 de 6 de Maio (3 dias antes).",
+    marcas: TODOS("Brancas", "Vermelhas"), marcasFonte: "Termos de Competição 2026", marcasFonteCurta: "Marcas do regulamento 2026" },
+  { circ: "rn", nome: "Aberto do Estoril", ini: "2027-05-29", fim: "2027-05-30", campo: "estoril", local: "Clube de Golf do Estoril", link: FPG + "torneio-aberto-do-estoril-2/", anterior: "estoril" },
+  { circ: "rn", nome: "Taça RS Yeatman", wagr: true, ini: "2027-06-18", fim: "2027-06-20", campo: "miramar", local: "CG Miramar", link: FPG + "taca-rs-yeatman-miramar-3/", anterior: "yeatman",
+    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 18–20 de Junho; a página da prova na FPG indica 19–20 de Junho." },
+  { circ: "rn", nome: "Taça Mendes D'Almeida", wagr: true, ini: "2027-08-13", fim: "2027-08-15", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "taca-mendes-dalmeida-3/", anterior: "mendes d",
+    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 13–15 de Agosto; a página da prova na FPG indica 14–15 de Agosto." },
+
+  // ── Nacionais de jovens ──
+  { circ: "nac", nome: "Campeonato Nacional de Clubes Sub 14 & Sub 18", wagr: "Sub 18", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-03-23", fim: "2027-03-25", campo: "montado", local: "Montado Golf Resort", link: FPG + "campeonato-nacional-de-clubes-sub14-sub-18-montado/",
+    regulamento: { url: UP + "2025/09/Campeonato-Nacional-de-Clubes-Sub-14-Sub-18-2026.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
+    quem: "Equipas de clube: 4 jogadores amadores e 1 suplente facultativo (podem ser mistas). No regulamento de 2026: Sub-14 — «jogadores nascidos até 2012»; Sub-18 — «jogadores nascidos até 2008». Até 2 equipas por clube e escalão; os jogadores têm de ter como clube de filiação o clube que representam.",
+    formato: "54 buracos em stroke play (18 por dia); em cada dia contam os 3 melhores resultados da equipa. Máximo de 10 pancadas por buraco.",
+    preco: "160 € por equipa (2026).",
+    precoCurto: "160 €/equipa (2026)",
+    inscricao: "Pelo clube, online na página da FPG; em 2026 fechavam na segunda-feira da semana anterior, às 12:00.",
+    regras: ["Só o capitão pode dar conselho; caddies só da mesma equipa e escalão, ou o capitão.", "O Sub 18 conta para o WAGR.",
+      "Máximo de 30 equipas nos dois escalões: saem primeiro as equipas B e depois as de maior soma dos 3 índices mais baixos."],
+    marcas: { sub12m: "Amarelas", sub14m: "Amarelas", sub12f: "Vermelhas", sub14f: "Vermelhas", sub16m: "Brancas", sub18m: "Brancas", sub16f: "Amarelas", sub18f: "Amarelas" },
+    marcasFonte: "Termos de Competição 2026 (Sub 14: Vermelhas/Amarelas · Sub 18: Brancas/Amarelas); o Sub 12 joga no Sub 14 e o Sub 16 no Sub 18", marcasFonteCurta: "Marcas do regulamento 2026" },
+  { circ: "nac", nome: "Campeonato Nacional de 2.ª, 3.ª e 4.ª Categorias", voltas: 2, voltasFonte: "Termos 2026", ini: "2027-04-10", fim: "2027-04-11", campo: "montebelo-caramulo-1-18", local: "Montebelo (Viseu)", link: FPG + "campeonato-nacional-de-2a-3a-e-4a-categorias-montebelo/",
+    aviso: "O Montebelo tem 27 buracos; aqui mostra-se a combinação Caramulo (1-18), a mais jogada. A combinação da prova está por confirmar.",
+    regulamento: { url: UP + "2025/09/Campeonato-Nacional-de-2a-3a-e-4o-Categorias-2026.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
+    quem: "Amadores de qualquer idade com índice de handicap entre 5,1 e 27,0: 2.ª categoria 5,1–12,0 · 3.ª 12,1–19,0 · 4.ª 19,1–27,0.",
+    formato: "36 buracos em stroke play (18 por dia), com máximo de 10 pancadas por buraco.",
+    preco: "35 € até aos 24 anos · 65 € a partir dos 25 (2026).",
+    precoCurto: "35 € (2026)",
+    inscricao: "Online, na página da FPG; em 2026 fechavam na segunda-feira da semana da prova, às 12:00.",
+    regras: ["Até 108 jogadores (18 homens e 18 senhoras por categoria)."],
+    marcas: TODOS("Amarelas", "Vermelhas"), marcasFonte: "Termos de Competição 2026", marcasFonteCurta: "Marcas do regulamento 2026" },
+  { circ: "nac", nome: "Campeonato Nacional de Jovens", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-04-30", fim: "2027-05-02", campo: "troia-golf", local: "Troia Golf", link: FPG + "campeonato-nacional-de-jovens-sub10-12-14-16-18-tbc/",
+    aviso: "O calendário da FPG põe o campeonato em Tróia; a página da prova ainda diz «TBA».",
+    regulamento: { url: UP + "2025/09/Campeonato_Nacional_de_Jovens_Sub18-a-Sub-10.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
+    quem: "Sub 18, Sub 16, Sub 14, Sub 12 e Sub 10, com índice de handicap máximo de 9,0 · 12,0 · 16,0 · 36,0 · 50,0. Os Sub 14, Sub 12 e Sub 10 têm de ter jogado e acabado pelo menos 3 torneios Drive Challenge ou Drive Tour nos últimos 12 meses (ou o Campeonato Nacional de Jovens).",
+    formato: "Sub 18, 16, 14 e 12: 54 buracos em stroke play (18 por dia), sem corte; o Sub 12 com máximo de 10 pancadas. Sub 10: 27 buracos (9 por dia), também com máximo de 10 pancadas e sem corte.",
+    preco: "Gratuito em 2026; quem cancela depois de publicado o draw paga 10 €.",
+    precoCurto: "Gratuito (2026)",
+    inscricao: "Online, na página da FPG; em 2026 fechavam na segunda-feira antes do campeonato, às 12:00.",
+    regras: ["30 jogadores por escalão (15 rapazes e 15 raparigas); com vagas a sobrar, passam primeiro para o mesmo escalão.", "Com menos de 3 inscritos num escalão, esses jogadores podem jogar no escalão do mesmo género imediatamente acima.", "Não são permitidos caddies.", "O título de Campeão Nacional só pode ser entregue a cidadãos nacionais."],
+    marcas: { sub12m: "Vermelhas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcasFonte: "Termos de Competição 2026 (Sub 10: Verdes)", marcasFonteCurta: "Marcas do regulamento 2026" },
+
+  // ── PJA: os torneios que contaram para o ranking PJA em 2026 ──
+  // O Miramar já tem data em 2027 (calendário FPG); os outros entram sem datas, um
+  // de cada vez («quero uma entrada para cada um destes torneios»), com o campo de
+  // 2026 e as marcas de cada escalão lidas nos cartões.
+  { circ: "pja", nome: "Miramar Junior Open", ini: "2027-08-25", fim: "2027-08-27", campo: "miramar", local: "CG Miramar", link: FPG + "miramar-junior-open-2/",
+    anteriorEscalao: "miramar intern", voltas: 3, formato: "Em 2026 (Miramar Internacional Open U25): 3 voltas de stroke play.",
+    quem: "Torneio que contou para o ranking PJA em 2026 (como Miramar Internacional Open U25). Regulamento de 2027 por publicar." },
+  // Datas do cartaz de 2027 (Instagram greatgolf_, mandado por ela a 30/11/2026): 29–31 Jul, Vilamoura, Sub 12 / Sub 14 e WAGR.
+  { circ: "pja", nome: "Greatgolf Junior Open", substitui: "Greatgolf Junior Open", ini: "2027-07-29", fim: "2027-07-31", campo: "vilamoura-laguna", local: "Vilamoura",
+    link: FPG + "great-golf-junior-open-2026-laguna-golf-vilamoura/", linkRotulo: "Página da edição de 2026 na FPG",
+    anteriorEscalao: "greatgolf", voltas: 3, voltasFonte: "como em 2026", wagr: true,
+    quem: "Com a Fundação Luís Figo: classificações Sub 12, Sub 14 e uma classificação que conta para o WAGR (cartaz de 2027). Contou para o ranking PJA em 2026. Regulamento de 2027 por publicar.",
+    formato: "Em 2026: 3 voltas de stroke play.",
+    aviso: "O cartaz de 2027 diz só «Vilamoura»; em 2026 jogou-se no Laguna, que é o campo mostrado aqui até a organização confirmar." },
+  { circ: "pja", nome: "Torneios do PJA 2026 sem data em 2027", semDatas: true, tipo: "pja2026" },
+
+  // ── Global Junior Golf — provas em Portugal (fichas em docs/torneios-intl-2027) ──
+  { circ: "gjg", nome: "GJG Algarve Season Opener 2027", ini: "2027-01-03", fim: "2027-01-05", campo: "quinta-de-cima", local: "Quinta da Ria — Quinta de Cima", ficha: "GJG Algarve Season Opener 2027",
+    preco: "362 € para quem fica no Octant Praia Verde, 399 € para quem não fica: treino e 3 voltas, trolley e range nos 4 dias, jantar de boas-vindas, transfer do hotel e água/fruta.", precoCurto: "362–399 €" },
+  { circ: "gjg", nome: "GJG Lisboa Junior Games 2027", ini: "2027-02-01", fim: "2027-02-03", campo: "montado", local: "Montado Golf Resort", ficha: "GJG Lisboa Junior Games 2027", precoCurto: "375 €" },
+  { circ: "gjg", nome: "GJG Blue Carpet Junior Classics 2027", ini: "2027-02-05", fim: "2027-02-07", campo: "montado", local: "Montado Golf Resort", ficha: "GJG Blue Carpet Junior Classics 2027", precoCurto: "375 €" },
+  { circ: "gjg", nome: "GJG Portuguese Juniors International 2027", ini: "2027-02-09", fim: "2027-02-11", campo: "ncourse-002-1", local: "Praia d'El Rey", ficha: "GJG Portuguese Juniors International 2027",
+    preco: "392 € por pessoa, só o torneio, pagos ao Praia D'El Rey: treino e 3 voltas, trolley manual, bolas de aquecimento e 1 jantar. Os pacotes de hotel são opcionais.", precoCurto: "392 €",
+    aviso: "A página da prova na GJG indica 6434 m para a marca dos rapazes (62); o cartão do campo dá 6158 m à marca mais comprida." },
+  { circ: "gjg", nome: "#WeAreGlobalJuniorGolf Open 2027", ini: "2027-02-13", fim: "2027-02-15", campo: "west-cliffs", local: "West Cliffs", ficha: "#WeAreGlobalJuniorGolf Open 2027",
+    preco: "392 € por pessoa, só o torneio, pagos ao Praia D'El Rey: treino e 3 voltas, trolley manual, bolas de aquecimento e 1 jantar. Os pacotes de hotel são opcionais.", precoCurto: "392 €" },
+  { circ: "gjg", nome: "GJG OoM Junior Open 2027", ini: "2027-02-17", fim: "2027-02-19", campo: "royal-obidos", local: "Royal Óbidos", ficha: "GJG OoM Junior Open 2027",
+    preco: "266 € («golf only»): treino e 3 voltas, range e 1 jantar.", precoCurto: "266 €" },
+  { circ: "gjg", nome: "GJG Madeira Juniors International 2027", ini: "2027-02-26", fim: "2027-02-28", campo: "palheiro-golf", local: "Palheiro Golf", ficha: "GJG Madeira Juniors International 2027", precoCurto: "310 €" },
+  { circ: "gjg", nome: "GJG Spring Junior Games 2027", ini: "2027-03-26", fim: "2027-03-28", campo: "pga-aroeira-no2", local: "PGA Aroeira 2", ficha: "GJG Spring Junior Games 2027 (Portugal)", precoCurto: "385 €" },
+  { circ: "gjg", nome: "GJG Juniors International 2027", ini: "2027-03-30", fim: "2027-04-01", campo: "pga-aroeira-no1", local: "PGA Aroeira 1", ficha: "GJG Juniors International 2027 (Portugal)", precoCurto: "385 €" },
+
+  // ── Portugal Junior Tour 2026/27 (portugaljuniortour.pt/schedule) ──
+  { circ: "pjt", nome: "Morgado International Junior Classic", ini: "2026-12-04", fim: "2026-12-06", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic/", inscricao: "No site do circuito; fecharam a 1 de Novembro de 2026, às 18:00." },
+  { circ: "pjt", nome: "Millennium International Junior Classic", ini: "2027-01-04", fim: "2027-01-06", campo: "vilamoura-millennium", local: "Millennium Vilamoura", link: FPG + "millennium-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 15 de Dezembro de 2026, às 18:00." },
+  { circ: "pjt", nome: "Laguna International Junior Classic", ini: "2027-01-09", fim: "2027-01-11", campo: "vilamoura-laguna", local: "Laguna Vilamoura", link: FPG + "laguna-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00." },
+  { circ: "pjt", nome: "Vilamoura International Junior Championship", ini: "2027-01-14", fim: "2027-01-16", campo: "ncourse-008-1", local: "Pinhal Vilamoura", link: FPG + "vilamoura-international-junior-championship/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00.",
+    quem: "Portugal Junior Tour 2026/27: para menores de 21 (classificação geral dos 14 aos 21 anos), handicap máximo 10,0; sem competição Sub-14. Prémios do 1.º ao 3.º U21.",
+    regulamento: { url: "https://portugaljuniortour.pt/events/portuguese-international-u16-championship/terms", rotulo: "Termos da prova (PJT)", ano: 2027 } },
+  { circ: "pjt", nome: "Palmares International Junior Classic", ini: "2027-01-22", fim: "2027-01-24", campo: null, local: "Palmares", link: FPG + "palmares-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00.", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar." },
+  { circ: "pjt", nome: "Palmares International Junior Classic II", ini: "2027-01-27", fim: "2027-01-29", campo: null, local: "Palmares", link: FPG + "palmares-international-junior-classic-ii/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00.", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar." },
+  { circ: "pjt", nome: "Morgado International Junior Classic II", ini: "2027-02-05", fim: "2027-02-07", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic-ii/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
+  { circ: "pjt", nome: "Palmares International Junior Classic III", ini: "2027-02-10", fim: "2027-02-12", campo: null, local: "Palmares", link: FPG + "palmares-international-junior-classic-iii/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00.", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar." },
+  { circ: "pjt", nome: "Morgado International Junior Classic III", ini: "2027-02-17", fim: "2027-02-19", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic-ii-2/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
+  { circ: "pjt", nome: "Álamos International Junior Classic II", ini: "2027-02-22", fim: "2027-02-24", campo: "alamos-golf", local: "NAU Álamos", link: FPG + "alamos-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
+  { circ: "pjt", nome: "Óbidos International Junior Championship", ini: "2027-03-05", fim: "2027-03-07", campo: "bom-sucesso", local: "Guardian Bom Sucesso", link: FPG + "obidos-international-junior-championship/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Fevereiro de 2027, às 18:00.",
+    quem: "Portugal Junior Tour 2026/27: para menores de 18 (classificação geral dos 14 aos 18 anos).",
+    regulamento: { url: "https://portugaljuniortour.pt/events/portuguese-international-u18-championship/terms", rotulo: "Termos da prova (PJT)", ano: 2027 } },
+  { circ: "pjt", nome: "Palmares International Junior Classic IV", ini: "2027-03-21", fim: "2027-03-23", campo: null, local: "Palmares", link: FPG + "palmares-international-junior-classic-iv/", preco: null, precoCurto: null, inscricao: "No site do circuito (a página da prova ainda não foi publicada).", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar. A página da prova no site do Portugal Junior Tour ainda não foi publicada." },
+  { circ: "pjt", nome: "Lagos International Junior Championship / PJT Grand Final", ini: "2027-03-26", fim: "2027-03-28", campo: null, local: "Palmares", link: FPG + "pjt-grand-final/", preco: null, precoCurto: null, inscricao: "No site do circuito (a página da prova ainda não foi publicada).", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar. A página da prova no site do Portugal Junior Tour ainda não foi publicada." },
+];
+
+const ESCALOES = [
+  { id: "sub12", nome: "Sub-12" },
+  { id: "sub14", nome: "Sub-14" },
+  { id: "sub16", nome: "Sub-16" },
+  { id: "sub18", nome: "Sub-18" },
+];
+
+module.exports = { CIRCUITOS, PROVAS, ESCALOES };

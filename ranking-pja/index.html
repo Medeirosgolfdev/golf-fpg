@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ranking PJA Tour 2026</title>
+<link rel="stylesheet" href="/data/pja-estilo.css" />
 <style>
   :root{
     --bg:#ffffff; --card:#ffffff; --line:#e2e8f0; --txt:#1a2230; --muted:#64748b;
@@ -12,7 +13,11 @@
     --line2:#94a3b8;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:16px}
+  /* Botões e caixas com a letra da página (como no App.css da app): sem isto os separadores ficavam em Arial. */
+  button,input,select,textarea{font-family:inherit}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 'DM Sans',-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:16px}
+  /* As cores da página são as da app (tokens no body, em /data/pja-estilo.css). */
+  body{--card:var(--bg-card);--line:var(--border-light);--txt:var(--text);--muted:var(--text-3);--head:var(--bg-header);--link:var(--link-color);--rowalt:var(--bg-detail)}
   .wrap{max-width:1200px;margin:0 auto}
   h1{font-size:21px;margin:0 0 2px}
   h2.sec{font-size:16px;margin:26px 0 10px}
@@ -27,13 +32,13 @@
   .nota b{display:block;font-size:12.5px;margin:0 0 2px}
   .nota span.tx{color:var(--muted);font-size:11.5px}
   .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-  .tab{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:5px 13px;font-size:12.5px;cursor:pointer}
-  .tab.active{background:var(--accent);border-color:var(--accent);color:#04150a;font-weight:700}
+  
+  
   .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 18px}
   .card h2{font-size:14px;margin:0;padding:10px 14px;background:var(--head);border-bottom:1px solid var(--line)}
   table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
   th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
-  th{background:var(--head);color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;user-select:none}
+  th{background:var(--head);color:var(--text-2);font-size:11px;font-weight:600;cursor:pointer;user-select:none}
   th .ar{opacity:.5;font-size:10px}
   td.c,th.c{text-align:center}
   td.r,th.r{text-align:right}
@@ -58,7 +63,9 @@
   .status{color:var(--muted);font-size:12px;padding:20px 4px}
   .badge{font-size:9px;background:var(--accent2);color:#1a1206;border-radius:4px;padding:0 4px;margin-left:4px;font-weight:700}
   footer{color:var(--muted);font-size:11px;margin:6px 0 30px;text-align:center}
-  .detail-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+  /* A barra de scroll por baixo da última linha e um espaço até à tabela seguinte
+     (ela: «pontuações detalhadas no final não tem espaço para a tabela seguinte»). */
+  .detail-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding-bottom:12px;margin-bottom:22px}
   .detail{border-collapse:collapse;font-size:11.5px;width:max-content;min-width:100%}
   .detail th,.detail td{border:1px solid var(--line);padding:4px 7px;white-space:nowrap}
   .detail thead th{position:sticky;top:0;z-index:2}
@@ -81,11 +88,104 @@
   .detail tbody .sticky0,.detail tbody .sticky1{background:var(--card)}
   .detail tbody tr:nth-child(even) .sticky0,.detail tbody tr:nth-child(even) .sticky1{background:var(--rowalt)}
   .detail tr.manuel .sticky0,.detail tr.manuel .sticky1{background:var(--manuel)}
+  [hidden]{display:none!important}
+  /* Vistas da página: Ranking · Provas */
+  .vistas{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .vistas .seg-btn{font-size:var(--fs-13);padding:var(--space-6) var(--space-16)}
+  /* Separador «Provas Federação» (ranking-pja/provas.mjs). As peças e as cores
+     vêm da app (/data/pja-estilo.css, gerado de src/tokens.css e src/App.css);
+     aqui só a arrumação das linhas e o que a página do ranking põe em todas as
+     tabelas e que não pode passar para o separador. */
+  #vista-provas th{text-transform:none;letter-spacing:0;cursor:default;user-select:auto}
+  #vista-provas td{white-space:nowrap}
+  #vista-provas tbody tr:nth-child(even){background:transparent}
+  #vista-provas th.pv-ord{cursor:pointer;user-select:none}
+  #vista-provas .pv-intro{color:var(--text-3);font-size:var(--fs-12);margin:0 0 var(--space-12)}
+  #vista-provas .pv-rot{margin-right:var(--space-4)}
+  #vista-provas .pv-barra-vista{margin:var(--space-4) 0 var(--space-8)}
+  /* Calendário em cartões. Negrito só no nome da prova, no DOM e nas pílulas
+     (ela: «tens muita coisa em bold, não chama a atenção para nada»). */
+  #vista-provas .pv-mes{margin:var(--space-18) 0 var(--space-6);font-weight:600}
+  #vista-provas .pv-prova{background:var(--bg-card);border:1px solid var(--border-light);border-radius:var(--radius-lg);margin:0 0 var(--space-6);overflow:hidden}
+  #vista-provas .pv-prova.aberta{border-color:var(--accent);box-shadow:var(--shadow-sm)}
+  #vista-provas .pv-prova.passada{opacity:.55}
+  #vista-provas .pv-linha{display:flex;gap:var(--space-12);align-items:center;width:100%;background:none;border:0;padding:var(--space-8) var(--space-12);text-align:left;cursor:pointer;font:inherit;color:inherit}
+  #vista-provas .pv-linha:hover{background:var(--bg-hover)}
+  #vista-provas .pv-data{flex:0 0 72px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:var(--fs-11);color:var(--text-3);line-height:1.2}
+  #vista-provas .pv-data b{font-size:var(--fs-16);font-weight:500;color:var(--text)}
+  #vista-provas .pv-dia{text-transform:uppercase;letter-spacing:.04em;font-size:var(--fs-10)}
+  #vista-provas .pv-dom{background:var(--accent);color:var(--text-on-color);border-radius:var(--radius-pill);padding:1px var(--space-6);font-weight:700}
+  #vista-provas .pv-meio{flex:1;min-width:0;display:flex;flex-direction:column;gap:var(--space-3)}
+  #vista-provas .pv-nome{font-weight:600;font-size:var(--fs-14);color:var(--text)}
+  #vista-provas .pv-tags{display:flex;flex-wrap:wrap;gap:var(--space-6);align-items:center;font-size:var(--fs-12)}
+  #vista-provas .pv-circ{font-weight:500}
+  #vista-provas .pv-local{color:var(--text-3)}
+  #vista-provas .pv-resumo{font-size:var(--fs-12);color:var(--text-3)}
+  #vista-provas .pv-escs{flex:0 0 auto;display:grid;grid-template-columns:auto auto auto;gap:var(--space-3) var(--space-6);align-items:center;font-size:var(--fs-12);color:var(--text-2)}
+  #vista-provas .pv-esc{display:contents}
+  #vista-provas .pv-esc b{font-weight:400;text-align:right;font-variant-numeric:tabular-nums}
+  #vista-provas .pv-span2{grid-column:span 2}
+  #vista-provas .pv-rotulo{font-size:var(--fs-11);color:var(--text-3);text-align:right}
+  #vista-provas .pv-todas{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:var(--space-4);align-items:center;justify-content:flex-end;max-width:330px}
+  #vista-provas .pv-fonte{grid-column:1 / -1;text-align:right;font-size:var(--fs-10);color:var(--text-3)}
+  #vista-provas .pv-seta{flex:0 0 14px;color:var(--text-3)}
+  #vista-provas .kpi-sub .pv-dom{display:inline-block}
+  #vista-provas .pv-aviso{color:var(--color-warn-dark);font-size:var(--fs-11)}
+  #vista-provas .pv-dot{display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid var(--border);margin-right:var(--space-4);vertical-align:-1px}
+  #vista-provas .pv-analise{border-top:1px solid var(--border-light);padding:var(--space-10) var(--space-14) var(--space-14);background:var(--bg-detail)}
+  #vista-provas .pv-links{display:flex;flex-wrap:wrap;gap:var(--space-6);align-items:center;font-size:var(--fs-12);margin:0 0 var(--space-8)}
+  #vista-provas .pv-links .pv-sep{color:var(--text-3)}
+  #vista-provas .pv-analise a{color:var(--link-color);text-decoration:none}
+  #vista-provas .pv-analise a:hover{text-decoration:underline}
+  #vista-provas .kpi-row .kpi{flex:1 1 150px}
+  #vista-provas .pv-kpi-val{font-size:var(--fs-16);display:flex;align-items:center;gap:var(--space-6);flex-wrap:wrap}
+  #vista-provas .pv-info{display:grid;grid-template-columns:150px 1fr;gap:var(--space-4) var(--space-12);margin:0 0 var(--space-8);font-size:var(--fs-12)}
+  #vista-provas .pv-info dt{color:var(--text-3)}
+  #vista-provas .pv-info dd{margin:0}
+  #vista-provas .pv-regras{margin:var(--space-4) 0 var(--space-10);padding-left:var(--space-18);font-size:var(--fs-12);color:var(--text-2)}
+  #vista-provas .pv-det{font-size:var(--fs-12);margin:0 0 var(--space-10)}
+  #vista-provas .pv-det summary{cursor:pointer;color:var(--link-color)}
+  #vista-provas .pv-det p{color:var(--text-2);margin:var(--space-6) 0 0}
+  #vista-provas .pv-nota{font-size:var(--fs-12);color:var(--text-3);margin:var(--space-6) 0}
+  #vista-provas .pv-pad{padding:var(--space-6) 0}
+  #vista-provas .dtable tr.pv-on td{background:var(--accent-light)}
+  #vista-provas .pv-bom{color:var(--color-good);font-weight:600}
+  #vista-provas .pv-mau{color:var(--color-danger);font-weight:600}
+  #vista-provas .pv-longo{color:var(--color-warn-dark);font-weight:600}
+  #vista-provas .pv-calc{display:flex;flex-wrap:wrap;gap:var(--space-12);align-items:center;font-size:var(--fs-12);margin:var(--space-8) 0}
+  #vista-provas .pv-calc input{width:70px;padding:var(--space-3) var(--space-6);border:1px solid var(--border);border-radius:var(--radius-sm);font:inherit}
+  #vista-provas .pv-cartao{width:auto}
+  #vista-provas .pv-cartao .row-label{text-align:left;padding-left:var(--space-8);white-space:nowrap}
+  #vista-provas .pv-freq td{vertical-align:top}
+  #vista-provas .pv-chip{display:inline-block;border:1px solid;border-radius:var(--radius-pill);padding:0 var(--space-6);margin:0 var(--space-4) var(--space-3) 0;font-size:var(--fs-11);white-space:nowrap}
+  #vista-provas .pv-c-provas{white-space:normal;min-width:280px}
+  #vista-provas .pv-ir{display:block;background:none;border:0;padding:1px 0;text-align:left;cursor:pointer;color:var(--link-color);font-size:var(--fs-12)}
+  #vista-provas .pv-ir:hover{text-decoration:underline}
+  #vista-provas .pv-barra-vista{display:flex;flex-wrap:wrap;gap:var(--space-8);align-items:center}
+  #vista-provas .pv-copiar-prova{background:none;border:0;padding:0;cursor:pointer;color:var(--link-color);font-size:var(--fs-12)}
+  #vista-provas .pv-copiar-prova:hover{text-decoration:underline}
+  #vista-provas .pv-estado{color:var(--text-3);font-size:var(--fs-12);padding:var(--space-18) var(--space-4)}
+  #vista-provas .notice{margin:var(--space-8) 0}
+  #vista-provas .section-title{margin-top:var(--space-18)}
+  @media (max-width:640px){
+    #vista-provas .pv-linha{flex-wrap:wrap;position:relative;padding-right:26px}
+    #vista-provas .pv-seta{position:absolute;right:10px;top:12px}
+    #vista-provas .pv-escs{flex-basis:100%;padding-left:84px}
+    #vista-provas .pv-todas,#vista-provas .pv-fonte{justify-content:flex-start;text-align:left;max-width:none}
+    #vista-provas .pv-info{grid-template-columns:1fr}
+    #vista-provas .pv-info dt{font-weight:600;color:var(--text);margin-top:var(--space-4)}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Ranking PJA Tour 2026 <span style="font-size:12px;color:var(--muted)">· Race to Dunas</span></h1>
+  <div class="vistas" id="vistas"><div class="segmented-toggle">
+    <button type="button" class="seg-btn active" data-vista="ranking"><span class="seg-label">🏆 Ranking 2026</span></button>
+    <button type="button" class="seg-btn" data-vista="provas"><span class="seg-label">⛳ Provas Federação 2027</span></button>
+  </div></div>
+  <div id="vista-provas" hidden></div>
+  <div id="vista-ranking">
   <p class="sub">Atualizado em tempo real a partir dos resultados oficiais. <span id="upd"></span></p>
   <div class="rules">
     Pontuação: <b>par = 25 pts</b>, −1 por pancada acima do par, +1 por pancada abaixo (mín. 0).
@@ -98,6 +198,7 @@
 
   <div class="tabs" id="tabs"></div>
   <div id="content"><div class="status">A carregar resultados…</div></div>
+  </div>
 </div>
 
 <!-- Pontuações detalhadas FORA do .wrap (1200px): ocupam a largura toda da
@@ -109,8 +210,34 @@
     <h2>Torneios que contam para o ranking</h2>
     <ul id="legend-list"></ul>
   </div>
-  <footer>Ranking não-oficial gerado automaticamente · clicar num torneio abre a classificação oficial na Federação Portuguesa de Golfe</footer>
+  <footer id="rodape-ranking">Ranking não-oficial gerado automaticamente · clicar num torneio abre a classificação oficial na Federação Portuguesa de Golfe</footer>
+  <footer id="rodape-provas" hidden>Informação recolhida dos regulamentos e das páginas das provas (FPG, Global Junior Golf, Portugal Junior Tour) e dos cartões oficiais das provas já jogadas · não dispensa a consulta do regulamento de cada prova</footer>
 </div>
+
+<script type="module">
+/* Vistas da página: o ranking e o separador «Provas 2027» (#provas no endereço). */
+import { iniciarProvas } from "./provas.mjs";
+var provasIniciadas = false;
+var RANKING = ["vista-ranking", "detail", "legend", "rodape-ranking"];
+function mostrar(v) {
+  var provas = v === "provas";
+  RANKING.forEach(function (id) { var el = document.getElementById(id); if (el) el.hidden = provas; });
+  document.getElementById("vista-provas").hidden = !provas;
+  document.getElementById("rodape-provas").hidden = !provas;
+  Array.prototype.forEach.call(document.querySelectorAll("#vistas [data-vista]"), function (b) { b.classList.toggle("active", b.getAttribute("data-vista") === v); });
+  if (provas && !provasIniciadas) { provasIniciadas = true; iniciarProvas(document.getElementById("vista-provas")); }
+}
+document.getElementById("vistas").addEventListener("click", function (ev) {
+  var b = ev.target.closest("[data-vista]"); if (!b) return;
+  var v = b.getAttribute("data-vista");
+  if (v === "provas") { if (!/^#provas/.test(location.hash)) { try { history.replaceState(null, "", location.pathname + location.search + "#provas"); } catch (e) { /* ignora */ } } }
+  else if (window.__rankingEndereco) window.__rankingEndereco();
+  else { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { /* ignora */ } }
+  mostrar(v);
+});
+mostrar(/^#provas/.test(location.hash) ? "provas" : "ranking");
+window.addEventListener("hashchange", function () { mostrar(/^#provas/.test(location.hash) ? "provas" : "ranking"); });
+</script>
 
 <script type="module">
 /* ===== Motor PJA 2026 v2 =====
@@ -225,6 +352,9 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
   function fmtTP(tp){return tp===0?"E":(tp>0?"+"+tp:String(tp));}
   function tpColor(tp){if(tp<0)return "var(--under)";if(tp===0)return "var(--txt)";return "var(--over)";}
   function esc(s){return String(s).replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c];});}
+  /* Escalão com a pílula da app (classes p-sub10…p-sub21, p-senior do estilo gerado). */
+  var ESC_PILL={"Sub-10":"p-sub10","Sub-12":"p-sub12","Sub-14":"p-sub14","Sub-16":"p-sub16","Sub-18":"p-sub18","Sub-21+":"p-sub21","Sénior":"p-senior"};
+  function pillEscalao(e){if(!e)return '<span class="esc">—</span>';var c=ESC_PILL[e];return c?'<span class="p p-sm '+c+'">'+esc(e)+'</span>':'<span class="esc">'+esc(e)+'</span>';}
   function escBucket(e){if(e==="Sub-18"||e==="Sub-21+"||e==="Sénior")return "Sub-18+";return e||"—";}
 
   function loadAll(){
@@ -242,8 +372,8 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
 
   function renderTabs(){
     var el=document.getElementById("tabs");el.innerHTML="";
-    state.tabs.forEach(function(tb){var b=document.createElement("button");b.className="tab"+(tb===state.active?" active":"");b.textContent=tb;b.onclick=function(){state.active=tb;renderAll();};el.appendChild(b);});
-    if(DATA.cols.length){var d=document.createElement("button");d.className="tab"+(state.showDetail?" active":"");d.textContent="📊 Pontuações detalhadas";d.style.marginLeft="auto";d.onclick=function(){state.showDetail=!state.showDetail;renderTabs();renderDetail();if(state.showDetail){var dd=document.getElementById("detail");if(dd)setTimeout(function(){dd.scrollIntoView({behavior:"smooth",block:"start"});},30);}};el.appendChild(d);}
+    state.tabs.forEach(function(tb){var b=document.createElement("button");b.className="tourn-tab tourn-tab-sm"+(tb===state.active?" active":"");b.textContent=tb;b.onclick=function(){state.active=tb;renderAll();};el.appendChild(b);});
+    if(DATA.cols.length){var d=document.createElement("button");d.className="tourn-tab tourn-tab-sm"+(state.showDetail?" active":"");d.textContent="📊 Pontuações detalhadas";d.style.marginLeft="auto";d.onclick=function(){state.showDetail=!state.showDetail;renderTabs();renderDetail();escreverRanking();if(state.showDetail){var dd=document.getElementById("detail");if(dd)setTimeout(function(){dd.scrollIntoView({behavior:"smooth",block:"start"});},30);}};el.appendChild(d);}
   }
   function renderSimple(){
     var rows=activeRows().slice();
@@ -257,7 +387,7 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
     function ar(k){return sk===k?'<span class="ar">'+(state.sortDir==="asc"?"▲":"▼")+'</span>':'<span class="ar">↕</span>';}
     function th(k,l,c){return '<th class="'+(c||"")+'" data-k="'+k+'">'+l+" "+ar(k)+'</th>';}
     var h='<div class="card"><h2>'+(state.active==="Geral"?"Classificação geral":"Escalão "+state.active)+' · '+rows.length+' jogadores</h2><table><thead><tr><th class="c">#</th>'+th("name","Jogador")+th("escalao","Esc.","c")+th("club","Clube")+th("voltas","Voltas","c")+th("total","Pts","r")+'</tr></thead><tbody>';
-    rows.forEach(function(r,i){h+='<tr><td class="pos">'+(i+1)+'</td><td>'+esc(r.name)+(r.sex==="F"?' <span class="fem">&#9792;</span>':'')+'</td><td class="c"><span class="esc">'+(r.escalao||"—")+'</span></td><td>'+esc(r.club||"—")+'</td><td class="vlt">'+r.voltas+'</td><td class="pts">'+fmt(r.total)+'</td></tr>';});
+    rows.forEach(function(r,i){h+='<tr><td class="pos">'+(i+1)+'</td><td>'+esc(r.name)+(r.sex==="F"?' <span class="fem">&#9792;</span>':'')+'</td><td class="c">'+pillEscalao(r.escalao)+'</td><td>'+esc(r.club||"—")+'</td><td class="vlt">'+r.voltas+'</td><td class="pts">'+fmt(r.total)+'</td></tr>';});
     h+='</tbody></table></div>';
     document.getElementById("content").innerHTML=h;
     Array.prototype.forEach.call(document.querySelectorAll("#content th[data-k]"),function(t){t.onclick=function(){var k=t.getAttribute("data-k");if(state.sortKey===k)state.sortDir=state.sortDir==="asc"?"desc":"asc";else{state.sortKey=k;state.sortDir=(k==="total"||k==="voltas")?"desc":"asc";}renderSimple();};});
@@ -276,7 +406,7 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
     cols.forEach(function(c){c.rounds.forEach(function(rd,j){var last=j===c.rounds.length-1;h+='<th class="c">'+(rd.label||"±Par")+'</th><th class="c'+(last?' ge':'')+'">Pts</th>';});});
     h+='<th class="c">Vlt</th><th class="c">Total</th></tr></thead><tbody>';
     rows.forEach(function(r,i){
-      h+='<tr><td class="pos sticky0">'+(i+1)+'</td><td class="sticky1">'+esc(r.name)+(r.sex==="F"?' <span class="fem">&#9792;</span>':'')+'</td><td class="c"><span class="esc">'+(r.escalao||"—")+'</span></td><td class="ge">'+esc(r.club||"—")+'</td>';
+      h+='<tr><td class="pos sticky0">'+(i+1)+'</td><td class="sticky1">'+esc(r.name)+(r.sex==="F"?' <span class="fem">&#9792;</span>':'')+'</td><td class="c">'+pillEscalao(r.escalao)+'</td><td class="ge">'+esc(r.club||"—")+'</td>';
       cols.forEach(function(c){c.rounds.forEach(function(rd,j){var last=j===c.rounds.length-1;var res=r.results[rd.roundKey];
         if(!res){h+='<td class="tp"></td><td class="pt'+(last?' ge':'')+'"></td>';}
         else{var xs=res.excluded?" x":(res.inTop?"":" fora");
@@ -316,7 +446,13 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
            + '<span><b>'+esc(n.titulo)+'</b><span class="tx">'+esc(n.texto)+'</span></span></div>';
     }).join("");
   }
-  function renderAll(){renderTabs();renderSimple();renderDetail();}
+  /* O ranking no endereço, para partilhar: «#ranking?esc=Sub-14&detalhe=1». */
+  function lerRanking(){var m=/^#ranking\?(.*)$/.exec(location.hash||"");var o={};if(m)new URLSearchParams(m[1]).forEach(function(v,k){o[k]=v;});return o;}
+  function escreverRanking(){if(/^#provas/.test(location.hash||""))return;var q=[];if(state.active&&state.active!=="Geral")q.push("esc="+encodeURIComponent(state.active));if(state.showDetail)q.push("detalhe=1");
+    var novo=q.length?"#ranking?"+q.join("&"):"";if((location.hash||"")!==novo){try{history.replaceState(null,"",location.pathname+location.search+novo);}catch(e){}}}
+  window.__rankingEndereco=function(){try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}escreverRanking();};
+  window.addEventListener("hashchange",function(){if(/^#ranking/.test(location.hash||"")&&DATA.cols.length){var o=lerRanking();state.active=state.tabs.indexOf(o.esc)>=0?o.esc:"Geral";state.showDetail=o.detalhe==="1";renderAll();}});
+  function renderAll(){renderTabs();renderSimple();renderDetail();escreverRanking();}
 
   renderNotas();   // não depende dos dados — aparece mesmo se o fetch falhar
 
@@ -328,6 +464,7 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
     DATA=PJAEngine2.build(all,db,membersDoc["2026"]||[]);
     var present={};DATA.rows.forEach(function(r){present[escBucket(r.escalao)]=true;});
     state.tabs=["Geral"].concat(["Sub-12","Sub-14","Sub-16","Sub-18+"].filter(function(e){return present[e];}));
+    var pedido=lerRanking();if(pedido.esc&&state.tabs.indexOf(pedido.esc)>=0)state.active=pedido.esc;if(pedido.detalhe==="1")state.showDetail=true;
     renderAll();renderLegend();
     document.getElementById("upd").textContent="Última atualização da página: "+new Date().toLocaleString("pt-PT");
   });

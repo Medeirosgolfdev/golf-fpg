@@ -403,7 +403,7 @@ export const EVENTS: CalEvent[] = [
   ev("dest_gjg", "GJG Blue Carpet Junior Classics 2027",  new Date(2027,1,5),  "Montado",                 "Strokeplay · WAGR & JGR · treino 4/02",  new Date(2027,1,7)),
   ev("dest_gjg", "GJG Portuguese Juniors International 2027", new Date(2027,1,9), "Praia d'El Rey",       "Strokeplay · WAGR & JGR · treino 8/02",  new Date(2027,1,11)),
   ev("dest_gjg", "#WeAreGlobalJuniorGolf Open 2027",      new Date(2027,1,13), "West Cliffs",             "Strokeplay · WAGR & JGR · treino 12/02", new Date(2027,1,15)),
-  ev("dest_gjg", "GJG OoM Junior Open 2027",              new Date(2027,1,16), "Royal Óbidos",            "Strokeplay · WAGR & JGR",                new Date(2027,1,19)),
+  ev("dest_gjg", "GJG OoM Junior Open 2027",              new Date(2027,1,17), "Royal Óbidos",            "Strokeplay · WAGR & JGR",                new Date(2027,1,19)),
   // 1.ª edição na Madeira (5769 m). Treino + jantar obrigatório a 25/02.
   ev("dest_gjg", "GJG Madeira Juniors International 2027", new Date(2027,1,26), "Palheiro Golf",          "Strokeplay · WAGR & JGR · treino 25/02", new Date(2027,1,28)),
   ev("dest_gjg", "GJG Spring Junior Games 2027",          new Date(2027,2,26), "PGA Aroeira 2",           "Strokeplay · WAGR & JGR · treino 25/03", new Date(2027,2,28)),
@@ -461,6 +461,8 @@ export const EVENTS: CalEvent[] = [
   ev("dest_pja", "PJA — Dunas — Grande Final",       new Date(2026,10,28),"Dunas",              "Strokeplay", new Date(2026,10,29)),
   // 2027 — o mesmo torneio de Agosto em Miramar, com o nome do calendário FPG 2027.
   ev("dest_pja", "Miramar Junior Open",              new Date(2027,7,25), "CG Miramar",         "3R Strokeplay", new Date(2027,7,27)),
+  // Cartaz de 2027 (greatgolf_, 30/11/2026): Sub 12 / Sub 14 e WAGR; o campo em Vilamoura está por confirmar (2026: Laguna).
+  ev("dest_pja", "Greatgolf Junior Open 2027",       new Date(2027,6,29), "Vilamoura",          "3R Strokeplay · WAGR", new Date(2027,6,31)),
 
   /* ══════════════════════════════════════
      Portugal Junior Tour 2026/27 (portugaljuniortour.pt/schedule, lido a

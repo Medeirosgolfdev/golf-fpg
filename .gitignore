@@ -188,6 +188,9 @@ data-archive/uskids-member-diario.jsonl
 # Buraco a buraco de quem jogou cada campo/tee (scripts/build-course-hole-field.js),
 # para a Previsão; gerado no predev/prebuild a partir das fichas em output/{fed}/.
 /public/data/course-hole-field.json
+# Provas 2027 do site do ranking PJA (scripts/build-pja-provas.js), gerado no predev/prebuild.
+/public/data/pja-provas-2027.json
+/public/data/pja-estilo.css
 
 # cache do tsc (gerada pela build)
 tsconfig.tsbuildinfo

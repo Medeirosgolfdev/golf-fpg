@@ -134,3 +134,81 @@ serem exactamente as 4 piores.
 007/022/068, 10581 em 022, 10652 em 009/022, 10653 em 009/022. Pô-los na
 whitelist por tcode arrastaria torneios que não têm nada a ver (mesma armadilha
 do Amendoeira ↔ Clube de Belas).
+
+## Separador «⛳ Provas Federação» (30/11/2026)
+
+Pedido da Mariana: «uma coisa para os jovens analisarem os campos das provas…
+distâncias», «lê os regulamentos… link para cada página da federação», «como se
+fosse uma análise de cada prova… com preço, distância por escalão» e «avança com
+os extras». A página tem duas vistas no topo — «🏆 Ranking 2026» e «⛳ Provas
+Federação» (o nome que ela escolheu; `#provas` no endereço; `#provas=<id>` abre uma
+prova). Só os escalões masculinos (ela: «ignora os escalões femininos»). O calendário é uma
+lista de cartões, um por prova (data · nome · circuito · 2R/3R · campo · preço), com os
+escalões EM LINHAS à direita: a pílula roxa da app (`p-sub12`…`p-sub18`, tamanho normal),
+a pílula da marca com a cor real e os metros, e por baixo, pequeno, de onde vêm as marcas
+(«Marcas do regulamento 2027», «… 2026», «… da edição de 2026», «… da ficha da prova»,
+«Marcas por confirmar»). Sem marcas conhecidas, «Marcas do campo»: uma por linha e só
+Vermelhas, Amarelas e Brancas (as prováveis para jovens; ela: «exclui tees pouco
+prováveis»), da mais curta para a mais comprida — `marcasProvaveis`, também na tabela da análise. Ela experimentou uma tabela (um escalão por coluna) e preferiu os cartões:
+o que queria era a letra e as pílulas da app. Negrito só no nome da prova, no DOM e nas
+pílulas («muita coisa em bold não chama a atenção para nada»). Letra DM Sans na página
+toda (a da app, importada pelo estilo gerado). Escolha múltipla de escalões e de circuitos
+(`FilterPillRow`: «Todos» + pills). Pílulas de voltas (2R/3R) e de buracos (18) da
+app. Prova de UMA volta ao DOMINGO com o dia destacado a verde (ela: perfeita para ir
+sem faltar às aulas — no site público o texto é neutro, «uma volta ao domingo»).
+
+**Fluxo dos dados** (a página só mostra; nada se calcula duas vezes):
+
+| Peça | O que faz |
+|---|---|
+| `scripts/pja-provas-2027.config.cjs` | As provas (Drive Tour publicado, Circuito Portugal Golf, Ranking Nacional, Nacionais de jovens, GJG e Portugal Junior Tour) e o que os regulamentos dizem: link FPG, regulamento, quem pode jogar, formato, preço, inscrição, regras e **marcas por escalão** (`sub12m`…`sub18f`). Onde o regulamento de 2027 não saiu, o texto diz de que ano é. |
+| `scripts/build-pja-provas.js` | Junta os campos (`master-courses.json`, marcas físicas com metros/par/SI e CR/Slope por sexo), as provas já jogadas (drive-data, pull-torneios, jovens: cada volta com cartão completo cai na marca cujos metros batem buraco a buraco, ±5 m) → dificuldade real por buraco e resultados de referência; as marcas de homens e senhoras na edição anterior (sexo pelo `federados-lite.json`); os jogadores do PJA no campo (`course-players.json` × `pja-members.json`); e as fichas GJG (`docs/torneios-intl-2027/fichas.json`). Corre no `predev`/`prebuild` (depois do `build-federados-lite.js`). |
+| `public/data/pja-provas-2027.json` | O resultado (~260 KB, gerado, fora do git). A página lê-o por `/data/` (rewrite para a app). |
+| `ranking-pja/provas.mjs` | A vista: lista por mês, análise de cada prova, buraco a buraco com a calculadora (drive e 2.ª pancada → o que falta ao green), resultados de referência, jogadores do PJA, «Comparar campos». Servido em cru: **sem notas internas**. |
+| `scripts/build-pja-provas.test.js` | Contas do construtor e da página, e **as datas de cada prova iguais às do `src/data/calendarEvents.ts`** (mudar uma data no calendário obriga a mudá-la aqui). |
+| `scripts/build-pja-estilo.js` | O **aspecto da app** no separador (ela: «quero o aspecto mais aproximado à nossa página»): copia, a cada build, as variáveis do `src/tokens.css` e as regras do `src/App.css` das peças usadas (`PECAS`: pílulas, filtros, `segmented-toggle`, `.dtable`, `.sc-table-modern`, KPIs, títulos, avisos), todas presas ao `#vista-provas` → `public/data/pja-estilo.css` (gerado, fora do git; a página liga-o por `/data/`). Peça nova no separador = acrescentar a classe a `PECAS`. |
+| `scripts/serve-ranking-pja.js` | Ver a página em local como na Vercel (`node scripts/serve-ranking-pja.js` → http://localhost:5321/#provas). O Vite não serve bem esta página (os módulos inline ficam presos). |
+
+**Regras:**
+- Marca que o regulamento manda e o campo não tem (ex.: Azuis no Miramar, Brancas no
+  Penina Resort Course) → «o campo não tem esta marca», nunca outra marca no lugar.
+- Ranking Nacional sem regulamento: marcas «como na edição anterior» (homens → rapazes,
+  senhoras → raparigas), lidas nos cartões, e dito assim na página.
+- Circuito Portugal Golf 2027: marcas por escalão POR CONFIRMAR até sair o regulamento (o de
+  2026 não as dizia). ⛔ Nunca pôr as de outro circuito: pus as do Drive Tour e ela perguntou
+  «onde é que tiraste a info que vai ser das vermelhas e das amarelas» — tirado. Mostram-se
+  as distâncias de todas as marcas do campo.
+- Cada prova diz de onde vêm as marcas (`marcasFonte` longo na análise, `marcasFonteCurta` na lista).
+- **Torneios do PJA** (ela: «acrescenta o Miramar Junior Open e os outros torneios que fizeram parte
+  do PJA este ano» e «quero uma entrada para cada um destes torneios»): o construtor lê as regras do
+  ranking (`pja-rules.mjs`, `isPJACore`/`classifyPJAEvent`) e junta os torneios de 2026 que contaram
+  (fora Drive Tour e AQUAPOR) pelo nome curto (`nomeProvaPJA`: o Greatgolf principal/U14/U12 é um
+  só, o World Kids idem). Cada um é uma entrada SEM DATAS («2027 · por anunciar»), no campo onde se
+  jogou em 2026, com a marca que os rapazes de cada escalão lá jogaram (`marcasPorEscalao`: marca da
+  volta casada pelos metros, escalão pelo ano de nascimento do federado — `escalaoNoAno`) e o link
+  para a classificação de 2026 na FPG. O Miramar Junior Open tem data (25–27/08/2027, calendário
+  FPG) e as marcas por escalão da edição de 2026 (`anteriorEscalao`).
+- **«📊 Frequência do campo»** (3.ª vista, ao lado de «Calendário e análise» e «Comparar campos»;
+  ela: «diz em cada um dos campos quantos torneios há nestes torneios que estamos a monitorizar»):
+  por campo, o número de provas da lista (respeita o filtro de provas; as sem data contam), os
+  circuitos com a contagem, a próxima data e as provas — cada uma abre no calendário.
+- **Endereços para partilhar** (ela: «não vejo o url mudar quando clico nas coisas e deveria mudar»):
+  cada desenho escreve o estado no endereço com `replaceState` — `#provas?vista=frequencia&esc=sub12,sub14&circ=dt&prova=<id>&aba=refs&marca=Amarelas`
+  (`escreverEndereco`/`lerEndereco` no `provas.mjs`, com teste; `#provas=<id>` antigo continua a abrir a prova) e
+  `#ranking?esc=Sub-14&detalhe=1` no ranking. Um link colado ou o «voltar» repõem o ecrã (`hashchange`).
+  Botões «🔗 Copiar link» (ao lado das vistas) e «Copiar o link desta prova» (na análise).
+- **Verificação de 30/11/2026** (antes de publicar, pedido dela: «confirma todas as informações»):
+  metros e CR/Slope dos 32 campos conferidos com os cartões oficiais da FPG (`check-fpg-course-ratings.js`: nenhuma
+  diferença nos nossos); 80 links abertos (6 info sheets GJG tinham mudado — corrigidos no `fichas.json`); cada texto
+  dos regulamentos revisto por um agente contra os PDFs e as datas/taxas das provas contra as páginas oficiais (FPG,
+  GJG, PJT) por outro. Corrigido: preço do Nacional de Jovens («Gratuito», os 10 € são a multa), taxas GJG (Praia
+  d'El Rey/West Cliffs 392 € só o torneio, OoM 266 €, Algarve 362–399 €), PJT 275 € e termos/fechos por prova, GJG
+  OoM a 17/02 (16 é o treino; também no calendário da app), textos «Em 2026» e nota «Termos de 2026», Ranking Nacional
+  sem voltas inventadas (só os dias) e com aviso das datas que diferem entre o calendário geral e a página da prova.
+- Os links da classificação da FPG (`linkpage.aspx`) dão HTTP 500 a um `fetch` sem sessão mas
+  abrem no browser (entram pelo portão) — não são links partidos.
+- GJG: os números da prova vêm da ficha (metros, CR/Slope); os buracos, do cartão do campo;
+  se o total do cartão for diferente, a página diz-o (`metrosCampo`).
+- Dificuldade e «onde atacar/defender» só com pelo menos 5 voltas oficiais nessa marca.
+- Provas novas (Drive Tour Sul 1 e 4, Norte 1 e 4, Madeira, Terceira, Final; regulamentos de
+  2027) entram na config — e no calendário da app, com a mesma data.
