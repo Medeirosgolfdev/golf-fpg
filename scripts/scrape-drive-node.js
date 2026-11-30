@@ -118,6 +118,20 @@ const dgPost = COOKIE ? makeFpgPost({
    Chrome 90 para este scrape. O roteador tenta o caminho habitual e, num HTTP
    500, repete sem credenciais antes de desistir. Ver scripts/lib/fpg-session.js. */
 const { criarRoteador } = require("./lib/fpg-session");
+const { corpoClassif, queryClassif, idadeSexoDoRegisto, lugarEhFinal } = require("./lib/fpg-classif");
+
+/** A prova como está gravada no ficheiro do mês (para não a estragar quando um
+ *  pedido falha). Lê cada ficheiro uma vez; ilegível = sem versão em disco. */
+const _emDisco = new Map();
+function provaEmDisco(circuito, mes, t) {
+  const fp = path.join(OUTPUT_DIR, `${circuito}-data-${mes}.json`);
+  if (!_emDisco.has(fp)) {
+    let ts = [];
+    try { ts = JSON.parse(fs.readFileSync(fp, "utf8")).tournaments || []; } catch { /* sem ficheiro */ }
+    _emDisco.set(fp, ts);
+  }
+  return _emDisco.get(fp).find(x => String(x.ccode) === String(t.ccode) && String(x.tcode) === String(t.tcode)) || null;
+}
 const ROTA = criarRoteador({ dgPost, info });
 const dgPostSmart = (pathname, body, qs) => ROTA.post(pathname, body, qs);
 
@@ -187,24 +201,16 @@ async function tournSearchAll(TournName) {
 // ═══════════════════════════════════════════════════════════
 // FASE 2 — CLASSIFICAÇÕES + SCORECARDS
 // ═══════════════════════════════════════════════════════════
-async function fetchClassif(tclub, tcode, round) {
+// tipo "D" = a classificação de UM dia (volta `round`); "A" = a AGREGADA, a
+// única com o lugar final numa prova de várias voltas (lib/fpg-classif.js).
+async function fetchClassif(tclub, tcode, round, tipo = "D") {
   const allRecords = [];
   let startIndex = 0;
   const pageSize = 150;
 
   while (true) {
-    const body = {
-      Classi: "1", tclub: String(tclub), tcode: String(tcode),
-      classiforder: "1", classiftype: "I", classifroundtype: "D",
-      scoringtype: "1", round: String(round || 1),
-      members: "0", playertypes: "0", gender: "0",
-      minagemen: "0", maxagemen: "999",
-      minageladies: "0", maxageladies: "999",
-      minhcp: "-8", maxhcp: "99", idfilter: "-1",
-      jtStartIndex: String(startIndex), jtPageSize: String(pageSize),
-      jtSorting: "score_id DESC",
-    };
-    const qs = `jtStartIndex=${startIndex}&jtPageSize=${pageSize}&jtSorting=${encodeURIComponent("score_id DESC")}`;
+    const body = corpoClassif(tclub, tcode, { tipo, volta: round, inicio: startIndex, tamanho: pageSize });
+    const qs = queryClassif({ inicio: startIndex, tamanho: pageSize });
     try {
       const d = await dgPostSmart("classif.aspx/ClassifLST", body, qs);
       const recs = d.Records || [];
@@ -325,6 +331,9 @@ function mapPlayer(r) {
     toPar: isNS ? null : toParNum,
     hcpExact: r.exact_hcp != null ? Number(r.exact_hcp) : undefined,
     hcpPlay: r.play_hcp != null ? Number(r.play_hcp) : undefined,
+    // Idade e sexo da própria classificação (como o scrape-classif) — sem isto a
+    // próxima corrida tirava o que o backfill-classif-agregada gravou.
+    ...idadeSexoDoRegisto(r),
     fedCode: null, courseRating: null, slope: null,
     teeName: null, teeColorId: null,
     parTotal: null, nholes: null, course: null,
@@ -438,14 +447,19 @@ function writeIfChanged(filepath, newObj) {
       const label = `[${tournIndex}/${tournTotal}] ${t.ccode}/${t.tcode}`;
 
       const { records, error } = await fetchClassif(t.ccode, t.tcode, 1);
+      // Um pedido que falha (ou uma lista vazia) não apaga a prova guardada: o
+      // ficheiro do mês reescreve-se só com as provas desta corrida, por isso
+      // volta a versão em disco quando a há (30/11/2026).
       if (error) {
-        warn(`${label} ${t.name} → ERRO: ${error}`);
-        (circuit === "aquapor" ? aquaporTournaments : driveTournaments).push(t);
+        const prev = provaEmDisco(circuit, month, t);
+        warn(`${label} ${t.name} → ERRO: ${error}${prev ? " — fica a versão em disco" : ""}`);
+        (circuit === "aquapor" ? aquaporTournaments : driveTournaments).push(prev || t);
         await sleep(DELAY); continue;
       }
       if (records.length === 0) {
-        info(`${label} ${t.name} → 0 jogadores (futuro?)`);
-        (circuit === "aquapor" ? aquaporTournaments : driveTournaments).push(t);
+        const prev = provaEmDisco(circuit, month, t);
+        info(`${label} ${t.name} → 0 jogadores (futuro?)${prev?.players?.length ? " — fica a versão em disco" : ""}`);
+        (circuit === "aquapor" ? aquaporTournaments : driveTournaments).push(prev?.players?.length ? prev : t);
         await sleep(DELAY); continue;
       }
 
@@ -457,9 +471,42 @@ function writeIfChanged(filepath, newObj) {
       if (nRounds <= 1) {
         await sleep(DELAY);
         const probe = await fetchClassif(t.ccode, t.tcode, 2);
-        if (!probe.error && probe.records.length > 0) {
+        // Pedido falhado ≠ prova de 1 volta (gravava o lugar e o cartão só da R1):
+        // fica a versão em disco, ou a prova fica para a próxima corrida.
+        if (probe.error) {
+          const prev = provaEmDisco(circuit, month, t);
+          warn(`${label} ${t.name} → a pergunta «há volta 2?» falhou: ${probe.error} — ${prev ? "fica a versão em disco" : "não gravado, fica para a próxima corrida"}`);
+          console.log(`::warning::${t.ccode}/${t.tcode} ${t.name}: a pergunta «há volta 2?» falhou — não gravado`);
+          if (prev) (circuit === "aquapor" ? aquaporTournaments : driveTournaments).push(prev);
+          await sleep(DELAY); continue;
+        }
+        if (probe.records.length > 0) {
           nRounds = 2; t.rounds = 2;
         }
+      }
+
+      // AQUAPOR de várias voltas: o lugar vem da classificação AGREGADA ("A") da
+      // FPG. A "D" da volta 1, acima, só dá o lugar da R1 — era o que ficava
+      // gravado (30/11/2026: os 14 Aquapor de 2024–26 com o pódio da R1).
+      // Sem a agregada não se grava o lugar da R1: fica a versão em disco (ou,
+      // se a prova é nova, fica para a próxima corrida). O Drive (Tour/Challenge)
+      // não passa por aqui: lá os lugares fazem-se por countback, mais abaixo.
+      if (nRounds > 1 && circuit === "aquapor") {
+        let agg = null;
+        for (let tentativa = 1; tentativa <= 3; tentativa++) {
+          await sleep(DELAY * tentativa);
+          agg = await fetchClassif(t.ccode, t.tcode, "", "A");
+          if (!agg.error && agg.records.length > 0) break;
+        }
+        if (agg.error || agg.records.length === 0) {
+          const prev = provaEmDisco("aquapor", month, t);
+          warn(`${label} ${t.name} → classificação agregada (A) falhou: ${agg.error || "0 registos"} — ${prev ? "fica a versão em disco" : "não gravado, fica para a próxima corrida"} (o lugar seria o da R1)`);
+          console.log(`::warning::${t.ccode}/${t.tcode} ${t.name}: classificação agregada (A) falhou — não gravado o lugar da R1`);
+          if (prev) aquaporTournaments.push(prev);
+          await sleep(DELAY); continue;
+        }
+        t.players = agg.records.map(mapPlayer);
+        t.playerCount = t.players.length;
       }
 
       info(`${label} ${t.name} → ${t.playerCount} jog${nRounds > 1 ? ` (${nRounds}R)` : ""}`);
@@ -518,6 +565,14 @@ function writeIfChanged(filepath, newObj) {
         }
       }
 
+      // Aquapor: a classificação da FPG pode cobrir só a R1 apesar dos cartões
+      // das duas voltas — fica o lugar da FPG, com aviso (a interface conta-a
+      // pelo total).
+      if (nRounds > 1 && circuit === "aquapor" && !lugarEhFinal(t.players)) {
+        warn(`${label} ${t.name} → a classificação da FPG não segue o total das voltas gravadas (só a R1?) — fica o lugar da FPG`);
+        console.log(`::warning::${t.ccode}/${t.tcode} ${t.name}: a classificação da FPG não segue o total das voltas (só a R1?)`);
+      }
+
       // ⚠ Posição AGREGADA nos multi-ronda (2026-07-10): o ClassifLST acima é
       // o da RONDA 1 — o `pos` que trazia NÃO era a classificação final, e os
       // pontos do ranking saíam errados (ex: 3º DT Tejo: pos 1 = Pedro Costa
@@ -530,9 +585,11 @@ function writeIfChanged(filepath, newObj) {
       // ordem alfabética — falhava em quase todos, ex. Tomás/James
       // empatados a 81: 165 vs 94 pts trocados). Ver scripts/lib/drive-countback.cjs.
       // Jogadores sem todas as rondas (WD a meio) vão para o fim (0 pts).
-      // ⚠ Aquapor FICA DE FORA: não é classificação gross (no 2º Aquapor 2025
-      // o 3º fez 143 e o 4º fez 141 — é com handicap), logo reordenar por
-      // gross agregado corrompia a ordem oficial. Lá mantém-se o pos da FPG.
+      // O Aquapor fica de fora: lá o lugar é o da classificação agregada da
+      // FPG (acima), com os empatados no mesmo lugar, como no ranking dele.
+      // (A nota antiga — «o Aquapor não é classificação gross: no 2º Aquapor
+      // 2025 o 3º fez 143 e o 4º 141» — media os lugares da R1; corrigido a
+      // 30/11/2026.)
       if (nRounds > 1 && circuit !== "aquapor") {
         const hasGross = (p) => typeof p.grossTotal === "number" && p.grossTotal < 900;
         const complete = t.players.filter(p => hasGross(p) && (p.roundScores?.length || 0) >= nRounds).sort(compareForRanking);

@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
-import { buildFpgEditionsIndex, buildFpgManuelH2H } from "../fpgPastEditions";
+import { buildFpgEditionsIndex, buildFpgManuelH2H, fpgPastEditionsTabs, porSexo } from "../fpgPastEditions";
+import type { CircuitEntry } from "../../../ui/circuit/types";
 import type { Tournament } from "../../../data/fpgTypes";
 
 const t = (ccode: string, tcode: string, name: string, date: string, escalao?: string): Tournament =>
@@ -225,5 +226,92 @@ describe("buildFpgManuelH2H — provas FPG em comum com o Manuel, pelo federado"
     expect(h.get("52393")).toEqual([["2026-09-12", "T1", 1, 2, -2, 1, 18, 1, 0, [[1, 78, 80]]]]);
     expect(h.get("54907")).toEqual([["2026-09-12", "T1", 9, 2, 15, 1, 18, 0, 1, [[1, 95, 80]]]]);
     expect(h.has("52884")).toBe(false);
+  });
+
+  it("numa prova de várias voltas gravada com o lugar da R1, o lugar sai do total (30/11/2026)", () => {
+    const v = (a: number, b: number) => [{ round: 1, gross: a }, { round: 2, gross: b }];
+    const pool = [torneio("3", "2025-12-06", [
+      { name: "Manuel Goulartt Medeiros", fed: "52884", grossTotal: 150, pos: 1, roundScores: v(70, 80) },
+      { name: "Mateus Penucho", fed: "52393", grossTotal: 145, pos: 2, roundScores: v(72, 73) },
+    ])];
+    const [linha] = buildFpgManuelH2H(pool).get("52393")!;
+    expect([linha[2], linha[3]]).toEqual([1, 2]);
+  });
+});
+
+describe("porSexo — edição mista nas «Edições anteriores» de uma prova de um só sexo (30/11/2026)", () => {
+  const p = (name: string, sex: "M" | "F" | undefined, grossTotal: number, pos: number | string) =>
+    ({ scoreId: name, name, sex, grossTotal, pos, toPar: 0, roundScores: [{ gross: grossTotal }] });
+  const castroMarim2025 = {
+    ccode: "000", tcode: "10872", name: "1st Castro Marim Portuguese Int. U14 Championship", date: "2025-12-05", escalao: null,
+    players: [p("Beaudet", "M", 210, 1), p("Piermont", "M", 211, 2), p("Passe", "F", 213, 3), p("Rode", "M", 215, 4), p("Fournier", "F", 231, 30), p("Ausente", "M", 999, "NS")],
+  } as unknown as Tournament;
+  const lista = (t: Tournament) => t.players.map((x) => `${x.pos}.${x.name}`);
+
+  it("os rapazes só com os rapazes, lugar recalculado entre eles; quem não jogou fica com o estado da FPG", () => {
+    expect(lista(porSexo(castroMarim2025, "M"))).toEqual(["1.Beaudet", "2.Piermont", "3.Rode", "NS.Ausente"]);
+    expect(lista(porSexo(castroMarim2025, "F"))).toEqual(["1.Passe", "2.Fournier"]);
+  });
+
+  it("sem sexo gravado, ou numa edição que já é de um sexo, fica como está", () => {
+    const semSexo = { ...castroMarim2025, players: castroMarim2025.players.map((x) => ({ ...x, sex: undefined })) } as Tournament;
+    expect(porSexo(semSexo, "M")).toBe(semSexo);
+    const rapazes = { ...castroMarim2025, name: "2nd Castro Marim Portuguese Int. U14 Championship - Rapazes" } as Tournament;
+    expect(porSexo(rapazes, "M")).toBe(rapazes);
+  });
+
+  it("quem não tem sexo fica na lista mas sem lugar, e não empurra os outros", () => {
+    const t = { ...castroMarim2025, players: [p("Alfie", undefined, 160, 9), p("Sophie", "F", 195, 20), p("Ana", "F", 200, 21), p("Rui", "M", 150, 1)] } as unknown as Tournament;
+    expect(lista(porSexo(t, "F"))).toEqual(["null.Alfie", "1.Sophie", "2.Ana"]);
+  });
+
+  it("os desempates da FPG ficam (138 e 138 → 1.º e 2.º), os empates também", () => {
+    const t = { ...castroMarim2025, players: [p("Martim", "M", 138, 1), p("Bernardo", "M", 138, 2), p("Inês", "F", 139, 3), p("Pedro", "M", 141, 4), p("Miguel", "M", 141, 4)] } as unknown as Tournament;
+    expect(lista(porSexo(t, "M"))).toEqual(["1.Martim", "2.Bernardo", "3.Pedro", "3.Miguel"]);
+  });
+});
+
+describe("fpgPastEditionsTabs — o sexo da prova aberta nas «Edições anteriores» e no Scout (30/11/2026)", () => {
+  const jog = (name: string, sex: "M" | "F" | undefined, voltas: number[], pos: number | string | null) =>
+    ({ scoreId: name, name, sex, pos, toPar: 0, grossTotal: voltas.reduce((a, b) => a + b, 0), roundScores: voltas.map((gross, i) => ({ round: i + 1, gross })) });
+  const prova = (ccode: string, tcode: string, name: string, date: string, escalao: string | null, players: object[], extra: object = {}) =>
+    ({ ccode, tcode, name, date, campo: "Quinta do Vale", escalao, players, ...extra } as unknown as Tournament);
+  const mista2025 = prova("000", "10872", "1st Castro Marim Portuguese Int. U14 Championship", "2025-12-05", null, [
+    jog("Gabriel Beaudet", "M", [72, 69, 69], 1), jog("Jayson Piermont", "M", [71, 69, 71], 2),
+    jog("Ludivine Passe", "F", [72, 70, 71], 3), jog("Alan Rode", "M", [73, 71, 71], 4),
+  ]);
+  const inscritos = { _admissions: { players: [{ nome: "Gabriel Beaudet", fed: null, status: "confirmed" }] } };
+  const rapazes = prova("000", "90872", "2nd Castro Marim Portuguese Int. U14 Championship - Rapazes", "2026-12-04", "Sub 14", [], inscritos);
+  const raparigas = prova("000", "90873", "2nd Castro Marim Portuguese Int. U14 Championship - Raparigas", "2026-12-04", "Sub 14", []);
+  type El = { props: { children: { props: Record<string, unknown> } } };
+  const props = (tabs: { key: string; content: unknown }[], key: string) => (tabs.find((x) => x.key === key)!.content as El).props.children.props;
+  const nomes = (e: CircuitEntry) => (e.divisions![0].results as Tournament).players.map((x) => `${x.pos}.${x.name}`);
+
+  it("Castro Marim «Rapazes»: a irmã «Raparigas» sai, a 2025 mista fica só com os rapazes, e o Scout não recebe edições vazias", () => {
+    const index = buildFpgEditionsIndex([mista2025, rapazes, raparigas]);
+    const tabs = fpgPastEditionsTabs(index, rapazes)!;
+    const edicoes = props(tabs, "past-editions").editions as CircuitEntry[];
+    expect(edicoes.map((e) => e.id).sort()).toEqual(["000-10872", "000-90872"]);
+    expect(nomes(edicoes.find((e) => e.id === "000-10872")!)).toEqual(["1.Gabriel Beaudet", "2.Jayson Piermont", "3.Alan Rode"]);
+    const previous = props(tabs, "scout").previous as { id: string }[];
+    expect(previous.map((x) => x.id)).toEqual(["000-10872"]);
+  });
+
+  it("um rótulo com os dois sexos («Boys / Girls») não filtra ninguém", () => {
+    const wk2018 = prova("179", "10117", "Oceanico World Kids Golf - Boys / Girls U9", "2018-07-20", null, [jog("Rapaz", "M", [40], 1), jog("Rapariga", "F", [45], 2)]);
+    const wk2024 = prova("179", "10514", "World Kids Golf 2024 Under 10", "2024-07-23", null, [
+      jog("Sabrina", "F", [60, 60], 1), jog("Outro", "M", [61, 61], 2), jog("Manuel", "M", [62, 62], 3),
+    ]);
+    const index = buildFpgEditionsIndex([wk2018, wk2024]);
+    const edicoes = props(fpgPastEditionsTabs(index, wk2018)!, "past-editions").editions as CircuitEntry[];
+    expect(nomes(edicoes.find((e) => e.id === "179-10514")!)).toEqual(["1.Sabrina", "2.Outro", "3.Manuel"]);
+  });
+
+  it("uma edição gravada com o lugar da 1.ª volta entra sem esses lugares (contam-se pelo total); os estados da FPG ficam", () => {
+    const r1 = prova("000", "10872", "1st Castro Marim Portuguese Int. U14 Championship", "2025-12-05", null, [
+      jog("Alexander Mawene", "M", [71, 77, 79], 1), jog("Gabriel Beaudet", "M", [72, 69, 69], 6), jog("Ausente", "M", [], "NS"),
+    ]);
+    const e = [...buildFpgEditionsIndex([r1, rapazes]).values()].flat().find((x) => x.tcode === "10872")!;
+    expect(nomes(e)).toEqual(["null.Alexander Mawene", "null.Gabriel Beaudet", "NS.Ausente"]);
   });
 });

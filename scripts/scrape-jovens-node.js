@@ -169,6 +169,7 @@ const dgPostAuth = COOKIE ? makeFpgPost({
    a própria sessão ASP.NET. Tenta-se o habitual primeiro e, num HTTP 500,
    repete-se sem credenciais antes de desistir. Ver scripts/lib/fpg-session.js. */
 const { criarRoteador } = require("./lib/fpg-session");
+const { corpoClassif, queryClassif, posDoRegisto, idadeSexoDoRegisto, isNS: isNSRegisto, lugarEhFinal } = require("./lib/fpg-classif");
 const ROTA = criarRoteador({ dgPost: dgPostAuth, info: log });
 const dgPost = (pathname, body, qs) => ROTA.post(pathname, body, qs);
 
@@ -239,23 +240,15 @@ async function tournSearchAll() {
 // ═══════════════════════════════════════════════════════════
 // FASE 2 — CLASSIFICAÇÕES + SCORECARDS
 // ═══════════════════════════════════════════════════════════
-async function fetchClassif(tclub, tcode, round) {
+// tipo "D" = a classificação de UM dia (volta `round`); "A" = a AGREGADA, a
+// única com o lugar final numa prova de várias voltas (lib/fpg-classif.js).
+async function fetchClassif(tclub, tcode, round, tipo = "D") {
   const allRecords = [];
   let startIndex = 0;
   const pageSize = 150;
   while (true) {
-    const body = {
-      Classi: "1", tclub: String(tclub), tcode: String(tcode),
-      classiforder: "1", classiftype: "I", classifroundtype: "D",
-      scoringtype: "1", round: String(round || 1),
-      members: "0", playertypes: "0", gender: "0",
-      minagemen: "0", maxagemen: "999",
-      minageladies: "0", maxageladies: "999",
-      minhcp: "-8", maxhcp: "99", idfilter: "-1",
-      jtStartIndex: String(startIndex), jtPageSize: String(pageSize),
-      jtSorting: "score_id DESC",
-    };
-    const qs = `jtStartIndex=${startIndex}&jtPageSize=${pageSize}&jtSorting=${encodeURIComponent("score_id DESC")}`;
+    const body = corpoClassif(tclub, tcode, { tipo, volta: round, inicio: startIndex, tamanho: pageSize });
+    const qs = queryClassif({ inicio: startIndex, tamanho: pageSize });
     try {
       const d = await dgPost("classif.aspx/ClassifLST", body, qs);
       const recs = d.Records || [];
@@ -337,10 +330,9 @@ function parseTournament(raw) {
 }
 
 function mapPlayer(r) {
-  const pos = r.classif_pos;
   const grossStr = r.gross_total;
   const toParStr = r.to_par_total;
-  const isNS = pos === "NS" || grossStr === "NS" || r.score_status_id === 99;
+  const isNS = isNSRegisto(r);
 
   let grossNum = null;
   if (grossStr && !["NS", "NR", "DQ"].includes(grossStr)) {
@@ -356,13 +348,16 @@ function mapPlayer(r) {
 
   return {
     scoreId: String(r.score_id || ""),
-    pos: isNS ? "NS" : (isNaN(Number(pos)) ? pos : Number(pos)),
+    pos: posDoRegisto(r),
     name: (r.player_name || "").trim(),
     club: (r.player_club_description || "").trim(),
     grossTotal: isNS ? 999 : grossNum,
     toPar: isNS ? null : toParNum,
     hcpExact: r.exact_hcp != null ? Number(r.exact_hcp) : undefined,
     hcpPlay: r.play_hcp != null ? Number(r.play_hcp) : undefined,
+    // Idade e sexo da própria classificação (como o scrape-classif) — sem isto a
+    // próxima corrida tirava o que o backfill-classif-agregada gravou.
+    ...idadeSexoDoRegisto(r),
     fedCode: null, courseRating: null, slope: null,
     teeName: null, teeColorId: null,
     parTotal: null, nholes: null, course: null,
@@ -375,10 +370,9 @@ function mapPlayer(r) {
 // ═══════════════════════════════════════════════════════════
 async function processTournament(t, label) {
   const { records, error } = await fetchClassif(t.ccode, t.tcode, 1);
-  if (error) {
-    warn(`${label} ${t.name} → ERRO classif: ${error}`);
-    return t;
-  }
+  // Um pedido que falha não se grava como «sem jogadores»: o erro deixa a versão
+  // em disco (o mergePlayers com [] apagava os jogadores da prova guardada).
+  if (error) throw new Error(`classif: ${error}`);
   if (records.length === 0) {
     info(`${label} ${t.name} → 0 jogadores (futuro?)`);
     return t;
@@ -392,9 +386,31 @@ async function processTournament(t, label) {
   if (nRounds <= 1) {
     await sleep(DELAY);
     const probe = await fetchClassif(t.ccode, t.tcode, 2);
-    if (!probe.error && probe.records.length > 0) {
+    // Um pedido que falha não diz que a prova é de 1 volta (gravava o lugar e o
+    // cartão só da R1 por cima da versão boa): erro, fica a versão em disco.
+    if (probe.error) throw new Error(`a pergunta «há volta 2?» falhou: ${probe.error}`);
+    if (probe.records.length > 0) {
       nRounds = 2; t.rounds = 2;
     }
+  }
+
+  // Várias voltas: os lugares vêm da classificação AGREGADA ("A"). A "D" da
+  // volta 1, acima, só dá o lugar da R1 — era o que ficava gravado (30/11/2026:
+  // 68 de 86 provas de várias voltas dos jovens_*.json com o pódio da R1).
+  // Sem a agregada a prova não se grava: o erro deixa a versão em disco e
+  // volta a pedir-se na próxima corrida.
+  if (nRounds > 1) {
+    let agg = null;
+    for (let tentativa = 1; tentativa <= 3; tentativa++) {
+      await sleep(DELAY * tentativa);
+      agg = await fetchClassif(t.ccode, t.tcode, "", "A");
+      if (!agg.error && agg.records.length > 0) break;
+    }
+    if (agg.error || agg.records.length === 0) {
+      throw new Error(`classificação agregada (A) falhou: ${agg.error || "0 registos"} — não gravado (o lugar seria o da R1)`);
+    }
+    t.players = agg.records.map(mapPlayer);
+    t.playerCount = t.players.length;
   }
 
   info(`${label} ${t.name} → ${t.playerCount} jog${nRounds > 1 ? ` (${nRounds}R)` : ""}`);
@@ -448,6 +464,13 @@ async function processTournament(t, label) {
       p.grossTotal = sumGross;
       p.toPar = sumGross - (parT * p.roundScores.length);
     }
+  }
+
+  // A FPG pode ter classificado só a R1 apesar dos cartões das duas voltas
+  // (007/11067): fica o lugar da FPG, com aviso (a interface conta-a pelo total).
+  if (nRounds > 1 && !lugarEhFinal(t.players)) {
+    warn(`${label} ${t.name} → a classificação da FPG não segue o total das voltas gravadas (só a R1?) — fica o lugar da FPG`);
+    console.log(`::warning::${t.ccode}/${t.tcode} ${t.name}: a classificação da FPG não segue o total das voltas (só a R1?)`);
   }
 
   return t;
@@ -629,6 +652,13 @@ function countPlayers(tournaments) {
 
     try {
       const updated = await processTournament(t, label);
+      // Um scrape sem jogadores não apaga a prova guardada (como o scrape-classif).
+      if (prev?.players?.length && !updated.players?.length) {
+        info(`${label} ${t.name} → 0 jogadores agora — fica a versão em disco (${prev.players.length})`);
+        skipped++;
+        await sleep(DELAY);
+        continue;
+      }
       // Merge com versão anterior (preservar scorecards antigos se o novo falhou)
       if (prev) {
         updated.players = mergePlayers(prev.players, updated.players);
@@ -638,6 +668,8 @@ function countPlayers(tournaments) {
       processed++;
     } catch (e) {
       warn(`${label} ERRO: ${e.message}`);
+      // No resumo do workflow (o exit fica 0/2: o que correu bem publica-se).
+      console.log(`::warning::${key} ${t.name}: ${e.message} — não gravado, fica para a próxima corrida`);
       errors++;
     }
     await sleep(DELAY);

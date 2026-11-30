@@ -15,8 +15,9 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { writeAtomic } = require("../lib/atomic-write");
 const { lisbonCivilDayStr } = require("../lib/helpers");
+const { writeJsonGuarded } = require("./lib/shrink-guard");
+const { corpoClassif, queryClassif, posDoRegisto, idadeSexoDoRegisto, isNS: isNSRegisto } = require("./lib/fpg-classif");
 
 // Optional proxy support — used when running inside sandboxes that only
 // allow outbound traffic via HTTPS proxy (ex: Cowork sandbox).
@@ -104,23 +105,15 @@ async function tournLookupByCode(ccode, tcode) {
   return (d.Records || []).find(r => String(r.code) === String(tcode)) || null;
 }
 
-async function fetchClassif(tclub, tcode, round) {
+// tipo "D" = a classificação de UM dia (volta `round`); "A" = a AGREGADA, a
+// única com o lugar final numa prova de várias voltas (lib/fpg-classif.js).
+async function fetchClassif(tclub, tcode, round, tipo = "D") {
   const allRecords = [];
   let startIndex = 0;
   const pageSize = 150;
   while (true) {
-    const body = {
-      Classi: "1", tclub: String(tclub), tcode: String(tcode),
-      classiforder: "1", classiftype: "I", classifroundtype: "D",
-      scoringtype: "1", round: String(round || 1),
-      members: "0", playertypes: "0", gender: "0",
-      minagemen: "0", maxagemen: "999",
-      minageladies: "0", maxageladies: "999",
-      minhcp: "-8", maxhcp: "99", idfilter: "-1",
-      jtStartIndex: String(startIndex), jtPageSize: String(pageSize),
-      jtSorting: "score_id DESC",
-    };
-    const qs = `jtStartIndex=${startIndex}&jtPageSize=${pageSize}&jtSorting=${encodeURIComponent("score_id DESC")}`;
+    const body = corpoClassif(tclub, tcode, { tipo, volta: round, inicio: startIndex, tamanho: pageSize });
+    const qs = queryClassif({ inicio: startIndex, tamanho: pageSize });
     try {
       const d = await dgPost("classif.aspx/ClassifLST", body, qs);
       const recs = d.Records || [];
@@ -172,10 +165,9 @@ function extractHoleData(rec) {
 }
 
 function mapPlayer(r) {
-  const pos = r.classif_pos;
   const grossStr = r.gross_total;
   const toParStr = r.to_par_total;
-  const isNS = pos === "NS" || grossStr === "NS" || r.score_status_id === 99;
+  const isNS = isNSRegisto(r);
 
   let grossNum = null;
   if (grossStr && !["NS", "NR", "DQ"].includes(grossStr)) {
@@ -191,13 +183,14 @@ function mapPlayer(r) {
 
   return {
     scoreId: String(r.score_id || ""),
-    pos: isNS ? "NS" : (isNaN(Number(pos)) ? pos : Number(pos)),
+    pos: posDoRegisto(r),
     name: (r.player_name || "").trim(),
     club: (r.player_club_description || "").trim(),
     grossTotal: isNS ? 999 : grossNum,
     toPar: isNS ? null : toParNum,
     hcpExact: r.exact_hcp != null ? Number(r.exact_hcp) : undefined,
     hcpPlay: r.play_hcp != null ? Number(r.play_hcp) : undefined,
+    ...idadeSexoDoRegisto(r),
     fedCode: null, courseRating: null, slope: null,
     teeName: null, teeColorId: null,
     parTotal: null, nholes: null, course: null,
@@ -251,10 +244,29 @@ async function processTarget(t, label) {
   if (rounds <= 1) {
     await sleep(DELAY);
     const probe = await fetchClassif(t.ccode, t.tcode, 2);
-    if (!probe.error && probe.records.length > 0) rounds = 2;
+    // Pedido falhado ≠ prova de 1 volta: erro (o ano não se grava).
+    if (probe.error) throw new Error(`a pergunta «há volta 2?» falhou: ${probe.error}`);
+    if (probe.records.length > 0) rounds = 2;
   }
 
-  const players = r1.records.map(mapPlayer);
+  // Várias voltas: os lugares vêm da classificação AGREGADA ("A"); a "D" da
+  // volta 1 só dá o lugar da R1 (era o que ficava gravado — 30/11/2026). Sem a
+  // agregada, erro: o ano não se grava (ver o fim do script).
+  let registos = r1.records;
+  if (rounds > 1) {
+    let agg = null;
+    for (let tentativa = 1; tentativa <= 3; tentativa++) {
+      await sleep(DELAY * tentativa);
+      agg = await fetchClassif(t.ccode, t.tcode, "", "A");
+      if (!agg.error && agg.records.length > 0) break;
+    }
+    if (agg.error || agg.records.length === 0) {
+      throw new Error(`classificação agregada (A) falhou: ${agg.error || "0 registos"}`);
+    }
+    registos = agg.records;
+  }
+
+  const players = registos.map(mapPlayer);
   info(`${label} ${players.length} jog${rounds > 1 ? ` (${rounds}R)` : ""}`);
 
   for (const p of players) {
@@ -330,6 +342,9 @@ async function processTarget(t, label) {
   if (!fs.existsSync(OUTPUT_DIR)) fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 
   const byYear = { 2019: [], 2020: [] };
+  // Anos com alguma prova falhada: o ficheiro reescreve-se só com as provas
+  // lidas agora, por isso um ano incompleto NÃO se grava (perdia a prova).
+  const falhas = { 2019: 0, 2020: 0 };
 
   for (let i = 0; i < TARGETS.length; i++) {
     const t = TARGETS[i];
@@ -337,13 +352,20 @@ async function processTarget(t, label) {
     try {
       const tour = await processTarget(t, label);
       if (tour) byYear[t.year].push(tour);
+      else falhas[t.year]++;
     } catch (e) {
       warn(`${label} ERRO: ${e.message}`);
+      falhas[t.year]++;
     }
     await sleep(DELAY);
   }
 
   for (const year of [2019, 2020]) {
+    if (falhas[year]) {
+      warn(`jovens_${year}.json NÃO gravado: ${falhas[year]} prova(s) falharam — o ficheiro em disco fica como estava`);
+      process.exitCode = 1;
+      continue;
+    }
     const tournaments = byYear[year].sort((a, b) => (a.date || "").localeCompare(b.date || ""));
     const totalPlayers = tournaments.reduce((s, t) => s + (t.playerCount || 0), 0);
     const totalScorecards = tournaments.reduce((s, t) => s + t.players.reduce((a, p) => a + (p.roundScores?.length || 0), 0), 0);
@@ -361,7 +383,8 @@ async function processTarget(t, label) {
       tournaments,
     };
     const fp = path.join(OUTPUT_DIR, `jovens_${year}.json`);
-    writeAtomic(fp, JSON.stringify(data, null, 2));
+    const w = writeJsonGuarded(fp, data, { count: (d) => (d.tournaments || []).length, maxDrop: 0, label: `jovens_${year}.json (provas)` });
+    if (!w.written) { process.exitCode = 1; continue; }
     ok(`Escrito ${path.basename(fp)} — ${tournaments.length}T / ${totalPlayers}J / ${totalScorecards}SC`);
   }
 })().catch(err => {

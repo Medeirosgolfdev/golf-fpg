@@ -37,9 +37,11 @@ const argVal = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1
 const DRY = args.includes("--dry-run");
 const YEAR = argVal("--year", null);
 
-// ⚠ SÓ drive-data. O Circuito Aquapor NÃO é uma classificação gross (medido:
-// no 2º Aquapor 2025 o 3º classificado fez 143 e o 4º fez 141) — reordená-lo
-// por gross destruía a ordem oficial. Lá as posições da FPG ficam intactas.
+// ⚠ SÓ drive-data. O Aquapor não desempata por countback: guarda o lugar da
+// classificação AGREGADA da FPG (empatados no mesmo lugar) — reposto a
+// 30/11/2026 por `backfill-classif-agregada.js --fontes aquapor`. (A nota antiga
+// dizia que o Aquapor «não é classificação gross» porque no 2º Aquapor 2025 o 3º
+// fez 143 e o 4º 141: eram os lugares da R1; a agregada da FPG é por pancadas.)
 const rx = YEAR
   ? new RegExp(`^drive-data-${YEAR}-\\d{2}\\.json$`)
   : /^drive-data-\d{4}-\d{2}\.json$/;

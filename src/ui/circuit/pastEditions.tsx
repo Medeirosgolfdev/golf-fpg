@@ -175,6 +175,8 @@ export function buildPastEditionFromTournament(
       // Pelo federado quando o há (o pai, 54907, também é «Manuel Medeiros»).
       isManuel: fieldIsManuel({ name: p.name, fed: p.fedCode || p.fed || null }),
       isPt: !!(p as unknown as { _isPortuguese?: boolean })._isPortuguese,
+      // Lugar contado dentro de um escalão/sexo (não é o da FPG, que é o da geral).
+      ...((p as unknown as { _lugarNoGrupo?: boolean })._lugarNoGrupo ? { lugarNoGrupo: true } : {}),
       };
     })
     // Quem ficou sem nada válido (NS: 999 sem voltas) não é uma linha da edição.

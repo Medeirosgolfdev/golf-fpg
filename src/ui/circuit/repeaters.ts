@@ -24,6 +24,12 @@ import { soma } from "../../utils/mathUtils";
  * 1.ºs, a seguir o 3.º) — `classificarPorTotal`. Quem não acabou e não tem lugar
  * oficial fica sem lugar. É o lugar do JOGADOR, não o número da linha
  * (10/11/2026) — usado aqui e nas medalhas da tabela «Edições anteriores».
+ *
+ * ⚠ O lugar oficial manda mesmo quando não segue o total de pancadas (30/11/2026):
+ * match play depois da qualificação (EGR/WAGR), várias categorias numa só tabela
+ * (PDFs regionais de Espanha), Stableford/Net, listas parciais. As provas da FPG
+ * gravadas com o lugar da 1.ª volta já chegam cá corrigidas (`comLugarFinal`,
+ * pages/fpg/fpgPastEditions.tsx).
  */
 export function editionPlaces(e: Pick<PastEdition, "players">): Map<PastEditionPlayer, number> {
   const { pos } = classificarPorTotal(e.players, (p) => p.fullRounds, (p) => p.total);

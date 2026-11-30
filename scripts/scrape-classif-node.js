@@ -38,6 +38,10 @@
 const fs = require("fs");
 const { writeAtomic } = require("./lib/atomic-write");
 const path = require("path");
+const { corpoClassif, queryClassif, posDoRegisto, idadeSexoDoRegisto, isNS: isNSRegisto, lugarEhFinal } = require("./lib/fpg-classif");
+
+/** Provas de várias voltas cuja classificação agregada falhou (não gravadas). */
+const FALHAS_AGREGADA = [];
 
 const REPO = path.resolve(__dirname, "..");
 
@@ -284,28 +288,16 @@ async function resolveTournament(tclub, tcode) {
 
 /* ── Classif list (paginated) ───────────────────────────────────────────── */
 // roundType: "D" = classificação por DIA (posições de UMA ronda);
-//            "A" = AGREGADA/acumulada (posições do total até à ronda `round`).
+//            "A" = AGREGADA/acumulada (posições do total das voltas jogadas).
 // ⚠ Em multi-ronda TEM de ser "A" para o `pos` bater com o gross acumulado —
 // a "D"/round=1 dá as posições só do 1º dia (ficavam presas à R1).
+// O corpo do pedido é o de `lib/fpg-classif.js`, igual em todos os scrapers.
 async function fetchClassif(tclub, tcode, round, roundType) {
   const allRecords = [];
   let startIndex = 0;
   while (true) {
-    const body = {
-      Classi: "1",
-      tclub: String(tclub), tcode: String(tcode),
-      classiforder: "1", classiftype: "I", classifroundtype: roundType || "D",
-      scoringtype: "1", round: String(round || 1),
-      members: "0", playertypes: "0", gender: "0",
-      minagemen: "0", maxagemen: "999",
-      minageladies: "0", maxageladies: "999",
-      minhcp: "-8", maxhcp: "99",
-      idfilter: "-1",
-      jtStartIndex: String(startIndex),
-      jtPageSize: String(PAGE_SIZE),
-      jtSorting: "score_id DESC",
-    };
-    const qs = "jtStartIndex=" + startIndex + "&jtPageSize=" + PAGE_SIZE + "&jtSorting=" + encodeURIComponent("score_id DESC");
+    const body = corpoClassif(tclub, tcode, { tipo: roundType || "D", volta: round || 1, inicio: startIndex, tamanho: PAGE_SIZE });
+    const qs = queryClassif({ inicio: startIndex, tamanho: PAGE_SIZE });
     const r = await postPageMethod("classif.aspx/ClassifLST", qs, body);
     if (!r.ok) return { records: allRecords, error: r.error || `Result=${r.result}` };
     allRecords.push(...r.records);
@@ -396,10 +388,9 @@ function parseTournament(raw, circuit) {
   };
 }
 function mapPlayer(r) {
-  const pos = r.classif_pos;
   const grossStr = r.gross_total;
   const toParStr = r.to_par_total;
-  const isNS = pos === "NS" || grossStr === "NS" || r.score_status_id === 99;
+  const isNS = isNSRegisto(r);
   let grossNum = null;
   if (grossStr && !["NS","NR","DQ"].includes(grossStr)) {
     grossNum = parseInt(grossStr);
@@ -413,7 +404,7 @@ function mapPlayer(r) {
   if (toParStr === "PAR") toParNum = 0;
   return {
     scoreId: String(r.score_id || ""),
-    pos: isNS ? "NS" : (isNaN(Number(pos)) ? pos : Number(pos)),
+    pos: posDoRegisto(r),
     name: (r.player_name || "").trim(),
     club: (r.player_club_description || "").trim(),
     grossTotal: isNS ? 999 : grossNum,
@@ -423,8 +414,7 @@ function mapPlayer(r) {
     // Idade (no dia da prova) e sexo que a FPG dá a cada jogador na própria
     // classificação — a única fonte para os estrangeiros sem federado, e é com a
     // idade que se separam os escalões de uma prova conjunta («U21 & U16»).
-    ...(Number.isFinite(Number(r.player_age)) && Number(r.player_age) > 0 ? { age: Number(r.player_age) } : {}),
-    ...(r.player_gender === "M" || r.player_gender === "F" ? { sex: r.player_gender } : {}),
+    ...idadeSexoDoRegisto(r),
     fedCode: null, courseRating: null, slope: null,
     teeName: null, teeColorId: null, parTotal: null, nholes: null, course: null,
     roundScores: [],
@@ -489,7 +479,15 @@ async function processOneIsolado(spec, idx, total) {
   if (nRounds <= 1) {
     await sleep(DELAY_MS);
     const probe = await fetchClassif(t.ccode, t.tcode, 2, "D");
-    if (!probe.error && probe.records.length > 0) {
+    // Um pedido que falha não diz que a prova é de 1 volta: gravar assim punha o
+    // lugar e o cartão só da R1 por cima da versão boa. Fica para a próxima corrida.
+    if (probe.error) {
+      console.warn(`${label} ${t.name} → a pergunta «há volta 2?» falhou: ${probe.error} — NÃO gravado, fica para a próxima corrida`);
+      console.log(`::warning::${t.ccode}/${t.tcode} ${t.name}: a pergunta «há volta 2?» falhou — não gravado`);
+      FALHAS_AGREGADA.push(`${t.ccode}/${t.tcode}`);
+      return null;
+    }
+    if (probe.records.length > 0) {
       nRounds = 2; t.rounds = 2;
     }
   }
@@ -499,13 +497,27 @@ async function processOneIsolado(spec, idx, total) {
   // ficava preso à R1 enquanto o gross já era acumulado (ex: Manuel no Miramar
   // 2026 aparecia 2º da R1 com o total da R2). Re-mapeia pos/gross/toPar do
   // agregado; os scorecards (buraco-a-buraco) continuam a vir da secção abaixo.
+  //
+  // ⚠ Sem a agregada a prova NÃO se grava (30/11/2026). Até aqui, se o pedido
+  // "A" falhasse, ficava em silêncio o `pos` da R1 como se fosse o final.
+  // Tenta-se 3 vezes; se falhar, a prova fica como estava em disco e volta a
+  // pedir-se na próxima corrida — e o aviso aparece no resumo do workflow.
   if (nRounds > 1) {
-    await sleep(DELAY_MS);
-    const agg = await fetchClassif(t.ccode, t.tcode, nRounds, "A");
-    if (!agg.error && agg.records.length > 0) {
-      t.players = agg.records.map(mapPlayer);
-      t.playerCount = t.players.length;
+    let agg = null;
+    for (let tentativa = 1; tentativa <= 3; tentativa++) {
+      await sleep(DELAY_MS * tentativa);
+      agg = await fetchClassif(t.ccode, t.tcode, nRounds, "A");
+      if (!agg.error && agg.records.length > 0) break;
     }
+    if (agg.error || agg.records.length === 0) {
+      const motivo = agg.error || "0 registos";
+      console.warn(`${label} ${t.name} → classificação agregada (A) falhou: ${motivo} — NÃO gravado (o lugar seria o da R1); fica para a próxima corrida`);
+      console.log(`::warning::${t.ccode}/${t.tcode} ${t.name}: classificação agregada (A) falhou (${motivo}) — não gravado, fica para a próxima corrida`);
+      FALHAS_AGREGADA.push(`${t.ccode}/${t.tcode}`);
+      return null;
+    }
+    t.players = agg.records.map(mapPlayer);
+    t.playerCount = t.players.length;
   }
 
   console.log(`${label} ${t.name.slice(0, 60)} → ${t.playerCount} jogadores${nRounds > 1 ? ` (${nRounds}R)` : ""}`);
@@ -568,6 +580,15 @@ async function processOneIsolado(spec, idx, total) {
       p.toPar = parRonda != null ? sumGross - parRonda * p.roundScores.length : null;
     }
     await sleep(DELAY_MS);
+  }
+  // Várias voltas: o lugar gravado tem de ser o final (`lugarEhFinal`, a regra da
+  // interface). Há provas em que a própria FPG só classificou a R1 apesar dos
+  // cartões das duas voltas (007/11067, 03/10/2026; 183/10103): a «A» responde
+  // com os lugares da R1. Grava-se o que a FPG publica, mas fica o aviso — a
+  // interface conta essas provas pelo total (`comLugarFinal`).
+  if (nRounds > 1 && !lugarEhFinal(t.players)) {
+    console.warn(`${label} ${t.name} → a classificação da FPG não segue o total das voltas gravadas (só a R1?) — fica o lugar da FPG`);
+    console.log(`::warning::${t.ccode}/${t.tcode} ${t.name}: a classificação da FPG não segue o total das voltas (só a R1?)`);
   }
   t.scOk = scOk; t.scFail = scFail;
   const skipNote = scSkipped > 0 ? `, ${scSkipped} saltados (NS/DQ/WD)` : "";
@@ -650,6 +671,9 @@ async function runPool(items, workerFn, concurrency) {
   const lastUpdated = `${String(now.getDate()).padStart(2, "0")}/${String(now.getMonth() + 1).padStart(2, "0")}/${now.getFullYear()}`;
 
   console.log(`[classif] Merge: ${added} novos · ${updated} actualizados · ${preserved} preservados contra novo vazio`);
+  if (FALHAS_AGREGADA.length) {
+    console.warn(`[classif] ⚠ ${FALHAS_AGREGADA.length} prova(s) de várias voltas sem classificação agregada — não gravadas: ${FALHAS_AGREGADA.join(", ")}`);
+  }
 
   const output = {
     lastUpdated,

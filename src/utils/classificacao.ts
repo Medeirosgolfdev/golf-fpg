@@ -58,3 +58,101 @@ export function classificarPorTotal<T>(
     .sort((a, b) => (total(a) as number) - (total(b) as number));
   return { ordenados, pos: posicoesComEmpates(ordenados, (x) => total(x) as number), voltasDaProva };
 }
+
+/**
+ * O `pos` da fonte é o lugar FINAL? Duas condições (30/11/2026):
+ *  1. entre quem acabou (`ordenados`, por total — `classificarPorTotal`), ninguém
+ *     com MAIS pancadas à frente (ou no mesmo lugar) de quem fez menos; um empate
+ *     no total que a fonte desfez (countback, play-off: 1.º e 2.º com 138) é aceite;
+ *  2. quem NÃO acabou não tem lugar à frente de quem acabou — na classificação
+ *     agregada da FPG fica com «-» ou depois de todos.
+ * O lugar da 1.ª volta gravado como final falha uma delas: no 2.º Vilamoura
+ * Series 2025 a ordem de quem acabou coincidia com a da R1, mas o Dinis Silva
+ * Rebelo, que só jogou a R1, tinha o lugar 1.
+ */
+export function posDaFonteBate<T>(
+  itens: readonly T[],
+  ordenados: readonly T[],
+  total: (x: T) => number | null | undefined,
+  posFonte: (x: T) => number | null,
+): boolean {
+  let atras = 0; // o maior lugar da fonte entre os totais já vistos (mais baixos)
+  for (let i = 0; i < ordenados.length;) {
+    let j = i;
+    let min = Infinity, max = 0;
+    while (j < ordenados.length && total(ordenados[j]) === total(ordenados[i])) {
+      const p = posFonte(ordenados[j]);
+      if (p != null) { min = Math.min(min, p); max = Math.max(max, p); }
+      j++;
+    }
+    if (max > 0) {
+      if (min <= atras) return false;
+      atras = max;
+    }
+    i = j;
+  }
+  const acabaram = new Set(ordenados);
+  return !itens.some((x) => {
+    if (acabaram.has(x)) return false;
+    const p = posFonte(x);
+    return p != null && p <= atras;
+  });
+}
+
+/**
+ * Os lugares de uma classificação com o `pos` da fonte posto à prova
+ * (30/11/2026). O lugar da fonte (`posFonte`, já lido com `parsePos`) só se
+ * aceita quando é o lugar final (`posDaFonteBate`); aí vale para todos os que o
+ * trazem (também quem falhou o cut) e quem não o traz fica com o lugar pelo
+ * total. Quando não é, o lugar sai SÓ do total (`classificarPorTotal`) e quem
+ * não acabou fica sem lugar. `daFonte` diz se os lugares são os da fonte.
+ *
+ * ⚠ Só para os dados da FPG (provas de várias voltas gravadas com o lugar da
+ * 1.ª volta — o Alexander Mawene, 26.º com 227, tinha o selo de 1.º no Castro
+ * Marim U14 2025). Nas outras fontes o lugar oficial manda mesmo sem seguir o
+ * total de pancadas (match play depois da qualificação, várias categorias na
+ * mesma tabela, Stableford, listas parciais do EGR/WAGR): ver `editionPlaces`.
+ */
+export function lugaresDaClassificacao<T>(
+  itens: readonly T[],
+  voltas: (x: T) => number,
+  total: (x: T) => number | null | undefined,
+  posFonte: (x: T) => number | null,
+): { pos: Map<T, number>; daFonte: boolean } {
+  const { ordenados, pos: porTotal } = classificarPorTotal(itens, voltas, total);
+  if (!posDaFonteBate(itens, ordenados, total, posFonte)) return { pos: porTotal, daFonte: false };
+  const pos = new Map<T, number>();
+  let daFonte = false;
+  for (const x of itens) {
+    const f = posFonte(x);
+    if (f != null) daFonte = true;
+    const lugar = f ?? porTotal.get(x) ?? null;
+    if (lugar != null) pos.set(x, lugar);
+  }
+  return { pos, daFonte };
+}
+
+/** A fonte deixou-o sem lugar de propósito: texto que não é um lugar («-» fora de
+ *  concurso, «DQ», «WD», «NS»…). Vazio/null não conta — é só «sem lugar dado». */
+export function semLugarDaFonte(pos: unknown): boolean {
+  return typeof pos === "string" && pos.trim() !== "" && parsePos(pos) == null;
+}
+
+type JogadorFpg = { pos?: unknown; grossTotal?: number | string | null; roundScores?: readonly VoltaLike[] | null };
+const voltasFpg = (p: JogadorFpg) => voltasComCartao(p.roundScores) || 1;
+const totalFpg = (p: JogadorFpg) => (typeof p.grossTotal === "number" && temCartao(p.grossTotal) ? p.grossTotal : null);
+
+/** O `pos` gravado de uma prova FPG/Kids 2 (`pos`, `grossTotal`, `roundScores`) é
+ *  o lugar final (`posDaFonteBate`)? Voltas = as que têm cartão (pelo menos uma
+ *  — quem não tem cartões gravados conta como uma volta). */
+export function posDaProvaBate<T extends JogadorFpg>(players: readonly T[]): boolean {
+  const { ordenados } = classificarPorTotal(players, voltasFpg, totalFpg);
+  return posDaFonteBate(players, ordenados, totalFpg, (p) => parsePos(p.pos));
+}
+
+/** `lugaresDaClassificacao` dos jogadores de uma prova FPG/Kids 2. Quem a fonte
+ *  deixou sem lugar («-», «DQ»…) fica sem lugar e não conta para os outros. */
+export function lugaresDosJogadores<T extends JogadorFpg>(players: readonly T[]): Map<T, number> {
+  const concorrem = players.filter((p) => !semLugarDaFonte(p.pos));
+  return lugaresDaClassificacao(concorrem, voltasFpg, totalFpg, (p) => parsePos(p.pos)).pos;
+}
