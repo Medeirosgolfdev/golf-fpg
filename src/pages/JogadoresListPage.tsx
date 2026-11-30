@@ -111,6 +111,8 @@ type Row = {
   roundsYear: number | null;
   lastSD: number | null;
   avgSD5: number | null;
+  /** Metros do campo mais comprido jogado (18 buracos, últimos 12 meses). */
+  maxMeters12m: number | null;
   hasAnalysis: boolean;
   // Diferenças vs FPG (do merge — players.json vs federados.json)
   hasDiffs: boolean;
@@ -170,11 +172,18 @@ export default function JogadoresListPage() {
   // Escalões: escolha múltipla (vazio = todos) — pedido de 30/11/2026, para
   // juntar vários escalões de uma vez (ex. procurar miúdos para convidar).
   const [escSet, setEscSet] = useState<Set<string>>(new Set());
-  const [clubFilter, setClubFilter] = useState<string>("ALL");
+  // Clubes: escolha múltipla (vazio = todos); a caixa junta um de cada vez e
+  // os escolhidos ficam em pílulas por baixo (clicar tira) — 30/11/2026.
+  const [clubSel, setClubSel] = useState<string[]>([]);
   const [anoMin, setAnoMin] = useState<string>("");  // ano de nascimento mínimo
   const [anoMax, setAnoMax] = useState<string>("");  // ano de nascimento máximo
   const [hcpMin, setHcpMin] = useState<string>("");
   const [hcpMax, setHcpMax] = useState<string>("");
+  const [sdMin, setSdMin] = useState<string>("");  // média dos últimos 5 SD
+  const [sdMax, setSdMax] = useState<string>("");
+  const [rondasMin, setRondasMin] = useState<string>("");     // rondas no total, pelo menos
+  const [rondasAnoMin, setRondasAnoMin] = useState<string>(""); // rondas este ano, pelo menos
+  const [metrosMin, setMetrosMin] = useState<string>("");     // jogou campo com ≥ X m (12 meses)
   const [hcpStatus, setHcpStatus] = useState<string>("ALL"); // "10"=Válido, etc.
   const [sex, setSex] = useState<"ALL" | "M" | "F">("ALL");
   const [tipo, setTipo] = useState<"ALL" | "1" | "2">("ALL"); // 1=Amador, 2=Pro
@@ -251,6 +260,7 @@ export default function JogadoresListPage() {
         roundsYear: ps?.roundsCurrentYear ?? f?.rounds_current_year ?? null,
         lastSD: ps?.lastSD ?? null,
         avgSD5: ps?.avgSD5 ?? null,
+        maxMeters12m: ps?.maxMeters12m ?? null,
         hasAnalysis: !!ps,
         hasDiffs: !!p._fpgDiffs,
         diffsText: buildDiffsText(p._fpgDiffs),
@@ -288,6 +298,7 @@ export default function JogadoresListPage() {
         roundsYear: null,
         lastSD: null,
         avgSD5: null,
+        maxMeters12m: null,
         hasAnalysis: false,
         hasDiffs: false,
         diffsText: "",
@@ -308,6 +319,12 @@ export default function JogadoresListPage() {
     const yMax = anoMax === "" ? null : Number(anoMax);
     const hMin = hcpMin === "" ? null : Number(hcpMin);
     const hMax = hcpMax === "" ? null : Number(hcpMax);
+    const sMin = sdMin === "" ? null : Number(sdMin);
+    const sMax = sdMax === "" ? null : Number(sdMax);
+    const clubs = clubSel.length ? new Set(clubSel) : null;
+    const rMin = rondasMin === "" ? null : Number(rondasMin);
+    const rAnoMin = rondasAnoMin === "" ? null : Number(rondasAnoMin);
+    const mMin = metrosMin === "" ? null : Number(metrosMin);
 
     // Pesquisa por palavras independentes — cada palavra tem de existir
     // no NOME ou no Nº FED (a caixa diz "NOME / Nº FED", logo só esses).
@@ -323,7 +340,7 @@ export default function JogadoresListPage() {
         if (!words.every(w => nameN.includes(w) || fed.includes(w))) return false;
       }
       if (escSet.size > 0 && !escSet.has(r.escalao)) return false;
-      if (clubFilter !== "ALL" && r.clubCode !== clubFilter) return false;
+      if (clubs && !clubs.has(r.clubCode)) return false;
       // Filtro por ano de nascimento (extrai do DOB "YYYY-MM-DD")
       if (yMin != null || yMax != null) {
         const year = r.dob ? Number(r.dob.slice(0, 4)) : null;
@@ -333,6 +350,11 @@ export default function JogadoresListPage() {
       }
       if (hMin != null && (r.hcp == null || r.hcp < hMin)) return false;
       if (hMax != null && (r.hcp == null || r.hcp > hMax)) return false;
+      if (sMin != null && (r.avgSD5 == null || r.avgSD5 < sMin)) return false;
+      if (sMax != null && (r.avgSD5 == null || r.avgSD5 > sMax)) return false;
+      if (rMin != null && (r.roundsTotal == null || r.roundsTotal < rMin)) return false;
+      if (rAnoMin != null && (r.roundsYear == null || r.roundsYear < rAnoMin)) return false;
+      if (mMin != null && (r.maxMeters12m == null || r.maxMeters12m < mMin)) return false;
       if (hcpStatus !== "ALL" && String(r.hcpStatusId) !== hcpStatus) return false;
       if (sex !== "ALL" && r.sex !== sex) return false;
       if (tipo !== "ALL" && String(r.typeId) !== tipo) return false;
@@ -349,7 +371,7 @@ export default function JogadoresListPage() {
       }
       return true;
     });
-  }, [rows, q, escSet, clubFilter, anoMin, anoMax, hcpMin, hcpMax, hcpStatus, sex, tipo, fedStatus, activosAnoOnly, jovensOnly, comSDOnly, diffsOnly, onlyPP, natFilter]);
+  }, [rows, q, escSet, clubSel, anoMin, anoMax, hcpMin, hcpMax, sdMin, sdMax, rondasMin, rondasAnoMin, metrosMin, hcpStatus, sex, tipo, fedStatus, activosAnoOnly, jovensOnly, comSDOnly, diffsOnly, onlyPP, natFilter]);
 
   /* Sort */
   const sorted = useMemo(() => {
@@ -433,9 +455,9 @@ export default function JogadoresListPage() {
   }, [rows]);
 
   const resetFilters = () => {
-    setQ(""); setEscSet(new Set()); setClubFilter("ALL");
+    setQ(""); setEscSet(new Set()); setClubSel([]);
     setAnoMin(""); setAnoMax("");
-    setHcpMin(""); setHcpMax(""); setHcpStatus("ALL");
+    setHcpMin(""); setHcpMax(""); setSdMin(""); setSdMax(""); setRondasMin(""); setRondasAnoMin(""); setMetrosMin(""); setHcpStatus("ALL");
     setSex("ALL"); setTipo("ALL"); setFedStatus("ALL");
     setActivosAnoOnly(false); setJovensOnly(false);
     setComSDOnly(false); setDiffsOnly(false); setNatFilter("ALL"); setOnlyPP(false);
@@ -485,12 +507,14 @@ export default function JogadoresListPage() {
         <FilterField label="CLUBE">
           <Select
             variant="filter"
-            value={clubFilter}
-            onChange={setClubFilter}
-            title="Filtrar por clube (ordenado por nº de jogadores)"
+            value=""
+            active={clubSel.length > 0}
+            onChange={v => { if (v === "ALL") setClubSel([]); else if (v && !clubSel.includes(v)) setClubSel([...clubSel, v]); }}
+            title="Juntar um clube de cada vez (ordenado por nº de jogadores); os escolhidos ficam por baixo"
           >
-            <option value="ALL">Todos</option>
-            {clubOptions.map(c => (
+            <option value="">{clubSel.length ? `+ Juntar clube (${clubSel.length} escolhido${clubSel.length > 1 ? "s" : ""})` : "Todos"}</option>
+            {clubSel.length > 0 && <option value="ALL">Todos (limpar)</option>}
+            {clubOptions.filter(c => !clubSel.includes(c.code)).map(c => (
               <option key={c.code} value={c.code}>{c.label}</option>
             ))}
           </Select>
@@ -508,6 +532,25 @@ export default function JogadoresListPage() {
             <NumberInput variant="filter" className="u-fl-1" step="0.1" value={hcpMin} onChange={setHcpMin} placeholder="-8" />
             <NumberInput variant="filter" className="u-fl-1" step="0.1" value={hcpMax} onChange={setHcpMax} placeholder="54" />
           </div>
+        </FilterField>
+
+        <FilterField label="MÉD. 5 SD (DO / AO)">
+          <div className="u-d-flex u-gap-4px" title="Média dos últimos 5 SD (só quem a tem calculada)">
+            <NumberInput variant="filter" className="u-fl-1" step="0.1" value={sdMin} onChange={setSdMin} placeholder="-5" />
+            <NumberInput variant="filter" className="u-fl-1" step="0.1" value={sdMax} onChange={setSdMax} placeholder="30" />
+          </div>
+        </FilterField>
+
+        <FilterField label="RONDAS MÍN. (TOTAL / ANO)">
+          <div className="u-d-flex u-gap-4px" title="Pelo menos este nº de rondas — no total e/ou este ano">
+            <NumberInput variant="filter" className="u-fl-1" min="0" value={rondasMin} onChange={setRondasMin} placeholder="total" />
+            <NumberInput variant="filter" className="u-fl-1" min="0" value={rondasAnoMin} onChange={setRondasAnoMin} placeholder="ano" />
+          </div>
+        </FilterField>
+
+        <FilterField label="JOGOU CAMPO ≥ METROS">
+          <NumberInput variant="filter" min="0" step="100" value={metrosMin} onChange={setMetrosMin} placeholder="ex. 5800"
+            title="Jogou pelo menos uma volta de 18 buracos, nos últimos 12 meses, num campo (tee jogado) com estes metros ou mais" />
         </FilterField>
 
         <FilterField label="ESTADO HCP">
@@ -545,6 +588,13 @@ export default function JogadoresListPage() {
         <FilterPillRow label="Escalão:" title="Escolha um ou vários escalões; «Todos» limpa" className="u-p-4px-8px u-mb-0"
           active={escSet} onChange={keys => setEscSet(new Set(keys))}
           items={escaloesPresentes.map(e => ({ key: e, label: e }))} />
+      )}
+
+      {/* ── Clubes escolhidos (clicar tira) ──────────────────── */}
+      {clubSel.length > 0 && (
+        <FilterPillRow label="Clubes:" title="Clicar num clube tira-o; «Todos» limpa" className="u-p-4px-8px u-mb-0"
+          active={clubSel} onChange={setClubSel}
+          items={clubSel.map(code => ({ key: code, label: clubOptions.find(c => c.code === code)?.label ?? code }))} />
       )}
 
       {/* ── Filtros avançados ────────────────────────────────── */}

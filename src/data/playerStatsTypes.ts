@@ -31,6 +31,9 @@ export interface PlayerStats {
   /** Nº de holes-in-one (gross 1 em par 3/4) nos scorecards do jogador.
    *  Gerado por enrich-players.js. Ausente em stats antigos → tratar como 0. */
   aces?: number;
+  /** Metros do campo mais comprido (tee jogado) numa volta de 18 nos últimos
+   *  12 meses (enrich-players.js, desde 30/11/2026). Ausente em stats antigos. */
+  maxMeters12m?: number | null;
 }
 
 export type PlayerStatsDb = Record<string, PlayerStats>;

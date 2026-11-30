@@ -116,11 +116,18 @@ function loadCanonicalCounts(fed) {
       let total = 0, thisYear = 0;
       const curYear = String(new Date().getFullYear());
       let lastDate = null;
+      // Campo mais comprido (metros do tee jogado) numa volta de 18 buracos nos
+      // últimos 12 meses — filtro «jogou campos com mais de X m» da /jogadores (30/11/2026).
+      let maxMeters12m = null;
+      const desde12m = Date.now() - 366 * 86400000;
       for (const c of courses) {
         for (const r of (c.rounds || [])) {
           total++;
           const date = r.date || "";
           if (date.endsWith(curYear)) thisYear++;
+          const m = Number(r.meters);
+          if (r.holeCount === 18 && Number.isFinite(m) && m > 0 && Number(r.dateSort) >= desde12m
+              && (maxMeters12m == null || m > maxMeters12m)) maxMeters12m = m;
           if (date) {
             const iso = date.split("-").reverse().join("-");
             if (!lastDate || iso > lastDate) lastDate = iso;
@@ -139,7 +146,7 @@ function loadCanonicalCounts(fed) {
           if (g[i] === 1 && (p[i] === 3 || p[i] === 4)) aces++;
         }
       }
-      return { total, thisYear, lastDate, aces };
+      return { total, thisYear, lastDate, aces, maxMeters12m };
     } catch (parseErr) {
       // JSON inválido (ex: truncado a meio por escrita interrompida).
       // Marcar como corrompido e seguir para o próximo candidato/fallback.
@@ -298,6 +305,7 @@ for (const fed of targetFeds) {
     hcpTrend, hcpDelta3m, formAlert,
     bestGross, bestSD12m: r(bestSD12m), avgGross5: r(avgGross5), avgGross20: r(raw.avgGross20),
     aces: canonical?.aces ?? 0,
+    maxMeters12m: canonical?.maxMeters12m ?? null,
   };
 
   // Histórico compacto de HCP (para o gráfico de evolução da /jogadores-por-ano).
