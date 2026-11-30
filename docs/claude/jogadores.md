@@ -71,7 +71,22 @@ existem para quem tem análise gerada (jogadores seguidos); quem não tem o valo
 sai da lista quando o filtro está preenchido. Ela recusou um filtro «não jogou o
 PJA» («não faz sentido»). Ordem: com «⭐ … no topo» ligado e ordem por Nome, os
 fixados de `constants/pinnedPlayers.ts` vêm primeiro (Manuel, Gastão, top 5 do
-Nacional de Jovens 2026 por escalão) e só depois o alfabético.
+Nacional de Jovens 2026 por escalão) e só depois o alfabético. Primeiro os
+**rapazes** de todos os escalões (Sub-10 → Sub-18), depois as **raparigas**
+(Sub-12 → Sub-18); dentro de cada escalão o top 5 vai pelo **HCP actual** (o mais
+baixo primeiro, sem HCP no fim, empate → lugar no Nacional). Pedidos dela a
+30/11/2026 («devia estar ordenado por hcp»; «as meninas podem ser todas depois dos
+meninos»); antes ia pelo lugar no Nacional, com as raparigas entre os rapazes.
+**Quem é fixado** (30/11/2026, «em vez dos 5 melhor do camp nacional, temos de
+incluir os 5 hcp mais baixos dos escalões... se coincidirem bom, senão ficam
+todos»): em cada escalão Sub-10 → Sub-18 e sexo, o top 5 do Nacional 2026 **mais**
+os 5 HCP mais baixos de hoje (`buildPins`, das linhas todas, antes dos filtros;
+federados activos; HCP 54 e «Sem HCP» não contam; empate no 5.º → entram todos).
+A ★ junto do nome diz a origem (`pages/jogadores/PinStar.tsx`, legenda ao lado do
+botão ⭐): **dourada** = top 5 do Nacional, **azul** = 5 HCP mais baixos, **verde** =
+os dois; quem não é fixado e tem análise local mantém a ★ cinzenta. **Sexo** passou
+de caixa de escolha a linha de botões («Sexo: Ambos · Masculino · Feminino»,
+`FilterPillRow single`), por baixo da do escalão (pedido dela, 30/11/2026).
 
 ### Lista `/jogadores` — activos e INACTIVOS (02/11/2026)
 

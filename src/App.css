@@ -4056,6 +4056,10 @@ table td.lb-col-divider {
   color: var(--text);
   box-sizing: border-box;
 }
+/* Estrela dos fixados na /jogadores — de onde vem (PinStar, constants/pinnedPlayers.ts) */
+.pin-star-nacional { color: var(--medal-gold); }
+.pin-star-hcp { color: var(--color-info); }
+.pin-star-ambos { color: var(--accent); }
 /* Cores M/F (tokens --badge-male/--badge-female) — estatísticas dos federados (/jogadores) */
 .c-male { color: var(--badge-male); }
 .c-female { color: var(--badge-female); }

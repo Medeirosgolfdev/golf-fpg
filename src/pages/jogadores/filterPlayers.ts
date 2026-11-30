@@ -18,7 +18,7 @@ import { hasRealPPHcp } from "../../data/federadosPPLoader";
 import { norm } from "../../utils/format";
 import { clubShort } from "../../utils/playerUtils";
 import { compareNullsLast, compareTextNullsLast } from "../../hooks/useSort";
-import { comparePinned } from "../../constants/pinnedPlayers";
+import { buildPins, comparePinned } from "../../constants/pinnedPlayers";
 import { ESC_ORDER_FULL as ESC_ORDER, isSeniorEscalao } from "../../constants/escaloes";
 
 export type SortKey = "name" | "hcp" | "club" | "escalao" | "ranking" | "rounds" | "aces";
@@ -250,13 +250,15 @@ export function filterAndSortPlayers<T extends ListPlayer>(
 
   // Ordenação com direcção (asc/desc) e ordem semântica para escalão
   const dir = f.sortDir === "asc" ? 1 : -1;
-  // Pin: Manuel, Gastão e o top 5 de cada escalão do Campeonato Nacional de
-  // Jovens (ver constants/pinnedPlayers.ts) flutuam para o topo, na ordem de
-  // PIN_RANK, quando ordenamos por Nome. Os restantes seguem a ordem normal.
+  // Pin: Manuel, Gastão e, em cada escalão, o top 5 do Nacional de Jovens mais
+  // os 5 HCP mais baixos (ver constants/pinnedPlayers.ts) flutuam para o topo
+  // quando ordenamos por Nome. O top de HCP sai da lista toda (antes dos
+  // filtros), para não mudar ao filtrar. Os restantes seguem a ordem normal.
   const pinActive = f.prioritizeJuniors && f.sortKey === "name";
+  const pins = pinActive ? buildPins(allPlayers) : null;
   return [...list].sort((a, b) => {
-    if (pinActive) {
-        const p = comparePinned(a.fed, b.fed);
+    if (pins) {
+        const p = comparePinned(a, b, pins);
         if (p) return p;
       }
     switch (f.sortKey) {

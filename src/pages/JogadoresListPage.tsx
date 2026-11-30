@@ -44,7 +44,8 @@ import {
   type PlayerStatsDb,
 } from "../data/playerStatsTypes";
 import { MANUEL_FED } from "../constants/manuel";
-import { comparePinned } from "../constants/pinnedPlayers";
+import { buildPins, comparePinned } from "../constants/pinnedPlayers";
+import PinStar, { PinStarLegenda } from "./jogadores/PinStar";
 import { useSort, compareNullsLast } from "../hooks/useSort";
 import SortableHdr from "../ui/SortableHdr";
 import SexBadge from "../ui/SexBadge";
@@ -60,7 +61,6 @@ import ExtLink from "../ui/ExternalLink";
 import { ESC_ORDER_FULL as ESC_ORDER } from "../constants/escaloes";
 import SearchInput from "../ui/SearchInput";
 import ErrorState from "../ui/ErrorState";
-import SexSelect from "../ui/SexSelect";
 import Select from "../ui/Select";
 import { MUTED } from "../ui/tableCells";
 import NumberInput from "../ui/NumberInput";
@@ -197,7 +197,7 @@ export default function JogadoresListPage() {
   // Nacionalidade: ALL (todos) · FOREIGN (só estrangeiros) · PT (sem estrangeiros)
   const [natFilter, setNatFilter] = useState<"ALL" | "FOREIGN" | "PT">("ALL");
   // Fixar no topo (ordenação por Nome) o Manuel, o Gastão e o top 5 de cada
-  // escalão do Campeonato Nacional de Jovens — ver constants/pinnedPlayers.ts.
+  // escalão do Nacional de Jovens + 5 HCP mais baixos — ver constants/pinnedPlayers.ts.
   // Ligado por defeito; "Limpar filtros" desliga-o → ordem alfabética pura.
   // Re-activável pelo chip ⭐.
   const [prioritizeDestaques, setPrioritizeDestaques] = useState(true);
@@ -373,20 +373,25 @@ export default function JogadoresListPage() {
     });
   }, [rows, q, escSet, clubSel, anoMin, anoMax, hcpMin, hcpMax, sdMin, sdMax, rondasMin, rondasAnoMin, metrosMin, hcpStatus, sex, tipo, fedStatus, activosAnoOnly, jovensOnly, comSDOnly, diffsOnly, onlyPP, natFilter]);
 
+  /* Fixados (⭐): Manuel, Gastão e, em cada escalão, o top 5 do Nacional de
+   * Jovens mais os 5 HCP mais baixos — escolhidos de TODAS as linhas (antes dos
+   * filtros), para a lista e a cor da estrela não mudarem ao filtrar. */
+  const pins = useMemo(() => buildPins(rows), [rows]);
+
   /* Sort */
   const sorted = useMemo(() => {
     const arr = filtered.slice();
     const dir = sortDir === "asc" ? 1 : -1;
     const str = (v: string | null | undefined) => (v || "").toLocaleLowerCase("pt-PT");
 
-    // Pin: Manuel, Gastão e o top 5 de cada escalão do Nacional de Jovens
-    // flutuam para o topo (na ordem de PIN_RANK) quando ordenamos por Nome.
-    // Os restantes mantêm a ordenação alfabética normal.
+    // Pin: os fixados flutuam para o topo quando ordenamos por Nome (rapazes
+    // e depois raparigas, escalão a escalão, cada um pelo HCP — ver
+    // comparePinned). Os restantes mantêm a ordem alfabética.
     const pinActive = prioritizeDestaques && sortKey === "name";
 
     arr.sort((a, b) => {
       if (pinActive) {
-        const p = comparePinned(a.fed, b.fed);
+        const p = comparePinned(a, b, pins);
         if (p) return p;
       }
       switch (sortKey) {
@@ -411,7 +416,7 @@ export default function JogadoresListPage() {
       }
     });
     return arr;
-  }, [filtered, sortKey, sortDir, prioritizeDestaques]);
+  }, [filtered, sortKey, sortDir, prioritizeDestaques, pins]);
 
   /* Paginação */
   // Paginação global (hooks/usePaged): volta à 1.ª página quando a lista filtrada/ordenada muda.
@@ -562,10 +567,6 @@ export default function JogadoresListPage() {
           </Select>
         </FilterField>
 
-        <FilterField label="SEXO">
-          <SexSelect variant="filter" value={sex} onChange={setSex} allValue="ALL" />
-        </FilterField>
-
         <FilterField label="AM / PRO">
           <Select variant="filter" value={tipo} onChange={v => setTipo(v as typeof tipo)}>
             <option value="ALL">Todos</option>
@@ -590,6 +591,14 @@ export default function JogadoresListPage() {
           items={escaloesPresentes.map(e => ({ key: e, label: e }))} />
       )}
 
+      {/* ── Sexo (botões; era uma caixa de escolha — pedido dela, 30/11/2026) ── */}
+      <FilterPillRow label="Sexo:" single allLabel="Ambos" className="u-p-4px-8px u-mb-0"
+        active={sex === "ALL" ? [] : [sex]} onChange={keys => setSex(keys[0] ?? "ALL")}
+        items={[
+          { key: "M", label: <><SexBadge sex="M" /> Masculino</> },
+          { key: "F", label: <><SexBadge sex="F" /> Feminino</> },
+        ]} />
+
       {/* ── Clubes escolhidos (clicar tira) ──────────────────── */}
       {clubSel.length > 0 && (
         <FilterPillRow label="Clubes:" title="Clicar num clube tira-o; «Todos» limpa" className="u-p-4px-8px u-mb-0"
@@ -606,7 +615,8 @@ export default function JogadoresListPage() {
         {ppMap.size > 0 && <ToggleChip checked={onlyPP} onChange={setOnlyPP} label="🏑 Só com HCP P&P" />}
         <ToggleChip checked={natFilter === "FOREIGN"} onChange={v => setNatFilter(v ? "FOREIGN" : "ALL")} label="🌍 Só estrangeiros" />
         <ToggleChip checked={natFilter === "PT"} onChange={v => setNatFilter(v ? "PT" : "ALL")} label="🇵🇹 Sem estrangeiros" />
-        <ToggleChip checked={prioritizeDestaques} onChange={setPrioritizeDestaques} label="⭐ Manuel, Gastão e top Nacional Jovens no topo" />
+        <ToggleChip checked={prioritizeDestaques} onChange={setPrioritizeDestaques} label="⭐ Manuel, Gastão e os melhores de cada escalão no topo" />
+        <PinStarLegenda />
       </div>
 
       {/* ── Tabela ───────────────────────────────────────────── */}
@@ -657,7 +667,7 @@ export default function JogadoresListPage() {
                     <td className="u-fw-500">
                       <PlayerLink fed={r.fed} name={r.name} title={`Abrir ficha de ${r.name} em nova janela`} />
                       {r.inactive && <Pill className="p-muted u-ml-4px" title="Já não é federado na FPG (estado federativo «Inativo»)">Inactivo</Pill>}
-                      {r.hasAnalysis && <span title="Análise local disponível" className="u-ml-4px u-op-0_6">★</span>}
+                      <PinStar pin={pins.get(r.fed)} hasAnalysis={r.hasAnalysis} />
                       {r.ppOnly && <span title="Só federado de Pitch & Putt (sem registo no golfe)" className="u-ml-4px u-op-0_7">🏑</span>}
                       {r.hasDiffs && (
                         <span

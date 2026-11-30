@@ -174,6 +174,23 @@ describe("filterAndSortPlayers", () => {
     expect(byHcp.map(p => p.fed)).toContain("52884");
   });
 
+  it("pin (⭐): rapazes antes das raparigas, cada escalão pelo HCP", () => {
+    // 54264 e 52815 = 1.º e 2.º Sub-10 M do Nacional; 42845 = 1.º Sub-18 M;
+    // 48971 = 1.ª Sub-12 F.
+    const list = [
+      mkPlayer({ fed: "48971", name: "Sub-12 F primeira", sex: "F", hcp: 1 }),
+      mkPlayer({ fed: "42845", name: "Sub-18 M primeiro", escalao: "Sub-18", hcp: 2 }),
+      mkPlayer({ fed: "54264", name: "Sub-10 M primeiro", escalao: "Sub-10", hcp: 9 }),
+      mkPlayer({ fed: "52815", name: "Sub-10 M segundo", escalao: "Sub-10", hcp: 4 }),
+      mkPlayer({ fed: "52884", name: "Manuel Goulartt Medeiros", hcp: 20 }),
+      mkPlayer({ fed: "11111", name: "Aaron Primeiro", escalao: "Sub-21", hcp: 0 }),
+    ];
+    const out = filterAndSortPlayers(list, defaultFilters({ prioritizeJuniors: true }), emptyCtx());
+    // Manuel primeiro (o HCP não conta entre grupos); Sub-10 M pelo HCP; os
+    // rapazes todos (até ao Sub-18) antes da Sub-12 F; os não fixados no fim.
+    expect(out.map(p => p.fed)).toEqual(["52884", "52815", "54264", "42845", "48971", "11111"]);
+  });
+
   it("sourceFilter separa análise vs cadastro (só em todos)", () => {
     const list = [
       mkPlayer({ fed: "1", name: "A", _source: "both" }),
