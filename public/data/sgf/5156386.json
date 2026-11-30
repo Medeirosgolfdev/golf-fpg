@@ -78,7 +78,7 @@
         {
           "pos": "1",
           "name": "Kinga Kusmierska",
-          "country": "PL",
+          "country": null,
           "club": "Armada Golf Club",
           "birthYear": 2007,
           "hcp": 0,
@@ -178,7 +178,7 @@
         {
           "pos": "2",
           "name": "Natalia Aparicio",
-          "country": "IT",
+          "country": null,
           "club": "Asolo Golf Club",
           "birthYear": 2007,
           "hcp": 0,
@@ -278,7 +278,7 @@
         {
           "pos": "3",
           "name": "Jessica Dyreskov",
-          "country": "DK",
+          "country": null,
           "club": "Hjortespring Golfklub",
           "birthYear": 2009,
           "hcp": -2.2,
@@ -378,7 +378,7 @@
         {
           "pos": "4",
           "name": "Havanna Torstensson",
-          "country": "SE",
+          "country": null,
           "club": "Halmstad Golfklubb",
           "birthYear": 2007,
           "hcp": -4.3,
@@ -478,7 +478,7 @@
         {
           "pos": "T5",
           "name": "Abigail May",
-          "country": "SQ",
+          "country": null,
           "club": "St Regulus",
           "birthYear": 2008,
           "hcp": 0,
@@ -578,7 +578,7 @@
         {
           "pos": "T5",
           "name": "Sofie Nooij",
-          "country": "NL",
+          "country": null,
           "club": "GC De Hoge Kleij",
           "birthYear": 2008,
           "hcp": 0,
@@ -678,7 +678,7 @@
         {
           "pos": "7",
           "name": "Adriana Garcia Terol",
-          "country": "ES",
+          "country": null,
           "club": "Sant Cugat",
           "birthYear": 2009,
           "hcp": 0,
@@ -777,108 +777,8 @@
         },
         {
           "pos": "T8",
-          "name": "Nagore Martinez",
-          "country": "ES",
-          "club": "Golf Sant Cugat",
-          "birthYear": 2008,
-          "hcp": 0,
-          "team": null,
-          "detailId": "gb43180588",
-          "toPar": 2,
-          "total": 218,
-          "roundGross": [
-            73,
-            71,
-            74
-          ],
-          "rounds": [
-            {
-              "day": 1,
-              "scores": [
-                5,
-                3,
-                4,
-                4,
-                5,
-                3,
-                4,
-                4,
-                4,
-                3,
-                4,
-                6,
-                5,
-                4,
-                3,
-                4,
-                4,
-                4
-              ],
-              "f9": 36,
-              "b9": 37,
-              "gross": 73,
-              "startingHole": 1
-            },
-            {
-              "day": 2,
-              "scores": [
-                5,
-                3,
-                4,
-                4,
-                5,
-                2,
-                4,
-                3,
-                4,
-                5,
-                4,
-                5,
-                4,
-                4,
-                2,
-                4,
-                4,
-                5
-              ],
-              "f9": 34,
-              "b9": 37,
-              "gross": 71,
-              "startingHole": 1
-            },
-            {
-              "day": 3,
-              "scores": [
-                5,
-                3,
-                4,
-                5,
-                6,
-                3,
-                5,
-                4,
-                3,
-                3,
-                4,
-                4,
-                4,
-                5,
-                3,
-                5,
-                4,
-                4
-              ],
-              "f9": 38,
-              "b9": 36,
-              "gross": 74,
-              "startingHole": 1
-            }
-          ]
-        },
-        {
-          "pos": "T8",
           "name": "Laetitia Leisinger",
-          "country": "DE",
+          "country": null,
           "club": "St. Leon-Rot",
           "birthYear": 2009,
           "hcp": 0,
@@ -978,7 +878,7 @@
         {
           "pos": "T8",
           "name": "Sara Nuessle",
-          "country": "DE",
+          "country": null,
           "club": "Golfclub Domäne Niederreutin",
           "birthYear": 2008,
           "hcp": 0,
@@ -1078,7 +978,7 @@
         {
           "pos": "T8",
           "name": "Anna Ludvová",
-          "country": "CZ",
+          "country": null,
           "club": "Golf Club Trinec",
           "birthYear": 2008,
           "hcp": 0,
@@ -1176,9 +1076,109 @@
           ]
         },
         {
+          "pos": "T8",
+          "name": "Nagore Martinez",
+          "country": null,
+          "club": "Golf Sant Cugat",
+          "birthYear": 2008,
+          "hcp": 0,
+          "team": null,
+          "detailId": "gb43180588",
+          "toPar": 2,
+          "total": 218,
+          "roundGross": [
+            73,
+            71,
+            74
+          ],
+          "rounds": [
+            {
+              "day": 1,
+              "scores": [
+                5,
+                3,
+                4,
+                4,
+                5,
+                3,
+                4,
+                4,
+                4,
+                3,
+                4,
+                6,
+                5,
+                4,
+                3,
+                4,
+                4,
+                4
+              ],
+              "f9": 36,
+              "b9": 37,
+              "gross": 73,
+              "startingHole": 1
+            },
+            {
+              "day": 2,
+              "scores": [
+                5,
+                3,
+                4,
+                4,
+                5,
+                2,
+                4,
+                3,
+                4,
+                5,
+                4,
+                5,
+                4,
+                4,
+                2,
+                4,
+                4,
+                5
+              ],
+              "f9": 34,
+              "b9": 37,
+              "gross": 71,
+              "startingHole": 1
+            },
+            {
+              "day": 3,
+              "scores": [
+                5,
+                3,
+                4,
+                5,
+                6,
+                3,
+                5,
+                4,
+                3,
+                3,
+                4,
+                4,
+                4,
+                5,
+                3,
+                5,
+                4,
+                4
+              ],
+              "f9": 38,
+              "b9": 36,
+              "gross": 74,
+              "startingHole": 1
+            }
+          ]
+        },
+        {
           "pos": "T12",
           "name": "Sofia Maier-Borst",
-          "country": "DE",
+          "country": null,
           "club": "Golfclub St. Leon-Rot ",
           "birthYear": 2008,
           "hcp": 0,
@@ -1278,7 +1278,7 @@
         {
           "pos": "T12",
           "name": "Kirra St-Laurent",
-          "country": "FR",
+          "country": null,
           "club": "Biarritz Le Phare",
           "birthYear": 2007,
           "hcp": 0,
@@ -1378,7 +1378,7 @@
         {
           "pos": "T12",
           "name": "Julie Frederiksen",
-          "country": "DK",
+          "country": null,
           "club": "Køge Golf Klub",
           "birthYear": 2008,
           "hcp": -1.5,
@@ -1478,7 +1478,7 @@
         {
           "pos": "T15",
           "name": "Ellie Lichtenhein",
-          "country": "EN",
+          "country": null,
           "club": "Buckinghamshire GC",
           "birthYear": 2009,
           "hcp": 0,
@@ -1578,7 +1578,7 @@
         {
           "pos": "T15",
           "name": "Benedicte Brent-Buchholz",
-          "country": "DK",
+          "country": null,
           "club": "Københavns Golf Klub",
           "birthYear": 2007,
           "hcp": -5.3,
@@ -1678,7 +1678,7 @@
         {
           "pos": "T17",
           "name": "Axelle Martin",
-          "country": "CH",
+          "country": null,
           "club": "Payerne",
           "birthYear": 2009,
           "hcp": 0,
@@ -1778,7 +1778,7 @@
         {
           "pos": "T17",
           "name": "Liva Krøl Andersen",
-          "country": "DK",
+          "country": null,
           "club": "Søllerød Golfklub",
           "birthYear": 2007,
           "hcp": -4.5,
@@ -1878,7 +1878,7 @@
         {
           "pos": "T19",
           "name": "Amanda Revuelta",
-          "country": "ES",
+          "country": null,
           "club": "Rshecc",
           "birthYear": 2008,
           "hcp": 0,
@@ -1978,7 +1978,7 @@
         {
           "pos": "T19",
           "name": "Eva Kristinsdóttir",
-          "country": "IS",
+          "country": null,
           "club": "Golfklubbar Mosfellsbæjar",
           "birthYear": 2007,
           "hcp": 0,
@@ -2078,7 +2078,7 @@
         {
           "pos": "T19",
           "name": "Lena Marie Geier",
-          "country": "DE",
+          "country": null,
           "club": "Golfresort Bad Griesbach",
           "birthYear": 2009,
           "hcp": 0,
@@ -2178,7 +2178,7 @@
         {
           "pos": "T19",
           "name": "Barbora Vinkler",
-          "country": "CZ",
+          "country": null,
           "club": "Golf Club Brno",
           "birthYear": 2008,
           "hcp": 0,
@@ -2278,7 +2278,7 @@
         {
           "pos": "T23",
           "name": "Liz Siyu",
-          "country": "ES",
+          "country": null,
           "club": "Lomas Bosque",
           "birthYear": 2009,
           "hcp": 0,
@@ -2378,7 +2378,7 @@
         {
           "pos": "T23",
           "name": "Noa Zocco",
-          "country": "IT",
+          "country": null,
           "club": "Asolo Golf Club",
           "birthYear": 2007,
           "hcp": 0,
@@ -2478,7 +2478,7 @@
         {
           "pos": "T23",
           "name": "Constanze-Louise Keferstein",
-          "country": "DE",
+          "country": null,
           "club": "Frankfurter Golfclub ",
           "birthYear": 2008,
           "hcp": 0,
@@ -2578,7 +2578,7 @@
         {
           "pos": "T23",
           "name": "Sophie Renner",
-          "country": "DE",
+          "country": null,
           "club": "Stuttgarter Golf Club Solitude",
           "birthYear": 2007,
           "hcp": 0,
@@ -2678,7 +2678,7 @@
         {
           "pos": "T23",
           "name": "Kristyna Malinova",
-          "country": "CZ",
+          "country": null,
           "club": "AGEL Golf Mstetice",
           "birthYear": 2007,
           "hcp": 0,
@@ -2778,7 +2778,7 @@
         {
           "pos": "T28",
           "name": "Angela Revuelta",
-          "country": "ES",
+          "country": null,
           "club": "Rshecc",
           "birthYear": 2010,
           "hcp": 0,
@@ -2878,7 +2878,7 @@
         {
           "pos": "T28",
           "name": "Róisín Scanlon",
-          "country": "IE",
+          "country": null,
           "club": "Woburn Golf Club",
           "birthYear": 2008,
           "hcp": 0,
@@ -2978,7 +2978,7 @@
         {
           "pos": "T28",
           "name": "Lily Reitter",
-          "country": "FR",
+          "country": null,
           "club": "Golf Club de Toulouse",
           "birthYear": 2009,
           "hcp": 0,
@@ -3078,7 +3078,7 @@
         {
           "pos": "T28",
           "name": "Ella Forss",
-          "country": "SE",
+          "country": null,
           "club": "Göteborgs Golf Klubb",
           "birthYear": 2007,
           "hcp": -3.2,
@@ -3178,7 +3178,7 @@
         {
           "pos": "T28",
           "name": "Ebba Mejer",
-          "country": "SE",
+          "country": null,
           "club": "Ljunghusens Golfklubb",
           "birthYear": 2008,
           "hcp": -2.6,
@@ -3278,7 +3278,7 @@
         {
           "pos": "T33",
           "name": "Isobel Kelly",
-          "country": "WL",
+          "country": null,
           "club": "Aberdovey",
           "birthYear": 2007,
           "hcp": 0,
@@ -3378,7 +3378,7 @@
         {
           "pos": "T33",
           "name": "Arianna Virik",
-          "country": "EN",
+          "country": null,
           "club": "Coventry Hearsall Golf Club",
           "birthYear": 2009,
           "hcp": 0,
@@ -3478,7 +3478,7 @@
         {
           "pos": "35",
           "name": "Almendra Campoverde",
-          "country": "ES",
+          "country": null,
           "club": "Centro Nacional de Golf",
           "birthYear": 2008,
           "hcp": 0,
@@ -3577,19 +3577,19 @@
         },
         {
           "pos": "T36",
-          "name": "Antonia Steiner",
-          "country": "DE",
-          "club": "GC Hubbelrath",
-          "birthYear": 2007,
-          "hcp": 0,
+          "name": "Olivia Holmberg",
+          "country": null,
+          "club": "Lidingö Golfklubb",
+          "birthYear": 2008,
+          "hcp": -3,
           "team": null,
-          "detailId": "gb43181980",
+          "detailId": "gb43183873",
           "toPar": 11,
           "total": 227,
           "roundGross": [
-            71,
-            78,
-            78
+            73,
+            74,
+            80
           ],
           "rounds": [
             {
@@ -3597,80 +3597,80 @@
               "scores": [
                 4,
                 3,
-                3,
+                5,
                 4,
                 5,
                 3,
                 4,
-                4,
-                5,
-                3,
-                4,
-                5,
+                6,
                 5,
                 3,
                 3,
                 4,
                 4,
-                5
+                3,
+                3,
+                5,
+                5,
+                4
               ],
-              "f9": 35,
-              "b9": 36,
-              "gross": 71,
+              "f9": 39,
+              "b9": 34,
+              "gross": 73,
               "startingHole": 10
             },
             {
               "day": 2,
               "scores": [
                 4,
+                4,
+                4,
                 3,
                 5,
                 3,
-                5,
+                4,
                 4,
                 5,
-                4,
-                6,
-                5,
+                3,
                 4,
                 5,
                 5,
-                5,
-                2,
                 4,
+                3,
+                5,
                 4,
                 5
               ],
-              "f9": 39,
-              "b9": 39,
-              "gross": 78,
+              "f9": 36,
+              "b9": 38,
+              "gross": 74,
               "startingHole": 1
             },
             {
               "day": 3,
               "scores": [
-                4,
-                3,
                 5,
+                2,
+                4,
+                4,
+                5,
+                4,
+                6,
+                6,
+                5,
+                4,
                 5,
                 6,
-                3,
-                5,
-                4,
-                5,
-                3,
-                5,
-                5,
-                4,
-                3,
                 4,
                 4,
+                2,
                 5,
-                5
+                5,
+                4
               ],
-              "f9": 40,
-              "b9": 38,
-              "gross": 78,
+              "f9": 41,
+              "b9": 39,
+              "gross": 80,
               "startingHole": 1
             }
           ]
@@ -3678,7 +3678,7 @@
         {
           "pos": "T36",
           "name": "Iiris Mätas",
-          "country": "EE",
+          "country": null,
           "club": "Rae Golfiklubi",
           "birthYear": 2009,
           "hcp": 0,
@@ -3777,19 +3777,19 @@
         },
         {
           "pos": "T36",
-          "name": "Olivia Holmberg",
-          "country": "SE",
-          "club": "Lidingö Golfklubb",
-          "birthYear": 2008,
-          "hcp": -3,
+          "name": "Antonia Steiner",
+          "country": null,
+          "club": "GC Hubbelrath",
+          "birthYear": 2007,
+          "hcp": 0,
           "team": null,
-          "detailId": "gb43183873",
+          "detailId": "gb43181980",
           "toPar": 11,
           "total": 227,
           "roundGross": [
-            73,
-            74,
-            80
+            71,
+            78,
+            78
           ],
           "rounds": [
             {
@@ -3797,80 +3797,80 @@
               "scores": [
                 4,
                 3,
-                5,
-                4,
-                5,
                 3,
                 4,
-                6,
                 5,
-                3,
                 3,
                 4,
                 4,
+                5,
                 3,
-                3,
+                4,
                 5,
                 5,
-                4
+                3,
+                3,
+                4,
+                4,
+                5
               ],
-              "f9": 39,
-              "b9": 34,
-              "gross": 73,
+              "f9": 35,
+              "b9": 36,
+              "gross": 71,
               "startingHole": 10
             },
             {
               "day": 2,
               "scores": [
                 4,
-                4,
-                4,
                 3,
                 5,
                 3,
-                4,
-                4,
-                5,
-                3,
-                4,
-                5,
                 5,
                 4,
-                3,
                 5,
+                4,
+                6,
+                5,
+                4,
+                5,
+                5,
+                5,
+                2,
+                4,
                 4,
                 5
               ],
-              "f9": 36,
-              "b9": 38,
-              "gross": 74,
+              "f9": 39,
+              "b9": 39,
+              "gross": 78,
               "startingHole": 1
             },
             {
               "day": 3,
               "scores": [
+                4,
+                3,
                 5,
-                2,
-                4,
-                4,
-                5,
-                4,
-                6,
-                6,
-                5,
-                4,
                 5,
                 6,
+                3,
+                5,
                 4,
-                4,
-                2,
+                5,
+                3,
                 5,
                 5,
-                4
+                4,
+                3,
+                4,
+                4,
+                5,
+                5
               ],
-              "f9": 41,
-              "b9": 39,
-              "gross": 80,
+              "f9": 40,
+              "b9": 38,
+              "gross": 78,
               "startingHole": 1
             }
           ]
@@ -3878,7 +3878,7 @@
         {
           "pos": "T39",
           "name": "Deniz Sapmaz",
-          "country": "TR",
+          "country": null,
           "club": "Atasehir Golf Club",
           "birthYear": 2009,
           "hcp": 0,
@@ -3978,7 +3978,7 @@
         {
           "pos": "T39",
           "name": "Lilly Speer",
-          "country": "DE",
+          "country": null,
           "club": "Paderborner Land Golf Club",
           "birthYear": 2008,
           "hcp": 0,
@@ -4078,7 +4078,7 @@
         {
           "pos": "T39",
           "name": "Johanna Janisch",
-          "country": "AT",
+          "country": null,
           "club": "GC Regau",
           "birthYear": 2007,
           "hcp": 0,
@@ -4178,7 +4178,7 @@
         {
           "pos": "T39",
           "name": "Filippa Runge",
-          "country": "SE",
+          "country": null,
           "club": "Hinton Golf Club",
           "birthYear": 2007,
           "hcp": 0,
@@ -4278,7 +4278,7 @@
         {
           "pos": "43",
           "name": "Daniela Montolio",
-          "country": "ES",
+          "country": null,
           "club": "Real Club de Golf el prat",
           "birthYear": 2008,
           "hcp": 0,
@@ -4377,108 +4377,8 @@
         },
         {
           "pos": "T44",
-          "name": "Yoo Jin Bae",
-          "country": "DE",
-          "club": "Golf Club St. Leon Rot",
-          "birthYear": 2009,
-          "hcp": 0,
-          "team": null,
-          "detailId": "gb43181772",
-          "toPar": 14,
-          "total": 230,
-          "roundGross": [
-            72,
-            79,
-            79
-          ],
-          "rounds": [
-            {
-              "day": 1,
-              "scores": [
-                4,
-                3,
-                4,
-                4,
-                5,
-                3,
-                4,
-                5,
-                4,
-                3,
-                4,
-                5,
-                4,
-                4,
-                4,
-                4,
-                4,
-                4
-              ],
-              "f9": 36,
-              "b9": 36,
-              "gross": 72,
-              "startingHole": 10
-            },
-            {
-              "day": 2,
-              "scores": [
-                4,
-                4,
-                4,
-                5,
-                5,
-                4,
-                4,
-                5,
-                5,
-                3,
-                5,
-                5,
-                3,
-                4,
-                2,
-                7,
-                5,
-                5
-              ],
-              "f9": 40,
-              "b9": 39,
-              "gross": 79,
-              "startingHole": 1
-            },
-            {
-              "day": 3,
-              "scores": [
-                4,
-                3,
-                4,
-                4,
-                5,
-                3,
-                4,
-                5,
-                7,
-                4,
-                5,
-                5,
-                5,
-                5,
-                2,
-                5,
-                4,
-                5
-              ],
-              "f9": 39,
-              "b9": 40,
-              "gross": 79,
-              "startingHole": 10
-            }
-          ]
-        },
-        {
-          "pos": "T44",
           "name": "Charlotte Bouquet",
-          "country": "FR",
+          "country": null,
           "club": "Bondues",
           "birthYear": 2008,
           "hcp": 0,
@@ -4578,7 +4478,7 @@
         {
           "pos": "T44",
           "name": "Maja Bohlin",
-          "country": "SE",
+          "country": null,
           "club": "Österåkers Golfklubb",
           "birthYear": 2010,
           "hcp": -2.3,
@@ -4677,8 +4577,108 @@
         },
         {
           "pos": "T44",
+          "name": "Yoo Jin Bae",
+          "country": null,
+          "club": "Golf Club St. Leon Rot",
+          "birthYear": 2009,
+          "hcp": 0,
+          "team": null,
+          "detailId": "gb43181772",
+          "toPar": 14,
+          "total": 230,
+          "roundGross": [
+            72,
+            79,
+            79
+          ],
+          "rounds": [
+            {
+              "day": 1,
+              "scores": [
+                4,
+                3,
+                4,
+                4,
+                5,
+                3,
+                4,
+                5,
+                4,
+                3,
+                4,
+                5,
+                4,
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "f9": 36,
+              "b9": 36,
+              "gross": 72,
+              "startingHole": 10
+            },
+            {
+              "day": 2,
+              "scores": [
+                4,
+                4,
+                4,
+                5,
+                5,
+                4,
+                4,
+                5,
+                5,
+                3,
+                5,
+                5,
+                3,
+                4,
+                2,
+                7,
+                5,
+                5
+              ],
+              "f9": 40,
+              "b9": 39,
+              "gross": 79,
+              "startingHole": 1
+            },
+            {
+              "day": 3,
+              "scores": [
+                4,
+                3,
+                4,
+                4,
+                5,
+                3,
+                4,
+                5,
+                7,
+                4,
+                5,
+                5,
+                5,
+                5,
+                2,
+                5,
+                4,
+                5
+              ],
+              "f9": 39,
+              "b9": 40,
+              "gross": 79,
+              "startingHole": 10
+            }
+          ]
+        },
+        {
+          "pos": "T44",
           "name": "Ella Ingebretsen",
-          "country": "NO",
+          "country": null,
           "club": "Stavanger Golfklubb",
           "birthYear": 2008,
           "hcp": -2.4,
@@ -4778,7 +4778,7 @@
         {
           "pos": "T48",
           "name": "Gemma Simeoni",
-          "country": "IT",
+          "country": null,
           "club": "Madonna Di Campiglio Golf Club",
           "birthYear": 2008,
           "hcp": 0,
@@ -4878,7 +4878,7 @@
         {
           "pos": "T48",
           "name": "Molly Rålin",
-          "country": "SE",
+          "country": null,
           "club": "Växjö Golfklubb",
           "birthYear": 2007,
           "hcp": -3.9,
@@ -4978,7 +4978,7 @@
         {
           "pos": "T48",
           "name": "Felicia Remahl",
-          "country": "SE",
+          "country": null,
           "club": "Vellinge Golfklubb",
           "birthYear": 2007,
           "hcp": -2,
@@ -5078,7 +5078,7 @@
         {
           "pos": "T51",
           "name": "Maya Burmann",
-          "country": "DE",
+          "country": null,
           "club": "GC St Leon Rot",
           "birthYear": 2007,
           "hcp": 0,
@@ -5178,7 +5178,7 @@
         {
           "pos": "T51",
           "name": "Laura Schedel",
-          "country": "DE",
+          "country": null,
           "club": "Schloss Guttenburg",
           "birthYear": 2008,
           "hcp": 0,
@@ -5278,7 +5278,7 @@
         {
           "pos": "T51",
           "name": "Alice Mårtensson",
-          "country": "SE",
+          "country": null,
           "club": "Halmstad Golfklubb",
           "birthYear": 2007,
           "hcp": -1.7,
@@ -5378,7 +5378,7 @@
         {
           "pos": "54",
           "name": "Olivia Andersson Törner",
-          "country": "SE",
+          "country": null,
           "club": "Haninge Golfklubb",
           "birthYear": 2008,
           "hcp": -0.5,
@@ -5478,7 +5478,7 @@
         {
           "pos": "T55",
           "name": "Guia Vittoria Acutis",
-          "country": "IT",
+          "country": null,
           "club": "Castelconturbia",
           "birthYear": 2008,
           "hcp": 0,
@@ -5578,7 +5578,7 @@
         {
           "pos": "T55",
           "name": "Julia Bauer",
-          "country": "AT",
+          "country": null,
           "club": "GC Adamstal",
           "birthYear": 2007,
           "hcp": 0,
@@ -5678,7 +5678,7 @@
         {
           "pos": "T55",
           "name": "Martine Sveum",
-          "country": "NO",
+          "country": null,
           "club": "Haga Golfklubb",
           "birthYear": 2008,
           "hcp": -1.1,
@@ -5778,7 +5778,7 @@
         {
           "pos": "58",
           "name": "Wilma Augustsson",
-          "country": "SE",
+          "country": null,
           "club": "Ringenäs Golfklubb",
           "birthYear": 2008,
           "hcp": -2.4,
@@ -5878,7 +5878,7 @@
         {
           "pos": "T59",
           "name": "Eva Kiri Fevzer",
-          "country": "SI",
+          "country": null,
           "club": "Arboretum",
           "birthYear": 2007,
           "hcp": 0,
@@ -5977,108 +5977,8 @@
         },
         {
           "pos": "T59",
-          "name": "Audur Bergrun Snorradottir",
-          "country": "IS",
-          "club": "Golf Club Mosfellsbær",
-          "birthYear": 2007,
-          "hcp": 0,
-          "team": null,
-          "detailId": "gb43181709",
-          "toPar": 20,
-          "total": 236,
-          "roundGross": [
-            76,
-            82,
-            78
-          ],
-          "rounds": [
-            {
-              "day": 1,
-              "scores": [
-                4,
-                3,
-                4,
-                4,
-                4,
-                4,
-                4,
-                5,
-                5,
-                2,
-                4,
-                6,
-                4,
-                4,
-                3,
-                6,
-                5,
-                5
-              ],
-              "f9": 37,
-              "b9": 39,
-              "gross": 76,
-              "startingHole": 10
-            },
-            {
-              "day": 2,
-              "scores": [
-                4,
-                4,
-                6,
-                4,
-                5,
-                3,
-                5,
-                4,
-                5,
-                5,
-                4,
-                5,
-                4,
-                6,
-                3,
-                4,
-                6,
-                5
-              ],
-              "f9": 40,
-              "b9": 42,
-              "gross": 82,
-              "startingHole": 10
-            },
-            {
-              "day": 3,
-              "scores": [
-                6,
-                3,
-                3,
-                4,
-                5,
-                2,
-                5,
-                4,
-                5,
-                4,
-                5,
-                6,
-                4,
-                6,
-                2,
-                5,
-                4,
-                5
-              ],
-              "f9": 37,
-              "b9": 41,
-              "gross": 78,
-              "startingHole": 10
-            }
-          ]
-        },
-        {
-          "pos": "T59",
           "name": "Iiris Ahti",
-          "country": "FI",
+          "country": null,
           "club": "Nordcenter Golf & Country Club",
           "birthYear": 2008,
           "hcp": 0,
@@ -6176,9 +6076,109 @@
           ]
         },
         {
+          "pos": "T59",
+          "name": "Audur Bergrun Snorradottir",
+          "country": null,
+          "club": "Golf Club Mosfellsbær",
+          "birthYear": 2007,
+          "hcp": 0,
+          "team": null,
+          "detailId": "gb43181709",
+          "toPar": 20,
+          "total": 236,
+          "roundGross": [
+            76,
+            82,
+            78
+          ],
+          "rounds": [
+            {
+              "day": 1,
+              "scores": [
+                4,
+                3,
+                4,
+                4,
+                4,
+                4,
+                4,
+                5,
+                5,
+                2,
+                4,
+                6,
+                4,
+                4,
+                3,
+                6,
+                5,
+                5
+              ],
+              "f9": 37,
+              "b9": 39,
+              "gross": 76,
+              "startingHole": 10
+            },
+            {
+              "day": 2,
+              "scores": [
+                4,
+                4,
+                6,
+                4,
+                5,
+                3,
+                5,
+                4,
+                5,
+                5,
+                4,
+                5,
+                4,
+                6,
+                3,
+                4,
+                6,
+                5
+              ],
+              "f9": 40,
+              "b9": 42,
+              "gross": 82,
+              "startingHole": 10
+            },
+            {
+              "day": 3,
+              "scores": [
+                6,
+                3,
+                3,
+                4,
+                5,
+                2,
+                5,
+                4,
+                5,
+                4,
+                5,
+                6,
+                4,
+                6,
+                2,
+                5,
+                4,
+                5
+              ],
+              "f9": 37,
+              "b9": 41,
+              "gross": 78,
+              "startingHole": 10
+            }
+          ]
+        },
+        {
           "pos": "T62",
           "name": "Imogen Hall",
-          "country": "EN",
+          "country": null,
           "club": "Trump International",
           "birthYear": 2009,
           "hcp": 0,
@@ -6278,7 +6278,7 @@
         {
           "pos": "T62",
           "name": "Daniella Sutor",
-          "country": "CZ",
+          "country": null,
           "club": "Golf Club Trinec",
           "birthYear": 2007,
           "hcp": 0,
@@ -6378,7 +6378,7 @@
         {
           "pos": "T62",
           "name": "Henriette Spilling Gjelten",
-          "country": "NO",
+          "country": null,
           "club": "Losby Golfklubb",
           "birthYear": 2007,
           "hcp": -2.9,
@@ -6478,7 +6478,7 @@
         {
           "pos": "T65",
           "name": "Cristina Garcia Gonzalez",
-          "country": "ES",
+          "country": null,
           "club": "Olimpico De Leon",
           "birthYear": 2009,
           "hcp": 0,
@@ -6578,7 +6578,7 @@
         {
           "pos": "T65",
           "name": "Maria Moczarska",
-          "country": "PL",
+          "country": null,
           "club": "Slaski Klub Golfowy",
           "birthYear": 2007,
           "hcp": 0,
@@ -6678,7 +6678,7 @@
         {
           "pos": "T65",
           "name": "Hanna Jelander",
-          "country": "SE",
+          "country": null,
           "club": "Kristianstads Golfklubb ",
           "birthYear": 2007,
           "hcp": -0.3,
@@ -6778,7 +6778,7 @@
         {
           "pos": "68",
           "name": "Rebecca Ann Náhliková",
-          "country": "SK",
+          "country": null,
           "club": "Hruba Borsa",
           "birthYear": 2007,
           "hcp": 0,
@@ -6878,7 +6878,7 @@
         {
           "pos": "69",
           "name": "Martyna Muchajer",
-          "country": "PL",
+          "country": null,
           "club": "GKG Zawarcie",
           "birthYear": 2007,
           "hcp": 0,
@@ -6978,7 +6978,7 @@
         {
           "pos": "70",
           "name": "Anastasia Back",
-          "country": "DE",
+          "country": null,
           "club": "Golfclub St. Leon-Rot ",
           "birthYear": 2008,
           "hcp": 0,
@@ -7078,7 +7078,7 @@
         {
           "pos": "71",
           "name": "Anna-Katharina Brehm",
-          "country": "DE",
+          "country": null,
           "club": "Golfclub Stolpe",
           "birthYear": 2007,
           "hcp": 0,
@@ -7178,7 +7178,7 @@
         {
           "pos": "72",
           "name": "Bryndis Agustsdottir",
-          "country": "IS",
+          "country": null,
           "club": "Akureyri Golf Club",
           "birthYear": 2009,
           "hcp": 0,
@@ -7278,7 +7278,7 @@
         {
           "pos": "73",
           "name": "Minna Strandqvist",
-          "country": "SE",
+          "country": null,
           "club": "Bokskogens Golfklubb",
           "birthYear": 2007,
           "hcp": 4.2,
@@ -7378,7 +7378,7 @@
         {
           "pos": "74",
           "name": "Aleksandra Buczkowska",
-          "country": "PL",
+          "country": null,
           "club": "Black Water Links Golf Club",
           "birthYear": 2008,
           "hcp": 0,
@@ -7478,7 +7478,7 @@
         {
           "pos": "75",
           "name": "Elsa Myhrinder",
-          "country": "SE",
+          "country": null,
           "club": "Landeryds Golfklubb",
           "birthYear": 2007,
           "hcp": 1.5,
@@ -7578,7 +7578,7 @@
         {
           "pos": "76",
           "name": "Karla Viola Mortensen",
-          "country": "DK",
+          "country": null,
           "club": "Hjortespring Golfklub",
           "birthYear": 2009,
           "hcp": 2,
@@ -7678,7 +7678,7 @@
         {
           "pos": "WD",
           "name": "Elena Juanas",
-          "country": "ES",
+          "country": null,
           "club": "Rshecc",
           "birthYear": 2008,
           "hcp": 0,
@@ -8042,10 +8042,10 @@
                   "name": "Róisín Scanlon"
                 },
                 {
-                  "name": "Antonia Steiner"
+                  "name": "Olivia Holmberg"
                 },
                 {
-                  "name": "Olivia Holmberg"
+                  "name": "Antonia Steiner"
                 }
               ]
             },
@@ -8356,10 +8356,10 @@
               "startHole": 1,
               "players": [
                 {
-                  "name": "Nagore Martinez"
+                  "name": "Sara Nuessle"
                 },
                 {
-                  "name": "Sara Nuessle"
+                  "name": "Nagore Martinez"
                 },
                 {
                   "name": "Yoo Jin Bae"
@@ -8778,10 +8778,10 @@
               "startHole": 1,
               "players": [
                 {
-                  "name": "Nagore Martinez"
+                  "name": "Laetitia Leisinger"
                 },
                 {
-                  "name": "Laetitia Leisinger"
+                  "name": "Nagore Martinez"
                 },
                 {
                   "name": "Liz Siyu"
@@ -8928,7 +8928,7 @@
       }
     }
   ],
-  "scrapedAt": "2026-11-04T02:43:45.540Z",
+  "scrapedAt": "2026-11-30T19:49:34.790Z",
   "competitionId": "5156386",
   "customer": "Svenska Golfförbundet"
 }
