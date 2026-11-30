@@ -57,6 +57,7 @@ import { useCampoTabs, manuelTeeNaProva, CampoDoCircuito } from "./fpgCourseTab"
 import ScoutProva from "../../ui/circuit/ScoutProva";
 import { currentField } from "./repeatersModel";
 import { soma, somaDe } from "../../utils/mathUtils";
+import type { EdicoesDaProva } from "../../ui/circuit/repetentes";
 
 /** Junta listas de links extra removendo repetidos pelo URL (a mesma página do
  *  clube pode vir do synthetic FEATURED e da config ao mesmo tempo). */
@@ -115,6 +116,9 @@ export interface TournamentDetailProps {
    *  Scout ficam com o field todo. Tem de devolver sempre o mesmo objecto para o
    *  mesmo torneio (o do shell faz cache). */
   playerFilter?: (t: Tournament) => Tournament;
+  /** As edições da prova (as da aba «Edições anteriores») — a coluna dos
+   *  repetentes nas Inscrições (`AdmissionsTab`, 30/11/2026). */
+  edicoes?: EdicoesDaProva;
 }
 
 /** Colunas do Resumo numa prova de fora: sem ESC/FED/TEE (não há federados). */
@@ -128,7 +132,7 @@ const kidsAccName = (row: MultiRoundRow) => (
   <span className="tourn-pname inline-flex items-center">{row.countryFlag} {row.name}<KidsLink nome={row.name} /></span>
 );
 
-function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, playersDB: playersDBIn, extraTabs: extraTabsIn, leadingTabs, roundDraws, roundLabels, siLabel, options: optionsIn, accShowCols: accShowColsIn, accExtraColumns, accHeader, accExtra, renderAccName: renderAccNameIn, drawHideCols, hideHeader: hideHeaderIn, synthDraws: synthDrawsIn, tabParam = "tab", defaultTab, playerFilter }: TournamentDetailProps) {
+function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, playersDB: playersDBIn, extraTabs: extraTabsIn, leadingTabs, roundDraws, roundLabels, siLabel, options: optionsIn, accShowCols: accShowColsIn, accExtraColumns, accHeader, accExtra, renderAccName: renderAccNameIn, drawHideCols, hideHeader: hideHeaderIn, synthDraws: synthDrawsIn, tabParam = "tab", defaultTab, playerFilter, edicoes }: TournamentDetailProps) {
   // ── Prova DE FORA da federação = sem federados. Um só sítio para as regras:
   //   · sem o cabeçalho FPG (a página-mãe tem o seu);
   //   · sem prever o draw da volta seguinte (a regra de emparelhamento é da FPG);
@@ -728,6 +732,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
               fpgUrl={tournament.ccode && tcodeFpg ? `https://scoring.fpg.pt/lists/tournAdmissions.aspx?ccode=${tournament.ccode}&tcode=${tcodeFpg}` : undefined}
               reservaLabel={featured?.reservaLabel}
               hcpActual={featured?.hcpActual}
+              edicoes={edicoes}
               tournamentEscalao={tournament.escalao || undefined}
               tournamentSex={sexoDaProva(tournament._tabLabel, tournament.escalao, tournament.name)}
               teeRule={teeRuleFor(tournament.ccode, tournament.tcode)}

@@ -123,6 +123,21 @@ describe("buildRepeaters", () => {
     const r = buildRepeaters({ current: semFed, previous: [{ id: "a", year: 2025, t: prevSemFed }], fedInfo });
     expect(r).toHaveLength(1);
   });
+
+  // 30/11/2026: a chave exacta (`playerKey`) deixava de fora quem hoje traz o
+  // federado e na edição anterior só o nome — agora é o `indexPlayers`.
+  it("casa por NOME quando hoje há federado e a edição anterior não o traz", () => {
+    const prevSemFed = torneio([jogador({ name: "ROCHA,João", fedCode: null })]);
+    const r = buildRepeaters({ current: hoje, previous: [{ id: "a", year: 2025, t: prevSemFed }], fedInfo });
+    expect(r.map((x) => x.fed)).toEqual(["48297"]);
+    expect(r[0].editions).toHaveLength(1);
+  });
+
+  it("um homónimo com OUTRO federado não é o mesmo jogador", () => {
+    const prevOutro = torneio([jogador({ name: "ROCHA,João", fedCode: "11111" })]);
+    const r = buildRepeaters({ current: hoje, previous: [{ id: "a", year: 2025, t: prevOutro }], fedInfo });
+    expect(r).toHaveLength(0);
+  });
 });
 
 describe("teeKnown — não fingir que se conhece o rating de um tee novo", () => {

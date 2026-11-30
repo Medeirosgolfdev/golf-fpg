@@ -23,6 +23,7 @@ import type { TournamentModel, RoundDrawData, TotalsNotice, TotalsExtraCol } fro
 import type { EscLookup } from "../../utils/playerUtils";
 import type { PlayersDB } from "../tournamentPrimitives";
 import type { TournamentDetailProps } from "../../pages/fpg/TournamentDetail";
+import type { EdicoesDaProva } from "./repetentes";
 
 /** Draw de uma volta numa divisão: só DADOS (`draw`, `results`, `playersDB`…),
  *  desenhados pelo DrawTab partilhado — ver `divisionPieces.tsx`. (Até 11/11/2026
@@ -83,6 +84,10 @@ export interface CircuitDetailSpec {
   drawHideCols?: TournamentDetailProps["drawHideCols"];
   /** Aviso próprio por cima do detalhe (ex.: «reconstruído das voltas dos nossos»). */
   intro?: React.ReactNode;
+  /** As edições da prova, quando é a PÁGINA que as sabe (a /FPG: clube + família
+   *  do nome — `fpgPastEditions.tsx`); sem elas, as irmãs da `editionKey` do shell.
+   *  Alimentam a coluna dos repetentes nas Inscrições (30/11/2026). */
+  edicoes?: EdicoesDaProva;
 }
 
 /** Secções possíveis no detalhe (cada uma só aparece se tiver dados). */

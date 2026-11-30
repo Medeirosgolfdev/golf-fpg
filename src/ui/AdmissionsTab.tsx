@@ -14,7 +14,7 @@
 
 import { useContext, useMemo, useState, type ReactNode } from "react";
 import type { FpgAdmissions, FpgAdmissionPlayer } from "../data/nacional2026Loader";
-import { fmtHcp, escalaoAtDate, birthYearOf, isRecentHours, fmtDatePt, todayIso, fmtSignTipo } from "../utils/format";
+import { fmtHcp, escalaoAtDate, birthYearOf, isRecentHours, fmtDatePt, todayIso, fmtSignTipo, fmtOrd } from "../utils/format";
 import { formatPlayerName } from "../utils/playerUtils";
 import { MANUEL_FED } from "../constants/manuel";
 import { TournPName, TeeDot } from "./tournamentPrimitives";
@@ -37,6 +37,8 @@ import { formaMedia, nivelPoucoSeguro, type ScoutFile, type JuniorScout } from "
 import { getTierLabel, type TierKey } from "../pages/kids2/juniorCalc";
 import ExtLink from "./ExternalLink";
 import { MUTED } from "./tableCells";
+import { useRepetentes } from "../hooks/useRepetentes";
+import type { EdicoesDaProva, Participacao } from "./circuit/repetentes";
 
 interface Props {
   admissions: FpgAdmissions;
@@ -76,6 +78,35 @@ interface Props {
    *  uma ficha — circuitos de fora, onde a inscrição só traz nome e cidade
    *  (USKids, 30/10/2026). */
   kidsCols?: boolean;
+  /** As edições da prova (as da aba «Edições anteriores») → coluna «Edições ant.»:
+   *  quem já jogou uma edição anterior, em qualquer escalão (30/11/2026). Sem
+   *  repetentes a coluna não aparece. */
+  edicoes?: EdicoesDaProva;
+}
+
+/** Uma participação numa edição anterior, em texto: «2025 · Sub 12 · 227». */
+function fmtParticipacao(x: Participacao): string {
+  return [String(x.year || "?"), x.division, x.total != null ? String(x.total) : "sem cartão"].filter(Boolean).join(" · ");
+}
+
+/** Linha do tooltip, com o lugar (no escalão) e as voltas de quem não acabou. */
+function fmtParticipacaoLonga(x: Participacao): string {
+  const voltas = x.total != null && x.voltas < x.voltasProva ? ` (${x.voltas} de ${x.voltasProva} voltas)` : "";
+  const lugar = x.pos != null ? ` · ${fmtOrd(x.pos)}` : "";
+  return `${fmtParticipacao(x)}${x.total != null ? " pancadas" : ""}${voltas}${lugar}${x.label ? ` — ${x.label}` : ""}`;
+}
+
+/** Célula «Edições ant.»: a última participação e «+N» das outras; todas no tooltip. */
+function CelRepetente({ ps }: { ps: Participacao[] }) {
+  if (!ps.length) return MUTED;
+  const [ult, ...outras] = ps;
+  const incompleta = ult.total != null && ult.voltas < ult.voltasProva;
+  return (
+    <span className="u-ws-nowrap" title={ps.map(fmtParticipacaoLonga).join("\n")}>
+      {fmtParticipacao(ult)}{incompleta && <span className="c-muted"> ({ult.voltas}v)</span>}
+      {outras.length > 0 && <span className="c-muted"> +{outras.length}</span>}
+    </span>
+  );
 }
 
 /** Coluna própria (ordenável) da AdmissionsTab. */
@@ -120,12 +151,13 @@ const TIER_ORDEM: TierKey[] = ["elite", "strong", "solid", "developing", "beginn
 const NO_COLS: AdmissionsExtraCol[] = [];
 const NO_HIDE: NonNullable<Props["hideCols"]> = {};
 const NO_NAMES: string[] = [];
+const NO_PARTS: Participacao[] = [];
 
 export default function AdmissionsTab({
   admissions, playersDB, date, fpgUrl,
   tournamentEscalao, tournamentSex, hidePostCols, teeRule,
   extraCols: extraColsProp = NO_COLS, hideCols = NO_HIDE, recentHours = 48, removidos = NO_NAMES, infoExtra, reservaLabel, posContent,
-  hcpActual = false, kidsCols = false,
+  hcpActual = false, kidsCols = false, edicoes,
 }: Props) {
   // A MESMA barra de filtros do scorecard e do draw (13/10/2026 — «tudo igual»).
   const [pFilter, setPFilter] = useState<PlayerFilter>(EMPTY_FILTER);
@@ -154,6 +186,18 @@ export default function AdmissionsTab({
   }, [scout, players, kidsMap]);
   // A data do Kids 2 pela regra comum (src/data/kidsDob.ts — a mesma do Draw e do Resumo).
   const kidsDobOf = useMemo(() => makeKidsDobLookup(kidsMap, scout), [kidsMap, scout]);
+  // Repetentes: as participações de cada inscrito nas edições anteriores da prova
+  // (todas as divisões — `ui/circuit/repetentes.ts`).
+  const repetentes = useRepetentes(edicoes);
+  const partsOf = useMemo(() => {
+    const m = new Map<string, Participacao[]>();
+    if (!repetentes) return m;
+    for (const p of players) {
+      const ps = repetentes(p.fed, p.nome);
+      if (ps.length) m.set(scoutKey(p), ps);
+    }
+    return m;
+  }, [repetentes, players]);
   const extraCols = useMemo<AdmissionsExtraCol[]>(() => {
     const cols = [...extraColsProp];
     if (hcpActual) cols.push({
@@ -161,6 +205,16 @@ export default function AdmissionsTab({
       sort: (p) => (p.fed ? fedHcp.get(p.fed) : undefined) ?? null,
       cell: (p) => fmtHcp(p.fed ? fedHcp.get(p.fed) : undefined),
     });
+    if (partsOf.size > 0) {
+      const ps = (p: FpgAdmissionPlayer) => partsOf.get(scoutKey(p)) ?? NO_PARTS;
+      cols.push({
+        key: "repetente", label: "Edições ant.", dir: "desc",
+        title: "Já jogou uma edição anterior desta prova (em qualquer escalão): a última — ano · escalão · pancadas — e «+N» edições mais. O lugar e as outras edições ficam no tooltip.",
+        // Mais edições primeiro; entre iguais, a mais recente.
+        sort: (p) => { const x = ps(p); return x.length ? x.length * 10000 + x[0].year : null; },
+        cell: (p) => <CelRepetente ps={ps(p)} />,
+      });
+    }
     if (kidsCols && scoutOf.size > 0) {
       const sc = (p: FpgAdmissionPlayer) => scoutOf.get(scoutKey(p));
       const sem = MUTED;
@@ -177,7 +231,7 @@ export default function AdmissionsTab({
       );
     }
     return cols;
-  }, [hcpActual, extraColsProp, fedHcp, kidsCols, scoutOf]);
+  }, [hcpActual, extraColsProp, fedHcp, kidsCols, scoutOf, partsOf]);
   const { sortKey, sortDir, toggleSort } = useSort<SortKey>("pos", "asc", {
     pts: "desc", ...Object.fromEntries(extraCols.filter(c => c.dir).map(c => [`x:${c.key}`, c.dir!])),
   });
@@ -468,6 +522,7 @@ export default function AdmissionsTab({
 
   const effDate = date ?? admissions.date ?? null;
   const recentes = players.filter(p => p.status !== "desistente" && isNovo(p));
+  const nRepetentes = players.filter(p => p.status !== "desistente" && partsOf.has(scoutKey(p))).length;
   const nPost = hidePostCols ? 0 : 3 - (hide.vac ? 1 : 0) - (hide.registo ? 1 : 0);
 
   const prefixHeaderCells = (
@@ -508,6 +563,7 @@ export default function AdmissionsTab({
           ? <span>{filtered.length !== players.length ? `${filtered.length}/${players.length}` : players.length} convocados · {confirmedCount} inscritos{reservasCount > 0 && ` · ${reservasCount} por inscrever`}{desistentesCount > 0 && ` · ${desistentesCount} desinscreveram-se`}</span>
           : <span>{filtered.length !== players.length ? `${filtered.length}/${players.length}` : players.length} jog · {confirmedCount} confirmados{reservasCount > 0 && (reservaLabel ? ` · ${reservasCount} em ${reservaLabel}` : ` · ${reservasCount} pendentes`)}{desistentesCount > 0 && ` · ${desistentesCount} desinscreveram-se`}</span>}
         {effDate && <span>· início {fmtDatePt(effDate)}</span>}
+        {nRepetentes > 0 && <span title="Inscritos (sem os que se desinscreveram) que já jogaram uma edição anterior desta prova, em qualquer escalão — coluna «Edições ant.»">· {nRepetentes} {nRepetentes === 1 ? "já jogou uma edição anterior" : "já jogaram edições anteriores"}</span>}
         {admissions.status && <span className={`chip${/fechad/i.test(admissions.status) ? " chip-fechado" : ""}`} title="Estado FPG">{admissions.status}</span>}
         {infoExtra}
         {fpgUrl && (

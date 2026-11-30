@@ -25,6 +25,7 @@ import { parsePos, temCartao } from "../../utils/classificacao";
 import { playerIdentity } from "../../data/model/identity";
 import type { PlayerIdentity } from "../../data/model/types";
 import { soma } from "../../utils/mathUtils";
+import { indexPlayers } from "../../utils/playerKey";
 
 /** Uma volta jogada por um repetente numa edição anterior. */
 export interface RepeaterRound {
@@ -418,9 +419,20 @@ export function buildRepeaters(input: BuildRepeatersInput): Repeater[] {
     medianaPorEdicao.set(id, m);
   }
 
+  // Quem é quem em cada edição: federado-senão-nome com as guardas de homónimos
+  // (`indexPlayers`). A chave exacta (`playerKey`) não casava quem hoje traz o
+  // federado e lá só o nome (estrangeiros, listas copiadas de PDF — 30/11/2026).
+  const quemPorEdicao = previous.map(({ id, t }) => ({
+    id, quem: indexPlayers((t.players || []).filter((p) => p?.name), (p) => (p as Player).fedCode, (p) => p.name),
+  }));
   const out: Repeater[] = [];
   for (const f of field) {
-    const editions = hist.get(playerKey(f.fed, f.name)) ?? [];
+    const editions: RepeaterEdition[] = [];
+    for (const { id, quem } of quemPorEdicao) {
+      const p = quem.get(f.fed, f.name);
+      const ed = p ? hist.get(playerKey((p as Player).fedCode, p.name))?.find((e) => e.id === id) : undefined;
+      if (ed) editions.push(ed);
+    }
     if (!editions.length && !input.todos) continue;
     editions.sort((a, b) => b.year - a.year);
     // O federado para o índice e a forma WHS (o histórico desta prova já casou

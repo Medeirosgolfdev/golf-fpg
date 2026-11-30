@@ -17,6 +17,7 @@
 import type { Tournament } from "../../data/fpgTypes";
 import type { CircuitEntry, CircuitDivision } from "../../ui/circuit/types";
 import type { PlayersDB } from "../../ui/tournamentPrimitives";
+import type { EdicoesDaProva } from "../../ui/circuit/repetentes";
 import { tournamentFamilyKey, matchDivision } from "../../ui/circuit/pastEditions";
 import { abasDeEdicoes, abaScout } from "../../ui/circuit/abasComuns";
 import ScoutProva from "../../ui/circuit/ScoutProva";
@@ -279,8 +280,14 @@ export function fpgPastEditionsTabs(
   // sobre elas que o Scout cruza o field de hoje.
   const curId = `${current.ccode}-${current.tcode}`;
   const previous = entries
-    .filter((e) => e.id !== curId && e.divisions?.[0]?.results)
-    .map((e) => ({ id: e.id, year: e.year ?? 0, t: e.divisions![0].results as Tournament }))
+    // TODAS as divisões de cada edição (30/11/2026): a prova conjunta «U21 & U16»
+    // parte-se em duas (`porEscalao`) e o Scout só via a 1.ª — os de Sub 16 ficavam
+    // de fora. Cada divisão é uma edição à parte, com o escalão no rótulo (como no
+    // `ScoutDoCircuito` com `scoutMatch`).
+    .filter((e) => e.id !== curId)
+    .flatMap((e) => (e.divisions ?? []).filter((d) => d.results).map((d, _i, ds) => (ds.length > 1
+      ? { id: `${e.id}:${d.key}`, year: e.year ?? 0, t: d.results as Tournament, label: d.tabLabel || d.escalao || null }
+      : { id: e.id, year: e.year ?? 0, t: d.results as Tournament })))
     .sort((a, b) => b.year - a.year);
   // A definição das abas (chave, nome, ≥2 edições, protecção contra erros) é a
   // de `ui/circuit/abasComuns` — a mesma do CircuitShell. Daqui só saem as
@@ -294,4 +301,23 @@ export function fpgPastEditionsTabs(
     <ScoutProva current={current} previous={previous} h2hManuel={H2H_DO_INDICE.get(index)} escalaoProva={current.escalao ?? null} playersDB={playersDB} />,
   ));
   return tabs.length ? tabs : undefined;
+}
+
+/**
+ * As edições da prova aberta para a coluna dos repetentes nas Inscrições
+ * (30/11/2026) — a MESMA identidade da aba «Edições anteriores» (clube + família
+ * do nome, com os aliases curados), com todas as edições da família e todos os
+ * escalões: quais são anteriores decide-o `edicoesAnteriores`, pela data. A de
+ * hoje entra sempre (é ela que diz «antes de quando»). Sem outra edição, nada.
+ */
+export function fpgEdicoesDaProva(
+  index: Map<string, CircuitEntry[]>,
+  current: Tournament | null | undefined,
+): EdicoesDaProva | undefined {
+  if (!current) return undefined;
+  const k = editionKey(current);
+  const entries = (k && index.get(k)) || [];
+  const currentId = `${current.ccode}-${current.tcode}`;
+  if (!entries.some((e) => e.id !== currentId)) return undefined;
+  return { editions: entries.some((e) => e.id === currentId) ? entries : [toEntry(current), ...entries], currentId };
 }

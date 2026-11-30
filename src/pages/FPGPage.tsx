@@ -52,7 +52,7 @@ import {
   type SeriesKey, URL_TO_FILTER, URL_TO_NAV, NAV_TO_URL, FILTER_TO_URL, INSCRITOS_SHORTCUTS,
   clubesCtRedirect,
 } from "./fpg/routes";
-import { buildFpgEditionsIndex, fpgPastEditionsTabs } from "./fpg/fpgPastEditions";
+import { buildFpgEditionsIndex, fpgPastEditionsTabs, fpgEdicoesDaProva } from "./fpg/fpgPastEditions";
 import { fpgOmRankingTabs } from "./fpg/fpgOmRanking";
 import { fpgMatchplayTabs, useFpgMatchplay, type FpgMatchplayData } from "./fpg/fpgMatchplay";
 import { clubesLeadingTabs, CLUBES_DEFAULT_TAB } from "./fpg/fpgClubes";
@@ -333,6 +333,7 @@ function Content() {
           escLookup, playersDB,
           leadingTabs: clubesLeadingTabs(orig, playersDB), defaultTab: CLUBES_DEFAULT_TAB,
           extraTabs: fpgExtraTabs(editionsIndex, t, playersDB, matchplayData),
+          edicoes: fpgEdicoesDaProva(editionsIndex, t),
         };
       }
     });
@@ -354,7 +355,8 @@ function Content() {
     // ScoutProva). A config não define editionKey.
     for (const e of ents) for (const d of e.divisions ?? []) {
       const t = d.results!;
-      d.detail = { escLookup, playersDB, extraTabs: fpgExtraTabs(editionsIndex, t, playersDB, matchplayData) };
+      // As edições da prova também para a coluna dos repetentes nas Inscrições (30/11/2026).
+      d.detail = { escLookup, playersDB, extraTabs: fpgExtraTabs(editionsIndex, t, playersDB, matchplayData), edicoes: fpgEdicoesDaProva(editionsIndex, t) };
     }
     return ents;
   }, [isClubesView, clubesShell, isJovensView, jovensGroups, shellGroups, escLookup, playersDB, editionsIndex, matchplayData]);

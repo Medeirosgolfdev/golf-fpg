@@ -70,6 +70,7 @@ import Select from "../Select";
 import { ToggleChip } from "../FilterField";
 import { toggleSet, soma, somaDe } from "../../utils/mathUtils";
 import { Tint } from "../DataStyle";
+import type { EdicoesDaProva } from "./repetentes";
 
 // ── Helpers ─────────────────────────────────────────────────────────── //
 
@@ -196,14 +197,15 @@ function applyToggles(
 }
 
 // ── Inscrições: o AdmissionsTab partilhado (o mesmo da FPG/Drive) ──
-function DivisionAdmissions({ admissions, date, extraCols }: { admissions: FpgAdmissions; date?: string; extraCols?: AdmissionsExtraCol[] }) {
+function DivisionAdmissions({ admissions, date, extraCols, edicoes }: { admissions: FpgAdmissions; date?: string; extraCols?: AdmissionsExtraCol[]; edicoes?: EdicoesDaProva }) {
   const ps = admissions.players ?? [];
   // VAC/Registo/Status só quando a fonte os tem (a FPG tem; Espanha não).
   const hidePostCols = !ps.some(p => p.vac != null || p.dataInscricao);
   // Circuitos de fora: a inscrição só traz nome e cidade — o Kids 2 completa.
   // Sem VAC na fonte (Itália: só a data de inscrição) → sem a coluna vazia.
   const hideCols = ps.some(p => p.vac != null) ? undefined : { vac: true };
-  return <AdmissionsTab admissions={admissions} date={date} hidePostCols={hidePostCols} hideCols={hideCols} extraCols={extraCols} kidsCols />;
+  // Repetentes (30/11/2026): as edições da prova, as mesmas da aba «Edições anteriores».
+  return <AdmissionsTab admissions={admissions} date={date} hidePostCols={hidePostCols} hideCols={hideCols} extraCols={extraCols} kidsCols edicoes={edicoes} />;
 }
 
 // ── Componente principal ──────────────────────────────────────────────
@@ -483,6 +485,36 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
     ? totalsDivisionView(curDiv, { name: cur.name, date: cur.dateStart, campo: cur.course })
     : null), [curDiv, cur, delega]);
 
+  // ── Tab "Edições anteriores" (embutida, keyed por config.editionKey) ──────
+  // O shell tem TODAS as entradas (todos os anos) em memória, cada uma com o
+  // seu `loadDivisions` lazy → basta agrupar as irmãs (mesma `editionKey`) e
+  // entregá-las ao componente partilhado. Só se mostra com ≥2 edições (uma só
+  // não tem com que comparar). Construída aqui uma vez e entregue às duas vias:
+  // trailing-tab (TournamentDetail) e argumento de `renderFull` (TournamentDetail).
+  const { editionKey, seasonKey, matchDivision: matchDiv, scoutDivisions, scoutTCode } = config;
+  const curDivLabel = curDiv ? (curDiv.tabLabel || curDiv.escalao || "") : "";
+  // ⚠ `siblings` MEMOIZADO: sem isto o array era recriado a cada render e o
+  // useEffect do CircuitPastEditionsTab (dep em `editions`) recarregava em loop.
+  // Pool das irmãs: o `pastEditionsPool` integral quando a página o fornece
+  // (Drive filtra `entries` por ano/série/região → sem isto a tab só via as
+  // edições do filtro actual), senão as próprias `entries`. Fallback também
+  // quando o pool ainda está vazio (a carregar) — `[] ?? entries` daria `[]`.
+  const editionsSource = pastEditionsPool && pastEditionsPool.length ? pastEditionsPool : entries;
+  const pastEditionsSiblings = useMemo(() => {
+    if (!cur || !editionKey) return null;
+    const k = editionKey(cur);
+    if (!k) return null;
+    const sib = editionsSource.filter((e) => editionKey(e) === k);
+    // A prova por disputar pode não estar no pool (a /drive só lá põe as
+    // jogadas): entra na mesma, para as edições anteriores aparecerem antes de
+    // se jogar (decisão de 20/10/2026).
+    if (!sib.some((e) => e.id === cur.id)) sib.unshift(cur);
+    return sib.length >= 2 ? sib : null;
+  }, [cur, editionsSource, editionKey]);
+  // As mesmas edições para a coluna dos repetentes nas Inscrições (30/11/2026).
+  const edicoesDaProva = useMemo(() => (cur && pastEditionsSiblings ? { editions: pastEditionsSiblings, currentId: cur.id } : undefined),
+    [cur, pastEditionsSiblings]);
+
   // ── Leaderboard com toggles aplicados ───────────────────────────────
   const baseTourn = curDiv?.results ?? totalsView?.tournament ?? null;
 
@@ -492,7 +524,8 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
       leadingTabs.push({
         key: "inscritos",
         label: sectionLabel("inscritos"),
-        content: <DivisionAdmissions admissions={curDiv.admissions} date={cur?.dateStart ?? cur?.dateEnd} extraCols={curDiv.admissionsExtraCols} />,
+        content: <DivisionAdmissions admissions={curDiv.admissions} date={cur?.dateStart ?? cur?.dateEnd} extraCols={curDiv.admissionsExtraCols}
+          edicoes={curDiv.detail?.edicoes ?? edicoesDaProva} />,
       });
     }
     // Desenho próprio da página sem resultados (destaques de live scoring do
@@ -521,32 +554,6 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
   // NOME do parâmetro (a /uskids usa «rt»). Antes passava `tabKey`/`onTabKey`,
   // que o detalhe já não lê — o `&rt=scout` nunca lá chegava (10/11/2026).
   const tabParamName = config.tabParam ?? "tab";
-  // ── Tab "Edições anteriores" (embutida, keyed por config.editionKey) ──────
-  // O shell tem TODAS as entradas (todos os anos) em memória, cada uma com o
-  // seu `loadDivisions` lazy → basta agrupar as irmãs (mesma `editionKey`) e
-  // entregá-las ao componente partilhado. Só se mostra com ≥2 edições (uma só
-  // não tem com que comparar). Construída aqui uma vez e entregue às duas vias:
-  // trailing-tab (TournamentDetail) e argumento de `renderFull` (TournamentDetail).
-  const { editionKey, seasonKey, matchDivision: matchDiv, scoutDivisions, scoutTCode } = config;
-  const curDivLabel = curDiv ? (curDiv.tabLabel || curDiv.escalao || "") : "";
-  // ⚠ `siblings` MEMOIZADO: sem isto o array era recriado a cada render e o
-  // useEffect do CircuitPastEditionsTab (dep em `editions`) recarregava em loop.
-  // Pool das irmãs: o `pastEditionsPool` integral quando a página o fornece
-  // (Drive filtra `entries` por ano/série/região → sem isto a tab só via as
-  // edições do filtro actual), senão as próprias `entries`. Fallback também
-  // quando o pool ainda está vazio (a carregar) — `[] ?? entries` daria `[]`.
-  const editionsSource = pastEditionsPool && pastEditionsPool.length ? pastEditionsPool : entries;
-  const pastEditionsSiblings = useMemo(() => {
-    if (!cur || !editionKey) return null;
-    const k = editionKey(cur);
-    if (!k) return null;
-    const sib = editionsSource.filter((e) => editionKey(e) === k);
-    // A prova por disputar pode não estar no pool (a /drive só lá põe as
-    // jogadas): entra na mesma, para as edições anteriores aparecerem antes de
-    // se jogar (decisão de 20/10/2026).
-    if (!sib.some((e) => e.id === cur.id)) sib.unshift(cur);
-    return sib.length >= 2 ? sib : null;
-  }, [cur, editionsSource, editionKey]);
   // O torneio de hoje como o Scout o lê (resultados/totais + inscrições + draws).
   const scoutTourn = useMemo(() => (cur ? divisionTournament(curDiv, { name: cur.name, date: cur.dateStart, campo: cur.course }) : null), [curDiv, cur]);
   // «Edições anteriores» (tabela-resumo de cada ano) e «Scorecards anteriores»
@@ -894,6 +901,9 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
                       tabParam={tabParamName}
                       defaultTab={d?.defaultTab ?? (temResumoSemVoltas ? "resumo" : undefined)}
                       playerFilter={playerFilter}
+                      // Edições da prova → repetentes nas Inscrições: as da página
+                      // quando ela as sabe (/FPG), senão as irmãs da `editionKey`.
+                      edicoes={d?.edicoes ?? edicoesDaProva}
                     />
                   );
                   return d?.intro ? <div>{d.intro}{detalhe}</div> : detalhe;
