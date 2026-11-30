@@ -227,15 +227,26 @@ function isDele(e: CalEvent): boolean {
   if (MANUEL_EXCEPCOES.some(x => norm(e.title).includes(norm(x)))) return true;
   return !NAO_DELE.has(e.calId);
 }
+/** Provas em que ele NÃO PODE entrar — só para adultos (seniores, mid-amateur,
+ *  pares de sócios, internacionais de adultos). Ficam no calendário, para se
+ *  verem as sobreposições, mas muito esbatidas (pedido dela, 30/11/2026: tirá-las,
+ *  e logo a seguir «deixa-os muito esbatidos»). Por calendário ou por título. */
+const VEDADA_CALS = new Set<string>(["fpg_intl", "fpg_midam"]);
+const VEDADA_TITULOS: string[] = ["Nacional de Pares", "Nacional de Clubes — Seniores", "Nacional de Clubes Mid-Amateur"];
+function vedadaAEle(e: CalEvent): boolean {
+  return VEDADA_CALS.has(e.calId) || VEDADA_TITULOS.some(x => norm(e.title).includes(norm(x)));
+}
 /** Quanto se vê um evento. A agenda do Manuel a 100%; o calendário do clube
  *  em surdina; os aniversários dos outros miúdos ainda mais abaixo — são
  *  muitos e diários, e a cheio tapavam o resto. Devolve a classe (App.css,
- *  `.cal-op-*`: 0.45 · 0.3 · 0.22; a do Manuel fica a 100%, sem classe). */
+ *  `.cal-op-*`: 0.45 · 0.3 · 0.22 · 0.12; a do Manuel fica a 100%, sem classe). */
 function opacidadeDe(e: CalEvent): string {
   if (isDele(e)) return "";
   // Impossível de jogar (está noutro sítio): esbatida, mas ainda legível —
   // são provas dele que se perdem, não pano de fundo.
   if (naoPode(e)) return "cal-op-naopode";
+  // Provas em que ele não pode entrar (só adultos): quase apagadas.
+  if (vedadaAEle(e)) return "cal-op-vedada";
   return e.calId.startsWith("bday_") ? "cal-op-bday" : "cal-op-fundo";
 }
 
