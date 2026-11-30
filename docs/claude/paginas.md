@@ -139,6 +139,11 @@
   (~19 MB): os hooks `useFedBirthdates`/`useFedGenders`/`useFedCountries`/`useFedHcp`
   (`ui/InscricoesComponents.tsx`) — servem todas as páginas de torneios; o
   `federados.json` fica para /jogadores, Draws, nomes→federado da /rfeg e scripts.
+  **HCP (30/11/2026):** a lista de federados só se descarrega à quarta; para os
+  jogadores seguidos, quando o histórico WHS (`output/{fed}/whs.json`, diário) foi
+  apanhado depois da lista (`summary.json` `lastRun` > `generated`), o HCP do lite é
+  o desse histórico — o mesmo «Índice» da ficha. É isto que mostra a coluna «HCP
+  actual» das Inscrições (Harry Seabrook: 11.3 na lista de 26/11, 8.5 na ficha).
   (2) Mensais em dois tempos (`loadDriveDataProgressive`): primeiro só o ano mais
   recente (e o `players.json`), depois — já com as inscrições — tudo, com as
   nacionalidades; os botões de ano, as «Edições anteriores» e as bandeiras

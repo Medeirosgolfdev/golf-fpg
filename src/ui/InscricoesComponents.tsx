@@ -125,7 +125,9 @@ export function useFedBirthdates(): Map<string, string> {
 
 /* ── fed → HCP actual (lazy-load, partilhado entre instâncias) ──
  *
- * Fonte: `/data/federados-lite.json` (campo `hcp_index`, com fallback a `hcp_exact`).
+ * Fonte: `/data/federados-lite.json` (campo `hcp_index`, com fallback a `hcp_exact`;
+ * nos jogadores seguidos, o índice do histórico WHS quando é mais recente do que a
+ * lista semanal — ver scripts/build-federados-lite.js).
  *
  * Usado como ÚLTIMO fallback para a coluna HCP quando o snapshot temporal do
  * evento (draw/admissions) não existe — tipicamente jogadores que estão no draw
