@@ -210,5 +210,6 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
 - GJG: os números da prova vêm da ficha (metros, CR/Slope); os buracos, do cartão do campo;
   se o total do cartão for diferente, a página diz-o (`metrosCampo`).
 - Dificuldade e «onde atacar/defender» só com pelo menos 5 voltas oficiais nessa marca.
+- **SD do par** (30/11/2026, pedido dela): em cada marca, o SD de quem faz o par = `calcSD(par, CR, Slope)` do whsCalc (`sdDoPar` no gerador), sempre com o rating de HOMENS (`sexos.M.sdPar` nos campos; nas marcas, só as chaves «m»). Sem rating de homens fica em branco — nunca o de senhoras.
 - Provas novas (Drive Tour Sul 1 e 4, Norte 1 e 4, Madeira, Terceira, Final; regulamentos de
   2027) entram na config — e no calendário da app, com a mesma data.
