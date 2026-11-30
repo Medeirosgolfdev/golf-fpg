@@ -1,7 +1,7 @@
 {
   "tourId": 75422,
   "url": "https://www.nextcaddy.com/tour/75422",
-  "scrapedAt": "2026-11-23T14:11:23.016Z",
+  "scrapedAt": "2026-11-30T15:05:51.311Z",
   "meta": {
     "name": "TORNEO MENSUAL COSTA DEL SOL GOLF CLUB",
     "organizer": null,
@@ -21,20 +21,3631 @@
     "dateIso": "2026-11-28",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
-  "inscritos": [],
-  "horarios": [],
+  "course": {
+    "parTotal": 32,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap 3 Categoria Indistinta Costa Del Sol",
+      "expectedJugadores": 43,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Lucas Cabrera Sanchez",
+          "licencia": "AM83028902",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2459521
+        },
+        {
+          "pos": 2,
+          "name": "Miguel Junco Brias",
+          "licencia": "AMI4980505",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 41,
+          "toPar": -5,
+          "inscribedId": 2459529
+        },
+        {
+          "pos": 3,
+          "name": "Jose Luis Salas Bruño",
+          "licencia": "AMD2985690",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 40,
+          "toPar": -4,
+          "inscribedId": 2459513
+        },
+        {
+          "pos": 4,
+          "name": "Francisco Javier Rimada Piñera",
+          "licencia": "AMI5508001",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2459491
+        },
+        {
+          "pos": 5,
+          "name": "Jose Ocaña Corredera",
+          "licencia": "AMI4075862",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2459515
+        },
+        {
+          "pos": 6,
+          "name": "Enrique Luis Gadea Ortiz",
+          "licencia": "AMI4964138",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2459481
+        },
+        {
+          "pos": 7,
+          "name": "Angeles Medina Rodriguez",
+          "licencia": "AM15473212",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2459526
+        },
+        {
+          "pos": 8,
+          "name": "Francisco Miguel Cabrera Mayo",
+          "licencia": "AM15028542",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2459487
+        },
+        {
+          "pos": 9,
+          "name": "Enrique Garcia Barrionuevo",
+          "licencia": "AMI5322086",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459480
+        },
+        {
+          "pos": 10,
+          "name": "Jose Antonio Garcia Jimenez",
+          "licencia": "AM15899067",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459506
+        },
+        {
+          "pos": 11,
+          "name": "Jesus Cano Osuna",
+          "licencia": "AMI4952260",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459498
+        },
+        {
+          "pos": 12,
+          "name": "Giovanni Orio",
+          "licencia": "AMD2996919",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459493
+        },
+        {
+          "pos": 13,
+          "name": "Ramon Alberto Seco Fernandez",
+          "licencia": "AMI4613129",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459534
+        },
+        {
+          "pos": 14,
+          "name": "Jose Maria Rafael Alvarez De Luna Sanchez",
+          "licencia": "LV05914595",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2459514
+        },
+        {
+          "pos": 15,
+          "name": "Ruben Oscar Mansor",
+          "licencia": "AMD2346702",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2459538
+        },
+        {
+          "pos": 16,
+          "name": "Javier Martin Martinez",
+          "licencia": "AM01359787",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459497
+        },
+        {
+          "pos": 17,
+          "name": "Rene Sans Suarez",
+          "licencia": "AMD2089857",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459536
+        },
+        {
+          "pos": 18,
+          "name": "Alberto Fabian Azpitarte",
+          "licencia": "AMB5967446",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459466
+        },
+        {
+          "pos": 19,
+          "name": "Joaquin Pedraza Bueno",
+          "licencia": "AMC8092807",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459502
+        },
+        {
+          "pos": 20,
+          "name": "Jose Antonio Gomez Bueno",
+          "licencia": "AMI4601795",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2459507
+        },
+        {
+          "pos": 21,
+          "name": "Brian Javier Suarez Sejas",
+          "licencia": "AM15465861",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459474
+        },
+        {
+          "pos": 22,
+          "name": "Santiago Del Castillo Alvarez",
+          "licencia": "AMI4991257",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459540
+        },
+        {
+          "pos": 23,
+          "name": "Antonio Jesus Claros Dominguez",
+          "licencia": "AM15979583",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459468
+        },
+        {
+          "pos": 24,
+          "name": "Ricardo Rios Lopez",
+          "licencia": "AMD2950363",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459537
+        },
+        {
+          "pos": 25,
+          "name": "Hilario Castillo Cachinero",
+          "licencia": "AM15372121",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2459494
+        },
+        {
+          "pos": 26,
+          "name": "Matias Aramburu Garmendia",
+          "licencia": "AMD2889401",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2459528
+        },
+        {
+          "pos": 27,
+          "name": "Carlos Alberto Suarez Guerra",
+          "licencia": "AM15465860",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2459475
+        },
+        {
+          "pos": 28,
+          "name": "Aurelio Juan Martinez Parra",
+          "licencia": "AM86370451",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2459492
+        },
+        {
+          "pos": 29,
+          "name": "Jesus Terrazas Abad",
+          "licencia": "AMI5974282",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2459500
+        },
+        {
+          "pos": 30,
+          "name": "Juan Jose Cruz Morales",
+          "licencia": "AMC8414082",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2459516
+        },
+        {
+          "pos": 31,
+          "name": "Rafael Garcia Bueno",
+          "licencia": "AMI4610768",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2459532
+        },
+        {
+          "pos": 32,
+          "name": "Salvador Cuesta Toro",
+          "licencia": "AM15170440",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2459539
+        },
+        {
+          "pos": 33,
+          "name": "Juan Rico Martinez",
+          "licencia": "AM83076395",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2459518
+        },
+        {
+          "pos": 34,
+          "name": "Antonio Moreno Ruiz",
+          "licencia": "AMI4964140",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2459470
+        },
+        {
+          "pos": 35,
+          "name": "Francisco Andres Peña Toca",
+          "licencia": "AMI4072500",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2459486
+        },
+        {
+          "pos": 36,
+          "name": "Ezequiel Fabian Azpitarte Perea",
+          "licencia": "AM15493715",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2459482
+        },
+        {
+          "pos": 37,
+          "name": "Pablo Castillo Ruiz",
+          "licencia": "AMD2964770",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 22,
+          "inscribedId": 2459530
+        },
+        {
+          "pos": 38,
+          "name": "Manuel Ortiz Ruz",
+          "licencia": "AM00285283",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2459525
+        },
+        {
+          "pos": 39,
+          "name": "Carlos Mariscal Garcia",
+          "licencia": "AM15481770",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2459476
+        },
+        {
+          "pos": null,
+          "name": "Diego Cristobal Varela",
+          "licencia": "AMI5908019",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459478
+        },
+        {
+          "pos": null,
+          "name": "Jose Antonio Fernandez Castillo",
+          "licencia": "AM15053175",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459505
+        },
+        {
+          "pos": null,
+          "name": "Clara Imene Ghazi",
+          "licencia": "AMD2015427",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459465
+        },
+        {
+          "pos": null,
+          "name": "Manuel Luis Romeo Narvaez",
+          "licencia": "AM01414444",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459524
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap 2 Categoria Indistinta Costa Del Sol",
+      "expectedJugadores": 18,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Ilkka Ulander",
+          "licencia": "AM01040416",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2459542
+        },
+        {
+          "pos": 2,
+          "name": "Federico Gonzalez De Molina Losada",
+          "licencia": "AMD2083113",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459484
+        },
+        {
+          "pos": 3,
+          "name": "Antonio Sanchez Ariza",
+          "licencia": "AMI4607663",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459473
+        },
+        {
+          "pos": 4,
+          "name": "Jose Antonio Ruiz Rando",
+          "licencia": "AM75249100",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459508
+        },
+        {
+          "pos": 5,
+          "name": "Jose Daniel Hernandez Vega",
+          "licencia": "AMI4907116",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459509
+        },
+        {
+          "pos": 6,
+          "name": "Francisco Javier Benitez Aragon",
+          "licencia": "AM01070875",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459489
+        },
+        {
+          "pos": 7,
+          "name": "Mario Zambaiti Rodriguez",
+          "licencia": "8820978748",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459527
+        },
+        {
+          "pos": 8,
+          "name": "Joaquin Fernandez Corujo",
+          "licencia": "AMD2936761",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459501
+        },
+        {
+          "pos": 9,
+          "name": "Federico Garcia Gomez",
+          "licencia": "AMI5933175",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459483
+        },
+        {
+          "pos": 10,
+          "name": "Tuula Ulander",
+          "licencia": "AM01040431",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459543
+        },
+        {
+          "pos": 11,
+          "name": "Rafael Gambero Sedo",
+          "licencia": "AMD7610631",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459531
+        },
+        {
+          "pos": 12,
+          "name": "Daniel Fernandez Lopez",
+          "licencia": "AMI5075286",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459477
+        },
+        {
+          "pos": 13,
+          "name": "Francisco Gallego Millan",
+          "licencia": "AMI4285778",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459488
+        },
+        {
+          "pos": 14,
+          "name": "Manuel Alvarez Luna Sanchez",
+          "licencia": "AMI4814641",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2459523
+        },
+        {
+          "pos": 15,
+          "name": "Antonio Ocaña Corredera",
+          "licencia": "AMI4082298",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2459471
+        },
+        {
+          "pos": 16,
+          "name": "Rafael Gonzalez Moreno",
+          "licencia": "AMI4344387",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2459533
+        },
+        {
+          "pos": 17,
+          "name": "Antonio Ropero Arrabal",
+          "licencia": "AMI4939078",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2459472
+        },
+        {
+          "pos": null,
+          "name": "Antonio Ferrer Pascual",
+          "licencia": "AMI4603667",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459467
+        }
+      ]
+    },
+    {
+      "category": 3,
+      "categoryName": "Handicap 1 Categoria Indistinta Costa Del Sol",
+      "expectedJugadores": 18,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Jaime Castilla Jimenez",
+          "licencia": "AM58067921",
+          "hcp": null,
+          "nivel": "J",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460142
+        },
+        {
+          "pos": 2,
+          "name": "Antonio Manuel Alvarez Macho",
+          "licencia": "AM01611152",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2459522
+        },
+        {
+          "pos": 3,
+          "name": "Juan Montero Romero",
+          "licencia": "AM01357978",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2459517
+        },
+        {
+          "pos": 4,
+          "name": "Raul Mendez Estebanez",
+          "licencia": "AMI7768295",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459535
+        },
+        {
+          "pos": 5,
+          "name": "Antonio Millan Navarro",
+          "licencia": "AM60067647",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459469
+        },
+        {
+          "pos": 6,
+          "name": "James Oconnor",
+          "licencia": "AM55480914",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459495
+        },
+        {
+          "pos": 7,
+          "name": "Fernando Ferruz Guerrero",
+          "licencia": "AM04923299",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459485
+        },
+        {
+          "pos": 8,
+          "name": "Joaquin Romero Alcaide",
+          "licencia": "AM01371910",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459503
+        },
+        {
+          "pos": 9,
+          "name": "Jº Francisco Bravo Grau",
+          "licencia": "AM83361008",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2459511
+        },
+        {
+          "pos": 10,
+          "name": "Francisco Javier Duran Del Castillo",
+          "licencia": "AMI4768239",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459490
+        },
+        {
+          "pos": 11,
+          "name": "Diego Fernandez Martin",
+          "licencia": "AM22608847",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459479
+        },
+        {
+          "pos": 12,
+          "name": "Javier Alonso Martinez",
+          "licencia": "AM15182315",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459496
+        },
+        {
+          "pos": 13,
+          "name": "John Regan",
+          "licencia": "AMD2012535",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459504
+        },
+        {
+          "pos": 14,
+          "name": "Jose Lopez Romero",
+          "licencia": "AMI4601577",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459512
+        },
+        {
+          "pos": 15,
+          "name": "Jesus Lorenzo Gutierrez",
+          "licencia": "AM83282996",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459499
+        },
+        {
+          "pos": 16,
+          "name": "Santiago Jose Gomez Fernandez",
+          "licencia": "AMD2019740",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2459541
+        },
+        {
+          "pos": 17,
+          "name": "Jose Diaz Garcia",
+          "licencia": "AMI4186114",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2459510
+        },
+        {
+          "pos": null,
+          "name": "Juan Torreblanca Cespedes",
+          "licencia": "AM01979974",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459519
+        }
+      ]
+    },
+    {
+      "category": 4,
+      "categoryName": "Handicap General",
+      "expectedJugadores": 79,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Lucas Cabrera Sanchez",
+          "licencia": "AM83028902",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2459521
+        },
+        {
+          "pos": 2,
+          "name": "Miguel Junco Brias",
+          "licencia": "AMI4980505",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 41,
+          "toPar": -5,
+          "inscribedId": 2459529
+        },
+        {
+          "pos": 3,
+          "name": "Jose Luis Salas Bruño",
+          "licencia": "AMD2985690",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 40,
+          "toPar": -4,
+          "inscribedId": 2459513
+        },
+        {
+          "pos": 4,
+          "name": "Francisco Javier Rimada Piñera",
+          "licencia": "AMI5508001",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2459491
+        },
+        {
+          "pos": 5,
+          "name": "Jose Ocaña Corredera",
+          "licencia": "AMI4075862",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2459515
+        },
+        {
+          "pos": 6,
+          "name": "Jaime Castilla Jimenez",
+          "licencia": "AM58067921",
+          "hcp": null,
+          "nivel": "J",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460142
+        },
+        {
+          "pos": 7,
+          "name": "Ilkka Ulander",
+          "licencia": "AM01040416",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2459542
+        },
+        {
+          "pos": 8,
+          "name": "Enrique Luis Gadea Ortiz",
+          "licencia": "AMI4964138",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2459481
+        },
+        {
+          "pos": 9,
+          "name": "Angeles Medina Rodriguez",
+          "licencia": "AM15473212",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2459526
+        },
+        {
+          "pos": 10,
+          "name": "Antonio Manuel Alvarez Macho",
+          "licencia": "AM01611152",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2459522
+        },
+        {
+          "pos": 11,
+          "name": "Juan Montero Romero",
+          "licencia": "AM01357978",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2459517
+        },
+        {
+          "pos": 12,
+          "name": "Francisco Miguel Cabrera Mayo",
+          "licencia": "AM15028542",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2459487
+        },
+        {
+          "pos": 13,
+          "name": "Raul Mendez Estebanez",
+          "licencia": "AMI7768295",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459535
+        },
+        {
+          "pos": 14,
+          "name": "Antonio Millan Navarro",
+          "licencia": "AM60067647",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459469
+        },
+        {
+          "pos": 15,
+          "name": "Federico Gonzalez De Molina Losada",
+          "licencia": "AMD2083113",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459484
+        },
+        {
+          "pos": 16,
+          "name": "Antonio Sanchez Ariza",
+          "licencia": "AMI4607663",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459473
+        },
+        {
+          "pos": 17,
+          "name": "Enrique Garcia Barrionuevo",
+          "licencia": "AMI5322086",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459480
+        },
+        {
+          "pos": 18,
+          "name": "Jose Antonio Garcia Jimenez",
+          "licencia": "AM15899067",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2459506
+        },
+        {
+          "pos": 19,
+          "name": "James Oconnor",
+          "licencia": "AM55480914",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459495
+        },
+        {
+          "pos": 20,
+          "name": "Fernando Ferruz Guerrero",
+          "licencia": "AM04923299",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459485
+        },
+        {
+          "pos": 21,
+          "name": "Joaquin Romero Alcaide",
+          "licencia": "AM01371910",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459503
+        },
+        {
+          "pos": 22,
+          "name": "Jesus Cano Osuna",
+          "licencia": "AMI4952260",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459498
+        },
+        {
+          "pos": 23,
+          "name": "Giovanni Orio",
+          "licencia": "AMD2996919",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459493
+        },
+        {
+          "pos": 24,
+          "name": "Ramon Alberto Seco Fernandez",
+          "licencia": "AMI4613129",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2459534
+        },
+        {
+          "pos": 25,
+          "name": "Jº Francisco Bravo Grau",
+          "licencia": "AM83361008",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2459511
+        },
+        {
+          "pos": 26,
+          "name": "Jose Maria Rafael Alvarez De Luna Sanchez",
+          "licencia": "LV05914595",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2459514
+        },
+        {
+          "pos": 27,
+          "name": "Ruben Oscar Mansor",
+          "licencia": "AMD2346702",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2459538
+        },
+        {
+          "pos": 28,
+          "name": "Jose Antonio Ruiz Rando",
+          "licencia": "AM75249100",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459508
+        },
+        {
+          "pos": 29,
+          "name": "Jose Daniel Hernandez Vega",
+          "licencia": "AMI4907116",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459509
+        },
+        {
+          "pos": 30,
+          "name": "Francisco Javier Benitez Aragon",
+          "licencia": "AM01070875",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459489
+        },
+        {
+          "pos": 31,
+          "name": "Javier Martin Martinez",
+          "licencia": "AM01359787",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459497
+        },
+        {
+          "pos": 32,
+          "name": "Rene Sans Suarez",
+          "licencia": "AMD2089857",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459536
+        },
+        {
+          "pos": 33,
+          "name": "Francisco Javier Duran Del Castillo",
+          "licencia": "AMI4768239",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459490
+        },
+        {
+          "pos": 34,
+          "name": "Diego Fernandez Martin",
+          "licencia": "AM22608847",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459479
+        },
+        {
+          "pos": 35,
+          "name": "Javier Alonso Martinez",
+          "licencia": "AM15182315",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459496
+        },
+        {
+          "pos": 36,
+          "name": "Mario Zambaiti Rodriguez",
+          "licencia": "8820978748",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459527
+        },
+        {
+          "pos": 37,
+          "name": "Joaquin Fernandez Corujo",
+          "licencia": "AMD2936761",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459501
+        },
+        {
+          "pos": 38,
+          "name": "Alberto Fabian Azpitarte",
+          "licencia": "AMB5967446",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2459466
+        },
+        {
+          "pos": 39,
+          "name": "John Regan",
+          "licencia": "AMD2012535",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459504
+        },
+        {
+          "pos": 40,
+          "name": "Federico Garcia Gomez",
+          "licencia": "AMI5933175",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459483
+        },
+        {
+          "pos": 41,
+          "name": "Tuula Ulander",
+          "licencia": "AM01040431",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459543
+        },
+        {
+          "pos": 42,
+          "name": "Joaquin Pedraza Bueno",
+          "licencia": "AMC8092807",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2459502
+        },
+        {
+          "pos": 43,
+          "name": "Jose Antonio Gomez Bueno",
+          "licencia": "AMI4601795",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2459507
+        },
+        {
+          "pos": 44,
+          "name": "Jose Lopez Romero",
+          "licencia": "AMI4601577",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459512
+        },
+        {
+          "pos": 45,
+          "name": "Jesus Lorenzo Gutierrez",
+          "licencia": "AM83282996",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459499
+        },
+        {
+          "pos": 46,
+          "name": "Rafael Gambero Sedo",
+          "licencia": "AMD7610631",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459531
+        },
+        {
+          "pos": 47,
+          "name": "Daniel Fernandez Lopez",
+          "licencia": "AMI5075286",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459477
+        },
+        {
+          "pos": 48,
+          "name": "Francisco Gallego Millan",
+          "licencia": "AMI4285778",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459488
+        },
+        {
+          "pos": 49,
+          "name": "Brian Javier Suarez Sejas",
+          "licencia": "AM15465861",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459474
+        },
+        {
+          "pos": 50,
+          "name": "Santiago Del Castillo Alvarez",
+          "licencia": "AMI4991257",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459540
+        },
+        {
+          "pos": 51,
+          "name": "Antonio Jesus Claros Dominguez",
+          "licencia": "AM15979583",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459468
+        },
+        {
+          "pos": 52,
+          "name": "Ricardo Rios Lopez",
+          "licencia": "AMD2950363",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2459537
+        },
+        {
+          "pos": 53,
+          "name": "Hilario Castillo Cachinero",
+          "licencia": "AM15372121",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2459494
+        },
+        {
+          "pos": 54,
+          "name": "Matias Aramburu Garmendia",
+          "licencia": "AMD2889401",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2459528
+        },
+        {
+          "pos": 55,
+          "name": "Carlos Alberto Suarez Guerra",
+          "licencia": "AM15465860",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2459475
+        },
+        {
+          "pos": 56,
+          "name": "Manuel Alvarez Luna Sanchez",
+          "licencia": "AMI4814641",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2459523
+        },
+        {
+          "pos": 57,
+          "name": "Antonio Ocaña Corredera",
+          "licencia": "AMI4082298",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2459471
+        },
+        {
+          "pos": 58,
+          "name": "Santiago Jose Gomez Fernandez",
+          "licencia": "AMD2019740",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2459541
+        },
+        {
+          "pos": 59,
+          "name": "Rafael Gonzalez Moreno",
+          "licencia": "AMI4344387",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2459533
+        },
+        {
+          "pos": 60,
+          "name": "Aurelio Juan Martinez Parra",
+          "licencia": "AM86370451",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2459492
+        },
+        {
+          "pos": 61,
+          "name": "Jose Diaz Garcia",
+          "licencia": "AMI4186114",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2459510
+        },
+        {
+          "pos": 62,
+          "name": "Jesus Terrazas Abad",
+          "licencia": "AMI5974282",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2459500
+        },
+        {
+          "pos": 63,
+          "name": "Juan Jose Cruz Morales",
+          "licencia": "AMC8414082",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2459516
+        },
+        {
+          "pos": 64,
+          "name": "Rafael Garcia Bueno",
+          "licencia": "AMI4610768",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2459532
+        },
+        {
+          "pos": 65,
+          "name": "Antonio Ropero Arrabal",
+          "licencia": "AMI4939078",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2459472
+        },
+        {
+          "pos": 66,
+          "name": "Salvador Cuesta Toro",
+          "licencia": "AM15170440",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2459539
+        },
+        {
+          "pos": 67,
+          "name": "Juan Rico Martinez",
+          "licencia": "AM83076395",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2459518
+        },
+        {
+          "pos": 68,
+          "name": "Antonio Moreno Ruiz",
+          "licencia": "AMI4964140",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2459470
+        },
+        {
+          "pos": 69,
+          "name": "Francisco Andres Peña Toca",
+          "licencia": "AMI4072500",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2459486
+        },
+        {
+          "pos": 70,
+          "name": "Ezequiel Fabian Azpitarte Perea",
+          "licencia": "AM15493715",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2459482
+        },
+        {
+          "pos": 71,
+          "name": "Pablo Castillo Ruiz",
+          "licencia": "AMD2964770",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 22,
+          "inscribedId": 2459530
+        },
+        {
+          "pos": 72,
+          "name": "Manuel Ortiz Ruz",
+          "licencia": "AM00285283",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2459525
+        },
+        {
+          "pos": 73,
+          "name": "Carlos Mariscal Garcia",
+          "licencia": "AM15481770",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2459476
+        },
+        {
+          "pos": null,
+          "name": "Diego Cristobal Varela",
+          "licencia": "AMI5908019",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459478
+        },
+        {
+          "pos": null,
+          "name": "Juan Torreblanca Cespedes",
+          "licencia": "AM01979974",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459519
+        },
+        {
+          "pos": null,
+          "name": "Antonio Ferrer Pascual",
+          "licencia": "AMI4603667",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459467
+        },
+        {
+          "pos": null,
+          "name": "Jose Antonio Fernandez Castillo",
+          "licencia": "AM15053175",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459505
+        },
+        {
+          "pos": null,
+          "name": "Clara Imene Ghazi",
+          "licencia": "AMD2015427",
+          "hcp": null,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459465
+        },
+        {
+          "pos": null,
+          "name": "Manuel Luis Romeo Narvaez",
+          "licencia": "AM01414444",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2459524
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap 3 Categoria Indistinta Costa Del Sol",
+      "jugadores": 43
+    },
+    "2": {
+      "name": "Handicap 2 Categoria Indistinta Costa Del Sol",
+      "jugadores": 18
+    },
+    "3": {
+      "name": "Handicap 1 Categoria Indistinta Costa Del Sol",
+      "jugadores": 18
+    },
+    "4": {
+      "name": "Handicap General",
+      "jugadores": 79
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Clara Imene Ghazi",
+      "licencia": "AMD2015427",
+      "hcp": 20.9,
+      "nivel": "M"
+    },
+    {
+      "orden": 2,
+      "name": "Angeles Medina Rodriguez",
+      "licencia": "AM15473212",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Tuula Ulander",
+      "licencia": "AM01040431",
+      "hcp": 18,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Alberto Fabian Azpitarte",
+      "licencia": "AMB5967446",
+      "hcp": 20.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Antonio Jesus Claros Dominguez",
+      "licencia": "AM15979583",
+      "hcp": 26.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Antonio Millan Navarro",
+      "licencia": "AM60067647",
+      "hcp": 8.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Antonio Ocaña Corredera",
+      "licencia": "AMI4082298",
+      "hcp": 17.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Antonio Ropero Arrabal",
+      "licencia": "AMI4939078",
+      "hcp": 17.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Antonio Sanchez Ariza",
+      "licencia": "AMI4607663",
+      "hcp": 19.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Brian Javier Suarez Sejas",
+      "licencia": "AM15465861",
+      "hcp": 21.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 8,
+      "name": "Carlos Alberto Suarez Guerra",
+      "licencia": "AM15465860",
+      "hcp": 23.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 9,
+      "name": "Daniel Fernandez Lopez",
+      "licencia": "AMI5075286",
+      "hcp": 16.7,
+      "nivel": "M"
+    },
+    {
+      "orden": 10,
+      "name": "Diego Cristobal Varela",
+      "licencia": "AMI5908019",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 11,
+      "name": "Diego Fernandez Martin",
+      "licencia": "AM22608847",
+      "hcp": 6,
+      "nivel": "S"
+    },
+    {
+      "orden": 12,
+      "name": "Enrique Garcia Barrionuevo",
+      "licencia": "AMI5322086",
+      "hcp": 25,
+      "nivel": "S"
+    },
+    {
+      "orden": 13,
+      "name": "Ezequiel Fabian Azpitarte Perea",
+      "licencia": "AM15493715",
+      "hcp": null,
+      "nivel": "M"
+    },
+    {
+      "orden": 14,
+      "name": "Federico Garcia Gomez",
+      "licencia": "AMI5933175",
+      "hcp": 17.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 15,
+      "name": "Federico Gonzalez De Molina Losada",
+      "licencia": "AMD2083113",
+      "hcp": 16.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 16,
+      "name": "Fernando Ferruz Guerrero",
+      "licencia": "AM04923299",
+      "hcp": 3.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 17,
+      "name": "Francisco Andres Peña Toca",
+      "licencia": "AMI4072500",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 18,
+      "name": "Francisco Miguel Cabrera Mayo",
+      "licencia": "AM15028542",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 19,
+      "name": "Francisco Gallego Millan",
+      "licencia": "AMI4285778",
+      "hcp": 18.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 20,
+      "name": "Francisco Javier Benitez Aragon",
+      "licencia": "AM01070875",
+      "hcp": 18.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 21,
+      "name": "Francisco Javier Duran Del Castillo",
+      "licencia": "AMI4768239",
+      "hcp": 6.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 22,
+      "name": "Francisco Javier Rimada Piñera",
+      "licencia": "AMI5508001",
+      "hcp": 24.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 23,
+      "name": "Aurelio Juan Martinez Parra",
+      "licencia": "AM86370451",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 24,
+      "name": "Giovanni Orio",
+      "licencia": "AMD2996919",
+      "hcp": 20.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 25,
+      "name": "Hilario Castillo Cachinero",
+      "licencia": "AM15372121",
+      "hcp": 23.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 26,
+      "name": "Javier Alonso Martinez",
+      "licencia": "AM15182315",
+      "hcp": 10.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 27,
+      "name": "Javier Martin Martinez",
+      "licencia": "AM01359787",
+      "hcp": 20.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 28,
+      "name": "Jesus Cano Osuna",
+      "licencia": "AMI4952260",
+      "hcp": 20.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 29,
+      "name": "Jesus Lorenzo Gutierrez",
+      "licencia": "AM83282996",
+      "hcp": 8.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 30,
+      "name": "Jesus Terrazas Abad",
+      "licencia": "AMI5974282",
+      "hcp": 23.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 31,
+      "name": "Joaquin Fernandez Corujo",
+      "licencia": "AMD2936761",
+      "hcp": 19.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 32,
+      "name": "Joaquin Pedraza Bueno",
+      "licencia": "AMC8092807",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 33,
+      "name": "Joaquin Romero Alcaide",
+      "licencia": "AM01371910",
+      "hcp": 11.8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 34,
+      "name": "John Regan",
+      "licencia": "AMD2012535",
+      "hcp": 8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 35,
+      "name": "Jose Antonio Fernandez Castillo",
+      "licencia": "AM15053175",
+      "hcp": 20.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 36,
+      "name": "Jose Antonio Garcia Jimenez",
+      "licencia": "AM15899067",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 37,
+      "name": "Jose Antonio Gomez Bueno",
+      "licencia": "AMI4601795",
+      "hcp": 26.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 38,
+      "name": "Jose Daniel Hernandez Vega",
+      "licencia": "AMI4907116",
+      "hcp": 18.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 39,
+      "name": "Jose Diaz Garcia",
+      "licencia": "AMI4186114",
+      "hcp": 10,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 40,
+      "name": "Jº Francisco Bravo Grau",
+      "licencia": "AM83361008",
+      "hcp": 12.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 41,
+      "name": "Jose Luis Salas Bruño",
+      "licencia": "AMD2985690",
+      "hcp": 21.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 42,
+      "name": "Jose Maria Rafael Alvarez De Luna Sanchez",
+      "licencia": "LV05914595",
+      "hcp": 25.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 43,
+      "name": "Jose Ocaña Corredera",
+      "licencia": "AMI4075862",
+      "hcp": 21.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 44,
+      "name": "Juan Jose Cruz Morales",
+      "licencia": "AMC8414082",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 45,
+      "name": "Juan Montero Romero",
+      "licencia": "AM01357978",
+      "hcp": 7.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 46,
+      "name": "Juan Rico Martinez",
+      "licencia": "AM83076395",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 47,
+      "name": "Juan Torreblanca Cespedes",
+      "licencia": "AM01979974",
+      "hcp": 11.1,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 48,
+      "name": "Lucas Cabrera Sanchez",
+      "licencia": "AM83028902",
+      "hcp": null,
+      "nivel": "M"
+    },
+    {
+      "orden": 49,
+      "name": "Manuel Alvarez Luna Sanchez",
+      "licencia": "AMI4814641",
+      "hcp": 16.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 50,
+      "name": "Manuel Luis Romeo Narvaez",
+      "licencia": "AM01414444",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 51,
+      "name": "Mario Zambaiti Rodriguez",
+      "licencia": "8820978748",
+      "hcp": 16.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 52,
+      "name": "Matias Aramburu Garmendia",
+      "licencia": "AMD2889401",
+      "hcp": 22.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 53,
+      "name": "Miguel Junco Brias",
+      "licencia": "AMI4980505",
+      "hcp": 21.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 54,
+      "name": "Rafael Gambero Sedo",
+      "licencia": "AMD7610631",
+      "hcp": 13.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 55,
+      "name": "Rafael Garcia Bueno",
+      "licencia": "AMI4610768",
+      "hcp": 21.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 56,
+      "name": "Rafael Gonzalez Moreno",
+      "licencia": "AMI4344387",
+      "hcp": 18.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 57,
+      "name": "Ramon Alberto Seco Fernandez",
+      "licencia": "AMI4613129",
+      "hcp": 23.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 58,
+      "name": "Raul Mendez Estebanez",
+      "licencia": "AMI7768295",
+      "hcp": 2.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 59,
+      "name": "Rene Sans Suarez",
+      "licencia": "AMD2089857",
+      "hcp": 22.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 60,
+      "name": "Ricardo Rios Lopez",
+      "licencia": "AMD2950363",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 61,
+      "name": "Ruben Oscar Mansor",
+      "licencia": "AMD2346702",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 62,
+      "name": "Salvador Cuesta Toro",
+      "licencia": "AM15170440",
+      "hcp": 25,
+      "nivel": "S"
+    },
+    {
+      "orden": 63,
+      "name": "Jaime Castilla Jimenez",
+      "licencia": "AM58067921",
+      "hcp": 5.9,
+      "nivel": "J"
+    },
+    {
+      "orden": 1,
+      "name": "Antonio Ferrer Pascual",
+      "licencia": "AMI4603667",
+      "hcp": 19.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 2,
+      "name": "Antonio Manuel Alvarez Macho",
+      "licencia": "AM01611152",
+      "hcp": 8.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Santiago Del Castillo Alvarez",
+      "licencia": "AMI4991257",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Antonio Moreno Ruiz",
+      "licencia": "AMI4964140",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Carlos Mariscal Garcia",
+      "licencia": "AM15481770",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Enrique Luis Gadea Ortiz",
+      "licencia": "AMI4964138",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Jose Antonio Ruiz Rando",
+      "licencia": "AM75249100",
+      "hcp": 15.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Jose Lopez Romero",
+      "licencia": "AMI4601577",
+      "hcp": 8.1,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 6,
+      "name": "Manuel Ortiz Ruz",
+      "licencia": "AM00285283",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Pablo Castillo Ruiz",
+      "licencia": "AMD2964770",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Ilkka Ulander",
+      "licencia": "AM01040416",
+      "hcp": 17.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "James Oconnor",
+      "licencia": "AM55480914",
+      "hcp": 1.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 2,
+      "name": "Santiago Jose Gomez Fernandez",
+      "licencia": "AMD2019740",
+      "hcp": 8,
+      "nivel": "M"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Diego Fernandez Martin",
+          "hcp": 6,
+          "ins": "2459479",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Fernando Ferruz Guerrero",
+          "hcp": 3.2,
+          "ins": "2459485",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "James Oconnor",
+          "hcp": 1.3,
+          "ins": "2459495",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Raul Mendez Estebanez",
+          "hcp": 2.9,
+          "ins": "2459535",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 3,
+          "name": "Antonio Millan Navarro",
+          "hcp": 8.2,
+          "ins": "2459469",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 3,
+          "name": "Jesus Lorenzo Gutierrez",
+          "hcp": 8.2,
+          "ins": "2459499",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 3,
+          "name": "Jose Lopez Romero",
+          "hcp": 8.1,
+          "ins": "2459512",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 3,
+          "name": "Antonio Manuel Alvarez Macho",
+          "hcp": 8.5,
+          "ins": "2459522",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 4,
+          "name": "Javier Alonso Martinez",
+          "hcp": 10.2,
+          "ins": "2459496",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 4,
+          "name": "Joaquin Romero Alcaide",
+          "hcp": 11.8,
+          "ins": "2459503",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 4,
+          "name": "Jº Francisco Bravo Grau",
+          "hcp": 12.1,
+          "ins": "2459511",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 4,
+          "name": "Juan Torreblanca Cespedes",
+          "hcp": 11.1,
+          "ins": "2459519",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 5,
+          "name": "Jose Antonio Ruiz Rando",
+          "hcp": 15.2,
+          "ins": "2459508",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 5,
+          "name": "Manuel Alvarez Luna Sanchez",
+          "hcp": 16.4,
+          "ins": "2459523",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 5,
+          "name": "Rafael Gambero Sedo",
+          "hcp": 13.5,
+          "ins": "2459531",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 6,
+          "name": "Daniel Fernandez Lopez",
+          "hcp": 16.7,
+          "ins": "2459477",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 6,
+          "name": "Federico Gonzalez De Molina Losada",
+          "hcp": 16.4,
+          "ins": "2459484",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 6,
+          "name": "Mario Zambaiti Rodriguez",
+          "hcp": 16.9,
+          "ins": "2459527",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 6,
+          "name": "Ilkka Ulander",
+          "hcp": 17.1,
+          "ins": "2459542",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 7,
+          "name": "Federico Garcia Gomez",
+          "hcp": 17.6,
+          "ins": "2459483",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 7,
+          "name": "Francisco Javier Benitez Aragon",
+          "hcp": 18.7,
+          "ins": "2459489",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 7,
+          "name": "Jose Daniel Hernandez Vega",
+          "hcp": 18.3,
+          "ins": "2459509",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 7,
+          "name": "Tuula Ulander",
+          "hcp": 18,
+          "ins": "2459543",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 8,
+          "name": "Antonio Ferrer Pascual",
+          "hcp": 19.7,
+          "ins": "2459467",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 8,
+          "name": "Francisco Gallego Millan",
+          "hcp": 18.4,
+          "ins": "2459488",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 8,
+          "name": "Jose Antonio Fernandez Castillo",
+          "hcp": 20.2,
+          "ins": "2459505",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 8,
+          "name": "Jose Diaz Garcia",
+          "hcp": 10,
+          "ins": "2459510",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 9,
+          "name": "Clara Imene Ghazi",
+          "hcp": 20.9,
+          "ins": "2459465",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 9,
+          "name": "Alberto Fabian Azpitarte",
+          "hcp": 20.6,
+          "ins": "2459466",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 9,
+          "name": "Jesus Terrazas Abad",
+          "hcp": 23.2,
+          "ins": "2459500",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 9,
+          "name": "Jose Luis Salas Bruño",
+          "hcp": 21.9,
+          "ins": "2459513",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 10,
+          "name": "Javier Martin Martinez",
+          "hcp": 20.9,
+          "ins": "2459497",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 10,
+          "name": "Joaquin Fernandez Corujo",
+          "hcp": 19.7,
+          "ins": "2459501",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 10,
+          "name": "Rafael Garcia Bueno",
+          "hcp": 21.7,
+          "ins": "2459532",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 10,
+          "name": "Rafael Gonzalez Moreno",
+          "hcp": 18.7,
+          "ins": "2459533",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 11,
+          "name": "Antonio Ocaña Corredera",
+          "hcp": 17.9,
+          "ins": "2459471",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 11,
+          "name": "Giovanni Orio",
+          "hcp": 20.3,
+          "ins": "2459493",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 11,
+          "name": "Jose Ocaña Corredera",
+          "hcp": 21.8,
+          "ins": "2459515",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 11,
+          "name": "Matias Aramburu Garmendia",
+          "hcp": 22.4,
+          "ins": "2459528",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 12,
+          "name": "Francisco Javier Rimada Piñera",
+          "hcp": 24.5,
+          "ins": "2459491",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 12,
+          "name": "Hilario Castillo Cachinero",
+          "hcp": 23.8,
+          "ins": "2459494",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 12,
+          "name": "Rene Sans Suarez",
+          "hcp": 22.2,
+          "ins": "2459536",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 12,
+          "name": "Salvador Cuesta Toro",
+          "hcp": 25,
+          "ins": "2459539",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 13,
+          "name": "Brian Javier Suarez Sejas",
+          "hcp": 21.3,
+          "ins": "2459474",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 13,
+          "name": "Carlos Alberto Suarez Guerra",
+          "hcp": 23.4,
+          "ins": "2459475",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 13,
+          "name": "Enrique Garcia Barrionuevo",
+          "hcp": 25,
+          "ins": "2459480",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 13,
+          "name": "Jose Maria Rafael Alvarez De Luna Sanchez",
+          "hcp": 25.9,
+          "ins": "2459514",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 14,
+          "name": "Antonio Jesus Claros Dominguez",
+          "hcp": 26.3,
+          "ins": "2459468",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 14,
+          "name": "Diego Cristobal Varela",
+          "hcp": 26.4,
+          "ins": "2459478",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 14,
+          "name": "Jose Antonio Gomez Bueno",
+          "hcp": 26.4,
+          "ins": "2459507",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 14,
+          "name": "Lucas Cabrera Sanchez",
+          "hcp": 26.4,
+          "ins": "2459521",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 15,
+          "name": "Francisco Miguel Cabrera Mayo",
+          "hcp": 26.4,
+          "ins": "2459487",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 15,
+          "name": "Aurelio Juan Martinez Parra",
+          "hcp": 26.4,
+          "ins": "2459492",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 15,
+          "name": "Juan Jose Cruz Morales",
+          "hcp": 26.4,
+          "ins": "2459516",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 15,
+          "name": "Santiago Del Castillo Alvarez",
+          "hcp": 26.4,
+          "ins": "2459540",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 16,
+          "name": "Francisco Andres Peña Toca",
+          "hcp": 26.4,
+          "ins": "2459486",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 16,
+          "name": "Jose Antonio Garcia Jimenez",
+          "hcp": 26.4,
+          "ins": "2459506",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 16,
+          "name": "Manuel Ortiz Ruz",
+          "hcp": 26.4,
+          "ins": "2459525",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 16,
+          "name": "Angeles Medina Rodriguez",
+          "hcp": 30.6,
+          "ins": "2459526",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 17,
+          "name": "Ezequiel Fabian Azpitarte Perea",
+          "hcp": 26.4,
+          "ins": "2459482",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 17,
+          "name": "Joaquin Pedraza Bueno",
+          "hcp": 26.4,
+          "ins": "2459502",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 17,
+          "name": "Manuel Luis Romeo Narvaez",
+          "hcp": 26.4,
+          "ins": "2459524",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 17,
+          "name": "Ruben Oscar Mansor",
+          "hcp": 26.4,
+          "ins": "2459538",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 18,
+          "name": "Antonio Moreno Ruiz",
+          "hcp": 26.4,
+          "ins": "2459470",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 18,
+          "name": "Enrique Luis Gadea Ortiz",
+          "hcp": 26.4,
+          "ins": "2459481",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 18,
+          "name": "Pablo Castillo Ruiz",
+          "hcp": 26.4,
+          "ins": "2459530",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 18,
+          "name": "Ricardo Rios Lopez",
+          "hcp": 26.4,
+          "ins": "2459537",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:39",
+          "tee": 1,
+          "name": "Francisco Javier Duran Del Castillo",
+          "hcp": 6.2,
+          "ins": "2459490",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:39",
+          "tee": 1,
+          "name": "John Regan",
+          "hcp": 8,
+          "ins": "2459504",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:39",
+          "tee": 1,
+          "name": "Juan Montero Romero",
+          "hcp": 7.1,
+          "ins": "2459517",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:39",
+          "tee": 1,
+          "name": "Santiago Jose Gomez Fernandez",
+          "hcp": 8,
+          "ins": "2459541",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:39",
+          "tee": 12,
+          "name": "Antonio Ropero Arrabal",
+          "hcp": 17.2,
+          "ins": "2459472",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:39",
+          "tee": 12,
+          "name": "Antonio Sanchez Ariza",
+          "hcp": 19.5,
+          "ins": "2459473",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:39",
+          "tee": 12,
+          "name": "Jesus Cano Osuna",
+          "hcp": 20.5,
+          "ins": "2459498",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:39",
+          "tee": 12,
+          "name": "Ramon Alberto Seco Fernandez",
+          "hcp": 23.3,
+          "ins": "2459534",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:39",
+          "tee": 18,
+          "name": "Carlos Mariscal Garcia",
+          "hcp": 26.4,
+          "ins": "2459476",
+          "jid": "80849",
+          "nivel": "M"
+        },
+        {
+          "time": "08:39",
+          "tee": 18,
+          "name": "Juan Rico Martinez",
+          "hcp": 26.4,
+          "ins": "2459518",
+          "jid": "80849",
+          "nivel": "S"
+        },
+        {
+          "time": "08:39",
+          "tee": 18,
+          "name": "Miguel Junco Brias",
+          "hcp": 21.3,
+          "ins": "2459529",
+          "jid": "80849",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
-    "0": {},
-    "1": {},
-    "2": {},
-    "3": {},
-    "4": {},
-    "5": {},
-    "6": {}
+    "0": {
+      "p": {
+        "id": 162688,
+        "datos": [
+          [
+            "Tipo",
+            "Total"
+          ],
+          [
+            "Par",
+            214
+          ],
+          [
+            "Birdie",
+            19
+          ],
+          [
+            "Eagle",
+            0
+          ],
+          [
+            "Bogey",
+            459
+          ],
+          [
+            "Peor",
+            537
+          ]
+        ]
+      },
+      "bvg": {
+        "id": 162689,
+        "datos": [
+          [
+            "Hoyo",
+            "Sobrepar"
+          ],
+          [
+            "1",
+            56
+          ],
+          [
+            "2",
+            98
+          ],
+          [
+            "3",
+            80
+          ],
+          [
+            "4",
+            144
+          ],
+          [
+            "5",
+            122
+          ],
+          [
+            "6",
+            85
+          ],
+          [
+            "7",
+            126
+          ],
+          [
+            "8",
+            95
+          ],
+          [
+            "9",
+            98
+          ],
+          [
+            "10",
+            97
+          ],
+          [
+            "11",
+            99
+          ],
+          [
+            "12",
+            121
+          ],
+          [
+            "13",
+            74
+          ],
+          [
+            "14",
+            109
+          ],
+          [
+            "15",
+            108
+          ],
+          [
+            "16",
+            87
+          ],
+          [
+            "17",
+            78
+          ],
+          [
+            "18",
+            81
+          ]
+        ]
+      }
+    },
+    "1": {
+      "lxy": {
+        "id": 162690,
+        "datos": [
+          [
+            "Hoyo",
+            "lucas cabrera sanchez",
+            "MIGUEL JUNCO BRIAS",
+            "JOSE LUIS SALAS BRU├ÆO"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 2",
+            -1,
+            -2,
+            0
+          ],
+          [
+            "Hoyo 3",
+            -1,
+            -3,
+            -1
+          ],
+          [
+            "Hoyo 4",
+            -1,
+            -4,
+            -2
+          ],
+          [
+            "Hoyo 5",
+            1,
+            -5,
+            -3
+          ],
+          [
+            "Hoyo 6",
+            0,
+            -6,
+            -4
+          ],
+          [
+            "Hoyo 7",
+            -2,
+            -5,
+            -3
+          ],
+          [
+            "Hoyo 8",
+            -2,
+            -4,
+            -2
+          ],
+          [
+            "Hoyo 9",
+            -4,
+            -5,
+            -1
+          ],
+          [
+            "Hoyo 10",
+            -2,
+            -4,
+            -1
+          ],
+          [
+            "Hoyo 11",
+            -3,
+            -3,
+            -3
+          ],
+          [
+            "Hoyo 12",
+            -4,
+            -3,
+            -3
+          ],
+          [
+            "Hoyo 13",
+            -5,
+            -4,
+            -3
+          ],
+          [
+            "Hoyo 14",
+            -7,
+            -4,
+            -3
+          ],
+          [
+            "Hoyo 15",
+            -8,
+            -4,
+            -2
+          ],
+          [
+            "Hoyo 16",
+            -7,
+            -4,
+            -3
+          ],
+          [
+            "Hoyo 17",
+            -6,
+            -4,
+            -3
+          ],
+          [
+            "Hoyo 18",
+            -6,
+            -5,
+            -4
+          ]
+        ]
+      },
+      "hvg": {
+        "id": 162691,
+        "datos": [
+          [
+            "Hoyo",
+            "lucas cabrera sanchez",
+            "MIGUEL JUNCO BRIAS",
+            "JOSE LUIS SALAS BRU├ÆO"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 2",
+            -1,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 3",
+            0,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 4",
+            0,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 5",
+            2,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 6",
+            -1,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 7",
+            -2,
+            1,
+            1
+          ],
+          [
+            "Hoyo 8",
+            0,
+            1,
+            1
+          ],
+          [
+            "Hoyo 9",
+            -2,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 10",
+            2,
+            1,
+            0
+          ],
+          [
+            "Hoyo 11",
+            -1,
+            1,
+            -2
+          ],
+          [
+            "Hoyo 12",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 13",
+            -1,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 14",
+            -2,
+            0,
+            0
+          ],
+          [
+            "Hoyo 15",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 16",
+            1,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 17",
+            1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 18",
+            0,
+            -1,
+            -1
+          ]
+        ]
+      }
+    }
   },
   "roundIds": [
     {
@@ -42,9 +3653,128 @@
       "roundId": 80849
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Ferruz Guerrero, Fernando",
+          "holeNumber": 12,
+          "createdAt": "28/11/26 15:22:09",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Duran Del Castillo, Francisco Javier",
+          "holeNumber": 16,
+          "createdAt": "28/11/26 15:22:10",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Oconnor, James",
+          "holeNumber": 10,
+          "createdAt": "28/11/26 15:22:12",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Oconnor, James",
+          "holeNumber": 16,
+          "createdAt": "28/11/26 15:22:12",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Oconnor, James",
+          "holeNumber": 18,
+          "createdAt": "28/11/26 15:22:12",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Romero Alcaide, Joaquin",
+          "holeNumber": 3,
+          "createdAt": "28/11/26 15:22:15",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Rando, Jose Antonio",
+          "holeNumber": 16,
+          "createdAt": "28/11/26 15:22:18",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Montero Romero, Juan",
+          "holeNumber": 1,
+          "createdAt": "28/11/26 15:22:21",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Montero Romero, Juan",
+          "holeNumber": 7,
+          "createdAt": "28/11/26 15:22:22",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Alvarez Macho, Antonio Manuel",
+          "holeNumber": 15,
+          "createdAt": "28/11/26 15:22:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Alvarez Macho, Antonio Manuel",
+          "holeNumber": 16,
+          "createdAt": "28/11/26 15:22:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Zambaiti Rodriguez, Mario",
+          "holeNumber": 15,
+          "createdAt": "28/11/26 15:22:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mendez Estebanez, Raul",
+          "holeNumber": 1,
+          "createdAt": "28/11/26 15:22:29",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mendez Estebanez, Raul",
+          "holeNumber": 2,
+          "createdAt": "28/11/26 15:22:29",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gomez Fernandez, Santiago Jose",
+          "holeNumber": 3,
+          "createdAt": "28/11/26 15:22:33",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Castilla Jimenez, Jaime",
+          "holeNumber": 4,
+          "createdAt": "28/11/26 15:22:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Castilla Jimenez, Jaime",
+          "holeNumber": 12,
+          "createdAt": "28/11/26 15:22:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Castilla Jimenez, Jaime",
+          "holeNumber": 13,
+          "createdAt": "28/11/26 15:22:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Castilla Jimenez, Jaime",
+          "holeNumber": 16,
+          "createdAt": "28/11/26 15:22:35",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-11-23T14:12:17.740Z"
+  ]
 }

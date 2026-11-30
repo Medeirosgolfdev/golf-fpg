@@ -1,7 +1,7 @@
 {
   "tourId": 75531,
   "url": "https://www.nextcaddy.com/tour/75531",
-  "scrapedAt": "2026-11-23T14:11:14.119Z",
+  "scrapedAt": "2026-11-30T15:05:30.146Z",
   "meta": {
     "name": "SEÑORAS MEDAL SUR",
     "organizer": null,
@@ -22,191 +22,836 @@
     "dateIso": "2026-11-24",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 72,
+    "parInferred": true,
+    "parConfidence": "total-high",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 25,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Ana Diaz-Negrete Y Sanz",
+          "licencia": "0201019310",
+          "hcp": 13.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 68,
+          "toPar": -4,
+          "inscribedId": 2454796
+        },
+        {
+          "pos": 2,
+          "name": "Eva Lindblom",
+          "licencia": "AM51347885",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 69,
+          "toPar": -3,
+          "inscribedId": 2454810
+        },
+        {
+          "pos": 3,
+          "name": "Maria Jose Hidalgo Navarro",
+          "licencia": "AM51315894",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 71,
+          "toPar": -1,
+          "inscribedId": 2454804
+        },
+        {
+          "pos": 4,
+          "name": "Ingrid Rolfsson",
+          "licencia": "AM55063373",
+          "hcp": 20.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 71,
+          "toPar": -1,
+          "inscribedId": 2454812
+        },
+        {
+          "pos": 5,
+          "name": "Aurora Hidalgo Navarro",
+          "licencia": "AM51262248",
+          "hcp": 11.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 72,
+          "toPar": null,
+          "inscribedId": 2454792
+        },
+        {
+          "pos": 6,
+          "name": "Paqui Muñoz Sanchez",
+          "licencia": "AM51144465",
+          "hcp": 17.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 73,
+          "toPar": 1,
+          "inscribedId": 2454803
+        },
+        {
+          "pos": 7,
+          "name": "Lena Goransson",
+          "licencia": "AM51919900",
+          "hcp": 7.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2454789
+        },
+        {
+          "pos": 8,
+          "name": "Rosaleen Cunningham",
+          "licencia": "AM51821472",
+          "hcp": 8.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2454790
+        },
+        {
+          "pos": 9,
+          "name": "Ann-Charlotte Ekstrom",
+          "licencia": "AM51968360",
+          "hcp": 12.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2454793
+        },
+        {
+          "pos": 10,
+          "name": "Helen Barrdahl",
+          "licencia": "AM51168881",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2454797
+        },
+        {
+          "pos": 11,
+          "name": "Marisol Lazcano Goitia",
+          "licencia": "VB03340645",
+          "hcp": 19,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2454920
+        },
+        {
+          "pos": 12,
+          "name": "Leona Poelstra",
+          "licencia": "AM51943742",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2454805
+        },
+        {
+          "pos": 13,
+          "name": "Carina Svensson",
+          "licencia": "AM51967920",
+          "hcp": 15.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 77,
+          "toPar": 5,
+          "inscribedId": 2454802
+        },
+        {
+          "pos": 14,
+          "name": "Marie Louise Kapare",
+          "licencia": "AM51950960",
+          "hcp": 17.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 77,
+          "toPar": 5,
+          "inscribedId": 2455399
+        },
+        {
+          "pos": 15,
+          "name": "Carol Duncumb",
+          "licencia": "AM51912924",
+          "hcp": 7.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2455786
+        },
+        {
+          "pos": 16,
+          "name": "Maria De La Cinta Manzano-Monis Caruncho",
+          "licencia": "CM02039441",
+          "hcp": 12.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2454794
+        },
+        {
+          "pos": 17,
+          "name": "Antonia Silva Diaz",
+          "licencia": "AM51393961",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2454799
+        },
+        {
+          "pos": 18,
+          "name": "Margaret Ann Lonergan",
+          "licencia": "AM51887380",
+          "hcp": 18,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2454806
+        },
+        {
+          "pos": 19,
+          "name": "Diana Astrand",
+          "licencia": "AM51968817",
+          "hcp": 9.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 79,
+          "toPar": 7,
+          "inscribedId": 2454791
+        },
+        {
+          "pos": 20,
+          "name": "Rosa Maria Sanchez Gonzalo",
+          "licencia": "AM51262246",
+          "hcp": 16.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 79,
+          "toPar": 7,
+          "inscribedId": 2454800
+        },
+        {
+          "pos": 21,
+          "name": "Eva Israelsson",
+          "licencia": "AM51098471",
+          "hcp": 12.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 80,
+          "toPar": 8,
+          "inscribedId": 2454795
+        },
+        {
+          "pos": 22,
+          "name": "Ana Maria Garcia Ibañez",
+          "licencia": "AM51057354",
+          "hcp": 14.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 81,
+          "toPar": 9,
+          "inscribedId": 2454798
+        },
+        {
+          "pos": 23,
+          "name": "Gari Escavias De Carvajal Pereda",
+          "licencia": "CM52034995",
+          "hcp": 19.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 83,
+          "toPar": 11,
+          "inscribedId": 2454926
+        },
+        {
+          "pos": 24,
+          "name": "Myriam Gravalos Soria",
+          "licencia": "AM51107612",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 85,
+          "toPar": 13,
+          "inscribedId": 2454809
+        },
+        {
+          "pos": 25,
+          "name": "Beatriz Luna Abella",
+          "licencia": "CM52042618",
+          "hcp": 19.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 85,
+          "toPar": 13,
+          "inscribedId": 2454811
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Scratch Individual",
+      "expectedJugadores": 25,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Lena Goransson",
+          "licencia": "AM51919900",
+          "hcp": 7.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 83,
+          "toPar": 11,
+          "inscribedId": 2454789
+        },
+        {
+          "pos": 2,
+          "name": "Carol Duncumb",
+          "licencia": "AM51912924",
+          "hcp": 7.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 84,
+          "toPar": 12,
+          "inscribedId": 2455786
+        },
+        {
+          "pos": 3,
+          "name": "Ana Diaz-Negrete Y Sanz",
+          "licencia": "0201019310",
+          "hcp": 13.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 85,
+          "toPar": 13,
+          "inscribedId": 2454796
+        },
+        {
+          "pos": 4,
+          "name": "Aurora Hidalgo Navarro",
+          "licencia": "AM51262248",
+          "hcp": 11.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 86,
+          "toPar": 14,
+          "inscribedId": 2454792
+        },
+        {
+          "pos": 5,
+          "name": "Rosaleen Cunningham",
+          "licencia": "AM51821472",
+          "hcp": 8.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 86,
+          "toPar": 14,
+          "inscribedId": 2454790
+        },
+        {
+          "pos": 6,
+          "name": "Ann-Charlotte Ekstrom",
+          "licencia": "AM51968360",
+          "hcp": 12.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 90,
+          "toPar": 18,
+          "inscribedId": 2454793
+        },
+        {
+          "pos": 7,
+          "name": "Diana Astrand",
+          "licencia": "AM51968817",
+          "hcp": 9.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 91,
+          "toPar": 19,
+          "inscribedId": 2454791
+        },
+        {
+          "pos": 8,
+          "name": "Eva Lindblom",
+          "licencia": "AM51347885",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 92,
+          "toPar": 20,
+          "inscribedId": 2454810
+        },
+        {
+          "pos": 9,
+          "name": "Maria Jose Hidalgo Navarro",
+          "licencia": "AM51315894",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 92,
+          "toPar": 20,
+          "inscribedId": 2454804
+        },
+        {
+          "pos": 10,
+          "name": "Helen Barrdahl",
+          "licencia": "AM51168881",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 92,
+          "toPar": 20,
+          "inscribedId": 2454797
+        },
+        {
+          "pos": 11,
+          "name": "Paqui Muñoz Sanchez",
+          "licencia": "AM51144465",
+          "hcp": 17.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 94,
+          "toPar": 22,
+          "inscribedId": 2454803
+        },
+        {
+          "pos": 12,
+          "name": "Maria De La Cinta Manzano-Monis Caruncho",
+          "licencia": "CM02039441",
+          "hcp": 12.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 94,
+          "toPar": 22,
+          "inscribedId": 2454794
+        },
+        {
+          "pos": 13,
+          "name": "Ingrid Rolfsson",
+          "licencia": "AM55063373",
+          "hcp": 20.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 96,
+          "toPar": 24,
+          "inscribedId": 2454812
+        },
+        {
+          "pos": 14,
+          "name": "Carina Svensson",
+          "licencia": "AM51967920",
+          "hcp": 15.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 96,
+          "toPar": 24,
+          "inscribedId": 2454802
+        },
+        {
+          "pos": 15,
+          "name": "Eva Israelsson",
+          "licencia": "AM51098471",
+          "hcp": 12.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 96,
+          "toPar": 24,
+          "inscribedId": 2454795
+        },
+        {
+          "pos": 16,
+          "name": "Leona Poelstra",
+          "licencia": "AM51943742",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 97,
+          "toPar": 25,
+          "inscribedId": 2454805
+        },
+        {
+          "pos": 17,
+          "name": "Marisol Lazcano Goitia",
+          "licencia": "VB03340645",
+          "hcp": 19,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 98,
+          "toPar": 26,
+          "inscribedId": 2454920
+        },
+        {
+          "pos": 18,
+          "name": "Marie Louise Kapare",
+          "licencia": "AM51950960",
+          "hcp": 17.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 98,
+          "toPar": 26,
+          "inscribedId": 2455399
+        },
+        {
+          "pos": 19,
+          "name": "Antonia Silva Diaz",
+          "licencia": "AM51393961",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 98,
+          "toPar": 26,
+          "inscribedId": 2454799
+        },
+        {
+          "pos": 20,
+          "name": "Ana Maria Garcia Ibañez",
+          "licencia": "AM51057354",
+          "hcp": 14.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 98,
+          "toPar": 26,
+          "inscribedId": 2454798
+        },
+        {
+          "pos": 21,
+          "name": "Rosa Maria Sanchez Gonzalo",
+          "licencia": "AM51262246",
+          "hcp": 16.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 99,
+          "toPar": 27,
+          "inscribedId": 2454800
+        },
+        {
+          "pos": 22,
+          "name": "Margaret Ann Lonergan",
+          "licencia": "AM51887380",
+          "hcp": 18,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 100,
+          "toPar": 28,
+          "inscribedId": 2454806
+        },
+        {
+          "pos": 23,
+          "name": "Gari Escavias De Carvajal Pereda",
+          "licencia": "CM52034995",
+          "hcp": 19.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 106,
+          "toPar": 34,
+          "inscribedId": 2454926
+        },
+        {
+          "pos": 24,
+          "name": "Myriam Gravalos Soria",
+          "licencia": "AM51107612",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 107,
+          "toPar": 35,
+          "inscribedId": 2454809
+        },
+        {
+          "pos": 25,
+          "name": "Beatriz Luna Abella",
+          "licencia": "CM52042618",
+          "hcp": 19.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 109,
+          "toPar": 37,
+          "inscribedId": 2454811
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 25
+    },
+    "2": {
+      "name": "Scratch Individual",
+      "jugadores": 25
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
-      "name": "Manuela Esculapio",
-      "licencia": "AM00088535",
-      "hcp": 5.9,
+      "name": "Lena Goransson",
+      "licencia": "AM51919900",
+      "hcp": 7.1,
       "nivel": "S"
     },
     {
       "orden": 2,
-      "name": "Lena Goransson",
-      "licencia": "AM51919900",
-      "hcp": 7.2,
+      "name": "Rosaleen Cunningham",
+      "licencia": "AM51821472",
+      "hcp": 8.4,
       "nivel": "S"
     },
     {
       "orden": 3,
-      "name": "Rosaleen Cunningham",
-      "licencia": "AM51821472",
-      "hcp": 9.5,
-      "nivel": "S"
-    },
-    {
-      "orden": 4,
       "name": "Diana Astrand",
       "licencia": "AM51968817",
       "hcp": 9.5,
       "nivel": "S"
     },
     {
-      "orden": 5,
+      "orden": 4,
       "name": "Aurora Hidalgo Navarro",
       "licencia": "AM51262248",
       "hcp": 11.6,
       "nivel": "S"
     },
     {
-      "orden": 6,
+      "orden": 5,
       "name": "Ann-Charlotte Ekstrom",
       "licencia": "AM51968360",
       "hcp": 12.5,
       "nivel": "S"
     },
     {
-      "orden": 7,
+      "orden": 6,
       "name": "Maria De La Cinta Manzano-Monis Caruncho",
       "licencia": "CM02039441",
       "hcp": 12.6,
       "nivel": "S"
     },
     {
-      "orden": 8,
+      "orden": 7,
       "name": "Eva Israelsson",
       "licencia": "AM51098471",
       "hcp": 12.9,
       "nivel": "S"
     },
     {
-      "orden": 9,
+      "orden": 8,
       "name": "Ana Diaz-Negrete Y Sanz",
       "licencia": "0201019310",
       "hcp": 13.5,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 9,
       "name": "Helen Barrdahl",
       "licencia": "AM51168881",
-      "hcp": 13.7,
+      "hcp": 14.1,
       "nivel": "S"
     },
     {
-      "orden": 11,
+      "orden": 10,
       "name": "Ana Maria Garcia Ibañez",
       "licencia": "AM51057354",
       "hcp": 14.2,
       "nivel": "S"
     },
     {
-      "orden": 12,
+      "orden": 11,
       "name": "Antonia Silva Diaz",
       "licencia": "AM51393961",
       "hcp": 16.2,
       "nivel": "S"
     },
     {
-      "orden": 13,
+      "orden": 12,
       "name": "Rosa Maria Sanchez Gonzalo",
       "licencia": "AM51262246",
       "hcp": 16.7,
       "nivel": "S"
     },
     {
-      "orden": 14,
-      "name": "Lena Hoglund Karin",
-      "licencia": "AM51345826",
-      "hcp": 17.1,
-      "nivel": "S"
-    },
-    {
-      "orden": 15,
+      "orden": 13,
       "name": "Carina Svensson",
       "licencia": "AM51967920",
-      "hcp": 17.3,
+      "hcp": 15.9,
       "nivel": "S"
     },
     {
-      "orden": 16,
+      "orden": 14,
       "name": "Paqui Muñoz Sanchez",
       "licencia": "AM51144465",
       "hcp": 17.3,
       "nivel": "S"
     },
     {
-      "orden": 17,
+      "orden": 15,
       "name": "Maria Jose Hidalgo Navarro",
       "licencia": "AM51315894",
       "hcp": 17.5,
       "nivel": "S"
     },
     {
-      "orden": 18,
+      "orden": 16,
       "name": "Leona Poelstra",
       "licencia": "AM51943742",
       "hcp": 17.5,
       "nivel": "S"
     },
     {
-      "orden": 19,
+      "orden": 17,
       "name": "Margaret Ann Lonergan",
       "licencia": "AM51887380",
       "hcp": 18,
       "nivel": "S"
     },
     {
-      "orden": 20,
+      "orden": 18,
       "name": "Myriam Gravalos Soria",
       "licencia": "AM51107612",
       "hcp": 18.3,
       "nivel": "S"
     },
     {
-      "orden": 21,
+      "orden": 19,
       "name": "Eva Lindblom",
       "licencia": "AM51347885",
       "hcp": 18.9,
       "nivel": "S"
     },
     {
-      "orden": 22,
+      "orden": 20,
       "name": "Beatriz Luna Abella",
       "licencia": "CM52042618",
       "hcp": 19.9,
       "nivel": "S"
     },
     {
-      "orden": 23,
+      "orden": 21,
       "name": "Ingrid Rolfsson",
       "licencia": "AM55063373",
       "hcp": 20.5,
       "nivel": "S"
     },
     {
-      "orden": 24,
+      "orden": 22,
       "name": "Marisol Lazcano Goitia",
       "licencia": "VB03340645",
-      "hcp": 19.4,
+      "hcp": 19,
       "nivel": "S"
     },
     {
-      "orden": 25,
+      "orden": 23,
       "name": "Gari Escavias De Carvajal Pereda",
       "licencia": "CM52034995",
       "hcp": 19.2,
       "nivel": "S"
     },
     {
-      "orden": 26,
+      "orden": 24,
       "name": "Marie Louise Kapare",
       "licencia": "AM51950960",
-      "hcp": 18,
+      "hcp": 17.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Carol Duncumb",
+      "licencia": "AM51912924",
+      "hcp": 7.4,
       "nivel": "S"
     }
   ],
@@ -214,15 +859,6 @@
     {
       "round": 1,
       "players": [
-        {
-          "time": "08:30",
-          "tee": 1,
-          "name": "Manuela Esculapio",
-          "hcp": 5.9,
-          "ins": "2454788",
-          "jid": "80986",
-          "nivel": "S"
-        },
         {
           "time": "08:30",
           "tee": 1,
@@ -334,15 +970,6 @@
         {
           "time": "09:10",
           "tee": 1,
-          "name": "Lena Hoglund Karin",
-          "hcp": 17.1,
-          "ins": "2454801",
-          "jid": "80986",
-          "nivel": "S"
-        },
-        {
-          "time": "09:10",
-          "tee": 1,
           "name": "Carina Svensson",
           "hcp": 15.9,
           "ins": "2454802",
@@ -391,6 +1018,15 @@
           "name": "Marie Louise Kapare",
           "hcp": 17.7,
           "ins": "2455399",
+          "jid": "80986",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Carol Duncumb",
+          "hcp": 7.4,
+          "ins": "2455786",
           "jid": "80986",
           "nivel": "S"
         },
@@ -466,7 +1102,49 @@
       "roundId": 80986
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Cunningham, Rosaleen",
+          "holeNumber": 7,
+          "createdAt": "24/11/26 09:52:24",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Duncumb, Carol",
+          "holeNumber": 3,
+          "createdAt": "24/11/26 09:58:19",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Goransson, Lena",
+          "holeNumber": 14,
+          "createdAt": "24/11/26 11:22:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Goransson, Lena",
+          "holeNumber": 17,
+          "createdAt": "24/11/26 11:55:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lindblom, Eva",
+          "holeNumber": 11,
+          "createdAt": "24/11/26 12:05:01",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Kapare, Marie Louise",
+          "holeNumber": 12,
+          "createdAt": "24/11/26 12:24:22",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/146650042_75531-senoras-medal-sur.pdf"

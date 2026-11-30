@@ -1,7 +1,7 @@
 {
   "tourId": 71874,
   "url": "https://www.nextcaddy.com/tour/71874",
-  "scrapedAt": "2026-11-23T14:11:19.477Z",
+  "scrapedAt": "2026-11-30T15:05:46.894Z",
   "meta": {
     "name": "IV Torneo Jésica Reyes",
     "organizer": null,
@@ -24,8 +24,13 @@
   },
   "course": null,
   "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Pareja",
+      "jugadores": 42
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -108,7 +113,7 @@
       "orden": 6,
       "name": "Sagrario Montero Martin",
       "licencia": "AM01609175",
-      "hcp": 25.5,
+      "hcp": 25.4,
       "nivel": "S"
     },
     {
@@ -129,21 +134,21 @@
       "orden": 8,
       "name": "Josefa Perez Palomo",
       "licencia": "AM01250033",
-      "hcp": 22,
+      "hcp": 22.2,
       "nivel": "S"
     },
     {
       "orden": 8,
       "name": "Luz Maria Robledo De Antonio",
       "licencia": "AM01052704",
-      "hcp": 25.1,
+      "hcp": 25,
       "nivel": "S"
     },
     {
       "orden": 9,
       "name": "Sergey Kuznetsov",
       "licencia": "AM49471680",
-      "hcp": 18.8,
+      "hcp": 18.4,
       "nivel": "Mid"
     },
     {
@@ -178,7 +183,7 @@
       "orden": 11,
       "name": "Genoveva Del Moral Chaneta",
       "licencia": "AMI5068340",
-      "hcp": 33.9,
+      "hcp": 34.7,
       "nivel": "S"
     },
     {
@@ -199,7 +204,7 @@
       "orden": 13,
       "name": "Ricardo Leonel Liesenfeld",
       "licencia": "AM04476626",
-      "hcp": 29.6,
+      "hcp": 26.3,
       "nivel": "Mid"
     },
     {
@@ -302,10 +307,10 @@
     },
     {
       "orden": 20,
-      "name": "Laura Tudela Aguado",
-      "licencia": "AMG1099847",
-      "hcp": 29.1,
-      "nivel": "S"
+      "name": "Gerardo Morales Gordillo",
+      "licencia": "AMH1524003",
+      "hcp": 16.8,
+      "nivel": "Mid"
     },
     {
       "orden": 21,
@@ -418,9 +423,931 @@
       "licencia": "AM15790395",
       "hcp": 20.4,
       "nivel": "S"
+    },
+    {
+      "orden": 29,
+      "name": "Josefina Tarazaga Carrasco",
+      "licencia": "CB05230069",
+      "hcp": 27.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 29,
+      "name": "Josep Riera Marcet",
+      "licencia": "CB05230102",
+      "hcp": 30.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 30,
+      "name": "Juan Manuel Minguez Rodriguez",
+      "licencia": "CB96180332",
+      "hcp": 20.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 30,
+      "name": "Pilar Vinardell Martinez Hidalgo",
+      "licencia": "CB05180342",
+      "hcp": 24.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 31,
+      "name": "Javier Fernandez Alvarez",
+      "licencia": "AMI5802365",
+      "hcp": 12.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 31,
+      "name": "Manuel Pacheco Castillo",
+      "licencia": "AMC8616133",
+      "hcp": 19,
+      "nivel": "S"
+    },
+    {
+      "orden": 32,
+      "name": "Rob Reardon",
+      "licencia": "EXX1912961",
+      "hcp": 7.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 32,
+      "name": "Carmel Reardon",
+      "licencia": "EXX1912962",
+      "hcp": 14.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 33,
+      "name": "Francisco Lopez Castro",
+      "licencia": "AM60776447",
+      "hcp": 10.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 33,
+      "name": "Pedro Antonio Corral Pedruzo",
+      "licencia": "AM60154762",
+      "hcp": 12.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 34,
+      "name": "Sergio Laguna Sanchez",
+      "licencia": "AM04283484",
+      "hcp": 5.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 34,
+      "name": "Jose Alberto Nieto Martin",
+      "licencia": "AM04507294",
+      "hcp": 27.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 35,
+      "name": "Salvador Galan Ruiz",
+      "licencia": "AMD4970243",
+      "hcp": 18.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 35,
+      "name": "Eduardo Galan Ruiz",
+      "licencia": "AM77959755",
+      "hcp": 19.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 36,
+      "name": "Gustav Svan",
+      "licencia": "EXX1912964",
+      "hcp": 6.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 36,
+      "name": "Johan Möller",
+      "licencia": "EXX1912965",
+      "hcp": 6.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 37,
+      "name": "Julian Zurita Gadea",
+      "licencia": "AM00748199",
+      "hcp": 8.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 37,
+      "name": "Ignacio Zurita Gadea",
+      "licencia": "AM04076523",
+      "hcp": 11.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 38,
+      "name": "Antonio Arturo Adrados Rodriguez",
+      "licencia": "AM60506900",
+      "hcp": 35,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 38,
+      "name": "Asier Martin Aramendia",
+      "licencia": "AMC8030006",
+      "hcp": 38,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 39,
+      "name": "Marcelo Osvaldo Delgado Sergueev",
+      "licencia": "AM24527624",
+      "hcp": 15,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 39,
+      "name": "Stefan Cotet",
+      "licencia": "AM70528854",
+      "hcp": 16.6,
+      "nivel": "M"
+    },
+    {
+      "orden": 40,
+      "name": "Sandra Olafsdottir",
+      "licencia": "AM54498584",
+      "hcp": 20.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 40,
+      "name": "Asa Pettersson",
+      "licencia": "EXX1912976",
+      "hcp": 27.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 41,
+      "name": "Kristina Hedman",
+      "licencia": "EXX1912977",
+      "hcp": 23,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 41,
+      "name": "Fredrik Hedman",
+      "licencia": "EXX1912978",
+      "hcp": 25.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 42,
+      "name": "Robert Highton",
+      "licencia": "EXX1912979",
+      "hcp": 13.3,
+      "nivel": "M"
+    },
+    {
+      "orden": 42,
+      "name": "Michael Rowlands",
+      "licencia": "EXX1912980",
+      "hcp": 15.8,
+      "nivel": "M"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Erwin Blokker",
+          "hcp": 2.5,
+          "ins": "2443311",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Oscar Blokker Diaz",
+          "hcp": 10.4,
+          "ins": "2443310",
+          "jid": "77016",
+          "nivel": "J"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Gustav Svan",
+          "hcp": 6.3,
+          "ins": "2458181",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Johan Möller",
+          "hcp": 6.8,
+          "ins": "2458182",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Rob Reardon",
+          "hcp": 7.6,
+          "ins": "2457751",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Carmel Reardon",
+          "hcp": 14.2,
+          "ins": "2457752",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Francisco Lopez Castro",
+          "hcp": 10.3,
+          "ins": "2458087",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Pedro Antonio Corral Pedruzo",
+          "hcp": 12.5,
+          "ins": "2458088",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Christine Valley",
+          "hcp": 5.1,
+          "ins": "2447574",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Edouard Sureau",
+          "hcp": 20.2,
+          "ins": "2447573",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Jorge Shaw Morales",
+          "hcp": 11,
+          "ins": "2445658",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Carlos Fajardo Urdiales",
+          "hcp": 15.2,
+          "ins": "2445659",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Kripaytite Svetlana Valentinouna",
+          "hcp": 13.4,
+          "ins": "2442554",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Buchnev Yury Alexandrovich",
+          "hcp": 14.2,
+          "ins": "2442553",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Manfredo Roberto Plocher",
+          "hcp": 11.7,
+          "ins": "2447937",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Gerardo Morales Gordillo",
+          "hcp": 16.8,
+          "ins": "2459162",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 5,
+          "name": "Marie Louis Vos",
+          "hcp": 13.3,
+          "ins": "2441544",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 5,
+          "name": "Patrick Vos",
+          "hcp": 17.3,
+          "ins": "2441543",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 5,
+          "name": "Marcelo Osvaldo Delgado Sergueev",
+          "hcp": 15,
+          "ins": "2459173",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 5,
+          "name": "Stefan Cotet",
+          "hcp": 16.6,
+          "ins": "2459174",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Javier Fernandez Alvarez",
+          "hcp": 12.8,
+          "ins": "2457325",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Manuel Pacheco Castillo",
+          "hcp": 19,
+          "ins": "2457324",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Juan Tylli",
+          "hcp": 14.7,
+          "ins": "2448543",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Erik Gjerde",
+          "hcp": 17.7,
+          "ins": "2448544",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "Juan Miguel Fernandez Lerena",
+          "hcp": 14.6,
+          "ins": "2447101",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "Ruben Sevillano Paez",
+          "hcp": 18.3,
+          "ins": "2447102",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "Cristobal Reina Rodriguez",
+          "hcp": 16,
+          "ins": "2446504",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "Angel Miguel Frechilla Miguel",
+          "hcp": 18.1,
+          "ins": "2446505",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Jose Miguel Martos Perez",
+          "hcp": 15.6,
+          "ins": "2447874",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Jose Antonio Ariza Ruiz",
+          "hcp": 22.1,
+          "ins": "2447875",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Alonso Jesus Luque Luque",
+          "hcp": 18,
+          "ins": "2443012",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Antonio Aguilera Ruiz",
+          "hcp": 20.3,
+          "ins": "2443011",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Sergey Kuznetsov",
+          "hcp": 18.4,
+          "ins": "2444409",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Oleg Andreev",
+          "hcp": 20,
+          "ins": "2444410",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Salvador Galan Ruiz",
+          "hcp": 18.8,
+          "ins": "2458107",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Eduardo Galan Ruiz",
+          "hcp": 19.7,
+          "ins": "2458106",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Jacobo Florido Gomez",
+          "hcp": 19.5,
+          "ins": "2451546",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Daniel Hierrezuelo Navas",
+          "hcp": 20.4,
+          "ins": "2451547",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Juan Manuel Minguez Rodriguez",
+          "hcp": 20.7,
+          "ins": "2456782",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Pilar Vinardell Martinez Hidalgo",
+          "hcp": 24.5,
+          "ins": "2456781",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "Josefa Perez Palomo",
+          "hcp": 22.2,
+          "ins": "2443774",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "Luz Maria Robledo De Antonio",
+          "hcp": 25,
+          "ins": "2443775",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "Olga Trofimova Prosviriakova",
+          "hcp": 22.3,
+          "ins": "2449195",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "Mikhail Kharitonov",
+          "hcp": 27.3,
+          "ins": "2449196",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Dinant De Bok",
+          "hcp": 21.7,
+          "ins": "2445427",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Amilita Gomez Norbe",
+          "hcp": 28.6,
+          "ins": "2445426",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Paloma Garcia Galvez",
+          "hcp": 25,
+          "ins": "2443549",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Sagrario Montero Martin",
+          "hcp": 25.4,
+          "ins": "2443548",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Anne Marie Alison",
+          "hcp": 12.7,
+          "ins": "2447568",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Nathalie Sandrine Remy",
+          "hcp": 36,
+          "ins": "2447569",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Juan Manuel Martinez-Cordoba Lorenzo",
+          "hcp": 23.5,
+          "ins": "2451532",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Pablo Martin Cattaneo",
+          "hcp": 27.8,
+          "ins": "2451531",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 14,
+          "name": "Jesus Maria Pozas Leon",
+          "hcp": 26.9,
+          "ins": "2442319",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 14,
+          "name": "Manuel Nuñez De Castro Martin",
+          "hcp": 29.5,
+          "ins": "2442320",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 14,
+          "name": "Josefina Tarazaga Carrasco",
+          "hcp": 27.7,
+          "ins": "2456774",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 14,
+          "name": "Josep Riera Marcet",
+          "hcp": 30.6,
+          "ins": "2456775",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 15,
+          "name": "Anni Perlovich",
+          "hcp": 27.8,
+          "ins": "2448003",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 15,
+          "name": "Dorte Oulund",
+          "hcp": 33.1,
+          "ins": "2448004",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 15,
+          "name": "Maria Teresa Rodriguez Rodriguez",
+          "hcp": 29.9,
+          "ins": "2445433",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 15,
+          "name": "Genoveva Del Moral Chaneta",
+          "hcp": 34.7,
+          "ins": "2445432",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 16,
+          "name": "Philippe Munier",
+          "hcp": 21.1,
+          "ins": "2447559",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 16,
+          "name": "Sophie Ferry",
+          "hcp": 36,
+          "ins": "2447560",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 16,
+          "name": "Antonio Arturo Adrados Rodriguez",
+          "hcp": 35,
+          "ins": "2459131",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 16,
+          "name": "Asier Martin Aramendia",
+          "hcp": 38,
+          "ins": "2459132",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 17,
+          "name": "Ricardo Leonel Liesenfeld",
+          "hcp": 26.3,
+          "ins": "2446221",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 17,
+          "name": "Tomas Lanzini",
+          "hcp": 40,
+          "ins": "2446222",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 17,
+          "name": "Felipe Gonzalez Martin",
+          "hcp": 28.8,
+          "ins": "2450407",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 17,
+          "name": "Francisco Sanchez Del Cura Sanchez",
+          "hcp": 40,
+          "ins": "2450408",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 18,
+          "name": "Gabriella Watz",
+          "hcp": 24.1,
+          "ins": "2443742",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 18,
+          "name": "Pascale Hall",
+          "hcp": 36,
+          "ins": "2443741",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 18,
+          "name": "Sandra Olafsdottir",
+          "hcp": 20.3,
+          "ins": "2459754",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 18,
+          "name": "Asa Pettersson",
+          "hcp": 27.4,
+          "ins": "2459755",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:42",
+          "tee": 1,
+          "name": "Lisandro Pablo Vieytes Arcomano",
+          "hcp": 6.4,
+          "ins": "2451539",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:42",
+          "tee": 1,
+          "name": "Fidel Antonio Alonso Rius",
+          "hcp": 11.4,
+          "ins": "2451538",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:42",
+          "tee": 1,
+          "name": "Julian Zurita Gadea",
+          "hcp": 8.4,
+          "ins": "2458349",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:42",
+          "tee": 1,
+          "name": "Ignacio Zurita Gadea",
+          "hcp": 11.6,
+          "ins": "2458348",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:42",
+          "tee": 15,
+          "name": "Sergio Laguna Sanchez",
+          "hcp": 5.2,
+          "ins": "2458101",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:42",
+          "tee": 15,
+          "name": "Jose Alberto Nieto Martin",
+          "hcp": 27.1,
+          "ins": "2458102",
+          "jid": "77016",
+          "nivel": "S"
+        },
+        {
+          "time": "09:42",
+          "tee": 15,
+          "name": "Sergio Ragel Perea",
+          "hcp": 36,
+          "ins": "2451540",
+          "jid": "77016",
+          "nivel": "M"
+        },
+        {
+          "time": "09:42",
+          "tee": 15,
+          "name": "Felix Diaz Serrato",
+          "hcp": 36,
+          "ins": "2451541",
+          "jid": "77016",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -436,10 +1363,116 @@
       "roundId": 77016
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Pacheco Castillo, Manuel - Fernandez Alvarez, Javier",
+          "holeNumber": 9,
+          "createdAt": "28/11/26 10:42:42",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Blokker, Erwin - Blokker Diaz, Oscar",
+          "holeNumber": 7,
+          "createdAt": "28/11/26 11:28:48",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Plocher, Manfredo Roberto - Morales Gordillo, Gerardo",
+          "holeNumber": 11,
+          "createdAt": "28/11/26 11:58:11",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Frechilla Miguel, Angel Miguel - Reina Rodriguez, Cristobal",
+          "holeNumber": 15,
+          "createdAt": "28/11/26 12:07:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Cotet, Stefan - Delgado Sergueev, Marcelo Osvaldo",
+          "holeNumber": 14,
+          "createdAt": "28/11/26 12:33:10",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Cotet, Stefan - Delgado Sergueev, Marcelo Osvaldo",
+          "holeNumber": 18,
+          "createdAt": "28/11/26 13:39:48",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Aguilera Ruiz, Antonio - Luque Luque, Alonso Jesus",
+          "holeNumber": 4,
+          "createdAt": "28/11/26 14:04:19",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Svan, Gustav - Möller, Johan",
+          "holeNumber": 17,
+          "createdAt": "28/11/26 14:23:47",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Blokker, Erwin - Blokker Diaz, Oscar",
+          "holeNumber": 18,
+          "createdAt": "28/11/26 14:37:01",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Reardon, Rob - Reardon, Carmel",
+          "holeNumber": 13,
+          "createdAt": "28/11/26 14:39:27",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Svan, Gustav - Möller, Johan",
+          "holeNumber": 18,
+          "createdAt": "28/11/26 14:45:02",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Frechilla Miguel, Angel Miguel - Reina Rodriguez, Cristobal",
+          "holeNumber": 6,
+          "createdAt": "28/11/26 14:52:50",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Zurita Gadea, Julian - Zurita Gadea, Ignacio",
+          "holeNumber": 5,
+          "createdAt": "28/11/26 15:18:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Zurita Gadea, Julian - Zurita Gadea, Ignacio",
+          "holeNumber": 14,
+          "createdAt": "28/11/26 15:18:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Zurita Gadea, Julian - Zurita Gadea, Ignacio",
+          "holeNumber": 15,
+          "createdAt": "28/11/26 15:18:35",
+          "roundNumber": 1
+        }
+      ]
+    },
+    "hole_in_one": {
+      "scoreTypeKey": "hole_in_one",
+      "players": [
+        {
+          "playerName": "Svan, Gustav - Möller, Johan",
+          "holeNumber": 3,
+          "createdAt": "28/11/26 12:50:22",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/pdf/2673844945_iv_torneo_golf_jesica_reyes_2026_compressed.pdf"
-  ],
-  "horariosScrapedAt": "2026-11-23T14:12:06.013Z"
+  ]
 }

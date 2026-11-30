@@ -1,7 +1,7 @@
 {
   "tourId": 75532,
   "url": "https://www.nextcaddy.com/tour/75532",
-  "scrapedAt": "2026-11-23T14:11:14.223Z",
+  "scrapedAt": "2026-11-30T15:05:30.230Z",
   "meta": {
     "name": "SEÑORAS STBL SUR",
     "organizer": null,
@@ -22,10 +22,292 @@
     "dateIso": "2026-11-24",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 28,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 21,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Mercedes Martin Zayas",
+          "licencia": "AM51284810",
+          "hcp": 20.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 40,
+          "toPar": -4,
+          "inscribedId": 2454852
+        },
+        {
+          "pos": 2,
+          "name": "Carmen Gonzalez Tejeiro",
+          "licencia": "AM51799954",
+          "hcp": 30.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2454874
+        },
+        {
+          "pos": 3,
+          "name": "Macarena Benitez Barba",
+          "licencia": "AMC2312785",
+          "hcp": 21.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2454853
+        },
+        {
+          "pos": 4,
+          "name": "Viveca Nordstrom",
+          "licencia": "AM51148720",
+          "hcp": 25.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2454857
+        },
+        {
+          "pos": 5,
+          "name": "Suzanne Norell",
+          "licencia": "AM51066597",
+          "hcp": 22.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2454865
+        },
+        {
+          "pos": 6,
+          "name": "Una Mary Cronin",
+          "licencia": "AM51986802",
+          "hcp": 25.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2454858
+        },
+        {
+          "pos": 7,
+          "name": "Juana Moreno Quiros",
+          "licencia": "AM51617094",
+          "hcp": 33.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2454871
+        },
+        {
+          "pos": 8,
+          "name": "Elena Santos Martinez",
+          "licencia": "0202066797",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2454861
+        },
+        {
+          "pos": 9,
+          "name": "Eva Gardiner",
+          "licencia": "AM51202224",
+          "hcp": 25.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2454859
+        },
+        {
+          "pos": 10,
+          "name": "Anette Gross",
+          "licencia": "AM51348787",
+          "hcp": 29.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2454864
+        },
+        {
+          "pos": 11,
+          "name": "Maria Eugenia Urra Huarte",
+          "licencia": "AM51058147",
+          "hcp": 27.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2454863
+        },
+        {
+          "pos": 12,
+          "name": "Joan Margaret Pope",
+          "licencia": "AM51249389",
+          "hcp": 29.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2454869
+        },
+        {
+          "pos": 13,
+          "name": "Anne Okeeffe",
+          "licencia": "AM51353677",
+          "hcp": 22.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2454854
+        },
+        {
+          "pos": 14,
+          "name": "Maria Cleffi",
+          "licencia": "AM51894497",
+          "hcp": 25.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2454856
+        },
+        {
+          "pos": 15,
+          "name": "Irene Lundgren Berit",
+          "licencia": "AM51612200",
+          "hcp": 27.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2454862
+        },
+        {
+          "pos": 16,
+          "name": "Paloma Martinez-Fresneda Moreno",
+          "licencia": "1100694393",
+          "hcp": 24.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2454855
+        },
+        {
+          "pos": 17,
+          "name": "Anne Ritchie",
+          "licencia": "AM51997237",
+          "hcp": 28.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2454868
+        },
+        {
+          "pos": 18,
+          "name": "Julia Del Carmen Robles De Acuña Terlinden",
+          "licencia": "CM52950735",
+          "hcp": 35,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2454872
+        },
+        {
+          "pos": 19,
+          "name": "Edda Cichini",
+          "licencia": "AM51799392",
+          "hcp": 32.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2454867
+        },
+        {
+          "pos": 20,
+          "name": "Garbiñe Fernandez Ornaburu",
+          "licencia": "VB00158569",
+          "hcp": 35.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2454875
+        },
+        {
+          "pos": null,
+          "name": "Maria Grandon",
+          "licencia": "AM51904564",
+          "hcp": 33,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2454870
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 21
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -85,97 +367,90 @@
     },
     {
       "orden": 9,
-      "name": "Marguerite Jordan",
-      "licencia": "AM51315516",
-      "hcp": 25.8,
-      "nivel": "S"
-    },
-    {
-      "orden": 10,
       "name": "Elena Santos Martinez",
       "licencia": "0202066797",
       "hcp": 26.3,
       "nivel": "S"
     },
     {
-      "orden": 11,
+      "orden": 10,
       "name": "Irene Lundgren Berit",
       "licencia": "AM51612200",
       "hcp": 27.4,
       "nivel": "S"
     },
     {
-      "orden": 12,
+      "orden": 11,
       "name": "Maria Eugenia Urra Huarte",
       "licencia": "AM51058147",
-      "hcp": 28.4,
+      "hcp": 27.5,
       "nivel": "S"
     },
     {
-      "orden": 13,
+      "orden": 12,
       "name": "Anette Gross",
       "licencia": "AM51348787",
       "hcp": 29.7,
       "nivel": "S"
     },
     {
-      "orden": 14,
+      "orden": 13,
       "name": "Suzanne Norell",
       "licencia": "AM51066597",
       "hcp": 22.2,
       "nivel": "S"
     },
     {
-      "orden": 15,
+      "orden": 14,
       "name": "Edda Cichini",
       "licencia": "AM51799392",
       "hcp": 32.1,
       "nivel": "S"
     },
     {
-      "orden": 16,
+      "orden": 15,
       "name": "Anne Ritchie",
       "licencia": "AM51997237",
       "hcp": 28.7,
       "nivel": "S"
     },
     {
-      "orden": 17,
+      "orden": 16,
       "name": "Joan Margaret Pope",
       "licencia": "AM51249389",
-      "hcp": 31.8,
+      "hcp": 29.4,
       "nivel": "S"
     },
     {
-      "orden": 18,
+      "orden": 17,
       "name": "Maria Grandon",
       "licencia": "AM51904564",
       "hcp": 33,
       "nivel": "S"
     },
     {
-      "orden": 19,
+      "orden": 18,
       "name": "Juana Moreno Quiros",
       "licencia": "AM51617094",
       "hcp": 33.1,
       "nivel": "S"
     },
     {
-      "orden": 20,
+      "orden": 19,
       "name": "Julia Del Carmen Robles De Acuña Terlinden",
       "licencia": "CM52950735",
       "hcp": 35,
       "nivel": "S"
     },
     {
-      "orden": 21,
+      "orden": 20,
       "name": "Carmen Gonzalez Tejeiro",
       "licencia": "AM51799954",
       "hcp": 30.5,
       "nivel": "S"
     },
     {
-      "orden": 22,
+      "orden": 21,
       "name": "Garbiñe Fernandez Ornaburu",
       "licencia": "VB00158569",
       "hcp": 35.1,
@@ -255,15 +530,6 @@
           "name": "Eva Gardiner",
           "hcp": 25.6,
           "ins": "2454859",
-          "jid": "80987",
-          "nivel": "S"
-        },
-        {
-          "time": "10:20",
-          "tee": 1,
-          "name": "Marguerite Jordan",
-          "hcp": 25.8,
-          "ins": "2454860",
           "jid": "80987",
           "nivel": "S"
         },
@@ -402,7 +668,37 @@
       "roundId": 80987
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Martin Zayas, Mercedes",
+          "holeNumber": 12,
+          "createdAt": "24/11/26 14:24:29",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Benitez Barba, Macarena",
+          "holeNumber": 14,
+          "createdAt": "24/11/26 13:07:28",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Urra Huarte, Maria Eugenia",
+          "holeNumber": 11,
+          "createdAt": "24/11/26 12:47:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Tejeiro, Carmen",
+          "holeNumber": 11,
+          "createdAt": "24/11/26 13:19:38",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/3834329269_75532-senoras-stbl-sur.pdf"

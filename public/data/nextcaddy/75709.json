@@ -1,0 +1,231 @@
+{
+  "tourId": 75709,
+  "url": "https://www.nextcaddy.com/tour/75709",
+  "scrapedAt": "2026-11-30T15:05:59.315Z",
+  "meta": {
+    "name": "LIGA ABONADOS 29/11/26",
+    "organizer": null,
+    "course": "Montecastillo Barceló Golf Club",
+    "courseCode": "AM29",
+    "dateStart": "2026-11-29",
+    "dateEnd": null,
+    "format": "Medal Play (Handicap)  Caballeros  Junio",
+    "categories": [
+      "Caballeros",
+      "Junior",
+      "Infantil",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-11-29",
+    "year": 2026
+  },
+  "course": {
+    "parTotal": 72,
+    "parInferred": true,
+    "parConfidence": "total-high",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 7,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Linda Henrich",
+          "licencia": "AM29471081",
+          "hcp": 23.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2459545
+        },
+        {
+          "pos": 2,
+          "name": "Manuel Luis Arjona Serrano",
+          "licencia": "AMD5984026",
+          "hcp": 9.3,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2459962
+        },
+        {
+          "pos": 3,
+          "name": "Alberto Diaz De Lope-Diaz Fernandez Pacheco",
+          "licencia": "AM32342066",
+          "hcp": 19.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 79,
+          "toPar": 7,
+          "inscribedId": 2459961
+        },
+        {
+          "pos": 4,
+          "name": "Miguel Raul De La Cruz Lopez",
+          "licencia": "AM29238315",
+          "hcp": 6.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 84,
+          "toPar": 12,
+          "inscribedId": 2459547
+        },
+        {
+          "pos": 5,
+          "name": "Jose Pazos Perez",
+          "licencia": "AM00807884",
+          "hcp": 11.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 85,
+          "toPar": 13,
+          "inscribedId": 2459546
+        },
+        {
+          "pos": 6,
+          "name": "Jesus Fe Ripalda",
+          "licencia": "AM29354751",
+          "hcp": 18.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 86,
+          "toPar": 14,
+          "inscribedId": 2459959
+        },
+        {
+          "pos": 7,
+          "name": "Juan Carlos Nuñez Benicio",
+          "licencia": "AMC3917410",
+          "hcp": 13,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 92,
+          "toPar": 20,
+          "inscribedId": 2459544
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 7
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Jesus Fe Ripalda",
+      "licencia": "AM29354751",
+      "hcp": 18.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Alberto Diaz De Lope-Diaz Fernandez Pacheco",
+      "licencia": "AM32342066",
+      "hcp": 19.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Manuel Luis Arjona Serrano",
+      "licencia": "AMD5984026",
+      "hcp": 9.3,
+      "nivel": "A"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "14:00",
+          "tee": 1,
+          "name": "Manuel Luis Arjona Serrano",
+          "hcp": 9.3,
+          "ins": "2459962",
+          "jid": "81201",
+          "nivel": "A"
+        },
+        {
+          "time": "14:00",
+          "tee": 1,
+          "name": "Jesus Fe Ripalda",
+          "hcp": 18.5,
+          "ins": "2459959",
+          "jid": "81201",
+          "nivel": "S"
+        },
+        {
+          "time": "14:00",
+          "tee": 1,
+          "name": "Alberto Diaz De Lope-Diaz Fernandez Pacheco",
+          "hcp": 19.7,
+          "ins": "2459961",
+          "jid": "81201",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
+  "estadisticas": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81201
+    }
+  ],
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Arjona Serrano, Manuel Luis",
+          "holeNumber": 16,
+          "createdAt": "29/11/26 17:34:06",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/",
+    "/uploads/competiciones/cartel/2761690518_75709-liga-abonados-29-11-26.pdf"
+  ]
+}

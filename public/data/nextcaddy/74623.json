@@ -1,7 +1,7 @@
 {
   "tourId": 74623,
   "url": "https://www.nextcaddy.com/tour/74623",
-  "scrapedAt": "2026-11-23T14:11:24.532Z",
+  "scrapedAt": "2026-11-30T15:05:56.821Z",
   "meta": {
     "name": "II Torneo ZOF - Domingo 29 Noviembre 2026 (Grupo privado)",
     "organizer": null,
@@ -21,10 +21,292 @@
     "dateIso": "2026-11-29",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 34,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 21,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Agustin Garcia Villaescusa",
+          "licencia": "AMC3193767",
+          "hcp": 20.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2445772
+        },
+        {
+          "pos": 2,
+          "name": "Jose Luis Oviedo Granados",
+          "licencia": "AM32358980",
+          "hcp": 13.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2445684
+        },
+        {
+          "pos": 3,
+          "name": "Marcos Ruiz Atienza",
+          "licencia": "AM00900612",
+          "hcp": 14.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2445521
+        },
+        {
+          "pos": 4,
+          "name": "Fernando Leon Fernandez",
+          "licencia": "AM32700249",
+          "hcp": 21.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2457735
+        },
+        {
+          "pos": 5,
+          "name": "Jaime Fe Ripalda",
+          "licencia": "AM32357954",
+          "hcp": 21.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2445615
+        },
+        {
+          "pos": 6,
+          "name": "Francisco Javier De La Villa Ruiz",
+          "licencia": "AMC3972557",
+          "hcp": 21.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2445527
+        },
+        {
+          "pos": 7,
+          "name": "Fernando Garcia Ramos-Catalina",
+          "licencia": "AM32241517",
+          "hcp": 14.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2453519
+        },
+        {
+          "pos": 8,
+          "name": "Gabriel Fernandez Barbera",
+          "licencia": "AM32167887",
+          "hcp": 27.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2445360
+        },
+        {
+          "pos": 9,
+          "name": "Antonio Torres Paredes",
+          "licencia": "AMC9629142",
+          "hcp": 12.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2445345
+        },
+        {
+          "pos": 10,
+          "name": "Jose Maria Rancaño Gijon",
+          "licencia": "AMC3615495",
+          "hcp": 17.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2445523
+        },
+        {
+          "pos": 11,
+          "name": "Juan Manuel Maraver Delgado",
+          "licencia": "AM00204419",
+          "hcp": 11.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2445597
+        },
+        {
+          "pos": 12,
+          "name": "Gonzalo Mateos Merchante",
+          "licencia": "AM32358219",
+          "hcp": 13.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2445156
+        },
+        {
+          "pos": 13,
+          "name": "Antonio Rios Rey",
+          "licencia": "AMC3913652",
+          "hcp": 14.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2453688
+        },
+        {
+          "pos": 14,
+          "name": "Fermin Garcia Villaescusa",
+          "licencia": "AMC3600875",
+          "hcp": 19.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2448848
+        },
+        {
+          "pos": 15,
+          "name": "Diego Perez Blanco",
+          "licencia": "AMC3794696",
+          "hcp": 22.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2457744
+        },
+        {
+          "pos": 16,
+          "name": "Jaime Noain Calabuig",
+          "licencia": "CM00213791",
+          "hcp": 15.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2456238
+        },
+        {
+          "pos": 17,
+          "name": "Jose Manuel Chaves Camargo",
+          "licencia": "AMC3614735",
+          "hcp": 21.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2445937
+        },
+        {
+          "pos": 18,
+          "name": "Juan Sanchez Ortega",
+          "licencia": "AMC3601936",
+          "hcp": 16.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2456809
+        },
+        {
+          "pos": 19,
+          "name": "Jose Almagro Asencio",
+          "licencia": "AMC3265473",
+          "hcp": 18,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2445379
+        },
+        {
+          "pos": 20,
+          "name": "Jose Antonio Nieves Alarcon",
+          "licencia": "AMC3097680",
+          "hcp": 34.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 15,
+          "toPar": 21,
+          "inscribedId": 2447360
+        },
+        {
+          "pos": null,
+          "name": "Cayetano Del Pino Iñiguez",
+          "licencia": "AM32356806",
+          "hcp": 18.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2456793
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 21
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -37,7 +319,7 @@
       "orden": 2,
       "name": "Antonio Torres Paredes",
       "licencia": "AMC9629142",
-      "hcp": 13.3,
+      "hcp": 12.6,
       "nivel": "S"
     },
     {
@@ -72,7 +354,7 @@
       "orden": 7,
       "name": "Francisco Javier De La Villa Ruiz",
       "licencia": "AMC3972557",
-      "hcp": 21.2,
+      "hcp": 21.4,
       "nivel": "S"
     },
     {
@@ -93,7 +375,7 @@
       "orden": 10,
       "name": "Jose Luis Oviedo Granados",
       "licencia": "AM32358980",
-      "hcp": 12.9,
+      "hcp": 13.1,
       "nivel": "S"
     },
     {
@@ -137,9 +419,239 @@
       "licencia": "AMC3913652",
       "hcp": 14.4,
       "nivel": "S"
+    },
+    {
+      "orden": 17,
+      "name": "Jaime Noain Calabuig",
+      "licencia": "CM00213791",
+      "hcp": 15.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 18,
+      "name": "Cayetano Del Pino Iñiguez",
+      "licencia": "AM32356806",
+      "hcp": 18.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 19,
+      "name": "Juan Sanchez Ortega",
+      "licencia": "AMC3601936",
+      "hcp": 16.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 20,
+      "name": "Fernando Leon Fernandez",
+      "licencia": "AM32700249",
+      "hcp": 21.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 21,
+      "name": "Diego Perez Blanco",
+      "licencia": "AMC3794696",
+      "hcp": 22.5,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Juan Manuel Maraver Delgado",
+          "hcp": 11.1,
+          "ins": "2445597",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Fernando Leon Fernandez",
+          "hcp": 21.1,
+          "ins": "2457735",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Jose Almagro Asencio",
+          "hcp": 18,
+          "ins": "2445379",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Cayetano Del Pino Iñiguez",
+          "hcp": 18.8,
+          "ins": "2456793",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 10,
+          "name": "Francisco Javier De La Villa Ruiz",
+          "hcp": 21.4,
+          "ins": "2445527",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 10,
+          "name": "Jose Luis Oviedo Granados",
+          "hcp": 13.1,
+          "ins": "2445684",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 10,
+          "name": "Juan Sanchez Ortega",
+          "hcp": 16.8,
+          "ins": "2456809",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Gabriel Fernandez Barbera",
+          "hcp": 26.4,
+          "ins": "2445360",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Diego Perez Blanco",
+          "hcp": 22.5,
+          "ins": "2457744",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Jose Manuel Chaves Camargo",
+          "hcp": 21.8,
+          "ins": "2445937",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Jaime Fe Ripalda",
+          "hcp": 21.8,
+          "ins": "2445615",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 10,
+          "name": "Fermin Garcia Villaescusa",
+          "hcp": 19.4,
+          "ins": "2448848",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 10,
+          "name": "Marcos Ruiz Atienza",
+          "hcp": 14.2,
+          "ins": "2445521",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 10,
+          "name": "Jose Maria Rancaño Gijon",
+          "hcp": 17.4,
+          "ins": "2445523",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Jose Antonio Nieves Alarcon",
+          "hcp": 26.4,
+          "ins": "2447360",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Antonio Torres Paredes",
+          "hcp": 12.6,
+          "ins": "2445345",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Antonio Rios Rey",
+          "hcp": 14.4,
+          "ins": "2453688",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Jaime Noain Calabuig",
+          "hcp": 15.3,
+          "ins": "2456238",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 10,
+          "name": "Gonzalo Mateos Merchante",
+          "hcp": 13.3,
+          "ins": "2445156",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 10,
+          "name": "Fernando Garcia Ramos-Catalina",
+          "hcp": 14.8,
+          "ins": "2453519",
+          "jid": "79928",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 10,
+          "name": "Agustin Garcia Villaescusa",
+          "hcp": 20.4,
+          "ins": "2445772",
+          "jid": "79928",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -155,9 +667,50 @@
       "roundId": 79928
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Torres Paredes, Antonio",
+          "holeNumber": 17,
+          "createdAt": "29/11/26 12:59:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Atienza, Marcos",
+          "holeNumber": 18,
+          "createdAt": "29/11/26 10:40:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Oviedo Granados, Jose Luis",
+          "holeNumber": 4,
+          "createdAt": "29/11/26 11:33:43",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Garcia Ramos-Catalina, Fernando",
+          "holeNumber": 10,
+          "createdAt": "29/11/26 09:00:58",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rios Rey, Antonio",
+          "holeNumber": 7,
+          "createdAt": "29/11/26 10:33:33",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rios Rey, Antonio",
+          "holeNumber": 10,
+          "createdAt": "29/11/26 11:19:51",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-11-23T14:12:14.587Z"
+  ]
 }

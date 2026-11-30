@@ -1,9 +1,9 @@
 {
   "tourId": 75504,
   "url": "https://www.nextcaddy.com/tour/75504",
-  "scrapedAt": "2026-11-23T14:11:32.692Z",
+  "scrapedAt": "2026-11-30T15:06:16.034Z",
   "meta": {
-    "name": "Torneo de Navidad Sherry Golf Jerez Categoría Pitch & Putt",
+    "name": "Torneo de Navidad Sherry Golf Jerez Categoría Campo Pitch & Putt",
     "organizer": null,
     "course": "Sherry Golf Jerez",
     "courseCode": "AMC3",
@@ -13,6 +13,7 @@
     "categories": [
       "Señoras",
       "Caballeros",
+      "junior",
       "Infantil",
       "Profesional",
       "Senior",
@@ -41,6 +42,20 @@
       "nivel": "I"
     },
     {
+      "orden": 3,
+      "name": "Maria Luisa Mayolin Delgado",
+      "licencia": "AMC3374467",
+      "hcp": 33.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Marta Diaz Muñoz",
+      "licencia": "AMC3018259",
+      "hcp": 36,
+      "nivel": "Mid"
+    },
+    {
       "orden": 1,
       "name": "Jesus Fernandez Troncoso",
       "licencia": "AMG3528972",
@@ -51,7 +66,7 @@
       "orden": 2,
       "name": "Shaun Eamonn Gavigan",
       "licencia": "AMG3492187",
-      "hcp": 38.2,
+      "hcp": 38.8,
       "nivel": "S"
     },
     {
@@ -65,7 +80,21 @@
       "orden": 4,
       "name": "Antonio Martín Domínguez",
       "licencia": "AM00753463",
-      "hcp": 16.6,
+      "hcp": 16.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Andres Delgado Gomez",
+      "licencia": "AMC3374464",
+      "hcp": 38,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Salvador Espinosa Rodriguez",
+      "licencia": "AMC3018258",
+      "hcp": 36,
       "nivel": "S"
     }
   ],
@@ -88,7 +117,8 @@
   "scoreTypes": null,
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
-    "/uploads/competiciones/cartel/431935583_75504-torneo-de-navidad-sherry-golf-jerez-categoria-pitch-putt.pdf"
+    "/uploads/competiciones/pdf/1119134790_torneo_navidad_2026_nextcaddy.pdf",
+    "/uploads/reglamento-torneo-de-navidad-12-DICIEMBRE-2026.pdf"
   ],
-  "horariosScrapedAt": "2026-11-23T14:12:18.444Z"
+  "horariosScrapedAt": "2026-11-30T15:07:07.556Z"
 }

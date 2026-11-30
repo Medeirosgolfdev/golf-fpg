@@ -1,0 +1,633 @@
+{
+  "tourId": 75663,
+  "url": "https://www.nextcaddy.com/tour/75663",
+  "scrapedAt": "2026-11-30T15:05:55.960Z",
+  "meta": {
+    "name": "AMIGOSMIRAFLROES2811",
+    "organizer": null,
+    "course": "Miraflores Golf",
+    "courseCode": "AM76",
+    "dateStart": "2026-11-28",
+    "dateEnd": null,
+    "format": "Stableford (Handicap)  Señoras  Caballer",
+    "categories": [
+      "Señoras",
+      "Caballeros",
+      "Infantil",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-11-28",
+    "year": 2026
+  },
+  "course": {
+    "parTotal": 30,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap General",
+      "expectedJugadores": 9,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Alfonso Rosales Mata",
+          "licencia": "AM76601307",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460051
+        },
+        {
+          "pos": 2,
+          "name": "Fernando Cerezo Lorente",
+          "licencia": "AM76799351",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2460057
+        },
+        {
+          "pos": 3,
+          "name": "Guy Bisin",
+          "licencia": "AM76071888",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460054
+        },
+        {
+          "pos": 4,
+          "name": "Francisco Quero Zumaquero",
+          "licencia": "AM57138495",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460049
+        },
+        {
+          "pos": 5,
+          "name": "Muriel Martin",
+          "licencia": "AMB5906267",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460053
+        },
+        {
+          "pos": 6,
+          "name": "Rafael Padron Fernandez",
+          "licencia": "AM24986262",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2460058
+        },
+        {
+          "pos": 7,
+          "name": "Raul Jose Lozada Olmedo",
+          "licencia": "AME2930732",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2460052
+        },
+        {
+          "pos": 8,
+          "name": "Luis Angel Jaramillo Morillo",
+          "licencia": "AM72059210",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460056
+        },
+        {
+          "pos": 9,
+          "name": "Carlos Del Campo Vicente",
+          "licencia": "7724148919",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2460050
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap General",
+      "jugadores": 9
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Francisco Quero Zumaquero",
+      "licencia": "AM57138495",
+      "hcp": 17.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Carlos Del Campo Vicente",
+      "licencia": "7724148919",
+      "hcp": 10.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Alfonso Rosales Mata",
+      "licencia": "AM76601307",
+      "hcp": 15.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Raul Jose Lozada Olmedo",
+      "licencia": "AME2930732",
+      "hcp": 20.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Guy Bisin",
+      "licencia": "AM76071888",
+      "hcp": 15.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Luis Angel Jaramillo Morillo",
+      "licencia": "AM72059210",
+      "hcp": 18.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Fernando Cerezo Lorente",
+      "licencia": "AM76799351",
+      "hcp": 21.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Rafael Padron Fernandez",
+      "licencia": "AM24986262",
+      "hcp": 19.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 1,
+      "name": "Muriel Martin",
+      "licencia": "AMB5906267",
+      "hcp": 20.3,
+      "nivel": "S"
+    }
+  ],
+  "horarios": [],
+  "estadisticas": {
+    "0": {
+      "p": {
+        "id": 162652,
+        "datos": [
+          [
+            "Tipo",
+            "Total"
+          ],
+          [
+            "Par",
+            36
+          ],
+          [
+            "Birdie",
+            3
+          ],
+          [
+            "Eagle",
+            0
+          ],
+          [
+            "Bogey",
+            70
+          ],
+          [
+            "Peor",
+            49
+          ]
+        ]
+      },
+      "bvg": {
+        "id": 162653,
+        "datos": [
+          [
+            "Hoyo",
+            "Sobrepar"
+          ],
+          [
+            "1",
+            0
+          ],
+          [
+            "2",
+            8
+          ],
+          [
+            "3",
+            15
+          ],
+          [
+            "4",
+            11
+          ],
+          [
+            "5",
+            13
+          ],
+          [
+            "6",
+            14
+          ],
+          [
+            "7",
+            9
+          ],
+          [
+            "8",
+            10
+          ],
+          [
+            "9",
+            14
+          ],
+          [
+            "10",
+            12
+          ],
+          [
+            "11",
+            6
+          ],
+          [
+            "12",
+            15
+          ],
+          [
+            "13",
+            5
+          ],
+          [
+            "14",
+            10
+          ],
+          [
+            "15",
+            5
+          ],
+          [
+            "16",
+            12
+          ],
+          [
+            "17",
+            12
+          ],
+          [
+            "18",
+            6
+          ]
+        ]
+      }
+    },
+    "1": {
+      "lxy": {
+        "id": 162654,
+        "datos": [
+          [
+            "Hoyo",
+            "ALFONSO ROSALES MATA ",
+            "FERNADO CEREZO LORENTE",
+            "FRANCISCO QUERO ZUMAQUERO"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            -1,
+            -2
+          ],
+          [
+            "Hoyo 2",
+            1,
+            0,
+            -2
+          ],
+          [
+            "Hoyo 3",
+            1,
+            1,
+            -2
+          ],
+          [
+            "Hoyo 4",
+            1,
+            0,
+            -2
+          ],
+          [
+            "Hoyo 5",
+            1,
+            1,
+            -2
+          ],
+          [
+            "Hoyo 6",
+            2,
+            0,
+            -2
+          ],
+          [
+            "Hoyo 7",
+            4,
+            0,
+            -2
+          ],
+          [
+            "Hoyo 8",
+            4,
+            1,
+            -2
+          ],
+          [
+            "Hoyo 9",
+            4,
+            2,
+            -1
+          ],
+          [
+            "Hoyo 10",
+            5,
+            1,
+            0
+          ],
+          [
+            "Hoyo 11",
+            5,
+            0,
+            1
+          ],
+          [
+            "Hoyo 12",
+            4,
+            0,
+            2
+          ],
+          [
+            "Hoyo 13",
+            3,
+            -1,
+            2
+          ],
+          [
+            "Hoyo 14",
+            4,
+            -1,
+            2
+          ],
+          [
+            "Hoyo 15",
+            3,
+            1,
+            2
+          ],
+          [
+            "Hoyo 16",
+            2,
+            1,
+            2
+          ],
+          [
+            "Hoyo 17",
+            1,
+            1,
+            3
+          ],
+          [
+            "Hoyo 18",
+            0,
+            1,
+            3
+          ]
+        ]
+      },
+      "hvg": {
+        "id": 162655,
+        "datos": [
+          [
+            "Hoyo",
+            "ALFONSO ROSALES MATA ",
+            "FERNADO CEREZO LORENTE",
+            "FRANCISCO QUERO ZUMAQUERO"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            -1,
+            -2
+          ],
+          [
+            "Hoyo 2",
+            1,
+            1,
+            0
+          ],
+          [
+            "Hoyo 3",
+            0,
+            1,
+            0
+          ],
+          [
+            "Hoyo 4",
+            0,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 5",
+            0,
+            1,
+            0
+          ],
+          [
+            "Hoyo 6",
+            1,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 7",
+            2,
+            0,
+            0
+          ],
+          [
+            "Hoyo 8",
+            0,
+            1,
+            0
+          ],
+          [
+            "Hoyo 9",
+            0,
+            1,
+            1
+          ],
+          [
+            "Hoyo 10",
+            1,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 11",
+            0,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 12",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 13",
+            -1,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 14",
+            1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 15",
+            -1,
+            2,
+            0
+          ],
+          [
+            "Hoyo 16",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 17",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 18",
+            -1,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81154
+    }
+  ],
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Quero Zumaquero, Francisco",
+          "holeNumber": 1,
+          "createdAt": "28/11/26 12:49:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rosales Mata, Alfonso",
+          "holeNumber": 18,
+          "createdAt": "28/11/26 12:49:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Bisin, Guy",
+          "holeNumber": 1,
+          "createdAt": "28/11/26 12:49:32",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/"
+  ],
+  "horariosScrapedAt": "2026-11-30T15:07:09.040Z"
+}

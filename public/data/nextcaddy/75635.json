@@ -1,0 +1,482 @@
+{
+  "tourId": 75635,
+  "url": "https://www.nextcaddy.com/tour/75635",
+  "scrapedAt": "2026-11-30T15:05:40.227Z",
+  "meta": {
+    "name": "PALO Y CUCHARA",
+    "organizer": null,
+    "course": "Real Club de Golf Guadalmina",
+    "courseCode": "AM51",
+    "dateStart": "2026-11-26",
+    "dateEnd": null,
+    "format": "Stableford (Handicap)  Caballeros  Señor",
+    "categories": [
+      "Caballeros",
+      "Señoras",
+      "Infantil",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-11-26",
+    "year": 2026
+  },
+  "course": {
+    "parTotal": 40,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 12,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Manuel Agustin Blazquez Rein",
+          "licencia": "AM70965053",
+          "hcp": 13.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2458046
+        },
+        {
+          "pos": 2,
+          "name": "Etienne Baudouin Alcojor",
+          "licencia": "AM51245113",
+          "hcp": 6.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2458051
+        },
+        {
+          "pos": 3,
+          "name": "Alejandro Parra Yague",
+          "licencia": "AM57958529",
+          "hcp": 13,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2458055
+        },
+        {
+          "pos": 4,
+          "name": "Sergio Villar Ramos",
+          "licencia": "AM57894328",
+          "hcp": 6.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2458050
+        },
+        {
+          "pos": 5,
+          "name": "Antonio Blazquez Pries",
+          "licencia": "AM56948523",
+          "hcp": 24.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2458054
+        },
+        {
+          "pos": 6,
+          "name": "Antonio Cobo Gonzalez",
+          "licencia": "AM57783113",
+          "hcp": 1.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2458047
+        },
+        {
+          "pos": 7,
+          "name": "Ernesto Ignacio Franco Macias",
+          "licencia": "AM57246986",
+          "hcp": 3.1,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2458045
+        },
+        {
+          "pos": 8,
+          "name": "Fernando Luque Ruiz",
+          "licencia": "AM57185107",
+          "hcp": 9.8,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2458049
+        },
+        {
+          "pos": 9,
+          "name": "Francisco Fernandez Gomez",
+          "licencia": "AM61069156",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2458053
+        },
+        {
+          "pos": 10,
+          "name": "Daniel Santisteban De Cozar",
+          "licencia": "AM57187263",
+          "hcp": 8.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2458056
+        },
+        {
+          "pos": 11,
+          "name": "Santiago Diaz-Pache Moreno De La Cova",
+          "licencia": "AM48098302",
+          "hcp": 24.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2458052
+        },
+        {
+          "pos": 12,
+          "name": "James Dorgan",
+          "licencia": "AM57985354",
+          "hcp": 19.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2458048
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 12
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Ernesto Ignacio Franco Macias",
+      "licencia": "AM57246986",
+      "hcp": 3.1,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 2,
+      "name": "Manuel Agustin Blazquez Rein",
+      "licencia": "AM70965053",
+      "hcp": 13.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Antonio Cobo Gonzalez",
+      "licencia": "AM57783113",
+      "hcp": 1.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 4,
+      "name": "James Dorgan",
+      "licencia": "AM57985354",
+      "hcp": 19.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Fernando Luque Ruiz",
+      "licencia": "AM57185107",
+      "hcp": 9.8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 6,
+      "name": "Sergio Villar Ramos",
+      "licencia": "AM57894328",
+      "hcp": 6.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Etienne Baudouin Alcojor",
+      "licencia": "AM51245113",
+      "hcp": 6.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Santiago Diaz-Pache Moreno De La Cova",
+      "licencia": "AM48098302",
+      "hcp": 24.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 9,
+      "name": "Francisco Fernandez Gomez",
+      "licencia": "AM61069156",
+      "hcp": 36,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 10,
+      "name": "Antonio Blazquez Pries",
+      "licencia": "AM56948523",
+      "hcp": 24.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 11,
+      "name": "Alejandro Parra Yague",
+      "licencia": "AM57958529",
+      "hcp": 13,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 12,
+      "name": "Daniel Santisteban De Cozar",
+      "licencia": "AM57187263",
+      "hcp": 8.9,
+      "nivel": "Mid"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "13:00",
+          "tee": 1,
+          "name": "Ernesto Ignacio Franco Macias",
+          "hcp": 3.1,
+          "ins": "2458045",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:00",
+          "tee": 1,
+          "name": "Manuel Agustin Blazquez Rein",
+          "hcp": 13.4,
+          "ins": "2458046",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:00",
+          "tee": 1,
+          "name": "Antonio Cobo Gonzalez",
+          "hcp": 1.7,
+          "ins": "2458047",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:00",
+          "tee": 1,
+          "name": "Santiago Diaz-Pache Moreno De La Cova",
+          "hcp": 24.7,
+          "ins": "2458052",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:10",
+          "tee": 1,
+          "name": "Daniel Santisteban De Cozar",
+          "hcp": 8.9,
+          "ins": "2458056",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:10",
+          "tee": 1,
+          "name": "Alejandro Parra Yague",
+          "hcp": 13,
+          "ins": "2458055",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:10",
+          "tee": 1,
+          "name": "Fernando Luque Ruiz",
+          "hcp": 9.8,
+          "ins": "2458049",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:10",
+          "tee": 1,
+          "name": "James Dorgan",
+          "hcp": 19.9,
+          "ins": "2458048",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:20",
+          "tee": 1,
+          "name": "Francisco Fernandez Gomez",
+          "hcp": 36,
+          "ins": "2458053",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:20",
+          "tee": 1,
+          "name": "Antonio Blazquez Pries",
+          "hcp": 24.4,
+          "ins": "2458054",
+          "jid": "81112",
+          "nivel": "M"
+        },
+        {
+          "time": "13:20",
+          "tee": 1,
+          "name": "Sergio Villar Ramos",
+          "hcp": 6.2,
+          "ins": "2458050",
+          "jid": "81112",
+          "nivel": "S"
+        },
+        {
+          "time": "13:20",
+          "tee": 1,
+          "name": "Etienne Baudouin Alcojor",
+          "hcp": 6.1,
+          "ins": "2458051",
+          "jid": "81112",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
+  "estadisticas": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81112
+    }
+  ],
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Franco Macias, Ernesto Ignacio",
+          "holeNumber": 2,
+          "createdAt": "26/11/26 13:22:26",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Blazquez Rein, Manuel Agustin",
+          "holeNumber": 3,
+          "createdAt": "26/11/26 13:36:17",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Villar  Ramos, Sergio",
+          "holeNumber": 2,
+          "createdAt": "26/11/26 13:45:48",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Franco Macias, Ernesto Ignacio",
+          "holeNumber": 9,
+          "createdAt": "26/11/26 15:16:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Parra  Yague, Alejandro",
+          "holeNumber": 10,
+          "createdAt": "26/11/26 15:55:08",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Baudouin Alcojor, Etienne",
+          "holeNumber": 17,
+          "createdAt": "26/11/26 17:38:59",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Baudouin Alcojor, Etienne",
+          "holeNumber": 18,
+          "createdAt": "26/11/26 17:58:58",
+          "roundNumber": 1
+        }
+      ]
+    },
+    "eagle": {
+      "scoreTypeKey": "eagle",
+      "players": [
+        {
+          "playerName": "Blazquez Rein, Manuel Agustin",
+          "holeNumber": 7,
+          "createdAt": "26/11/26 14:47:24",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/",
+    "/uploads/competiciones/cartel/1790985273_75635-palo-y-cuchara.pdf"
+  ]
+}

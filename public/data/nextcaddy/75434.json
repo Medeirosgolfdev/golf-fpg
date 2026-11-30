@@ -1,7 +1,7 @@
 {
   "tourId": 75434,
   "url": "https://www.nextcaddy.com/tour/75434",
-  "scrapedAt": "2026-11-23T14:11:12.470Z",
+  "scrapedAt": "2026-11-30T15:05:29.712Z",
   "meta": {
     "name": "LIGUILLA DE DAMAS 24/11/2026",
     "organizer": null,
@@ -170,7 +170,7 @@
       "name": "Maria Guzman Teughels",
       "licencia": "AM06990070",
       "hcp": 31.1,
-      "nivel": "S"
+      "nivel": "Mid"
     },
     {
       "orden": 22,
@@ -333,7 +333,7 @@
           "hcp": 31.1,
           "ins": "2455640",
           "jid": "80879",
-          "nivel": "S"
+          "nivel": "M"
         },
         {
           "time": "15:00",
@@ -416,7 +416,19 @@
       "roundId": 80879
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Dominguez Ares, Carmen",
+          "holeNumber": 2,
+          "createdAt": "24/11/26 17:30:59",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
   ]

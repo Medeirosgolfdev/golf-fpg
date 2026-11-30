@@ -1,0 +1,539 @@
+{
+  "tourId": 75656,
+  "url": "https://www.nextcaddy.com/tour/75656",
+  "scrapedAt": "2026-11-30T15:05:55.200Z",
+  "meta": {
+    "name": "7ª PRUEBA RANKING SOCIAL 28/11/26",
+    "organizer": null,
+    "course": "Sancti Petri Hills Golf",
+    "courseCode": "AME8",
+    "dateStart": "2026-11-28",
+    "dateEnd": null,
+    "format": "Stableford (Handicap)  Caballeros  Señor",
+    "categories": [
+      "Caballeros",
+      "Señoras",
+      "Infantil",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-11-28",
+    "year": 2026
+  },
+  "course": {
+    "parTotal": 40,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "2ª Categoria 7ª Prueba Del Ranking Social Sphg",
+      "expectedJugadores": 15,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Sol Marcos Alonso",
+          "licencia": "AMG3815281",
+          "hcp": 24,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 41,
+          "toPar": -5,
+          "inscribedId": 2458936
+        },
+        {
+          "pos": 2,
+          "name": "Adrian Alandez Martin",
+          "licencia": "AME4091469",
+          "hcp": 26.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 39,
+          "toPar": -3,
+          "inscribedId": 2458950
+        },
+        {
+          "pos": 3,
+          "name": "Jaime Jose Fabregas Segui",
+          "licencia": "AME8632747",
+          "hcp": 26.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2458939
+        },
+        {
+          "pos": 4,
+          "name": "Alberto Martinez Pajuelo",
+          "licencia": "AMG3939419",
+          "hcp": 20.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2458934
+        },
+        {
+          "pos": 5,
+          "name": "Kristina Libor",
+          "licencia": "AME8471248",
+          "hcp": 29.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2458953
+        },
+        {
+          "pos": 6,
+          "name": "Enrique Manuel Fabregas Segui",
+          "licencia": "AME8610299",
+          "hcp": 30.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2458944
+        },
+        {
+          "pos": 7,
+          "name": "Jesus Perez Ceballos",
+          "licencia": "AM00471246",
+          "hcp": 20.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2459649
+        },
+        {
+          "pos": 8,
+          "name": "Daniel Avedillo Cordero",
+          "licencia": "AME8236630",
+          "hcp": 23.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2458949
+        },
+        {
+          "pos": 9,
+          "name": "Antonio Montagut Ruiz",
+          "licencia": "AM00936753",
+          "hcp": 29.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2458946
+        },
+        {
+          "pos": 10,
+          "name": "Jorge Barturen Martin",
+          "licencia": "VB16278546",
+          "hcp": 20.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2458935
+        },
+        {
+          "pos": 11,
+          "name": "Hauck Torsten",
+          "licencia": "EXX1912967",
+          "hcp": 24.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2458967
+        },
+        {
+          "pos": 12,
+          "name": "Joaquin Rivero Martin Bejarano",
+          "licencia": "AMD5997608",
+          "hcp": 31.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2458948
+        },
+        {
+          "pos": 13,
+          "name": "Katherina Caspari",
+          "licencia": "EXX1912972",
+          "hcp": 19.5,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2459661
+        },
+        {
+          "pos": 14,
+          "name": "Wolfgang Libor",
+          "licencia": "AME8471253",
+          "hcp": 21.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 15,
+          "toPar": 21,
+          "inscribedId": 2458954
+        },
+        {
+          "pos": null,
+          "name": "Jose Maria Garcia Perez",
+          "licencia": "AMH8814597",
+          "hcp": 33,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2458945
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "1ª Categoría 7ª Prueba Del Ranking Social Sphg",
+      "expectedJugadores": 6,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Diego Macias Galvin",
+          "licencia": "AMC9074245",
+          "hcp": 18.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2458933
+        },
+        {
+          "pos": 2,
+          "name": "Jose Maria Santabarbara Moreno",
+          "licencia": "AMC9812619",
+          "hcp": 15.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2458938
+        },
+        {
+          "pos": 3,
+          "name": "Antonio Aragon Ortiz",
+          "licencia": "AMC9914242",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2458937
+        },
+        {
+          "pos": 4,
+          "name": "Jorg Caspari",
+          "licencia": "EXX1912973",
+          "hcp": 11.8,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2459662
+        },
+        {
+          "pos": 5,
+          "name": "Placido Jaen De Los Rios",
+          "licencia": "AME7770081",
+          "hcp": 9.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2458956
+        },
+        {
+          "pos": 6,
+          "name": "Alfonso Jose Piña Huidobro",
+          "licencia": "CME4278072",
+          "hcp": 17.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2458955
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "2ª Categoria 7ª Prueba Del Ranking Social Sphg",
+      "jugadores": 15
+    },
+    "2": {
+      "name": "1ª Categoría 7ª Prueba Del Ranking Social Sphg",
+      "jugadores": 6
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Diego Macias Galvin",
+      "licencia": "AMC9074245",
+      "hcp": 18.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 2,
+      "name": "Alberto Martinez Pajuelo",
+      "licencia": "AMG3939419",
+      "hcp": 20.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Jorge Barturen Martin",
+      "licencia": "VB16278546",
+      "hcp": 20.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Antonio Aragon Ortiz",
+      "licencia": "AMC9914242",
+      "hcp": 16.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Jose Maria Santabarbara Moreno",
+      "licencia": "AMC9812619",
+      "hcp": 15.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Jaime Jose Fabregas Segui",
+      "licencia": "AME8632747",
+      "hcp": 26.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Enrique Manuel Fabregas Segui",
+      "licencia": "AME8610299",
+      "hcp": 30.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Jose Maria Garcia Perez",
+      "licencia": "AMH8814597",
+      "hcp": 33,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "Antonio Montagut Ruiz",
+      "licencia": "AM00936753",
+      "hcp": 29.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 10,
+      "name": "Joaquin Rivero Martin Bejarano",
+      "licencia": "AMD5997608",
+      "hcp": 31.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 11,
+      "name": "Daniel Avedillo Cordero",
+      "licencia": "AME8236630",
+      "hcp": 23.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 12,
+      "name": "Adrian Alandez Martin",
+      "licencia": "AME4091469",
+      "hcp": 26.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 13,
+      "name": "Wolfgang Libor",
+      "licencia": "AME8471253",
+      "hcp": 21.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 14,
+      "name": "Alfonso Jose Piña Huidobro",
+      "licencia": "CME4278072",
+      "hcp": 17.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 15,
+      "name": "Placido Jaen De Los Rios",
+      "licencia": "AME7770081",
+      "hcp": 9.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 16,
+      "name": "Hauck Torsten",
+      "licencia": "EXX1912967",
+      "hcp": 24.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 17,
+      "name": "Jesus Perez Ceballos",
+      "licencia": "AM00471246",
+      "hcp": 20.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 18,
+      "name": "Jorg Caspari",
+      "licencia": "EXX1912973",
+      "hcp": 11.8,
+      "nivel": "M"
+    },
+    {
+      "orden": 1,
+      "name": "Sol Marcos Alonso",
+      "licencia": "AMG3815281",
+      "hcp": 24,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Kristina Libor",
+      "licencia": "AME8471248",
+      "hcp": 29.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Katherina Caspari",
+      "licencia": "EXX1912972",
+      "hcp": 19.5,
+      "nivel": "M"
+    }
+  ],
+  "horarios": [],
+  "estadisticas": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81147
+    }
+  ],
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Macias Galvin, Diego",
+          "holeNumber": 4,
+          "createdAt": "28/11/26 12:53:34",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Macias Galvin, Diego",
+          "holeNumber": 16,
+          "createdAt": "28/11/26 12:53:34",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Aragon Ortiz, Antonio",
+          "holeNumber": 1,
+          "createdAt": "28/11/26 12:54:28",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Santabarbara Moreno, Jose Maria",
+          "holeNumber": 3,
+          "createdAt": "28/11/26 12:35:11",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Caspari, Katherina",
+          "holeNumber": 10,
+          "createdAt": "28/11/26 12:55:24",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/",
+    "/uploads/competiciones/cartel/707891323_75656-7-prueba-ranking-social-28-11-26.pdf"
+  ],
+  "horariosScrapedAt": "2026-11-30T15:07:09.026Z"
+}

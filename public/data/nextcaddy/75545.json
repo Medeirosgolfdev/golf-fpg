@@ -1,7 +1,7 @@
 {
   "tourId": 75545,
   "url": "https://www.nextcaddy.com/tour/75545",
-  "scrapedAt": "2026-11-23T14:11:14.235Z",
+  "scrapedAt": "2026-11-30T15:05:30.890Z",
   "meta": {
     "name": "DAMAS 9 HOYOS SUR",
     "organizer": null,
@@ -21,15 +21,135 @@
     "year": 2026
   },
   "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 8,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Kerstin Auoja",
+          "licencia": "AM51759216",
+          "hcp": 31.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2454912
+        },
+        {
+          "pos": 2,
+          "name": "Helen Cosgrove",
+          "licencia": "AM51945042",
+          "hcp": 22.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2454910
+        },
+        {
+          "pos": 3,
+          "name": "Linda Joan Jones",
+          "licencia": "AM51359468",
+          "hcp": 23.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 13,
+          "toPar": 5,
+          "inscribedId": 2455428
+        },
+        {
+          "pos": 4,
+          "name": "Marie Fahey",
+          "licencia": "AM51064684",
+          "hcp": 23.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2454915
+        },
+        {
+          "pos": 5,
+          "name": "Jane Armstrong",
+          "licencia": "AM51898081",
+          "hcp": 26,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2454909
+        },
+        {
+          "pos": 6,
+          "name": "Amelia Llewellyn",
+          "licencia": "AM51701609",
+          "hcp": 34.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 6,
+          "toPar": 12,
+          "inscribedId": 2454914
+        },
+        {
+          "pos": null,
+          "name": "Judy Harrington",
+          "licencia": "AM51086537",
+          "hcp": 24.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2454913
+        },
+        {
+          "pos": null,
+          "name": "Marie Prost",
+          "licencia": "AM51357492",
+          "hcp": 38.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2454911
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 8
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
       "name": "Jane Armstrong",
       "licencia": "AM51898081",
-      "hcp": 27.8,
+      "hcp": 26,
       "nivel": "S"
     },
     {
@@ -64,21 +184,21 @@
       "orden": 6,
       "name": "Linda Joan Jones",
       "licencia": "AM51359468",
-      "hcp": 25,
+      "hcp": 23.1,
       "nivel": "S"
     },
     {
       "orden": 1,
       "name": "Marie Prost",
       "licencia": "AM51357492",
-      "hcp": 38.9,
+      "hcp": 38.8,
       "nivel": "S"
     },
     {
       "orden": 2,
       "name": "Amelia Llewellyn",
       "licencia": "AM51701609",
-      "hcp": 34.8,
+      "hcp": 34.6,
       "nivel": "S"
     }
   ],
@@ -117,7 +237,7 @@
           "time": "11:00",
           "tee": 1,
           "name": "Linda Joan Jones",
-          "hcp": 25,
+          "hcp": 23.1,
           "ins": "2455428",
           "jid": "81000",
           "nivel": "S"

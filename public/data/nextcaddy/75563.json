@@ -1,7 +1,7 @@
 {
   "tourId": 75563,
   "url": "https://www.nextcaddy.com/tour/75563",
-  "scrapedAt": "2026-11-23T14:11:24.299Z",
+  "scrapedAt": "2026-11-30T15:05:53.145Z",
   "meta": {
     "name": "3ª JORNADA VIII LIGA JUNIOR P&P GOLF OTOÑO 2026-2027",
     "organizer": null,
@@ -184,9 +184,21 @@
       "roundId": 81037
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Montagut Gonzalez, Manuel",
+          "holeNumber": 6,
+          "createdAt": "28/11/26 14:05:13",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
   ],
-  "horariosScrapedAt": "2026-11-23T14:12:18.782Z"
+  "horariosScrapedAt": "2026-11-30T15:07:07.884Z"
 }

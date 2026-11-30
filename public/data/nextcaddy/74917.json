@@ -1,7 +1,7 @@
 {
   "tourId": 74917,
   "url": "https://www.nextcaddy.com/tour/74917",
-  "scrapedAt": "2026-11-23T14:11:21.985Z",
+  "scrapedAt": "2026-11-30T15:05:49.550Z",
   "meta": {
     "name": "III TORNEO ACADEMIA INFANTIL 2026-2027 - 4ª Categoría",
     "organizer": null,
@@ -53,6 +53,13 @@
       "nivel": "B"
     },
     {
+      "orden": 4,
+      "name": "Laia Blasco Pietras",
+      "licencia": "AMI5517646",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
       "orden": 1,
       "name": "Christopher Rios Jimenez",
       "licencia": "AMI5507501",
@@ -67,19 +74,83 @@
       "nivel": "B"
     },
     {
-      "orden": 900,
-      "name": "Los jugadores por debajo de esta línea se encuentran en lista de espera Al estar cubierto el máximo de inscritos, la participación de los jugadores en lista de espera estará pendiente de posibles bajas de otros jugadores. En caso de no ser incluidos en la lista final de participantes se les devolverá el importe de la inscripción por el mismo medio empleado para su pago \">",
-      "hcp": null
-    },
-    {
-      "orden": 1006,
+      "orden": 3,
       "name": "Sergio Morillo Gonzalez",
       "licencia": "AM15002582",
       "hcp": 54,
-      "nivel": null
+      "nivel": "B"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "15:20",
+          "tee": 1,
+          "name": "Martina Borrero Gimilio",
+          "hcp": 54,
+          "ins": "2441550",
+          "jid": "80281",
+          "nivel": "B"
+        },
+        {
+          "time": "15:20",
+          "tee": 1,
+          "name": "Christopher Rios Jimenez",
+          "hcp": 54,
+          "ins": "2443762",
+          "jid": "80281",
+          "nivel": "B"
+        },
+        {
+          "time": "15:20",
+          "tee": 1,
+          "name": "Paula Labrot-Moreno Sanchez",
+          "hcp": 54,
+          "ins": "2447179",
+          "jid": "80281",
+          "nivel": "B"
+        },
+        {
+          "time": "15:30",
+          "tee": 1,
+          "name": "Sergio Morillo Gonzalez",
+          "hcp": 54,
+          "ins": "2447613",
+          "jid": "80281",
+          "nivel": "B"
+        },
+        {
+          "time": "15:30",
+          "tee": 1,
+          "name": "Carola Krauel Pineda",
+          "hcp": 54,
+          "ins": "2449853",
+          "jid": "80281",
+          "nivel": "B"
+        },
+        {
+          "time": "15:30",
+          "tee": 1,
+          "name": "César Muñoz Muñoz",
+          "hcp": 54,
+          "ins": "2454566",
+          "jid": "80281",
+          "nivel": "B"
+        },
+        {
+          "time": "15:30",
+          "tee": 1,
+          "name": "Laia Blasco Pietras",
+          "hcp": 54,
+          "ins": "2456878",
+          "jid": "80281",
+          "nivel": "B"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -98,6 +169,5 @@
   "scoreTypes": null,
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-11-23T14:12:15.570Z"
+  ]
 }

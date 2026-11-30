@@ -1,7 +1,7 @@
 {
   "tourId": 75442,
   "url": "https://www.nextcaddy.com/tour/75442",
-  "scrapedAt": "2026-11-23T14:11:15.841Z",
+  "scrapedAt": "2026-11-30T15:05:33.647Z",
   "meta": {
     "name": "5ª PRUEBA LIGA SENIOR MIXTA IVECO-VEIMANCHA 25/11/2026",
     "organizer": null,
@@ -24,8 +24,17 @@
   },
   "course": null,
   "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Scratch Pareja Todos",
+      "jugadores": 15
+    },
+    "2": {
+      "name": "Handicap Pareja Todos",
+      "jugadores": 15
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -208,9 +217,313 @@
       "licencia": "AM06962518",
       "hcp": 25.1,
       "nivel": "S"
+    },
+    {
+      "orden": 14,
+      "name": "Antonio Angel Hinojosa Pozo",
+      "licencia": "AM06962517",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 14,
+      "name": "Tome Dominguez Pozo",
+      "licencia": "AM06371890",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 15,
+      "name": "Gonzalo Gallego Aguaron",
+      "licencia": "AM06905020",
+      "hcp": 13.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 15,
+      "name": "Jose Maria Cabrera Gisbert",
+      "licencia": "AM10356382",
+      "hcp": 18.1,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Joaquin Alberto Morales Martinez",
+          "hcp": 20.8,
+          "ins": "2453772",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Javier Soriano Cuadrado",
+          "hcp": 22.9,
+          "ins": "2453773",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Rafael Calatrava Molina",
+          "hcp": 26.4,
+          "ins": "2455077",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Antonio Cantillo Bascon",
+          "hcp": 26.4,
+          "ins": "2455078",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Jose Fernando Ferrer Sanchez",
+          "hcp": 26.4,
+          "ins": "2455440",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Julián Sánchez Tortosa",
+          "hcp": 26.4,
+          "ins": "2455441",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 13,
+          "name": "Silvia Delgado-Brackenbury Ferrer",
+          "hcp": 30,
+          "ins": "2455404",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 13,
+          "name": "Lourdes Muñoz Alarcon",
+          "hcp": 26.8,
+          "ins": "2455405",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 13,
+          "name": "Antonio Angel Hinojosa Pozo",
+          "hcp": 26.4,
+          "ins": "2456088",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 13,
+          "name": "Tome Dominguez Pozo",
+          "hcp": 26.4,
+          "ins": "2456089",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 14,
+          "name": "Jesus Rafael Merida Garcia",
+          "hcp": 24.8,
+          "ins": "2455721",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 14,
+          "name": "Tomas Chica Cuevas",
+          "hcp": 26.4,
+          "ins": "2455159",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 14,
+          "name": "Francisco Marin Sanchez",
+          "hcp": 26.4,
+          "ins": "2455531",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 14,
+          "name": "Juan Antonio Merlos Chicharro",
+          "hcp": 26.4,
+          "ins": "2455716",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 15,
+          "name": "Joaquin Sanz Ruiz",
+          "hcp": 26.4,
+          "ins": "2453770",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 15,
+          "name": "Francisco Berral Yeron",
+          "hcp": 25.3,
+          "ins": "2453771",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 15,
+          "name": "Concepcion Sebastian Bueno",
+          "hcp": 20.1,
+          "ins": "2454960",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 15,
+          "name": "Francisco Mansilla Cuevas",
+          "hcp": 26.3,
+          "ins": "2454961",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 16,
+          "name": "Jacinto Caballero Perez",
+          "hcp": 19.1,
+          "ins": "2451957",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 16,
+          "name": "Manuel Perez De La Lastra Cano",
+          "hcp": 20.4,
+          "ins": "2451958",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 16,
+          "name": "Francisco Leon Espinosa",
+          "hcp": 22,
+          "ins": "2455392",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 16,
+          "name": "Martin Angel Luna Gomez",
+          "hcp": 17.8,
+          "ins": "2455393",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 17,
+          "name": "Araceli Sebastian Bueno",
+          "hcp": 21.8,
+          "ins": "2454922",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 17,
+          "name": "Alfonso Aguilar Cañas",
+          "hcp": 17.2,
+          "ins": "2454923",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 17,
+          "name": "Gonzalo Gallego Aguaron",
+          "hcp": 13.8,
+          "ins": "2456090",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 17,
+          "name": "Jose Maria Cabrera Gisbert",
+          "hcp": 18.1,
+          "ins": "2456091",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 18,
+          "name": "Rafael Antunez Lopez",
+          "hcp": 13.4,
+          "ins": "2454988",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 18,
+          "name": "Jose Alejandro Perez Cano",
+          "hcp": 24.8,
+          "ins": "2454989",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 18,
+          "name": "Jose Maria Vargas Cabrera",
+          "hcp": 13.7,
+          "ins": "2455717",
+          "jid": "80890",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 18,
+          "name": "Ignacio Luque Luque",
+          "hcp": 25.1,
+          "ins": "2455718",
+          "jid": "80890",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -226,9 +539,17 @@
       "roundId": 80890
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "eagle": {
+      "scoreTypeKey": "eagle",
+      "players": []
+    },
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": []
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-11-23T14:12:17.836Z"
+  ]
 }

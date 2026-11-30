@@ -1,7 +1,7 @@
 {
   "tourId": 75477,
   "url": "https://www.nextcaddy.com/tour/75477",
-  "scrapedAt": "2026-11-23T14:11:17.824Z",
+  "scrapedAt": "2026-11-30T15:05:37.588Z",
   "meta": {
     "name": "GOLFISTAS DE SEVILLA, JORNADA 3(TARDE 13:00)",
     "organizer": null,
@@ -51,7 +51,35 @@
       "orden": 4,
       "name": "Jose Barrera Pavon",
       "licencia": "AMG3162071",
-      "hcp": 34.2,
+      "hcp": 34.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Mario Justel Gomez",
+      "licencia": "AM80504137",
+      "hcp": 16.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Jesus Cabello Rangel",
+      "licencia": "AMF7494545",
+      "hcp": 25.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Jose Ignacio Odriozola Alberdi",
+      "licencia": "AM00342258",
+      "hcp": 23.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Francisco Barroso Camacho",
+      "licencia": "AMG3950996",
+      "hcp": 25.8,
       "nivel": "S"
     },
     {
@@ -60,9 +88,112 @@
       "licencia": "AMG3473261",
       "hcp": 18.7,
       "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Maria Angeles Couselo Garcia",
+      "licencia": "AMI7812646",
+      "hcp": 27.5,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "13:00",
+          "tee": 10,
+          "name": "Mario Justel Gomez",
+          "hcp": 16.2,
+          "ins": "2455838",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:00",
+          "tee": 10,
+          "name": "Rosario Barea De Lara",
+          "hcp": 18.7,
+          "ins": "2454704",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:00",
+          "tee": 10,
+          "name": "Jaime Revilla Camacho",
+          "hcp": 25.8,
+          "ins": "2453953",
+          "jid": "80931",
+          "nivel": "M"
+        },
+        {
+          "time": "13:10",
+          "tee": 10,
+          "name": "Jesus Cabello Rangel",
+          "hcp": 25.8,
+          "ins": "2456083",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:10",
+          "tee": 10,
+          "name": "Jose Ignacio Odriozola Alberdi",
+          "hcp": 23.3,
+          "ins": "2456732",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:10",
+          "tee": 10,
+          "name": "Maria Angeles Couselo Garcia",
+          "hcp": 27.5,
+          "ins": "2456733",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:10",
+          "tee": 10,
+          "name": "Ernesto Barrenas Padura",
+          "hcp": 40.1,
+          "ins": "2453803",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:20",
+          "tee": 10,
+          "name": "Jose Barrera Pavon",
+          "hcp": 34.1,
+          "ins": "2455530",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:20",
+          "tee": 10,
+          "name": "Francisco Barroso Camacho",
+          "hcp": 25.8,
+          "ins": "2458010",
+          "jid": "80931",
+          "nivel": "S"
+        },
+        {
+          "time": "13:20",
+          "tee": 10,
+          "name": "Juan Jose De Ruz Fernandez",
+          "hcp": 45.1,
+          "ins": "2453766",
+          "jid": "80931",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -78,9 +209,26 @@
       "roundId": 80931
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Couselo Garcia, Maria Angeles",
+          "holeNumber": 12,
+          "createdAt": "26/11/26 14:03:38",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Barrera Pavon, Jose",
+          "holeNumber": 7,
+          "createdAt": "26/11/26 17:48:44",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-11-23T14:12:18.224Z"
+  ]
 }
