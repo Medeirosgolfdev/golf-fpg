@@ -445,6 +445,15 @@ GolfBox) · `/ffg` · `/rfeg` · `/fig` · `/global-junior` · `/egr` · `/wagr`
   federado da prova em `lista.prova`); só pelo nome, a ligação fica «por confirmar»
   e não escreve na ficha até algo a confirmar (único na federação, clube, handicap
   recente, idade) — e não se faz se a federação inteira tiver um homónimo.
+- **Listas de inscritos copiadas à mão de PDF (`_manual` no `fpg-admissions-draws.json`):
+  quem sai FICA, marcado** (Mariana, 30/11/2026: «reparo que os desinscritos deixaram de
+  aparecer» — as listas novas do Castro Marim, Quinta do Lago e Morgado apagavam quem saía).
+  Ao trocar uma lista pela de um PDF novo, quem estava e já não está entra com
+  `status: "desistente"`, `pos: null` e `desinscritoEm` (o dia da lista nova) — a regra de
+  `src/data/desistentes.ts`, a mesma do scraper. Antes de marcar, confirmar à mão: nome escrito
+  de outra forma (apelido primeiro, acentos — «Teyssier Léon»/«Léon Teyssier»), mudança de
+  escalão ou categoria da mesma prova (U21 ↔ U16), ou saída por regra da organização (ex.: HI
+  acima do máximo dos Termos) — estes NÃO são desinscrições e não se marcam.
 - **Gross ≥ 900 (998/999…) é "sem cartão"** — não pontua nem entra em médias,
   posições ou ±par. `grossTotal` pode vir como texto ("WD"). Nas fontes de fora
   e nos draws a regra é uma só: `isNoCardGross` (`src/data/intlCommon.ts`),
