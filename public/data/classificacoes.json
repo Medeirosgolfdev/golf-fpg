@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T07:19:54.043Z",
+  "generated": "2026-11-30T08:15:15.562Z",
   "year": "2026",
   "source": "build-classificacoes.js",
   "anchors": [
@@ -24,15 +24,15 @@
       "tcode": "10028",
       "date": "2026-11-28",
       "campo": "Terras da Comporta Dunas Golf Course",
-      "rounds": 1,
+      "rounds": 2,
       "playerCount": 18,
       "players": [
         {
           "scoreId": "1712",
           "pos": 1,
           "name": "GOULARTT MEDEIROS,Manuel",
-          "grossTotal": 68,
-          "toPar": -3,
+          "grossTotal": 140,
+          "toPar": -2,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 6.8,
@@ -41,6 +41,12 @@
             {
               "round": 1,
               "gross": 68,
+              "parTotal": 71,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 72,
               "parTotal": 71,
               "teeName": "AMARELAS"
             }
@@ -55,7 +61,7 @@
           "scoreId": "1702",
           "pos": 2,
           "name": "ROCHA,João",
-          "grossTotal": 70,
+          "grossTotal": 141,
           "toPar": -1,
           "parTotal": 71,
           "nholes": 18,
@@ -67,6 +73,12 @@
               "gross": 70,
               "parTotal": 71,
               "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 71,
+              "parTotal": 71,
+              "teeName": "VERDES"
             }
           ],
           "fedCode": "48297",
@@ -76,83 +88,11 @@
           "_dob": "2012-09-02"
         },
         {
-          "scoreId": "1697",
-          "pos": 3,
-          "name": "PALMARES JR.,Nuno",
-          "grossTotal": 72,
-          "toPar": 1,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 0.8,
-          "teeName": "VERDES",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 72,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            }
-          ],
-          "fedCode": "49124",
-          "escalao": "Sub 14",
-          "sex": "M",
-          "club": "Estoril",
-          "_dob": "2012-04-28"
-        },
-        {
-          "scoreId": "1704",
-          "pos": 4,
-          "name": "IVO DE CARVALHO,Salvador",
-          "grossTotal": 73,
-          "toPar": 2,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 3.9,
-          "teeName": "VERDES",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 73,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            }
-          ],
-          "fedCode": "43968",
-          "escalao": "Sub 14",
-          "sex": "M",
-          "club": "Estoril",
-          "_dob": "2012-01-23"
-        },
-        {
-          "scoreId": "1713",
-          "pos": 5,
-          "name": "ZIYANG,Guo",
-          "grossTotal": 74,
-          "toPar": 3,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 8,
-          "teeName": "AMARELAS",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 74,
-              "parTotal": 71,
-              "teeName": "AMARELAS"
-            }
-          ],
-          "fedCode": "57904",
-          "escalao": "Sub 12",
-          "sex": "M",
-          "club": "Estoril",
-          "_dob": "2014-03-27"
-        },
-        {
           "scoreId": "1701",
-          "pos": 6,
+          "pos": 3,
           "name": "CASTRO FERREIRA,Ricardo",
-          "grossTotal": 74,
-          "toPar": 3,
+          "grossTotal": 142,
+          "toPar": 0,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 2.9,
@@ -161,6 +101,12 @@
             {
               "round": 1,
               "gross": 74,
+              "parTotal": 71,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 68,
               "parTotal": 71,
               "teeName": "AMARELAS"
             }
@@ -172,35 +118,11 @@
           "_dob": "2015-07-02"
         },
         {
-          "scoreId": "1709",
-          "pos": 7,
-          "name": "TRINDADE,Clara",
-          "grossTotal": 74,
-          "toPar": 3,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 5.6,
-          "teeName": "LARANJAS",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 74,
-              "parTotal": 71,
-              "teeName": "LARANJAS"
-            }
-          ],
-          "fedCode": "45812",
-          "escalao": "Sub 16",
-          "sex": "F",
-          "club": "Belas",
-          "_dob": "2011-03-31"
-        },
-        {
           "scoreId": "1700",
-          "pos": 8,
+          "pos": 4,
           "name": "FARIA CONSTANTINO,Rodrigo",
-          "grossTotal": 75,
-          "toPar": 4,
+          "grossTotal": 143,
+          "toPar": 1,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 2.6,
@@ -209,6 +131,12 @@
             {
               "round": 1,
               "gross": 75,
+              "parTotal": 71,
+              "teeName": "BRANCAS"
+            },
+            {
+              "round": 2,
+              "gross": 68,
               "parTotal": 71,
               "teeName": "BRANCAS"
             }
@@ -220,11 +148,161 @@
           "_dob": "2006-05-04"
         },
         {
-          "scoreId": "1698",
-          "pos": 9,
-          "name": "COSTA ALEMÃO,Pedro",
-          "grossTotal": 77,
+          "scoreId": "1697",
+          "pos": 5,
+          "name": "PALMARES JR.,Nuno",
+          "grossTotal": 147,
+          "toPar": 5,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 0.8,
+          "teeName": "VERDES",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 72,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 75,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            }
+          ],
+          "fedCode": "49124",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "Estoril",
+          "_dob": "2012-04-28"
+        },
+        {
+          "scoreId": "1713",
+          "pos": 5,
+          "name": "ZIYANG,Guo",
+          "grossTotal": 147,
+          "toPar": 5,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 8,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 74,
+              "parTotal": 71,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 73,
+              "parTotal": 71,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "57904",
+          "escalao": "Sub 12",
+          "sex": "M",
+          "club": "Estoril",
+          "_dob": "2014-03-27"
+        },
+        {
+          "scoreId": "1704",
+          "pos": 7,
+          "name": "IVO DE CARVALHO,Salvador",
+          "grossTotal": 148,
           "toPar": 6,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 3.9,
+          "teeName": "VERDES",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 73,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 75,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            }
+          ],
+          "fedCode": "43968",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "Estoril",
+          "_dob": "2012-01-23"
+        },
+        {
+          "scoreId": "1709",
+          "pos": 8,
+          "name": "TRINDADE,Clara",
+          "grossTotal": 151,
+          "toPar": 9,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 5.6,
+          "teeName": "LARANJAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 74,
+              "parTotal": 71,
+              "teeName": "LARANJAS"
+            },
+            {
+              "round": 2,
+              "gross": 77,
+              "parTotal": 71,
+              "teeName": "LARANJAS"
+            }
+          ],
+          "fedCode": "45812",
+          "escalao": "Sub 16",
+          "sex": "F",
+          "club": "Belas",
+          "_dob": "2011-03-31"
+        },
+        {
+          "scoreId": "1703",
+          "pos": 9,
+          "name": "MORAIS,Martim Sousa de",
+          "grossTotal": 153,
+          "toPar": 11,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 3.7,
+          "teeName": "BRANCAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 78,
+              "parTotal": 71,
+              "teeName": "BRANCAS"
+            },
+            {
+              "round": 2,
+              "gross": 75,
+              "parTotal": 71,
+              "teeName": "BRANCAS"
+            }
+          ],
+          "fedCode": "41609",
+          "escalao": "Sub 18",
+          "sex": "M",
+          "club": "Belas",
+          "_dob": "2008-06-06"
+        },
+        {
+          "scoreId": "1698",
+          "pos": 10,
+          "name": "COSTA ALEMÃO,Pedro",
+          "grossTotal": 154,
+          "toPar": 12,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 1.9,
@@ -232,6 +310,12 @@
           "roundScores": [
             {
               "round": 1,
+              "gross": 77,
+              "parTotal": 71,
+              "teeName": "BRANCAS"
+            },
+            {
+              "round": 2,
               "gross": 77,
               "parTotal": 71,
               "teeName": "BRANCAS"
@@ -244,35 +328,11 @@
           "_dob": "2011-01-15"
         },
         {
-          "scoreId": "1705",
-          "pos": 10,
-          "name": "GAO,William",
-          "grossTotal": 77,
-          "toPar": 6,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 4.1,
-          "teeName": "VERDES",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 77,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            }
-          ],
-          "fedCode": "51524",
-          "escalao": "Sub 14",
-          "sex": "M",
-          "club": "Quinta do Peru",
-          "_dob": "2012-11-14"
-        },
-        {
           "scoreId": "1708",
-          "pos": 11,
+          "pos": 10,
           "name": "BENESI,Rafael Gonçales",
-          "grossTotal": 77,
-          "toPar": 6,
+          "grossTotal": 154,
+          "toPar": 12,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 5.5,
@@ -280,6 +340,12 @@
           "roundScores": [
             {
               "round": 1,
+              "gross": 77,
+              "parTotal": 71,
+              "teeName": "BRANCAS"
+            },
+            {
+              "round": 2,
               "gross": 77,
               "parTotal": 71,
               "teeName": "BRANCAS"
@@ -292,35 +358,41 @@
           "_dob": "2011-02-27"
         },
         {
-          "scoreId": "1703",
+          "scoreId": "1705",
           "pos": 12,
-          "name": "MORAIS,Martim Sousa de",
-          "grossTotal": 78,
-          "toPar": 7,
+          "name": "GAO,William",
+          "grossTotal": 156,
+          "toPar": 14,
           "parTotal": 71,
           "nholes": 18,
-          "hcpExact": 3.7,
-          "teeName": "BRANCAS",
+          "hcpExact": 4.1,
+          "teeName": "VERDES",
           "roundScores": [
             {
               "round": 1,
-              "gross": 78,
+              "gross": 77,
               "parTotal": 71,
-              "teeName": "BRANCAS"
+              "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 79,
+              "parTotal": 71,
+              "teeName": "VERDES"
             }
           ],
-          "fedCode": "41609",
-          "escalao": "Sub 18",
+          "fedCode": "51524",
+          "escalao": "Sub 14",
           "sex": "M",
-          "club": "Belas",
-          "_dob": "2008-06-06"
+          "club": "Quinta do Peru",
+          "_dob": "2012-11-14"
         },
         {
           "scoreId": "1710",
-          "pos": 13,
+          "pos": 12,
           "name": "FILIP JR,David",
-          "grossTotal": 79,
-          "toPar": 8,
+          "grossTotal": 156,
+          "toPar": 14,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 5.9,
@@ -329,6 +401,12 @@
             {
               "round": 1,
               "gross": 79,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 77,
               "parTotal": 71,
               "teeName": "VERDES"
             }
@@ -340,35 +418,11 @@
           "_dob": "2013-03-02"
         },
         {
-          "scoreId": "1714",
-          "pos": 14,
-          "name": "LIMA PINTO,Tomás",
-          "grossTotal": 82,
-          "toPar": 11,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 8.5,
-          "teeName": "VERDES",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 82,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            }
-          ],
-          "fedCode": "46037",
-          "escalao": "Sub 14",
-          "sex": "M",
-          "club": "Vilamoura, C. G",
-          "_dob": "2012-04-18"
-        },
-        {
           "scoreId": "1706",
-          "pos": 15,
+          "pos": 14,
           "name": "FIGUEIREDO,Madalena",
-          "grossTotal": 82,
-          "toPar": 11,
+          "grossTotal": 161,
+          "toPar": 19,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 4.4,
@@ -377,6 +431,12 @@
             {
               "round": 1,
               "gross": 82,
+              "parTotal": 71,
+              "teeName": "LARANJAS"
+            },
+            {
+              "round": 2,
+              "gross": 79,
               "parTotal": 71,
               "teeName": "LARANJAS"
             }
@@ -388,35 +448,11 @@
           "_dob": "2010-01-14"
         },
         {
-          "scoreId": "1707",
-          "pos": 16,
-          "name": "SEQUEIRA,Diogo",
-          "grossTotal": 84,
-          "toPar": 13,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 4.5,
-          "teeName": "BRANCAS",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 84,
-              "parTotal": 71,
-              "teeName": "BRANCAS"
-            }
-          ],
-          "fedCode": "56654",
-          "escalao": "Sub 16",
-          "sex": "M",
-          "club": "Quinta do Peru",
-          "_dob": "2011-03-19"
-        },
-        {
           "scoreId": "1711",
-          "pos": 17,
+          "pos": 15,
           "name": "VILARDELL CARVALHO,Francisco",
-          "grossTotal": 87,
-          "toPar": 16,
+          "grossTotal": 166,
+          "toPar": 24,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 6,
@@ -427,6 +463,12 @@
               "gross": 87,
               "parTotal": 71,
               "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 79,
+              "parTotal": 71,
+              "teeName": "VERDES"
             }
           ],
           "fedCode": "52856",
@@ -434,12 +476,238 @@
           "sex": "M",
           "club": "Vale Pisão",
           "_dob": "2013-03-20"
+        },
+        {
+          "scoreId": "1714",
+          "pos": 16,
+          "name": "LIMA PINTO,Tomás",
+          "grossTotal": 167,
+          "toPar": 25,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 8.5,
+          "teeName": "VERDES",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 82,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 85,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            }
+          ],
+          "fedCode": "46037",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "Vilamoura, C. G",
+          "_dob": "2012-04-18"
+        },
+        {
+          "scoreId": "1707",
+          "pos": 17,
+          "name": "SEQUEIRA,Diogo",
+          "grossTotal": 170,
+          "toPar": 28,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 4.5,
+          "teeName": "BRANCAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 84,
+              "parTotal": 71,
+              "teeName": "BRANCAS"
+            },
+            {
+              "round": 2,
+              "gross": 86,
+              "parTotal": 71,
+              "teeName": "BRANCAS"
+            }
+          ],
+          "fedCode": "56654",
+          "escalao": "Sub 16",
+          "sex": "M",
+          "club": "Quinta do Peru",
+          "_dob": "2011-03-19"
         }
       ],
+      "_provisorio": "R2 do Golf GameBook (29/11); substituir pela FPG quando publicar",
       "_anchors": [
         "49124"
       ],
       "_sourceFile": "pull-torneios000.json"
+    },
+    {
+      "name": "8ª Ordem de Mérito Cat A",
+      "ccode": "038",
+      "tcode": "10777",
+      "date": "2026-11-22",
+      "campo": "Quinta do Peru",
+      "clube": "038",
+      "circuit": "tour",
+      "series": "tour",
+      "region": "outro",
+      "escalao": null,
+      "num": 1,
+      "rounds": 1,
+      "playerCount": 16,
+      "players": [
+        {
+          "scoreId": "33014",
+          "pos": 2,
+          "name": "António Mendes",
+          "grossTotal": 75,
+          "toPar": 3,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 1.3,
+          "teeName": "BRANCAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 75,
+              "parTotal": 72,
+              "teeName": "BRANCAS"
+            }
+          ],
+          "fedCode": "36148",
+          "escalao": "Sub 21",
+          "sex": "M",
+          "club": "Quinta do Peru",
+          "_dob": "2006-05-23"
+        },
+        {
+          "scoreId": "33012",
+          "pos": 5,
+          "name": "João Setúbal",
+          "grossTotal": 78,
+          "toPar": 6,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": -2.2,
+          "teeName": "BRANCAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 78,
+              "parTotal": 72,
+              "teeName": "BRANCAS"
+            }
+          ],
+          "fedCode": "43732",
+          "escalao": "Sub 16",
+          "sex": "M",
+          "club": "Quinta do Peru",
+          "_dob": "2011-09-13"
+        },
+        {
+          "scoreId": "33017",
+          "pos": 7,
+          "name": "Angelina Gao",
+          "grossTotal": 79,
+          "toPar": 7,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 2.7,
+          "teeName": "AZUIS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 79,
+              "parTotal": 72,
+              "teeName": "AZUIS"
+            }
+          ],
+          "fedCode": "51523",
+          "escalao": "Sub 16",
+          "sex": "F",
+          "club": "Quinta do Peru",
+          "_dob": "2011-06-09"
+        },
+        {
+          "scoreId": "33021",
+          "pos": 8,
+          "name": "Diogo Sequeira",
+          "grossTotal": 79,
+          "toPar": 7,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 4.6,
+          "teeName": "BRANCAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 79,
+              "parTotal": 72,
+              "teeName": "BRANCAS"
+            }
+          ],
+          "fedCode": "56654",
+          "escalao": "Sub 16",
+          "sex": "M",
+          "club": "Quinta do Peru",
+          "_dob": "2011-03-19"
+        },
+        {
+          "scoreId": "33024",
+          "pos": 9,
+          "name": "David Filip Jr",
+          "grossTotal": 80,
+          "toPar": 8,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 6.2,
+          "teeName": "BRANCAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 80,
+              "parTotal": 72,
+              "teeName": "BRANCAS"
+            }
+          ],
+          "fedCode": "51949",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "Quinta do Peru",
+          "_dob": "2013-03-02"
+        },
+        {
+          "scoreId": "33019",
+          "pos": 11,
+          "name": "William Gao",
+          "grossTotal": 81,
+          "toPar": 9,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 4.1,
+          "teeName": "BRANCAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 81,
+              "parTotal": 72,
+              "teeName": "BRANCAS"
+            }
+          ],
+          "fedCode": "51524",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "Quinta do Peru",
+          "_dob": "2012-11-14"
+        }
+      ],
+      "_anchors": [
+        "43732"
+      ],
+      "_sourceFile": "pull-torneios002.json"
     },
     {
       "name": "Taça DUARTE ESPIRITO SANTO SILVA",
