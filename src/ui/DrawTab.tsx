@@ -701,7 +701,7 @@ export default function DrawTab({
         ),
         postScorecardCells: (
           <>
-            <td className={"mono fs-10 fw-700 u-ws-nowrap u-ta-center" + bt}>
+            <td className={"fs-11 u-tnum u-ws-nowrap u-ta-center" + bt}>
               {p.teeTime}
             </td>
             {showHole && (

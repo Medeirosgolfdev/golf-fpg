@@ -364,8 +364,15 @@ export default function AdmissionsTab({
       // 30/11/2026: «só selecção chega»). A etiqueta fica nos dados.
       const selecao = !!p.tags?.some(t => /^selec[çc][ãa]o nacional$/i.test(t));
       const tagsNome = (p.tags ?? []).filter(t => !(selecao && /^wild ?card$/i.test(t)));
+      // Pílulas ao lado do nome, no aspecto das outras (30/11/2026, pedido dela):
+      // wild card = o verde da coluna Status, abreviado «WILDc»; Selecção Nacional =
+      // a pílula NACIONAL (verde e amarelo) com a bandeira e «SN».
+      const tagPill = (t: string) =>
+        /^wild ?card$/i.test(t) ? <Pill key={t} className="p-good fw-700" title="Wild card">WILDc</Pill>
+        : /^selec[çc][ãa]o nacional$/i.test(t) ? <Pill key={t} tourn className="p-nacional" title="Selecção Nacional">🇵🇹 SN</Pill>
+        : <span key={t} className="chip fs-10">{t}</span>;
       const nameWithTags = tagsNome.length
-        ? <span className="inline-flex items-center gap-4">{nameNode}{tagsNome.map(t => <span key={t} className="chip fs-10">{t}</span>)}</span>
+        ? <span className="inline-flex items-center gap-4">{nameNode}{tagsNome.map(tagPill)}</span>
         : nameNode;
       return {
         key: `${p.fed ?? p.nome}-${i}`,
@@ -421,13 +428,13 @@ export default function AdmissionsTab({
                 ) : MUTED}
               </td>
             )}
-            {extraCols.map(c => <td key={c.key} className="u-ta-center">{c.cell(p)}</td>)}
+            {extraCols.map(c => <td key={c.key} className="u-ta-center fs-11 u-tnum">{c.cell(p)}</td>)}
           </>
         ),
         postScorecardCells: hidePostCols ? undefined : (
           <>
-            {!hide.vac && <td className="lb-hcp u-fw-600">{fmtHcp(p.vac)}</td>}
-            {!hide.registo && <td className="fs-11 muted u-ws-nowrap">
+            {!hide.vac && <td className="lb-hcp">{fmtHcp(p.vac)}</td>}
+            {!hide.registo && <td className="fs-11 u-ws-nowrap">
               {fmtRegisto(p.dataInscricao)}
             </td>}
             <td className="u-ta-center">

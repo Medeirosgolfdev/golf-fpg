@@ -70,7 +70,6 @@ html, body, #root {
 .sc-lb.sc-lb-dense th { padding: var(--space-3) var(--space-6); font-size: var(--fs-10); }
 /* Draw e Inscrições: nomes sem negrito e do tamanho da Época / Edições anteriores. */
 :is(.draw-tab, .adm-tab) .sc-lb .lb-name .tourn-pname { font-weight: 400; font-size: var(--fs-11); }
-
 /* ═══════════════ Simulador de Rondas (RoundSimulator) ═══════════════ */
 /* Cabeçalho de secção: rótulo + régua até ao fim */
 .rsim-sec { display: flex; align-items: center; gap: var(--space-10); margin: var(--space-20) 0 var(--space-8); font-size: var(--fs-11); font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); }
@@ -2977,11 +2976,16 @@ table.has-cmp .sticky-col-1 { left: 48px; }
 
 /* Colunas de identidade */
 .sc-lb .lb-esc   { width: 52px; }
-.sc-lb .lb-fed   { width: 44px; font-size: var(--fs-10); color: var(--text-muted); font-family: var(--font-mono); }
+.sc-lb .lb-fed   { width: 44px; }
 .sc-lb .lb-club  { width: 70px; font-size: var(--fs-11); overflow: hidden;
   text-overflow: ellipsis; white-space: nowrap; }
-.sc-lb .lb-hcp   { width: 36px; text-align: right; font-family: var(--font-mono);
-  font-size: var(--fs-11); color: var(--text-3); }
+.sc-lb .lb-hcp   { width: 36px; text-align: right; }
+/* Letra única (30/11/2026 — Mariana: «não sei porque é que existem tantas fontes
+   e tamanhos de letra»): FED e HCP na letra do site, do tamanho do clube e na cor
+   do texto (eram JetBrains Mono, 10–11 px, cinzentos); algarismos de largura fixa
+   para continuarem alinhados. Os cabeçalhos ficam iguais aos outros. */
+.sc-lb td.lb-fed,
+.sc-lb td.lb-hcp { font-size: var(--fs-11); color: var(--text); font-variant-numeric: tabular-nums; }
 .sc-lb .lb-tee   { width: 24px; }
 
 /* Total + par — ±Par vem ANTES de Tot, separador visual à esquerda */
@@ -5491,3 +5495,5 @@ table th.lb-sortable.is-sorted { color: var(--accent); font-weight: 700; }
 .course-item.side-card.tint-bd { border-color: var(--border-light) !important; border-left-color: var(--tint-bd) !important; }
 /* ★ Manuel ligado: a cor da linha dele nas tabelas (.row-manuel) — a única excepção ao verde dos filtros (pedido dela, 03/11/2026) */
 .tourn-tab.tourn-tab-sm.tt-manuel.active { background: var(--bg-success-subtle); border-color: var(--color-good); color: var(--color-good-dark); }
+/* Algarismos de largura fixa (números alinhados em coluna sem letra de máquina) — letra única das tabelas, 30/11/2026. */
+.u-tnum { font-variant-numeric: tabular-nums; }

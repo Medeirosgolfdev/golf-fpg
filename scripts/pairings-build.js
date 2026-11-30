@@ -130,25 +130,50 @@ function buildFpgScoreIndexByName() {
   }
   return idx;
 }
+/** fed → [{ data, clube }] de todas as inscrições e resultados FPG, por data.
+ *  Os draws que não trazem o clube (ex.: provas PJA) vão buscá-lo aqui, À DATA da
+ *  ronda (`clubeNaData`). Antes guardava-se o PRIMEIRO clube encontrado: o Salvador
+ *  Ivo de Carvalho (43968) aparecia «Paço do Lumiar» (o clube dele em 2018) nos
+ *  pares de 2026, sendo do Estoril (30/11/2026). */
 function buildFpgClubeIndex(fpg) {
   const idx = new Map();
+  const add = (fedRaw, data, clubeRaw) => {
+    const fed = String(fedRaw || "").trim();
+    const clube = String(clubeRaw || "").trim();
+    if (!fed || !clube || isFedCode(clube)) return;
+    let l = idx.get(fed);
+    if (!l) idx.set(fed, (l = []));
+    l.push({ data: data || "", clube });
+  };
   for (const t of fpg.tournaments || []) {
     const adm = t.admissions;
     if (!adm || !Array.isArray(adm.players)) continue;
-    for (const p of adm.players) {
-      const fed = String(p.fed || "").trim();
-      if (fed && !idx.has(fed) && p.clube) idx.set(fed, String(p.clube).trim());
-    }
+    const data = normIsoDate(t.date || adm.date || null);
+    for (const p of adm.players) add(p.fed, data, p.clube);
   }
   for (const f of listFpgScoreFiles()) {
     const j = readJSON(f);
     if (!j || !Array.isArray(j.tournaments)) continue;
-    for (const t of j.tournaments) for (const p of t.players || []) {
-      const fed = String(p.fedCode || "").trim();
-      if (fed && !idx.has(fed) && p.club) idx.set(fed, String(p.club).trim());
+    for (const t of j.tournaments) {
+      const data = normIsoDate(t.date || null);
+      for (const p of t.players || []) add(p.fedCode, data, p.club);
     }
   }
+  for (const l of idx.values()) l.sort((a, b) => a.data.localeCompare(b.data));
   return idx;
+}
+/** O clube do federado à data `data` (ISO): o da inscrição/resultado mais recente
+ *  até esse dia; sem nenhum antes, o primeiro depois; sem data, o mais recente. */
+function clubeNaData(idx, fed, data) {
+  const l = fed ? idx.get(fed) : null;
+  if (!l || !l.length) return null;
+  if (!data) return l[l.length - 1].clube;
+  let antes = null;
+  for (const e of l) {
+    if (!e.data || e.data <= data) antes = e;
+    else return (antes || e).clube;
+  }
+  return antes.clube;
 }
 function buildFpgNomeIndex(fpg, scoreIdx) {
   const idx = new Map();
@@ -314,7 +339,7 @@ function buildFpgGroups(fpg, scoreIdx, scoreByNameIdx, nomeIdx, clubeIdx) {
           const licenca = pFed || (isNumericFed ? rawClube : null);
           const fed = licenca || localNameToFed.get(normName(p.nome)) || null;
           const quem = licenca || (isManuel(p.nome) ? MANUEL_FED : fed);
-          const clubeTexto = (!isNumericFed && rawClube) ? rawClube : (fed && clubeIdx.get(fed)) || null;
+          const clubeTexto = (!isNumericFed && rawClube) ? rawClube : (fed && clubeNaData(clubeIdx, fed, tDateRaw)) || null;
           // Score: cruzar por fed; se falhar (ou sem fed, ex: emigrante), tentar
           // por NOME dentro do mesmo torneio (seguro — mesmo evento).
           const scInfo = (fed ? tScores.get(fed) : null) || tScoresByName.get(normName(p.nome)) || null;
@@ -1163,4 +1188,5 @@ function main() {
   console.log(`[pairings-build] outros jogadores seguidos: ${ficheiros.size} com draws, ${totalRondas(indice)} rondas${apagados ? `, ${apagados} ficheiro(s) que deixaram de ter draws apagados` : ""} → ${dir}`);
 }
 
-main();
+if (require.main === module) main();
+module.exports = { clubeNaData };

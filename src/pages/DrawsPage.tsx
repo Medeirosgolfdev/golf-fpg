@@ -330,8 +330,11 @@ function aggregateCompanions(rondas: Round[], lk: Lookups): CompanionRow[] {
         };
         map.set(k, row);
       }
-      // actualizar campos (preferir valores não-null)
-      if (!row.clube && c.clube) row.clube = c.clube;
+      // actualizar campos (preferir valores não-null). O clube é o do encontro
+      // mais recente (30/11/2026: ficava o da 1.ª ronda lida — o Salvador Ivo de
+      // Carvalho aparecia com um clube antigo).
+      const maisRecente = !!r.data && (!row.ultimaData || r.data >= row.ultimaData);
+      if (c.clube && (!row.clube || maisRecente)) row.clube = c.clube;
       if (!row.pais && c.pais) row.pais = c.pais;
       if (!row.fed && res.fed) row.fed = res.fed;
       if (!row.dob && res.dob) row.dob = res.dob;
