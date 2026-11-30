@@ -248,6 +248,7 @@ export const C = {
     viag_vce_ago:    "#f43f5e",   /* rosa — Veneza+Porto Ago — provisório */
     viag_malaga_nov: "#8b5cf6",  /* violeta — Málaga Nov (US Kids Spanish Open) */
     viag_paris_set: "#0ea5e9",   /* azul-céu — Paris Set (treino La Boulie) */
+    viag_miami_dez: "#14b8a6",   /* turquesa — Miami Dez (US Kids Holiday Classic) */
     // Aniversários (ramp rosa)
     bday_sub10:     "#f9a8d4",
     bday_sub12:     "#f472b6",

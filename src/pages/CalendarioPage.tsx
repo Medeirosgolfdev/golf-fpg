@@ -1,14 +1,13 @@
 /**
  * CalendarioPage.tsx — Calendário Multi-Fonte 2026
  *
- * Código de cores:
+ * Código de cores: uma cor-mãe por família (C.calFamilia) e um tom dela por
+ * tipo, do mais escuro ao mais claro pela ordem do CAL_DEFS:
  *  • Azuis — CGSS Santo da Serra (Majors, O.M., Pares, Regional, etc.)
- *  • Violeta — Drive Challenge (todas as zonas)
- *  • Verde — Drive Tour (Sul/Norte/Tejo)
- *  • Esmeralda — Drive Tour Madeira
- *  • Índigo — Circuito AQUAPOR
- *  • Roxo — Torneios FPG
- *  • Vermelho/Laranja — Internacionais & Nacionais em destaque
+ *  • Violeta — Drive (Tour Madeira, Challenge Madeira, Tour, Challenge continente)
+ *  • Magenta — FPG, pelos tipos do Calendário Geral: Campeonatos Nacionais,
+ *    Ranking Nacional, Circuito Portugal Golf, Internacionais, Mid-Amateur & Sénior
+ *  • Vermelho — Destaque (Internacionais e Nacionais de jovens, Finais Drive)
  *
  * Drive Challenge/Tour Madeira: entradas do CGSS ocultadas
  * quando duplicam a mesma prova no calendário FPG.
@@ -177,8 +176,12 @@ const NAO_DELE = new Set<string>([
   "cgss_patrocin",    // torneios de patrocinador (Diário de Notícias, BPI, …)
   "cgss_regional",    // Campeonatos Regionais Absolutos
   "cgss_fpg",         // Campeonatos Nacionais Absolutos / de Clubes
-  "fpg_aquapor",      // Circuito AQUAPOR — sete provas, todas no continente
-  "fpg_torneios",     // provas nacionais de absolutos (Taça FPG, Lisbon Cup, …)
+  "fpg_aquapor",      // Circuito Portugal Golf (ex-AQUAPOR) — provas no continente
+  "fpg_torneios",     // Ranking Nacional — provas de absolutos (Lisbon Cup, Yeatman, …)
+  "fpg_cn",           // Campeonatos Nacionais de adultos (Absoluto, Pares, Clubes, Taça FPG, …)
+  "fpg_intl",         // Internacionais de adultos (Amadores, Open de Portugal, Mid-Amateur)
+  "fpg_midam",        // Circuito Mid-Amateur & Sénior
+  "drive_chall_cont", // Drive Challenge do continente — o dele é o da Madeira
   "jr_fpg",           // Campeonato Nacional Individual Absoluto
   "bday_sub10", "bday_sub12", "bday_sub14", "bday_sub16", "bday_sub18",
   "bday_pja", "bday_outros",   // aniversários dos outros miúdos

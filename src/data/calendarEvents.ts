@@ -50,10 +50,14 @@ export const CAL_DEFS: CalDef[] = [
   { id: "drive_tour_mad", name: "Drive Tour Madeira",      group: "DRIVE" },
   { id: "drive_chall",    name: "Drive Challenge",         group: "DRIVE" },
   { id: "drive_tour",     name: "Drive Tour",              group: "DRIVE" },
+  { id: "drive_chall_cont", name: "Drive Challenge (continente)", group: "DRIVE" },
 
-  // ── FPG ──
-  { id: "fpg_aquapor",    name: "Circuito AQUAPOR",        group: "FPG" },
-  { id: "fpg_torneios",   name: "Torneios FPG",            group: "FPG" },
+  // ── FPG — os tipos do Calendário Geral da FPG (um tom de magenta cada) ──
+  { id: "fpg_cn",         name: "Campeonatos Nacionais",   group: "FPG" },
+  { id: "fpg_torneios",   name: "Ranking Nacional",        group: "FPG" },
+  { id: "fpg_aquapor",    name: "Circuito Portugal Golf (ex-AQUAPOR)", group: "FPG" },
+  { id: "fpg_intl",       name: "Internacionais FPG",      group: "FPG" },
+  { id: "fpg_midam",      name: "Circuito Mid-Amateur & Sénior", group: "FPG" },
 
   // ── Destaque: as provas que contam ──
   { id: "drive_final",    name: "Finais Drive",            group: "DESTAQUE" },
@@ -85,6 +89,7 @@ export const CAL_DEFS: CalDef[] = [
   // ── Viagens (todas laranja; distinguem-se pelo nome, não pela cor) ──
   { id: "viag_paris_set",   name: "✈ Paris + Comporta (Set)",              group: "VIAGENS" },
   { id: "viag_malaga_nov",  name: "✈ Málaga Nov · Spanish Open",           group: "VIAGENS" },
+  { id: "viag_miami_dez",   name: "✈ Miami Dez · Holiday Classic",         group: "VIAGENS" },
   { id: "viag_alg_fev",     name: "✈ Algarve (Fev)",                       group: "VIAGENS" },
   { id: "viag_malaga",      name: "✈ Málaga (Fev)",                        group: "VIAGENS" },
   { id: "viag_roma",        name: "✈ Roma (Mar)",                          group: "VIAGENS" },
@@ -206,6 +211,51 @@ export const EVENTS: CalEvent[] = [
   ev("drive_chall", "7º Torneio Drive Challenge Madeira",     new Date(2026,6,11), "Santo da Serra",  "Strokeplay e Medal"),
   ev("drive_final", "Final Regional Drive Challenge Madeira", new Date(2026,6,12), "Palheiro",        "Strokeplay e Medal"),
   ev("drive_final", "Final Nacional Drive Challenge",         new Date(2026,9,10), "Jamor",           "Strokeplay e Medal", new Date(2026,9,11)),
+  // 2027 — Calendário Geral FPG 2027 (PDF actualizado a 17/11/2026).
+  // ⚠ O PDF troca os números: chama «5º» ao de 20/03 e «3º» ao de 22/05.
+  // Aqui vão pela ordem das datas, como na API da FPG (29/11/2026).
+  ev("drive_chall", "1º Torneio Drive Challenge Madeira",     new Date(2027,0,23), "Palheiro",       "Strokeplay e Medal"),
+  ev("drive_chall", "2º Torneio Drive Challenge Madeira",     new Date(2027,1,27), "Santo da Serra",  "Strokeplay e Medal"),
+  { ...ev("drive_chall", "3º Torneio Drive Challenge Madeira", new Date(2027,2,20), "Santo da Serra", "Strokeplay e Medal"),
+    note: "O PDF da FPG chama-lhe «5º»; pela ordem das datas é o 3º" },
+  ev("drive_chall", "4º Torneio Drive Challenge Madeira",     new Date(2027,3,24), "Porto Santo",     "Strokeplay e Medal", new Date(2027,3,25)),
+  { ...ev("drive_chall", "5º Torneio Drive Challenge Madeira", new Date(2027,4,22), "Palheiro",       "Strokeplay e Medal"),
+    note: "O PDF da FPG chama-lhe «3º»; pela ordem das datas é o 5º" },
+  ev("drive_chall", "6º Torneio Drive Challenge Madeira",     new Date(2027,5,26), "Porto Santo",     "Strokeplay e Medal"),
+  ev("drive_chall", "7º Torneio Drive Challenge Madeira",     new Date(2027,6,3),  "Santo da Serra",  "Strokeplay e Medal"),
+  ev("drive_final", "Final Regional Drive Challenge Madeira", new Date(2027,6,11), "Porto Santo",     "Strokeplay e Medal"),
+  ev("drive_final", "Final Nacional Drive Challenge",         new Date(2027,9,9),  "TBA",             "Strokeplay e Medal", new Date(2027,9,10)),
+
+  /* ══════════════════════════════════════
+     DRIVE CHALLENGE — continente (Sul/Norte/Tejo), 2027
+     Pano de fundo: não são as provas dele (a dele é a da Madeira).
+     ══════════════════════════════════════ */
+  // Sul
+  ev("drive_chall_cont", "1º Torneio Drive Challenge Sul",     new Date(2027,0,10), "Laguna GC",     "Strokeplay e Medal"),
+  ev("drive_chall_cont", "2º Torneio Drive Challenge Sul",     new Date(2027,0,24), "Millennium",    "Strokeplay e Medal"),
+  ev("drive_chall_cont", "3º Torneio Drive Challenge Sul",     new Date(2027,1,14), "Amendoeira",    "Strokeplay e Medal"),
+  ev("drive_chall_cont", "4º Torneio Drive Challenge Sul",     new Date(2027,3,11), "Penina Resort", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "5º Torneio Drive Challenge Sul",     new Date(2027,4,23), "Pine Cliffs",   "Strokeplay e Medal"),
+  ev("drive_chall_cont", "6º Torneio Drive Challenge Sul",     new Date(2027,5,27), "Vila Sol",      "Strokeplay e Medal"),
+  ev("drive_chall_cont", "7º Torneio Drive Challenge Sul",     new Date(2027,6,10), "Benamor",       "Strokeplay e Medal", new Date(2027,6,11)),
+  ev("drive_chall_cont", "Final Regional Drive Challenge Sul", new Date(2027,8,12), "Quinta do Vale", "Strokeplay e Medal"),
+  // Norte (o 7º ainda sem data nem campo no PDF)
+  ev("drive_chall_cont", "1º Torneio Drive Challenge Norte",   new Date(2027,1,8),  "CG Miramar",    "Strokeplay e Medal"),
+  ev("drive_chall_cont", "2º Torneio Drive Challenge Norte",   new Date(2027,2,21), "Vidago Palace", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "3º Torneio Drive Challenge Norte",   new Date(2027,3,11), "Estela GC (TBC)", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "4º Torneio Drive Challenge Norte",   new Date(2027,4,22), "Vale Pisão",    "Strokeplay e Medal"),
+  ev("drive_chall_cont", "5º Torneio Drive Challenge Norte",   new Date(2027,3,24), "Quinta da Barca", "Strokeplay e Medal", new Date(2027,3,25)),
+  ev("drive_chall_cont", "6º Torneio Drive Challenge Norte",   new Date(2027,5,26), "City Golfe",    "Strokeplay e Medal", new Date(2027,5,27)),
+  ev("drive_chall_cont", "Final Regional Drive Challenge Norte", new Date(2027,8,5), "Oporto GC",    "Strokeplay e Medal"),
+  // Tejo
+  ev("drive_chall_cont", "1º Torneio Drive Challenge Tejo",    new Date(2027,0,23), "Quinta do Peru", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "2º Torneio Drive Challenge Tejo",    new Date(2027,1,27), "Montado (1-9)", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "3º Torneio Drive Challenge Tejo",    new Date(2027,2,20), "Estoril Blue Course", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "4º Torneio Drive Challenge Tejo",    new Date(2027,3,24), "Oeiras Valley", "Strokeplay e Medal", new Date(2027,3,25)),
+  ev("drive_chall_cont", "5º Torneio Drive Challenge Tejo",    new Date(2027,4,22), "Belas CC",      "Strokeplay e Medal"),
+  ev("drive_chall_cont", "6º Torneio Drive Challenge Tejo",    new Date(2027,5,26), "Montado (10-18)", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "7º Torneio Drive Challenge Tejo",    new Date(2027,6,10), "Lisbon SC (TBC)", "Strokeplay e Medal"),
+  ev("drive_chall_cont", "Final Regional Drive Challenge Tejo", new Date(2027,8,10), "Oeiras Valley", "Strokeplay e Medal"),
 
   /* ══════════════════════════════════════
      DRIVE TOUR — verde (Sul/Norte/Tejo)
@@ -251,38 +301,77 @@ export const EVENTS: CalEvent[] = [
   // "7o-…-belas-cc" mas os títulos são agora 5º e 6º. O circuito tem 6 provas.
   ev("fpg_aquapor", "5º Torneio do Circuito AQUAPOR",  new Date(2026,9,17), "Estela",              "Strokeplay", new Date(2026,9,18)),
   ev("fpg_aquapor", "6º Torneio do Circuito AQUAPOR",  new Date(2026,10,14),"Belas CC",            "Strokeplay", new Date(2026,10,15)),
-  // 2027 — calendário FPG 2027.
-  ev("fpg_aquapor", "1º Torneio do Circuito AQUAPOR",  new Date(2027,0,16), "Morgado do Reguengo", "Strokeplay", new Date(2027,0,17)),
-  ev("fpg_aquapor", "2º Torneio do Circuito AQUAPOR",  new Date(2027,1,20), "Quinta do Peru",      "Strokeplay", new Date(2027,1,21)),
-  ev("fpg_aquapor", "3º Torneio do Circuito AQUAPOR",  new Date(2027,3,17), "Oporto",              "Strokeplay", new Date(2027,3,18)),
-  ev("fpg_aquapor", "4º Torneio do Circuito AQUAPOR",  new Date(2027,4,8),  "Vidago Palace",       "Strokeplay", new Date(2027,4,9)),
-  ev("fpg_aquapor", "5º Torneio do Circuito AQUAPOR",  new Date(2027,6,13), "Penina",              "Strokeplay", new Date(2027,6,14)),
-  ev("fpg_aquapor", "6º Torneio do Circuito AQUAPOR",  new Date(2027,10,20),"Belas CC",            "Strokeplay", new Date(2027,10,21)),
+  // 2027 — Calendário Geral FPG 2027 (PDF actualizado a 17/11/2026): o circuito
+  // passa a chamar-se «Circuito Portugal Golf» e o 1º foi para 9–10 Jan.
+  ev("fpg_aquapor", "1º Torneio do Circuito Portugal Golf", new Date(2027,0,9),  "Morgado do Reguengo", "Strokeplay", new Date(2027,0,10)),
+  ev("fpg_aquapor", "2º Torneio do Circuito Portugal Golf", new Date(2027,1,20), "Quinta do Peru",      "Strokeplay", new Date(2027,1,21)),
+  ev("fpg_aquapor", "3º Torneio do Circuito Portugal Golf", new Date(2027,3,17), "Oporto GC",           "Strokeplay", new Date(2027,3,18)),
+  ev("fpg_aquapor", "4º Torneio do Circuito Portugal Golf", new Date(2027,4,8),  "Vidago Palace",       "Strokeplay", new Date(2027,4,9)),
+  ev("fpg_aquapor", "5º Torneio do Circuito Portugal Golf", new Date(2027,6,13), "Penina",              "Strokeplay", new Date(2027,6,14)),
+  ev("fpg_aquapor", "6º Torneio do Circuito Portugal Golf", new Date(2027,10,20),"Belas CC",            "Strokeplay", new Date(2027,10,21)),
 
   /* ══════════════════════════════════════
-     FPG — Torneios (roxo)
+     FPG — Torneios do Ranking Nacional
+     (* no PDF da FPG = elegível para o WAGR)
      ══════════════════════════════════════ */
   ev("fpg_torneios", "Taça Kendall",            new Date(2026,3,25), "Oporto GC",     "Strokeplay", new Date(2026,3,26)),
   ev("fpg_torneios", "Lisbon Cup",              new Date(2026,4,9),  "Lisbon SC",     "Strokeplay", new Date(2026,4,10)),
   ev("fpg_torneios", "Aberto do Estoril",       new Date(2026,4,23), "CG Estoril",    "Strokeplay", new Date(2026,4,24)),
   ev("fpg_torneios", "Taça RS Yeatman",         new Date(2026,5,20), "CG Miramar",    "Strokeplay", new Date(2026,5,21)),
   ev("fpg_torneios", "Taça Mendes D'Almeida",   new Date(2026,7,15), "Vidago Palace", "Strokeplay", new Date(2026,7,16)),
-  ev("fpg_torneios", "Taça FPG",                new Date(2026,9,10), "Santo Estêvão", "Strokeplay e Match", new Date(2026,9,13)),
-  // 2027 — calendário FPG 2027.
-  ev("fpg_torneios", "Camp. Nacional de Mid-Amateur — BPI", new Date(2027,3,3),  "Quinta do Peru", "Strokeplay", new Date(2027,3,4)),
+  // 2027 — Calendário Geral FPG 2027.
+  ev("fpg_torneios", "Taça Kendall",            new Date(2027,3,24), "Oporto GC",     "Strokeplay", new Date(2027,3,25)),
+  ev("fpg_torneios", "Lisbon Cup",              new Date(2027,4,14), "Lisbon SC",     "Strokeplay · WAGR", new Date(2027,4,16)),
+  ev("fpg_torneios", "Aberto do Estoril",       new Date(2027,4,29), "CG Estoril",    "Strokeplay", new Date(2027,4,30)),
+  ev("fpg_torneios", "Taça RS Yeatman",         new Date(2027,5,18), "CG Miramar",    "Strokeplay · WAGR", new Date(2027,5,20)),
+  ev("fpg_torneios", "Taça Mendes D'Almeida",   new Date(2027,7,13), "Vidago Palace", "Strokeplay · WAGR", new Date(2027,7,15)),
+
+  /* ══════════════════════════════════════
+     FPG — Campeonatos Nacionais (os de jovens e o de clubes Sub14 & 18
+     ficam no Destaque, por serem dele)
+     ══════════════════════════════════════ */
+  ev("fpg_cn", "Taça FPG",                      new Date(2026,9,10), "Santo Estêvão", "Strokeplay e Match", new Date(2026,9,13)),
+  // 2027 — Calendário Geral FPG 2027.
+  ev("fpg_cn", "Camp. Nacional de Pares & Pares Seniores", new Date(2027,2,13), "Vale Pisão", "", new Date(2027,2,14)),
+  ev("fpg_cn", "Camp. Nacional de Mid-Amateur — BPI", new Date(2027,3,3),  "Quinta do Peru", "Strokeplay", new Date(2027,3,4)),
   // Aberto a todas as idades (por categoria de HCP): é dele, por isso vai
   // também em MANUEL_EXCEPCOES.
-  ev("fpg_torneios", "Camp. Nacional de 2ª, 3ª e 4ª Categorias", new Date(2027,3,10), "Montebelo", "", new Date(2027,3,11)),
-  ev("fpg_torneios", "Aberto do Estoril",       new Date(2027,4,29), "CG Estoril",    "Strokeplay", new Date(2027,4,30)),
-  ev("fpg_torneios", "Taça RS Yeatman",         new Date(2027,5,19), "CG Miramar",    "Strokeplay", new Date(2027,5,20)),
-  ev("fpg_torneios", "Taça FPG — BPI",          new Date(2027,9,7),  "Santo Estêvão", "Strokeplay e Match", new Date(2027,9,10)),
+  ev("fpg_cn", "Camp. Nacional de 2ª, 3ª e 4ª Categorias", new Date(2027,3,10), "Montebelo Viseu", "", new Date(2027,3,11)),
+  ev("fpg_cn", "Camp. Nacional de Clubes — Seniores", new Date(2027,3,24), "Estela GC", "", new Date(2027,3,25)),
+  ev("fpg_cn", "Camp. Nacional de Clubes Mid-Amateur — BPI", new Date(2027,5,5), "Penina", "", new Date(2027,5,6)),
+  ev("fpg_cn", "Camp. Nacional Absoluto",       new Date(2027,5,10), "Royal Óbidos",  "Strokeplay", new Date(2027,5,13)),
+  ev("fpg_cn", "Camp. Nacional de Seniores",    new Date(2027,5,26), "Lisbon SC",     "Strokeplay", new Date(2027,5,27)),
+  ev("fpg_cn", "Camp. Nacional de Clubes — Solverde", new Date(2027,8,8), "Oporto GC", "", new Date(2027,8,11)),
+  ev("fpg_cn", "Taça FPG — BPI",                new Date(2027,9,7),  "Santo Estêvão", "Strokeplay e Match", new Date(2027,9,10)),
+
+  /* ══════════════════════════════════════
+     FPG — Campeonatos Internacionais (adultos; o U14 está no Destaque)
+     ══════════════════════════════════════ */
+  ev("fpg_intl", "64º Open de Portugal PGA",    new Date(2026,8,17), "Aroeira I",     "Strokeplay", new Date(2026,8,20)),
+  // 2027 — Calendário Geral FPG 2027.
+  ev("fpg_intl", "97º Internacional Amador de Senhoras", new Date(2027,0,27), "Penina Hotel & Golf Resort", "", new Date(2027,0,30)),
+  ev("fpg_intl", "34th International Portuguese Senior Ladies", new Date(2027,0,27), "Millennium Pinhal", "", new Date(2027,0,29)),
+  ev("fpg_intl", "97º Internacional Amador de Homens", new Date(2027,1,10), "Amendoeira Resort", "", new Date(2027,1,13)),
+  ev("fpg_intl", "65º Open de Portugal",        new Date(2027,4,13), "Oitavos Dunes", "Strokeplay", new Date(2027,4,16)),
+  ev("fpg_intl", "European Senior Ladies' Team Championship", new Date(2027,7,31), "Estela GC", "", new Date(2027,8,4)),
+  ev("fpg_intl", "Hotel Planner Tour",          new Date(2027,8,16), "PGA Aroeira 1", "Strokeplay", new Date(2027,8,19)),
+  ev("fpg_intl", "10º Portuguese International Mid-Amateur", new Date(2027,9,30), "TBA", "", new Date(2027,10,1)),
+
+  /* ══════════════════════════════════════
+     FPG — Circuito Mid-Amateur & Sénior (2027)
+     ══════════════════════════════════════ */
+  ev("fpg_midam", "1º Torneio do Circuito Mid-Amateur & Sénior", new Date(2027,0,9),  "Quinta do Vale",   "", new Date(2027,0,10)),
+  ev("fpg_midam", "2º Torneio do Circuito Mid-Amateur & Sénior", new Date(2027,2,6),  "Montado",          "", new Date(2027,2,7)),
+  ev("fpg_midam", "3º Torneio do Circuito Mid-Amateur & Sénior", new Date(2027,4,22), "Oporto GC",        "", new Date(2027,4,23)),
+  ev("fpg_midam", "4º Torneio do Circuito Mid-Amateur & Sénior", new Date(2027,9,2),  "Batalha — Açores", "", new Date(2027,9,3)),
+  ev("fpg_midam", "5º Torneio do Circuito Mid-Amateur & Sénior", new Date(2027,10,13),"West Cliffs",      "", new Date(2027,10,14)),
 
   /* ══════════════════════════════════════
      DESTAQUE — Internacionais (vermelho)
      ══════════════════════════════════════ */
   ev("dest_intl", "Faldo Series Madeira",                              new Date(2026,9,16),  "Santo da Serra",              "Strokeplay", new Date(2026,9,18)),
-  ev("dest_intl", "64º Open de Portugal PGA",                          new Date(2026,8,17), "Aroeira I",                   "Strokeplay", new Date(2026,8,20)),
   ev("dest_intl", "2nd Castro Marim Portuguese International U14",     new Date(2026,11,3), "Championship Quinta do Vale", "Strokeplay", new Date(2026,11,6)),
+  ev("dest_intl", "3rd Portuguese International U14 Championship",     new Date(2027,11,3), "TBA",                         "Strokeplay", new Date(2027,11,5)),
   ev("dest_intl", "Greatgolf Junior Open — Luis Figo Foundation",      new Date(2026,1,15), "Vilamoura",                   "Strokeplay", new Date(2026,1,17)),
   ev("dest_intl", "World Kids Golf 2026 by Amendoeira",                new Date(2026,6,29), "Amendoeira",                  "3R Strokeplay (jantar de encerramento)", new Date(2026,6,31)),
   // Global Junior Golf — 6.ª etapa do tour, 1.ª edição na Madeira (5769 m; WAGR e JGR).
@@ -293,9 +382,9 @@ export const EVENTS: CalEvent[] = [
      ══════════════════════════════════════ */
   ev("dest_nac_jr", "Camp. Nacional Clubes Sub14 & 18",  new Date(2026,2,31), "Oporto",  "Strokeplay", new Date(2026,3,2)),
   ev("dest_nac_jr", "Camp. Nacional de Jovens",          new Date(2026,4,1),  "Aroeira", "Strokeplay", new Date(2026,4,3)),
-  // 2027 — calendário FPG 2027 (o dos Jovens ainda sem campo).
+  // 2027 — Calendário Geral FPG 2027 (PDF de 17/11/2026: Jovens em Tróia).
   ev("dest_nac_jr", "Camp. Nacional Clubes Sub14 & 18",  new Date(2027,2,23), "Montado", "Strokeplay", new Date(2027,2,25)),
-  ev("dest_nac_jr", "Camp. Nacional de Jovens",          new Date(2027,3,30), "TBA",     "Strokeplay", new Date(2027,4,2)),
+  ev("dest_nac_jr", "Camp. Nacional de Jovens",          new Date(2027,3,30), "Tróia",   "Strokeplay", new Date(2027,4,2)),
 
   /* ══════════════════════════════════════
      DESTAQUE — US Kids International (rosa)
@@ -481,6 +570,16 @@ export const EVENTS: CalEvent[] = [
   //   marcados (nas outras viagens há sempre o par da Madeira).
   ev("viag_malaga_nov", "✈ TP1134 LIS → AGP 07:20–09:35",       new Date(2026,10,18), "TAP", ""),
   ev("viag_malaga_nov", "✈ TP1137 AGP → LIS 15:00–15:25",       new Date(2026,10,23), "TAP", ""),
+
+  // Dezembro — Flórida (US Kids Holiday Classic, PGA National, 21–22/12).
+  // Os 5: Mariana, Manuel, M. Francisco, M.ª Antónia e Gastão. Duas reservas
+  // da Agência Ferraz, lidas nos bilhetes/factura em Viagens\2026\12-12_… e
+  // 12-13_…: FNC↔LIS (TAP YHE4U6) e LIS↔MIA (factura FA 400030484).
+  // Casa em Palm Beach Gardens (PGA National) de 13 a 23/12.
+  ev("viag_miami_dez", "✈ TP1692 FNC → LIS 18:10–19:55",          new Date(2026,11,12), "TAP", "YHE4U6 · os 5"),
+  ev("viag_miami_dez", "✈ TP225 LIS → MIAMI 16:45–21:35",         new Date(2026,11,13), "TAP", "os 5"),
+  ev("viag_miami_dez", "✈ TP224 MIAMI → LIS 16:45–05:55 (+1)",    new Date(2026,11,23), "TAP", "os 5"),
+  ev("viag_miami_dez", "✈ TP1687 LIS → FNC 08:20–10:10",          new Date(2026,11,24), "TAP", "YHE4U6 · os 5"),
 
   // Setembro — Paris (treino). Dia inteiro no Golf de La Boulie com o Antoine
   // Schwartz; o dia da viagem fica marcado sem nº de voo (não foi indicado).
