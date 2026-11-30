@@ -53,6 +53,7 @@ import { Toolbar, ToolbarTitle, ToolbarMeta, ToolbarSep } from "../ui/Toolbar";
 import LoadingState from "../ui/LoadingState";
 import EmptyState from "../ui/EmptyState";
 import { FilterField, ToggleChip } from "../ui/FilterField";
+import FilterPillRow from "../ui/FilterPillRow";
 import ClearButton from "../ui/ClearButton";
 import PlayerLink from "../ui/PlayerLink";
 import ExtLink from "../ui/ExternalLink";
@@ -166,7 +167,9 @@ export default function JogadoresListPage() {
 
   /* Filtros */
   const [q, setQ] = useState("");
-  const [escalao, setEscalao] = useState<string>("ALL");
+  // Escalões: escolha múltipla (vazio = todos) — pedido de 30/11/2026, para
+  // juntar vários escalões de uma vez (ex. procurar miúdos para convidar).
+  const [escSet, setEscSet] = useState<Set<string>>(new Set());
   const [clubFilter, setClubFilter] = useState<string>("ALL");
   const [anoMin, setAnoMin] = useState<string>("");  // ano de nascimento mínimo
   const [anoMax, setAnoMax] = useState<string>("");  // ano de nascimento máximo
@@ -319,7 +322,7 @@ export default function JogadoresListPage() {
         const fed = r.fed;
         if (!words.every(w => nameN.includes(w) || fed.includes(w))) return false;
       }
-      if (escalao !== "ALL" && r.escalao !== escalao) return false;
+      if (escSet.size > 0 && !escSet.has(r.escalao)) return false;
       if (clubFilter !== "ALL" && r.clubCode !== clubFilter) return false;
       // Filtro por ano de nascimento (extrai do DOB "YYYY-MM-DD")
       if (yMin != null || yMax != null) {
@@ -346,7 +349,7 @@ export default function JogadoresListPage() {
       }
       return true;
     });
-  }, [rows, q, escalao, clubFilter, anoMin, anoMax, hcpMin, hcpMax, hcpStatus, sex, tipo, fedStatus, activosAnoOnly, jovensOnly, comSDOnly, diffsOnly, onlyPP, natFilter]);
+  }, [rows, q, escSet, clubFilter, anoMin, anoMax, hcpMin, hcpMax, hcpStatus, sex, tipo, fedStatus, activosAnoOnly, jovensOnly, comSDOnly, diffsOnly, onlyPP, natFilter]);
 
   /* Sort */
   const sorted = useMemo(() => {
@@ -430,7 +433,7 @@ export default function JogadoresListPage() {
   }, [rows]);
 
   const resetFilters = () => {
-    setQ(""); setEscalao("ALL"); setClubFilter("ALL");
+    setQ(""); setEscSet(new Set()); setClubFilter("ALL");
     setAnoMin(""); setAnoMax("");
     setHcpMin(""); setHcpMax(""); setHcpStatus("ALL");
     setSex("ALL"); setTipo("ALL"); setFedStatus("ALL");
@@ -477,15 +480,6 @@ export default function JogadoresListPage() {
       <div className="filter-grid">
         <FilterField label="NOME / Nº FED">
           <SearchInput value={q} onChange={setQ} placeholder="Pesquisar por nome ou nº federado…" size="full" />
-        </FilterField>
-
-        <FilterField label="ESCALÃO">
-          <Select variant="filter" value={escalao} onChange={setEscalao}>
-            <option value="ALL">Todos</option>
-            {escaloesPresentes.map(esc => (
-              <option key={esc} value={esc}>{esc}</option>
-            ))}
-          </Select>
         </FilterField>
 
         <FilterField label="CLUBE">
@@ -545,6 +539,13 @@ export default function JogadoresListPage() {
           </Select>
         </FilterField>
       </div>
+
+      {/* ── Escalões (escolha múltipla) ──────────────────────── */}
+      {escaloesPresentes.length > 0 && (
+        <FilterPillRow label="Escalão:" title="Escolha um ou vários escalões; «Todos» limpa" className="u-p-4px-8px u-mb-0"
+          active={escSet} onChange={keys => setEscSet(new Set(keys))}
+          items={escaloesPresentes.map(e => ({ key: e, label: e }))} />
+      )}
 
       {/* ── Filtros avançados ────────────────────────────────── */}
       <div className="u-d-flex u-fwr-wrap u-gap-8px u-p-4px-8px-12px u-fs-fs-12">
