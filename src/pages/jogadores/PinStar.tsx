@@ -1,7 +1,8 @@
 /**
  * PinStar — a ★ junto do nome na /jogadores. A cor diz porque o jogador está
  * fixado no topo (ver constants/pinnedPlayers.ts): dourada = top 5 do Nacional
- * de Jovens 2026, azul = um dos 5 HCP mais baixos do escalão, verde = as duas.
+ * de Jovens 2026, azul = um dos 5 HCP mais baixos do escalão, verde = as duas,
+ * roxa = escolhido à mão (ESCOLHIDOS em pinnedPlayers.ts).
  * Quem não é fixado e tem análise local mantém a ★ cinzenta de sempre.
  * Pedido da Mariana, 30/11/2026: «podes mudar a cor da estrela, conforme se vem
  * do top5 do campeonato nacional ou do top 5 de hcp».
@@ -9,11 +10,12 @@
 import { PIN_ORIGEM_LABEL, type PinInfo, type PinOrigem } from "../../constants/pinnedPlayers";
 
 const ANALISE = "Análise local disponível";
-const CORES: readonly Exclude<PinOrigem, "fixo">[] = ["nacional", "hcp", "ambos"];
+const CORES: readonly Exclude<PinOrigem, "fixo">[] = ["nacional", "hcp", "ambos", "escolha"];
 const LEGENDA: Readonly<Record<Exclude<PinOrigem, "fixo">, string>> = {
   nacional: "Top 5 Nacional 2026",
   hcp: "5 HCP mais baixos",
   ambos: "os dois",
+  escolha: "escolhidos",
 };
 
 export default function PinStar({ pin, hasAnalysis }: { pin?: PinInfo; hasAnalysis: boolean }) {

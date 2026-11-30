@@ -170,11 +170,18 @@ regras próprias, todas medidas contra o oficial (não são suposições):
   (2 no 14º → 22,5 cada; 3 no 12º → 24,3). O oficial publica 1 decimal.
 - **Sentinelas:** gross ≥ 900 (999, 1044, 1080…) é "sem cartão" — não pontua
   nem ocupa lugar. Contá-las dava pontos a quem a FPG não pontua.
-- **Aquapor ≠ gross puro no leaderboard guardado:** o `pos` dos
-  `aquapor-data-*.json` é do leaderboard combinado M+F; o ranking usa a posição
-  **dentro do sexo** (sexo via `federados.json.gender`, com os próprios rankings
-  como fonte primária para estrangeiros). Por isso o `scrape-drive-node.js`
-  **não recalcula posições no Aquapor** — lá a classificação não é por gross.
+- **Aquapor — o `pos` guardado é o da classificação AGREGADA da FPG** (30/11/2026):
+  o leaderboard combinado M+F, por pancadas, empatados no mesmo lugar (sem
+  countback). Até 30/11/2026 era o lugar da R1 (o scraper só pedia a «D» da
+  volta 1) — daí a nota antiga de que o Aquapor «não era por gross» (o «3º com
+  143, 4º com 141» do 2º Aquapor 2025 eram lugares da R1). O ranking não usa esse
+  `pos`: classifica **dentro do sexo** por gross (`aquaporPlaces`, sexo via
+  `federados.json.gender`, com os próprios rankings como fonte primária para
+  estrangeiros). Se o pedido agregado falhar, o `scrape-drive-node.js` deixa a
+  versão em disco (um pedido falhado nunca grava o lugar da R1). Quando é a
+  própria FPG que só classificou a R1 (cartões das duas voltas, «Volta 2» vazia —
+  007/11067), grava-se o que a FPG publica, com `::warning::`; a interface conta
+  essas provas pelo total (`comLugarFinal`).
 - **Desfasamento:** o verify ignora provas nossas posteriores à última prova
   publicada no oficial (senão um torneio de ontem gera dezenas de falsos
   positivos).

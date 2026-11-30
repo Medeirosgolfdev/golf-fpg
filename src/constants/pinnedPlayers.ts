@@ -12,6 +12,7 @@
  *      vez). Primeiro os RAPAZES de
  *      todos os escalões, depois as RAPARIGAS; dentro de cada escalão pelo HCP
  *      (o mais baixo primeiro; sem HCP no fim; empate → lugar no Nacional).
+ *      Mais os escolhidos à mão (`ESCOLHIDOS`), no escalão deles, pela mesma ordem.
  *
  * Pedidos da Mariana, 30/11/2026: «esse top5 de cada escalão devia estar
  * ordenado por hcp»; «as meninas podem ser todas depois dos meninos»; «em vez dos
@@ -43,6 +44,14 @@ const NACIONAL_2026: Readonly<Record<string, readonly string[]>> = {
   "Sub-18|F": ["43832", "41131", "47078", "46589", "40990"],
 };
 
+/** Escolhidos à mão pela Mariana, além das duas regras (escalão|sexo → feds). */
+const ESCOLHIDOS: Readonly<Record<string, readonly string[]>> = {
+  // Gabriel Costa (Amendoeira, HCP 12.0 — 9.º Sub-12 M por HCP a 30/11/2026):
+  // «põe o gabriel também nos fixados» (30/11/2026).
+  "Sub-12|M": ["53838"],
+};
+const ESCOLHIDO = new Set(Object.values(ESCOLHIDOS).flat());
+
 const ESCALOES = ["Sub-10", "Sub-12", "Sub-14", "Sub-16", "Sub-18"];
 /** Rapazes de todos os escalões primeiro, depois as raparigas. */
 const GRUPOS = [...ESCALOES.map(e => `${e}|M`), ...ESCALOES.map(e => `${e}|F`)];
@@ -59,8 +68,9 @@ const NO_NACIONAL: ReadonlyMap<string, { grupo: string; lugar: number }> = new M
   Object.entries(NACIONAL_2026).flatMap(([grupo, feds]) => feds.map((fed, lugar) => [fed, { grupo, lugar }] as const)),
 );
 
-/** Porque está fixado: Manuel/Gastão sem outro motivo, o Nacional, o HCP ou os dois. */
-export type PinOrigem = "fixo" | "nacional" | "hcp" | "ambos";
+/** Porque está fixado: Manuel/Gastão sem outro motivo, o Nacional, o HCP, os
+ *  dois, ou escolhido à mão (sem entrar por nenhuma das regras). */
+export type PinOrigem = "fixo" | "nacional" | "hcp" | "ambos" | "escolha";
 
 /** Legenda de cada origem (título da estrela e legenda da lista). */
 export const PIN_ORIGEM_LABEL: Readonly<Record<PinOrigem, string>> = {
@@ -68,6 +78,7 @@ export const PIN_ORIGEM_LABEL: Readonly<Record<PinOrigem, string>> = {
   nacional: "Top 5 do Campeonato Nacional de Jovens 2026",
   hcp: "Um dos 5 HCP mais baixos do escalão",
   ambos: "Top 5 do Nacional 2026 e um dos 5 HCP mais baixos do escalão",
+  escolha: "Escolhido à mão",
 };
 
 export interface PinInfo {
@@ -114,7 +125,7 @@ export function buildPins(universo: readonly PinCandidate[]): PinMap {
 
   const origem = (fed: string): PinOrigem => {
     const n = NO_NACIONAL.has(fed), h = peloHcp.has(fed);
-    return n && h ? "ambos" : n ? "nacional" : h ? "hcp" : "fixo";
+    return n && h ? "ambos" : n ? "nacional" : h ? "hcp" : ESCOLHIDO.has(fed) ? "escolha" : "fixo";
   };
   const pins = new Map<string, PinInfo>();
   FIXOS.forEach((fed, i) => pins.set(fed, { group: i, rank: 0, origem: origem(fed) }));
@@ -128,6 +139,7 @@ export function buildPins(universo: readonly PinCandidate[]): PinMap {
   };
   for (const [fed, { grupo }] of NO_NACIONAL) juntar(fed, grupo);
   for (const [fed, grupo] of peloHcp) juntar(fed, grupo);
+  for (const [grupo, feds] of Object.entries(ESCOLHIDOS)) for (const fed of feds) juntar(fed, grupo);
   return pins;
 }
 

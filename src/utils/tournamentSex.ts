@@ -18,8 +18,12 @@ const LETRA_NO_FIM = /(?:^|[\s\-–])([SFHM])\s*(?:\([^)]*\))?\s*$/;
 function sexoDoRotulo(rotulo: string | null | undefined): "M" | "F" | undefined {
   const s = String(rotulo ?? "").trim();
   if (!s) return undefined;
-  if (PALAVRA_F.test(s)) return "F";
-  if (PALAVRA_M.test(s)) return "M";
+  const fem = PALAVRA_F.test(s), masc = PALAVRA_M.test(s);
+  // Os dois («Boys / Girls», «Rapazes e Raparigas»): prova mista — sem sexo
+  // (30/11/2026: dava «F» e as Edições anteriores do World Kids ficavam só com raparigas).
+  if (fem && masc) return undefined;
+  if (fem) return "F";
+  if (masc) return "M";
   const m = LETRA_NO_FIM.exec(s);
   return m ? (m[1] === "S" || m[1] === "F" ? "F" : "M") : undefined;
 }

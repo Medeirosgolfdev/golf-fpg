@@ -24,7 +24,8 @@ import ScoutProva from "../../ui/circuit/ScoutProva";
 import { currentField } from "./repeatersModel";
 import { MANUEL_FED } from "../../constants/manuel";
 import { diaIso } from "../../utils/dias";
-import { parsePos, temCartao, voltasComCartao, classificarPorTotal } from "../../utils/classificacao";
+import { lugaresDosJogadores, parsePos, posDaProvaBate, semLugarDaFonte, temCartao, voltasComCartao, classificarPorTotal } from "../../utils/classificacao";
+import { sexoDaProva } from "../../utils/tournamentSex";
 import type { ScoutComManuel } from "../../ui/circuit/scoutModel";
 
 /**
@@ -152,10 +153,113 @@ function porEscalao(t: Tournament, escs: string[], esc: string): Tournament {
   const n = parseInt(esc.replace(/\D/g, ""), 10);
   const maisNovo = nums[0];
   const doEscalao = players.filter((p) => typeof p.age !== "number" || (n === maisNovo ? p.age <= maisNovo : p.age > maisNovo));
-  const { pos } = classificarPorTotal(doEscalao,
-    (p) => voltasComCartao(p.roundScores) || 1,
-    (p) => (typeof p.grossTotal === "number" ? p.grossTotal : null));
-  return { ...t, escalao: esc, playerCount: doEscalao.length, players: doEscalao.map((p) => (pos.has(p) ? { ...p, pos: pos.get(p)! } : p)) } as Tournament;
+  return soComEstes({ ...t, escalao: esc } as Tournament, doEscalao, doEscalao);
+}
+
+/**
+ * A prova só com uma parte dos jogadores (um escalão, um sexo), com o lugar
+ * contado DENTRO dessa parte (30/11/2026). Os lugares de `t` já são os finais
+ * (`comLugarFinal`): quando os há, conta-se pela ordem deles — ficam os empates
+ * e os desempates da FPG (138 e 138 → 1.º e 2.º); sem eles, pelo total
+ * (`classificarPorTotal`). Só os `classificados` levam lugar; os outros ficam na
+ * lista sem lugar (com o estado da FPG — NS/WD/«-» — quando o têm), nunca com o
+ * lugar da geral.
+ */
+function soComEstes(t: Tournament, jogadores: Tournament["players"], classificados: Tournament["players"]): Tournament {
+  type P = Tournament["players"][number];
+  const fonte = (p: P) => parsePos(p.pos);
+  const entram = new Set(classificados);
+  const comFonte = classificados.filter((p) => fonte(p) != null);
+  let lugar: (p: P) => number | null;
+  if (comFonte.length) {
+    lugar = (p) => {
+      const f = fonte(p);
+      return f == null || !entram.has(p) ? null : 1 + comFonte.filter((q) => (fonte(q) as number) < f).length;
+    };
+  } else {
+    const { pos } = classificarPorTotal(classificados,
+      (p) => voltasComCartao(p.roundScores) || 1,
+      (p) => (typeof p.grossTotal === "number" ? p.grossTotal : null));
+    lugar = (p) => pos.get(p) ?? null;
+  }
+  const naLista = (p: P) => {
+    const l = lugar(p);
+    return l != null ? { ...p, pos: l, _lugarNoGrupo: true } : { ...p, pos: parsePos(p.pos) == null ? p.pos : null };
+  };
+  return { ...t, playerCount: jogadores.length, players: jogadores.map(naLista) } as Tournament;
+}
+
+/**
+ * Os jogadores de UM sexo numa edição mista (30/11/2026). O Castro Marim U14 de
+ * 2026 tem a prova dos rapazes e a das raparigas à parte; a de 2025 (000/10872)
+ * foi uma só, com os dois — e a coluna de 2025 nas «Edições anteriores» da prova
+ * dos rapazes trazia as raparigas, com os lugares da geral (a Ludivine Passe era
+ * a 3.ª). Separa-se pelo sexo que a FPG dá a cada jogador na própria
+ * classificação (`sex`); o lugar conta-se só entre os desse sexo
+ * (`soComEstes`). Uma edição que já é de um sexo (pelo rótulo) fica como está;
+ * sem sexo gravado não há como separar; quem não tem sexo fica na lista, sem
+ * lugar, para não desaparecer.
+ */
+export function porSexo(t: Tournament, sexo: "M" | "F"): Tournament {
+  const players = t.players || [];
+  if (!players.some((p) => p.sex) || sexoDaProva(t._tabLabel, t.escalao, t.name)) return t;
+  const doSexo = players.filter((p) => !p.sex || p.sex === sexo);
+  if (doSexo.length === players.length) return t;
+  return soComEstes(t, doSexo, doSexo.filter((p) => p.sex === sexo));
+}
+
+/** Sexo da prova aberta, só quando é mesmo de um sexo: o rótulo diz um (um
+ *  «Boys / Girls» não diz — `sexoDaProva`) e o field não traz os dois. */
+function sexoDeUmaSoProva(t: Tournament): "M" | "F" | undefined {
+  const s = sexoDaProva(t._tabLabel, t.escalao, t.name);
+  if (!s) return undefined;
+  return new Set((t.players || []).map((p) => p.sex).filter(Boolean)).size > 1 ? undefined : s;
+}
+
+/** Sexo de uma edição pelo rótulo (o nome; a divisão pode trazer o `_tabLabel`). */
+function sexoDaEntrada(e: CircuitEntry): "M" | "F" | undefined {
+  return sexoDaProva(e.name, ...(e.divisions ?? []).map((d) => (d.results as Tournament | undefined)?._tabLabel));
+}
+
+/**
+ * A prova com o `pos` de cada jogador só quando é o lugar FINAL (30/11/2026).
+ * Provas FPG de várias voltas ficaram gravadas com o lugar da 1.ª volta (pedia-se
+ * a classificação «D» da R1 em vez da agregada «A») e há provas em que a própria
+ * FPG só classificou a R1, apesar dos cartões das duas voltas (007/11067, 03/10/2026).
+ * Quando o `pos` não é o final (`posDaProvaBate`), os lugares numéricos saem e as
+ * abas contam-nos pelo total (`editionPlaces`, `soComEstes`); os estados da FPG
+ * (NS/WD/«-») ficam. É só para os dados da FPG: nas outras fontes o lugar oficial
+ * manda (ver `editionPlaces`).
+ * Quem a FPG deixou sem lugar («-» fora de concurso, «DQ»… — `semLugarDaFonte`)
+ * fica marcado (`_semLugar`): as abas não lhe dão lugar pelo total nem o contam para
+ * os outros (`editionPlaces`), como `lugaresDosJogadores`.
+ */
+function comLugarFinal(t: Tournament): Tournament {
+  const players = t.players || [];
+  const bate = posDaProvaBate(players);
+  if (bate && !players.some((p) => semLugarDaFonte(p.pos))) return t;
+  return {
+    ...t,
+    players: players.map((p) => (semLugarDaFonte(p.pos) ? { ...p, _semLugar: true }
+      : !bate && parsePos(p.pos) != null ? { ...p, pos: null } : p)),
+  } as Tournament;
+}
+
+/** A edição com só os jogadores do sexo da prova aberta (`porSexo`), em todas as divisões. */
+function entradaDoSexo(e: CircuitEntry, sexo: "M" | "F"): CircuitEntry {
+  if (!e.divisions?.some((d) => d.results)) return e;
+  return { ...e, divisions: e.divisions.map((d) => (d.results ? { ...d, results: porSexo(d.results as Tournament, sexo) } : d)) };
+}
+
+/** As edições da família vistas pela prova aberta: se ela é de um só sexo (o Castro
+ *  Marim U14 2026 «Rapazes»/«Raparigas»), as edições do outro sexo saem e as mistas
+ *  ficam só com esse sexo (`entradaDoSexo`). Usam-no as abas e a coluna dos repetentes. */
+function edicoesDoSexo(entries: CircuitEntry[], current: Tournament, curId: string): CircuitEntry[] {
+  const sexo = sexoDeUmaSoProva(current);
+  if (!sexo) return entries;
+  return entries
+    .filter((e) => e.id === curId || sexoDaEntrada(e) !== (sexo === "M" ? "F" : "M"))
+    .map((e) => (e.id !== curId ? entradaDoSexo(e, sexo) : e));
 }
 
 /** Converte um torneio FPG numa `CircuitEntry` (uma coluna = uma edição). */
@@ -165,8 +269,9 @@ function toEntry(t: Tournament): CircuitEntry {
   // dois escalões é a edição anterior de cada um deles — só com os jogadores
   // desse escalão (`porEscalao`).
   const escs = t.escalao ? [t.escalao] : alias?.deriveEscFromName ? escsFromName(t.name) : [];
+  const final = comLugarFinal(t);
   const divisions: CircuitDivision[] = (escs.length ? escs : ["—"])
-    .map((esc, i) => ({ key: i ? `d${i}` : "d", escalao: esc, tabLabel: esc, results: escs.length > 1 ? porEscalao(t, escs, esc) : t }));
+    .map((esc, i) => ({ key: i ? `d${i}` : "d", escalao: esc, tabLabel: esc, results: escs.length > 1 ? porEscalao(final, escs, esc) : final }));
   return {
     id: `${t.ccode}-${t.tcode}`,
     year: parseInt(String(t.date || "").slice(0, 4), 10) || null,
@@ -194,10 +299,10 @@ export function buildFpgManuelH2H(pool: Tournament[]): Map<string, ScoutComManue
   }
   type P = NonNullable<Tournament["players"]>[number];
   const fedDe = (p: P) => String(p.fed || p.fedCode || "");
-  // As regras únicas de `utils/classificacao.ts`: cartão (< 900), voltas com cartão, lugar («T4» → 4).
+  // As regras únicas de `utils/classificacao.ts`: cartão (< 900), voltas com cartão, lugar
+  // (o da fonte só quando bate com o total — `lugaresDosJogadores`, 30/11/2026).
   const gross = (p: P) => (typeof p.grossTotal === "number" && temCartao(p.grossTotal) ? p.grossTotal : null);
   const voltas = (p: P) => voltasComCartao(p.roundScores) || 1;
-  const lugar = (p: P) => parsePos(p.pos);
   const out = new Map<string, ScoutComManuel[]>();
   for (const t of porId.values()) {
     const ps = t.players || [];
@@ -206,6 +311,8 @@ export function buildFpgManuelH2H(pool: Tournament[]): Map<string, ScoutComManue
     if (!m || gM == null) continue;
     const vM = voltas(m);
     const dia = diaIso(t.date) ?? String(t.date || "");
+    const lugares = lugaresDosJogadores(ps);
+    const lugar = (p: P) => lugares.get(p) ?? null;
     for (const p of ps) {
       const f = fedDe(p);
       const g = gross(p);
@@ -271,21 +378,25 @@ export function fpgPastEditionsTabs(
 ): { key: string; label: string; content: React.ReactNode }[] | undefined {
   if (!current) return undefined;
   const k = editionKey(current);
-  const entries = (k && index.get(k)) || [];
+  // Prova aberta de um só sexo (o Castro Marim U14 2026 «Rapazes»/«Raparigas»):
+  // as edições do outro sexo saem e as mistas mostram só esse sexo (`porSexo`).
+  const curId = `${current.ccode}-${current.tcode}`;
+  const entries = edicoesDoSexo((k && index.get(k)) || [], current, curId);
   // O escalão aberto: o da prova; sem ele, o do nome nas famílias em que o
   // escalão se lê do nome (as edições antigas da Quinta do Lago, do World Kids…).
   const alias = editionAliasFor(tournamentFamilyKey(current.name), current.campo);
   const division = current.escalao || (alias?.deriveEscFromName ? escFromName(current.name) : null) || "—";
   // Edições ANTERIORES (as outras, mais recente primeiro) com resultados — é
   // sobre elas que o Scout cruza o field de hoje.
-  const curId = `${current.ccode}-${current.tcode}`;
+  // Só edições com jogadores: uma irmã ainda sem resultados (o Castro Marim
+  // provisório) deixava o Scout sem par e com «Melhor ±» de uma edição só.
   const previous = entries
     // TODAS as divisões de cada edição (30/11/2026): a prova conjunta «U21 & U16»
     // parte-se em duas (`porEscalao`) e o Scout só via a 1.ª — os de Sub 16 ficavam
     // de fora. Cada divisão é uma edição à parte, com o escalão no rótulo (como no
     // `ScoutDoCircuito` com `scoutMatch`).
     .filter((e) => e.id !== curId)
-    .flatMap((e) => (e.divisions ?? []).filter((d) => d.results).map((d, _i, ds) => (ds.length > 1
+    .flatMap((e) => (e.divisions ?? []).filter((d) => (d.results as Tournament | undefined)?.players?.length).map((d, _i, ds) => (ds.length > 1
       ? { id: `${e.id}:${d.key}`, year: e.year ?? 0, t: d.results as Tournament, label: d.tabLabel || d.escalao || null }
       : { id: e.id, year: e.year ?? 0, t: d.results as Tournament })))
     .sort((a, b) => b.year - a.year);
@@ -316,8 +427,9 @@ export function fpgEdicoesDaProva(
 ): EdicoesDaProva | undefined {
   if (!current) return undefined;
   const k = editionKey(current);
-  const entries = (k && index.get(k)) || [];
   const currentId = `${current.ccode}-${current.tcode}`;
+  // O mesmo filtro de sexo das abas: o lugar no tooltip é o do sexo da prova aberta.
+  const entries = edicoesDoSexo((k && index.get(k)) || [], current, currentId);
   if (!entries.some((e) => e.id !== currentId)) return undefined;
   return { editions: entries.some((e) => e.id === currentId) ? entries : [toEntry(current), ...entries], currentId };
 }

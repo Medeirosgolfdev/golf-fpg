@@ -24,11 +24,23 @@ import { soma } from "../../utils/mathUtils";
  * 1.ºs, a seguir o 3.º) — `classificarPorTotal`. Quem não acabou e não tem lugar
  * oficial fica sem lugar. É o lugar do JOGADOR, não o número da linha
  * (10/11/2026) — usado aqui e nas medalhas da tabela «Edições anteriores».
+ *
+ * ⚠ O lugar oficial manda mesmo quando não segue o total de pancadas (30/11/2026):
+ * match play depois da qualificação (EGR/WAGR), várias categorias numa só tabela
+ * (PDFs regionais de Espanha), Stableford/Net, listas parciais. As provas da FPG
+ * gravadas com o lugar da 1.ª volta já chegam cá corrigidas (`comLugarFinal`,
+ * pages/fpg/fpgPastEditions.tsx).
+ *
+ * Quem a fonte deixou sem lugar (`semLugar`: o «-» fora de concurso da FPG) fica
+ * sem lugar e não conta para o lugar dos outros — a regra de `lugaresDosJogadores`
+ * (utils/classificacao.ts); dava-lhe um lugar pelo total (o Guo Ziyang «3.º» no
+ * Nacional de Jovens Sub 12, fora de concurso).
  */
 export function editionPlaces(e: Pick<PastEdition, "players">): Map<PastEditionPlayer, number> {
-  const { pos } = classificarPorTotal(e.players, (p) => p.fullRounds, (p) => p.total);
+  const concorrem = e.players.filter((p) => !p.semLugar);
+  const { pos } = classificarPorTotal(concorrem, (p) => p.fullRounds, (p) => p.total);
   const out = new Map<PastEditionPlayer, number>();
-  for (const p of e.players) {
+  for (const p of concorrem) {
     const lugar = p.pos ?? pos.get(p) ?? null;
     if (lugar != null) out.set(p, lugar);
   }

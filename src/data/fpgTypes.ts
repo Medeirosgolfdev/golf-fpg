@@ -46,6 +46,13 @@ export interface Player extends BasePlayer {
   _dp?: number;           // display position (atribuído pela ScorecardLB para ranking)
   /** HCP estimado (sem fonte com o HCP do evento) — mostrado a vermelho, como no Draw. */
   _hcpEst?: boolean;
+  /** O lugar foi contado dentro de uma parte da prova (um escalão de uma prova
+   *  conjunta, um sexo de uma prova mista — `soComEstes` em pages/fpg/fpgPastEditions.tsx):
+   *  não é o lugar da FPG, que é o da geral (30/11/2026). */
+  _lugarNoGrupo?: boolean;
+  /** A FPG deixou-o sem lugar («-» fora de concurso, «DQ»…): não tem lugar nem conta
+   *  para o lugar dos outros (`semLugarDaFonte`, `comLugarFinal` em pages/fpg/fpgPastEditions.tsx). */
+  _semLugar?: boolean;
   _hcpNote?: string | null;
   /** Marca jogador português em páginas internacionais (FFG, etc.) — aplica
    *  highlight verde néon na linha. Atribuído pelo adaptador da página. */

@@ -93,4 +93,15 @@ describe("editionPlaces — o lugar é do jogador, com empates", () => {
     const lug = editionPlaces(e);
     expect(e.players.map((p) => lug.get(p))).toEqual([1, 2]);
   });
+  it("o lugar oficial manda mesmo sem seguir o total (match play depois da qualificação, categorias)", () => {
+    // Championnat de France U12 2026 (EGR): o campeão do match play fez 147 e há quem tenha feito 140.
+    const e = ed("2026", 2026, [{ ...pl("Campeão", 147), pos: 1 }, { ...pl("Melhor qualificação", 140), pos: 5 }]);
+    const lug = editionPlaces(e);
+    expect(e.players.map((p) => lug.get(p))).toEqual([1, 5]);
+  });
+  it("quem a fonte deixou sem lugar (o «-» fora de concurso da FPG) fica sem lugar e não conta para os outros", () => {
+    const e = ed("2025", 2025, [{ ...pl("Fora de concurso", 138), semLugar: true }, pl("A", 140), pl("B", 145)]);
+    const lug = editionPlaces(e);
+    expect(e.players.map((p) => lug.get(p) ?? null)).toEqual([null, 1, 2]);
+  });
 });

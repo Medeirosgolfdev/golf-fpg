@@ -321,7 +321,11 @@ GolfBox) · `/ffg` · `/rfeg` · `/fig` · `/global-junior` · `/egr` · `/wagr`
   revisão de erros de 10/11/2026 — usar, nunca reescrever:
   classificar/ordenar por total → `utils/classificacao.ts` (`temCartao`,
   `voltasComCartao`, `parsePos` — «T4» → 4, «CUT» → null —, `posicoesComEmpates`,
-  `classificarPorTotal`: só quem tem TODAS as voltas e cartão); quem é o jogador
+  `classificarPorTotal`: só quem tem TODAS as voltas e cartão; **o `pos` de uma prova
+  da FPG só vale se for o lugar final → `posDaProvaBate`/`lugaresDosJogadores`**, e as
+  abas da /FPG recebem as provas por `comLugarFinal` — 30/11/2026, as provas de várias
+  voltas traziam o lugar da 1.ª volta; **nas outras fontes o lugar oficial manda
+  sempre** (match play, categorias, Stableford — `editionPlaces`)); quem é o jogador
   (federado, senão nome; nunca fundir homónimos) → `utils/playerKey.ts`
   (`playerKey`, `isFedFpg`, `indexPlayers`) e `utils/chaveJogador.ts`; ligar um
   nome a um federado só com clube/idade a confirmar → `utils/federadoPorNome.ts`;
@@ -420,6 +424,14 @@ GolfBox) · `/ffg` · `/rfeg` · `/fig` · `/global-junior` · `/egr` · `/wagr`
   gravar — ver `build-major-catalog.js` (11/11/2026). Scraper incremental: um pedido que
   FALHA não se grava como «não tem» (fica para a próxima corrida); o que a fonte ainda não
   tem grava-se com `checkedAt` e volta a pedir-se passado um prazo (`scrape-ffgolf-rms9*.js`).
+- **Classificação FPG de várias voltas = a AGREGADA («A»)**, nunca a «D» da volta 1
+  (essa dá o lugar da R1 — 30/11/2026: 219 de 266 provas dos `pull-torneios*` e 68 de
+  86 dos `jovens_*` gravadas assim; reposto por `scripts/backfill-classif-agregada.js`).
+  O corpo do pedido, a leitura do lugar e a regra «é o lugar final?» (`lugarEhFinal`)
+  vivem em `scripts/lib/fpg-classif.js`. Se a agregada (ou a pergunta «há volta 2?»)
+  falhar, a prova não se grava (fica para a próxima corrida). Há provas em que a
+  própria FPG só classificou a R1 (007/11067): grava-se o que ela publica, com aviso,
+  e a interface conta-as pelo total (`comLugarFinal`, `pages/fpg/fpgPastEditions.tsx`).
 - **Exit codes dos scrapers:** `0` gravou · `2` nada de novo (não é erro, o
   workflow salta o commit) · `1` erro · `3` FPG em baixo. O step do workflow
   tem de aceitar o 2 (`node scripts/x.js || [ $? -eq 2 ]`), e um

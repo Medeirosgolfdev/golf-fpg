@@ -42,6 +42,12 @@ export interface PastEditionPlayer {
   fullRounds: number;
   isManuel?: boolean;
   isPt?: boolean;
+  /** O `pos` foi contado dentro de um escalão/sexo de uma prova conjunta ou mista:
+   *  não é o oficial (o da FPG é o da geral) — 30/11/2026. */
+  lugarNoGrupo?: boolean;
+  /** A fonte deixou-o sem lugar (o «-» fora de concurso da FPG): sem lugar e fora
+   *  da contagem dos outros (`editionPlaces`) — 30/11/2026. */
+  semLugar?: boolean;
 }
 
 export interface PastEdition {
@@ -203,7 +209,7 @@ export default function PastEditionsTable({ editions, title }: { editions: PastE
                       // não dá para usar .row-manuel/.row-portuguese na linha.
                       <td key={`${e.id}_n`}
                           className={["pe-bl pe-name", p?.isManuel ? "cell-manuel fw-700" : p?.isPt ? "cell-portuguese" : ""].filter(Boolean).join(" ")}
-                          title={p ? `${p.name}${p.club ? ` · ${p.club}` : ""}${p.pos ? ` · ${fmtOrd(p.pos)} oficial` : lugar != null ? ` · ${fmtOrd(lugar)}` : ""}` : undefined}>
+                          title={p ? `${p.name}${p.club ? ` · ${p.club}` : ""}${p.pos ? ` · ${fmtOrd(p.pos)}${p.lugarNoGrupo ? "" : " oficial"}` : lugar != null ? ` · ${fmtOrd(lugar)}` : ""}` : undefined}>
                         {/* Selo só no pódio (a coluna do nome é estreita); os outros lugares estão no tooltip. */}
                         {p ? <>{lugar != null && lugar <= 3 ? <><PosMedal pos={lugar} />{" "}</> : null}{clubFlagPrefix(p.club) }{p.name}</> : MUTED}
                       </td>,

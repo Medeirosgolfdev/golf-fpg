@@ -84,7 +84,9 @@ os 5 HCP mais baixos de hoje (`buildPins`, das linhas todas, antes dos filtros;
 federados activos; HCP 54 e «Sem HCP» não contam; empate no 5.º → entram todos).
 A ★ junto do nome diz a origem (`pages/jogadores/PinStar.tsx`, legenda ao lado do
 botão ⭐): **dourada** = top 5 do Nacional, **azul** = 5 HCP mais baixos, **verde** =
-os dois; quem não é fixado e tem análise local mantém a ★ cinzenta. **Sexo** passou
+os dois, **roxa** = escolhido à mão (`ESCOLHIDOS` em `pinnedPlayers.ts`, por
+escalão|sexo; o 1.º foi o Gabriel Costa 53838, Sub-12 M — «põe o gabriel também nos
+fixados», 30/11/2026); quem não é fixado e tem análise local mantém a ★ cinzenta. **Sexo** passou
 de caixa de escolha a linha de botões («Sexo: Ambos · Masculino · Feminino»,
 `FilterPillRow single`), por baixo da do escalão (pedido dela, 30/11/2026).
 
