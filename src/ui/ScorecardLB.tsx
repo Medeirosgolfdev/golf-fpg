@@ -162,12 +162,12 @@ export function ScorecardLB({
     setModo(null);
   }
 
-  // Quem tem cartão buraco a buraco e, numa volta em que há cartões, também
-  // quem só tem o total (ex.: R1 do WJGC sem buraco a buraco para quase todos)
+  // Quem tem cartão buraco a buraco e também quem só tem o total (ex.: R1 do
+  // WJGC sem buraco a buraco para quase todos; R2 da Final PJA 2026, só com os
+  // totais do GameBook, sem cartão nenhum — 30/11/2026: a volta aparecia vazia)
   // — com o gross e o ±par e os buracos em branco, em vez de desaparecer.
   const hasCard = (p: Player) => !!(p.scores && p.scores.length > 0);
-  const anyCard = tournament.players.some(hasCard);
-  const rawPlayers = tournament.players.filter((p) => hasCard(p) || (anyCard && !p._wd && temCartao(numGross(p))));
+  const rawPlayers = tournament.players.filter((p) => hasCard(p) || (!p._wd && temCartao(numGross(p))));
 
   // ─── Calcular ref, par, posições ANTES de qualquer early return ───────────
   // (React exige que todos os hooks sejam chamados incondicionalmente)
