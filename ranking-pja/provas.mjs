@@ -21,6 +21,8 @@ export function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, (c
 export function norm(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").trim().toUpperCase(); }
 export function soma(xs) { let s = 0; for (const x of xs) s += x; return s; }
 export function fmtNum(n, casas = 1) { return n == null || isNaN(n) ? "" : Number(n).toFixed(casas).replace(/\.0+$/, ""); }
+/** SD a uma casa, sempre com a casa («2.0», «−0.4»). */
+export function fmtSD(x) { return x == null || isNaN(x) ? "" : (x < 0 ? "−" : "") + Math.abs(x).toFixed(1); }
 export function fmtTP(x, casas = 1, fixo = false) {
   if (x == null || isNaN(x)) return "";
   const v = Math.round(x * 10 ** casas) / 10 ** casas;
@@ -257,6 +259,9 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     return h;
   }
 
+  /** «SD do par 2.3» ao lado dos metros de uma marca (rating de homens). */
+  function sdCurto(x) { return x == null ? '<span class="pv-sd"></span>' : '<span class="pv-sd" title="SD de quem faz o par desta marca (rating de homens)">SD do par ' + fmtSD(x) + "</span>"; }
+
   /** Uma linha por escalão escolhido: pílula do escalão, pílula da marca e os metros.
    *  Sem nenhuma marca conhecida, uma só linha. */
   function escalaoMarcas(p) {
@@ -268,14 +273,14 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       const tees = campo ? marcasProvaveis(campo.tees) : [];
       if (!tees.length) return '<span class="muted pv-todas">Campo por confirmar</span>' + fonte;
       return tees.map((t, i) => '<span class="pv-esc"><span class="pv-rotulo">' + (i === 0 ? "Marcas do campo" : "") + "</span>" +
-        pillMarca(t.nome, t.cor) + "<b>" + t.metros + " m</b></span>").join("") + fonte;
+        pillMarca(t.nome, t.cor) + "<b>" + t.metros + " m</b>" + sdCurto(t.sexos.M && t.sexos.M.sdPar) + "</span>").join("") + fonte;
     }
     return escs.map((e) => {
       const mk = marcaDe(p, e);
       let dir;
-      if (!mk) dir = '<span class="muted pv-span2">a confirmar</span>';
-      else if (mk.falta) dir = pillMarca(mk.nome) + '<span class="pv-aviso">o campo não tem</span>';
-      else dir = pillMarca(mk.nome, mk.cor) + "<b>" + (mk.metros || "—") + " m</b>";
+      if (!mk) dir = '<span class="muted pv-span3">a confirmar</span>';
+      else if (mk.falta) dir = pillMarca(mk.nome) + '<span class="pv-aviso pv-span2">o campo não tem</span>';
+      else dir = pillMarca(mk.nome, mk.cor) + "<b>" + (mk.metros || "—") + " m</b>" + sdCurto(mk.sdPar);
       return '<span class="pv-esc">' + pillEsc(e) + dir + "</span>";
     }).join("") + fonte;
   }
@@ -324,25 +329,25 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       if (p.marcasFonte) h += '<p class="pv-nota">' + esc(p.marcasFonte) + ".</p>";
       if (p.anterior && p.anterior.M) h += '<p class="pv-nota">Na edição de ' + p.anterior.ano + " os homens jogaram das " + esc(p.anterior.M.tee) + " (" + p.anterior.M.n + " voltas)" + (p.anterior.F ? " e as senhoras das " + esc(p.anterior.F.tee) + " (" + p.anterior.F.n + ")" : "") + ".</p>";
       if (!campo) return h;
-      h += '<div class="u-ox-auto"><table class="dtable"><thead><tr><th>Marca do campo</th><th class="r">Metros</th><th class="r">Par</th><th class="r">CR</th><th class="r">Slope</th></tr></thead><tbody>';
+      h += '<div class="u-ox-auto"><table class="dtable"><thead><tr><th>Marca do campo</th><th class="r">Metros</th><th class="r">Par</th><th class="r">CR</th><th class="r">Slope</th><th class="r" title="SD de quem faz o par (rating de homens)">SD do par</th></tr></thead><tbody>';
       const prov = marcasProvaveis(campo.tees);
       for (const t of prov.length ? prov : campo.tees) {
         const s = t.sexos.M || t.sexos.F;
         h += "<tr><td>" + pillMarca(t.nome, t.cor) + '</td><td class="r">' + t.metros + ' m</td><td class="r">' + (s && s.par ? soma(s.par.filter(Boolean)) : "") +
-          '</td><td class="r">' + (s && s.cr != null ? fmtNum(s.cr) : "") + '</td><td class="r">' + (s && s.slope ? s.slope : "") + "</td></tr>";
+          '</td><td class="r">' + (s && s.cr != null ? fmtNum(s.cr) : "") + '</td><td class="r">' + (s && s.slope ? s.slope : "") + '</td><td class="r">' + fmtSD(t.sexos.M && t.sexos.M.sdPar) + "</td></tr>";
       }
       return h + "</tbody></table></div>";
     }
     let h = '<h4 class="h-sm section-title"><span class="section-title-icon">📏</span>Distância por escalão</h4>';
-    h += '<div class="u-ox-auto"><table class="dtable"><thead><tr><th>Escalão</th><th>Marca</th><th class="r">Metros</th><th class="r">Par</th><th class="r">CR</th><th class="r">Slope</th></tr></thead><tbody>';
+    h += '<div class="u-ox-auto"><table class="dtable"><thead><tr><th>Escalão</th><th>Marca</th><th class="r">Metros</th><th class="r">Par</th><th class="r">CR</th><th class="r">Slope</th><th class="r" title="SD de quem faz o par (rating de homens)">SD do par</th></tr></thead><tbody>';
     for (const e of ESC) {
       const mk = marcaDe(p, e);
       const on = st.escs.size && st.escs.has(e) ? ' class="pv-on"' : "";
-      if (!mk) { h += "<tr" + on + "><td>" + pillEsc(e) + '</td><td colspan="5" class="muted">a confirmar</td></tr>'; continue; }
-      if (mk.falta) { h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome) + '</td><td colspan="4" class="pv-aviso">o campo não tem esta marca</td></tr>'; continue; }
+      if (!mk) { h += "<tr" + on + "><td>" + pillEsc(e) + '</td><td colspan="6" class="muted">a confirmar</td></tr>'; continue; }
+      if (mk.falta) { h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome) + '</td><td colspan="5" class="pv-aviso">o campo não tem esta marca</td></tr>'; continue; }
       const extra = mk.metrosCampo ? ' <span class="muted" title="O cartão do campo dá ' + mk.metrosCampo + ' m">*</span>' : "";
       h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome, mk.cor) + '</td><td class="r">' + (mk.metros || "—") + " m" + extra + '</td><td class="r">' + (mk.par || "") +
-        '</td><td class="r">' + (mk.cr != null ? fmtNum(mk.cr) : "") + '</td><td class="r">' + (mk.slope || "") + "</td></tr>";
+        '</td><td class="r">' + (mk.cr != null ? fmtNum(mk.cr) : "") + '</td><td class="r">' + (mk.slope || "") + '</td><td class="r">' + fmtSD(mk.sdPar) + "</td></tr>";
     }
     h += "</tbody></table></div>";
     const notas = [];
@@ -380,6 +385,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       res.par3 ? "Par 3: média de " + res.par3 + " m" : "", res.par4 ? "par 4: " + res.par4 + " m" : "", res.par5 ? "par 5: " + res.par5 + " m" : "",
       res.maisComprido ? "mais comprido: buraco " + res.maisComprido.buraco + " (par " + res.maisComprido.par + ", " + res.maisComprido.metros + " m)" : "",
       s.cr != null ? "CR/Slope " + fmtNum(s.cr) + " / " + s.slope : "",
+      tee.sexos.M && tee.sexos.M.sdPar != null ? "SD do par (homens) " + fmtSD(tee.sexos.M.sdPar) : "",
     ].filter(Boolean).join(" · ") + "</p>";
     if (temDif) {
       const ad = atacarDefender(dif.media);
@@ -499,7 +505,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
         const k = (p.campo || p.local) + "|" + (mk ? norm(mk.nome) : "?");
         let r = porLinha.get(k);
         if (!r) {
-          r = { campo: campo ? campo.nome : p.local, provas: new Set(), escs: new Set(), marca: mk ? mk.nome : null, cor: mk && mk.cor, falta: !!(mk && mk.falta), metros: mk && !mk.falta ? mk.metros : null, par: mk ? mk.par : null, cr: mk ? mk.cr : null, slope: mk ? mk.slope : null };
+          r = { campo: campo ? campo.nome : p.local, provas: new Set(), escs: new Set(), marca: mk ? mk.nome : null, cor: mk && mk.cor, falta: !!(mk && mk.falta), metros: mk && !mk.falta ? mk.metros : null, par: mk ? mk.par : null, cr: mk ? mk.cr : null, slope: mk ? mk.slope : null, sdPar: mk && !mk.falta ? (mk.sdPar != null ? mk.sdPar : null) : null };
           const tee = campo && mk && !mk.falta ? teeDoCampo(campo, mk.nome) : null;
           if (tee) {
             const s = tee.sexos.M || tee.sexos.F;
@@ -517,10 +523,10 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     const rows = ordenar([...porLinha.values()].map((r) => ({ ...r, nProvas: r.provas.size, escTxt: ESC.filter((e) => r.escs.has(e)).join(" ") })), s.k, s.dir);
     let h = '<p class="pv-nota">Os campos das provas escolhidas, na marca de cada escalão. «Média real» = quanto acima do par se jogou em média nessa marca, nas provas oficiais (mínimo ' + MIN_VOLTAS + " voltas).</p>";
     h += '<div class="u-ox-auto"><table class="dtable"><thead><tr>' + th(id, "campo", "Campo", st) + th(id, "escTxt", "Escalões", st) + th(id, "marca", "Marca", st) + th(id, "metros", "Metros", st, "r") + th(id, "par", "Par", st, "r") +
-      th(id, "cr", "CR", st, "r") + th(id, "slope", "Slope", st, "r") + th(id, "par3", "Par 3 (média)", st, "r") + th(id, "par4", "Par 4", st, "r") + th(id, "par5", "Par 5", st, "r") + th(id, "longo", "Mais comprido", st, "r") + th(id, "media", "Média real", st, "r") + th(id, "nProvas", "Provas", st, "r") + "</tr></thead><tbody>";
+      th(id, "cr", "CR", st, "r") + th(id, "slope", "Slope", st, "r") + th(id, "sdPar", "SD do par", st, "r") + th(id, "par3", "Par 3 (média)", st, "r") + th(id, "par4", "Par 4", st, "r") + th(id, "par5", "Par 5", st, "r") + th(id, "longo", "Mais comprido", st, "r") + th(id, "media", "Média real", st, "r") + th(id, "nProvas", "Provas", st, "r") + "</tr></thead><tbody>";
     for (const r of rows) {
       h += "<tr><td><b>" + esc(r.campo) + "</b></td><td>" + ESC.filter((e) => r.escs.has(e)).map(pillEsc).join(" ") + "</td><td>" + (r.marca ? pillMarca(r.marca, r.cor) + (r.falta ? ' <span class="pv-aviso">o campo não tem</span>' : "") : '<span class="muted">a confirmar</span>') + "</td>" +
-        '<td class="r"><b>' + (r.metros || "") + '</b></td><td class="r">' + (r.par || "") + '</td><td class="r">' + (r.cr != null ? fmtNum(r.cr) : "") + '</td><td class="r">' + (r.slope || "") + "</td>" +
+        '<td class="r"><b>' + (r.metros || "") + '</b></td><td class="r">' + (r.par || "") + '</td><td class="r">' + (r.cr != null ? fmtNum(r.cr) : "") + '</td><td class="r">' + (r.slope || "") + '</td><td class="r">' + fmtSD(r.sdPar) + "</td>" +
         '<td class="r">' + (r.par3 || "") + '</td><td class="r">' + (r.par4 || "") + '</td><td class="r">' + (r.par5 || "") + "</td>" +
         '<td class="r" title="' + esc(r.longoTxt || "") + '">' + (r.longo || "") + '</td><td class="r">' + (r.media != null ? fmtTP(r.media) + ' <span class="muted">(' + r.voltas + ")</span>" : "") + "</td>" +
         '<td class="r" title="' + esc([...r.provas].join(" · ")) + '">' + r.nProvas + "</td></tr>";

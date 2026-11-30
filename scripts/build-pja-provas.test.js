@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
 import { EVENTS } from "../src/data/calendarEvents";
-import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco } from "../ranking-pja/provas.mjs";
+import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco } from "../ranking-pja/provas.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-provas.js");
@@ -67,6 +67,14 @@ describe("build-pja-provas — campos", () => {
 });
 
 describe("build-pja-provas — fichas GJG e utilitários", () => {
+  it("SD do par: (113 / Slope) × (Par − CR), a uma casa; sem rating não há", () => {
+    expect(b.sdDoPar(72, 73.2, 130)).toBe(-1);
+    expect(b.sdDoPar(72, 65.9, 116)).toBe(5.9);
+    expect(b.sdDoPar(72, null, 116)).toBeNull();
+    expect(b.sdDoPar(null, 70, 120)).toBeNull();
+  });
+
+
   it("escalão pelo ano de nascimento (a regra do ranking PJA)", () => {
     expect(b.escalaoNoAno("2014-04-29", 2026)).toBe("sub12");
     expect(b.escalaoNoAno("2013-01-01", 2026)).toBe("sub14");
@@ -182,6 +190,9 @@ describe("ranking-pja/provas.mjs — contas da página", () => {
     expect(fmtTP(0)).toBe("E");
     expect(fmtTP(2.34)).toBe("+2.3");
     expect(fmtTP(-1)).toBe("−1");
+    expect(fmtSD(-1)).toBe("−1.0");
+    expect(fmtSD(5.9)).toBe("5.9");
+    expect(fmtSD(null)).toBe("");
     expect(fmtDatas("2027-03-30", "2027-04-01")).toBe("30 mar – 1 abr 2027");
     expect(fmtDatas("2027-01-17", "2027-01-17")).toBe("17 jan 2027");
   });

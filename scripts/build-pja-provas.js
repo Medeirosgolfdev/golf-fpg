@@ -27,6 +27,7 @@ const fs = require("fs");
 const path = require("path");
 const { pathToFileURL } = require("url");
 const { writeAtomic } = require("./lib/atomic-write");
+const whs = require("./lib/whs.cjs");
 const { CIRCUITOS, PROVAS, ESCALOES } = require("./pja-provas-2027.config.cjs");
 
 const ROOT = path.join(__dirname, "..");
@@ -61,6 +62,12 @@ function lerJson(f, ilegiveis) {
   catch (e) { ilegiveis.push(path.basename(f) + ": " + e.message); return null; }
 }
 
+/** SD de quem faz o par desse tee: (113 / Slope) × (Par − CR), a uma casa. Sem par, CR ou Slope, null. */
+function sdDoPar(par, cr, slope) {
+  if (!(par > 0) || cr == null || !(slope > 0)) return null;
+  return whs.round1(whs.calcSD(par, cr, slope));
+}
+
 /**
  * Um campo do master → marcas FÍSICAS (cor + metros). M e F são o mesmo tee
  * com ratings diferentes (e às vezes par/SI diferentes): ficam em `sexos`.
@@ -88,6 +95,7 @@ function campoDoMaster(c) {
         cr: r.courseRating != null ? r.courseRating : null,
         slope: r.slopeRating != null ? r.slopeRating : null,
       };
+      f.sexos[sx].sdPar = sdDoPar(soma(f.sexos[sx].par.filter(Boolean)), f.sexos[sx].cr, f.sexos[sx].slope);
     }
   }
   const tees = [...fis.values()].sort((a, b) => b.metros - a.metros);
@@ -546,11 +554,15 @@ async function montar() {
     };
   }) : [];
 
+  // O SD do par de cada marca dos rapazes (rating de homens); as das raparigas não se mostram.
+  const todas = provas.filter(Boolean).concat(semDatas);
+  for (const p of todas) for (const [k, mk] of Object.entries(p.marcas || {})) if (k.endsWith("m") && mk && !mk.falta) mk.sdPar = sdDoPar(mk.par, mk.cr, mk.slope);
+
   return {
     _gerado: "scripts/build-pja-provas.js",
     escaloes: ESCALOES,
     circuitos: Object.fromEntries(Object.entries(CIRCUITOS).map(([k, c]) => [k, { nome: c.nome }])),
-    provas: provas.filter(Boolean).concat(semDatas),
+    provas: todas,
     campos,
     _stats: { torneios: torneios.length, voltasCasadas: Object.values(dif).reduce((a, t) => a + Object.values(t).reduce((b, d) => b + d.n, 0), 0) },
   };
@@ -567,4 +579,4 @@ async function main() {
 if (require.main === module) {
   main().catch((e) => { console.error("[pja-provas] " + e.message); process.exit(1); });
 }
-module.exports = { escalaoNoAno, marcasPorEscalao, nomeProvaPJA, normTee, nomeTee, campoDoMaster, marcaNoCampo, indiceDeMarcas, casarVolta, cartaoCompleto, juntarProvas, marcasObservadas, pjaNoCampo, diasEntre, marcasDaFicha, precoDaFicha, condicoesPublicas, montar };
+module.exports = { sdDoPar, escalaoNoAno, marcasPorEscalao, nomeProvaPJA, normTee, nomeTee, campoDoMaster, marcaNoCampo, indiceDeMarcas, casarVolta, cartaoCompleto, juntarProvas, marcasObservadas, pjaNoCampo, diasEntre, marcasDaFicha, precoDaFicha, condicoesPublicas, montar };
