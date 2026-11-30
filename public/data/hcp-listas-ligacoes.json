@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:31:05.480Z",
+  "generatedAt": "2026-11-30T16:51:34.008Z",
   "listas": [
     {
       "id": "fpg-entry-list-girls-2026-10-01",
@@ -808,7 +808,7 @@
           "name": "Maria Luiza Freitas de Almeida",
           "club": "Estoril",
           "dob": "2012-01-06",
-          "hcp": 14.9,
+          "hcp": 14.7,
           "juniorId": null,
           "inscrito": null,
           "anterior": null
@@ -933,7 +933,7 @@
           "name": "Marta Mendes",
           "club": "Citynorte",
           "dob": "2014-02-25",
-          "hcp": 25.9,
+          "hcp": 25.8,
           "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
@@ -2615,7 +2615,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.8,
+          "hcp": 0.9,
           "juniorId": "u591234",
           "inscrito": null,
           "anterior": {
@@ -2645,22 +2645,11 @@
         },
         {
           "rank": 4,
-          "fed": "49085",
-          "name": "Ricardo Castro Ferreira",
-          "club": "Estoril",
-          "dob": "2015-07-02",
-          "hcp": 2.9,
-          "juniorId": "u576306",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 5,
           "fed": "48297",
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 3.2,
+          "hcp": 2.6,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -2674,6 +2663,17 @@
             "gross": 238,
             "hcp": 4.4
           }
+        },
+        {
+          "rank": 5,
+          "fed": "49085",
+          "name": "Ricardo Castro Ferreira",
+          "club": "Estoril",
+          "dob": "2015-07-02",
+          "hcp": 2.9,
+          "juniorId": "u576306",
+          "inscrito": null,
+          "anterior": null
         },
         {
           "rank": 6,
@@ -2696,7 +2696,7 @@
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.9,
+          "hcp": 3.7,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -2780,6 +2780,21 @@
         },
         {
           "rank": 13,
+          "fed": "52884",
+          "name": "Manuel Goulartt Medeiros",
+          "club": "Santo da Serra",
+          "dob": "2014-04-29",
+          "hcp": 6.2,
+          "juniorId": "u630106",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 36,
+            "hcp": 6.8
+          },
+          "anterior": null
+        },
+        {
+          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -2790,21 +2805,6 @@
             "lista": "waiting",
             "pos": 32,
             "hcp": 5.9
-          },
-          "anterior": null
-        },
-        {
-          "rank": 14,
-          "fed": "52884",
-          "name": "Manuel Goulartt Medeiros",
-          "club": "Santo da Serra",
-          "dob": "2014-04-29",
-          "hcp": 6.8,
-          "juniorId": "u630106",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 36,
-            "hcp": 6.8
           },
           "anterior": null
         },
@@ -2843,23 +2843,23 @@
         },
         {
           "rank": 18,
-          "fed": "54845",
-          "name": "José Silva",
-          "club": "Amendoeira",
-          "dob": "2012-04-03",
-          "hcp": 7.7,
-          "juniorId": "f54845",
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 7.3,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 19,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 8,
-          "juniorId": "f40473",
+          "fed": "54845",
+          "name": "José Silva",
+          "club": "Amendoeira",
+          "dob": "2012-04-03",
+          "hcp": 7.5,
+          "juniorId": "f54845",
           "inscrito": null,
           "anterior": null
         },
@@ -15881,7 +15881,7 @@
           "duplicadoDe": null,
           "anterior": null,
           "hcpAtual": {
-            "valor": 3.9,
+            "valor": 3.6,
             "fonte": "RFEG",
             "data": "2026-12-27"
           }
@@ -16373,7 +16373,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.8,
+          "hcp": 0.9,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "waiting",
@@ -16411,26 +16411,11 @@
         },
         {
           "rank": 4,
-          "fed": "49085",
-          "name": "Ricardo Castro Ferreira",
-          "club": "Estoril",
-          "dob": "2015-07-02",
-          "hcp": 2.9,
-          "juniorId": "u576306",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 36,
-            "hcp": 2.7
-          },
-          "anterior": null
-        },
-        {
-          "rank": 5,
           "fed": "48297",
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 3.2,
+          "hcp": 2.6,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -16444,6 +16429,21 @@
             "gross": 238,
             "hcp": 4.4
           }
+        },
+        {
+          "rank": 5,
+          "fed": "49085",
+          "name": "Ricardo Castro Ferreira",
+          "club": "Estoril",
+          "dob": "2015-07-02",
+          "hcp": 2.9,
+          "juniorId": "u576306",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 36,
+            "hcp": 2.7
+          },
+          "anterior": null
         },
         {
           "rank": 6,
@@ -16466,7 +16466,7 @@
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.9,
+          "hcp": 3.7,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -16554,6 +16554,21 @@
         },
         {
           "rank": 13,
+          "fed": "52884",
+          "name": "Manuel Goulartt Medeiros",
+          "club": "Santo da Serra",
+          "dob": "2014-04-29",
+          "hcp": 6.2,
+          "juniorId": "u630106",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 60,
+            "hcp": 6.8
+          },
+          "anterior": null
+        },
+        {
+          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -16564,21 +16579,6 @@
             "lista": "waiting",
             "pos": 56,
             "hcp": 5.9
-          },
-          "anterior": null
-        },
-        {
-          "rank": 14,
-          "fed": "52884",
-          "name": "Manuel Goulartt Medeiros",
-          "club": "Santo da Serra",
-          "dob": "2014-04-29",
-          "hcp": 6.8,
-          "juniorId": "u630106",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 60,
-            "hcp": 6.8
           },
           "anterior": null
         },
@@ -16621,23 +16621,23 @@
         },
         {
           "rank": 18,
-          "fed": "54845",
-          "name": "José Silva",
-          "club": "Amendoeira",
-          "dob": "2012-04-03",
-          "hcp": 7.7,
-          "juniorId": "f54845",
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 7.3,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 19,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 8,
-          "juniorId": "f40473",
+          "fed": "54845",
+          "name": "José Silva",
+          "club": "Amendoeira",
+          "dob": "2012-04-03",
+          "hcp": 7.5,
+          "juniorId": "f54845",
           "inscrito": null,
           "anterior": null
         },
@@ -18564,7 +18564,7 @@
           "duplicadoDe": null,
           "anterior": null,
           "hcpAtual": {
-            "valor": 3.9,
+            "valor": 3.6,
             "fonte": "RFEG",
             "data": "2026-12-27"
           }
@@ -19067,7 +19067,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.8,
+          "hcp": 0.9,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "waiting",
@@ -19105,26 +19105,11 @@
         },
         {
           "rank": 4,
-          "fed": "49085",
-          "name": "Ricardo Castro Ferreira",
-          "club": "Estoril",
-          "dob": "2015-07-02",
-          "hcp": 2.9,
-          "juniorId": "u576306",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 36,
-            "hcp": 2.7
-          },
-          "anterior": null
-        },
-        {
-          "rank": 5,
           "fed": "48297",
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 3.2,
+          "hcp": 2.6,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -19138,6 +19123,21 @@
             "gross": 238,
             "hcp": 4.4
           }
+        },
+        {
+          "rank": 5,
+          "fed": "49085",
+          "name": "Ricardo Castro Ferreira",
+          "club": "Estoril",
+          "dob": "2015-07-02",
+          "hcp": 2.9,
+          "juniorId": "u576306",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 36,
+            "hcp": 2.7
+          },
+          "anterior": null
         },
         {
           "rank": 6,
@@ -19160,7 +19160,7 @@
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.9,
+          "hcp": 3.7,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -19248,6 +19248,21 @@
         },
         {
           "rank": 13,
+          "fed": "52884",
+          "name": "Manuel Goulartt Medeiros",
+          "club": "Santo da Serra",
+          "dob": "2014-04-29",
+          "hcp": 6.2,
+          "juniorId": "u630106",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 60,
+            "hcp": 6.8
+          },
+          "anterior": null
+        },
+        {
+          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -19258,21 +19273,6 @@
             "lista": "waiting",
             "pos": 55,
             "hcp": 5.9
-          },
-          "anterior": null
-        },
-        {
-          "rank": 14,
-          "fed": "52884",
-          "name": "Manuel Goulartt Medeiros",
-          "club": "Santo da Serra",
-          "dob": "2014-04-29",
-          "hcp": 6.8,
-          "juniorId": "u630106",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 60,
-            "hcp": 6.8
           },
           "anterior": null
         },
@@ -19315,23 +19315,23 @@
         },
         {
           "rank": 18,
-          "fed": "54845",
-          "name": "José Silva",
-          "club": "Amendoeira",
-          "dob": "2012-04-03",
-          "hcp": 7.7,
-          "juniorId": "f54845",
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 7.3,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 19,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 8,
-          "juniorId": "f40473",
+          "fed": "54845",
+          "name": "José Silva",
+          "club": "Amendoeira",
+          "dob": "2012-04-03",
+          "hcp": 7.5,
+          "juniorId": "f54845",
           "inscrito": null,
           "anterior": null
         },
@@ -20719,7 +20719,7 @@
           "name": "Maria Luiza Freitas de Almeida",
           "club": "Estoril",
           "dob": "2012-01-06",
-          "hcp": 14.9,
+          "hcp": 14.7,
           "juniorId": null,
           "inscrito": null,
           "anterior": null
@@ -20844,7 +20844,7 @@
           "name": "Marta Mendes",
           "club": "Citynorte",
           "dob": "2014-02-25",
-          "hcp": 25.9,
+          "hcp": 25.8,
           "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
@@ -22805,7 +22805,7 @@
           "duplicadoDe": null,
           "anterior": null,
           "hcpAtual": {
-            "valor": 3.9,
+            "valor": 3.6,
             "fonte": "RFEG",
             "data": "2026-12-27"
           }
@@ -23308,7 +23308,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.8,
+          "hcp": 0.9,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "waiting",
@@ -23346,26 +23346,11 @@
         },
         {
           "rank": 4,
-          "fed": "49085",
-          "name": "Ricardo Castro Ferreira",
-          "club": "Estoril",
-          "dob": "2015-07-02",
-          "hcp": 2.9,
-          "juniorId": "u576306",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 50,
-            "hcp": 3.9
-          },
-          "anterior": null
-        },
-        {
-          "rank": 5,
           "fed": "48297",
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 3.2,
+          "hcp": 2.6,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -23379,6 +23364,21 @@
             "gross": 238,
             "hcp": 4.4
           }
+        },
+        {
+          "rank": 5,
+          "fed": "49085",
+          "name": "Ricardo Castro Ferreira",
+          "club": "Estoril",
+          "dob": "2015-07-02",
+          "hcp": 2.9,
+          "juniorId": "u576306",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 50,
+            "hcp": 3.9
+          },
+          "anterior": null
         },
         {
           "rank": 6,
@@ -23401,7 +23401,7 @@
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.9,
+          "hcp": 3.7,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -23489,6 +23489,21 @@
         },
         {
           "rank": 13,
+          "fed": "52884",
+          "name": "Manuel Goulartt Medeiros",
+          "club": "Santo da Serra",
+          "dob": "2014-04-29",
+          "hcp": 6.2,
+          "juniorId": "u630106",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 60,
+            "hcp": 6.4
+          },
+          "anterior": null
+        },
+        {
+          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -23499,21 +23514,6 @@
             "lista": "waiting",
             "pos": 57,
             "hcp": 5.9
-          },
-          "anterior": null
-        },
-        {
-          "rank": 14,
-          "fed": "52884",
-          "name": "Manuel Goulartt Medeiros",
-          "club": "Santo da Serra",
-          "dob": "2014-04-29",
-          "hcp": 6.8,
-          "juniorId": "u630106",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 60,
-            "hcp": 6.4
           },
           "anterior": null
         },
@@ -23556,23 +23556,23 @@
         },
         {
           "rank": 18,
-          "fed": "54845",
-          "name": "José Silva",
-          "club": "Amendoeira",
-          "dob": "2012-04-03",
-          "hcp": 7.7,
-          "juniorId": "f54845",
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 7.3,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 19,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 8,
-          "juniorId": "f40473",
+          "fed": "54845",
+          "name": "José Silva",
+          "club": "Amendoeira",
+          "dob": "2012-04-03",
+          "hcp": 7.5,
+          "juniorId": "f54845",
           "inscrito": null,
           "anterior": null
         },
@@ -24960,7 +24960,7 @@
           "name": "Maria Luiza Freitas de Almeida",
           "club": "Estoril",
           "dob": "2012-01-06",
-          "hcp": 14.9,
+          "hcp": 14.7,
           "juniorId": null,
           "inscrito": null,
           "anterior": null
@@ -25085,7 +25085,7 @@
           "name": "Marta Mendes",
           "club": "Citynorte",
           "dob": "2014-02-25",
-          "hcp": 25.9,
+          "hcp": 25.8,
           "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
@@ -27074,7 +27074,7 @@
           "duplicadoDe": null,
           "anterior": null,
           "hcpAtual": {
-            "valor": 3.9,
+            "valor": 3.6,
             "fonte": "RFEG",
             "data": "2026-12-27"
           }
@@ -27523,7 +27523,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.8,
+          "hcp": 0.9,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "entry",
@@ -27561,26 +27561,11 @@
         },
         {
           "rank": 4,
-          "fed": "49085",
-          "name": "Ricardo Castro Ferreira",
-          "club": "Estoril",
-          "dob": "2015-07-02",
-          "hcp": 2.9,
-          "juniorId": "u576306",
-          "inscrito": {
-            "lista": "entry",
-            "pos": 8,
-            "hcp": 3.9
-          },
-          "anterior": null
-        },
-        {
-          "rank": 5,
           "fed": "48297",
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 3.2,
+          "hcp": 2.6,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "entry",
@@ -27594,6 +27579,21 @@
             "gross": 238,
             "hcp": 4.4
           }
+        },
+        {
+          "rank": 5,
+          "fed": "49085",
+          "name": "Ricardo Castro Ferreira",
+          "club": "Estoril",
+          "dob": "2015-07-02",
+          "hcp": 2.9,
+          "juniorId": "u576306",
+          "inscrito": {
+            "lista": "entry",
+            "pos": 8,
+            "hcp": 3.9
+          },
+          "anterior": null
         },
         {
           "rank": 6,
@@ -27616,7 +27616,7 @@
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.9,
+          "hcp": 3.7,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "entry",
@@ -27704,6 +27704,21 @@
         },
         {
           "rank": 13,
+          "fed": "52884",
+          "name": "Manuel Goulartt Medeiros",
+          "club": "Santo da Serra",
+          "dob": "2014-04-29",
+          "hcp": 6.2,
+          "juniorId": "u630106",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 48,
+            "hcp": 6.4
+          },
+          "anterior": null
+        },
+        {
+          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -27714,21 +27729,6 @@
             "lista": "waiting",
             "pos": 45,
             "hcp": 5.9
-          },
-          "anterior": null
-        },
-        {
-          "rank": 14,
-          "fed": "52884",
-          "name": "Manuel Goulartt Medeiros",
-          "club": "Santo da Serra",
-          "dob": "2014-04-29",
-          "hcp": 6.8,
-          "juniorId": "u630106",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 48,
-            "hcp": 6.4
           },
           "anterior": null
         },
@@ -27771,23 +27771,23 @@
         },
         {
           "rank": 18,
-          "fed": "54845",
-          "name": "José Silva",
-          "club": "Amendoeira",
-          "dob": "2012-04-03",
-          "hcp": 7.7,
-          "juniorId": "f54845",
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 7.3,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 19,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 8,
-          "juniorId": "f40473",
+          "fed": "54845",
+          "name": "José Silva",
+          "club": "Amendoeira",
+          "dob": "2012-04-03",
+          "hcp": 7.5,
+          "juniorId": "f54845",
           "inscrito": null,
           "anterior": null
         },
@@ -31016,7 +31016,7 @@
           "duplicadoDe": null,
           "anterior": null,
           "hcpAtual": {
-            "valor": 3.9,
+            "valor": 3.6,
             "fonte": "RFEG",
             "data": "2026-12-27"
           }
@@ -33421,7 +33421,7 @@
           "duplicadoDe": null,
           "anterior": null,
           "hcpAtual": {
-            "valor": 3.9,
+            "valor": 3.6,
             "fonte": "RFEG",
             "data": "2026-12-27"
           }
@@ -36729,7 +36729,7 @@
           "duplicadoDe": null,
           "anterior": null,
           "hcpAtual": {
-            "valor": 3.9,
+            "valor": 3.6,
             "fonte": "RFEG",
             "data": "2026-12-27"
           }
@@ -45980,7 +45980,7 @@
           "hcpAtual": {
             "valor": 2.5,
             "fonte": "RFEG",
-            "data": "2026-10-24"
+            "data": "2026-11-24"
           }
         },
         {
