@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T17:00:17.755Z",
+  "generatedAt": "2026-11-30T11:31:05.497Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -17887,6 +17887,24 @@
       "editionsCount": 8
     },
     {
+      "id": "uskids-hopewell-valley-golf-course-tour-championship",
+      "label": "Hopewell Valley Golf Course (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-14643",
+        "uskids-17088",
+        "uskids-15695",
+        "uskids-22472",
+        "uskids-19502",
+        "uskids-18200",
+        "uskids-20957",
+        "uskids-23795"
+      ],
+      "firstDate": "2023-08-20",
+      "lastDate": "2026-08-23",
+      "editionsCount": 8
+    },
+    {
       "id": "uskids-hopewell-valley-golf-club",
       "label": "Hopewell Valley Golf Club",
       "sourceId": "uskids",
@@ -20444,23 +20462,6 @@
       "editionsCount": 7
     },
     {
-      "id": "uskids-hopewell-valley-golf-course-tour-championship",
-      "label": "Hopewell Valley Golf Course (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-14643",
-        "uskids-17088",
-        "uskids-15695",
-        "uskids-22472",
-        "uskids-19502",
-        "uskids-18200",
-        "uskids-20957"
-      ],
-      "firstDate": "2023-08-20",
-      "lastDate": "2026-08-23",
-      "editionsCount": 7
-    },
-    {
       "id": "uskids-conway-country-club",
       "label": "Conway Country Club",
       "sourceId": "uskids",
@@ -22209,6 +22210,23 @@
       ],
       "firstDate": "2022-04-24",
       "lastDate": "2024-09-22",
+      "editionsCount": 7
+    },
+    {
+      "id": "uskids-club-campestre-de-aguascalientes-tour-championship",
+      "label": "Club Campestre de Aguascalientes (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-12331",
+        "uskids-13463",
+        "uskids-17364",
+        "uskids-18354",
+        "uskids-19824",
+        "uskids-22079",
+        "uskids-23701"
+      ],
+      "firstDate": "2022-06-05",
+      "lastDate": "2026-07-05",
       "editionsCount": 7
     },
     {
@@ -25708,22 +25726,6 @@
       ],
       "firstDate": "2023-08-27",
       "lastDate": "2026-08-30",
-      "editionsCount": 6
-    },
-    {
-      "id": "uskids-club-campestre-de-aguascalientes-tour-championship",
-      "label": "Club Campestre de Aguascalientes (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-12331",
-        "uskids-13463",
-        "uskids-17364",
-        "uskids-18354",
-        "uskids-19824",
-        "uskids-22079"
-      ],
-      "firstDate": "2022-06-05",
-      "lastDate": "2026-07-05",
       "editionsCount": 6
     },
     {
@@ -35748,6 +35750,20 @@
       "editionsCount": 4
     },
     {
+      "id": "uskids-world-golf-village-slammer-squire-tour-championship",
+      "label": "World Golf Village- Slammer & Squire (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-21664",
+        "uskids-18965",
+        "uskids-22456",
+        "uskids-23412"
+      ],
+      "firstDate": "2025-05-11",
+      "lastDate": "2026-11-29",
+      "editionsCount": 4
+    },
+    {
       "id": "uskids-north-of-ireland-uk-local-parent-child",
       "label": "North of Ireland (UK) Local Parent/Child",
       "sourceId": "uskids",
@@ -36543,6 +36559,20 @@
       ],
       "firstDate": "2024-12-08",
       "lastDate": "2025-12-07",
+      "editionsCount": 4
+    },
+    {
+      "id": "uskids-royal-golf-el-jadida",
+      "label": "Royal Golf El Jadida",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-13947",
+        "uskids-15810",
+        "uskids-18503",
+        "uskids-23823"
+      ],
+      "firstDate": "2023-04-30",
+      "lastDate": "2026-11-29",
       "editionsCount": 4
     },
     {
@@ -44911,19 +44941,6 @@
       "editionsCount": 3
     },
     {
-      "id": "uskids-world-golf-village-slammer-squire-tour-championship",
-      "label": "World Golf Village- Slammer & Squire (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-21664",
-        "uskids-18965",
-        "uskids-22456"
-      ],
-      "firstDate": "2025-05-11",
-      "lastDate": "2026-07-14",
-      "editionsCount": 3
-    },
-    {
       "id": "uskids-tilgate-forest-golf-course",
       "label": "Tilgate Forest Golf Course",
       "sourceId": "uskids",
@@ -46234,19 +46251,6 @@
       ],
       "firstDate": "2024-10-20",
       "lastDate": "2025-02-23",
-      "editionsCount": 3
-    },
-    {
-      "id": "uskids-royal-golf-el-jadida",
-      "label": "Royal Golf El Jadida",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-13947",
-        "uskids-15810",
-        "uskids-18503"
-      ],
-      "firstDate": "2023-04-30",
-      "lastDate": "2025-02-09",
       "editionsCount": 3
     },
     {
@@ -58381,6 +58385,18 @@
       "editionsCount": 2
     },
     {
+      "id": "uskids-lacosta-country-club-tour-championship",
+      "label": "Lacosta Country Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-11572",
+        "uskids-23461"
+      ],
+      "firstDate": "2022-05-29",
+      "lastDate": "2022-05-29",
+      "editionsCount": 2
+    },
+    {
       "id": "uskids-whaling-city-golf-course",
       "label": "Whaling City Golf Course",
       "sourceId": "uskids",
@@ -59005,6 +59021,18 @@
       "editionsCount": 2
     },
     {
+      "id": "uskids-craft-farms-golf-club-tour-championship",
+      "label": "Craft Farms Golf Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-20318",
+        "uskids-23630"
+      ],
+      "firstDate": "2025-11-30",
+      "lastDate": "2025-11-30",
+      "editionsCount": 2
+    },
+    {
       "id": "uskids-dub-s-dread-golf-club",
       "label": "Dub's Dread Golf Club",
       "sourceId": "uskids",
@@ -59242,6 +59270,18 @@
       ],
       "firstDate": "2023-09-17",
       "lastDate": "2025-09-28",
+      "editionsCount": 2
+    },
+    {
+      "id": "uskids-west-essex-golf-club-tour-championship",
+      "label": "West Essex Golf Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-16822",
+        "uskids-23570"
+      ],
+      "firstDate": "2024-09-29",
+      "lastDate": "2026-11-29",
       "editionsCount": 2
     },
     {
@@ -60394,6 +60434,18 @@
       ],
       "firstDate": "2025-09-21",
       "lastDate": "2025-10-19",
+      "editionsCount": 2
+    },
+    {
+      "id": "uskids-pumpkin-ridge-golf-club-ghost-creek-tour-championship",
+      "label": "Pumpkin Ridge Golf Club - Ghost Creek (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-21236",
+        "uskids-22857"
+      ],
+      "firstDate": "2026-05-17",
+      "lastDate": "2026-11-29",
       "editionsCount": 2
     },
     {
@@ -86303,17 +86355,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-lacosta-country-club-tour-championship",
-      "label": "Lacosta Country Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-11572"
-      ],
-      "firstDate": "2022-05-29",
-      "lastDate": "2022-05-29",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-downshire-golf-complex",
       "label": "Downshire Golf Complex",
       "sourceId": "uskids",
@@ -87524,17 +87565,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-craft-farms-golf-club-tour-championship",
-      "label": "Craft Farms Golf Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-20318"
-      ],
-      "firstDate": "2025-11-30",
-      "lastDate": "2025-11-30",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-rock-creek-golf-club-tour-championship",
       "label": "Rock Creek Golf Club (Tour Championship)",
       "sourceId": "uskids",
@@ -88324,17 +88354,6 @@
       ],
       "firstDate": "2023-10-15",
       "lastDate": "2023-10-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "uskids-west-essex-golf-club-tour-championship",
-      "label": "West Essex Golf Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-16822"
-      ],
-      "firstDate": "2024-09-29",
-      "lastDate": "2024-09-29",
       "editionsCount": 1
     },
     {
@@ -91008,17 +91027,6 @@
       ],
       "firstDate": "2025-11-15",
       "lastDate": "2025-11-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "uskids-pumpkin-ridge-golf-club-ghost-creek-tour-championship",
-      "label": "Pumpkin Ridge Golf Club - Ghost Creek (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-21236"
-      ],
-      "firstDate": "2026-05-17",
-      "lastDate": "2026-05-17",
       "editionsCount": 1
     },
     {
@@ -94594,6 +94602,17 @@
       ],
       "firstDate": null,
       "lastDate": null,
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-los-serranos-country-club-tour-championship",
+      "label": "Los Serranos Country Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23694"
+      ],
+      "firstDate": "2026-11-29",
+      "lastDate": "2026-11-29",
       "editionsCount": 1
     },
     {
