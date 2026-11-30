@@ -437,6 +437,11 @@ export const EVENTS: CalEvent[] = [
   // os voos para AGP.
   ev("dest_uskids", "US Kids Spanish Open 2026",              new Date(2026,10,20), "San Roque Golf & Resort (ES)",     "3R Strokeplay", new Date(2026,10,22)),
   ev("dest_uskids", "Holiday Classic 2026",                   new Date(2026,11,21), "PGA National, Palm Beach Gardens (US)", "", new Date(2026,11,22)),
+  // European Championship 2027 — confirmado pela Mariana a 30/11/2026 («vamos
+  // participar de certeza»); datas e campo do ecrã da US Kids que ela mandou.
+  // O nome completo do 2.º campo vinha cortado («The Mussel…»): não se completa.
+  { ...ev("dest_uskids", "European Championship 2027",        new Date(2027,5,1),   "Longniddry GC e outros, East Lothian (GB)", "", new Date(2027,5,3)),
+    note: "Campos por escalão ainda por confirmar (Boys 13)" },
   // ev("dest_uskids", "Canadian Invitational 2026",     new Date(2026,6,6),  "Canadá",                           "", new Date(2026,6,7)),
 
   /* ══════════════════════════════════════
