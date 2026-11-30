@@ -226,6 +226,7 @@ export const C = {
     // Destaque
     dest_intl:      "#dc2626",   /* vermelho — Internacionais */
     dest_nac_jr:    "#dc2626",   /* vermelho — Nacional Sub14&18 */
+    dest_pjt:       "#ea580c",   /* laranja — Portugal Junior Tour: cor própria, fora do vermelho das provas dele (pedido dela, 30/11/2026) */
     dest_uskids:    "#e11d48",   /* rosa-vermelho — US Kids */
     dest_bjgt:      "#be123c",   /* carmesim — BJGT */
     dest_pja:       "#d946ef",   /* fúcsia — PJA Tour */

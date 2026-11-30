@@ -67,7 +67,9 @@ export const CAL_DEFS: CalDef[] = [
   { id: "dest_nac_jr",    name: "Nacional Sub14&18",       group: "DESTAQUE" },
   { id: "dest_bjgt",      name: "BJGT",                    group: "DESTAQUE" },
   { id: "dest_uskids_tbc",name: "US Kids (a confirmar)",   group: "DESTAQUE" },
-  { id: "dest_pjt",       name: "Portugal Junior Tour",    group: "DESTAQUE" },
+  // Cor própria (laranja), fora da rampa vermelha: o vermelho é das provas em
+  // que ele vai jogar; o PJT é um circuito a considerar (pedido dela, 30/11/2026).
+  { id: "dest_pjt",       name: "Portugal Junior Tour",    group: "DESTAQUE", color: C.cal.dest_pjt },
 
   // ── Fora das provas: identidade própria, de propósito ──
   { id: "pessoal",        name: "🎂 Pessoal",              group: "DESTAQUE", color: C.cal.pessoal },
