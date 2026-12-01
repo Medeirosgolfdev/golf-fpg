@@ -1,7 +1,8 @@
 import { describe, it, expect } from "vitest";
-import lgs216Raw from "../../../public/data/rfegolf-livegolfscoring/216.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { lgsFillFromClassification } from "../rfeg/adapters";
 import type { LgsDetail } from "../rfeg/types";
+const lgs216Raw = lerDadoPublico("rfegolf-livegolfscoring/216.json");
 
 const real216 = () => JSON.parse(lgs216Raw) as LgsDetail;
 

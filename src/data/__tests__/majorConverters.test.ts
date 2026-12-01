@@ -1,17 +1,18 @@
 import { describe, it, expect } from "vitest";
-import fm2026Raw from "../../../public/data/ftm_fm_2026.json?raw";
-import fm2025Raw from "../../../public/data/ftm_fm_2025.json?raw";
-import evian2026Raw from "../../../public/data/evianjc_2026.json?raw";
-import coc2025Raw from "../../../public/data/coc_2025.json?raw";
-import ejt3Raw from "../../../public/data/ejt3_2026.json?raw";
-import bjgt1011Raw from "../../../public/data/brjgt251_boys_10-11.json?raw";
-import doral2025Raw from "../../../public/data/ftm_doral_2025.json?raw";
-import catalogRaw from "../../../public/data/major-catalog.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { BLUEGOLF_FILES, normalizeBlueGolf, blueGolfToTournament, flagForLocation, type TDef } from "../major/bluegolf";
 import { DORAL_FILES, normalizeDoralFile, doralEntryToTournament } from "../major/doral";
 import { jobEntryId, jobFileDivisions, jobDivisionToTournament, type JobFile } from "../major/jobFile";
 import { MAJOR_JOB_SOURCES, isBlueGolfSource } from "../major/majorLoader";
 import type { Tournament, Player } from "../fpgTypes";
+const fm2026Raw = lerDadoPublico("ftm_fm_2026.json");
+const fm2025Raw = lerDadoPublico("ftm_fm_2025.json");
+const evian2026Raw = lerDadoPublico("evianjc_2026.json");
+const coc2025Raw = lerDadoPublico("coc_2025.json");
+const ejt3Raw = lerDadoPublico("ejt3_2026.json");
+const bjgt1011Raw = lerDadoPublico("brjgt251_boys_10-11.json");
+const doral2025Raw = lerDadoPublico("ftm_doral_2025.json");
+const catalogRaw = lerDadoPublico("major-catalog.json");
 
 /**
  * Caracterização dos conversores da /major (tirados da MajorPage, BJGTPage e

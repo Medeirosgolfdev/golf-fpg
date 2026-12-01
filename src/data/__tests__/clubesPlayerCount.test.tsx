@@ -1,11 +1,12 @@
 import { describe, it, expect } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
-import clubes2026Raw from "../../../public/data/CLUBES2026.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { clubesIndividualTournament, matchPlayFieldByDay, matchPlayPlayerCount } from "../clubesFormats";
 import { buildClubesEntries } from "../../pages/fpg/fpgCircuitData";
 import ManuelResultPills from "../../ui/ManuelResultPills";
 import type { Tournament, Player } from "../fpgTypes";
 import type { MatchPlayData } from "../clubesMatchplayTypes";
+const clubes2026Raw = lerDadoPublico("CLUBES2026.json");
 
 /**
  * Regional de Clubes 2026 (059-10685, 3-way match play): o cabeçalho do

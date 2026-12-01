@@ -1,12 +1,13 @@
 import { describe, it, expect, vi, beforeAll } from "vitest";
-import rennesRaw from "../../../public/data/ffgolf-resultats/03-11-2601477509.json?raw";
-import overridesRaw from "../../../public/data/ffgolf-course-overrides.json?raw";
-import vichyRaw from "../../../public/data/ffgolf-resultats/03-02-2601414323.json?raw";
-import rms9TeesRaw from "../../../public/data/ffgolf-rms9-tees.json?raw";
-import rms9HcpRaw from "../../../public/data/ffgolf-rms9-hcp.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { ratingFontes } from "../ffg/toTournament";
 import { ffgResLoadDivisions, ffgResEntry, withMeritePcc } from "../ffg/ffgEntries";
 import type { FFGResIndexEntry } from "../ffg/types";
+const rennesRaw = lerDadoPublico("ffgolf-resultats/03-11-2601477509.json");
+const overridesRaw = lerDadoPublico("ffgolf-course-overrides.json");
+const vichyRaw = lerDadoPublico("ffgolf-resultats/03-02-2601414323.json");
+const rms9TeesRaw = lerDadoPublico("ffgolf-rms9-tees.json");
+const rms9HcpRaw = lerDadoPublico("ffgolf-rms9-hcp.json");
 
 // CR/Slope por fonte numa série FFG (29/10/2026): o do RMS9 e o deduzido do HCP de jogo.
 describe("ratingFontes", () => {

@@ -1,11 +1,12 @@
 import { describe, it, expect } from "vitest";
-import clubes2026Raw from "../../../../public/data/CLUBES2026.json?raw";
+import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import { renderToStaticMarkup } from "react-dom/server";
 import MatchplayView from "../MatchplayView";
 import TeamPointsStandings from "../TeamPointsStandings";
 import { clubesMatchplayToFile, clubesTeamPoints } from "../../../data/clubesMatchplayAdapter";
 import { CLUBES_TEAM_FORMAT } from "../../../data/clubesFormats";
 import type { MatchPlayData } from "../../../data/clubesMatchplayTypes";
+const clubes2026Raw = lerDadoPublico("CLUBES2026.json");
 
 // Regional de Clubes 2026 (3-way match play) desenhado pelas peças partilhadas.
 const clubes2026 = JSON.parse(clubes2026Raw) as {

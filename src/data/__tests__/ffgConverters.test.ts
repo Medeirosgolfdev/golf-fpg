@@ -1,17 +1,18 @@
 import { describe, it, expect, beforeAll, vi } from "vitest";
-import rennesRaw from "../../../public/data/ffgolf-resultats/03-11-2601477509.json?raw";
-import overridesRaw from "../../../public/data/ffgolf-course-overrides.json?raw";
-import catalogRaw from "../../../public/data/ffgolf-catalog.json?raw";
-import cfjBenjaminesRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-benjamines.json?raw";
-import cfjBenjaminsRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-benjamins.json?raw";
-import cfjU12FRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-u12-filles-trophee-lacoste.json?raw";
-import cfjU12GRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-u12-garcons-trophee-crocodile.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { ffgResLoadDivisions, ggMergedEntry } from "../ffg/ffgEntries";
 import { normalizeName, ffgCountry, divisionLabel, ffgEscaloesOfTournament } from "../ffg/names";
 import { toFPGTournament } from "../ffg/toTournament";
 import { buildFfgMatchplay, ggDrawToFpgDraw, ffgEventFamilyKey } from "../ffg/golfgenius";
 import type { Catalog, FFGResIndexEntry, FFGTournament } from "../ffg/types";
 import type { Player, Tournament } from "../fpgTypes";
+const rennesRaw = lerDadoPublico("ffgolf-resultats/03-11-2601477509.json");
+const overridesRaw = lerDadoPublico("ffgolf-course-overrides.json");
+const catalogRaw = lerDadoPublico("ffgolf-catalog.json");
+const cfjBenjaminesRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-benjamines.json");
+const cfjBenjaminsRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-benjamins.json");
+const cfjU12FRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-u12-filles-trophee-lacoste.json");
+const cfjU12GRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-u12-garcons-trophee-crocodile.json");
 
 /**
  * Caracterização dos conversores de França (tirados da FFGPage a 21/10/2026).

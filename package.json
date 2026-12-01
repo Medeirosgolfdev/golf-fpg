@@ -5,7 +5,7 @@
   "scripts": {
     "predev": "node scripts/build-logos-gallery.js && node scripts/build-fpg-files-index.js && node scripts/build-ffg-list-index.js && node scripts/build-federados-lite.js && node scripts/build-course-hole-field.js && node scripts/build-pja-provas.js && node scripts/build-pja-estilo.js && node scripts/build-drive-admissions.js && node scripts/build-egr-fontes-ricas.js",
     "dev": "vite",
-    "test": "vitest run",
+    "test": "node --max-old-space-size=8192 node_modules/vitest/vitest.mjs run",
     "typecheck": "tsc --noEmit",
     "gallery": "node scripts/build-logos-gallery.js",
     "ics": "node scripts/build-ics.js",

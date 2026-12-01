@@ -1,16 +1,5 @@
 import { describe, it, expect, beforeAll, vi } from "vitest";
-import lgs388Raw from "../../../public/data/rfegolf-livegolfscoring/388.json?raw";
-import nc74574Raw from "../../../public/data/nextcaddy/74574.json?raw";
-import nc74579Raw from "../../../public/data/nextcaddy/74579.json?raw";
-import nc61240Raw from "../../../public/data/nextcaddy/61240.json?raw";
-import rfeg16192Raw from "../../../public/data/rfegolf-resultats/16192.json?raw";
-import fcgRaw from "../../../public/data/fcg/69e7837119dbb562774fed8d.json?raw";
-import dobRaw from "../../../public/data/licencia-dob-lookup.json?raw";
-import hcpRaw from "../../../public/data/licencia-hcp-lookup.json?raw";
-import golfboxRaw from "../../../public/data/golfbox-players.json?raw";
-import federadosRaw from "../../../public/data/federados.json?raw";
-import indexRaw from "../../../public/data/rfegolf-resultats-index.json?raw";
-import twinsRaw from "../../../public/data/rfegolf-lgs-twins.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { loadRfegDivisionData, type RfegDivisionData } from "../rfeg/divisionData";
 import { rfegRoundDraw, drawDoSexo } from "../rfeg/roundDraw";
 import { buildRfegEntries } from "../rfeg/entries";
@@ -18,6 +7,18 @@ import { ageToSubN, escaloEsForPlayer } from "../rfeg/escalao";
 import { rfegPlayerFlag } from "../rfeg/flags";
 import type { RFEGIndex, RFEGIndexEntry } from "../rfeg/types";
 import type { Player } from "../fpgTypes";
+const lgs388Raw = lerDadoPublico("rfegolf-livegolfscoring/388.json");
+const nc74574Raw = lerDadoPublico("nextcaddy/74574.json");
+const nc74579Raw = lerDadoPublico("nextcaddy/74579.json");
+const nc61240Raw = lerDadoPublico("nextcaddy/61240.json");
+const rfeg16192Raw = lerDadoPublico("rfegolf-resultats/16192.json");
+const fcgRaw = lerDadoPublico("fcg/69e7837119dbb562774fed8d.json");
+const dobRaw = lerDadoPublico("licencia-dob-lookup.json");
+const hcpRaw = lerDadoPublico("licencia-hcp-lookup.json");
+const golfboxRaw = lerDadoPublico("golfbox-players.json");
+const federadosRaw = lerDadoPublico("federados.json");
+const indexRaw = lerDadoPublico("rfegolf-resultats-index.json");
+const twinsRaw = lerDadoPublico("rfegolf-lgs-twins.json");
 
 /**
  * Caracterização dos conversores de Espanha (tirados da RFEGPage a 21/10/2026).

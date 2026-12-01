@@ -1,6 +1,5 @@
 import { describe, it, expect } from "vitest";
-import jovens2026Raw from "../../../../public/data/jovens_2026.json?raw";
-import clubes2026Raw from "../../../../public/data/CLUBES2026.json?raw";
+import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import type { Tournament } from "../../../data/fpgTypes";
 import { buildDisplayList, isDriveOrAquapor } from "../../../data/fpgUtils";
 import { dedupDisplayTournaments } from "../../../data/fpgPageLoader";
@@ -8,6 +7,8 @@ import { isClubesMatchPlay } from "../../../data/clubesFormats";
 import { buildEventGroups } from "../../../ui/InscricoesComponents";
 import { buildFpgEntries, buildClubesEntries, resolveFpgTkey } from "../fpgCircuitData";
 import { clubesCtRedirect } from "../routes";
+const jovens2026Raw = lerDadoPublico("jovens_2026.json");
+const clubes2026Raw = lerDadoPublico("CLUBES2026.json");
 
 /**
  * Passo 8 da FPGPage: o torneio aberto sai só do URL, pelo CircuitShell

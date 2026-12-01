@@ -1,14 +1,15 @@
 import { describe, it, expect, afterEach, vi } from "vitest";
-import catalogRaw from "../../../public/data/ffgolf-catalog.json?raw";
-import cfjBenjaminesRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-benjamines.json?raw";
-import cfjBenjaminsRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-benjamins.json?raw";
-import cfjU12FRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-u12-filles-trophee-lacoste.json?raw";
-import cfjU12GRaw from "../../../public/data/ffgolf/2026_championnat-de-france-des-jeunes-u12-garcons-trophee-crocodile.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { buildFfgEntries, ggGroupEntry, type FfgRenderers } from "../ffg/ffgEntries";
 import { buildFfgListIndex } from "../ffg/listIndex";
 import type { Catalog, FFGTournament, FfgListIndex } from "../ffg/types";
 import { entryHasAce, entryListMeta, entryManuelState, entryPtState } from "../../ui/circuit/entryState";
 import type { CircuitDivision, CircuitEntry } from "../../ui/circuit/types";
+const catalogRaw = lerDadoPublico("ffgolf-catalog.json");
+const cfjBenjaminesRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-benjamines.json");
+const cfjBenjaminsRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-benjamins.json");
+const cfjU12FRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-u12-filles-trophee-lacoste.json");
+const cfjU12GRaw = lerDadoPublico("ffgolf/2026_championnat-de-france-des-jeunes-u12-garcons-trophee-crocodile.json");
 
 /**
  * A lista da /ffg sai de um índice gerado no build (GolfGenius + LGPIDF) e cada

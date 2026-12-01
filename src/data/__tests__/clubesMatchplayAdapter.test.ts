@@ -1,9 +1,10 @@
 import { describe, it, expect } from "vitest";
-import clubes2026Raw from "../../../public/data/CLUBES2026.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { clubesMatchplayToFile, clubesTeamPoints, matchplayHoleStatuses, CLUBES_PENDING_NOTE } from "../clubesMatchplayAdapter";
 import { CLUBES_TEAM_FORMAT } from "../clubesFormats";
 import type { MatchPlayData } from "../clubesMatchplayTypes";
 import { fmtPoints } from "../../ui/circuit/teamPointsTypes";
+const clubes2026Raw = lerDadoPublico("CLUBES2026.json");
 
 // Dados reais: Campeonato Regional de Clubes 2026 (059/10685, Palheiro).
 const clubes2026 = JSON.parse(clubes2026Raw) as {

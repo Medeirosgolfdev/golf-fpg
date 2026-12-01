@@ -1,14 +1,15 @@
 /**
  * Para os testes da /drive com os DADOS REAIS: o `fetch` passa a ler os
- * ficheiros de `public/data` (pelo `import.meta.glob` do Vite, como o
- * `fpgFilesIndex.test.ts`). Os gerados no build (gitignored) que faltem — no CI
- * os testes correm sem o prebuild — montam-se aqui com os mesmos geradores.
+ * ficheiros de `public/data`, lidos do disco por `scripts/lib/dados-publicos.js`
+ * (pelo Vite enchiam a memória do processo principal do vitest). Os gerados no
+ * build (gitignored) que faltem — no CI os testes correm sem o prebuild —
+ * montam-se aqui com os mesmos geradores.
  */
 import { buildIndex } from "../../../../scripts/build-fpg-files-index.js";
 import { buildLite } from "../../../../scripts/build-federados-lite.js";
+import { lerDadoPublico, listarDadosPublicos } from "../../../../scripts/lib/dados-publicos.js";
 
-const FILES = import.meta.glob("../../../../public/data/*.json", { query: "?raw", import: "default" }) as Record<string, () => Promise<string>>;
-const byUrl = new Map(Object.entries(FILES).map(([p, f]) => [`/data/${p.split("/").pop()}`, f]));
+const byUrl = new Map(listarDadosPublicos(/\.json$/).map(n => [`/data/${n}`, async () => lerDadoPublico(n)]));
 
 export function useRealDataFetch(): void {
   const index = JSON.stringify(buildIndex([...byUrl.keys()].map(u => u.slice(6))));

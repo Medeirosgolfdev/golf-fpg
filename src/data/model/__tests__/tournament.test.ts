@@ -1,6 +1,5 @@
 import { describe, it, expect } from "vitest";
-import historicoRaw from "../../../../public/data/fpg-nacionais-historico.json?raw";
-import jovens2026Raw from "../../../../public/data/jovens_2026.json?raw";
+import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import type { Tournament, Player } from "../../fpgTypes";
 import { expandMultiRound } from "../../fpgUtils";
 import { normalizePlayer } from "../../../utils/playerUtils";
@@ -10,6 +9,8 @@ import {
 } from "../tournament";
 import { divisionModel, withDivisionModel, matchplayFormat, matchplayStatus } from "../division";
 import type { MatchplayFile } from "../../../ui/circuit/matchplayTypes";
+const historicoRaw = lerDadoPublico("fpg-nacionais-historico.json");
+const jovens2026Raw = lerDadoPublico("jovens_2026.json");
 
 const P18 = [4, 4, 3, 5, 4, 4, 3, 5, 4, 4, 4, 3, 5, 4, 4, 3, 5, 4];
 const rs = (round: number, gross: number, pars: number[] = P18) =>

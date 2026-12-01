@@ -10,11 +10,12 @@ import { fichaDoKids } from "../kidsFicha";
 import { escalaoToTournament } from "../uskids/toTournament";
 import type { TorneioResult } from "../../ui/uskidsTypes";
 import type { KidsLinkEntry } from "../../ui/KidsLink";
-import resultsRaw from "../../../public/data/uskids-results.json?raw";
-import linksRaw from "../../../public/data/juniors-links.json?raw";
-import scoutRaw from "../../../public/data/juniors-scout.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import tournamentDetailSrc from "../../pages/fpg/TournamentDetail.tsx?raw";
 import drawTabSrc from "../../ui/DrawTab.tsx?raw";
+const resultsRaw = lerDadoPublico("uskids-results.json");
+const linksRaw = lerDadoPublico("juniors-links.json");
+const scoutRaw = lerDadoPublico("juniors-scout.json");
 
 describe("withKidsDob — regras", () => {
   const kidsMap = new Map<string, KidsLinkEntry>([

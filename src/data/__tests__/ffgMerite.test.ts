@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
-import rankingRaw from "../../../public/data/ffgolf-merite-ranking.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { meriteRows, type MeriteFile } from "../../pages/ffg/MeriteView";
+const rankingRaw = lerDadoPublico("ffgolf-merite-ranking.json");
 
 // Mérite Jeunes da FFG (vista 🏅 da /ffg, 30/10/2026) com o ficheiro real.
 const data = JSON.parse(rankingRaw) as MeriteFile;

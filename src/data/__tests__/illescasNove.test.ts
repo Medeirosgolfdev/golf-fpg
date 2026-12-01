@@ -1,10 +1,11 @@
 import { describe, it, expect, beforeAll, vi } from "vitest";
-import nc68358Raw from "../../../public/data/nextcaddy/68358.json?raw";
-import nc68359Raw from "../../../public/data/nextcaddy/68359.json?raw";
-import nc68357Raw from "../../../public/data/nextcaddy/68357.json?raw";
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { loadRfegDivisionData } from "../rfeg/divisionData";
 import { rfegRoundDraw } from "../rfeg/roundDraw";
 import type { RFEGIndexEntry } from "../rfeg/types";
+const nc68358Raw = lerDadoPublico("nextcaddy/68358.json");
+const nc68359Raw = lerDadoPublico("nextcaddy/68359.json");
+const nc68357Raw = lerDadoPublico("nextcaddy/68357.json");
 
 /** Torneo «Illescas» (FGM, 14/11/2026): campo de 9 buracos — os Alevín jogam-no
  *  2×, os Benjamín 1× (cartões de 9 numa grelha de 18). Alevín/Benjamín Femenino

@@ -37,6 +37,14 @@ está** — não repetir trabalho nem contrariar decisões já tomadas.
 
 Erros de tipo, imports em falta, variáveis não usadas, ou testes falhados invalidam a entrega.
 
+**Testes com dados reais leem `public/data` do disco — `lerDadoPublico`/`listarDadosPublicos`
+(`scripts/lib/dados-publicos.js`), nunca pelo Vite (`.json?raw`, `import.meta.glob` com `?raw`)**
+(01/12/2026). Pelo Vite cada ficheiro ficava no processo principal do vitest: chegou aos 2,9 GB e o
+`npm test` morria com «JavaScript heap out of memory», sem resultado. Lidos do disco: 179 MB e metade
+do tempo. Trava: `scripts/dados-publicos-sem-vite.test.js`. O `npm test` corre com tecto de 8 GB
+(`--max-old-space-size=8192`) só como folga — se voltar a morrer por memória, procurar o que o enche
+(`--heap-prof`), não subir o tecto.
+
 **Entregar sempre o ficheiro definitivo.** Testar internamente antes de entregar — o utilizador nunca deve receber ficheiros intermédios ou ter de fazer passos extra.
 
 ## Stack

@@ -3,11 +3,13 @@ import { buildDriveAdmissions } from "../../../../scripts/build-drive-admissions
 import { indexFpgAdmissionsDraws, type FpgAdmissionsDrawsFile } from "../../nacional2026Loader";
 import { buildDriveSource } from "../driveSource";
 import type { Tournament } from "../../fpgTypes";
+import { lerDadoPublico, listarDadosPublicos } from "../../../../scripts/lib/dados-publicos.js";
 
 /** Decisão I: a /drive lê só os torneios do Drive/AQUAPOR das inscrições
  *  (`fpg-admissions-draws-drive.json`, gerado no build). Tem de dar à /drive
  *  exactamente o mesmo que o ficheiro completo. */
-const RAW = import.meta.glob("../../../../public/data/{fpg-admissions-draws,drive-data-*,aquapor-data-*}.json", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+const RAW: Record<string, string> = Object.fromEntries(
+  listarDadosPublicos(/^(fpg-admissions-draws|(drive|aquapor)-data-.+)\.json$/).map(n => [`/data/${n}`, lerDadoPublico(n)]));
 
 describe("inscrições só do Drive (decisão I)", () => {
   it("o mesmo para a /drive: torneios por jogar e inscrições/draws pendurados", () => {

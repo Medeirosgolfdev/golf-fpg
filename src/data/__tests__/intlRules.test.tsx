@@ -7,10 +7,7 @@ import { rfegPaisLookup } from "../rfeg/flags";
 import { normEs } from "../rfeg/text";
 import { escaloEsFromCategory } from "../rfeg/escalao";
 import { adaptFcg, fcgToFPGTournament } from "../fcgAdapter";
-import palsRaw from "../../../public/data/fcg/69bc03d58369e10820b8a511.json?raw";
-import dobRaw from "../../../public/data/licencia-dob-lookup.json?raw";
-const pals = JSON.parse(palsRaw);
-const dobLookup = JSON.parse(dobRaw).lookup;
+import { lerDadoPublico } from "../../../scripts/lib/dados-publicos.js";
 import { isPtCountry } from "../../utils/flagUtils";
 import { isPT } from "../../utils/ptPlayers";
 import { expandMultiRound } from "../fpgUtils";
@@ -19,6 +16,10 @@ import { normalizeBlueGolf } from "../major/bluegolf";
 import { totalsDivisionView } from "../../ui/circuit/divisionPieces";
 import { AccumulatedLB } from "../../ui/AccumulatedLB";
 import { ncTotalsPlayers } from "../rfeg/divisionData";
+const palsRaw = lerDadoPublico("fcg/69bc03d58369e10820b8a511.json");
+const dobRaw = lerDadoPublico("licencia-dob-lookup.json");
+const pals = JSON.parse(palsRaw);
+const dobLookup = JSON.parse(dobRaw).lookup;
 
 /**
  * Regras comuns das fontes de fora da FPG (decisões da Mariana, 22/10/2026).
