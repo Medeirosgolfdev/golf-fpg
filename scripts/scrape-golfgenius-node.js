@@ -105,7 +105,8 @@ function isRoundOnlyLabel(label) {
 // Divisões que NÃO são o campeonato stroke-play por escalão (scrambles, side
 // events, testes) — excluídas por serem 0-rondas e sujarem a apresentação.
 // "Nations Cup" (Evian Juniors Cup) = classificação por PAÍS, sem jogadores nem cartões.
-function isSideEvent(label) { return /\b(adult|scramble|nassau|prueba|par\s*3|nations\s*cup)\b/i.test(label); }
+// "Team Eclectic" (Rock Golf League, Belfry) = equipas com nomes («Mavericks»), não jogadores.
+function isSideEvent(label) { return /\b(adult|scramble|nassau|prueba|par\s*3|nations\s*cup|team\s*eclectic)\b/i.test(label); }
 // Ordena escalões: Boys antes de Girls, idade crescente ("8U"→8, "13-14"→13, WAGR→999).
 function divSortKey(label) {
   // Boys/Girls tanto no início ("Boys 13-14") como no fim ("Under 12 Girls").
