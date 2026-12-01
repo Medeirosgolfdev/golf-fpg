@@ -55,6 +55,8 @@ describe("repetentesDasEdicoes — quem já jogou, em qualquer escalão", () => 
     const ps = rep("11", "Ana Silva");
     expect(ps.map((p) => [p.year, p.division, p.total])).toEqual([[2025, "Sub 12", 227], [2024, null, 255]]);
     expect(ps[0].pos).toBe(1);
+    // As pancadas face ao par vêm com a participação (01/12/2026).
+    expect(ps[0].toPar).toBe(11);
   });
 
   it("pelo nome quando a edição não traz federado («Apelido, Nome»)", () => {

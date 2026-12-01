@@ -42,6 +42,8 @@ export interface Participacao {
   division: string | null;
   /** Pancadas (sem cartão → null). */
   total: number | null;
+  /** Pancadas face ao par do campo (soma das voltas jogadas; sem par → null). */
+  toPar: number | null;
   /** Voltas com pancadas, e as da edição. */
   voltas: number;
   voltasProva: number;
@@ -106,7 +108,7 @@ export function repetentesDasEdicoes(carregadas: readonly EdicaoCarregada[]): Re
       if (!l) continue;
       out.push({
         id: e.id, year: e.year ?? 0, date: diaIso(e.dateStart), label: e.name || null,
-        division: l.division, total: l.p.total,
+        division: l.division, total: l.p.total, toPar: l.p.toPar ?? null,
         voltas: l.p.rounds.filter((g) => g != null).length, voltasProva: l.voltasProva,
         pos: l.pos,
       });

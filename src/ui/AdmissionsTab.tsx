@@ -84,27 +84,33 @@ interface Props {
   edicoes?: EdicoesDaProva;
 }
 
-/** Uma participação numa edição anterior, em texto: «2025 · Sub 12 · 227». */
-function fmtParticipacao(x: Participacao): string {
-  return [String(x.year || "?"), x.division, x.total != null ? String(x.total) : "sem cartão"].filter(Boolean).join(" · ");
+/** Pancadas face ao par: «(+2)», «(−1)», «(E)»; sem par, nada. */
+function fmtParDe(x: Participacao): string {
+  return x.total != null && x.toPar != null ? ` (${x.toPar === 0 ? "E" : fmtSignTipo(x.toPar)})` : "";
+}
+
+/** Uma participação numa edição anterior, em texto: «2025 · Sub 12 · 227 (+11)». */
+function fmtParticipacao(x: Participacao, pancadas = ""): string {
+  return [String(x.year || "?"), x.division, x.total != null ? `${x.total}${pancadas}${fmtParDe(x)}` : "sem cartão"].filter(Boolean).join(" · ");
 }
 
 /** Linha do tooltip, com o lugar (no escalão) e as voltas de quem não acabou. */
 function fmtParticipacaoLonga(x: Participacao): string {
   const voltas = x.total != null && x.voltas < x.voltasProva ? ` (${x.voltas} de ${x.voltasProva} voltas)` : "";
   const lugar = x.pos != null ? ` · ${fmtOrd(x.pos)}` : "";
-  return `${fmtParticipacao(x)}${x.total != null ? " pancadas" : ""}${voltas}${lugar}${x.label ? ` — ${x.label}` : ""}`;
+  return `${fmtParticipacao(x, " pancadas")}${voltas}${lugar}${x.label ? ` — ${x.label}` : ""}`;
 }
 
-/** Célula «Edições ant.»: a última participação e «+N» das outras; todas no tooltip. */
+/** Célula «Edições ant.»: quantas vezes jogou («3×») e a última participação,
+ *  com as pancadas e o resultado face ao par; todas no tooltip (01/12/2026: o
+ *  «+N» das outras edições não se percebia). */
 function CelRepetente({ ps }: { ps: Participacao[] }) {
   if (!ps.length) return MUTED;
-  const [ult, ...outras] = ps;
+  const ult = ps[0];
   const incompleta = ult.total != null && ult.voltas < ult.voltasProva;
   return (
     <span className="u-ws-nowrap" title={ps.map(fmtParticipacaoLonga).join("\n")}>
-      {fmtParticipacao(ult)}{incompleta && <span className="c-muted"> ({ult.voltas}v)</span>}
-      {outras.length > 0 && <span className="c-muted"> +{outras.length}</span>}
+      <b>{ps.length}×</b> {fmtParticipacao(ult)}{incompleta && <span className="c-muted"> ({ult.voltas}v)</span>}
     </span>
   );
 }
@@ -207,11 +213,16 @@ export default function AdmissionsTab({
     });
     if (partsOf.size > 0) {
       const ps = (p: FpgAdmissionPlayer) => partsOf.get(scoutKey(p)) ?? NO_PARTS;
+      // Ordena pela edição mais recente que jogaram (quem jogou a última edição
+      // primeiro) e, dentro dela, pelas pancadas — o 1.º dessa edição fica no
+      // topo (01/12/2026). Sem cartão no fim da sua edição.
+      const quando = (x: Participacao) => x.date ?? String(x.year);
+      const ordemEdicao = new Map([...new Set([...partsOf.values()].filter(x => x.length).map(x => quando(x[0])))]
+        .sort((a, b) => b.localeCompare(a)).map((k, i) => [k, i]));
       cols.push({
-        key: "repetente", label: "Edições ant.", dir: "desc",
-        title: "Já jogou uma edição anterior desta prova (em qualquer escalão): a última — ano · escalão · pancadas — e «+N» edições mais. O lugar e as outras edições ficam no tooltip.",
-        // Mais edições primeiro; entre iguais, a mais recente.
-        sort: (p) => { const x = ps(p); return x.length ? x.length * 10000 + x[0].year : null; },
+        key: "repetente", label: "Edições ant.", dir: "asc",
+        title: "Já jogou uma edição anterior desta prova (em qualquer escalão): quantas vezes («3×») e a última — ano · escalão · pancadas (face ao par). Ordena pela última edição e, nela, pelas pancadas. O lugar e as outras edições ficam no tooltip.",
+        sort: (p) => { const x = ps(p)[0]; return x ? (ordemEdicao.get(quando(x)) ?? 0) * 10000 + (x.total ?? 9999) : null; },
         cell: (p) => <CelRepetente ps={ps(p)} />,
       });
     }
