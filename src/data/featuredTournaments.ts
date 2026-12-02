@@ -152,8 +152,18 @@ export function buildFeaturedSynthetic(ft: FeaturedTournament, ad: FpgTournament
     extraLinks: ft.extraLinks,
     ...(ft.tabLabel ? { _tabLabel: ft.tabLabel } : {}),
     ...(ft.tcodeReal ? { _tcodeFpg: ft.tcodeReal } : {}),
+    // tcode provisório sem real: o 🔗 da carta abre a página da prova (o 1.º link
+    // extra), não a classificação da FPG de um tcode que lá não existe.
+    ...(ft.semLinksFpg && !ft.tcodeReal && ft.extraLinks?.length ? { _linkProva: ft.extraLinks[0].url } : {}),
   };
 }
+
+/** Sites oficiais dos campos das provas do Portugal Junior Tour (os da página de cada
+ *  prova no PJT). O do Morgado no PJT (`naumorgado.com`) não existe — o domínio não
+ *  resolve (02/12/2026); fica a página do campo no site do grupo NAU. */
+const CAMPO_NAU_MORGADO = { nome: "NAU Morgado", url: "https://www.nauhotels.com/golfe/morgado-golf-course" };
+const CAMPO_DOM_PEDRO = { nome: "Dom Pedro Golf, Vilamoura", url: "https://www.dompedrogolf.com/" };
+const CAMPO_PALMARES = { nome: "Palmares Ocean Living & Golf", url: "https://www.palmaresliving.com/" };
 
 export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // ── Campeonato Nacional de Jovens 2026 — PGA Aroeira II (Maio 2026) ──
@@ -261,10 +271,14 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     campo: "Quinta do Vale",
     rounds: 3,
     tcodeReal: "10946",
+    // Os links da página da prova na FPG, as Entry Lists mais recentes (as de 26/11 e
+    // 24/11 a 02/12/2026; os inscritos do site ainda são os das de 19/11).
     extraLinks: [
       { label: "página oficial FPG", url: "https://competicoes.fpg.pt/evento/2nd-portuguese-international-u14-championship/", icon: "🏆" },
       { label: "Termos PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/2nd-Castro-Marim-Term-Of-Competition.pdf", icon: "📋" },
-      { label: "Entry List Boys 19/11 PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/Entry-List_Boys-19_11.pdf", icon: "📝" },
+      { label: "Entry List Boys 26/11 PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/Entry-List_Boys-26_11.pdf", icon: "📝" },
+      { label: "Entry List Girls 24/11 PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/Entry-List_Girls-24_11.pdf", icon: "📝" },
+      { label: "inscrições (formulário)", url: "https://forms.gle/ewfwb2gxWb26HdjQ8", icon: "🛒" },
     ],
     live: false,
     semLinksFpg: true,
@@ -284,7 +298,9 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     extraLinks: [
       { label: "página oficial FPG", url: "https://competicoes.fpg.pt/evento/2nd-portuguese-international-u14-championship/", icon: "🏆" },
       { label: "Termos PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/2nd-Castro-Marim-Term-Of-Competition.pdf", icon: "📋" },
-      { label: "Entry List Girls 19/11 PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/Entry-List_Girls-19_11.pdf", icon: "📝" },
+      { label: "Entry List Girls 24/11 PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/Entry-List_Girls-24_11.pdf", icon: "📝" },
+      { label: "Entry List Boys 26/11 PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/Entry-List_Boys-26_11.pdf", icon: "📝" },
+      { label: "inscrições (formulário)", url: "https://forms.gle/ewfwb2gxWb26HdjQ8", icon: "🛒" },
     ],
     live: false,
     semLinksFpg: true,
@@ -317,6 +333,8 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
       { label: "Termos PDF", url: "https://cdn.shopify.com/s/files/1/0562/8926/3793/files/The_Junior_Open_2026_-_Terms_of_Competition_EN.pdf?v=1790331679", icon: "📋" },
       { label: "Entry List PDF", url: "https://drive.google.com/file/d/13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf/view", icon: "📝" },
       { label: "inscrições (loja do clube)", url: "https://shop.quintadolago.com/products/quinta-do-lago-junior-open-2026", icon: "🛒" },
+      { label: "site do campo (Laranjal)", url: "https://www.quintadolago.com/en/golf/golf-courses-laranjal/", icon: "⛳" },
+      { label: "página do torneio em português", url: "https://www.quintadolago.com/pt/events/quinta-do-lago-junior-open/", icon: "🏌️" },
     ],
     live: false,
     semLinksFpg: true,
@@ -330,6 +348,9 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // tcodes PROVISÓRIOS 96601 (rapazes) e 96602 (raparigas) do clube 966 (NAU Morgado).
   // Sem categorias por idade nem regra de tees (os Termos não foram lidos).
   // Se a FPG a abrir no scoring: trocar os tcodes aqui e no JSON (ou `tcodeReal`).
+  // Horários de saída e resultados ao vivo no GolfBox (competição 5897611 do cliente
+  // 2766 «Portugal Junior Tour»: U23 Boys/Girls e U14 Boys/Girls, 3 voltas) — os links
+  // «Tee Times» e «Livescoring» da página do PJT; o 🔗 da carta abre os resultados.
   ...([["96601", "Rapazes"], ["96602", "Raparigas"]] as const).map(([tcode, sexo]): FeaturedTournament => ({
     ccode: "966",
     tcode,
@@ -341,7 +362,10 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     campo: "Morgado Golf",
     rounds: 3,
     extraLinks: [
-      { label: "página do torneio (Portugal Junior Tour)", url: "https://portugaljuniortour.pt/events/international-morgado-junior-classic", icon: "🏌️" },
+      { label: "resultados ao vivo (GolfBox)", url: "https://www.golfbox.dk/livescoring/tour/#/competition/5897611/leaderboard", icon: "📊" },
+      { label: "horários de saída (GolfBox)", url: "https://www.golfbox.dk/livescoring/tour/#/competition/5897611", icon: "⏱️" },
+      // A página do PJT do Morgado não liga aos pacotes (os do site começam na Series 2).
+      ...linksPjt("international-morgado-junior-classic", "morgado-international-junior-classic", CAMPO_NAU_MORGADO, false),
     ],
     live: false,
     semLinksFpg: true,
@@ -358,15 +382,16 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // tem ninguém com nome, só 58 lugares reservados — uma carta sem sexo, 96609).
   // Palmares: o PJT não diz que percurso (Alvor/Lagos/Praia) — o campo fica com o nome
   // do PJT e não liga a nenhum da lista. Sem regra de tees (os Termos não dizem as marcas).
+  // `slug` = endereço da prova no site do PJT; `fpg` = o da página no calendário da FPG.
   ...([
-    ["96603", "Rapazes", "Millennium International Junior Classic 2027", "2027-01-04", "Vilamoura - Millennium", "international-millennium-junior-classic"],
-    ["96604", "Raparigas", "Millennium International Junior Classic 2027", "2027-01-04", "Vilamoura - Millennium", "international-millennium-junior-classic"],
-    ["96605", "Rapazes", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic"],
-    ["96606", "Raparigas", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic"],
-    ["96607", "Rapazes", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship"],
-    ["96609", null, "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic"],
-    ["96611", "Rapazes", "Palmares International Junior Classic II 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii"],
-  ] as const).map(([tcode, sexo, nome, date, campo, slug]): FeaturedTournament => ({
+    ["96603", "Rapazes", "Millennium International Junior Classic 2027", "2027-01-04", "Vilamoura - Millennium", "international-millennium-junior-classic", "millennium-international-junior-classic", CAMPO_DOM_PEDRO],
+    ["96604", "Raparigas", "Millennium International Junior Classic 2027", "2027-01-04", "Vilamoura - Millennium", "international-millennium-junior-classic", "millennium-international-junior-classic", CAMPO_DOM_PEDRO],
+    ["96605", "Rapazes", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic", "laguna-international-junior-classic", CAMPO_DOM_PEDRO],
+    ["96606", "Raparigas", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic", "laguna-international-junior-classic", CAMPO_DOM_PEDRO],
+    ["96607", "Rapazes", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship", "vilamoura-international-junior-championship", CAMPO_DOM_PEDRO],
+    ["96609", null, "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic", "palmares-international-junior-classic", CAMPO_PALMARES],
+    ["96611", "Rapazes", "Palmares International Junior Classic II 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii", "palmares-international-junior-classic-ii", CAMPO_PALMARES],
+  ] as const).map(([tcode, sexo, nome, date, campo, slug, fpg, site]): FeaturedTournament => ({
     ccode: "966",
     tcode,
     name: sexo ? `${nome} - ${sexo}` : nome,
@@ -374,12 +399,30 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     date,
     campo,
     rounds: 3,
-    extraLinks: [
-      { label: "página do torneio (Portugal Junior Tour)", url: `https://portugaljuniortour.pt/events/${slug}`, icon: "🏌️" },
-      { label: "Termos", url: `https://portugaljuniortour.pt/events/${slug}/terms`, icon: "📋" },
-    ],
+    extraLinks: linksPjt(slug, fpg, site, true),
     live: false,
     semLinksFpg: true,
     hcpActual: true,
   })),
 ];
+
+/** Todos os links de uma prova do Portugal Junior Tour — o que o site do PJT e o
+ *  calendário da FPG têm (Mariana, 02/12/2026: «todas as páginas devem ter o máximo de
+ *  links possíveis para toda a info que existe»). O 1.º é o que o 🔗 da carta abre. A
+ *  Entry List não tem endereço próprio: é um botão da página da prova que gera o PDF na
+ *  hora. Os horários e resultados no GolfBox juntam-se à parte, quando a prova lá está. */
+function linksPjt(slug: string, fpgSlug: string, campo: { nome: string; url: string }, pacotes: boolean): NonNullable<FeaturedTournament["extraLinks"]> {
+  const PJT = "https://portugaljuniortour.pt";
+  return [
+    { label: "página do torneio e Entry List (Portugal Junior Tour)", url: `${PJT}/events/${slug}`, icon: "🏌️" },
+    { label: "Termos", url: `${PJT}/events/${slug}/terms`, icon: "📋" },
+    { label: "regulamento do PJT", url: `${PJT}/tour-info/rules`, icon: "📜" },
+    { label: "inscrição (PJT)", url: `${PJT}/register/${slug}?series=true`, icon: "🛒" },
+    ...(pacotes ? [{ label: "pacotes de alojamento (PJT)", url: `${PJT}/tour-info/packages`, icon: "🏨" }] : []),
+    { label: `site do campo (${campo.nome})`, url: campo.url, icon: "⛳" },
+    { label: "página no calendário da FPG", url: `https://competicoes.fpg.pt/evento/${fpgSlug}/`, icon: "🏆" },
+    { label: "ranking do PJT", url: `${PJT}/rankings`, icon: "📈" },
+    { label: "prémios e convites (PJT)", url: `${PJT}/tour-info/player-opportunities`, icon: "🎟️" },
+    { label: "calendário do PJT", url: `${PJT}/schedule`, icon: "🗓️" },
+  ];
+}

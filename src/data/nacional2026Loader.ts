@@ -107,6 +107,10 @@ export interface FpgAdmissions {
    *  refazer o cruzamento com a lista live (ver `crossApuradosInscritos`). */
   _apurados?: boolean;
   _apuradosBase?: FpgAdmissionPlayer[];
+  /** Lugares que a organização guardou para grupos e que ainda não têm nome, por
+   *  grupo — nas Entry Lists do Portugal Junior Tour: «PJT», «Team Finland»…
+   *  (02/12/2026). A aba Inscrições aparece também quando a lista só tem estes. */
+  reservados?: { grupo: string; lugares: number }[];
 }
 
 export interface FpgTournamentData {

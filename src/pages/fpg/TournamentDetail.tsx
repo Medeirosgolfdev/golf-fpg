@@ -230,7 +230,10 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
     };
   }, [liveActive, live.players, admissions, convocados]);
 
-  const hasAdmissions = !!effAdmissions && !effAdmissions.error && (effAdmissions.players?.length ?? 0) > 0;
+  // Também quando a lista ainda só tem lugares reservados a grupos, sem nomes
+  // (Palmares do Portugal Junior Tour, 02/12/2026: 58 reservados e 0 jogadores).
+  const hasAdmissions = !!effAdmissions && !effAdmissions.error
+    && ((effAdmissions.players?.length ?? 0) > 0 || (effAdmissions.reservados?.length ?? 0) > 0);
   const drawsByRound = useMemo(() => {
     const out = new Map<number, import("../../data/nacional2026Loader").FpgDraw>();
     if (draws) for (const [k, d] of Object.entries(draws)) {

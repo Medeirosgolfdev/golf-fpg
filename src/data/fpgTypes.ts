@@ -113,6 +113,11 @@ export interface Tournament extends BaseTournament, TournamentModel {
    *  tcode provisório (`tcodeReal` em featuredTournaments.ts): é o que a carta e
    *  o detalhe mostram e para onde apontam os links da Federação. */
   _tcodeFpg?: string;
+  /** Para onde vai o 🔗 da carta quando a prova vive com tcode provisório e ainda
+   *  não tem real (`semLinksFpg`): a página da prova no organizador — o primeiro
+   *  dos `extraLinks` do destaque. Sem isto, o 🔗 abria a classificação da FPG
+   *  com o tcode provisório, uma página que não existe (02/12/2026). */
+  _linkProva?: string;
   /** Inscrições e draws tal como vêm no JSON do torneio (CLUBES{ano}.json,
    *  fpg-nacionais-historico.json). O detalhe lê as versões `_admissions`/`_draws`. */
   admissions?: FpgAdmissions;

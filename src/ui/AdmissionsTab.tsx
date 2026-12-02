@@ -38,6 +38,7 @@ import { getTierLabel, type TierKey } from "../pages/kids2/juniorCalc";
 import ExtLink from "./ExternalLink";
 import { MUTED } from "./tableCells";
 import { useRepetentes } from "../hooks/useRepetentes";
+import { somaDe } from "../utils/mathUtils";
 import type { EdicoesDaProva, Participacao } from "./circuit/repetentes";
 
 interface Props {
@@ -525,9 +526,28 @@ export default function AdmissionsTab({
       <span className="muted">Não foi possível carregar inscrições: {admissions.error}</span>
     </div>;
   }
+  // Lugares guardados pela organização para grupos, ainda sem nome (Entry Lists do
+  // Portugal Junior Tour) — um por grupo, como na secção «Reservations» do PDF.
+  const reservados = admissions.reservados ?? [];
+  const linhaReservados = reservados.length > 0 && (
+    <div className="u-d-flex u-fwr-wrap u-gap-8px u-ai-center u-m-4px-0-6px">
+      <span title="Lugares que a organização guardou para grupos e que ainda não têm jogador">
+        {somaDe(reservados, r => r.lugares)} lugares reservados, ainda sem nome:
+      </span>
+      {reservados.map(r => <span key={r.grupo} className="chip">{r.grupo} · {r.lugares}</span>)}
+    </div>
+  );
   if (players.length === 0) {
+    const dataInicio = date ?? admissions.date ?? null;
     return <div className="detail-toolbar u-p-16px">
-      <span className="muted">Ainda não há inscritos registados.</span>
+      {reservados.length > 0 ? <>
+        <div className="lb-info-line flex-wrap u-d-flex u-ai-center u-gap-10px">
+          <span>Ainda ninguém inscrito com nome</span>
+          {dataInicio && <span>· início {fmtDatePt(dataInicio)}</span>}
+          {admissions.status && <span className="chip" title="Estado da lista">{admissions.status}</span>}
+        </div>
+        {linhaReservados}
+      </> : <span className="muted">Ainda não há inscritos registados.</span>}
     </div>;
   }
 
@@ -584,6 +604,7 @@ export default function AdmissionsTab({
           </ExtLink>
         )}
       </div>
+      {linhaReservados}
       {/* Inscrições e desistências recentes (era o aviso do painel dos Nacionais). */}
       {(recentes.length > 0 || removidos.length > 0) && (
         <div className="u-d-flex u-fwr-wrap u-gap-8px u-p-6px-12px u-bg-bg-muted u-br-radius u-m-4px-0-6px u-fs-fs-12">

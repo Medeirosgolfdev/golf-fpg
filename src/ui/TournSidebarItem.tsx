@@ -29,11 +29,16 @@ function openFpg(ccode?: string, tcode?: string) {
   );
 }
 
-function LinkBtn({ ccode, tcode, active }: { ccode?: string; tcode?: string; active: boolean }) {
-  if (!ccode || !tcode) return null;
+function LinkBtn({ ccode, tcode, active, linkProva }: { ccode?: string; tcode?: string; active: boolean; linkProva?: string }) {
+  if (!linkProva && (!ccode || !tcode)) return null;
   return (
     <button type="button"
-      onClick={e => { e.stopPropagation(); openFpg(ccode, tcode); }}
+      title={linkProva ? "Página da prova (o código é provisório — a prova ainda não está na FPG)" : "Classificação na FPG"}
+      onClick={e => {
+        e.stopPropagation();
+        if (linkProva) window.open(linkProva, "_blank", "noopener,noreferrer");
+        else openFpg(ccode, tcode);
+      }}
       className={"sidebar-fpg-link" + (active ? " active" : "")}>🔗</button>
   );
 }
@@ -55,6 +60,8 @@ export interface SidebarItemTournament {
   /** tcode REAL no scoring da FPG de uma entrada ainda com tcode provisório
    *  (`tcodeReal` em featuredTournaments.ts) — é o que a carta mostra e liga. */
   _tcodeFpg?: string;
+  /** Página da prova no organizador, para o 🔗 de uma entrada com tcode provisório. */
+  _linkProva?: string;
 }
 
 export interface TournSidebarItemProps {
@@ -117,7 +124,7 @@ export function TournSidebarItem({ t, isActive, onClick, accentColor, extraPills
         {tcodes.map(tc => (
           <span key={tc} className="gap-2 u-d-inline-flex u-ai-center">
             <TcodePill tc={tc} />
-            <LinkBtn ccode={t.ccode} tcode={tc} active={isActive} />
+            <LinkBtn ccode={t.ccode} tcode={tc} active={isActive} linkProva={t._linkProva} />
           </span>
         ))}
         <RoundPill nR={nR} />

@@ -92,6 +92,14 @@
   jogador. **«Edições anteriores» (tabela-resumo de cada ano) e «Scorecards
   anteriores» (os cartões) são DUAS abas e ficam as duas.** O `renderFull` (a página a desenhar o detalhe) SAIU de todas as páginas de torneios a 11/11/2026 (/torneios-recentes, /drive, /major, /uskids, /FPG); só o usa a grelha «Todos» dos torneios por disputar da /uskids, que não é um detalhe de torneio. A trava `scripts/detalhe-pelo-shell.test.js` não deixa voltar: o TournamentDetail só é chamado pelo shell (e pela análise BJGT), e uma página nova nunca o usa. Migrar uma página =
   comparar o texto do detalhe antes/depois em 2–3 torneios, aba a aba (tem de dar igual; esperar ~18 s antes do retrato — «⛳ O campo» e «🔮 Previsão» chegam depois, com os campos).
+- **Cada página de prova liga a TODA a informação que existe** (Mariana, 02/12/2026: «todas as
+  páginas devem ter o máximo de links possíveis para toda a info que existe»): página do
+  organizador, Termos, Entry Lists (a mais recente), inscrição, site do campo, página no calendário
+  da FPG, livescoring/horários/resultados (GolfBox, GolfGenius…), regulamento, ranking e prémios do
+  circuito — nos destaques, os `extraLinks` (`data/featuredTournaments.ts`; os do Portugal Junior
+  Tour por `linksPjt`). Antes de pôr um link, confirmar que responde (o do campo do Morgado no site
+  do PJT nem resolvia). Com tcode provisório (`semLinksFpg`), o 🔗 da carta abre o 1.º `extraLink`
+  (`_linkProva`), nunca a FPG com um tcode que lá não existe.
 - **O que a seta ↗ do Kids 2 sabe, a tabela mostra — pelo MESMO caminho** (Mariana,
   12/11/2026: «em todas as tabelas, de todas as páginas, da mesma forma que aparece a
   setinha para a página de kids2, também deve de vir de lá a info daquele jogador»). A ficha

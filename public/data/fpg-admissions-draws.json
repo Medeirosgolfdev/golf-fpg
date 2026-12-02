@@ -752388,10 +752388,24 @@
       "admissions": {
         "name": "Palmares International Junior Classic 2027",
         "date": "2027-01-22",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 0 jogadores + 58 lugares reservados (PJT 10, Team Finland 28, Team TGC 20) · inscrições até 01/01 às 18:00",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 0 jogadores + 58 lugares reservados · inscrições até 01/01 às 18:00",
         "totalInscritos": 0,
         "reservas": 0,
         "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:52 (manual)",
+        "reservados": [
+          {
+            "grupo": "PJT",
+            "lugares": 10
+          },
+          {
+            "grupo": "Team Finland",
+            "lugares": 28
+          },
+          {
+            "grupo": "Team TGC",
+            "lugares": 20
+          }
+        ],
         "players": []
       },
       "draws": {}
