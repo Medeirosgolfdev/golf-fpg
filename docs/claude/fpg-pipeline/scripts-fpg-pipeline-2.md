@@ -1,0 +1,175 @@
+# FPG — scripts do pipeline (resultados, Drive, inscrições, draws, federados, torneios recentes) — parte 2 de 3
+
+> Parte de [fpg-pipeline.md](../fpg-pipeline.md), dividido a 02/12/2026 (`9bf1e5d6`) para caber numa leitura do Claude (nenhum ficheiro passa de 30 KB). O índice das partes está nesse ficheiro.
+
+## Scripts — FPG Pipeline (continuação)
+
+### Template de torneios FUTUROS em destaque — `FEATURED_TOURNAMENTS` (2026-07-10)
+
+Generalização da injecção sintética que existia hardcoded para o Nacional 2026:
+`src/data/featuredTournaments.ts` é a config única de torneios futuros que devem
+aparecer na sidebar da FPGPage (lista geral "Todos" + secção Jovens) ANTES de
+haver resultados em pull-torneios/jovens_YYYY.json — com tabs Inscrições/Draw
+automáticas (TournamentDetail). O Nacional 2026 vive agora lá (meta importada de
+`NACIONAL_2026_META`); primeiros torneios do template novo: Amendoeira 2026
+(`179/10604-10606`, adicionados 2026-07-10 ainda só com draw).
+
+**DrivePage (2026-07-10):** o mesmo template cobre torneios Drive futuros —
+entradas com `series: "tour"|"challenge"|"aquapor"` (+ `region`) são injectadas
+na sidebar da DrivePage (useMemo `driveEntries`) em vez de /FPG/jovens; o
+detalhe Drive já usa o mesmo `TournamentDetail` (renderFull), logo tabs +
+verificação live vêm de borla. O construtor do sintético é partilhado:
+`buildFeaturedSynthetic()` + `inferEscalao`/`stripEscalaoSuffix` exportados de
+`featuredTournaments.ts`. Dedup por ccode/tcode em ambas as páginas: quando o
+torneio real chega aos ficheiros de resultados, o sintético deixa de entrar.
+
+**Prova com tcode provisório e tcode real ao mesmo tempo — `tcodeReal` (2026-11-12):**
+quando os inscritos completos só existem em listas PDF (entradas `_manual` com tcode
+provisório `9xxxx`) e a FPG abre entretanto o torneio no scoring só com parte deles
+(Castro Marim U14 2026: provisórios `000/90872` rapazes e `000/90873` raparigas; real
+`000/10946`, só com os federados portugueses), a entrada do destaque leva
+`tcodeReal: "10946"`. Efeitos: (1) o `mergeJovensWithAdmissions` não injecta a entrada
+só-inscrições do tcode real enquanto ela não tiver draws — fica UMA carta, com as
+listas completas; (2) a carta (`TournSidebarItem`, `_tcodeFpg`) e o cabeçalho do
+detalhe mostram o tcode real e os links Inscrições/Draw/Scoring da Federação apontam
+para ele (`tcodeFpg` no TournamentDetail). O federado de quem a FPG lá inscreve é o
+«federado da própria prova»: copia-se para a lista manual (mesmo nome + mesmo HCP).
+Quando o tcode real tiver draws/resultados volta a aparecer — é a altura de passar
+tudo para ele (destaque, JSON, `prova` das hcp-listas, regra de tees) e apagar os
+provisórios.
+
+**Quinta do Lago Junior Open 2026 (2026-11-12) — prova de clube só com a Entry List em PDF:**
+27-29/12/2026, Laranjal, clube 962. A FPG ainda não tinha a prova no scoring, por isso
+vive em quatro entradas `_manual` com tcode provisório «909» + escalão — `962/90912`
+(U12), `90914` (U14), `90916` (U16), `90921` (U21) — uma carta com quatro separadores.
+A lista (PDF do clube, botão «Entry List» de
+`quintadolago.com/en/events/quinta-do-lago-junior-open/`) só traz nome, sexo, categoria e
+handicap: federado/clube/nascimento vêm do `federados.json` (nome + idade + handicap e as
+listas das provas anteriores do clube); quem não tem federado leva `escalao` = a categoria
+do PDF (sem ele a regra de tees recebia «sem escalão» e dava o tee dos mais velhos) e
+`juniorId` quando o PDF escreve o nome de outra maneira. Handicap com «-» no PDF fica
+vazio, com o texto na marca (o mesmo PDF usa «+» para os plus). Tees:
+`QDL_JUNIOR_OPEN_TEE_RULE` (o «Silver» dos Termos é o «Brancas» do scoring). Actualizar a
+lista = reler o PDF e regravar `admissions.players` (quem sair vai para `saidos`).
+
+**Morgado International Junior Classic 2026 (2026-11-23) — prova do Portugal Junior Tour, não da FPG:**
+4-6/12/2026, NAU Morgado (clube 966, o das «NAU Morgado Open»), WAGR, 3 voltas. Pedido dela: primeiro na /major,
+depois «coloca isto em FPG em vez de em major» — segue o modelo do Quinta do Lago: duas entradas `_manual` com tcode
+provisório `966/96601` (rapazes) e `96602` (raparigas), uma carta com dois separadores. A lista é a Entry List em
+PDF do PJT (só nome, HCP com «+» nos plus e país, por sexo; sem categorias); 25 de 36 ligados a federados por nome +
+handicap (homónimos afastados pelo HCP), o Miguel Ferreira sem ligação. Sem regra de tees: os Termos da página carregam
+por JavaScript e não foram lidos. Pormenores no `_note` das entradas. Actualizar = reler o PDF novo e regravar
+`admissions.players`.
+
+**Edições anteriores das provas de jovens da Quinta do Lago (2026-11-12):** as edições
+de 2024 e 2025 vêm sem `escalao`, com o escalão colado ao nome («… - U12», «… - Under 14»)
+e com os mais velhos num só código («U21 & U16», «Under 18 & 16»). Em
+`pages/fpg/fpgPastEditions.tsx` o Junior Open e o Paul McGinley têm família própria
+(`deriveEscFromName`) e `escsFromName` dá à prova conjunta UMA divisão por escalão — é a
+edição anterior do Sub 16 e do Sub 21. A aba só conta as edições em que o escalão aberto
+existiu. Antes: o U12 de 2026 dizia «Sem edições anteriores com dados» e o U16 nem tinha a aba.
+A prova conjunta parte-se pela **idade que a FPG dá a cada jogador na própria classificação**
+(`player_age`, no dia da prova; `player_gender`): até ao número do escalão mais novo é desse
+(«U21 & U16»: ≤ 16 → Sub 16, o resto → Sub 21), com o lugar recalculado dentro do escalão
+(`porEscalao`). O `scrape-classif-node.js` grava agora `age` e `sex` em cada jogador
+(`mapPlayer`); as 15 provas do clube 962 já gravadas foram completadas a 12/11/2026 (leitura
+da `ClassifLST`, casadas por `scoreId`). Sem idades gravadas não se separa: a prova fica
+inteira nos dois escalões. ⚠ O dropdown `DpClassif` da página tem as classificações do clube
+(«Stroke Play U21», «Strokeplay U16», «U16 Girls»), mas a `ClassifLST` devolve sempre os 60
+com `classiforder`/`Classi` diferentes — não serve para filtrar.
+
+**Drives futuros AUTO-DESCOBERTOS (2026-07-10):** sem config manual — dois
+mecanismos em cadeia: (1) o `INCLUDE_RX` da Fonte 3 do
+`scrape-fpg-admissions-draws-node.js` ganhou `/\bdrive\s+(tour\b|chall)/i` (prefixo "chall": a FPG abrevia os nomes longos)
+e `/\baquapor\b/i`, por isso o cron `--auto-extend` (Sex/Sáb/Dom) descobre os
+torneios Drive futuros na TournamentsLST e scrapa admissions/draws; (2) a
+DrivePage auto-injecta qualquer torneio do `fpg-admissions-draws.json` cujo
+nome bata esses regex e que ainda não exista nos `drive-data-*` (série
+inferida do nome: aquapor/challenge/tour; região por
+madeira/açores/norte/tejo/sul; fallback null).
+⚠ A TournamentsLST NÃO devolve torneios futuros (confirmado 2026-07-10 via
+`scripts/probe-tournlist-future.js` — max(started_at) = hoje). A descoberta
+de futuros é a **Fonte 4** do auto-extend (`scanDriveFutureProbes`): os
+organizadores Drive alocam tcodes sequencialmente (Madeira 982: 5º=10212-16,
+6º=10227-31, 7º=10232-36), por isso sonda-se a página de admissions dos
+tcodes acima do máximo conhecido de cada ccode com ≥2 torneios drive/aquapor
+(pára após 5 misses seguidos, tecto +20); página válida entra no scope com a
+data real. ⚠ `--tcodes` com ccode explícito faz match no scope por
+(ccode,tcode) — nunca por tcode isolado (a FPG reutiliza tcodes entre clubes;
+herdar a data do clube errado gerava falsos `_suspect` que apagavam dados
+bons — caso dos Drive Challenge remarcados por mau tempo); sem entrada no
+scope o `--tcodes` usa `date: null` (sem validação _suspect). A verificação live no
+`TournamentDetail` cobre QUALQUER sintético admissions-only
+(`_sourceFile === "fpg-admissions-draws.json"`, incl. jovens auto-detectados
+da FPGPage), não só os FEATURED; `live: false` na config continua a desligar.
+
+**Checklist para adicionar um torneio futuro:**
+1. Entrada em `FEATURED_TOURNAMENTS`: `{ ccode, tcode }` chega — nome/data/campo/
+   escalão vêm do scrape; overrides opcionais (name, escalao, date, campo, rounds,
+   region, extraLinks).
+2. Entrada(s) em `scripts/fpg-admissions-scope.json` com `"date": null` (⚠ null
+   salta a validação `_suspect` — obrigatório quando a data ainda não é conhecida)
+   e `_src: "manual-jovens"`.
+3. Scrape inicial: `node scripts/scrape-fpg-admissions-draws-node.js --tcodes {ccode}:{tcode},...`
+   (o cron Sex/Sáb/Dom mantém depois; quando a data real for conhecida, preenchê-la
+   no scope para o `--since` do cron ser preciso).
+4. Sem dados scraped, a entrada da config fica dormente (não aparece nada) — o
+   `if (!ad) continue` na injecção (2) da FPGPage garante isso.
+
+**Verificação LIVE ao abrir (2026-07-10):** para torneios FEATURED ainda não
+jogados (`live !== false` e sem rondas), o `TournamentDetail` chama
+automaticamente `/api/inscricoes?ccode=X&tcode=Y` (hook
+`src/hooks/useLiveAdmissions.ts`, cache 3 min) — a tab Inscrições mostra a
+lista ACTUAL da FPG com badge `🟢 live FPG · hora · N inscritos` e diff
+"+N novos / −N saíram" face ao último scrape; se o live falhar cai no scrape
+(`💾 live indisponível`). Ambos os endpoints foram GENERALIZADOS (aceitam
+qualquer ccode/tcode, antes hardcoded 10935-10944 + club=000): função Vercel
+`api/inscricoes.js` (agora via gateway linkpage.aspx; precisa do env
+`FPG_ADMISSIONS_COOKIES` no Vercel) e middleware dev em `vite.config.ts`
+(cache key `ccode/tcode` para clubes ≠000 no `inscricoes_nacionais.json`).
+No Nacional 2026 o `live: false` está posto (evento já disputado).
+
+**scrape-classif-node.js** — Node puro (2026-04-22). Substitui `pull-torneios.js` browser-console. GET linkpage warmup + POST `classif.aspx/ClassifLST` paginado + POST `classifAgregate.aspx/ScoreCard` por jogador. Output formato compatível com `pull-torneiosNNN.json`. Scope: `scripts/classif-scope.json` (~218 torneios já processados) ou flags CLI. Workflow: `update-classif.yml` (Dom/Seg 01:00 UTC). Corre pela sessão pública (ack, sem cookies); o Secret `DATAGOLF_SCORING_COOKIES` é só fallback — ver "Quem já corre sem cookies".
+```bash
+node scripts/scrape-classif-node.js --tclub 000 --tcode 10825
+node scripts/scrape-classif-node.js --scope scripts/classif-scope.json --out public/data/pull-torneios-node.json
+node scripts/scrape-classif-node.js --scope scripts/aroeira-2026-scope.json --concurrency 2
+```
+
+**pull-torneios.js** (`scripts/_archive/browser-console/`) — Browser Console em `scoring.datagolf.pt`. **Legacy** — usar `scrape-classif-node.js` para novos torneios. Mantido como fallback para casos em que Node não funciona (e.g. ad-hoc num torneio de clube com `ccode` desconhecido). Movido da raiz para `scripts/_archive/browser-console/` em 2026-06-23.
+
+**fpg-download-whs-only.js** (`scripts/_archive/browser-console/`) — **LEGADO** (v4; substituído pelo WHS Node-puro do `fpg-scrape-node.js`). Browser Console em `scoring.fpg.pt/lists/PlayerWHS.aspx?no=52884`. Download ~2-5 min. Se a página refreshar, alterar `START_INDEX`. Movido da raiz em 2026-06-23.
+
+**Utilitários** (todos em `scripts/`):
+- `node scripts/make-scorecards-ui.js 52884` / `--all` — gera UI scorecards (= `npm run scorecards`)
+- `node scripts/enrich-players.js` → `player-stats.json`
+- `node scripts/merge-courses.js` — consolida campos duplicados
+- `node scripts/find-tcodes.js` — varre ccode/tcode, imprime torneios (movido da raiz em 2026-06-23)
+- `node scripts/validate-encoding.js` — valida encoding dos JSON
+
+### Refresh de federados (`scrape-federados-node.js`)
+
+Refresh COMPLETO de `public/data/federados.json` (~17,9k activos em 2026-09, `FedStat=9`)
+via Node puro. Substitui o antigo `scrape-federados.js` (browser console).
+Endpoint `POST /pt/FederatedsList_V2.aspx/HandicapsLST`, paginado a 100
+(200+ → HTTP 500), ~180 páginas. Apanha fotos novas (paths antigos →
+404), novos federados e mudanças de clube/HCP.
+
+```bash
+node scripts/scrape-federados-node.js                 # full refresh, grava só se mudou
+node scripts/scrape-federados-node.js --check-only    # compara sem gravar
+node scripts/scrape-federados-node.js --force         # grava mesmo sem alterações / parcial
+node scripts/scrape-federados-node.js --max-pages 5   # debug (parcial — exige --force p/ gravar)
+node scripts/scrape-federados-inativos.js             # script separado: federados-inativos.json (FedStat=7)
+```
+
+Corre pela sessão pública (gate `fedlist_v2`, sem cookies — ver "Quem já corre
+sem cookies"); as cookies (`DATAGOLF_SCORING_COOKIES` / ficheiro
+`api/.scoring-datagolf-cookies.json`) ficam só como fallback.
+Compara byte-a-byte (ignorando timestamps) e tem guardas anti-overwrite (recusa
+gravar 0 registos, run incompleto, ou perda >10% sem `--force`). Exit codes:
+**0** = actualizado, **2** = sem alterações (não é erro), **1** = erro.
+Workflow: `update-federados.yml` (Quarta 17:00 UTC).
+
+---
+

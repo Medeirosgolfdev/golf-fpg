@@ -1,0 +1,48 @@
+# Convenções de código, armadilhas conhecidas, ficheiros-chave e testes — parte 3 de 4
+
+> Parte de [convencoes-e-armadilhas.md](../convencoes-e-armadilhas.md), dividido a 02/12/2026 (`9bf1e5d6`) para caber numa leitura do Claude (nenhum ficheiro passa de 30 KB). O índice das partes está nesse ficheiro.
+
+## Armadilhas e bugs conhecidos
+
+### Críticos
+
+**Separação de pipelines USKids vs não-USKids** — Torneios não-USKids (Doral, WJGC, Greatgolf, QDL, EOWAGR) devem alimentar **apenas** os rivais via `buildAutoRivals()` (Tabela global no menu ⓘ Info da /uskids, ↗ do kids2). A tab Resultados carrega **exclusivamente** de `uskids-results.json` e `uskids_torneios_completos(1-41).json`. Este bug voltou várias vezes.
+
+**Manuel tem 4 variantes de nome + 2 contas USKids** — "Manuel Medeiros", "Manuel Francisco Medeiros", "Manuel Goulartt Medeiros", e "Manuel Francisco Goulartt De Medeiros" (este último era da **conta USKids antiga**, antes da migração para mid `630106`). Usar sempre `autoRivals.filter(d => d.isM)` (não `find()`) e fazer merge de todas as entradas. `isManuelByName()` em `src/constants/manuel.ts` já apanha as 4 variantes. Para mid USKids legacy, ver `MANUEL_PLAYER_IDS` (array) — adicionar lá o mid antigo quando validado via `scripts/verify-manuel-legacy-mid.js`.
+
+**Manuel — conta USKids antiga (legacy)** — jogou em 2023 (Real Club de Golf El Prat tcode 15573 Boys 9, gross 44, place 3) com **mid 605933** (validado 2026-05-13 via GetTournamentPlayers&f=198807 + GetMemberTournamentResults — única aparição na carreira). Conta abandonada depois desse torneio; conta nova `630106` criada para a temporada seguinte. O nome aparecia como "Manuel Francisco Goulartt De Medeiros". Histórico, confrontos H2H e progressão de escalões mergeam os dois IDs como um único jogador via `MANUEL_PLAYER_IDS = ["630106", "605933"]` em `src/constants/manuel.ts`.
+
+**O `players.json` da cache é partilhado — nunca lhe acrescentar nada** (02/11/2026) — o `loadPlayers()` devolve SEMPRE o mesmo objecto, que é também o `players` do AppContext (a /jogadores lista-o). O `loadFpgPlayersDB` (/FPG e, desde 22/10, /drive) acrescentava-lhe ~58 mil federados do `players-nationality.json` e ~40 mil `kids:*` do `juniors-links.json` (tabelas de consulta para bandeiras e setas ↗): depois de passar por essas páginas, a /jogadores mostrava ~100 mil linhas, «kids:…» incluídos, até recarregar. Agora trabalha numa cópia (e copia cada entrada antes de lhe pôr país/nascimento/sexo); teste em `src/data/__tests__/fpgPlayersDB.test.ts`. Quem precisar de mais entradas faz `{ ...players }` primeiro.
+
+**Referências estáticas a dados fora de componentes React ficam stale** — `const manuel = D_BASE.find(x => x.isM)` fora de um componente referencia dados pré-merge. Fazer lookup dentro do componente via state.
+
+**FPGPage — o torneio aberto sai só do URL** — `/FPG/torneio/{ccode}-{tcode}` → `resolveFpgTkey` sobre as entradas do CircuitShell da vista aberta → `selectedId`/`selectedDivKey`; a sidebar navega (`onSelectEntry`/`onSelectDivision`). Os dados chegam em lotes (jovens e drives antes dos pull-torneios): enquanto falta algum, um deep-link por resolver deixa o shell «a carregar» com um id sentinela (`tkeyPending`) — sem isso o shell abria o torneio por omissão e reescrevia o URL. O `selected`/`cur = displayList[selected]` e os efeitos URL↔estado (com o `skipNextStateUrlRef` anti-loop) saíram no passo 8 (21/10/2026): **não os voltar a pôr** — duas fontes de verdade deram ping-pong entre torneios e deep-links perdidos (2026-04). Estrutura completa em [paginas.md](../paginas.md#a-fpg-por-dentro-21102026-depois-dos-passos-18).
+
+**DrivePage — o torneio aberto e os filtros saem só do URL** (decisão A, 22/10/2026) — `/drive/torneio/{ccode}-{tcode}` → `resolveDriveTkey` (`src/data/drive/driveUrl.ts`) → `selectedId`/`selectedDivKey`; a query (`parseDriveQuery`) dá os filtros e os controlos navegam (`driveQueryString`). Antes havia `selectedDriveId` + `?t=` + a lista antiga `buildGroups` com três efeitos URL↔estado: o link de um torneio com várias voltas virava `…_R1`, `region`/`esc`/`year` perdiam-se ao montar (efeitos de «reset») e o caminho e o `?t=` podiam apontar a torneios diferentes. O torneio por omissão escolhe-o a página (o shell recebe sempre um `selectedId`, sentinela enquanto espera — sem isso escolhia antes das inscrições, decisão B, e desempatava pelo nome). Estrutura em [paginas.md](../paginas.md#a-drive-por-dentro-22102026-fase-1-da-reescrita-por-tipo-de-torneio).
+
+**Ficheiros que podem não existir: nunca sondar** — a /FPG e a /drive pediam `pull-torneios007…` até dois 404 seguidos e todos os meses de `drive-data`/`aquapor-data`. Hoje leem o `fpg-files-index.json` (gerado no build, `scripts/build-fpg-files-index.js`) e pedem só o que lá está. Uma série nova de ficheiros numerados → acrescentá-la ao gerador, não a um ciclo de tentativas.
+
+**Clubes em match play — «líder» e nº de jogadores** — o ficheiro do Regional de Clubes 2026 traz `playerCount: 0` e cartões de só alguns jogadores (3 de 34 no Dia 1). `clubesIndividualTournament` conta quem jogou (draws dos dois dias + confrontos, por federado; 37) e marca em `_noStrokeRankRounds` as voltas em match play ou com cartões de só parte do campo — o `ManuelResultPills` não diz «líder» nelas.
+
+### Dados
+
+- **`TabelaGlobal.TG_D`** — array manual de rivais curado independentemente (o gémeo `KIDSPage.D` desapareceu com o sunset da KIDSPage em 2026-08-06). Não "corrigir" contra outras fontes sem curadoria manual.
+- **Epochs `/Date(ms)/` da FPG = meia-noite em hora de LISBOA** (corrigido no pipeline 2026-07-02) — no horário de verão (UTC+1) o epoch é 23:00 UTC do dia anterior. Formatar com getters locais numa máquina UTC (GitHub Actions) ou com `toISOString()` em qualquer máquina dá **−1 dia** para datas de fim-Março a fim-Outubro. Fix em `lib/helpers.js`: `getPlayedAt` prefere as strings (`hcp_dateStr`/`score_dateStr`) e os fallbacks de epoch passam por `lisbonCivilDay()` (Intl em `Europe/Lisbon` → meia-noite UTC); `fmtDate` usa getters UTC. ✅ Scripts em `scripts/` corrigidos 2026-07-07 — usam agora `lisbonCivilDayStr()` (variante string do `lisbonCivilDay`, exportada de `lib/helpers.js`) sobre os epochs `started_at`: `scrape-classif-node`, `scrape-drive-node`, `scrape-jovens-node`, `scrape-crj-madeira-historico`. Os `pairings-build` (`normIsoDate`), `scrape-federados-node` (`parseNetDate` p/ birthdates) e `scrape-fpg-admissions-draws-node` (`dotNetToIsoDate`) já tinham sido corrigidos antes. `enrich-players.js` (~l.190, `dateSort`) é seguro (o `dateSort` já vem de `getPlayedAt`→`lisbonCivilDay` = meia-noite UTC do dia civil). Os `new Date().toISOString().slice(0,10)` restantes são marcadores "hoje"/"lastUpdated" (não epochs FPG) — inofensivos.
+- **scrape-drive-aquapor-v6 bug R1=R2** — v6 usava API que ignora `classifround`. v7 usa `classifAgregate.aspx/ScoreCard` — corrigido.
+- **ScorecardLeaderboard par vazio** — resolvido a 22/10/2026: com `par[]` vazio o nº de buracos vem da prop `holes` ou dos cartões (9/18), a linha PAR fica com as células vazias e os nines não mostram ±par. O `ScorecardLB` passa `holes`.
+- **(histórico, loader antigo)** KIDSdataLoader filtro 18H bloqueava 9H (El Prat 2023) e irmãos com o mesmo apelido davam falsos positivos no matching — hoje tudo isso vive no agregador canónico e no identity-matcher de `scripts/aggregator/`.
+- **lengths[] nos completos são jardas** — converter ×0.9144 para metros.
+- **⚠ POR CORRIGIR (encontrado a 19/10/2026): jardas gravadas como metros nos ficheiros GolfGenius/BlueGolf.** O `scrape-golfgenius-node.js` (~l.464) só converte quando a linha do cartão diz `Yards` — muitos cartões dizem **`Yardage`**, que não casa com `/Yards/`, e as jardas ficam em `meters`. Confirmado: Reid 2026 grava 6198 (são jardas → 5667 m, CR 71,1/134), Reid 2025 6434 jd = 5883 m; também `optimist*`, `orangebowl_*`, `coc_*` e os `brjgt*` do BlueGolf (Flamingos 5295 jd = 4842 m). Evian, Faldo Madeira e GolfBox estão bem (já em metros). Fix: aceitar `Yardage`/`Yds` na detecção, regravar só os ficheiros cuja fonte era jardas (×0,9144) e correr `build-major-catalog.js` + `aggregator/index.js`. Os metros certos de cada prova estão em `docs/torneios-intl-2027/fichas.json`.
+- **strokes[] tem sempre 18 posições** — em torneios 9H, posições não jogadas = 0. Filtrar zeros.
+- **applyResultOverrides (Marco Simone 2026 Boys 11)** — Manuel foi marcado IE (Ineligible) pela USKids porque não confirmou o scorecard da R1 (avisou depois → penalidade aplicada). O site mostra o score **oficial com penalidade** (R1=91 com hole 5=10, R2=79), não o score jogado (R1=86 com hole 5=5, R2=79). Detalhe completo no comentário do override em `src/pages/USKIDSPage.tsx::applyResultOverrides`.
+- **applyResultOverrides()** — em USKIDSPage.tsx, injeta resultados do Manuel quando marcado como WD/IE nos dados.
+- **Dados de 9 buracos** — torneios USKids local tour de 9 buracos geravam scores negativos impossíveis. Resolvido validando completude do scorecard (`grossStrokes >= holes`).
+- **Duplicados normCountry** (histórico, resolvido) — duplicados em `normCountry` (hoje em `utils/flagUtils.ts`) + `TW:"Taiwan"` duplicado no KIDSdataLoader causavam warnings Vite.
+
+### Ambiente
+
+- **iOS copy-paste** — copiar código no mobile substitui aspas rectas por aspas tipográficas curvas → rebenta esbuild. Descarregar ficheiros do desktop.
+- **Cross-page linking** — `↗ Kids` links em USKIDSPage abrem `/kids#EncodedPlayerName` em novo tab; `/kids` redirige para `/kids2` preservando o hash, e o KIDS2Page resolve-o (`resolveToId`: id canónico → memberId → fed → normName/aliases).
+
+---
+

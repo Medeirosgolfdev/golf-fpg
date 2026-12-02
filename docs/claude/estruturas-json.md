@@ -13,7 +13,7 @@
 > FpgDraw, tournamentDate, hideCols, clubLabel, results }` e os totais `totals: {
 > players, parPerRound, tournamentDate, notice, extra }`. Tipos em
 > `src/data/model/types.ts` e `src/ui/circuit/types.ts`; regras em
-> [convencoes-e-armadilhas.md](convencoes-e-armadilhas.md#modelo-comum-srcdatamodel).
+> [convencoes-e-armadilhas.md](convencoes-e-armadilhas/convencoes-de-codigo-2.md#modelo-comum-srcdatamodel).
 
 ### pull-torneiosNNN.json / drive-data.json / aquapor-data.json (formato "fpg-pull")
 

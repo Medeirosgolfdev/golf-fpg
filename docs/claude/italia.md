@@ -143,7 +143,7 @@ juvenil da /fig e da /rfeg) — melhorar uma melhora as outras.
 ## Kids 2 (02/11/2026)
 As provas da /fig entram no Kids 2 pela fonte `fig` do agregador (89 provas, ~1440 jogadores;
 o Durando passou de 8 provas italianas pelo EGR para as 15). Regras do casamento e números em
-[kids2-agregador.md](kids2-agregador.md#fonte-fig--itália-02112026). Nomes, país, chave da
+[kids2-agregador.md](kids2-agregador/fonte-dgv-alemanha-2026-10-10.md#fonte-fig--itália-02112026). Nomes, país, chave da
 prova e ano de nascimento vivem em `src/data/federgolf/nomes.ts` (sem imports de valores:
 o agregador lê-o com o Node).
 

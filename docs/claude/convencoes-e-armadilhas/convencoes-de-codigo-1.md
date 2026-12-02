@@ -1,0 +1,75 @@
+# Convenções de código, armadilhas conhecidas, ficheiros-chave e testes — parte 1 de 4
+
+> Parte de [convencoes-e-armadilhas.md](../convencoes-e-armadilhas.md), dividido a 02/12/2026 (`9bf1e5d6`) para caber numa leitura do Claude (nenhum ficheiro passa de 30 KB). O índice das partes está nesse ficheiro.
+
+## Convenções de código
+
+### CSS e cores
+
+- **Todas as cores passam por `tokens.css`** — nunca hardcodar hex nos componentes.
+- `colors.ts` espelha os tokens para uso em JS/TS (recharts, arrays de dados). Alterar primeiro em `tokens.css`, depois actualizar `colors.ts`.
+- Cores das fontes das páginas de circuito (pill «Fonte» da sidebar do CircuitShell, «Internacionalizações»): `tokens.css` §11c (`--color-major`, `--major-src-*`, `--ffg-src-*`, `--rfeg-src-*`) e `C.major`/`C.majorSrc`/`C.ffgSrc`/`C.rfegSrc` no `colors.ts`. As páginas usam o **hex do `C`**, não `var()`: o shell escolhe o texto preto/branco da pill pelo hex (`fgFor`) e com `var()` dava sempre branco (o Optimist, dourado, tem texto preto). `scripts/circuit-source-colors.test.js` parte se `tokens.css` e `colors.ts` divergirem (21/10/2026).
+- Páginas de circuito (FFG, RFEG, BJGT, Doral, GJGL) sem `style={{}}` desde 21/10/2026: as classes estão no fim do `App.css` («Páginas de circuito»). Ao trocar um inline por classe, atenção à especificidade — um inline ganha a tudo, a classe não: `.dtable th` alinha à esquerda (daí `.dtable th.th-c`), `.sc-table-modern .meta-row td` impõe a cor (daí `.sc-table-modern .meta-row td.c-danger`), e o `.chip` encolhe no telemóvel (daí `.chip.chip-round` com tamanho).
+- **Cor por série da /drive** (decisão C, 22/10/2026): tokens `--drive-tour`/`--drive-challenge`/`--drive-aquapor` (`tokens.css`) e classes `.drive-serie-{série}` (definem `--drive-serie`), `.badge-serie.drive-serie`, `.drive-cal-pill.is-next` (fundo/borda por `color-mix`). Nunca `cor + "18"`: com `var(--…)` não é CSS válido (o fundo da pill «próximo» e do badge da série desapareciam no Tour e no AQUAPOR). Guarda: `src/data/drive/__tests__/driveColors.test.ts`.
+- **Excepção intencional:** `OverlayExport.tsx` usa cores hardcoded porque `html-to-image` não suporta CSS custom properties — documentado com comentário no cabeçalho.
+- `--pill-intl-bg: #00FF00` (verde néon, usado por `.p-intl`) é **intencional** — não "corrigir".
+- `src/design-system.html` documenta visualmente todas as classes CSS.
+
+### Scorecard — semântica de cores
+
+| Score | Cor | Token |
+|-------|-----|-------|
+| Eagle | Âmbar `#f59e0b` | `--score-eagle` |
+| Birdie | Vermelho `#dc2626` | `--score-birdie` |
+| Par | Transparente/branco | — |
+| Bogey | Azul `#bfdbfe` cantos rectos | `--score-bogey` |
+
+Na barra de distribuição de scores o segmento de par deve ser branco/transparente, **não** o token `--score-par-seg` (verde; classe `.seg-par`). ⚠ Hoje só o `kids2/components/ScoringDistribution.tsx` segue a regra: o `ui/HoleStatsSection.tsx` e o `kids2/components/AnaliseSection.tsx` ainda pintam o par de verde.
+
+### Componentes
+
+- **`SexBadge.tsx` — NUNCA usar símbolos Unicode ♂ ou ♀ na UI.** Usar sempre `<SexBadge sex="M" />` ou `<SexBadge sex="F" />`. O badge é um círculo/pill com as cores oficiais do projecto (`--badge-male` / `--badge-female`). Isto aplica-se a legendas, labels, cabeçalhos de tabelas, contadores, tooltips — em TODO o lado onde seria tentador escrever ♂/♀ para indicar sexo.
+- ⚠⚠⚠ **REGRA ABSOLUTA — TODAS as tabelas têm de ser ordenáveis por CLIQUE NO CABEÇALHO.** Sem excepções. Independente de número de linhas, tipo de página, ou contexto. Se vais criar uma tabela (ou ajustar uma existente) e NÃO tens as colunas sortable, **estás a violar a regra do projecto — revê antes de commitar**. Ferramentas obrigatórias:
+  - Hook `useSort` de `src/hooks/useSort.ts` — gere `sortKey`/`sortDir`/`toggleSort`.
+  - Componente `SortableHdr` de `src/ui/SortableHdr.tsx` para os `<th>` clicáveis com seta (↑/↓/↕).
+  - Exemplo canónico: `const { sortKey, sortDir, toggleSort } = useSort<"pos"|"nome"|"hcp">("pos")` + `<SortableHdr k="pos" sortKey={sortKey} sortDir={sortDir} onSort={toggleSort}>#</SortableHdr>`.
+  - Quando renderizas via `ScorecardLeaderboard` a pos/nome/gross/toPar são ordenáveis com `sortable={true}`. **Mas colunas custom em `prefixHeaderCells`/`postScorecardHeaderCells` não são ordenáveis automaticamente** — tens de ordenar os rows manualmente antes de passar (com useSort + sort do array + SortableHdr nos headers custom). Ver `AdmissionsTab.tsx` e `DrawTab.tsx` como referência actual.
+- `PillBadge.tsx`: usa classes CSS (`p`, `p-sm`, `p-muted`, `p-tourn`, `p-sub10`, `p-sub12`, `p-sub14`); a excepção são as cores das pills de ronda e de tcode (`PILL_ROUND`/`PILL_TCODE`, inline — o `PILL_ROUND` também é usado pela `DrawsPage`). `RoundPill` exportado para pills de rondas.
+- Toggles de scorecard: usar `<span>`, não `<button>` (o styling default do browser sobrepõe o CSS).
+- Hooks partilhados: `useIsMobile.ts`, `useMasterDetail.ts`, `SidebarToggle.tsx` para sidebar unificada; o layout é o `MasterDetail` (`src/ui/MasterDetail.tsx`: `<MasterDetail md={md} sidebar={…}>detalhe</MasterDetail>`).
+- **Componentes únicos (consolidação de 2026-10-17)** — antes de escrever uma tabela, ver se já existe:
+  - Inscrições: `AdmissionsTab` (aceita overrides por jogador: `dob`, `country`, `escalao`, `teeName`, `tags`). No CircuitShell a divisão entrega `admissions` (formato `FpgAdmissions`).
+  - Draws: `DrawTab`. Fontes de fora convertem para `FpgDraw` (USKids `uskidsDrawToFpg`, LGPIDF `lgpidfDraws`, GolfGenius FFG `ggDrawToFpgDraw`, MAJOR `jobDrawsToFpg` (`data/major/jobFile.ts`), Espanha `rfegRoundDraw` (`data/rfeg/roundDraw.ts`, desenhado pelo `DrawSaidaView`)); no CircuitShell vão em `roundDraws`. As quatro de fora (LGPIDF, GG, MAJOR, Espanha) montam o draw no construtor único `buildFpgDraw` (`src/data/intlDraw.ts`): flights + o que o tee sheet traz + o enriquecimento por nome (`indexByName`, com as chaves e a regra «1.º/último ganha» de cada fonte); `groupConsecutive` faz os flights das fontes que dão uma linha por jogador (21/10/2026).
+  - Filtros de jogadores: `PlayerFilterBar.tsx` — `PlayerFilterBar` (jogadores FPG do ScorecardLB) e `RowsFilterBar` + `filterRows` (linhas `MultiRoundRow`/Inscrições/Draw/Scorecards combinado), a mesma `FilterBarView`.
+  - Scorecards de todas as voltas: `AllRoundsScorecardLB` desenha na `ScorecardLeaderboard`.
+  - Só totais (sem buraco a buraco) — EGR, WAGR, GJGL, LGPIDF, NextCaddy (Liguillas), Itália por completar: **um só caminho** (02/11/2026, pedido da Mariana). A divisão traz `totals` (`TotalsPlayer`, em `data/model/types.ts`) e o CircuitShell converte-os com `totalsDivisionView` (`ui/circuit/divisionPieces.tsx`) numa prova `format: "totals"` do `TournamentDetail`: o MESMO Resumo (e R1/R2…) das provas com cartões, sem Scorecards; as colunas próprias (`extra`: pontos WAGR) são colunas extra do Resumo e o `notice` vai por cima. A `TotalsResumo` foi apagada. No `MultiRoundLeaderboard`, os contadores 🦅🐦=■ só aparecem com buracos, e o ±Par só quando alguém o tem. Os destaques de live scoring do NextCaddy (sem pancadas) são uma `RankingTable` no `customResults`. No MultiRoundLeaderboard quem não tem gross fica sem posição (antes ficavam todos «1.º» empatados).
+  - Rankings com circuito de eventos: `ui/ranking/RankingPage` (`RankingPage`, `RankingList`, `RankingTable`, `RankingDetail`) — a página só dá configuração e colunas.
+  - **Rankings = capacidade `ranking` do CircuitShell** (22/10/2026, `ui/circuit/CircuitRanking.tsx`): `CircuitConfig.ranking = circuitRanking({ key, label, rows(ctx), table, views, header, detail, seasonTitle })`. O shell desenha um botão na barra (ou uma opção no menu Info com `inInfoMenu`) e a vista com `CircuitRankingView`: as linhas saem de `rows({ entries: visíveis, scope: "view" })` — os filtros da página e do shell já estão nas entradas —, a tabela é a `RankingTable` (ordenável por clique; `table` pode ser função das linhas, para a coluna «#» por pontos), `views` dá vistas alternativas (a /drive: Tabela/Ranking/Evolução) e `detail` o detalhe de uma linha. Com `seasonTitle`, a aba «Época» de cada torneio abre com a mesma tabela só com as etapas da época (`scope: "season"`, `division` = escalão aberto). Quem tem o ranking num ficheiro com filtros próprios dá só `render` (EGR/WAGR, via `RankingPage`, sem mudar o ecrã). A /drive: `src/pages/drive/driveRanking.tsx` (pontos de `constants/drivePoints.ts` pelo `buildSub12Data`, sempre com o campo todo do torneio original — nunca com as cópias da «Classificação» por escalão).
+  - Evolução ano-a-ano: `ui/evo.tsx` (`EvoSummary`, `tagEvo`, `makeEvoCols`).
+  - Provas de fora da FPG: `intlScorecardOptions({...})` (`src/data/intlScorecard.ts`) e `buildFPGTournament()` (`src/data/intlTournament.ts`) — usado por TODAS as fontes de fora (BlueGolf, Doral, GJGL, BJGT, MAJOR/JobFile, FFG portal e GolfGenius, LGS, NextCaddy, RFEGolf, mitarjeta, golfdirecto; 21/10/2026). O que difere entre fontes entra por opção explícita: cartão por volta (`card`), `startHole`, `extra` da volta/jogador/torneio, `keepNoRounds`, `raw` (dados tal como vêm), `wd`/`isPortuguese` (`null` = sem marca) — nunca uma cópia do construtor. **Sem par oficial fica sem par** (decisão de 22/10/2026): `parOrNone` devolve o par da fonte ou `[]`; o `PAR_INVENTADO` (4×18 em LGS, NextCaddy, RFEGolf PDF, golfdirecto e GJGL) e o par «chato» do JobFile (total−toPar repartido pelos buracos) saíram. No MAJOR o par TOTAL de uma volta continua (é real: total − toPar) e dá o ±par; por buraco fica vazio. Sem par: `ScorecardLB`/`useAllRoundsData`/`AccumulatedLB` não contam 🦅/🐦/=/■ nem dão ±par por buraco ou por volta (só com o par total real e o cartão inteiro), a linha de info não diz «Par N», o `expandMultiRound` não faz `gross − 0` (o total fica com o ±par da fonte), o `fillBlankHoles` não reparte buracos em falta e o NextCaddy não deriva CR/Slope (sem SD). O que é IGUAL entre os conversores vive em `src/data/intlCommon.ts`: `intlCountryCell` (bandeira + país), `holesOf` (9/18 pelo tamanho do par), `dobLookupByName`, os tipos `DobLookup`/`HcpLookup` e `isNoCardGross` (gross ≥ 900 = «sem cartão», decisão de 22/10/2026: o `buildFPGTournament` tira essas voltas — o jogador fica WD — e um total ≥ 900 fica sem total, ±par nem posição; as provas só com totais, o `DrawTab`, o LGS (`isLgsCard`, que antes só cortava a partir de 999), o BlueGolf e o Doral usam a mesma função). **Destaque PT = `isPtCountry`** (PT, PRT, POR, Portugal; decisão de 22/10/2026) em todas as fontes e draws: o `buildFPGTournament` aplica-o ao `country` do jogador (já não há `isPortuguese: null` nem `country === "PT"`); em Espanha o país dos resultados sem país (RFEGolf PDF, mitarjeta) vem das listas de inscritos (`rfegPaisLookup`, `rfeg/flags.ts`) e o LGS com gémeo RFEGolf vai buscar aos inscritos do gémeo o país de quem não tem bandeira (`lgsWithTwinCountries`, `divisionData.ts`). A FFG soma a lista de excepções por nome (`isPT`/`isPTByName`, `utils/ptPlayers.ts` — Ricardo Castro Ferreira, PT federado em França): vale mesmo com bandeira FR, por isso não é um recurso para país em falta; fica na FFG (leaderboards, draws GG/LGPIDF e match play) e, desde 20/11/2026, na USKids (resultados, Draw e Inscrições: Benji Botham FPG 59860 e Zeyn Lababedi FPG 55498, que jogam em Portugal com bandeira GB, e Ziyang Guo FPG 57904, Estoril, bandeira CN — a bandeira fica a da fonte, só a linha é destacada). **Escalão de Espanha = `escaloEsForPlayer`** (coorte de ano = ano do torneio − ano de nascimento; sem nascimento, a categoria) em todas as fontes de Espanha, golfdirecto incluído desde 22/10/2026 (o `escalaoFromCategory` do fcgAdapter, com idade exacta, saiu); o nome da categoria da prova lê-se com `escaloEsFromCategory` (`rfeg/escalao.ts`: «SCR Inf Mas», «SCR Cad Fem», «SCR Alv Mas», «ALEVÍ», «BENJAMÍ», «Sub-12», «SUB16»…; duas categorias como «GP CAD-INF» → nada). As letras soltas do `catEdad` (B, I, A, C, J, M, S, Mid, P+) NÃO se interpretam — não se sabe o que querem dizer. A normalização de nomes DIFERE entre fontes e fica em cada conversor até decisão da Mariana.
+  - CircuitShell: abas próprias de uma divisão em `extraSections`. Com `renderFull` (TournamentDetail), as abas da página vão em `leadingTabs`/`extraTabs` e a aba inicial sem `?tab=` em `defaultTab` (os Clubes da FPG abrem em «Grupos», 21/10/2026). **Desde 11/11/2026 o `renderFull` está a sair**: a página declara `detail` (`CircuitDetailSpec`, com os mesmos `leadingTabs`/`extraTabs`/`defaultTab`) e o shell monta o TournamentDetail e junta as abas comuns — ver o CLAUDE.md e a trava `scripts/detalhe-pelo-shell.test.js`.
+  - Match play: `ui/circuit/MatchplayView` (formato `MatchplayFile`) — brackets ETC/FFG/Taça da Federação e o 3-way dos Clubes (`sides`, `playerRefs`, `pendingNote`, prop `roundPicker`; adaptador `data/clubesMatchplayAdapter.ts`). Classificação de equipas por pontos (categoria × dia): `ui/circuit/TeamPointsStandings` (21/10/2026).
+- Datas/idades/bandeiras em `utils/`: `dateParts`, `ageAtDate`, `birthYearOf`, `todayIso`, `fmtDateRangePt`, `shortDateSlash` (`format.ts`); `flagOrEmpty`, `clubFlagPrefix`, `isPtCountry` (`flagUtils.ts`); `normLoose`/`normName` (`normName.ts`).
+- `Toolbar.tsx` exporta `Toolbar`, `ToolbarTitle`, `ToolbarMeta`, `ToolbarSep`.
+- `scoreDisplay.ts`: `scClass()`, `toParClass()`, `toneClass()` (tom bom/mau em classe `.tone-*`), `tpColorDark()`, `SC` (cores semânticas em `var(--…)`, definidas no próprio `scoreDisplay.ts` — não é o `C` de colors.ts).
+- `mathUtils.ts`: `zTier()` (único sítio dos níveis por z-score; a Tabela global tinha limiares próprios até 21/10/2026), `getTrend()`, `getAvgZ()`, `linearSlope()`, `toggleArr()`.
+- `format.ts`: `fmtToPar()` (usar em vez de `fmtTp2`/`fmtTP2` locais), `sortArrow()`, `MONTHS_PT` (abrev.), `MONTHS_PT_FULL` (lowercase), `MONTHS_PT_LONG` (Title Case), `MONTH_MAP`.
+- `constants/manuel.ts`: `MANUEL_FED`, `MANUEL_BIRTH_YEAR`, `isManuel()`, `escalaoManuelParaData()`, `MANUEL_KNOWN_TIDS`.
+- `constants/config.ts`: `TORNEIOS_CONFIG` (10 torneios FPG), `TIER_L`, `TR_I` (labels e ícones de tier).
+- CSS `.tab-under` + `.active`: tabs com underline (substitui `tabStyle()` inline).
+
+### Features novas em JogadoresPage (2026-04-15)
+
+- **Modal scorecard** no `FederadoOnlyDetail` — clicar em qualquer ronda da
+  tabela abre modal com grelha hole-by-hole estilo oficial: `sc-score` +
+  `scClass(gross, par)` + halftotal F9/B9 + `fmtToPar()`. Fetch via
+  `getScorecard(round.id, scoring_type_id, competition_type_id)` de `datagolfClient.ts`.
+- **Preset 🧒 Jovens** (pill rotulada na `JogadoresToolbar`) — filtra todos os
+  Sub-* (Sub-10 a Sub-21) de uma vez e mostra KPI grid por escalão (total +
+  distribuição por sexo com `SexBadge`).
+- **Sidebar sem tecto** — rendering progressivo (`SIDEBAR_CHUNK = 300`), ver
+  "Sidebar de JogadoresPage — sem tecto fixo".
+- **Erro expansível** no `FederadoOnlyDetail` com `<details>` — mostra
+  mensagem COMPLETA (antes truncava a 80 chars e escondia parte crítica do
+  fallback).
+
