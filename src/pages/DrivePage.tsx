@@ -30,7 +30,7 @@ import { todayIso } from "../utils/format";
 import CircuitShell from "../ui/circuit/CircuitShell";
 import { buildDriveEntries, DRIVE_CONFIG } from "../data/drive/driveCircuitData";
 import { loadDriveAdmissions, loadDriveDataProgressive, loadDriveEquipas } from "../data/drive/driveLoader";
-import { attachDriveAdmissions, buildDriveSource, driveDefaultYear, filterDriveSource, type DriveAdmissionsIndex, type DriveSeries } from "../data/drive/driveSource";
+import { attachDriveAdmissions, buildDriveSource, driveDefaultYear, driveEntradaPorOmissao, filterDriveSource, type DriveAdmissionsIndex, type DriveSeries } from "../data/drive/driveSource";
 import {
   driveDivTkey, driveFiltersForTkey, driveTournamentMatches, driveQueryString, driveRepDivision, legacyDriveT, parseDriveQuery,
   resolveDriveTkey, type DriveUrlState,
@@ -182,8 +182,8 @@ function DriveContent() {
   const availYears = useMemo(() => yearsOf(series), [yearsOf, series]);
 
   // Ano do URL só se existir na série (um `year` de outra série é ignorado, sem
-  // reescrever o URL); por omissão o do próximo torneio (driveDefaultYear) — o
-  // mesmo que o filterDriveSource usa para a lista.
+  // reescrever o URL); por omissão o do torneio mais recente com gente
+  // (driveDefaultYear) — o mesmo que o filterDriveSource usa para a lista.
   const yearFilter = st.year && (availYears.length === 0 || availYears.includes(st.year)) ? st.year : null;
   const activeYear = yearFilter ?? driveDefaultYear(ofSeries(series)) ?? availYears[0] ?? null;
   const escLookup = useMemo(() => buildEscLookup(pdb, data?.tournaments ?? []), [pdb, data]);
@@ -263,12 +263,12 @@ function DriveContent() {
   // torneio por omissão (escolhia-se e reescrevia-se o URL).
   const tkeyPending = !shellSel.id && (!!legacyT || (!!urlTkey && tkeyDone !== urlTkey));
   // Por omissão (sem torneio no URL, ou o do URL escondido pelos filtros): o
-  // mais recente/próximo — o primeiro por data, na ordem da lista (é a página
-  // que escolhe, não o shell, que desempata pelo nome).
+  // mais recente que já tem gente (resultados ou inscritos), nunca um só
+  // anunciado — `driveEntradaPorOmissao`, a mesma regra do ano. É a página que
+  // escolhe, não o shell, que desempata pelo nome.
   useEffect(() => {
     if (!ready || shellSel.id || tkeyPending || driveEntries.length === 0) return;
-    const latest = [...driveEntries].sort((a, b) => (b.dateStart || "").localeCompare(a.dateStart || ""))[0];
-    goTkey(driveDivTkey(driveRepDivision(latest)));
+    goTkey(driveDivTkey(driveRepDivision(driveEntradaPorOmissao(driveEntries) ?? driveEntries[0])));
   }, [ready, shellSel.id, tkeyPending, driveEntries, goTkey]);
 
   const inYear = (t: Tournament) => !activeYear || t.date?.startsWith(activeYear);

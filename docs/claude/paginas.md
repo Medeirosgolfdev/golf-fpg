@@ -79,6 +79,14 @@
   escolhia antes o penúltimo. Teste com os dados reais:
   `src/data/drive/__tests__/driveOpenLatest.realdata.ts` (o `realDataFetch.ts` põe o
   `fetch` a ler `public/data`).
+  **Qual abre (02/12/2026):** o mais recente que já tem gente — resultados ou
+  inscritos (`driveEntradaPorOmissao`, `src/data/drive/driveSource.ts`; o ano por
+  omissão, `driveDefaultYear`, é o dele). Os torneios só anunciados, sem ninguém,
+  nunca passam à frente: a regra de 30/10 («o ano do próximo torneio») saltava para
+  2027 mal passava o último Challenge de 2026 e abria o de 27/02/2027 com 0
+  jogadores. Num ano escolhido à mão em que ninguém tem gente, abre o próximo por
+  jogar. Os testes com dados reais correm com o dia de hoje: verificam a regra,
+  nunca um ano fixo (o antigo esperava 2026 no Challenge e falhou a 02/12/2026).
 
 - **O URL é a única fonte de verdade (decisão A, 22/10/2026;
   `src/data/drive/driveUrl.ts`)** — como a /FPG: o torneio E o escalão abertos

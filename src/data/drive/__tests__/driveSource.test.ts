@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
-import { attachDriveAdmissions, buildDriveSource, driveDefaultYear, filterDriveSource, inferDriveRegion, type DriveAdmissionsIndex } from "../driveSource";
+import { attachDriveAdmissions, buildDriveSource, driveDefaultYear, driveEntradaPorOmissao, filterDriveSource, inferDriveRegion, type DriveAdmissionsIndex } from "../driveSource";
+import { buildDriveEntries } from "../driveCircuitData";
 import type { Tournament } from "../../fpgTypes";
 
 const T = (o: Partial<Tournament>): Tournament => ({ ccode: "988", tcode: "1", name: "x", date: "2026-01-01", series: "tour", players: [], playerCount: 0, ...o } as Tournament);
@@ -31,12 +32,34 @@ describe("driveSource", () => {
     expect(filterDriveSource(src, { series: "all", year: null, region: null }).map((t) => t.tcode)).toEqual(["b"]);
     expect(filterDriveSource(src, { series: "tour", year: "2025", region: "norte" }).map((t) => t.tcode)).toEqual(["c"]);
   });
-  it("ano por omissão = o do próximo torneio; sem nenhum por jogar, o mais recente", () => {
-    const src = [T({ date: "2026-10-25" }), T({ date: "2026-11-07" }), T({ date: "2027-01-23" }), T({ date: "2027-02-27" })];
-    expect(driveDefaultYear(src, "2026-10-30")).toBe("2026");  // a final de 07/11 antes da época 2027
-    expect(driveDefaultYear(src, "2026-12-01")).toBe("2027");
-    expect(driveDefaultYear(src, "2027-06-01")).toBe("2027");
+  it("ano por omissão = o do torneio mais recente com gente (resultados ou inscritos)", () => {
+    const jogou = [{ name: "J" }] as never;
+    const inscritos = (n: number) => ({ players: Array.from({ length: n }, (_, i) => ({ fed: String(i) })) }) as never;
+    const src = [T({ date: "2026-10-25", players: jogou }), T({ date: "2026-11-07", _admissions: inscritos(67) }), T({ date: "2027-01-23" }), T({ date: "2027-02-27" })];
+    expect(driveDefaultYear(src, "2026-10-30")).toBe("2026");  // a final de 07/11 (só inscritos) antes da época 2027
+    // 02/12/2026: passado o último de 2026, os de 2027 só anunciados não passam à frente
+    expect(driveDefaultYear(src, "2026-12-02")).toBe("2026");
+    // abertas as inscrições do 1.º de 2027, passa a 2027
+    expect(driveDefaultYear([src[0], src[1], T({ date: "2027-01-23", _admissions: inscritos(5) }), src[3]], "2027-01-10")).toBe("2027");
+    // sem nenhum com gente: o próximo por jogar; sem nenhum por jogar, o mais recente
+    expect(driveDefaultYear([T({ date: "2026-11-07" }), T({ date: "2027-01-23" })], "2026-12-02")).toBe("2027");
+    expect(driveDefaultYear([T({ date: "2025-05-01" }), T({ date: "2026-01-01" })], "2026-12-02")).toBe("2026");
     expect(driveDefaultYear([], "2026-10-30")).toBeNull();
+  });
+  it("torneio aberto por omissão: o mais recente com gente; num ano só anunciado, o próximo", () => {
+    const ch = (date: string, tcode: string, o: Partial<Tournament> = {}) => T({ series: "challenge", tcode, date, name: `Torneio Drive Challenge ${tcode}`, ...o });
+    const src = [
+      ch("2026-11-29", "1", { players: [{ name: "J" }] as never }),
+      ch("2026-12-01", "2", { _admissions: { players: [{ fed: "1" }] } as never }),
+      ch("2027-01-23", "3"),
+      ch("2027-02-27", "4"),
+    ];
+    const abre = (year: string | null, today: string) =>
+      driveEntradaPorOmissao(buildDriveEntries(filterDriveSource(src, { series: "challenge", year, region: null })), today)?.dateStart;
+    expect(abre(null, "2026-12-02")).toBe("2026-12-01");   // nunca o de 27/02/2027 com 0 jogadores
+    expect(abre("2027", "2026-12-02")).toBe("2027-01-23"); // 2027 escolhido à mão: o próximo, não o mais distante
+    expect(abre("2026", "2027-03-01")).toBe("2026-12-01");
+    expect(driveEntradaPorOmissao([], "2026-12-02")).toBeUndefined();
   });
   it("AQUAPOR: o «S» das Senhoras recebe as voltas das inscritas do torneio principal", () => {
     const pl = (fed: string, grossTotal: number, pos: number) => ({ scoreId: fed, fedCode: fed, name: "J" + fed, grossTotal, pos, toPar: 0 });

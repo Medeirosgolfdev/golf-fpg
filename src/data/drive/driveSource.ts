@@ -4,6 +4,7 @@
  * jogar (sintéticos) + o provisório da Final fundido com o real. Sem React.
  */
 import type { Tournament } from "../fpgTypes";
+import type { CircuitEntry } from "../../ui/circuit/types";
 import type { FpgTournamentData } from "../nacional2026Loader";
 import { FEATURED_TOURNAMENTS, buildFeaturedSynthetic } from "../featuredTournaments";
 import { isAquaporSenhoras, mergeDrivePlaceholders, stripEscalaoFromName } from "./driveCircuitData";
@@ -140,13 +141,42 @@ export function preencherSenhorasAquapor(src: Tournament[]): Tournament[] {
   });
 }
 
-/** Ano por omissão (decisão B: abrir o mais recente/próximo): o do próximo
- *  torneio, de hoje para a frente; sem nenhum por jogar, o mais recente. Assim
- *  a época seguinte já anunciada (Challenge de Jan/Fev 2027, ainda sem
- *  inscritos, chegou a 30/10/2026) não passa à frente da final que está para vir. */
+/** Um torneio «tem gente» quando já tem resultados ou inscritos. Os que a FPG
+ *  só anunciou (a época seguinte, ainda sem inscrições) não têm. */
+export function driveTemGente(t: Tournament | undefined): boolean {
+  return (t?.players?.length ?? 0) > 0
+    || (t?._admissions?.players?.length ?? 0) > 0
+    || (t?._admissions?.totalInscritos ?? 0) > 0;
+}
+
+/** O que a /drive abre por omissão (decisão B: o mais recente/próximo) — o
+ *  torneio MAIS RECENTE QUE JÁ TEM GENTE (resultados ou inscritos): o próximo
+ *  logo que abrem as inscrições, até lá o último jogado. Os anunciados sem
+ *  ninguém nunca passam à frente: a 30/10/2026 os Challenge de Jan/Fev 2027
+ *  chegaram sem inscritos e a página abria o de 27/02/2027 com 0 jogadores; a
+ *  regra de então («o ano do próximo torneio») voltou a fazê-lo a 02/12/2026,
+ *  mal passou o último Challenge de 2026. Sem nenhum com gente (um ano só
+ *  anunciado, escolhido à mão): o próximo por jogar; sem nenhum, o mais recente.
+ *  Empates na data: o primeiro, na ordem da lista. */
+function escolherPorOmissao<T>(xs: T[], dataDe: (x: T) => string, temGente: (x: T) => boolean, today: string): T | undefined {
+  const comData = xs.filter(x => dataDe(x));
+  const ultimo = (ys: T[]) => ys.reduce<T | undefined>((m, y) => (m === undefined || dataDe(y) > dataDe(m) ? y : m), undefined);
+  const comGente = comData.filter(temGente);
+  if (comGente.length) return ultimo(comGente);
+  const porJogar = comData.filter(x => dataDe(x) >= today);
+  if (porJogar.length) return porJogar.reduce((m, y) => (dataDe(y) < dataDe(m) ? y : m));
+  return ultimo(comData);
+}
+
+/** Ano por omissão: o do torneio que a /drive abre (`escolherPorOmissao`). */
 export function driveDefaultYear(src: Tournament[], today = todayIso()): string | null {
-  const datas = src.map(t => t.date || "").filter(Boolean).sort();
-  return (datas.find(d => d >= today) ?? datas[datas.length - 1])?.slice(0, 4) ?? null;
+  return escolherPorOmissao(src, t => t.date || "", driveTemGente, today)?.date?.slice(0, 4) ?? null;
+}
+
+/** O torneio (entrada do CircuitShell) que a /drive abre por omissão — a mesma
+ *  regra do ano: o mais recente com gente em alguma divisão. */
+export function driveEntradaPorOmissao(entries: CircuitEntry[], today = todayIso()): CircuitEntry | undefined {
+  return escolherPorOmissao(entries, e => e.dateStart || "", e => (e.divisions ?? []).some(d => driveTemGente(d.results)), today);
 }
 
 /** Filtros ao nível do torneio (partilhados por todos os escalões do mesmo dia,
