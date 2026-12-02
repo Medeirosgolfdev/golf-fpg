@@ -18,7 +18,9 @@ import { temCartao } from "../utils/classificacao";
 import { resumoJogado } from "../utils/parJogado";
 import { fmtHcp, ageAtDate, fmtDobPt, medal as medalOf } from "../utils/format";
 import { distFromRound } from "../utils/analysisStats";
-import { medalNet, stablefordNet } from "../utils/whsCalc";
+import { medalNet, stablefordNet, sdNormalizado9, sdFaceAoHi, WHS_9H_EXPECTED_FROM } from "../utils/whsCalc";
+import { fmtSignTipo } from "../utils/format";
+import { toneClass } from "../utils/scoreDisplay";
 import { modoDaModalidade, type ModoClassif } from "../data/fpgModalidades";
 import { flag as flagOf, nomePais, normCountry } from "../utils/flagUtils";
 import { semBandeira, clubeEhPais } from "../utils/clubePais";
@@ -75,6 +77,8 @@ type SortKey =
   | "toPar"
   | "tee"
   | "sd"
+  | "sdn"
+  | "sdhi"
   | "eag"
   | "bird"
   | "par-stat"
@@ -187,6 +191,9 @@ export function ScorecardLB({
   const hasPar = par.length > 0;
   const longestCard = Math.max(0, ...rawPlayers.map((p) => (p.scores?.length ? p.scores : p.roundScores?.[0]?.scores)?.length ?? 0));
   const nh = hasPar ? par.length : longestCard > 9 ? 18 : longestCard > 0 ? 9 : (refP?.nholes || 18);
+  // Provas de 9 buracos (método WHS desde 2024): «SD 9×2» e «±HI» ao lado do SD
+  // oficial (02/12/2026, ela: «A e B») — o SD oficial soma uma parte que sai do HI.
+  const show9 = !hideSD_ && nh === 9 && (tournament.date ?? "") >= WHS_9H_EXPECTED_FROM;
   // Par por buraco do PRÓPRIO jogador (o campo que ele jogou nesta ronda). Em
   // torneios cujo campo se divide por vários percursos numa mesma ronda (ex:
   // FSGA joga R1 Roost / R2 Karoo por ondas), cada jogador tem o par do seu
@@ -246,6 +253,14 @@ export function ScorecardLB({
   // inscrição (ver computeSD). O CR/Slope/SI podem viver na ronda (GolfBox —
   // ebtc2/egtc/elg/avtrophy — trazem-nos em roundScores[]) e não no jogador.
   const sdOf = (p: Player): SDResult => computeRoundSD(p, tournament.date);
+  const sdNOf = (p: Player): number | null => {
+    const s = show9 ? sdOf(p).sd : null;
+    return s != null && p.hcpExact != null ? sdNormalizado9(s, p.hcpExact) : null;
+  };
+  const sdHiOf = (p: Player): number | null => {
+    const n = sdNOf(p);
+    return n != null && p.hcpExact != null ? sdFaceAoHi(n, p.hcpExact) : null;
+  };
 
   // Sem cartão = desistiu: a marca `_wd`, sem gross, ou o gross «sem cartão»
   // (≥ 900: 997/998/999). UMA regra para a lista, a posição, a ordenação e a
@@ -492,6 +507,14 @@ export function ScorecardLB({
         case "sd":
           av = sdOf(a).sd;
           bv = sdOf(b).sd;
+          break;
+        case "sdn":
+          av = sdNOf(a);
+          bv = sdNOf(b);
+          break;
+        case "sdhi":
+          av = sdHiOf(a);
+          bv = sdHiOf(b);
           break;
         case "eag":
           // Mais eagles primeiro quando asc.
@@ -774,6 +797,16 @@ export function ScorecardLB({
           <td className="lb-bird">{birds || ""}</td>
           <td className="lb-par-stat">{pars || ""}</td>
           <td className="lb-bog">{bogs || ""}</td>
+          {show9 && (() => {
+            const n = sdNOf(p);
+            const h = sdHiOf(p);
+            return (
+              <>
+                <td className="lb-calc lb-calc-first">{n != null ? <SDPill sd={n} hcp={p.hcpExact ?? null} /> : MUTED}</td>
+                <td className={"lb-calc u-fw-700 " + toneClass(h)}>{h != null ? fmtSignTipo(h, 1) : MUTED}</td>
+              </>
+            );
+          })()}
         </>
       ),
     };
@@ -986,6 +1019,18 @@ export function ScorecardLB({
           >
             ■
           </SortableHdr>
+          {show9 && (
+            <>
+              <SortableHdr k="sdn" sortKey={sortKey} sortDir={sortDir} onSort={handleSort} className="lb-calc lb-calc-first"
+                title="Cálculo nosso, não é dado oficial. SD normalizado: o diferencial dos 9 buracos jogados a dobrar, sem a parte que o SD oficial de 9 buracos tira do HCP — o mesmo jogo dá o mesmo número a um HCP 8 e a um HCP 30">
+                SD 9×2
+              </SortableHdr>
+              <SortableHdr k="sdhi" sortKey={sortKey} sortDir={sortDir} onSort={handleSort} className="lb-calc"
+                title="Cálculo nosso, não é dado oficial. SD 9×2 menos o HCP: abaixo de zero jogou melhor do que o próprio handicap">
+                ±HI
+              </SortableHdr>
+            </>
+          )}
         </>
       }
       activeSortKey={sortKey}

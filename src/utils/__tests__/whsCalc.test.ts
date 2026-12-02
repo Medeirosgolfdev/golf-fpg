@@ -318,3 +318,20 @@ describe("windowAverage + indexFromWindow (HI a partir da janela, usado pelos sc
     expect(indexFromWindow([{ sd: 10, hi: null }, { sd: 12, hi: null }])).toBeNull();
   });
 });
+
+describe("SD normalizado de 9 buracos (sdNormalizado9 / sdFaceAoHi)", async () => {
+  const { sdNormalizado9, sdFaceAoHi, expectedSD9 } = await import("../whsCalc");
+  it("tira a parte do HI e dobra os 9 jogados — o caso Maksim × Lucas (Oporto, 01/12/2026)", () => {
+    // SD oficial 11.9 com HI 17.3 (32 pancadas) e 10.6 com HI 8.7 (36 pancadas)
+    const maksim = sdNormalizado9(11.9, 17.3);
+    const lucas = sdNormalizado9(10.6, 8.7);
+    expect(maksim).toBe(3.4);
+    expect(lucas).toBe(9.8);
+    expect(maksim).toBeLessThan(lucas);
+    expect(sdFaceAoHi(maksim, 17.3)).toBe(-13.9);
+    expect(sdFaceAoHi(lucas, 8.7)).toBe(1.1);
+  });
+  it("é 2 × o diferencial dos 9 jogados", () => {
+    expect(sdNormalizado9(5 + expectedSD9(20), 20)).toBe(10);
+  });
+});

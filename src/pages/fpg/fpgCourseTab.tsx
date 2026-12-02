@@ -222,6 +222,19 @@ export function teePeloEscalao(t: Tournament): string | null {
   return (regra ? regra(parseSubNumber(esc), "M") : teeNameFor(esc ?? undefined, "M")) ?? null;
 }
 
+/** O tee de que saiu a maior parte dos jogadores desta prova (o das voltas
+ *  jogadas). null = sem resultados com tee. */
+export function teeMaisJogado(t: Tournament): string | null {
+  const conta = new Map<string, number>();
+  for (const p of t.players ?? []) {
+    const tee = (p.roundScores ?? []).map((r) => r.teeName).find(Boolean) || p.teeName;
+    if (tee) conta.set(tee, (conta.get(tee) ?? 0) + 1);
+  }
+  let melhor: string | null = null;
+  for (const [tee, n] of conta) if (!melhor || n > (conta.get(melhor) ?? 0)) melhor = tee;
+  return melhor;
+}
+
 type DrawPlayers = Record<string, { groups?: { tee?: string | null; players?: { nome?: string; fed?: string | null; tee?: string | null }[] }[] }>;
 
 /** Os jogadores da prova que saem do MESMO tee que o Manuel, com o índice de
@@ -333,9 +346,11 @@ const SEM_NOMES: string[] = [];
 
 export function useCampoTabs(campo: string | null | undefined, manuelTee: string | null | undefined, tournament: Tournament, doCartao = false): Aba[] {
   const nome = campo?.trim() || "";
-  // Sem o tee do Manuel na prova, o do escalão dele (ele não está na prova).
+  // Sem o tee do Manuel na prova: o que o escalão em análise jogou (02/12/2026, ela:
+  // «deveria mostrar do escalão em análise» — o Drive de 9 buracos mostrava as Vermelhas
+  // de 18); só sem resultados, o que caberia ao Manuel pelo escalão dele.
   const teeProva = manuelTee?.trim() || "";
-  const teeEsc = teeProva ? "" : (teePeloEscalao(tournament) ?? "");
+  const teeEsc = teeProva ? "" : (teeMaisJogado(tournament) ?? teePeloEscalao(tournament) ?? "");
   const tee = teeProva || teeEsc;
   const fonte: TeeFonte = teeProva ? "prova" : teeEsc ? "escalao" : "nenhum";
   const [found, setFound] = useState<{ q: string; key: string | null; teeId: string | null; exacto?: boolean; notaSede?: string; hist?: ResolvedCourse } | null>(null);

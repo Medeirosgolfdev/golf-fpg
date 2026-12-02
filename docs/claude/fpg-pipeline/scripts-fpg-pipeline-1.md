@@ -27,6 +27,25 @@ Dois modos: **Browser Console** (colar no F12 num site específico) e **Node.js 
 1. Browser Console em `scoring.datagolf.pt`: `scripts/_archive/browser-console/scrape-drive-aquapor-v7.js` → `drive-data.json` + `aquapor-data.json`
 2. Browser Console em `scoring.datagolf.pt`: `scripts/_archive/browser-console/pull-torneios.js` → `pull-torneiosNNN.json` (editar `POR_CODIGO` com ccode/tcode)
 
+### Prova do Drive fora do fim-de-semana — trazer à mão (02/12/2026)
+
+O `update-drive.yml` só corre Sex/Sáb/Dom às 21:00 UTC: uma prova à semana (a Preparação 2027 do
+Norte, 987/10263-10266, foi a 01/12, feriado) fica na /drive só com os inscritos até sexta — sem
+resultados, campo, 9H/Par, draw nem PCC. A FPG publica tudo no próprio dia. Para trazer já:
+
+1. `node scripts/scrape-drive-node.js --months-back 0` → `drive-data-AAAA-MM.json` do mês (resultados, cartões, tee/CR/Slope, PCC).
+2. `node scripts/scrape-fpg-admissions-draws-node.js --tcodes 987:10263,987:10264,…` → inscritos finais + draw (ccode SEMPRE no token: estas provas não estão no scope).
+3. `node scripts/build-fpg-files-index.js && node scripts/build-drive-admissions.js` → o servidor local vê o mês novo sem reiniciar (basta recarregar a página).
+
+Publicar por fora (só o mensal novo e, no `fpg-admissions-draws.json`, só essas provas por cima do
+`origin/main`): o ficheiro na pasta costuma ter entradas gravadas pelo servidor local (`_liveUpdatedAt`)
+e por outras conversas.
+
+**A FPG às vezes junta as provas por escalão numa só** (Preparação 2027 de 25/10: 985/10247 Jamor e
+987/10255 Qtª da Barca ficaram com todos os escalões; os 985/10248-10250 e 987/10256-10258 deixaram de
+existir na FPG). As inscrições antigas desses tcodes continuam no `fpg-admissions-draws.json` e a /drive
+mostra-as como uma 2.ª entrada sem resultados.
+
 ### Fluxo: Descarregar inscrições + draws de torneios FPG
 
 **LEGADO** — substituído pelo `scrape-fpg-admissions-draws-node.js` (Node puro desde 2026-04-22, descrito mais abaixo). O fluxo browser fica como referência dos URLs e fallback manual.

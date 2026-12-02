@@ -286,7 +286,9 @@ function parseTournament(raw, circuit) {
   if (/\bchall/i.test(desc)) series = "challenge";
 
   let escalao = null;
-  const escMatch = desc.match(/Sub\s*(\d+)/i);
+  // «Sub-10» (Road To Drive Challenge, 02/12/2026) também: sem escalão a prova não
+  // se junta às irmãs do mesmo dia e aparecia uma entrada por escalão.
+  const escMatch = desc.match(/Sub[\s-]*(\d+)/i);
   if (escMatch) escalao = `Sub ${escMatch[1]}`;
 
   let num = 1;
@@ -297,7 +299,9 @@ function parseTournament(raw, circuit) {
     name: desc, ccode: cc, tcode: tc, date: dateStr,
     campo: raw.course_description || "",
     clube: cc, series,
-    region: regionMap[cc] || "outro",
+    // Clubes que organizam provas do Drive fora das zonas: o campo diz a zona
+    // (Batalha/Verdegolf e Terceira ficam nos Açores).
+    region: regionMap[cc] || (/batalha|verdegolf|terceira|a[çc]ores/i.test(`${desc} ${raw.course_description || ""}`) ? "acores" : "outro"),
     escalao, num,
     rounds: raw.rounds || 1,
     playerCount: 0, players: [],
@@ -410,8 +414,11 @@ function writeIfChanged(filepath, newObj) {
   // As provas regionais vêm com sigla «FPG_D…»; a FINAL é organizada pela própria
   // federação (clube 000, sigla «FPG» — 07/11/2026: 000/10947 «Final Drive Tour –
   // Oeiras Green Valley / Academia») e ficava de fora. Entra pelo nome.
+  // «Road To Drive Challenge» (02/12/2026, ela: «descarrega»): provas de preparação
+  // organizadas pelo próprio clube (051 Verdegolf – Batalha, sigla «Verdegolf»).
   const isDrive = r => (r.acronym || "").startsWith("FPG_D")
-    || ((r.acronym || "") === "FPG" && /\bdrive\s+(tour\b|chall)/i.test(r.description || ""));
+    || ((r.acronym || "") === "FPG" && /\bdrive\s+(tour\b|chall)/i.test(r.description || ""))
+    || /\broad\s+to\s+drive\s+chall/i.test(r.description || "");
   const drive = driveAll.filter(isInScope).filter(isDrive);
   ok(`DRIVE: ${drive.length} torneios no scope (de ${driveAll.length} total)`);
 

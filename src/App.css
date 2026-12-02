@@ -3007,6 +3007,11 @@ table.has-cmp .sticky-col-1 { left: 48px; }
 .sc-lb .lb-bird     { width: 28px; font-size: var(--fs-12); color: var(--color-good); font-weight: 700; border-left: 1px solid var(--border-light); }
 .sc-lb .lb-par-stat { width: 28px; font-size: var(--fs-12); color: var(--text-3); border-left: 1px solid var(--border-light); }
 .sc-lb .lb-bog      { width: 28px; font-size: var(--fs-12); color: var(--color-danger); border-left: 1px solid var(--border-light); }
+/* Cálculos nossos (não oficiais) no fim da tabela — «SD 9×2» e «±HI» das provas de 9 buracos
+   (02/12/2026, ela: «com um fundo diferente, para se perceber que são cálculos nossos») */
+.sc-lb .lb-calc     { width: 52px; text-align: center; background: var(--bg-info-subtle); border-left: 1px solid var(--border-light); }
+.sc-lb th.lb-calc   { font-style: italic; }
+.sc-lb .lb-calc-first { border-left: 2px solid var(--border); }
 
 /* Colunas por ronda (MultiRoundLeaderboard) — separador no início de cada grupo */
 .sc-lb .lb-rnd    { width: 38px; background: var(--bg-rnd);

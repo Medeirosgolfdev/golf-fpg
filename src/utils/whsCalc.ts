@@ -224,6 +224,19 @@ export function scoreForDifferential(
   return calcScore(sd - expectedSD9(x.hi), x.cr, x.slope, pcc / 2);
 }
 
+/** «SD 9×2» — SD normalizado de uma volta de 9 buracos (02/12/2026, pedido dela: «um
+ *  HCP alto, mesmo com um bom desempenho, tem um SD médio»). O SD oficial de 9 buracos
+ *  soma o Expected SD, que sai do HI; aqui tira-se essa parte e dobra-se o diferencial
+ *  dos 9 jogados — o mesmo jogo dá o mesmo número a um HCP 8 e a um HCP 30. */
+export function sdNormalizado9(sd18: number, hi: number): number {
+  return round1(2 * (sd18 - expectedSD9(hi)));
+}
+
+/** «±HI» — o SD 9×2 menos o HI: abaixo de zero jogou melhor do que o handicap. */
+export function sdFaceAoHi(sdNorm: number, hi: number): number {
+  return round1(sdNorm - hi);
+}
+
 /** SD a 18 buracos a partir de um SD de 9 já calculado (método actual). */
 export function sd18FromSd9(sd9: number, hi: number): number {
   return round1(sd9 + expectedSD9(hi));
