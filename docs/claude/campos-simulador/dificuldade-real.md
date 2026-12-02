@@ -17,6 +17,14 @@
   dizem porquê não: Poucos dados · Como o rating · Um torneio pesa demais · Sem jogadores de fora · Efeito
   dos sócios · Depende da modalidade · Depende das contas. As regras de cada um vivem em
   `scripts/dificuldade-campos/modelo-lib.js` (`estadoDaMarca`) e os textos em `ESTADOS`.
+- **Também no detalhe de todos os torneios** (02/12/2026, ela: «um tab com isto… em todas as provas, uskids e
+  FPG e major se houver info»): aba **«📊 Dificuldade»**, juntada pelo `useCampoTabs`
+  (`pages/fpg/fpgCourseTab.tsx`) — a mesma peça do «⛳ O campo», por isso aparece em todas as páginas
+  (FPG, Drive, USKids, MAJOR…) sem nenhuma página lhe tocar. Não depende do «⛳ O campo»: com vários campos
+  na prova («Fazio, Match, Palmer», «A & B») procura-se por cada nome. Só aparece quando há linhas para o
+  campo (`useDificuldadeDoCampo` em `DificuldadeRealView.tsx`); Portugal pela chave do campo, fora pelas
+  linhas USKids (filtradas pelo escalão da prova, com «Todos os escalões»). Na de Portugal fica destacada a
+  linha de rapazes do tee do Manuel na prova. O Doral 2026 (campo «USA») não tem aba: não há dados.
 - Não há números de lugar («1.º mais fácil»): a ordem por efeito é só a da tabela, a posição exacta não é
   fiável (2.ª verificação).
 - Os ficheiros de dados não se refazem sozinhos (nenhum workflow): correr os scripts à mão quando houver

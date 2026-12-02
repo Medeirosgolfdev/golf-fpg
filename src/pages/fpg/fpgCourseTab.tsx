@@ -38,6 +38,7 @@ import { isManuel, MANUEL_DOB } from "../../constants/manuel";
 import { tournamentHasManuel } from "../../data/fpgUtils";
 import { teeRuleFor, teeNameFor, parseSubNumber } from "../../utils/teeRegulation";
 import { teeDaSede } from "../../data/uskidsVenues";
+import { useDificuldadeDoCampo, DificuldadeNaProva } from "../campos/DificuldadeRealView";
 import LoadingState from "../../ui/LoadingState";
 import CourseHeroCard from "../../ui/CourseHeroCard";
 import Select from "../../ui/Select";
@@ -326,6 +327,8 @@ type Aba = { key: string; label: string; content: React.ReactNode };
  *  não procura nada.
  *  `doCartao` (provas de FORA): campo que não está na lista → montado do cartão
  *  da prova. Nas provas da FPG nunca — aí os cartões podem ser os dos clubes. */
+const SEM_NOMES: string[] = [];
+
 export function useCampoTabs(campo: string | null | undefined, manuelTee: string | null | undefined, tournament: Tournament, doCartao = false): Aba[] {
   const nome = campo?.trim() || "";
   // Sem o tee do Manuel na prova, o do escalão dele (ele não está na prova).
@@ -381,7 +384,20 @@ export function useCampoTabs(campo: string | null | undefined, manuelTee: string
     () => (doCartao && procurou && !key && !cur?.hist ? campoDoCartao(tournament, nome || null) : null),
     [doCartao, procurou, key, tournament, nome, cur]);
   const doHistorico = cur?.hist ?? null;
-  return useMemo(() => {
+  // «📊 Dificuldade» (02/12/2026, ela: «um tab com isto… em todas as provas, uskids e FPG e major se houver
+  // info»): o campo da prova na análise da dificuldade real; só aparece quando há linhas para ele.
+  // Não depende do «⛳ O campo»: sem campo encontrado na lista (ou com vários — «Fazio, Match, Palmer»)
+  // procura-se pelos nomes da prova.
+  const difKey = doHistorico ? doHistorico.course.courseKey : key;
+  const difNomes = useMemo(() => (doHistorico ? [doHistorico.course.master.name] : nome ? nome.split(/\s*[,&]\s*|\s+\/\s+/) : []), [doHistorico, nome]);
+  // Só depois de a procura do campo acabar: antes disso uma prova de Portugal passava por «de fora».
+  const procurado = cur != null || !!doHistorico;
+  const dif = useDificuldadeDoCampo(procurado ? difKey : null, procurado ? difNomes : SEM_NOMES);
+  const difEscalao = alvo?.escalaoNome || escalaoProva || null;
+  const abaDificuldade: Aba | null = dif.tem
+    ? { key: "dificuldade", label: "📊 Dificuldade", content: <DificuldadeNaProva courseKey={difKey} courseNames={difNomes} escalao={dif.fonte === "uskids" ? difEscalao : null} tee={dif.fonte === "pt" ? tee || null : null} /> }
+    : null;
+  const abas = useMemo(() => {
     if (doHistorico && alvo && hist) {
       return [
         { key: "campo", label: "⛳ O campo", content: <CoursesGate withPlayers><FichaDoCampo course={doHistorico.course} tee={doHistorico.tee} nota={doHistorico.note} /></CoursesGate> },
@@ -418,4 +434,5 @@ export function useCampoTabs(campo: string | null | undefined, manuelTee: string
     });
     return abas;
   }, [key, teeId, tournament, tee, fonteFinal, notaSede, doCartaoCourse, teeProva, doHistorico, alvo, hist]);
+  return useMemo(() => (abaDificuldade ? [...abas, abaDificuldade] : abas), [abas, abaDificuldade]);
 }

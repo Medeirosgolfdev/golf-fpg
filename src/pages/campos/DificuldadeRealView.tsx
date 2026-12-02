@@ -48,10 +48,12 @@ const Estado = ({ e }: { e: keyof typeof ESTADOS }) => <span className={`p p-sm 
 
 /* ── Portugal · FPG ─────────────────────────────────────────────────────────────────────────── */
 
-function TabelaMarcas({ marcas, courseKey, mostrarCampo, onOpenCourse, minSemCasa }: {
+function TabelaMarcas({ marcas, courseKey, mostrarCampo, onOpenCourse, minSemCasa, teeDestacado }: {
   marcas: MarcaDificuldade[]; courseKey: string | null; mostrarCampo: boolean; onOpenCourse: (key: string) => void;
   /** Abaixo deste nº de voltas de jogadores de fora o efeito «sem os da casa» não se mostra. */
   minSemCasa: number;
+  /** O tee do Manuel na prova (no detalhe de um torneio): a linha de rapazes dele fica destacada. */
+  teeDestacado?: string | null;
 }) {
   const { sortKey, sortDir, toggleSort } = useSort<ChaveOrdem>("ef", "asc", { campo: "asc", n: "desc", jogadores: "desc", provas: "desc" });
   const linhas = useMemo(() => [...marcas].sort((a, b) => compararMarcas(a, b, sortKey, sortDir === "asc" ? 1 : -1)), [marcas, sortKey, sortDir]);
@@ -77,7 +79,7 @@ function TabelaMarcas({ marcas, courseKey, mostrarCampo, onOpenCourse, minSemCas
         </thead>
         <tbody>
           {linhas.map((m) => (
-            <tr key={m.key + "|" + m.tee + "|" + m.sx + "|" + m.cr + "/" + m.slope} className={mostrarCampo && m.key === courseKey ? "row-selected" : undefined}>
+            <tr key={m.key + "|" + m.tee + "|" + m.sx + "|" + m.cr + "/" + m.slope} className={(mostrarCampo && m.key === courseKey) || (teeDestacado && m.sx === "M" && m.tee.toLowerCase() === teeDestacado.toLowerCase()) ? "row-selected" : undefined}>
               {mostrarCampo && <td><a href={`/campos/${m.key}?view=dificuldade`} onClick={linkCampo(m.key, onOpenCourse)}>{m.campo}</a></td>}
               <td className="nowrap"><TeeSwatch tee={m.tee} size="md" /> {m.tee} <span className="muted">{m.metros ? `${m.metros} m` : ""}</span></td>
               <td><SexBadge sex={m.sx} /></td>
@@ -193,7 +195,7 @@ function TabelaUskids({ marcas, mostrarCampo, chaveDoCampo, minSemCasa }: { marc
             const tit = [m.outrosNomes.length ? `Também: ${m.outrosNomes.join(" · ")}` : "", `Anos: ${m.anos.join(", ")}`, ...m.torneios.map((t) => `${t.nome} (${t.n})`)].filter(Boolean).join("\n");
             return (
               <tr key={m.campoKey + "|" + m.escalao + "|" + m.jardasDe + "|" + m.serie} className={mostrarCampo && chaveDoCampo && chavesDoMesmoCampo(m.campoKey, chaveDoCampo) ? "row-selected" : undefined}>
-                {mostrarCampo && <td title={tit}>{m.campo}</td>}
+                {mostrarCampo && <td className="nowrap" title={tit}>{m.campo}</td>}
                 <td className="nowrap" title={mostrarCampo ? undefined : tit}><SexBadge sex={m.sx} /> {m.escalao}</td>
                 <td className="nowrap" title={tit}>{m.serie} <span className="muted">{m.anos.length > 1 ? `${m.anos[0]}–${m.anos[m.anos.length - 1]}` : m.anos[0]}</span></td>
                 <td className="nowrap">{dist} <span className="muted">{metros}</span></td>
@@ -273,6 +275,84 @@ function UskidsView({ courseName, sexFilter }: { courseName: string | null; sexF
         </>
       )}
     </>
+  );
+}
+
+/* ── No detalhe de um torneio (aba «📊 Dificuldade», via useCampoTabs) ─────────────────────────── */
+
+/**
+ * As marcas do campo de uma prova: em Portugal pela chave do campo; fora (campos «away-…» ou sem chave)
+ * as linhas USKids pelo nome. `tem` = há alguma linha — a aba só aparece nesse caso (pedido dela,
+ * 02/12/2026: «em todas as provas, uskids e FPG e major se houver info»). Os ficheiros só se pedem
+ * quando o campo da prova já é conhecido, e cada um uma vez por sessão (cache do useJson).
+ */
+export function useDificuldadeDoCampo(courseKey: string | null, courseNames: string[]) {
+  const nomes = courseNames.filter(Boolean);
+  const fora = courseKey ? courseKey.startsWith("away-") : nomes.length > 0;
+  const pt = useJson<CamposDificuldade>(courseKey && !fora ? URL_CAMPOS_DIFICULDADE : null);
+  const us = useJson<CamposDificuldadeUskids>(fora && nomes.length ? URL_CAMPOS_DIFICULDADE_USKIDS : null);
+  const chaveNomes = nomes.join("|");
+  return useMemo(() => {
+    if (!fora) {
+      const marcas = pt.data && courseKey ? filtrarMarcas(pt.data.marcas, { courseKey, sexo: "ALL", comPoucosDados: true }) : [];
+      return { fonte: "pt" as const, pt: pt.data, marcasPt: marcas, us: null, marcasUs: [] as MarcaUskids[], tem: marcas.length > 0 };
+    }
+    // Uma prova pode ter vários campos («PGA National – Fazio, … – Match, … – Palmer»): junta-se as linhas de todos.
+    const vistos = new Set<MarcaUskids>();
+    const marcas: MarcaUskids[] = [];
+    if (us.data) for (const n of chaveNomes.split("|").filter(Boolean)) {
+      for (const m of filtrarMarcasUskids(us.data.marcas, { chaveDoCampo: chaveCampo(n), sexo: "ALL", comPoucosDados: true }, chavesDoMesmoCampo)) {
+        if (!vistos.has(m)) { vistos.add(m); marcas.push(m); }
+      }
+    }
+    return { fonte: "uskids" as const, pt: null, marcasPt: [] as MarcaDificuldade[], us: us.data, marcasUs: marcas, tem: marcas.length > 0 };
+  }, [fora, pt.data, us.data, courseKey, chaveNomes]);
+}
+
+/** A aba «📊 Dificuldade» de uma prova: só o campo dela, com o escalão/tee da prova em destaque. */
+export function DificuldadeNaProva({ courseKey, courseNames, escalao, tee }: {
+  courseKey: string | null;
+  /** Nome(s) do campo da prova (uma prova USKids pode ter vários). */
+  courseNames: string[];
+  /** Escalão da prova (USKids: «Boys 12») — filtra as linhas, com a opção de ver todos. */
+  escalao?: string | null;
+  /** Tee da prova (Portugal) — a linha dele fica destacada. */
+  tee?: string | null;
+}) {
+  const d = useDificuldadeDoCampo(courseKey, courseNames);
+  const [todos, setTodos] = useState(false);
+  const linhasUs = useMemo(() => (escalao && !todos ? d.marcasUs.filter((m) => m.escalao === escalao) : d.marcasUs), [d.marcasUs, escalao, todos]);
+  const href = courseKey ? `/campos/${courseKey}?view=dificuldade` : null;
+  if (!d.tem) return <EmptyState size="sm" message="Não há dados de dificuldade para este campo" />;
+  const ver = href && <> <a href={href}>Ver a análise completa e os outros campos ↗</a></>;
+  if (d.fonte === "pt" && d.pt) {
+    return (
+      <div className="mt-8">
+        <p className="muted mb-8">
+          Quanto o SD sai, em média, abaixo (−) ou acima (+) do handicap de cada jogador em cada marca deste campo, comparando cada volta com o nível
+          do próprio jogador nesse ano (voltas de HI ≤ {d.pt.criterios.maxHi}, {d.pt.janela[0]}–{d.pt.janela[d.pt.janela.length - 1]}). Só tem cor o que está confirmado.
+          {tee ? <> A marca do Manuel na prova ({tee}) está destacada.</> : null}{ver}
+        </p>
+        <TabelaMarcas marcas={d.marcasPt} courseKey={courseKey} mostrarCampo={false} onOpenCourse={() => undefined} minSemCasa={d.pt.criterios.minVoltasSemCasa} teeDestacado={tee} />
+      </div>
+    );
+  }
+  if (!d.us) return null;
+  return (
+    <div className="mt-8">
+      <p className="muted mb-8">
+        Pancadas a mais (+) ou a menos (−) do que na marca média do escalão, para o mesmo miúdo (comparado com as outras voltas dele no mesmo ano),
+        em cada distância e torneio jogados neste campo (USKids, voltas de 18 buracos). Só tem cor o que está confirmado.{ver}
+      </p>
+      {escalao && d.marcasUs.some((m) => m.escalao !== escalao) && (
+        <div className="filter-pill-row">
+          <ToggleChip checked={todos} onChange={setTodos} label="Todos os escalões" title={`Por omissão só o escalão da prova (${escalao})`} />
+        </div>
+      )}
+      {linhasUs.length
+        ? <TabelaUskids marcas={linhasUs} mostrarCampo={new Set(linhasUs.map((m) => m.campoKey)).size > 1} chaveDoCampo={null} minSemCasa={d.us.criterios.minVoltasSemCasa} />
+        : <EmptyState size="sm" message={`Sem dados do escalão ${escalao} neste campo — ver «Todos os escalões»`} />}
+    </div>
   );
 }
 
