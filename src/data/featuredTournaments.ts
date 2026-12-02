@@ -250,7 +250,7 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // ── 2nd Castro Marim Portuguese International U14 — 4-6/12/2026 (Quinta do Vale) ──
   // Treino a 3/12; as 3 voltas são a 4, 5 e 6/12 (Termos da Competição).
   // As inscrições são pelo formulário do fpg.pt e os inscritos completos são os
-  // das Entry Lists em PDF de 19/11/2026 (rapazes e raparigas) («Final Entry List – Pending Handicap
+  // das Entry Lists em PDF de 26/11/2026 (rapazes) e 24/11/2026 (raparigas) («Final Entry List – Pending Handicap
   // Verification»), curados à mão (`_manual` em fpg-admissions-draws.json) nos
   // tcodes PROVISÓRIOS 90872 (rapazes) e 90873 (raparigas).
   // A FPG abriu entretanto o torneio no scoring com o tcode REAL 000/10946
@@ -271,8 +271,8 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     campo: "Quinta do Vale",
     rounds: 3,
     tcodeReal: "10946",
-    // Os links da página da prova na FPG, as Entry Lists mais recentes (as de 26/11 e
-    // 24/11 a 02/12/2026; os inscritos do site ainda são os das de 19/11).
+    // Os links da página da prova na FPG e as Entry Lists mais recentes (26/11 e 24/11,
+    // as dos inscritos do site desde 02/12/2026).
     extraLinks: [
       { label: "página oficial FPG", url: "https://competicoes.fpg.pt/evento/2nd-portuguese-international-u14-championship/", icon: "🏆" },
       { label: "Termos PDF", url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/2nd-Castro-Marim-Term-Of-Competition.pdf", icon: "📋" },

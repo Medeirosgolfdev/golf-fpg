@@ -87,6 +87,13 @@ export const QDL_JUNIOR_OPEN_TEE_RULE: TeeRule = (n, sex) => {
   return sex === "F" ? "Douradas" : "Pretas";
 };
 
+/** A regra numa DIVISÃO de um só escalão: o escalão de cada jogador nunca fica abaixo
+ *  do da divisão (quem joga acima do escalão sai do tee de cima; sem escalão conhecido,
+ *  o da divisão). Na Quinta do Lago a Previsão dava as Brancas do Sub 12 do Manuel nas
+ *  abas U14, U16 e U21, e a coluna TEE dava as Pretas a um U12 sem data (02/12/2026). */
+export const naDivisao = (regra: TeeRule, escalaoDaDivisao: number): TeeRule =>
+  (n, sex) => regra(n == null ? escalaoDaDivisao : Math.max(n, escalaoDaDivisao), sex);
+
 /**
  * Registo de regras por torneio, chaveado por `{ccode}-{tcode}`.
  *
@@ -105,10 +112,11 @@ const TEE_RULES_BY_TOURNAMENT: Record<string, TeeRule> = {
   "000-10946": CASTRO_MARIM_U14_TEE_RULE, // tcode real
   // Quinta do Lago Junior Open 2026 — tcodes PROVISÓRIOS da Entry List em PDF
   // (featuredTournaments.ts); trocar pelos reais quando a FPG abrir a prova.
-  "962-90912": QDL_JUNIOR_OPEN_TEE_RULE, // U12
-  "962-90914": QDL_JUNIOR_OPEN_TEE_RULE, // U14
-  "962-90916": QDL_JUNIOR_OPEN_TEE_RULE, // U16
-  "962-90921": QDL_JUNIOR_OPEN_TEE_RULE, // U21
+  // Uma divisão por escalão: o tee é sempre o do escalão da divisão ou acima.
+  "962-90912": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 12), // U12
+  "962-90914": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 14), // U14
+  "962-90916": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 16), // U16
+  "962-90921": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 21), // U21
 };
 
 /** Resolve a regra de tees de um torneio (undefined = usar tabela genérica). */
