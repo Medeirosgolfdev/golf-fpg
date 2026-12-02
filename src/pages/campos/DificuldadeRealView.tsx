@@ -34,6 +34,7 @@ import { jardasParaMetros } from "../../utils/jardas";
 import { chaveCampo, chavesDoMesmoCampo } from "../../utils/chaveCampo";
 import type { SexFilter } from "../../data/types";
 import {
+  URL_CAMPOS_DIFICULDADE_HCP, faixaHcpClara, type CamposDificuldadeHcp,
   URL_CAMPOS_DIFICULDADE, URL_CAMPOS_DIFICULDADE_USKIDS, ESTADOS, compararMarcas, filtrarMarcas, teesPresentes,
   compararMarcasUskids, filtrarMarcasUskids, escaloesPresentes,
   type CamposDificuldade, type CamposDificuldadeUskids, type MarcaDificuldade, type MarcaUskids, type ChaveOrdem, type ChaveOrdemUskids,
@@ -45,6 +46,47 @@ const linkCampo = (key: string, onOpenCourse: (key: string) => void) => (ev: Rea
   if (!ev.ctrlKey && !ev.metaKey && !ev.shiftKey && ev.button === 0) { ev.preventDefault(); onOpenCourse(key); }
 };
 const Estado = ({ e }: { e: keyof typeof ESTADOS }) => <span className={`p p-sm ${ESTADOS[e].cls}`} title={ESTADOS[e].title}>{ESTADOS[e].label}</span>;
+
+/* ── Por nível de handicap (todos os HCP) ───────────────────────────────────────────────────── */
+
+/** «Por nível de handicap»: no campo, o SD de cada jogador face ao SD dele próprio nos outros campos,
+ *  por faixa de HI (02/12/2026, ela: «põe essa análise do Fojo na aba Dificuldade»). */
+function PorNivelHandicap({ courseKey, dados }: { courseKey: string | null; dados: CamposDificuldadeHcp | null }) {
+  const campo = courseKey && dados ? dados.campos[courseKey] : null;
+  if (!dados || !campo) return null;
+  const faixas = dados.faixas.filter((f) => campo.faixas[f.key]);
+  return (
+    <div className="mt-12">
+      <SectionTitle size="sm" icon="🎚️" sub="cálculo nosso">Por nível de handicap</SectionTitle>
+      <p className="muted mb-8">
+        Cada volta de 18 buracos neste campo comparada com o <b>próprio jogador</b> nos outros campos (voltas de 18 buracos a ±{Math.round(dados.janelaDias / 30)} meses,
+        pelo menos {dados.minOutras}): <b>negativo = aqui faz SD melhores do que costuma</b>. Todos os handicaps (a tabela de cima só usa HI ≤ 10), desde {fmtDatePt(dados.desde)},
+        voltas dos jogadores que o site segue (registos de handicap da FPG). Só tem cor a diferença com 5 ou mais jogadores e mais de 2 erros-padrão longe do zero.
+        Não separa os sócios do clube, que conhecem o campo.
+      </p>
+      <div className="u-ox-auto">
+        <table className="dtable dt-compact">
+          <thead><tr><th>Faixa</th><th className="r">Voltas</th><th className="r">Jogadores</th><th className="r" title="SD face ao costume do jogador (pancadas de SD)">Diferença</th><th className="r" title="Erro-padrão, pelos jogadores">± erro</th><th className="r" title="Voltas com SD melhor do que o costume do jogador">Melhor do que costuma</th></tr></thead>
+          <tbody>
+            {faixas.map((f) => {
+              const x = campo.faixas[f.key];
+              return (
+                <tr key={f.key}>
+                  <td>{f.label}</td>
+                  <td className="r">{x.voltas}</td>
+                  <td className="r">{x.jogadores}</td>
+                  <td className={"r fw-700 " + (faixaHcpClara(x) ? toneClass(x.dif) : "")}>{fmtSignTipo(x.dif, 1)}</td>
+                  <td className="r">{x.ep == null ? MUTED : x.ep.toFixed(1)}</td>
+                  <td className="r">{x.melhorPct}%</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
 
 /* ── Portugal · FPG ─────────────────────────────────────────────────────────────────────────── */
 
@@ -105,6 +147,7 @@ function PortugalView({ courseKey, courseName, sexFilter, onOpenCourse }: {
   courseKey: string | null; courseName: string | null; sexFilter: SexFilter; onOpenCourse: (key: string) => void;
 }) {
   const { data, loading, error } = useJson<CamposDificuldade>(URL_CAMPOS_DIFICULDADE);
+  const hcp = useJson<CamposDificuldadeHcp>(URL_CAMPOS_DIFICULDADE_HCP);
   const [vista, setVista] = useState<"campo" | "todos">("campo");
   const [tee, setTee] = useState<string[]>([]);
   const [soConfirmados, setSoConfirmados] = useState(false);
@@ -144,11 +187,14 @@ function PortugalView({ courseKey, courseName, sexFilter, onOpenCourse }: {
         { key: "todos", label: `Todos os campos (${todas.length})` },
       ]} />
       {vista === "campo" ? (
-        doCampo.length
-          ? <TabelaMarcas minSemCasa={c.minVoltasSemCasa} marcas={doCampo} courseKey={courseKey} mostrarCampo={false} onOpenCourse={onOpenCourse} />
-          : <EmptyState size="sm" message={data.marcas.some((m) => m.key === courseKey)
-              ? `Este campo não tem voltas suficientes na análise (HI ≤ ${c.maxHi}, ${janela})`
-              : "Este campo não está na análise de Portugal (só campos de Portugal, com as voltas da FPG) — ver o separador USKids"} />
+        <>
+          {doCampo.length
+            ? <TabelaMarcas minSemCasa={c.minVoltasSemCasa} marcas={doCampo} courseKey={courseKey} mostrarCampo={false} onOpenCourse={onOpenCourse} />
+            : <EmptyState size="sm" message={data.marcas.some((m) => m.key === courseKey)
+                ? `Este campo não tem voltas suficientes na análise (HI ≤ ${c.maxHi}, ${janela})`
+                : "Este campo não está na análise de Portugal (só campos de Portugal, com as voltas da FPG) — ver o separador USKids"} />}
+          <PorNivelHandicap courseKey={courseKey} dados={hcp.data} />
+        </>
       ) : (
         <>
           <div className="filter-pill-row">
@@ -290,12 +336,14 @@ export function useDificuldadeDoCampo(courseKey: string | null, courseNames: str
   const nomes = courseNames.filter(Boolean);
   const fora = courseKey ? courseKey.startsWith("away-") : nomes.length > 0;
   const pt = useJson<CamposDificuldade>(courseKey && !fora ? URL_CAMPOS_DIFICULDADE : null);
+  const hcp = useJson<CamposDificuldadeHcp>(courseKey && !fora ? URL_CAMPOS_DIFICULDADE_HCP : null);
   const us = useJson<CamposDificuldadeUskids>(fora && nomes.length ? URL_CAMPOS_DIFICULDADE_USKIDS : null);
   const chaveNomes = nomes.join("|");
   return useMemo(() => {
     if (!fora) {
       const marcas = pt.data && courseKey ? filtrarMarcas(pt.data.marcas, { courseKey, sexo: "ALL", comPoucosDados: true }) : [];
-      return { fonte: "pt" as const, pt: pt.data, marcasPt: marcas, us: null, marcasUs: [] as MarcaUskids[], tem: marcas.length > 0 };
+      const temHcp = !!(courseKey && hcp.data?.campos[courseKey]);
+      return { fonte: "pt" as const, pt: pt.data, hcp: hcp.data, marcasPt: marcas, us: null, marcasUs: [] as MarcaUskids[], tem: marcas.length > 0 || temHcp };
     }
     // Uma prova pode ter vários campos («PGA National – Fazio, … – Match, … – Palmer»): junta-se as linhas de todos.
     const vistos = new Set<MarcaUskids>();
@@ -305,8 +353,8 @@ export function useDificuldadeDoCampo(courseKey: string | null, courseNames: str
         if (!vistos.has(m)) { vistos.add(m); marcas.push(m); }
       }
     }
-    return { fonte: "uskids" as const, pt: null, marcasPt: [] as MarcaDificuldade[], us: us.data, marcasUs: marcas, tem: marcas.length > 0 };
-  }, [fora, pt.data, us.data, courseKey, chaveNomes]);
+    return { fonte: "uskids" as const, pt: null, hcp: null, marcasPt: [] as MarcaDificuldade[], us: us.data, marcasUs: marcas, tem: marcas.length > 0 };
+  }, [fora, pt.data, hcp.data, us.data, courseKey, chaveNomes]);
 }
 
 /** A aba «📊 Dificuldade» de uma prova: só o campo dela, com o escalão/tee da prova em destaque. */
@@ -333,7 +381,10 @@ export function DificuldadeNaProva({ courseKey, courseNames, escalao, tee }: {
           do próprio jogador nesse ano (voltas de HI ≤ {d.pt.criterios.maxHi}, {d.pt.janela[0]}–{d.pt.janela[d.pt.janela.length - 1]}). Só tem cor o que está confirmado.
           {tee ? <> A marca do Manuel na prova ({tee}) está destacada.</> : null}{ver}
         </p>
-        <TabelaMarcas marcas={d.marcasPt} courseKey={courseKey} mostrarCampo={false} onOpenCourse={() => undefined} minSemCasa={d.pt.criterios.minVoltasSemCasa} teeDestacado={tee} />
+        {d.marcasPt.length
+          ? <TabelaMarcas marcas={d.marcasPt} courseKey={courseKey} mostrarCampo={false} onOpenCourse={() => undefined} minSemCasa={d.pt.criterios.minVoltasSemCasa} teeDestacado={tee} />
+          : <EmptyState size="sm" message={`Sem voltas suficientes de HI ≤ ${d.pt.criterios.maxHi} neste campo`} />}
+        <PorNivelHandicap courseKey={courseKey} dados={d.hcp} />
       </div>
     );
   }

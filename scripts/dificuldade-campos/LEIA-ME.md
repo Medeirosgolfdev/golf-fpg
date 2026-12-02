@@ -97,3 +97,17 @@ node --max-old-space-size=8192 scripts/dificuldade-campos/uskids.js --b 200   # 
 
 Testes: `modelo-lib.test.js` (recupera efeitos conhecidos em dados simulados; filtros, torneio, casa por
 clube/ilha, Benjamini-Hochberg, t de Student, estados) e `scripts/chave-campo-loader.test.js`.
+
+## Por nível de handicap (`por-hcp.js`, 02/12/2026)
+
+Pedido da Mariana, a propósito da Quinta do Fojo («um destes miúdos do drive joga lá e faz 1 acima do par…
+e como é das brancas dá um SD óptimo»). O modelo acima só usa HI ≤ 10 e não vê o que um campo faz aos
+handicaps altos. `por-hcp.js` → `public/data/campos-dificuldade-hcp.json`: cada volta de 18 buracos num
+campo menos a média de (SD − HI) do **mesmo jogador** nas voltas de 18 buracos noutros campos a ±6 meses
+(pelo menos 3), por faixa de HI de antes da volta (< 10 · 10–20 · 20–36), desde 2022. Fonte: os registos
+WHS dos seguidos (`output/{fed}/whs.json`, SD oficial). Erro-padrão pelos jogadores. Campo pelo nome do
+master (igual, ou o nome do master no início do da FPG). Na vista: secção «Por nível de handicap» em «Este
+campo» e na aba «📊 Dificuldade» das provas; cor só com ≥ 5 jogadores e |diferença| > 2 erros-padrão
+(`faixaHcpClara`). Limites: não separa os sócios; só jogadores seguidos. Correr à mão:
+`node scripts/dificuldade-campos/por-hcp.js`. Quinta do Fojo a 02/12/2026: HI < 10 +2,7 (17 voltas, 6
+jogadores) · 10–20 −1,5 (35, 14) · 20–36 −4,3 (26, 12).

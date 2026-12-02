@@ -1,0 +1,1999 @@
+{
+  "geradoEm": "2026-12-02",
+  "desde": "2022-01-01",
+  "janelaDias": 183,
+  "minOutras": 3,
+  "faixas": [
+    {
+      "key": "lt10",
+      "label": "HCP abaixo de 10"
+    },
+    {
+      "key": "10-20",
+      "label": "HCP 10 a 20"
+    },
+    {
+      "key": "20-36",
+      "label": "HCP 20 a 36"
+    }
+  ],
+  "totais": {
+    "voltas": 16232,
+    "campos": 88
+  },
+  "campos": {
+    "ncourse-002-1": {
+      "nome": "Praia d'El-Rey Golf",
+      "faixas": {
+        "lt10": {
+          "voltas": 50,
+          "jogadores": 16,
+          "dif": 1.41,
+          "ep": 0.78,
+          "melhorPct": 40
+        },
+        "10-20": {
+          "voltas": 9,
+          "jogadores": 4,
+          "dif": -0.21,
+          "ep": 0.95,
+          "melhorPct": 56
+        },
+        "20-36": {
+          "voltas": 8,
+          "jogadores": 5,
+          "dif": -2.89,
+          "ep": 3.35,
+          "melhorPct": 63
+        }
+      }
+    },
+    "pga-aroeira-no1": {
+      "nome": "PGA  Aroeira No.1",
+      "faixas": {
+        "lt10": {
+          "voltas": 43,
+          "jogadores": 23,
+          "dif": 0.67,
+          "ep": 0.73,
+          "melhorPct": 37
+        },
+        "10-20": {
+          "voltas": 6,
+          "jogadores": 6,
+          "dif": -0.85,
+          "ep": 2.05,
+          "melhorPct": 67
+        }
+      }
+    },
+    "quinta-do-peru": {
+      "nome": "Quinta do Peru",
+      "faixas": {
+        "lt10": {
+          "voltas": 916,
+          "jogadores": 87,
+          "dif": 0.56,
+          "ep": 0.15,
+          "melhorPct": 43
+        },
+        "10-20": {
+          "voltas": 93,
+          "jogadores": 26,
+          "dif": -1.3,
+          "ep": 0.78,
+          "melhorPct": 62
+        },
+        "20-36": {
+          "voltas": 12,
+          "jogadores": 6,
+          "dif": -4.04,
+          "ep": 1.74,
+          "melhorPct": 92
+        }
+      }
+    },
+    "terras-da-comporta-dunas-golf-course": {
+      "nome": "Terras da Comporta Dunas Golf Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 86,
+          "jogadores": 28,
+          "dif": -1.74,
+          "ep": 0.52,
+          "melhorPct": 70
+        },
+        "10-20": {
+          "voltas": 30,
+          "jogadores": 15,
+          "dif": -2.86,
+          "ep": 0.89,
+          "melhorPct": 77
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 1,
+          "dif": -3.39,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "terras-da-comporta-torre-golf-course": {
+      "nome": "Terras da Comporta Torre Golf Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 63,
+          "jogadores": 20,
+          "dif": -1.32,
+          "ep": 0.43,
+          "melhorPct": 65
+        },
+        "10-20": {
+          "voltas": 5,
+          "jogadores": 3,
+          "dif": -1.27,
+          "ep": 2.27,
+          "melhorPct": 60
+        }
+      }
+    },
+    "belas": {
+      "nome": "Belas",
+      "faixas": {
+        "lt10": {
+          "voltas": 313,
+          "jogadores": 47,
+          "dif": -0.08,
+          "ep": 0.33,
+          "melhorPct": 54
+        },
+        "10-20": {
+          "voltas": 126,
+          "jogadores": 25,
+          "dif": 0.5,
+          "ep": 1.06,
+          "melhorPct": 49
+        },
+        "20-36": {
+          "voltas": 42,
+          "jogadores": 7,
+          "dif": -0.75,
+          "ep": 0.89,
+          "melhorPct": 60
+        }
+      }
+    },
+    "porto-santo-golfe": {
+      "nome": "Porto Santo Golfe",
+      "faixas": {
+        "lt10": {
+          "voltas": 103,
+          "jogadores": 11,
+          "dif": -1.18,
+          "ep": 0.65,
+          "melhorPct": 61
+        },
+        "10-20": {
+          "voltas": 81,
+          "jogadores": 12,
+          "dif": -0.87,
+          "ep": 1.19,
+          "melhorPct": 57
+        },
+        "20-36": {
+          "voltas": 41,
+          "jogadores": 9,
+          "dif": -2.51,
+          "ep": 0.96,
+          "melhorPct": 61
+        }
+      }
+    },
+    "santo-da-serra-machico-desertas": {
+      "nome": "Santo da Serra - Machico-Desertas",
+      "faixas": {
+        "lt10": {
+          "voltas": 46,
+          "jogadores": 11,
+          "dif": -0.67,
+          "ep": 1.26,
+          "melhorPct": 61
+        },
+        "10-20": {
+          "voltas": 68,
+          "jogadores": 13,
+          "dif": -0.83,
+          "ep": 1.13,
+          "melhorPct": 56
+        },
+        "20-36": {
+          "voltas": 47,
+          "jogadores": 9,
+          "dif": 0.24,
+          "ep": 1.53,
+          "melhorPct": 49
+        }
+      }
+    },
+    "montado": {
+      "nome": "Montado",
+      "faixas": {
+        "lt10": {
+          "voltas": 536,
+          "jogadores": 76,
+          "dif": -0.37,
+          "ep": 0.25,
+          "melhorPct": 56
+        },
+        "10-20": {
+          "voltas": 79,
+          "jogadores": 38,
+          "dif": -0.97,
+          "ep": 0.63,
+          "melhorPct": 70
+        },
+        "20-36": {
+          "voltas": 21,
+          "jogadores": 14,
+          "dif": -0.17,
+          "ep": 1.47,
+          "melhorPct": 48
+        }
+      }
+    },
+    "quinta-da-beloura": {
+      "nome": "Quinta da Beloura",
+      "faixas": {
+        "lt10": {
+          "voltas": 8,
+          "jogadores": 5,
+          "dif": -0.14,
+          "ep": 1.81,
+          "melhorPct": 63
+        },
+        "10-20": {
+          "voltas": 4,
+          "jogadores": 4,
+          "dif": -1.97,
+          "ep": 3.34,
+          "melhorPct": 75
+        },
+        "20-36": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": 4.79,
+          "ep": 5.77,
+          "melhorPct": 67
+        }
+      }
+    },
+    "estoril": {
+      "nome": "Estoril",
+      "faixas": {
+        "lt10": {
+          "voltas": 378,
+          "jogadores": 43,
+          "dif": 1.48,
+          "ep": 0.3,
+          "melhorPct": 34
+        },
+        "10-20": {
+          "voltas": 89,
+          "jogadores": 16,
+          "dif": 1.25,
+          "ep": 0.55,
+          "melhorPct": 40
+        },
+        "20-36": {
+          "voltas": 29,
+          "jogadores": 10,
+          "dif": 1.79,
+          "ep": 2.25,
+          "melhorPct": 31
+        }
+      }
+    },
+    "oitavos-dunes": {
+      "nome": "Oitavos Dunes",
+      "faixas": {
+        "lt10": {
+          "voltas": 14,
+          "jogadores": 3,
+          "dif": -0.68,
+          "ep": 0.96,
+          "melhorPct": 57
+        },
+        "10-20": {
+          "voltas": 4,
+          "jogadores": 1,
+          "dif": -7.91,
+          "ep": null,
+          "melhorPct": 100
+        },
+        "20-36": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -0.09,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "quinta-da-marinha": {
+      "nome": "Quinta da Marinha",
+      "faixas": {
+        "lt10": {
+          "voltas": 15,
+          "jogadores": 10,
+          "dif": 1.29,
+          "ep": 1.1,
+          "melhorPct": 27
+        },
+        "10-20": {
+          "voltas": 17,
+          "jogadores": 9,
+          "dif": -0.51,
+          "ep": 1.08,
+          "melhorPct": 59
+        },
+        "20-36": {
+          "voltas": 4,
+          "jogadores": 3,
+          "dif": -5.54,
+          "ep": 1.02,
+          "melhorPct": 75
+        }
+      }
+    },
+    "royal-obidos": {
+      "nome": "Royal Óbidos",
+      "faixas": {
+        "lt10": {
+          "voltas": 26,
+          "jogadores": 19,
+          "dif": -0.28,
+          "ep": 1.07,
+          "melhorPct": 54
+        },
+        "10-20": {
+          "voltas": 20,
+          "jogadores": 16,
+          "dif": -1.79,
+          "ep": 1.57,
+          "melhorPct": 65
+        },
+        "20-36": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": -0.38,
+          "ep": 1.33,
+          "melhorPct": 33
+        }
+      }
+    },
+    "west-cliffs": {
+      "nome": "West Cliffs",
+      "faixas": {
+        "lt10": {
+          "voltas": 34,
+          "jogadores": 10,
+          "dif": 2.26,
+          "ep": 0.97,
+          "melhorPct": 21
+        },
+        "10-20": {
+          "voltas": 8,
+          "jogadores": 4,
+          "dif": -1.5,
+          "ep": 1.09,
+          "melhorPct": 63
+        },
+        "20-36": {
+          "voltas": 4,
+          "jogadores": 2,
+          "dif": 1.53,
+          "ep": null,
+          "melhorPct": 50
+        }
+      }
+    },
+    "ponte-de-lima": {
+      "nome": "Ponte de Lima",
+      "faixas": {
+        "lt10": {
+          "voltas": 19,
+          "jogadores": 13,
+          "dif": 2,
+          "ep": 0.49,
+          "melhorPct": 16
+        },
+        "10-20": {
+          "voltas": 41,
+          "jogadores": 21,
+          "dif": -1.33,
+          "ep": 0.94,
+          "melhorPct": 66
+        },
+        "20-36": {
+          "voltas": 15,
+          "jogadores": 9,
+          "dif": -0.15,
+          "ep": 1.12,
+          "melhorPct": 33
+        }
+      }
+    },
+    "ribagolfe-lakes": {
+      "nome": "Ribagolfe Lakes",
+      "faixas": {
+        "lt10": {
+          "voltas": 89,
+          "jogadores": 30,
+          "dif": 0.23,
+          "ep": 0.32,
+          "melhorPct": 46
+        },
+        "10-20": {
+          "voltas": 20,
+          "jogadores": 14,
+          "dif": 1.27,
+          "ep": 1,
+          "melhorPct": 40
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": 0.32,
+          "ep": null,
+          "melhorPct": 50
+        }
+      }
+    },
+    "lisbon-sports-club": {
+      "nome": "Lisbon Sports Club",
+      "faixas": {
+        "lt10": {
+          "voltas": 187,
+          "jogadores": 49,
+          "dif": 1.85,
+          "ep": 0.42,
+          "melhorPct": 24
+        },
+        "10-20": {
+          "voltas": 48,
+          "jogadores": 23,
+          "dif": 0.25,
+          "ep": 1.13,
+          "melhorPct": 48
+        },
+        "20-36": {
+          "voltas": 6,
+          "jogadores": 4,
+          "dif": 2.42,
+          "ep": 1.93,
+          "melhorPct": 33
+        }
+      }
+    },
+    "oporto": {
+      "nome": "Oporto",
+      "faixas": {
+        "lt10": {
+          "voltas": 1292,
+          "jogadores": 92,
+          "dif": 0.48,
+          "ep": 0.2,
+          "melhorPct": 45
+        },
+        "10-20": {
+          "voltas": 301,
+          "jogadores": 46,
+          "dif": -0.38,
+          "ep": 0.48,
+          "melhorPct": 54
+        },
+        "20-36": {
+          "voltas": 88,
+          "jogadores": 26,
+          "dif": -1.18,
+          "ep": 0.61,
+          "melhorPct": 59
+        }
+      }
+    },
+    "pga-aroeira-no2": {
+      "nome": "PGA  Aroeira No.2",
+      "faixas": {
+        "lt10": {
+          "voltas": 506,
+          "jogadores": 97,
+          "dif": 0.65,
+          "ep": 0.24,
+          "melhorPct": 44
+        },
+        "10-20": {
+          "voltas": 114,
+          "jogadores": 42,
+          "dif": 0.38,
+          "ep": 0.38,
+          "melhorPct": 49
+        },
+        "20-36": {
+          "voltas": 27,
+          "jogadores": 9,
+          "dif": -0.31,
+          "ep": 1.38,
+          "melhorPct": 44
+        }
+      }
+    },
+    "ncourse-008-1": {
+      "nome": "Vilamoura - Pinhal",
+      "faixas": {
+        "lt10": {
+          "voltas": 271,
+          "jogadores": 52,
+          "dif": -0.77,
+          "ep": 0.39,
+          "melhorPct": 61
+        },
+        "10-20": {
+          "voltas": 60,
+          "jogadores": 16,
+          "dif": -1.79,
+          "ep": 0.66,
+          "melhorPct": 72
+        },
+        "20-36": {
+          "voltas": 16,
+          "jogadores": 8,
+          "dif": -2.94,
+          "ep": 3.72,
+          "melhorPct": 69
+        }
+      }
+    },
+    "troia-golf": {
+      "nome": "Troia Golf",
+      "faixas": {
+        "lt10": {
+          "voltas": 126,
+          "jogadores": 54,
+          "dif": 1.98,
+          "ep": 0.42,
+          "melhorPct": 29
+        },
+        "10-20": {
+          "voltas": 11,
+          "jogadores": 8,
+          "dif": -0.55,
+          "ep": 1.53,
+          "melhorPct": 64
+        },
+        "20-36": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": 9.37,
+          "ep": 2.91,
+          "melhorPct": 0
+        }
+      }
+    },
+    "benamor": {
+      "nome": "Benamor",
+      "faixas": {
+        "lt10": {
+          "voltas": 3,
+          "jogadores": 2,
+          "dif": 1.91,
+          "ep": null,
+          "melhorPct": 33
+        },
+        "10-20": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -4.63,
+          "ep": null,
+          "melhorPct": 100
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 1,
+          "dif": 2.83,
+          "ep": null,
+          "melhorPct": 50
+        }
+      }
+    },
+    "vilamoura-laguna": {
+      "nome": "Vilamoura - Laguna",
+      "faixas": {
+        "lt10": {
+          "voltas": 161,
+          "jogadores": 39,
+          "dif": 0.11,
+          "ep": 0.4,
+          "melhorPct": 43
+        },
+        "10-20": {
+          "voltas": 56,
+          "jogadores": 17,
+          "dif": -0.23,
+          "ep": 0.58,
+          "melhorPct": 54
+        },
+        "20-36": {
+          "voltas": 32,
+          "jogadores": 12,
+          "dif": -1.27,
+          "ep": 2.14,
+          "melhorPct": 50
+        }
+      }
+    },
+    "ribagolfe-oaks": {
+      "nome": "Ribagolfe Oaks",
+      "faixas": {
+        "lt10": {
+          "voltas": 416,
+          "jogadores": 65,
+          "dif": -0.44,
+          "ep": 0.25,
+          "melhorPct": 55
+        },
+        "10-20": {
+          "voltas": 163,
+          "jogadores": 51,
+          "dif": 0.44,
+          "ep": 0.39,
+          "melhorPct": 50
+        },
+        "20-36": {
+          "voltas": 37,
+          "jogadores": 22,
+          "dif": 0.39,
+          "ep": 0.64,
+          "melhorPct": 57
+        }
+      }
+    },
+    "morgado-golf": {
+      "nome": "Morgado Golf",
+      "faixas": {
+        "lt10": {
+          "voltas": 160,
+          "jogadores": 62,
+          "dif": 1.05,
+          "ep": 0.3,
+          "melhorPct": 36
+        },
+        "10-20": {
+          "voltas": 5,
+          "jogadores": 3,
+          "dif": -3.53,
+          "ep": 2.15,
+          "melhorPct": 80
+        },
+        "20-36": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -4.26,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "quinta-do-lago-laranjal": {
+      "nome": "Quinta do Lago Laranjal",
+      "faixas": {
+        "lt10": {
+          "voltas": 166,
+          "jogadores": 34,
+          "dif": -1.56,
+          "ep": 0.48,
+          "melhorPct": 67
+        },
+        "10-20": {
+          "voltas": 62,
+          "jogadores": 19,
+          "dif": -0.62,
+          "ep": 0.57,
+          "melhorPct": 58
+        },
+        "20-36": {
+          "voltas": 18,
+          "jogadores": 6,
+          "dif": -1.12,
+          "ep": 2.47,
+          "melhorPct": 67
+        }
+      }
+    },
+    "vilamoura-millennium": {
+      "nome": "Vilamoura - Millennium",
+      "faixas": {
+        "lt10": {
+          "voltas": 146,
+          "jogadores": 27,
+          "dif": -0.8,
+          "ep": 0.42,
+          "melhorPct": 60
+        },
+        "10-20": {
+          "voltas": 59,
+          "jogadores": 21,
+          "dif": 1.22,
+          "ep": 0.89,
+          "melhorPct": 44
+        },
+        "20-36": {
+          "voltas": 14,
+          "jogadores": 8,
+          "dif": -0.91,
+          "ep": 1.78,
+          "melhorPct": 57
+        }
+      }
+    },
+    "jamor": {
+      "nome": "Jamor",
+      "faixas": {
+        "lt10": {
+          "voltas": 251,
+          "jogadores": 60,
+          "dif": 0.19,
+          "ep": 0.42,
+          "melhorPct": 51
+        },
+        "10-20": {
+          "voltas": 82,
+          "jogadores": 36,
+          "dif": -1.16,
+          "ep": 0.94,
+          "melhorPct": 63
+        },
+        "20-36": {
+          "voltas": 12,
+          "jogadores": 11,
+          "dif": -0.39,
+          "ep": 2.69,
+          "melhorPct": 58
+        }
+      }
+    },
+    "santo-estevao-golf": {
+      "nome": "Santo Estevão Golf",
+      "faixas": {
+        "lt10": {
+          "voltas": 867,
+          "jogadores": 92,
+          "dif": -0.66,
+          "ep": 0.19,
+          "melhorPct": 60
+        },
+        "10-20": {
+          "voltas": 348,
+          "jogadores": 65,
+          "dif": 0.33,
+          "ep": 0.31,
+          "melhorPct": 48
+        },
+        "20-36": {
+          "voltas": 78,
+          "jogadores": 36,
+          "dif": -0.32,
+          "ep": 0.92,
+          "melhorPct": 54
+        }
+      }
+    },
+    "vilamoura-old-course": {
+      "nome": "Vilamoura - Old Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 22,
+          "jogadores": 15,
+          "dif": 0.27,
+          "ep": 0.77,
+          "melhorPct": 50
+        },
+        "10-20": {
+          "voltas": 7,
+          "jogadores": 4,
+          "dif": -0.99,
+          "ep": 1.46,
+          "melhorPct": 57
+        }
+      }
+    },
+    "ncourse-069-1": {
+      "nome": "Vilamoura - Victoria",
+      "faixas": {
+        "lt10": {
+          "voltas": 21,
+          "jogadores": 8,
+          "dif": -0.93,
+          "ep": 0.89,
+          "melhorPct": 62
+        },
+        "10-20": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": -1.07,
+          "ep": 2.9,
+          "melhorPct": 67
+        }
+      }
+    },
+    "bom-sucesso": {
+      "nome": "Bom Sucesso",
+      "faixas": {
+        "lt10": {
+          "voltas": 19,
+          "jogadores": 10,
+          "dif": 0.49,
+          "ep": 0.87,
+          "melhorPct": 42
+        },
+        "10-20": {
+          "voltas": 8,
+          "jogadores": 5,
+          "dif": 2.49,
+          "ep": 2.35,
+          "melhorPct": 25
+        },
+        "20-36": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": 2.44,
+          "ep": 3.63,
+          "melhorPct": 33
+        }
+      }
+    },
+    "quinta-do-vale": {
+      "nome": "Quinta do Vale",
+      "faixas": {
+        "lt10": {
+          "voltas": 233,
+          "jogadores": 59,
+          "dif": -0.31,
+          "ep": 0.25,
+          "melhorPct": 56
+        },
+        "10-20": {
+          "voltas": 71,
+          "jogadores": 31,
+          "dif": -0.96,
+          "ep": 0.44,
+          "melhorPct": 58
+        },
+        "20-36": {
+          "voltas": 20,
+          "jogadores": 11,
+          "dif": 1.87,
+          "ep": 1.22,
+          "melhorPct": 30
+        }
+      }
+    },
+    "ncourse-034-1": {
+      "nome": "Pinta Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 7,
+          "jogadores": 2,
+          "dif": 1.86,
+          "ep": null,
+          "melhorPct": 43
+        }
+      }
+    },
+    "miramar": {
+      "nome": "Miramar",
+      "faixas": {
+        "lt10": {
+          "voltas": 853,
+          "jogadores": 63,
+          "dif": 0.25,
+          "ep": 0.26,
+          "melhorPct": 50
+        },
+        "10-20": {
+          "voltas": 573,
+          "jogadores": 61,
+          "dif": 1,
+          "ep": 0.38,
+          "melhorPct": 41
+        },
+        "20-36": {
+          "voltas": 118,
+          "jogadores": 31,
+          "dif": 2.24,
+          "ep": 0.77,
+          "melhorPct": 36
+        }
+      }
+    },
+    "silves-golf-course": {
+      "nome": "Silves Golf Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -1.6,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "ncourse-072-1": {
+      "nome": "Gramacho Golf Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 10,
+          "jogadores": 3,
+          "dif": -3.38,
+          "ep": 1.21,
+          "melhorPct": 60
+        },
+        "10-20": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": 6.16,
+          "ep": null,
+          "melhorPct": 0
+        }
+      }
+    },
+    "faldo-course": {
+      "nome": "Faldo Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 229,
+          "jogadores": 57,
+          "dif": 0.26,
+          "ep": 0.44,
+          "melhorPct": 49
+        },
+        "10-20": {
+          "voltas": 61,
+          "jogadores": 13,
+          "dif": -2.36,
+          "ep": 0.7,
+          "melhorPct": 79
+        },
+        "20-36": {
+          "voltas": 11,
+          "jogadores": 4,
+          "dif": -2.52,
+          "ep": 3.34,
+          "melhorPct": 82
+        }
+      }
+    },
+    "estela": {
+      "nome": "Estela",
+      "faixas": {
+        "lt10": {
+          "voltas": 398,
+          "jogadores": 76,
+          "dif": 0.67,
+          "ep": 0.26,
+          "melhorPct": 44
+        },
+        "10-20": {
+          "voltas": 171,
+          "jogadores": 50,
+          "dif": 0.32,
+          "ep": 0.45,
+          "melhorPct": 51
+        },
+        "20-36": {
+          "voltas": 36,
+          "jogadores": 25,
+          "dif": -0.79,
+          "ep": 0.98,
+          "melhorPct": 53
+        }
+      }
+    },
+    "vale-pisao": {
+      "nome": "Vale Pisão",
+      "faixas": {
+        "lt10": {
+          "voltas": 169,
+          "jogadores": 40,
+          "dif": -0.83,
+          "ep": 0.41,
+          "melhorPct": 55
+        },
+        "10-20": {
+          "voltas": 143,
+          "jogadores": 40,
+          "dif": -0.1,
+          "ep": 0.54,
+          "melhorPct": 57
+        },
+        "20-36": {
+          "voltas": 69,
+          "jogadores": 27,
+          "dif": 0.99,
+          "ep": 0.93,
+          "melhorPct": 48
+        }
+      }
+    },
+    "penina-golf-course": {
+      "nome": "Penina Golf Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 333,
+          "jogadores": 55,
+          "dif": -0.2,
+          "ep": 0.23,
+          "melhorPct": 52
+        },
+        "10-20": {
+          "voltas": 6,
+          "jogadores": 3,
+          "dif": -0.63,
+          "ep": 0.66,
+          "melhorPct": 83
+        },
+        "20-36": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": 2.6,
+          "ep": null,
+          "melhorPct": 0
+        }
+      }
+    },
+    "amarante": {
+      "nome": "Amarante",
+      "faixas": {
+        "lt10": {
+          "voltas": 119,
+          "jogadores": 43,
+          "dif": 0.7,
+          "ep": 0.52,
+          "melhorPct": 45
+        },
+        "10-20": {
+          "voltas": 39,
+          "jogadores": 22,
+          "dif": 0.93,
+          "ep": 0.92,
+          "melhorPct": 38
+        },
+        "20-36": {
+          "voltas": 21,
+          "jogadores": 11,
+          "dif": -5.8,
+          "ep": 2.99,
+          "melhorPct": 62
+        }
+      }
+    },
+    "boavista": {
+      "nome": "Boavista",
+      "faixas": {
+        "lt10": {
+          "voltas": 54,
+          "jogadores": 29,
+          "dif": -0.51,
+          "ep": 0.52,
+          "melhorPct": 52
+        },
+        "10-20": {
+          "voltas": 17,
+          "jogadores": 12,
+          "dif": 1.87,
+          "ep": 1.15,
+          "melhorPct": 29
+        },
+        "20-36": {
+          "voltas": 5,
+          "jogadores": 5,
+          "dif": -1.11,
+          "ep": 2.12,
+          "melhorPct": 60
+        }
+      }
+    },
+    "campo-real": {
+      "nome": "Campo Real",
+      "faixas": {
+        "lt10": {
+          "voltas": 115,
+          "jogadores": 47,
+          "dif": 0.74,
+          "ep": 0.4,
+          "melhorPct": 40
+        },
+        "10-20": {
+          "voltas": 12,
+          "jogadores": 12,
+          "dif": -0.65,
+          "ep": 1.51,
+          "melhorPct": 42
+        },
+        "20-36": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": -5.91,
+          "ep": 4.18,
+          "melhorPct": 67
+        }
+      }
+    },
+    "vila-sol-prime-challenge-1-18": {
+      "nome": "Vila Sol - Prime / Challenge (1-18)",
+      "faixas": {
+        "lt10": {
+          "voltas": 90,
+          "jogadores": 21,
+          "dif": 0.9,
+          "ep": 0.56,
+          "melhorPct": 39
+        },
+        "10-20": {
+          "voltas": 59,
+          "jogadores": 18,
+          "dif": -0.19,
+          "ep": 0.82,
+          "melhorPct": 49
+        },
+        "20-36": {
+          "voltas": 32,
+          "jogadores": 16,
+          "dif": 0.73,
+          "ep": 1.67,
+          "melhorPct": 31
+        }
+      }
+    },
+    "san-lorenzo-golf-course": {
+      "nome": "San Lorenzo Golf Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 7,
+          "jogadores": 3,
+          "dif": 3.78,
+          "ep": 1.24,
+          "melhorPct": 14
+        }
+      }
+    },
+    "salgados-golf": {
+      "nome": "Salgados Golf",
+      "faixas": {
+        "lt10": {
+          "voltas": 4,
+          "jogadores": 2,
+          "dif": -3.56,
+          "ep": null,
+          "melhorPct": 75
+        },
+        "10-20": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -13.66,
+          "ep": null,
+          "melhorPct": 100
+        },
+        "20-36": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -9.88,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "pinheiros-altos-pinescorks": {
+      "nome": "Pinheiros Altos-Pines/Corks",
+      "faixas": {
+        "lt10": {
+          "voltas": 30,
+          "jogadores": 15,
+          "dif": 0.58,
+          "ep": 0.91,
+          "melhorPct": 53
+        },
+        "10-20": {
+          "voltas": 19,
+          "jogadores": 14,
+          "dif": -0.99,
+          "ep": 0.89,
+          "melhorPct": 68
+        },
+        "20-36": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": 4.5,
+          "ep": 1.84,
+          "melhorPct": 0
+        }
+      }
+    },
+    "vidago-palace": {
+      "nome": "Vidago Palace",
+      "faixas": {
+        "lt10": {
+          "voltas": 285,
+          "jogadores": 62,
+          "dif": -0.65,
+          "ep": 0.27,
+          "melhorPct": 61
+        },
+        "10-20": {
+          "voltas": 20,
+          "jogadores": 13,
+          "dif": 1.06,
+          "ep": 1.13,
+          "melhorPct": 30
+        },
+        "20-36": {
+          "voltas": 6,
+          "jogadores": 5,
+          "dif": 4.17,
+          "ep": 2.48,
+          "melhorPct": 33
+        }
+      }
+    },
+    "palmares-golf-lagos-praia": {
+      "nome": "Palmares Golf Lagos - Praia",
+      "faixas": {
+        "lt10": {
+          "voltas": 153,
+          "jogadores": 62,
+          "dif": 0.22,
+          "ep": 0.35,
+          "melhorPct": 49
+        },
+        "10-20": {
+          "voltas": 2,
+          "jogadores": 1,
+          "dif": -2.42,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "quinta-do-fojo": {
+      "nome": "Quinta do Fojo",
+      "faixas": {
+        "lt10": {
+          "voltas": 17,
+          "jogadores": 6,
+          "dif": 2.68,
+          "ep": 0.5,
+          "melhorPct": 12
+        },
+        "10-20": {
+          "voltas": 35,
+          "jogadores": 14,
+          "dif": -1.48,
+          "ep": 1.28,
+          "melhorPct": 54
+        },
+        "20-36": {
+          "voltas": 26,
+          "jogadores": 12,
+          "dif": -4.35,
+          "ep": 1.89,
+          "melhorPct": 73
+        }
+      }
+    },
+    "palmares-golf-alvor-lagos": {
+      "nome": "Palmares Golf  Alvor - Lagos",
+      "faixas": {
+        "lt10": {
+          "voltas": 40,
+          "jogadores": 13,
+          "dif": -0.32,
+          "ep": 0.89,
+          "melhorPct": 50
+        },
+        "10-20": {
+          "voltas": 5,
+          "jogadores": 5,
+          "dif": 2.91,
+          "ep": 2.24,
+          "melhorPct": 40
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": 4.59,
+          "ep": null,
+          "melhorPct": 0
+        }
+      }
+    },
+    "alamos-golf": {
+      "nome": "Álamos Golf",
+      "faixas": {
+        "lt10": {
+          "voltas": 14,
+          "jogadores": 5,
+          "dif": 0.9,
+          "ep": 2.75,
+          "melhorPct": 50
+        }
+      }
+    },
+    "palheiro-golf": {
+      "nome": "Palheiro Golf",
+      "faixas": {
+        "lt10": {
+          "voltas": 202,
+          "jogadores": 12,
+          "dif": -1.48,
+          "ep": 0.6,
+          "melhorPct": 63
+        },
+        "10-20": {
+          "voltas": 110,
+          "jogadores": 12,
+          "dif": -2.68,
+          "ep": 1.13,
+          "melhorPct": 73
+        },
+        "20-36": {
+          "voltas": 24,
+          "jogadores": 7,
+          "dif": -1.37,
+          "ep": 2.47,
+          "melhorPct": 63
+        }
+      }
+    },
+    "oconnor-jnr-course": {
+      "nome": "O'Connor Jnr Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 65,
+          "jogadores": 22,
+          "dif": -1,
+          "ep": 0.76,
+          "melhorPct": 66
+        },
+        "10-20": {
+          "voltas": 52,
+          "jogadores": 19,
+          "dif": -0.75,
+          "ep": 1.17,
+          "melhorPct": 58
+        },
+        "20-36": {
+          "voltas": 22,
+          "jogadores": 9,
+          "dif": -0.46,
+          "ep": 1.28,
+          "melhorPct": 55
+        }
+      }
+    },
+    "quinta-do-lago-sul": {
+      "nome": "Quinta do Lago Sul",
+      "faixas": {
+        "lt10": {
+          "voltas": 108,
+          "jogadores": 23,
+          "dif": -0.94,
+          "ep": 0.49,
+          "melhorPct": 68
+        },
+        "10-20": {
+          "voltas": 26,
+          "jogadores": 10,
+          "dif": -2.15,
+          "ep": 1.2,
+          "melhorPct": 65
+        },
+        "20-36": {
+          "voltas": 14,
+          "jogadores": 5,
+          "dif": -1.55,
+          "ep": 1.29,
+          "melhorPct": 71
+        }
+      }
+    },
+    "vila-sol-challenge-prestige-10-27": {
+      "nome": "Vila Sol - Challenge / Prestige (10-27)",
+      "faixas": {
+        "lt10": {
+          "voltas": 4,
+          "jogadores": 4,
+          "dif": 0.7,
+          "ep": 1.75,
+          "melhorPct": 50
+        },
+        "10-20": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -3.36,
+          "ep": null,
+          "melhorPct": 100
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -1.94,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "santo-da-serra-desertas-serras": {
+      "nome": "Santo da Serra - Desertas-Serras",
+      "faixas": {
+        "lt10": {
+          "voltas": 54,
+          "jogadores": 11,
+          "dif": 0.17,
+          "ep": 0.5,
+          "melhorPct": 44
+        },
+        "10-20": {
+          "voltas": 40,
+          "jogadores": 9,
+          "dif": -0.2,
+          "ep": 1.14,
+          "melhorPct": 50
+        },
+        "20-36": {
+          "voltas": 34,
+          "jogadores": 10,
+          "dif": -0.33,
+          "ep": 1.02,
+          "melhorPct": 50
+        }
+      }
+    },
+    "santo-da-serra-serras-machico": {
+      "nome": "Santo da Serra - Serras-Machico",
+      "faixas": {
+        "lt10": {
+          "voltas": 22,
+          "jogadores": 9,
+          "dif": -0.86,
+          "ep": 0.44,
+          "melhorPct": 59
+        },
+        "10-20": {
+          "voltas": 21,
+          "jogadores": 7,
+          "dif": -0.06,
+          "ep": 0.75,
+          "melhorPct": 48
+        },
+        "20-36": {
+          "voltas": 6,
+          "jogadores": 4,
+          "dif": -5.6,
+          "ep": 5.43,
+          "melhorPct": 67
+        }
+      }
+    },
+    "penina-resort-course": {
+      "nome": "Penina Resort Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 36,
+          "jogadores": 12,
+          "dif": 1.12,
+          "ep": 0.57,
+          "melhorPct": 42
+        },
+        "10-20": {
+          "voltas": 51,
+          "jogadores": 22,
+          "dif": 1.39,
+          "ep": 0.64,
+          "melhorPct": 37
+        },
+        "20-36": {
+          "voltas": 33,
+          "jogadores": 17,
+          "dif": 2.89,
+          "ep": 1.03,
+          "melhorPct": 33
+        }
+      }
+    },
+    "quinta-do-lago-norte": {
+      "nome": "Quinta do Lago Norte",
+      "faixas": {
+        "lt10": {
+          "voltas": 56,
+          "jogadores": 26,
+          "dif": 0.13,
+          "ep": 0.38,
+          "melhorPct": 52
+        },
+        "10-20": {
+          "voltas": 18,
+          "jogadores": 11,
+          "dif": 0.51,
+          "ep": 1.72,
+          "melhorPct": 33
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 1,
+          "dif": 3.88,
+          "ep": null,
+          "melhorPct": 0
+        }
+      }
+    },
+    "ombria-golf-course": {
+      "nome": "Ombria Golf Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 4,
+          "jogadores": 4,
+          "dif": 2.23,
+          "ep": 2.62,
+          "melhorPct": 50
+        }
+      }
+    },
+    "pinheiros-altos-original-course": {
+      "nome": "Pinheiros Altos-Original Course",
+      "faixas": {
+        "lt10": {
+          "voltas": 11,
+          "jogadores": 11,
+          "dif": 1.31,
+          "ep": 1.21,
+          "melhorPct": 45
+        },
+        "10-20": {
+          "voltas": 4,
+          "jogadores": 4,
+          "dif": -0.05,
+          "ep": 0.62,
+          "melhorPct": 75
+        }
+      }
+    },
+    "penha-longa-atlantic-championship": {
+      "nome": "Penha Longa Atlantic Championship",
+      "faixas": {
+        "lt10": {
+          "voltas": 36,
+          "jogadores": 8,
+          "dif": -2.32,
+          "ep": 1.2,
+          "melhorPct": 67
+        },
+        "10-20": {
+          "voltas": 7,
+          "jogadores": 1,
+          "dif": 2.25,
+          "ep": null,
+          "melhorPct": 29
+        }
+      }
+    },
+    "santo-da-serra-serras-serras": {
+      "nome": "Santo da Serra - Serras-Serras",
+      "faixas": {
+        "lt10": {
+          "voltas": 8,
+          "jogadores": 8,
+          "dif": 0.22,
+          "ep": 1.32,
+          "melhorPct": 63
+        },
+        "10-20": {
+          "voltas": 6,
+          "jogadores": 5,
+          "dif": -2.94,
+          "ep": 0.95,
+          "melhorPct": 100
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -3.83,
+          "ep": null,
+          "melhorPct": 50
+        }
+      }
+    },
+    "quinta-da-barca": {
+      "nome": "Quinta da Barca",
+      "faixas": {
+        "lt10": {
+          "voltas": 11,
+          "jogadores": 6,
+          "dif": 0.1,
+          "ep": 1.47,
+          "melhorPct": 45
+        },
+        "10-20": {
+          "voltas": 60,
+          "jogadores": 17,
+          "dif": -0.32,
+          "ep": 1.35,
+          "melhorPct": 52
+        },
+        "20-36": {
+          "voltas": 29,
+          "jogadores": 9,
+          "dif": -6.12,
+          "ep": 2.24,
+          "melhorPct": 59
+        }
+      }
+    },
+    "citygolf": {
+      "nome": "Citygolf",
+      "faixas": {
+        "lt10": {
+          "voltas": 17,
+          "jogadores": 9,
+          "dif": 1.26,
+          "ep": 2.03,
+          "melhorPct": 53
+        },
+        "10-20": {
+          "voltas": 113,
+          "jogadores": 12,
+          "dif": -0.84,
+          "ep": 1.46,
+          "melhorPct": 57
+        },
+        "20-36": {
+          "voltas": 53,
+          "jogadores": 9,
+          "dif": -2.79,
+          "ep": 2.78,
+          "melhorPct": 62
+        }
+      }
+    },
+    "montebelo-caramulo-1-18": {
+      "nome": "Montebelo Caramulo (1-18)",
+      "faixas": {
+        "lt10": {
+          "voltas": 10,
+          "jogadores": 5,
+          "dif": 2.31,
+          "ep": 0.99,
+          "melhorPct": 20
+        },
+        "10-20": {
+          "voltas": 10,
+          "jogadores": 5,
+          "dif": 0.36,
+          "ep": 2.91,
+          "melhorPct": 50
+        },
+        "20-36": {
+          "voltas": 3,
+          "jogadores": 1,
+          "dif": -3.66,
+          "ep": null,
+          "melhorPct": 67
+        }
+      }
+    },
+    "quinta-da-ria": {
+      "nome": "Quinta da Ria",
+      "faixas": {
+        "lt10": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": -1.11,
+          "ep": 2.26,
+          "melhorPct": 67
+        }
+      }
+    },
+    "terceira": {
+      "nome": "Terceira",
+      "faixas": {
+        "lt10": {
+          "voltas": 6,
+          "jogadores": 3,
+          "dif": -3.55,
+          "ep": 0.7,
+          "melhorPct": 100
+        },
+        "10-20": {
+          "voltas": 32,
+          "jogadores": 3,
+          "dif": -4.01,
+          "ep": 4.02,
+          "melhorPct": 84
+        },
+        "20-36": {
+          "voltas": 16,
+          "jogadores": 2,
+          "dif": -9.17,
+          "ep": null,
+          "melhorPct": 94
+        }
+      }
+    },
+    "palmares-golf-praia-alvor": {
+      "nome": "Palmares Golf Praia - Alvor",
+      "faixas": {
+        "lt10": {
+          "voltas": 10,
+          "jogadores": 6,
+          "dif": 0.66,
+          "ep": 1.33,
+          "melhorPct": 40
+        },
+        "10-20": {
+          "voltas": 7,
+          "jogadores": 7,
+          "dif": 3.52,
+          "ep": 1.71,
+          "melhorPct": 14
+        }
+      }
+    },
+    "penha-longa-mosteiro": {
+      "nome": "Penha Longa Mosteiro",
+      "faixas": {
+        "lt10": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": -2.01,
+          "ep": 0.8,
+          "melhorPct": 100
+        },
+        "10-20": {
+          "voltas": 7,
+          "jogadores": 5,
+          "dif": -1.98,
+          "ep": 0.63,
+          "melhorPct": 71
+        }
+      }
+    },
+    "pinheiros-altos-olivespines": {
+      "nome": "Pinheiros Altos-Olives/Pines",
+      "faixas": {
+        "lt10": {
+          "voltas": 6,
+          "jogadores": 6,
+          "dif": -0.41,
+          "ep": 1.05,
+          "melhorPct": 67
+        },
+        "10-20": {
+          "voltas": 5,
+          "jogadores": 5,
+          "dif": 1.83,
+          "ep": 2.5,
+          "melhorPct": 40
+        }
+      }
+    },
+    "vila-sol-prestige-prime-19-9": {
+      "nome": "Vila Sol - Prestige / Prime (19-9)",
+      "faixas": {
+        "lt10": {
+          "voltas": 5,
+          "jogadores": 4,
+          "dif": -1.98,
+          "ep": 2.13,
+          "melhorPct": 60
+        },
+        "10-20": {
+          "voltas": 9,
+          "jogadores": 6,
+          "dif": -1.03,
+          "ep": 2.77,
+          "melhorPct": 67
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -0.22,
+          "ep": null,
+          "melhorPct": 50
+        }
+      }
+    },
+    "quinta-de-cima": {
+      "nome": "Quinta de Cima",
+      "faixas": {
+        "lt10": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -1.39,
+          "ep": null,
+          "melhorPct": 50
+        },
+        "10-20": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -7.67,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "verdegolf-furnas": {
+      "nome": "Verdegolf - Furnas",
+      "faixas": {
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 1,
+          "dif": -6.71,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "royal-golf-course-vale-do-lobo": {
+      "nome": "Royal Golf Course - Vale do Lobo",
+      "faixas": {
+        "lt10": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -2.45,
+          "ep": null,
+          "melhorPct": 100
+        },
+        "10-20": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -3.39,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "pine-cliffs": {
+      "nome": "Pine Cliffs",
+      "faixas": {
+        "lt10": {
+          "voltas": 3,
+          "jogadores": 3,
+          "dif": 5.27,
+          "ep": 1.7,
+          "melhorPct": 0
+        },
+        "10-20": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -2.98,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "vidago": {
+      "nome": "Vidago",
+      "faixas": {
+        "10-20": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -0.82,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "paredes-aqueduto": {
+      "nome": "Paredes - Aqueduto",
+      "faixas": {
+        "10-20": {
+          "voltas": 2,
+          "jogadores": 1,
+          "dif": -4.63,
+          "ep": null,
+          "melhorPct": 100
+        },
+        "20-36": {
+          "voltas": 2,
+          "jogadores": 1,
+          "dif": -4.67,
+          "ep": null,
+          "melhorPct": 50
+        }
+      }
+    },
+    "ocean-golf-course-vale-do-lobo": {
+      "nome": "Ocean Golf Course - Vale do Lobo",
+      "faixas": {
+        "lt10": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -6.5,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "alto-golf": {
+      "nome": "Alto Golf",
+      "faixas": {
+        "10-20": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -1.12,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "monte-rei-golf-country-club": {
+      "nome": "Monte Rei Golf & Country Club",
+      "faixas": {
+        "10-20": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -3.14,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "castro-marim-grouseguadiana": {
+      "nome": "Castro Marim-Grouse+Guadiana",
+      "faixas": {
+        "20-36": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": 0.69,
+          "ep": null,
+          "melhorPct": 0
+        }
+      }
+    },
+    "guardizela": {
+      "nome": "Guardizela",
+      "faixas": {
+        "20-36": {
+          "voltas": 1,
+          "jogadores": 1,
+          "dif": -1.43,
+          "ep": null,
+          "melhorPct": 100
+        }
+      }
+    },
+    "the-one-hills-lisbon-city-golf": {
+      "nome": "THE ONE Hills Lisbon City Golf",
+      "faixas": {
+        "10-20": {
+          "voltas": 2,
+          "jogadores": 2,
+          "dif": -2.1,
+          "ep": null,
+          "melhorPct": 50
+        }
+      }
+    },
+    "pinheirinho": {
+      "nome": "Pinheirinho",
+      "faixas": {
+        "lt10": {
+          "voltas": 4,
+          "jogadores": 1,
+          "dif": -2.12,
+          "ep": null,
+          "melhorPct": 75
+        }
+      }
+    }
+  }
+}

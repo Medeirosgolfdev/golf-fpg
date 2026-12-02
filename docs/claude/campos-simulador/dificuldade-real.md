@@ -29,3 +29,7 @@
   fiável (2.ª verificação).
 - Os ficheiros de dados não se refazem sozinhos (nenhum workflow): correr os scripts à mão quando houver
   mais voltas (ver o LEIA-ME).
+- **«Por nível de handicap»** (02/12/2026, ela: «põe essa análise do Fojo na aba Dificuldade»): secção
+  `PorNivelHandicap` em «Este campo» e na aba das provas, de `/data/campos-dificuldade-hcp.json`
+  (`scripts/dificuldade-campos/por-hcp.js`, ver o LEIA-ME): todos os HCP, cada jogador contra ele próprio
+  noutros campos. Com ela, a aba «📊 Dificuldade» também aparece em campos sem marcas de HI ≤ 10.

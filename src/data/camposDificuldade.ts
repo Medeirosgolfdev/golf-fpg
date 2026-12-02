@@ -171,6 +171,27 @@ export interface CamposDificuldadeUskids {
 
 export const URL_CAMPOS_DIFICULDADE_USKIDS = "/data/campos-dificuldade-uskids.json";
 
+/* ── Por nível de handicap (02/12/2026) ─────────────────────────────────────────────────────────
+ * `scripts/dificuldade-campos/por-hcp.js`: cada volta de 18 buracos no campo comparada com o
+ * próprio jogador noutros campos (±6 meses), por faixa de HI — TODOS os handicaps (o modelo
+ * principal só usa HI ≤ 10). Pedido dela: a Quinta do Fojo, onde os HCP altos fazem SD óptimos. */
+export interface FaixaHcp { voltas: number; jogadores: number; dif: number; ep: number | null; melhorPct: number }
+export interface CamposDificuldadeHcp {
+  geradoEm: string;
+  desde: string;
+  janelaDias: number;
+  minOutras: number;
+  faixas: { key: string; label: string }[];
+  totais: { voltas: number; campos: number };
+  campos: Record<string, { nome: string; faixas: Record<string, FaixaHcp> }>;
+}
+export const URL_CAMPOS_DIFICULDADE_HCP = "/data/campos-dificuldade-hcp.json";
+
+/** A diferença conta (cor) só com 5+ jogadores e mais de 2 erros-padrão de distância do zero. */
+export function faixaHcpClara(f: FaixaHcp): boolean {
+  return f.ep != null && f.jogadores >= 5 && Math.abs(f.dif) > 2 * f.ep;
+}
+
 export type ChaveOrdemUskids = "campo" | "escalao" | "serie" | "jardas" | "ef" | "ic" | "semCasa" | "n" | "jogadores" | "provas" | "estado";
 
 export function compararMarcasUskids(a: MarcaUskids, b: MarcaUskids, k: ChaveOrdemUskids, dir: 1 | -1): number {
