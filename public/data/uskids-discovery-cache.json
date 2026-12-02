@@ -1640,6 +1640,28 @@
       "type": 6
     },
     {
+      "t": 23985,
+      "name": "Teen Series at Swenson Park (CA)",
+      "date_inicio": "2/20/2027",
+      "date_fim": "2/21/2027",
+      "rondas": 2,
+      "campo": "Swenson Park Golf Club",
+      "fee_18": "225.00",
+      "tour": "Teen Series Tour",
+      "type": 2
+    },
+    {
+      "t": 23986,
+      "name": "Teen Series at Las Vegas Golf Club (NV)",
+      "date_inicio": "2/20/2027",
+      "date_fim": "2/21/2027",
+      "rondas": 2,
+      "campo": "Las Vegas Golf Club",
+      "fee_18": "315.00",
+      "tour": "Teen Series Tour",
+      "type": 2
+    },
+    {
       "t": 23870,
       "name": "River Ridge Golf Club (Tour Championship)",
       "date_inicio": "2/21/2027",
@@ -1816,6 +1838,17 @@
       "type": 6
     },
     {
+      "t": 23987,
+      "name": "2027 Mississippi State Invitational",
+      "date_inicio": "3/8/2027",
+      "date_fim": "3/9/2027",
+      "rondas": 2,
+      "campo": "Old Waverly Club",
+      "fee_18": "345.00",
+      "tour": "State Invitationals Tour",
+      "type": 7
+    },
+    {
       "t": 23608,
       "name": "Marco Simone Invitational 2027",
       "date_inicio": "3/13/2027",
@@ -1825,6 +1858,17 @@
       "fee_18": "395.00",
       "tour": "International Championships Tour",
       "type": 8
+    },
+    {
+      "t": 23984,
+      "name": "Jekyll Island Cup 2027",
+      "date_inicio": "3/13/2027",
+      "date_fim": "3/14/2027",
+      "rondas": 2,
+      "campo": "Jekyll Island Club - Pine Lakes, Jekyll Island Club - Indian Mound, Jekyll Island Club - Great Dunes",
+      "fee_18": "435.00",
+      "tour": "Domestic Championships Tour",
+      "type": 1
     },
     {
       "t": 23840,
@@ -1915,8 +1959,8 @@
       "type": 8
     }
   ],
-  "gerado_em": "2026-11-30T11:25:08.309Z",
-  "varredura_max_t": 23983,
+  "gerado_em": "2026-12-02T12:07:16.992Z",
+  "varredura_max_t": 23987,
   "varredura": {
     "fim": "rate-limit",
     "pedidos": 1,
@@ -1925,9 +1969,9 @@
     "catalogo": 1655,
     "backfill_falta": 0
   },
-  "fronteira_max_t_visto": 23983,
-  "fronteira_avancou_em": "2026-11-30",
+  "fronteira_max_t_visto": 23987,
+  "fronteira_avancou_em": "2026-12-02",
   "dias_sem_descoberta": 2,
   "dias_sem_avanco": 2,
-  "ultima_descoberta": "2026-11-30"
+  "ultima_descoberta": "2026-12-02"
 }
