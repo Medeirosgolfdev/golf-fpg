@@ -12,7 +12,9 @@
 #       node scripts/fetch-uskids-field.js   --replay  <ficheiro>   (inscritos)
 #       node scripts/fetch-uskids-results.js --replay  <ficheiro>   (resultados)
 #    (cada um só se o ficheiro trouxer essa parte)
-#    3. npm test (repete uma vez se falhar) e npm run build
+#    3. npm test com 30 s por teste (repete uma vez se falhar) e npm run build
+#       (02/12/2026: com os 5 s do vitest falhou duas vezes seguidas só por tempo esgotado -
+#       outras conversas a correr testes ao mesmo tempo; Mariana: «sim, põe a tarefa com 30 s por teste»)
 #    4. commit + push SÓ dos public/data/uskids-*  (o Vercel publica)
 #    5. arquiva o ficheiro em logs\uskids-consola\ e mostra o resumo
 #  Se os testes ou o build falharem: desfaz os dados, guarda o ficheiro em
@@ -120,8 +122,10 @@ try {
             exit 0
         }
 
-        & npm.cmd test *>> $Log
-        if ($LASTEXITCODE -ne 0) { Log 'testes falharam — repito uma vez.'; & npm.cmd test *>> $Log }
+        # 30 s por teste (o vitest dá 5 s): com o PC ocupado, os testes esgotavam o tempo e a
+        # recolha não era publicada (02/12/2026). O npm passa o argumento ao vitest.
+        & npm.cmd test -- --testTimeout=30000 *>> $Log
+        if ($LASTEXITCODE -ne 0) { Log 'testes falharam — repito uma vez.'; & npm.cmd test -- --testTimeout=30000 *>> $Log }
         if ($LASTEXITCODE -ne 0) { throw 'npm test falhou' }
         & npm.cmd run build *>> $Log
         if ($LASTEXITCODE -ne 0) { throw 'npm run build falhou' }

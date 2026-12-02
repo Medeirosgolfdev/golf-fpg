@@ -75,8 +75,9 @@ segunda 9h»; registar com `scripts/agendador/registar-uskids-consola.ps1 -Aplic
   script na área de transferência e mostra o que fazer. **Colar e Enter são dela**: pôr o Chrome a correr sozinho
   seria contornar a protecção da USKids (ela perguntou; ficou de fora).
 - «USKids - aplicar ficheiro da consola», de 10 em 10 min — `uskids-aplicar-consola.ps1`: havendo
-  `uskids-AAAA-MM-DD-HHMM*.json` nas Transferências, aplica o mais recente (draws `--replay`, números `--numeros`, inscritos e resultados `--replay` — cada um só se o ficheiro o trouxer; desde 18/11/2026 também grava `uskids-draws.json`, o catálogo e a descoberta), `npm test` (repete uma
-  vez) + `npm run build`, commit/push só dos `public/data/uskids-*`, arquiva em `logs/uskids-consola/` e mostra o
+  `uskids-AAAA-MM-DD-HHMM*.json` nas Transferências, aplica o mais recente (draws `--replay`, números `--numeros`, inscritos e resultados `--replay` — cada um só se o ficheiro o trouxer; desde 18/11/2026 também grava `uskids-draws.json`, o catálogo e a descoberta), `npm test` com 30 s por
+  teste (repete uma vez; desde 02/12/2026 — com os 5 s do vitest falhava só por tempo esgotado quando outras
+  conversas corriam testes ao mesmo tempo) + `npm run build`, commit/push só dos `public/data/uskids-*`, arquiva em `logs/uskids-consola/` e mostra o
   resumo numa janela. Falhou → desfaz os dados, ficheiro em `logs/uskids-consola/falhou/`, janela de aviso. Ficheiro
   sem torneios ou dados USKids por gravar no repo → não publica. Log: `logs/uskids-consola.log`. Testar sem janelas
   noutra pasta: `USKIDS_CONSOLA_PASTA=<pasta> USKIDS_CONSOLA_SEM_AVISOS=1`.
