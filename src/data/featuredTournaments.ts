@@ -325,7 +325,7 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
 
   // ── Morgado International Junior Classic 2026 — 4-6/12/2026, NAU Morgado ──
   // Prova do Portugal Junior Tour (Series 1 — December; WAGR; 3 voltas), não da FPG.
-  // Os inscritos são os da Entry List em PDF do PJT de 30/11/2026 (36 + 10 lugares
+  // Os inscritos são os da Entry List em PDF do PJT de 02/12/2026 (36 + 10 lugares
   // reservados sem nome), curados à mão (`_manual` em fpg-admissions-draws.json) nos
   // tcodes PROVISÓRIOS 96601 (rapazes) e 96602 (raparigas) do clube 966 (NAU Morgado).
   // Sem categorias por idade nem regra de tees (os Termos não foram lidos).
@@ -342,6 +342,41 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     rounds: 3,
     extraLinks: [
       { label: "página do torneio (Portugal Junior Tour)", url: "https://portugaljuniortour.pt/events/international-morgado-junior-classic", icon: "🏌️" },
+    ],
+    live: false,
+    semLinksFpg: true,
+    hcpActual: true,
+  })),
+
+  // ── Portugal Junior Tour 2026/27 — Series 2 e 3 (Janeiro de 2027) ──
+  // O mesmo modelo do Morgado: provas do PJT (WAGR; 3 voltas sem cut), não da FPG, com
+  // os inscritos das Entry Lists em PDF do PJT de 02/12/2026 curados à mão (`_manual`
+  // em fpg-admissions-draws.json) em tcodes PROVISÓRIOS do clube 966 — o código que a
+  // FPG dá às provas PTTOUR (Morgado, Palmares, Vilamoura Pinhal, Millennium). Ímpar =
+  // rapazes, par = raparigas; só há separador para o sexo que tem inscritos (96608 e
+  // 96612 ficam para as raparigas do Vilamoura e do Palmares II; o Palmares ainda não
+  // tem ninguém com nome, só 58 lugares reservados — uma carta sem sexo, 96609).
+  // Palmares: o PJT não diz que percurso (Alvor/Lagos/Praia) — o campo fica com o nome
+  // do PJT e não liga a nenhum da lista. Sem regra de tees (os Termos não dizem as marcas).
+  ...([
+    ["96603", "Rapazes", "Millennium International Junior Classic 2027", "2027-01-04", "Vilamoura - Millennium", "international-millennium-junior-classic"],
+    ["96604", "Raparigas", "Millennium International Junior Classic 2027", "2027-01-04", "Vilamoura - Millennium", "international-millennium-junior-classic"],
+    ["96605", "Rapazes", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic"],
+    ["96606", "Raparigas", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic"],
+    ["96607", "Rapazes", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship"],
+    ["96609", null, "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic"],
+    ["96611", "Rapazes", "Palmares International Junior Classic II 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii"],
+  ] as const).map(([tcode, sexo, nome, date, campo, slug]): FeaturedTournament => ({
+    ccode: "966",
+    tcode,
+    name: sexo ? `${nome} - ${sexo}` : nome,
+    ...(sexo ? { tabLabel: sexo } : {}),
+    date,
+    campo,
+    rounds: 3,
+    extraLinks: [
+      { label: "página do torneio (Portugal Junior Tour)", url: `https://portugaljuniortour.pt/events/${slug}`, icon: "🏌️" },
+      { label: "Termos", url: `https://portugaljuniortour.pt/events/${slug}/terms`, icon: "📋" },
     ],
     live: false,
     semLinksFpg: true,
