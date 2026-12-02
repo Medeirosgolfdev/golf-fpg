@@ -133,17 +133,30 @@ function indiceDeMarcas(campos) {
   return idx;
 }
 
-/** O campo e a marca de uma volta, pelos metros de cada buraco. */
-function casarVolta(meters, idx) {
+/**
+ * O campo e a marca de uma volta, pelos metros de cada buraco.
+ * Opções (02/12/2026, análise da dificuldade dos campos; sem elas faz o mesmo de sempre):
+ * - `tol`: metros tolerados por buraco (por omissão TOL_M);
+ * - `rotacao`: tentar também os buracos noutra ordem (o cartão a começar noutro buraco — a Aroeira
+ *   No.2 dos Nacionais de Jovens 2025/26); devolve `rot` = k, com o buraco i da marca = o buraco
+ *   (i + k) % 18 do cartão;
+ * - `nomeTee`: o nome da marca no cartão — desempata marcas com os mesmos metros.
+ */
+function casarVolta(meters, idx, opts = {}) {
   if (!Array.isArray(meters) || meters.length !== 18 || meters.some((x) => !(x > 0))) return null;
+  const tol = opts.tol ?? TOL_M;
   const total = soma(meters);
+  const pref = (tee) => !!opts.nomeTee && normTee(tee) === normTee(opts.nomeTee);
   let melhor = null;
   for (const t of idx) {
-    if (Math.abs(t.metros - total) > TOL_M * 18) continue;
-    let max = 0, dif = 0;
-    for (let i = 0; i < 18; i++) { const d = Math.abs(t.m[i] - meters[i]); dif += d; if (d > max) max = d; if (max > TOL_M) break; }
-    if (max > TOL_M) continue;
-    if (!melhor || dif < melhor.dif) melhor = { key: t.key, tee: t.tee, dif };
+    if (Math.abs(t.metros - total) > tol * 18) continue;
+    for (let k = 0; k < (opts.rotacao ? 18 : 1); k++) {
+      let max = 0, dif = 0;
+      for (let i = 0; i < 18; i++) { const d = Math.abs(t.m[i] - meters[(i + k) % 18]); dif += d; if (d > max) max = d; if (max > tol) break; }
+      if (max > tol) continue;
+      if (!melhor || dif < melhor.dif || (dif === melhor.dif && k === 0 && melhor.rot !== 0) || (dif === melhor.dif && pref(t.tee) && !pref(melhor.tee)))
+        melhor = opts.rotacao ? { key: t.key, tee: t.tee, dif, rot: k } : { key: t.key, tee: t.tee, dif };
+    }
   }
   return melhor;
 }

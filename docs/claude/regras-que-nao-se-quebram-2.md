@@ -74,7 +74,7 @@
   nunca `.catch(() => vazio)` dentro da Promise guardada (a falha ficava em cache como «vazio»).
   **Ficheiros do `src` que o Node carrega com `require`** (não podem ganhar imports): só `whsCalc`,
   `courseAliases`, `drivePoints`, `desistentes`, `kidsTid`, `juniorCalc`, `nivelPancadas`,
-  `ffg/ffgJogador` e `federgolf/nomes` — a prova é `node -e "require('<ficheiro>')"`; os outros que os
+  `ffg/ffgJogador`, `federgolf/nomes` e `chaveCampo` (02/12/2026, trava `scripts/chave-campo-loader.test.js`) — a prova é `node -e "require('<ficheiro>')"`; os outros que os
   scripts citam são empacotados (esbuild) ou lidos como texto, e podem importar à vontade.
 
 ### Contas de handicap — um só sítio: `src/utils/whsCalc.ts`

@@ -1,6 +1,7 @@
 ﻿import { useMemo, useState, useEffect, Fragment, type ReactNode } from "react";
 import { SimuladorView } from "./SimuladorPage";
 import { CamposCompareView } from "./comparar/CompararCampos";
+import DificuldadeRealView from "./campos/DificuldadeRealView";
 import SidebarToggle from "../ui/SidebarToggle";
 import KpiCard from "../ui/KpiCard";
 import TabRow from "../ui/TabRow";
@@ -1119,6 +1120,9 @@ export function CourseComoJogou({ course, sexFilter = "ALL", teeLabel = null, on
   );
 }
 
+/** Vistas do detalhe de um campo (ficam no URL como ?view=…). */
+type DetailView = "scorecard" | "manuel" | "sim" | "comparar" | "dificuldade";
+
 export default function CamposPage() {
   const { players } = useAppContext();
   const { simCourses, tournamentCourses } = useCourses();
@@ -1139,11 +1143,11 @@ export default function CamposPage() {
   const [selectedKey, setSelectedKey] = useState<string | null>(urlCourseKey ?? null);
   // Vista do detalhe: Scorecard · Como jogou · Simulador (o antigo /simulador).
   // Fica no URL (?view=manuel|sim) para os links abrirem na vista certa.
-  const [detailView, setDetailViewState] = useState<"scorecard" | "manuel" | "sim" | "comparar">(() => {
+  const [detailView, setDetailViewState] = useState<DetailView>(() => {
     const v = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("view") : null;
-    return v === "sim" || v === "manuel" || v === "comparar" ? v : "scorecard";
+    return v === "sim" || v === "manuel" || v === "comparar" || v === "dificuldade" ? v : "scorecard";
   });
-  const setDetailView = (v: "scorecard" | "manuel" | "sim" | "comparar") => {
+  const setDetailView = (v: DetailView) => {
     setDetailViewState(v);
     const sp = new URLSearchParams(window.location.search);
     if (v === "scorecard") sp.delete("view"); else sp.set("view", v);
@@ -1496,6 +1500,7 @@ export default function CamposPage() {
                     { key: "manuel", label: "Como jogou", title: "Como jogaram os nossos neste campo, por tee" },
                     { key: "sim", label: "Simulador", title: "Course/Playing Handicap, Score Differential e impacto de uma volta no HI" },
                     { key: "comparar", label: "Comparar", title: "Comparar este campo com outro · Vantagem de Tee" },
+                    { key: "dificuldade", label: "Dificuldade real", title: "Se cada marca joga mais fácil ou mais difícil do que o CR/Slope diz — e em comparação com os outros campos" },
                   ]} />
                 }
               />
@@ -1513,7 +1518,9 @@ export default function CamposPage() {
               )}
 
               {/* Vista */}
-              {detailView === "comparar" ? (
+              {detailView === "dificuldade" ? (
+                <DificuldadeRealView courseKey={selected.courseKey} courseName={selected.master.name} sexFilter={sexFilter} onOpenCourse={selectCourse} />
+              ) : detailView === "comparar" ? (
                 <CamposCompareView courseKey={selected.courseKey} />
               ) : detailView === "sim" ? (
                 <SimuladorView course={selected} sexFilter={sexFilter} setSexFilter={setSexFilter} />

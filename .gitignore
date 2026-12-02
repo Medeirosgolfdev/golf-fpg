@@ -39,6 +39,8 @@ build.log
 **/_tmp-*
 **/_tmp.*
 data-archive/_*.txt
+# Dificuldade real dos campos: cartões em bruto buscados à FPG (refazem-se com buscar-cartoes.js; o que entra no modelo é o voltas.json)
+data-archive/dificuldade-campos/cartoes/
 data-archive/verify-*.json
 data-archive/check-*-report.json
 data-archive/apply-*-report.json
