@@ -68,6 +68,7 @@ import SearchInput from "../SearchInput";
 import SexSelect from "../SexSelect";
 import Select from "../Select";
 import { ToggleChip } from "../FilterField";
+import { SoQuemJogaCtx, naoVaiJogar } from "./soQuemJoga";
 import { toggleSet, soma, somaDe } from "../../utils/mathUtils";
 import { Tint } from "../DataStyle";
 import type { EdicoesDaProva } from "./repetentes";
@@ -265,6 +266,8 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
   const [fSource, setFSource] = useState("all");
   const [fLiga, setFLiga] = useState("all");
   const [fIntl, setFIntl] = useState(false);
+  /** «✓ Só quem joga»: as Inscrições sem lista de espera nem desinscritos (02/12/2026). */
+  const [soQuemJoga, setSoQuemJoga] = useState(false);
   const [toggles, setToggles] = useState<Set<CircuitToggle>>(
     () => new Set(config.filters?.defaultToggles ?? []),
   );
@@ -465,10 +468,10 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
 
   const hasActiveFilters =
     !!search || fYear !== "all" || fEsc !== "all" || fSex !== "all" || fSource !== "all"
-    || fLiga !== "all" || fIntl || toggles.size > 0;
+    || fLiga !== "all" || fIntl || toggles.size > 0 || soQuemJoga;
   const clearFilters = () => {
     setSearch(""); setFYear("all"); setFEsc("all"); setFSex("all"); setFSource("all");
-    setFLiga("all"); setFIntl(false); setToggles(new Set());
+    setFLiga("all"); setFIntl(false); setToggles(new Set()); setSoQuemJoga(false);
   };
 
   // ── UM SÓ CAMINHO (02/11/2026): todas as divisões passam pelo TournamentDetail
@@ -517,6 +520,10 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
 
   // ── Leaderboard com toggles aplicados ───────────────────────────────
   const baseTourn = curDiv?.results ?? totalsView?.tournament ?? null;
+  // «✓ Só quem joga» só aparece quando as inscrições da prova aberta têm quem esconder
+  // (lista de espera ou desinscritos) — venham da divisão ou do próprio torneio (/FPG).
+  const temQuemNaoJoga = [...(curDiv?.admissions?.players ?? []), ...(baseTourn?._admissions?.players ?? [])]
+    .some(naoVaiJogar);
 
   const leadingTabs: { key: string; label: string; content: React.ReactNode }[] = [];
   if (curDiv && !delega) {
@@ -653,6 +660,11 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
           {enabledToggles.map(t => (
             <ToggleChip key={t} checked={toggles.has(t)} onChange={() => toggle(t)} label={TOGGLE_DEF[t].label} title={TOGGLE_DEF[t].title} manuel={t === "manuel"} />
           ))}
+          {/* Em todas as páginas de torneios, sempre que há quem esconder (02/12/2026). */}
+          {temQuemNaoJoga && (
+            <ToggleChip checked={soQuemJoga} onChange={setSoQuemJoga} label="✓ Só quem joga"
+              title="Esconde nas Inscrições a lista de espera e quem se desinscreveu" />
+          )}
 
           {flt.search && (
             <SearchInput value={search} onChange={setSearch} size="sm" className="u-ml-8px" />
@@ -871,6 +883,7 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
                     R1 → … → Resumo → 📋 Scorecards → Época → Edições → Scout. */}
                 {/* O campo do cabeçalho vai como reserva para a aba «⛳ O campo»
                     (o torneio do escalão nem sempre traz `campo`). */}
+                <SoQuemJogaCtx.Provider value={soQuemJoga}>
                 <CampoDoCircuito.Provider value={cur.course || undefined}>
                 <ProvaDoCircuito.Provider value={provaCtx}>
                 {curDiv.renderFull && curDiv.renderFull({ pastEditionsTab: pastEditionsTabNode ?? undefined, pastScorecardsTab: pastScorecardsTabNode ?? undefined, seasonTab: seasonTabNode ?? undefined, repeatersTab: repeatersTabNode ?? undefined, playerFilter })}
@@ -910,6 +923,7 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
                 })()}
                 </ProvaDoCircuito.Provider>
                 </CampoDoCircuito.Provider>
+                </SoQuemJogaCtx.Provider>
               </>
             ) : (
               <EmptyState message="Sem dados para este torneio." />

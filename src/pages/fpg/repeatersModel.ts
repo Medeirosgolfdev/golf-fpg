@@ -17,7 +17,7 @@
 import type { Tournament, Player } from "../../data/fpgTypes";
 import { compareNullsLast } from "../../hooks/useSort";
 import { computeSD } from "../../data/fpgUtils";
-import { isManuel } from "../../constants/manuel";
+import { naoVaiJogar } from "../../ui/circuit/soQuemJoga";
 import { calcScore } from "../../utils/whsCalc";
 import { norm } from "../../utils/courseAliases"; // a limpeza única «sem acentos, só letras e dígitos»
 import { fedFpg, isFedFpg, playerKey } from "../../utils/playerKey";
@@ -222,10 +222,11 @@ export function currentField(t: Tournament | null | undefined): FieldEntry[] {
   }
   if (out.length) return out;
   // Só inscrições (prova por jogar, ainda sem draw — 05/11/2026, Castro Marim U14):
-  // quem joga, fora desistentes e reservas; o Manuel fica sempre.
+  // quem joga, fora desistentes e reservas; o Manuel fica sempre (`naoVaiJogar`,
+  // a mesma regra do filtro «✓ Só quem joga» do CircuitShell).
   for (const p of t._admissions?.players || []) {
     if (!p?.nome) continue;
-    if ((p.status === "desistente" || p.status === "reserva") && !isManuel({ name: p.nome, fed: p.fed ?? undefined })) continue;
+    if (naoVaiJogar(p)) continue;
     out.push({ fed: p.fed || null, name: p.nome, tee: null, ...paisENasc(p) });
   }
   return out;

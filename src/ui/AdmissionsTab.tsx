@@ -38,6 +38,7 @@ import { getTierLabel, type TierKey } from "../pages/kids2/juniorCalc";
 import ExtLink from "./ExternalLink";
 import { MUTED } from "./tableCells";
 import { useRepetentes } from "../hooks/useRepetentes";
+import { SoQuemJogaCtx, naoVaiJogar } from "./circuit/soQuemJoga";
 import { somaDe } from "../utils/mathUtils";
 import type { EdicoesDaProva, Participacao } from "./circuit/repetentes";
 
@@ -168,6 +169,9 @@ export default function AdmissionsTab({
 }: Props) {
   // A MESMA barra de filtros do scorecard e do draw (13/10/2026 — «tudo igual»).
   const [pFilter, setPFilter] = useState<PlayerFilter>(EMPTY_FILTER);
+  // «✓ Só quem joga» do CircuitShell: esconde a lista de espera e os desinscritos
+  // (as contagens e os lugares continuam a ser os da lista toda).
+  const soQuemJoga = useContext(SoQuemJogaCtx);
   const fedCountries = useFedCountries();
   const fedBirthdates = useFedBirthdates();
   const fedGenders = useFedGenders();
@@ -336,8 +340,9 @@ export default function AdmissionsTab({
     const byFed = /^\d+$/.test(q);
     const f = byFed ? { ...pFilter, name: "" } : pFilter;
     const keep = new Set(filterRows(filterRowsAll, f, playersDB).map(r => r.key));
-    return enriched.filter((p, i) => keep.has(String(i)) && (!byFed || (p.fed || "").includes(q)));
-  }, [enriched, filterRowsAll, pFilter, playersDB]);
+    return enriched.filter((p, i) => keep.has(String(i)) && (!byFed || (p.fed || "").includes(q))
+      && !(soQuemJoga && naoVaiJogar(p)));
+  }, [enriched, filterRowsAll, pFilter, playersDB, soQuemJoga]);
 
   // Ordenar: confirmed e reservas misturam-se conforme a sortKey escolhida.
   // Só `pos` e `status` fazem separação explícita (faz sentido para a ordem natural

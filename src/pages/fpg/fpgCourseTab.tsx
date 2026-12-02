@@ -36,6 +36,7 @@ import { canonicalCourseName, resolveCourseKeyByName } from "../../utils/courseA
 import { norm, escalaoAtDate, todayIso } from "../../utils/format";
 import { isManuel, MANUEL_DOB } from "../../constants/manuel";
 import { tournamentHasManuel } from "../../data/fpgUtils";
+import { naoVaiJogar } from "../../ui/circuit/soQuemJoga";
 import { teeRuleFor, teeNameFor, parseSubNumber } from "../../utils/teeRegulation";
 import { teeDaSede } from "../../data/uskidsVenues";
 import { useDificuldadeDoCampo, DificuldadeNaProva } from "../campos/DificuldadeRealView";
@@ -272,8 +273,9 @@ export function jogadoresNoTee(
     for (const p of t._admissions?.players ?? []) {
       // Só quem joga: fora os desistentes e as «reservas» (lista de espera, ou
       // apurados da Final ainda por inscrever — crossApuradosInscritos). O
-      // Manuel fica sempre (a previsão é dele).
-      if ((p.status === "desistente" || p.status === "reserva") && !isManuel({ name: p.nome, fed: p.fed ?? undefined })) continue;
+      // Manuel fica sempre (a previsão é dele). A regra única é `naoVaiJogar`, a do
+      // filtro «✓ Só quem joga» do CircuitShell.
+      if (naoVaiJogar(p)) continue;
       const teeTexto = p.teeName && !/\d\s*m$/i.test(p.teeName) ? p.teeName : null;
       junta(p.nome, p.fed, p.clube, (p.fed ? m.hcp.get(p.fed) : undefined) ?? p.hcp ?? null, teeTexto || teeDe(p.fed, p.nome, p.escalao));
     }

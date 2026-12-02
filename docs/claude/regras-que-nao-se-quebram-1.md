@@ -115,7 +115,9 @@
   ficha «2009 ou depois» e parecia outro jogador. Por fazer: as tabelas que só têm a seta solta (`<KidsLink>`: match play, equipas por
   pontos, rankings, grelha de campos) ainda não vão buscar nada à ficha.
 - **Peças únicas, nunca uma tabela própria por página:** inscrições →
-  `AdmissionsTab`; draws → `DrawTab`, SEMPRE em dados (`roundDraws[].draw`, mais `results`/`playersDB`; já não há `render` próprio — Espanha passou a dados a 11/11/2026) (fontes de fora convertem para `FpgDraw`;
+  `AdmissionsTab`; quem não vai jogar (lista de espera, desinscritos; nunca o Manuel) →
+  `naoVaiJogar` (`ui/circuit/soQuemJoga.ts`), que o filtro «✓ Só quem joga» do CircuitShell
+  aplica às Inscrições (02/12/2026); draws → `DrawTab`, SEMPRE em dados (`roundDraws[].draw`, mais `results`/`playersDB`; já não há `render` próprio — Espanha passou a dados a 11/11/2026) (fontes de fora convertem para `FpgDraw`;
   no CircuitShell vão em `admissions`/`roundDraws` da divisão); barra de filtros
   de jogadores → `PlayerFilterBar.tsx`; linha «Rótulo: Todos · a · b» →
   `FilterPillRow`; escolha única e barras de navegação → `TabRow` (separador-link
