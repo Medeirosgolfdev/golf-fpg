@@ -119,6 +119,8 @@
   `ShowMoreButton`; janela por cima → `Modal`; separadores sublinhados → `TabRow variant="under"`;
   célula vazia → `MUTED`; cor do tee → `TeeSwatch`; SD → `SDPill`; ⓘ → `InfoIcon`;
   seta ↗ Kids → `KidsArrow`; posição do Kids 2 → `TrophyPos`; legenda de níveis → `TierLegend`;
+  dica (`title`) de uma bandeira = o país por extenso, em português → `nomePais` (`utils/flagUtils`:
+  «EE» → «Estónia», «GB-ENG» → «Inglaterra»; nunca o código — 02/12/2026);
   sinal → `fmtSign`; HCP → `fmtHcp` (plus = «+1.2»); números com PONTO decimal; zero do
   ±par = «E»; um só cinzento esbatido (`--text-muted` = `--text-3`);
   abrir/fechar → `ExpandArrow` (▸/▾); link para fora → `ExtLink` (nada de

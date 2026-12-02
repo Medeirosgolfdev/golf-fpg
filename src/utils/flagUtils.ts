@@ -230,6 +230,43 @@ export function normPaisDisplay(raw: string): string {
   return raw.trim();
 }
 
+/** Nomes que o `Intl` não dá, ou dá compridos demais para uma dica: as nações do
+ *  Reino Unido (no golfe jogam como países — os códigos são os do `FLAG`) e Hong
+ *  Kong/Macau (o `Intl` diz «Hong Kong, RAE da China»). */
+const NOME_PT_FIXO: Record<string, string> = {
+  "gb-eng": "Inglaterra", eng: "Inglaterra", en: "Inglaterra", england: "Inglaterra", inglaterra: "Inglaterra",
+  "gb-sct": "Escócia", sct: "Escócia", sco: "Escócia", sc: "Escócia", sq: "Escócia", scotland: "Escócia", escócia: "Escócia", escocia: "Escócia",
+  "gb-wls": "País de Gales", wls: "País de Gales", wal: "País de Gales", wl: "País de Gales", wales: "País de Gales", gales: "País de Gales", "país de gales": "País de Gales",
+  "gb-nir": "Irlanda do Norte", nir: "Irlanda do Norte", "northern ireland": "Irlanda do Norte", "irlanda do norte": "Irlanda do Norte",
+  hk: "Hong Kong", mo: "Macau",
+};
+
+let nomesRegiaoPt: Intl.DisplayNames | null | undefined;
+
+/** O país por extenso, em português de Portugal — «EE», «EST» ou «Estonia» → «Estónia»,
+ *  «GB-ENG» → «Inglaterra», «UK» → «Reino Unido». É a dica (`title`) das bandeiras, que
+ *  mostrava o código (Mariana, 02/12/2026: «quando passo o rato por cima da bandeira, diz
+ *  EE — deveria dizer a nacionalidade por extenso»). Sem país (NN/XX/@1…) → "";
+ *  o que não se resolve fica como veio. */
+export function nomePais(raw: string | null | undefined): string {
+  if (!raw) return "";
+  const lower = raw.trim().toLowerCase();
+  if (!lower || COUNTRY_PLACEHOLDERS.has(lower)) return "";
+  if (NOME_PT_FIXO[lower]) return NOME_PT_FIXO[lower];
+  const code = normCountry(lower);
+  if (NOME_PT_FIXO[code]) return NOME_PT_FIXO[code];
+  if (/^[a-z]{2}$/.test(code)) {
+    if (nomesRegiaoPt === undefined) {
+      try { nomesRegiaoPt = new Intl.DisplayNames(["pt-PT"], { type: "region" }); } catch { nomesRegiaoPt = null; }
+    }
+    try {
+      const nome = nomesRegiaoPt?.of(code.toUpperCase());
+      if (nome && nome.toUpperCase() !== code.toUpperCase()) return nome;
+    } catch { /* código que o Intl não conhece */ }
+  }
+  return raw.trim();
+}
+
 /** Converte qualquer formato de país para emoji de bandeira.
  *  Aceita código ISO-2 ("PT"), nome EN ("Portugal"), nome PT ("Portugal") */
 export function flag(p: string): string {

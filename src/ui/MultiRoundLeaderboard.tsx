@@ -5,7 +5,7 @@ import { fmtHcp, medal, birthYearOf, ageAtDate, todayIso } from "../utils/format
 import { birthCells, birthFieldsOf, pillDoAno } from "./BirthCells";
 import BirthPill from "./BirthPill";
 import { RowsFilterBar, filterRows, buildSexByName } from "./PlayerFilterBar";
-import { flag as flagOf, normCountry } from "../utils/flagUtils";
+import { flag as flagOf, nomePais, normCountry } from "../utils/flagUtils";
 import { semBandeira, clubeEhPais } from "../utils/clubePais";
 import { useSort, compareNullsLast, compareTextNullsLast, compareValuesNullsLast } from "../hooks/useSort";
 import { isoDeData } from "../utils/dias";
@@ -566,7 +566,7 @@ export function MultiRoundLeaderboard({
                     const fl = isCC ? flagOf(club) : null;
                     if (isCC && fl && fl !== "🏳️") {
                       const code = normCountry(club).toUpperCase();
-                      return <td className="lb-club" title={code}><span className="u-fs-1_1em">{fl}</span></td>;
+                      return <td className="lb-club" title={nomePais(club) || code}><span className="u-fs-1_1em">{fl}</span></td>;
                     }
                     return <td className="lb-club">{club || "–"}</td>;
                   })()}

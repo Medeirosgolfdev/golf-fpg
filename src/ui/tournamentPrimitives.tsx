@@ -34,7 +34,7 @@ import SexBadge from "./SexBadge";
 import { sdClassByHcp } from "../utils/scoreDisplay";
 import { normLoose } from "../utils/normName";
 import { fmtToPar } from "../utils/format";
-import { flag as flagOf } from "../utils/flagUtils";
+import { flag as flagOf, nomePais } from "../utils/flagUtils";
 
 /* ─── Constante do jogador especial (re-export de constants/manuel) ─── */
 import { MANUEL_FED as _MANUEL_FED, isManuel } from "../constants/manuel";
@@ -245,7 +245,7 @@ export function TournPName({
   const inner = (
     <>
       {flagEmoji && (
-        <span aria-label={country} title={country} className="u-mr-4px u-fs-1em u-lh-1">{flagEmoji}</span>
+        <span aria-label={nomePais(country) || country} title={nomePais(country) || country} className="u-mr-4px u-fs-1em u-lh-1">{flagEmoji}</span>
       )}
       {truncName}
       {star && <span className="fs-10 print-hide-star u-ml-3px">⭐</span>}

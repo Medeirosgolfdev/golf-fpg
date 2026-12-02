@@ -13,7 +13,9 @@ describe("TournPName — seta ↗ pelas entradas do juniors-links", () => {
   it("vai directa à ficha /kids2/{id}, com a bandeira de quem não é federado", () => {
     const html = renderToStaticMarkup(<TournPName name="Joe Short" playersDB={pdb} />);
     expect(html).toContain('href="/kids2/u639218"');
-    expect(html).toContain('aria-label="GB"');
+    // A dica da bandeira é o país por extenso, em português — não o código (02/12/2026).
+    expect(html).toContain('aria-label="Reino Unido"');
+    expect(html).toContain('title="Reino Unido"');
   });
   it("o homónimo com outro federado (o pai do Manuel) não liga à ficha do filho", () => {
     expect(renderToStaticMarkup(<TournPName name="Manuel Medeiros" fed="54907" playersDB={pdb} />)).not.toContain("/kids2");

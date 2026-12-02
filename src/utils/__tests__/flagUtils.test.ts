@@ -1,5 +1,38 @@
 import { describe, it, expect } from "vitest";
-import { flag, normPaisDisplay } from "../flagUtils";
+import { flag, nomePais, normPaisDisplay } from "../flagUtils";
+
+describe("nomePais — a dica da bandeira, por extenso e em português (02/12/2026)", () => {
+  it("códigos ISO-2, IOC/ISO-3 e nomes em inglês dão o nome em português", () => {
+    expect(nomePais("EE")).toBe("Estónia");
+    expect(nomePais("EST")).toBe("Estónia");
+    expect(nomePais("Estonia")).toBe("Estónia");
+    expect(nomePais("LV")).toBe("Letónia");
+    expect(nomePais("Latvia")).toBe("Letónia");
+    expect(nomePais("GB")).toBe("Reino Unido");
+    expect(nomePais("UK")).toBe("Reino Unido");
+    expect(nomePais("United Kingdom")).toBe("Reino Unido");
+    expect(nomePais("IE")).toBe("Irlanda");
+    expect(nomePais("USA")).toBe("Estados Unidos");
+    expect(nomePais("DE")).toBe("Alemanha");
+    expect(nomePais("Portugal")).toBe("Portugal");
+  });
+  it("as nações do Reino Unido e Hong Kong/Macau com o nome curto", () => {
+    expect(nomePais("GB-ENG")).toBe("Inglaterra");
+    expect(nomePais("England")).toBe("Inglaterra");
+    expect(nomePais("GB-SCT")).toBe("Escócia");
+    expect(nomePais("Wales")).toBe("País de Gales");
+    expect(nomePais("GB-NIR")).toBe("Irlanda do Norte");
+    expect(nomePais("HK")).toBe("Hong Kong");
+    expect(nomePais("Hong Kong")).toBe("Hong Kong");
+  });
+  it("sem país → vazio; o que não se resolve fica como veio", () => {
+    expect(nomePais("")).toBe("");
+    expect(nomePais(null)).toBe("");
+    expect(nomePais("NN")).toBe("");
+    expect(nomePais("@1")).toBe("");
+    expect(nomePais("Atlantis")).toBe("Atlantis");
+  });
+});
 
 describe("flag — bandeira para nomes canónicos", () => {
   it("apanha bandeiras para nomes EN canónicos do CODE_TO_DISPLAY", () => {

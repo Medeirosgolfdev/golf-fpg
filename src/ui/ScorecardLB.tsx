@@ -20,7 +20,7 @@ import { fmtHcp, ageAtDate, fmtDobPt, medal as medalOf } from "../utils/format";
 import { distFromRound } from "../utils/analysisStats";
 import { medalNet, stablefordNet } from "../utils/whsCalc";
 import { modoDaModalidade, type ModoClassif } from "../data/fpgModalidades";
-import { flag as flagOf, normCountry } from "../utils/flagUtils";
+import { flag as flagOf, nomePais, normCountry } from "../utils/flagUtils";
 import { semBandeira, clubeEhPais } from "../utils/clubePais";
 import { EMPTY_FILTER } from "./multiRoundTypes";
 import { ScorecardLeaderboard, type ScorecardRow } from "./ScorecardLeaderboard";
@@ -606,7 +606,7 @@ export function ScorecardLB({
         const cc = noLink ? (ccFonte || (clubesSaoPaises ? semBandeira(p.club) || null : null)) : null;
         const withFlag = cc ? (
           <span className="u-d-inline-flex u-ai-center u-gap-4px">
-            <span aria-label={cc} title={cc}>{flagOf(cc)}</span>
+            <span aria-label={nomePais(cc) || cc} title={nomePais(cc) || cc}>{flagOf(cc)}</span>
             {baseInner}
           </span>
         ) : baseInner;
@@ -733,7 +733,7 @@ export function ScorecardLB({
             if (isCountryCode && flagEmoji && flagEmoji !== "🏳️") {
               const code = normCountry(club).toUpperCase();
               return (
-                <td className="lb-club" title={code}>
+                <td className="lb-club" title={nomePais(club) || code}>
                   <span className="u-fs-1_1em">{flagEmoji}</span>
                 </td>
               );

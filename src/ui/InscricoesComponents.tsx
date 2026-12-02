@@ -29,7 +29,7 @@ import { TORNEIOS_CONFIG, CN_JOVENS_EDICAO } from "../constants/config";
 import SexBadge from "./SexBadge";
 import { AnoEscalaoPill, TrendBadge } from "./AnoEscalaoPill";
 import LoadingState from "./LoadingState";
-import { FLAG, isPtCountry } from "../utils/flagUtils";
+import { FLAG, isPtCountry, nomePais } from "../utils/flagUtils";
 import { cachedFetchJson } from "../data/fetchCache";
 import { useJson } from "../hooks/useJson";
 import AdmissionsTab, { type AdmissionsExtraCol } from "./AdmissionsTab";
@@ -176,7 +176,7 @@ function CountryFlag({ fed, fedCountries, country }: { fed: string | null; fedCo
   const cc = country || (fed ? fedCountries.get(fed) : null);
   if (!cc) return null;
   const emoji = FLAG[cc] ?? "🏳️";
-  return <span title={cc} className="u-mr-4px u-fs-0_95em">{emoji}</span>;
+  return <span title={nomePais(cc) || cc} className="u-mr-4px u-fs-0_95em">{emoji}</span>;
 }
 
 /* ═══════════════════════════════════════════════════════
