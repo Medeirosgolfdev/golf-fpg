@@ -130,23 +130,57 @@ const palavrasDoNome = (n: string) => new Set(normName(n.replace(/[()]/g, " ")).
  *  «Althys Ferbus-Boisdet» = «Althys Ferbus Boisdet»). */
 export function naLista(p: { nome: string; fed?: string | null }, lista: FpgAdmissionPlayer[]): boolean {
   const a = palavrasDoNome(p.nome);
-  return lista.some(l => {
-    if (p.fed && l.fed) return String(p.fed) === String(l.fed);
-    const b = palavrasDoNome(l.nome);
-    const [menor, maior] = a.size <= b.size ? [a, b] : [b, a];
-    return menor.size >= 2 && [...menor].every(w => maior.has(w));
-  });
+  return lista.some(l => eOMesmo(a, p, l));
+}
+
+/** A regra do `naLista` para um inscrito: `a` são as palavras do nome do jogador. */
+function eOMesmo(a: Set<string>, p: { fed?: string | null }, l: FpgAdmissionPlayer): boolean {
+  if (p.fed && l.fed) return String(p.fed) === String(l.fed);
+  const b = palavrasDoNome(l.nome);
+  const [menor, maior] = a.size <= b.size ? [a, b] : [b, a];
+  return menor.size >= 2 && [...menor].every(w => maior.has(w));
+}
+
+/** O inscrito da lista que é este jogador (a regra do `naLista`) — só quando há UM. */
+export function inscritoDaLista(p: { nome: string; fed?: string | null }, lista: FpgAdmissionPlayer[]): FpgAdmissionPlayer | null {
+  const a = palavrasDoNome(p.nome);
+  const c = lista.filter(l => eOMesmo(a, p, l));
+  return c.length === 1 ? c[0] : null;
+}
+
+type JogadorDoDraw = NonNullable<FpgDraw["groups"]>[number]["players"][number];
+
+/** O jogador do draw com o que a lista sabe dele (03/12/2026, Castro Marim U14). O draw da FPG
+ *  só traz nome e país, e escreve alguns nomes de outra forma («Arthur Rolland Rolland», «Nuno
+ *  Palmares Jr.», «Sabrina Ribeiro Crisóstomo»): sem o nome da lista o DrawTab não achava o
+ *  HCP, o federado nem a ficha — a Mariana: «no mínimo deveria ter o HCP dele que faz parte da
+ *  info de inscrito». Fica o nome da lista (o mesmo das Inscrições), o federado, o país
+ *  (bandeira) e a marca de português (`marcarPortuguesesDeFora`); o nome da FPG fica em
+ *  `nomeFpg`, para casar os resultados do tcode real. */
+function comDadosDaLista(p: JogadorDoDraw, lista: FpgAdmissionPlayer[]): JogadorDoDraw {
+  const l = inscritoDaLista(p, lista);
+  if (!l) return p;
+  return {
+    ...p,
+    nome: l.nome,
+    ...(l.nome !== p.nome ? { nomeFpg: p.nome } : {}),
+    fed: p.fed || l.fed || null,
+    ...(l.country ? { country: l.country } : {}),
+    ...(l.isPortuguese ? { isPortuguese: true } : {}),
+    ...(l.juniorId ? { juniorId: l.juniorId } : {}),
+  };
 }
 
 /** Draws do tcode REAL (`tcodeReal`) só com quem está na lista desta entrada provisória
  *  (03/12/2026, Castro Marim U14: a FPG pôs rapazes e raparigas num só draw, 000/10946, e
  *  a Mariana quer-nos separados — «consegues separar rapazes de raparigas?»). Os grupos
- *  que ficam sem ninguém saem. Cada volta nova que a FPG publicar separa-se igual. */
+ *  que ficam sem ninguém saem. Cada volta nova que a FPG publicar separa-se igual. Cada
+ *  jogador leva o nome, o federado e o país da lista (`comDadosDaLista`). */
 export function drawsDaLista(draws: Record<string, FpgDraw>, lista: FpgAdmissionPlayer[]): Record<string, FpgDraw> {
   const out: Record<string, FpgDraw> = {};
   for (const [r, d] of Object.entries(draws)) {
     const groups = (d.groups ?? [])
-      .map(g => ({ ...g, players: g.players.filter(p => naLista(p, lista)) }))
+      .map(g => ({ ...g, players: g.players.filter(p => naLista(p, lista)).map(p => comDadosDaLista(p, lista)) }))
       .filter(g => g.players.length > 0);
     if (!groups.length) continue;
     out[r] = { ...d, groups, totalJogadores: somaDe(groups, g => g.players.length) };

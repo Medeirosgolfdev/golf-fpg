@@ -10,6 +10,7 @@
  */
 
 import { cachedFetchJson, invalidateCache, memoAsync, type MemoAsync } from "./fetchCache";
+import { isPtCountry } from "../utils/flagUtils";
 
 // ── Tipos ──────────────────────────────────────────────────────────
 
@@ -56,8 +57,14 @@ export interface FpgDrawFlight {
   tee: string | null;
   players: Array<{
     nome: string;
+    /** O nome como a FPG o escreveu no draw, quando a lista da prova o escreve de outra
+     *  forma e `drawsDaLista` pôs o da lista em `nome` («Arthur Rolland Rolland») — os
+     *  resultados do tcode real chegam com este. */
+    nomeFpg?: string;
     clube: string | null;
     fed?: string | null;
+    /** Ficha do Kids 2 dada pela lista da prova (`drawsDaLista`). */
+    juniorId?: string | null;
     hcp?: number | null;
     /** Tee específico do jogador (override do `tee` do grupo, p/ flights com tees mistos M/F). */
     tee?: string | null;
@@ -205,7 +212,19 @@ function normalizePlayer(p: any): FpgAdmissionPlayer {
     // Ficha do Kids 2 dada pela própria lista: nome do PDF diferente do da ficha
     // («Aodhán Christopher Fitzgerald», «Nathan Bonefant») — pelo nome não ligava.
     ...(p.juniorId ? { juniorId: p.juniorId } : {}),
+    ...(p.isPortuguese ? { isPortuguese: true } : {}),
   };
+}
+
+/** Lista de fora (03/12/2026, Mariana, no draw do Castro Marim U14: «porque é que não tens os
+ *  portugueses destacados com a regra internacional?»): numa lista de inscritos ou num draw com
+ *  estrangeiros — algum `country` que não é Portugal — os portugueses levam `isPortuguese`
+ *  (linha destacada nas Inscrições e no Draw, como nas provas de fora), pela regra comum
+ *  `isPtCountry`. Nas listas da FPG (sem país) e nas só de portugueses ninguém se marca:
+ *  destacar todos não distinguia nada. */
+export function marcarPortuguesesDeFora(jogadores: Array<{ country?: string | null; isPortuguese?: boolean }>): void {
+  if (!jogadores.some(p => p.country && !isPtCountry(p.country))) return;
+  for (const p of jogadores) if (isPtCountry(p.country)) p.isPortuguese = true;
 }
 
 const semAdmissoes = (): FpgAdmissionsDrawsFile => ({ scrapedAt: null, total: 0, tournaments: [] });
@@ -246,6 +265,11 @@ export function loadFpgAdmissionsDraws(opts: { force?: boolean; url?: string } =
       // TODOS os consumidores (FPGPage, DrawsPage, índices) os vejam, sem tocar
       // no fpg-admissions-draws.json (que o scraper regenera).
       completo = await mergeCgssManualDraws(raw);
+      // Portugueses destacados nas listas e draws com estrangeiros (provas de fora).
+      for (const t of (raw.tournaments || [])) {
+        if (t.admissions && Array.isArray(t.admissions.players)) marcarPortuguesesDeFora(t.admissions.players);
+        for (const d of Object.values(t.draws || {})) marcarPortuguesesDeFora((d?.groups || []).flatMap(g => g.players || []));
+      }
       return raw;
     }, { fallback: semAdmissoes, keep: () => completo });
     _cache.set(url, carga);

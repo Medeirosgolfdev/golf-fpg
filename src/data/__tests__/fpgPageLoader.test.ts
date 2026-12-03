@@ -208,7 +208,9 @@ describe("Jovens: candidatos, filtros e grupos", () => {
     const comDraw = mergeJovensWithAdmissions([], new Map([prov("90872"), prov("90873"), real(drawReal)]));
     expect(comDraw.map(t => t.tcode)).toEqual(["90872", "90873"]);
     const nomes = (t: Tournament) => ((t._draws as Record<string, FpgDraw>)["1"].groups ?? []).flatMap(g => g.players.map(x => x.nome));
-    expect(nomes(comDraw[0])).toEqual(["Raul Pazos (jr)", "Althys Ferbus-Boisdet", "João Rocha"]);
+    // com o nome da lista (o mesmo das Inscrições); o da FPG fica em `nomeFpg`
+    expect(nomes(comDraw[0])).toEqual(["Raul Pazos", "Althys Ferbus Boisdet", "João Rocha"]);
+    expect((comDraw[0]._draws as Record<string, FpgDraw>)["1"].groups?.[0].players[0].nomeFpg).toBe("Raul Pazos (jr)");
     expect(nomes(comDraw[1])).toEqual(["Iona Lage Vilella", "Laura Santos"]);
     expect((comDraw[1]._draws as Record<string, FpgDraw>)["1"].totalJogadores).toBe(2);
     // sem as entradas provisórias, o tcode real entra como qualquer outro

@@ -472,8 +472,11 @@ export default function DrawTab({
         // Cruzar com os resultados da ronda (quando disponíveis): tentar por
         // fed primeiro (autoritativo), depois por nome normalizado. Sem match
         // → gross 0 / toPar null (a tabela mostra "–").
+        // O nome da FPG (`nomeFpg`, quando o draw leva o da lista — `drawsDaLista`) é o
+        // dos resultados do tcode real.
         const achar = (m?: Map<string, DrawResult>) => m
           ? (fed ? m.get(fed) : undefined) ?? m.get(norm(p.nome)) ?? m.get(norm(nomeFormatted))
+            ?? (p.nomeFpg ? m.get(norm(p.nomeFpg)) : undefined)
           : undefined;
         const res = achar(results);
         const prev = (prevResults ?? []).map((pr) => { const r = achar(pr.results); return r && !isNoCardGross(r.gross) && r.gross > 0 ? r : null; });
