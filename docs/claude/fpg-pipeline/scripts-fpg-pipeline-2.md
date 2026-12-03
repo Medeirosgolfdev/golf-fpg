@@ -61,6 +61,43 @@ handicap (homónimos afastados pelo HCP), o Miguel Ferreira sem ligação. Sem r
 por JavaScript e não foram lidos. Pormenores no `_note` das entradas. Actualizar = reler o PDF novo e regravar
 `admissions.players`.
 
+**Draw das provas do Portugal Junior Tour pelo GolfBox (2026-12-02, «quando o draw do Morgado sair no GolfBox,
+traz-o»):** o PJT faz horários e resultados no GolfBox (cliente 2766; Morgado = competição 5897611, classes U23/U14
+Boys e Girls). `scripts/golfbox-draw-manual.js` lê a lista de saídas (Tee Times, `TeeTimesHandler/GetTeeTimes`:
+por volta, a hora, o buraco, o tee, a classe, o HCP e o país de cada jogador) e grava os `draws` das entradas
+`_manual` que `scripts/golfbox-draw-manual-scope.json` lhe dá (966/96601 = U23 Boys + U14 Boys; 96602 = as Girls) —
+só nessas, nunca nas da FPG. **Os Tee Times são a única fonte antes de a volta começar** (03/12/2026: os da R1 do
+Morgado publicados e os quatro leaderboards vazios); o leaderboard de cada classe só preenche as voltas que eles não
+tenham. Federado só das inscrições da MESMA prova, pelo nome (igual, mesmas palavras noutra ordem, ou um contido no
+outro com um só candidato), contando também o nome completo desse federado no `federados.json` («Maria Ferreira» no
+GolfBox = «Maria Madalena Neves Ferreira», 57587, inscrita como «Madalena Ferreira»); tee pelo nome do GolfBox
+(«SYSTEM_WHITE» → «Brancas»; no leaderboard casado pelos metros do `InfoHandler/GetInfo`; sem cor → «5786 m»);
+classe → `escalao` («U14» → «Sub 14»; quem está em duas classes conta pela principal, `IsMain` — no Morgado há
+raparigas em U14 Girls + U23 Girls). Voltas sem hora (00:00) ficam de fora; volta que já lá está e perde mais de
+metade dos jogadores não se grava sem `--force`. O ficheiro regrava-se igual (`JSON.stringify(…, null, 2)`, com o
+CRLF da pasta de trabalho). `--publicar` aplica o mesmo draw ao blob do `origin/main` e empurra um commit só com
+esse ficheiro (hash-object → read-tree num índice à parte → commit-tree → push), sem levar alterações por gravar
+de outras conversas; `--ensaio` faz o commit sem o empurrar; `--dry` só mostra. Nada de horas no que se grava: a
+cópia local e a publicada têm de ser iguais, senão o `git pull --autostash` de 10 em 10 minutos dá conflito. Corre
+pela tarefa do Agendador «Golf FPG - draw do GolfBox» (`scripts/agendador/golfbox-draw-manual.ps1`, registada por
+`registar-golfbox-draw.ps1`; de 30 em 30 min até 06/12/2026 21:00, o Agendador apaga-a um dia depois): sem
+`-Publicar` traz para a pasta local e avisa numa janela; com `-Publicar` corre `npm test` + `npm run build` e
+publica, e se falharem pára (`logs\golfbox-draw\parado.txt`). **Escolha da Mariana (02/12/2026): «Só traz e
+avisa»** — a tarefa está registada sem `-Publicar` e não se regista com `-Publicar` sem ela pedir; o draw publica-se
+com o «Sim, publica» dela (`node scripts/golfbox-draw-manual.js --publicar`, depois de `npm test` e `npm run build`).
+GolfBox com erro: só fica no registo, sem janela (ela não quis aviso para isso, 02/12/2026). Registo em `logs\golfbox-draw.log`. Outra prova do PJT =
+acrescentar a competição ao scope e voltar a registar com `-Ate`.
+
+**Cloudflare no GolfBox (03/12/2026):** desde as 12:50 o `scores.golfbox.dk` inteiro (Handlers e `api/js`) responde
+a quem não é browser com o desafio «Just a moment…» (HTTP 403); no browser abre. **Nunca se contorna** (nada de
+User-Agent falso nem resolver o desafio). Enquanto durar, a tarefa do Agendador falha (fica no registo) e o draw
+traz-se à mão: na página da prova, no Chrome dela, pedir os mesmos handlers pelo JSONP da própria página
+(GetCompetition, GetInfo, GetTeeTimes e o GetLeaderboard de cada classe), gravar
+`{ competitionId, competition, info, teetimes, leaderboards: { [classId]: … } }` e correr
+`node scripts/golfbox-draw-manual.js --de <ficheiro>` (junta-se a `--dry`/`--publicar`; só corre a competição do
+ficheiro). Assim veio a R1 do Morgado a 03/12/2026. O `scrape-golfbox.js` (provas do GolfBox na /major) também
+fica parado enquanto durar.
+
 **Edições anteriores das provas de jovens da Quinta do Lago (2026-11-12):** as edições
 de 2024 e 2025 vêm sem `escalao`, com o escalão colado ao nome («… - U12», «… - Under 14»)
 e com os mais velhos num só código («U21 & U16», «Under 18 & 16»). Em

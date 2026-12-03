@@ -130,6 +130,11 @@ por utilizador; não fica password nenhuma no Agendador); `StartWhenAvailable`
 apanha a hora perdida se o PC estiver desligado. Remover:
 `Unregister-ScheduledTask -TaskName "<nome>" -Confirm:$false`.
 
+Outras tarefas locais, com registo próprio: «Golf FPG - draw do GolfBox» (02/12/2026 — horários das provas
+do Portugal Junior Tour pelo GolfBox, de 30 em 30 min até ao fim da prova; `registar-golfbox-draw.ps1`, ver
+[scripts-fpg-pipeline-2.md](../fpg-pipeline/scripts-fpg-pipeline-2.md)) e as duas da USKids
+(`registar-uskids-consola.ps1`, ver [uskids.md](../uskids.md)).
+
 ### CI — `ci.yml` (2026-10-21)
 
 `npm ci && npm test && npm run build` em push para `main` e em PR, só quando
