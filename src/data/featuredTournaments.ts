@@ -430,6 +430,11 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     // «- Rapazes» sai do nome da carta.
     name: `Morgado International Junior Classic 2026 - ${sexo}`,
     tabLabel: sexo,
+    // As duas categorias do GolfBox (U14 e U23), como os combinados da FPG («Sub 14-24»): o
+    // tecto de idade da prova é 23 — ninguém mais velho entra pelo nome (03/12/2026: o «Miguel
+    // Ferreira» do U14 herdava o 25496, de 1999; ela: «para uma prova que é sub 23 ou sub 14
+    // teres deixado passar um absoluto é ridículo»).
+    escalao: "Sub 14-23",
     date: "2026-12-04",
     campo: "Morgado Golf",
     rounds: 3,

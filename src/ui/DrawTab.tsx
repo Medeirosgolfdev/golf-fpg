@@ -326,11 +326,16 @@ export default function DrawTab({
     // homónimo — aparecia no draw do Sub-12 com escalão "Absoluto".
     // Sem tecto (Absoluto/sénior) ou sem dob, o filtro deixa passar: excluir por
     // falta de dados apagaria jogadores legítimos.
-    const fitsTournament = (fed: string): boolean =>
-      isVirtual(fed) || fitsEscalaoAgeCap(dobYearOf(fed), escCapMax, tornYear);
+    // O escalão do PRÓPRIO jogador no draw (classe do GolfBox: «U14 Boys» → «Sub 14») também
+    // é tecto, e vale mesmo quando a prova não tem escalão único (Morgado PJT 2026: U23 + U14
+    // juntos, `tournamentEscalao` vazio → o «Miguel Ferreira» do U14 herdava o 25496, de 1999;
+    // Mariana, 03/12/2026: «nitidamente este miúdo estando inscrito em u14 não é absoluto»).
+    const fitsTournament = (fed: string, capJogador: number | null): boolean =>
+      isVirtual(fed) || (fitsEscalaoAgeCap(dobYearOf(fed), escCapMax, tornYear)
+        && fitsEscalaoAgeCap(dobYearOf(fed), capJogador, tornYear));
 
-    const pickBestFed = (allCandidates: string[]): string | null => {
-      const candidates = allCandidates.filter(fitsTournament);
+    const pickBestFed = (allCandidates: string[], capJogador: number | null): string | null => {
+      const candidates = allCandidates.filter((f) => fitsTournament(f, capJogador));
       if (candidates.length === 0) return null;
       if (candidates.length === 1) return candidates[0];
 
@@ -405,7 +410,7 @@ export default function DrawTab({
         }
         if (!fed && !noFed) {
           const candidates = nameToFeds.get(norm(p.nome)) || nameToFeds.get(norm(nomeFormatted)) || [];
-          fed = pickBestFed(candidates);
+          fed = pickBestFed(candidates, escalaoAgeCap((p as { escalao?: string | null }).escalao));
         }
         if (looksLikeFed(clubeRaw)) {
           // fed já conhecido por outra via; clube ainda contém um número → limpar
