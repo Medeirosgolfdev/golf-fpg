@@ -52,7 +52,7 @@ import {
   type SeriesKey, URL_TO_FILTER, URL_TO_NAV, NAV_TO_URL, FILTER_TO_URL, INSCRITOS_SHORTCUTS,
   clubesCtRedirect,
 } from "./fpg/routes";
-import { buildFpgEditionsIndex, fpgPastEditionsTabs, fpgEdicoesDaProva } from "./fpg/fpgPastEditions";
+import { buildFpgEditionsIndex, fpgPastEditionsTabs, fpgEdicoesDaProva, separarPeloTcodeReal } from "./fpg/fpgPastEditions";
 import { fpgOmRankingTabs } from "./fpg/fpgOmRanking";
 import { fpgMatchplayTabs, useFpgMatchplay, type FpgMatchplayData } from "./fpg/fpgMatchplay";
 import { clubesLeadingTabs, CLUBES_DEFAULT_TAB } from "./fpg/fpgClubes";
@@ -184,7 +184,7 @@ function Content() {
   // fontes (pelo nome). Ano, ★Manuel e pesquisa são os do CircuitShell (como em
   // Todos/STO/PJA), por isso aqui só saem Drive/Aquapor e clubes em match play.
   const jovensGroups = useMemo(
-    () => buildJovensGroups(selectJovens(jovensCandidates(jovensTournaments, tournaments), { filterManuel: false, yearFilter: null, searchTerm: "" })),
+    () => buildJovensGroups(selectJovens(separarPeloTcodeReal(jovensCandidates(jovensTournaments, tournaments)), { filterManuel: false, yearFilter: null, searchTerm: "" })),
     [jovensTournaments, tournaments]
   );
 
@@ -192,7 +192,7 @@ function Content() {
    *  entrada por torneio (ver dedupDisplayTournaments). Drive Tour + Aquapor
    *  NÃO entram — vivem na /drive; pjaExtraTournaments só serve o Ranking PJA. */
   const displayList = useMemo(
-    () => buildDisplayList(dedupDisplayTournaments(tournaments, jovensTournaments)),
+    () => buildDisplayList(separarPeloTcodeReal(dedupDisplayTournaments(tournaments, jovensTournaments))),
     [tournaments, jovensTournaments]
   );
 

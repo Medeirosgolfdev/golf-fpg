@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { buildFpgEditionsIndex, buildFpgManuelH2H, fpgEdicoesDaProva, fpgPastEditionsTabs, porSexo } from "../fpgPastEditions";
+import { buildFpgEditionsIndex, buildFpgManuelH2H, fpgEdicoesDaProva, fpgPastEditionsTabs, porSexo, separarPeloTcodeReal } from "../fpgPastEditions";
 import { buildPastEditionFromTournament } from "../../../ui/circuit/pastEditions";
 import { editionPlaces } from "../../../ui/circuit/repeaters";
 import type { CircuitEntry } from "../../../ui/circuit/types";
@@ -332,5 +332,38 @@ describe("fpgPastEditionsTabs — o sexo da prova aberta nas «Edições anterio
     expect(ed.currentId).toBe("000-90872");
     expect(ed.editions.map((e) => e.id).sort()).toEqual(["000-10872", "000-90872"]);
     expect(nomes(ed.editions.find((e) => e.id === "000-10872")!)).toEqual(["1.Gabriel Beaudet", "2.Jayson Piermont", "3.Alan Rode"]);
+  });
+});
+
+describe("separarPeloTcodeReal — Castro Marim U14 2026 (provisórias por sexo, resultados no tcode real)", () => {
+  const adm = (nomes: string[]) => ({ totalInscritos: nomes.length, players: nomes.map((nome) =>
+    ({ pos: null, fed: null, nome, clube: null, hcp: null, vac: null, dataInscricao: null, status: "confirmed" as const })) });
+  const prov = (tcode: string, tab: string, nomes: string[]) => ({
+    ccode: "000", tcode, name: `2nd Castro Marim Portuguese Int. U14 Championship - ${tab}`, date: "2026-12-04",
+    escalao: "Sub 14", _tabLabel: tab, _tcodeFpg: "10946", _sourceFile: "fpg-admissions-draws.json",
+    players: [], _admissions: adm(nomes), _draws: { "1": { name: tab, groups: [] } },
+  } as unknown as Tournament);
+  const jog = (name: string, pos: number, gross: number, sex?: "M" | "F") => ({ name, pos, grossTotal: gross, toPar: null, scoreId: name, ...(sex ? { sex } : {}) });
+  const rapazes = prov("90872", "Rapazes", ["Raul Pazos", "João Rocha"]);
+  const raparigas = prov("90873", "Raparigas", ["Laura Santos", "Iona Lage Vilella"]);
+  const outra = t("001", "1", "Outra prova", "2026-12-01");
+
+  it("sem resultados no real: fica tudo como estava, sem a carta do real", () => {
+    const real = { ...t("000", "10946", "2nd Castro Marim Portuguese Int. U14 Championship", "2026-12-04") } as Tournament;
+    expect(separarPeloTcodeReal([rapazes, raparigas, real, outra])).toEqual([rapazes, raparigas, outra]);
+  });
+
+  it("com resultados: cada aba fica com os do seu sexo e o lugar contado dentro dele", () => {
+    const real = { ...t("000", "10946", "2nd Castro Marim Portuguese Int. U14 Championship", "2026-12-04"), players: [
+      jog("Laura Santos", 1, 70, "F"), jog("Raul Pazos (jr)", 2, 71), jog("Iona Lage Vilella", 3, 72, "F"), jog("João Rocha", 4, 73, "M"),
+    ] } as unknown as Tournament;
+    const out = separarPeloTcodeReal([rapazes, raparigas, real, outra]);
+    expect(out.map((x) => x.tcode)).toEqual(["90872", "90873", "1"]);
+    const linhas = (x: Tournament) => x.players.map((p) => `${p.pos}.${p.name}`);
+    expect(linhas(out[0])).toEqual(["1.Raul Pazos (jr)", "2.João Rocha"]);
+    expect(linhas(out[1])).toEqual(["1.Laura Santos", "2.Iona Lage Vilella"]);
+    expect(out[0]._tabLabel).toBe("Rapazes");
+    expect(out[0]._admissions).toBe(rapazes._admissions);
+    expect(out[1]._draws).toBe(raparigas._draws);
   });
 });

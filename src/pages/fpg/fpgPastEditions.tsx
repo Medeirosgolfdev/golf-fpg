@@ -26,6 +26,7 @@ import { MANUEL_FED } from "../../constants/manuel";
 import { diaIso } from "../../utils/dias";
 import { lugaresDosJogadores, parsePos, posDaProvaBate, semLugarDaFonte, temCartao, voltasComCartao, classificarPorTotal } from "../../utils/classificacao";
 import { sexoDaProva } from "../../utils/tournamentSex";
+import { naLista } from "../../data/featuredTournaments";
 import type { ScoutComManuel } from "../../ui/circuit/scoutModel";
 
 /**
@@ -206,6 +207,48 @@ export function porSexo(t: Tournament, sexo: "M" | "F"): Tournament {
   const doSexo = players.filter((p) => !p.sex || p.sex === sexo);
   if (doSexo.length === players.length) return t;
   return soComEstes(t, doSexo, doSexo.filter((p) => p.sex === sexo));
+}
+
+/**
+ * Provas com tcode PROVISÓRIO por sexo e um tcode REAL da FPG com os dois juntos
+ * (`tcodeReal` em FEATURED_TOURNAMENTS → `_tcodeFpg`; Castro Marim U14 2026: Rapazes
+ * 90872 e Raparigas 90873, a FPG joga tudo no 000/10946). Mariana, 03/12/2026:
+ * «consegues separar rapazes de raparigas?» → «liga». Quando o real tem resultados,
+ * cada provisória fica com os resultados dele, só do seu sexo — o que a FPG dá a cada
+ * jogador (`sex`), senão quem está na lista da provisória (`naLista`) —, com o lugar
+ * contado dentro do sexo (`soComEstes`), e as inscrições e o draw que já eram dela.
+ * O real deixa de aparecer sozinho (seria a mesma prova uma terceira vez).
+ */
+export function separarPeloTcodeReal(list: Tournament[]): Tournament[] {
+  const chave = (ccode: string | undefined, tcode: unknown) => `${ccode ?? ""}/${String(tcode ?? "")}`;
+  const provisorias = list.filter((t) => t._tcodeFpg && String(t._tcodeFpg) !== String(t.tcode) && t._sourceFile === "fpg-admissions-draws.json");
+  if (!provisorias.length) return list;
+  const reaisKeys = new Set(provisorias.map((t) => chave(t.ccode, t._tcodeFpg)));
+  const reais = new Map<string, Tournament>();
+  for (const t of list) {
+    const k = chave(t.ccode, t.tcode);
+    if (!reaisKeys.has(k)) continue;
+    const ex = reais.get(k);
+    if (!ex || (t.players?.length ?? 0) > (ex.players?.length ?? 0)) reais.set(k, t);
+  }
+  return list
+    .filter((t) => !reaisKeys.has(chave(t.ccode, t.tcode)))
+    .map((t) => {
+      if (!provisorias.includes(t)) return t;
+      const real = reais.get(chave(t.ccode, t._tcodeFpg));
+      const sexo = sexoDaProva(t._tabLabel, t.escalao, t.name);
+      if (!real?.players?.length || !sexo) return t;
+      const lista = t._admissions?.players ?? [];
+      const doGrupo = real.players.filter((p) =>
+        p.sex ? p.sex === sexo : naLista({ nome: p.name, fed: p.fed ?? p.fedCode ?? null }, lista));
+      const parte = soComEstes(real, doGrupo, doGrupo);
+      return {
+        ...parte,
+        name: t.name, tcode: t.tcode, escalao: t.escalao, _tabLabel: t._tabLabel, _tcodeFpg: t._tcodeFpg,
+        extraLinks: t.extraLinks, _admissions: t._admissions, _draws: t._draws,
+        _jovensYear: t._jovensYear ?? real._jovensYear,
+      } as Tournament;
+    });
 }
 
 /** Sexo da prova aberta, só quando é mesmo de um sexo: o rótulo diz um (um

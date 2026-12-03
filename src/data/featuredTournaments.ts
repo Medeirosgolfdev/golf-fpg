@@ -128,7 +128,7 @@ const palavrasDoNome = (n: string) => new Set(normName(n.replace(/[()]/g, " ")).
 /** O jogador do draw está na lista? Pelo federado quando os dois o têm; senão pelo nome:
  *  as palavras de um contidas nas do outro, pelo menos duas («Raul Pazos (jr)» = «Raul Pazos»,
  *  «Althys Ferbus-Boisdet» = «Althys Ferbus Boisdet»). */
-function naLista(p: { nome: string; fed?: string | null }, lista: FpgAdmissionPlayer[]): boolean {
+export function naLista(p: { nome: string; fed?: string | null }, lista: FpgAdmissionPlayer[]): boolean {
   const a = palavrasDoNome(p.nome);
   return lista.some(l => {
     if (p.fed && l.fed) return String(p.fed) === String(l.fed);
@@ -294,7 +294,8 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // Draws (03/12/2026): a FPG pôs-os no 10946, rapazes e raparigas juntos; a Mariana
   // quer-nos separados, por isso as duas entradas ficam e cada uma recebe do 10946 só
   // quem está na sua lista (`drawsDaLista`, no fpgPageLoader) — o 10946 não entra
-  // como carta. Os RESULTADOS, quando chegarem ao 10946, ainda estão por ligar
+  // como carta. Os RESULTADOS do 10946 separam-se da mesma maneira, pelo sexo de cada
+  // jogador (`separarPeloTcodeReal` em pages/fpg/fpgPastEditions.tsx, 03/12/2026)
   // (a regra de tees é `CASTRO_MARIM_U14_TEE_RULE` em utils/teeRegulation.ts).
   {
     ccode: "000",
