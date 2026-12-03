@@ -34,7 +34,9 @@
  *     e assinala "+N novos / −N saíram" face ao último scrape (ver `live`).
  * ═══════════════════════════════════════════════════════════════════════
  */
-import { NACIONAL_2026_META, type FpgTournamentData } from "./nacional2026Loader";
+import { NACIONAL_2026_META, type FpgTournamentData, type FpgDraw, type FpgAdmissionPlayer } from "./nacional2026Loader";
+import { normName } from "../utils/normName";
+import { somaDe } from "../utils/mathUtils";
 
 export interface FeaturedTournament {
   ccode: string;
@@ -120,6 +122,38 @@ export const stripEscalaoSuffix = (name: string): string =>
  *  dados scraped (fpg-admissions-draws.json). Campos comuns às duas páginas;
  *  cada página acrescenta os seus (`_jovensYear` na FPGPage, etc.) e faz o
  *  cast para o seu tipo Tournament. */
+/** Palavras de um nome para casar o draw com a lista (sem «jr», que a FPG às vezes acrescenta). */
+const palavrasDoNome = (n: string) => new Set(normName(n.replace(/[()]/g, " ")).split(" ").filter(w => w && w !== "jr"));
+
+/** O jogador do draw está na lista? Pelo federado quando os dois o têm; senão pelo nome:
+ *  as palavras de um contidas nas do outro, pelo menos duas («Raul Pazos (jr)» = «Raul Pazos»,
+ *  «Althys Ferbus-Boisdet» = «Althys Ferbus Boisdet»). */
+function naLista(p: { nome: string; fed?: string | null }, lista: FpgAdmissionPlayer[]): boolean {
+  const a = palavrasDoNome(p.nome);
+  return lista.some(l => {
+    if (p.fed && l.fed) return String(p.fed) === String(l.fed);
+    const b = palavrasDoNome(l.nome);
+    const [menor, maior] = a.size <= b.size ? [a, b] : [b, a];
+    return menor.size >= 2 && [...menor].every(w => maior.has(w));
+  });
+}
+
+/** Draws do tcode REAL (`tcodeReal`) só com quem está na lista desta entrada provisória
+ *  (03/12/2026, Castro Marim U14: a FPG pôs rapazes e raparigas num só draw, 000/10946, e
+ *  a Mariana quer-nos separados — «consegues separar rapazes de raparigas?»). Os grupos
+ *  que ficam sem ninguém saem. Cada volta nova que a FPG publicar separa-se igual. */
+export function drawsDaLista(draws: Record<string, FpgDraw>, lista: FpgAdmissionPlayer[]): Record<string, FpgDraw> {
+  const out: Record<string, FpgDraw> = {};
+  for (const [r, d] of Object.entries(draws)) {
+    const groups = (d.groups ?? [])
+      .map(g => ({ ...g, players: g.players.filter(p => naLista(p, lista)) }))
+      .filter(g => g.players.length > 0);
+    if (!groups.length) continue;
+    out[r] = { ...d, groups, totalJogadores: somaDe(groups, g => g.players.length) };
+  }
+  return out;
+}
+
 export function buildFeaturedSynthetic(ft: FeaturedTournament, ad: FpgTournamentData): Record<string, unknown> {
   const playerCount = ad.admissions?.totalInscritos ?? (ad.admissions?.players?.length ?? 0);
   // Data: override da config → data do torneio scraped → data do 1º draw
@@ -257,8 +291,11 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // (rapazes e raparigas juntos, como a 1.ª edição, 000/10872), mas só lá
   // inscreve quem tem federado português (13 a 12/11/2026) — por isso é o
   // `tcodeReal` das duas entradas e não uma entrada à parte.
-  // Quando o 10946 tiver draws/resultados, passar tudo para ele: aqui, no JSON
-  // e na regra de tees (`CASTRO_MARIM_U14_TEE_RULE` em utils/teeRegulation.ts).
+  // Draws (03/12/2026): a FPG pôs-os no 10946, rapazes e raparigas juntos; a Mariana
+  // quer-nos separados, por isso as duas entradas ficam e cada uma recebe do 10946 só
+  // quem está na sua lista (`drawsDaLista`, no fpgPageLoader) — o 10946 não entra
+  // como carta. Os RESULTADOS, quando chegarem ao 10946, ainda estão por ligar
+  // (a regra de tees é `CASTRO_MARIM_U14_TEE_RULE` em utils/teeRegulation.ts).
   {
     ccode: "000",
     tcode: "90872",

@@ -182,19 +182,35 @@ describe("Jovens: candidatos, filtros e grupos", () => {
     expect(out[1].playerCount).toBe(5);
   });
 
-  it("prova com tcode provisório e `tcodeReal`: a entrada só-inscrições do tcode real não entra (uma só carta); volta com draws", () => {
+  it("prova com tcode provisório e `tcodeReal`: o tcode real não entra (uma só carta); o draw dele separa-se pelas listas", () => {
     // Castro Marim U14 2026: listas completas em 000/90872 (rapazes) e 90873
-    // (raparigas); a FPG abriu o 000/10946 só com os federados portugueses.
+    // (raparigas); a FPG abriu o 000/10946 só com os federados portugueses e
+    // pôs rapazes e raparigas num só draw.
+    const jog = (nome: string, fed: string | null = null) =>
+      ({ pos: null, fed, nome, clube: null, hcp: null, vac: null, dataInscricao: null, status: "confirmed" as const });
+    const listas: Record<string, ReturnType<typeof jog>[]> = {
+      "90872": [jog("Raul Pazos"), jog("Althys Ferbus Boisdet"), jog("João Rocha", "48297")],
+      "90873": [jog("Laura Santos", "45393"), jog("Iona Lage Vilella")],
+    };
     const prov = (tcode: string): [string, FpgTournamentData] =>
-      [`000-${tcode}`, { ccode: "000", tcode, name: "2nd Castro Marim Portuguese Int. U14 Championship", date: "2026-12-04", admissions: { totalInscritos: 42, players: [] } }];
+      [`000-${tcode}`, { ccode: "000", tcode, name: "2nd Castro Marim Portuguese Int. U14 Championship", date: "2026-12-04", admissions: { totalInscritos: listas[tcode].length, players: listas[tcode] } }];
     const real = (draws?: Record<string, FpgDraw>): [string, FpgTournamentData] =>
       ["000-10946", { ccode: "000", tcode: "10946", name: "2nd Castro Marim Portuguese Int. U14 Championship", date: "2026-12-04", admissions: { totalInscritos: 13, players: [] }, ...(draws ? { draws } : {}) }];
     const semDraw = mergeJovensWithAdmissions([], new Map([prov("90872"), prov("90873"), real()]));
     expect(semDraw.map(t => t.tcode)).toEqual(["90872", "90873"]);
     expect(semDraw.map(t => t._tcodeFpg)).toEqual(["10946", "10946"]);
     expect(semDraw.map(t => t.date)).toEqual(["2026-12-04", "2026-12-04"]);
-    const comDraw = mergeJovensWithAdmissions([], new Map([prov("90872"), prov("90873"), real(draw)]));
-    expect(comDraw.map(t => t.tcode)).toEqual(["90872", "90873", "10946"]);
+    const p = (nome: string, fed: string | null = null) => ({ nome, fed, clube: null });
+    const drawReal: Record<string, FpgDraw> = { "1": { name: "R1", groups: [
+      { teeTime: "09:00", startHole: 1, tee: null, players: [p("Iona Lage Vilella"), p("Laura Santos", "45393")] },
+      { teeTime: "11:00", startHole: 1, tee: null, players: [p("Raul Pazos (jr)"), p("Althys Ferbus-Boisdet"), p("João Rocha", "48297")] },
+    ] } };
+    const comDraw = mergeJovensWithAdmissions([], new Map([prov("90872"), prov("90873"), real(drawReal)]));
+    expect(comDraw.map(t => t.tcode)).toEqual(["90872", "90873"]);
+    const nomes = (t: Tournament) => ((t._draws as Record<string, FpgDraw>)["1"].groups ?? []).flatMap(g => g.players.map(x => x.nome));
+    expect(nomes(comDraw[0])).toEqual(["Raul Pazos (jr)", "Althys Ferbus-Boisdet", "João Rocha"]);
+    expect(nomes(comDraw[1])).toEqual(["Iona Lage Vilella", "Laura Santos"]);
+    expect((comDraw[1]._draws as Record<string, FpgDraw>)["1"].totalJogadores).toBe(2);
     // sem as entradas provisórias, o tcode real entra como qualquer outro
     expect(mergeJovensWithAdmissions([], new Map([real()])).map(t => t.tcode)).toEqual(["10946"]);
   });

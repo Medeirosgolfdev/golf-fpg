@@ -31,7 +31,7 @@ import {
   loadFpgAdmissionsDraws, indexFpgAdmissionsDraws,
   type FpgTournamentData, type FpgAdmissionsDrawsFile,
 } from "./nacional2026Loader";
-import { FEATURED_TOURNAMENTS, buildFeaturedSynthetic, inferEscalao, stripEscalaoSuffix } from "./featuredTournaments";
+import { FEATURED_TOURNAMENTS, buildFeaturedSynthetic, drawsDaLista, inferEscalao, stripEscalaoSuffix } from "./featuredTournaments";
 import { loadFpgFilesIndex, fpgFileUrls, pullTorneiosIndexOf } from "./fpgFilesIndex";
 import { yearMatchesFilter, type DriveData, type FileMeta, type TournPill } from "../pages/fpg/constants";
 import { isDriveOrAquapor, isHiddenNonManuelDrive, tournamentHasManuel, matchesTournamentSearch } from "./fpgUtils";
@@ -337,8 +337,15 @@ export function mergeJovensWithAdmissions(rows: Tournament[], admIdx: Map<string
     if ((ft.series ?? "jovens") !== "jovens") continue;  // Drive → DrivePage
     const key = ft.ccode + "/" + ft.tcode;
     if (seen.has(key)) continue;
-    const ad = admIdx.get(`${ft.ccode}-${ft.tcode}`);
+    let ad = admIdx.get(`${ft.ccode}-${ft.tcode}`);
     if (!ad) continue;  // sem dados scraped, não injecta
+    // Provisório com tcode real que já tem draw: o draw do real, só com quem está nesta
+    // lista (Castro Marim U14 2026: Rapazes e Raparigas separados do draw único da FPG).
+    const real = ft.tcodeReal ? admIdx.get(`${ft.ccode}-${ft.tcodeReal}`) : undefined;
+    if (real && hasDraws(real.draws) && !hasDraws(ad.draws)) {
+      const draws = drawsDaLista(real.draws!, ad.admissions?.players ?? []);
+      if (hasDraws(draws)) ad = { ...ad, draws };
+    }
     const date = ft.date || ad.date || "";
     const synthetic = {
       ...buildFeaturedSynthetic(ft, ad),
@@ -349,7 +356,8 @@ export function mergeJovensWithAdmissions(rows: Tournament[], admIdx: Map<string
   // tcodes REAIS de provas que já cá estão com tcode provisório (`tcodeReal`):
   // a entrada só-inscrições do tcode real seria a mesma prova outra vez, e só
   // com quem a FPG inscreveu no scoring (Castro Marim U14 2026: os portugueses).
-  // Volta a entrar quando tiver draws — aí traz o que o provisório não tem.
+  // Com draws também não entra: o draw dele passa para as provisórias, separado
+  // pela lista de cada uma (`drawsDaLista`, 03/12/2026).
   const reaisJaCa = new Set<string>();
   for (const ft of FEATURED_TOURNAMENTS) {
     if (ft.tcodeReal && seen.has(`${ft.ccode}/${ft.tcode}`)) reaisJaCa.add(`${ft.ccode}/${ft.tcodeReal}`);
@@ -357,7 +365,7 @@ export function mergeJovensWithAdmissions(rows: Tournament[], admIdx: Map<string
   for (const [, ad] of admIdx) {
     const tournKey = `${ad.ccode}/${ad.tcode}`;
     if (seen.has(tournKey)) continue;
-    if (reaisJaCa.has(tournKey) && !hasDraws(ad.draws)) continue;
+    if (reaisJaCa.has(tournKey)) continue;
     const playerCount = ad.admissions?.totalInscritos ?? (ad.admissions?.players?.length ?? 0);
     if (playerCount === 0) continue;
     if (!ADM_JOVEM_RE.test(stripAccents(ad.name || ""))) continue;
