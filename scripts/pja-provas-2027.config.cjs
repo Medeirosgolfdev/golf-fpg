@@ -242,7 +242,12 @@ const PROVAS = [
   { circ: "gjg", nome: "GJG Juniors International 2027", ini: "2027-03-30", fim: "2027-04-01", campo: "pga-aroeira-no1", local: "PGA Aroeira 1", ficha: "GJG Juniors International 2027 (Portugal)", precoCurto: "385 €" },
 
   // ── Portugal Junior Tour 2026/27 (portugaljuniortour.pt/schedule) ──
-  { circ: "pjt", nome: "Morgado International Junior Classic", ini: "2026-12-04", fim: "2026-12-06", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic/", inscricao: "No site do circuito; fecharam a 1 de Novembro de 2026, às 18:00." },
+  { circ: "pjt", nome: "Morgado International Junior Classic", ini: "2026-12-04", fim: "2026-12-06", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic/", inscricao: "No site do circuito; fecharam a 1 de Novembro de 2026, às 18:00.",
+    // Os Termos não dizem as marcas; o draw da R1 no GolfBox (03/12/2026) diz: rapazes U23 das
+    // Brancas, rapazes U14 e todas as raparigas das Azuis (Mariana, 03/12/2026).
+    marcas: { sub12m: "Azuis", sub14m: "Azuis", sub16m: "Brancas", sub18m: "Brancas", sub12f: "Azuis", sub14f: "Azuis", sub16f: "Azuis", sub18f: "Azuis" },
+    marcasFonte: "Draw da 1.ª volta no GolfBox (3 de Dezembro de 2026): rapazes U23 das Brancas, rapazes U14 e todas as raparigas das Azuis",
+    marcasFonteCurta: "Marcas do draw da 1.ª volta" },
   { circ: "pjt", nome: "Millennium International Junior Classic", ini: "2027-01-04", fim: "2027-01-06", campo: "vilamoura-millennium", local: "Millennium Vilamoura", link: FPG + "millennium-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 15 de Dezembro de 2026, às 18:00." },
   { circ: "pjt", nome: "Laguna International Junior Classic", ini: "2027-01-09", fim: "2027-01-11", campo: "vilamoura-laguna", local: "Laguna Vilamoura", link: FPG + "laguna-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00." },
   { circ: "pjt", nome: "Vilamoura International Junior Championship", ini: "2027-01-14", fim: "2027-01-16", campo: "ncourse-008-1", local: "Pinhal Vilamoura", link: FPG + "vilamoura-international-junior-championship/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00.",

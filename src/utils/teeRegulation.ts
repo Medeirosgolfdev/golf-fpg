@@ -87,6 +87,15 @@ export const QDL_JUNIOR_OPEN_TEE_RULE: TeeRule = (n, sex) => {
   return sex === "F" ? "Douradas" : "Pretas";
 };
 
+/**
+ * Morgado International Junior Classic 2026 (Portugal Junior Tour, 4-6/12/2026) — os
+ * Termos não dizem as marcas; vêm do draw da R1 no GolfBox (Tee Times, 03/12/2026):
+ * rapazes U23 das Brancas, rapazes U14 e todas as raparigas (U23 e U14) das Azuis.
+ * Mariana, 03/12/2026: «com o draw podes ver que os tees são as brancas e as azuis».
+ */
+export const MORGADO_PJT_TEE_RULE: TeeRule = (n, sex) =>
+  sex === "F" || (n != null && n <= 14) ? "Azuis" : "Brancas";
+
 /** A regra numa DIVISÃO de um só escalão: o escalão de cada jogador nunca fica abaixo
  *  do da divisão (quem joga acima do escalão sai do tee de cima; sem escalão conhecido,
  *  o da divisão). Na Quinta do Lago a Previsão dava as Brancas do Sub 12 do Manuel nas
@@ -110,6 +119,9 @@ const TEE_RULES_BY_TOURNAMENT: Record<string, TeeRule> = {
   "000-90872": CASTRO_MARIM_U14_TEE_RULE, // Rapazes
   "000-90873": CASTRO_MARIM_U14_TEE_RULE, // Raparigas
   "000-10946": CASTRO_MARIM_U14_TEE_RULE, // tcode real
+  // Morgado International Junior Classic 2026 (PJT) — tcodes PROVISÓRIOS (featuredTournaments.ts)
+  "966-96601": MORGADO_PJT_TEE_RULE, // Rapazes (U23 Brancas, U14 Azuis)
+  "966-96602": MORGADO_PJT_TEE_RULE, // Raparigas (Azuis)
   // Quinta do Lago Junior Open 2026 — tcodes PROVISÓRIOS da Entry List em PDF
   // (featuredTournaments.ts); trocar pelos reais quando a FPG abrir a prova.
   // Uma divisão por escalão: o tee é sempre o do escalão da divisão ou acima.
