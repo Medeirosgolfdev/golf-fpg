@@ -53,7 +53,7 @@ import { entryManuelState, entryPtState, entryHasAce } from "./entryState";
 import EmptyState from "../EmptyState";
 import { normName, vetKey } from "../../utils/normName";
 import { classificarPorTotal, voltasComCartao } from "../../utils/classificacao";
-import { monthLabel, fmtDateRangePt } from "../../utils/format";
+import { monthLabel, fmtDateRangePt, todayIso } from "../../utils/format";
 import { textOnColor } from "../../utils/teeColors";
 import SidebarCard from "../SidebarCard";
 import type { Tournament as FPGTournament } from "../../data/fpgTypes";
@@ -69,6 +69,7 @@ import SexSelect from "../SexSelect";
 import Select from "../Select";
 import { ToggleChip } from "../FilterField";
 import { SoQuemJogaCtx, naoVaiJogar } from "./soQuemJoga";
+import { passaFiltroAno } from "./filtroAno";
 import { toggleSet, soma, somaDe } from "../../utils/mathUtils";
 import { Tint } from "../DataStyle";
 import type { EdicoesDaProva } from "./repetentes";
@@ -343,14 +344,9 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
   // ── Entries visíveis (após filtros de torneio) ──────────────────────
   const visible = useMemo(() => {
     const q = normName(search);
+    const anoActual = Number(todayIso().slice(0, 4));
     return entries.filter(e => {
-      if (flt.year && fYear !== "all") {
-        if (fYear === "__old__") {
-          if (e.year == null || oldCutoff == null || e.year >= oldCutoff) return false;
-        } else if (String(e.year) !== fYear) {
-          return false;
-        }
-      }
+      if (flt.year && !passaFiltroAno(e.year, fYear, oldCutoff, !!flt.hideFutureYears, anoActual)) return false;
       if (flt.source && fSource !== "all" && e.source !== fSource) return false;
       if (flt.liga && fLiga !== "all" && !entryLigas(e).includes(fLiga)) return false;
       if (flt.intl && fIntl && !e.intl) return false;

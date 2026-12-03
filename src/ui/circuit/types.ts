@@ -396,6 +396,11 @@ export interface CircuitConfig {
      * continua a abrir.
      */
     defaultYear?: "current" | string;
+    /** Com «todos os anos», as provas de anos DEPOIS do actual ficam escondidas — só
+     *  aparecem escolhendo esse ano no filtro (Mariana, 03/12/2026, /FPG: «as provas de
+     *  2027… coloca-as só visíveis quando selecionar o ano de 2027»). No ano novo passam
+     *  a ser do ano actual e aparecem sozinhas. */
+    hideFutureYears?: boolean;
   };
 
   /** Limiar de "muitos torneios" para o toggle Veteranos (default 3). */
