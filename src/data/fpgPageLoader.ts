@@ -32,6 +32,7 @@ import {
   type FpgTournamentData, type FpgAdmissionsDrawsFile,
 } from "./nacional2026Loader";
 import { FEATURED_TOURNAMENTS, buildFeaturedSynthetic, drawsDaLista, inferEscalao, stripEscalaoSuffix } from "./featuredTournaments";
+import { aplicarResultadosAoVivo, type ResultadosAoVivo } from "./resultadosAoVivo";
 import { loadFpgFilesIndex, fpgFileUrls, pullTorneiosIndexOf } from "./fpgFilesIndex";
 import { yearMatchesFilter, type DriveData, type FileMeta, type TournPill } from "../pages/fpg/constants";
 import { isDriveOrAquapor, isHiddenNonManuelDrive, tournamentHasManuel, matchesTournamentSearch } from "./fpgUtils";
@@ -292,6 +293,9 @@ const JOVENS_FILES = [
  *  históricos aparecerem na sidebar de /FPG/jovens (anos pré-2019 não estão em
  *  jovens_YYYY.json). Tcodes repetidos perdem para a entrada de jovens_YYYY. */
 const HISTORICO_URL = "/data/fpg-nacionais-historico.json";
+/** Resultados ao vivo das provas em destaque ainda sem resultados da FPG (o GolfBox do Morgado,
+ *  o live scoring da FPG do Castro Marim U14) — scripts/resultados-ao-vivo.js, 04/12/2026. */
+const AO_VIVO_URL = "/data/resultados-ao-vivo.json";
 
 /** Nome de um torneio jovem nas inscrições (para injectar os só-inscrições). */
 const ADM_JOVEM_RE = /\b(juniors?|júniors?|juvenil|juvenis|sub[\s\-_]?\d{1,2}|u\d{1,2}|jovens?)\b/i;
@@ -458,11 +462,23 @@ export function useFpgJovensData(): FpgJovensData {
         return [];
       }
     };
+    // Sem ficheiro (404) não há nada ao vivo; um erro diz-se nas fontes e a página segue sem eles.
+    const loadAoVivo = async (): Promise<ResultadosAoVivo | null> => {
+      try {
+        const d = await cachedFetchJson<ResultadosAoVivo>(AO_VIVO_URL);
+        if (d) meta.push({ path: AO_VIVO_URL, status: "loaded", count: Object.keys(d.provas ?? {}).length, lastUpdated: d.geradoEm, group: "jovens" });
+        return d;
+      } catch (e) {
+        meta.push({ path: AO_VIVO_URL, status: "error", error: String(e), group: "jovens" });
+        return null;
+      }
+    };
     Promise.all([
       Promise.all(JOVENS_FILES.map(loadYear)),
       loadHistorico(),
       loadAdmissions(),
-    ]).then(([years, historico, adm]) => {
+      loadAoVivo(),
+    ]).then(([years, historico, adm, aoVivo]) => {
       if (!alive) return;
       const admissionsMeta: DataSource[] = [{
         path: "/data/fpg-admissions-draws.json",
@@ -473,7 +489,7 @@ export function useFpgJovensData(): FpgJovensData {
         group: "admissions",
       }];
       setState({
-        jovensTournaments: mergeJovensWithAdmissions([...years.flat(), ...historico], adm.idx),
+        jovensTournaments: aplicarResultadosAoVivo(mergeJovensWithAdmissions([...years.flat(), ...historico], adm.idx), aoVivo),
         jovensLoaded: true,
         jovensMeta: meta,
         admissionsMeta,

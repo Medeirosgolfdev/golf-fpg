@@ -87,6 +87,17 @@ describe("resumo do campo", () => {
     expect(r).toEqual({ jogadores: 2, outros: 2, media: 73 });
   });
 
+  it("volta a decorrer: quem vai a meio conta à parte e fica fora da média", () => {
+    const meio = jogador("C", PAR.map((p, i) => (i < 9 ? p + 1 : 0))); // 45 em 9 buracos
+    const r = resumoDaVolta(volta([jogador("A", cartao([])), jogador("B", cartao([2])), meio]));
+    expect(r).toEqual({ jogadores: 2, aMeio: 1, outros: 0, media: 73 });
+    // Ninguém acabou: não há média (dava a dos totais a meio — «48.8 (−24)» na R1 do Morgado).
+    expect(resumoDaVolta(volta([meio]))).toEqual({ jogadores: 0, aMeio: 1, outros: 0, media: null });
+    // Cartão que vem truncado da fonte (gross maior do que a soma dos buracos) é volta acabada.
+    const truncado = jogador("D", PAR.map((p, i) => (i < 9 ? p : 0)), { grossTotal: 75 });
+    expect(resumoDaVolta(volta([truncado]))).toEqual({ jogadores: 1, outros: 0, media: 75 });
+  });
+
   it("acumulado: só quem jogou todas as voltas; o líder é o do menor total", () => {
     const r = resumoDoTotal(volta([
       jogador("A", [], { grossTotal: 150 }), jogador("B", [], { grossTotal: 146 }),

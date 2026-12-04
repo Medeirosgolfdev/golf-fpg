@@ -11,7 +11,7 @@
  * Até 11/11/2026 esta conta vivia na BJGTPage, sobre o formato do BlueGolf.
  */
 import type { Player, Tournament } from "./fpgTypes";
-import { numGross } from "./fpgUtils";
+import { numGross, isRoundInProgress } from "./fpgUtils";
 import { temCartao } from "../utils/classificacao";
 import { playerKey } from "../utils/playerKey";
 import { soma, meanArr } from "../utils/mathUtils";
@@ -99,6 +99,9 @@ export function dificuldadePorBuraco(voltas: readonly Tournament[]): Dificuldade
 export interface ResumoDoCampo {
   /** Jogadores que contam para a média (com resultado na volta / com todas as voltas). */
   jogadores: number;
+  /** Numa volta A DECORRER, os que ainda vão a meio: jogam, mas o total deles só cobre os buracos
+   *  jogados e fica fora da média (só aparece quando há algum). */
+  aMeio?: number;
   /** Os outros da lista (sem cartão, desistências, cut, voltas por jogar). */
   outros: number;
   /** Média de pancadas (da volta, ou do total das voltas). */
@@ -107,11 +110,24 @@ export interface ResumoDoCampo {
   lider?: { nome: string; total: number };
 }
 
-/** Uma volta: quantos a acabaram e a média de pancadas. */
+/** A volta deste jogador vai a meio: o gross só cobre os buracos jogados (a regra do `isRoundInProgress`). */
+const aMeioDaVolta = (p: Player): boolean =>
+  isRoundInProgress({ gross: numGross(p), scores: scoresDe(p), pars: parDe(p) });
+
+/** Uma volta: quantos a acabaram e a média de pancadas. Quem vai a meio (resultados ao vivo)
+ *  conta à parte e fica fora da média — a R1 do Morgado dava «Média: 48.8 (−24)» com toda a gente
+ *  a 11 buracos (04/12/2026). */
 export function resumoDaVolta(volta: Tournament): ResumoDoCampo {
-  const feitos = volta.players.filter((p) => !p._wd && temCartao(numGross(p)));
+  const comResultado = volta.players.filter((p) => !p._wd && temCartao(numGross(p)));
+  const aMeio = comResultado.filter(aMeioDaVolta);
+  const feitos = comResultado.filter((p) => !aMeio.includes(p));
   const media = meanArr(feitos.map(numGross));
-  return { jogadores: feitos.length, outros: volta.players.length - feitos.length, media };
+  return {
+    jogadores: feitos.length,
+    ...(aMeio.length ? { aMeio: aMeio.length } : {}),
+    outros: volta.players.length - feitos.length - aMeio.length,
+    media,
+  };
 }
 
 /** O acumulado (a entrada «Resumo» do `expandMultiRound`): só quem jogou todas as voltas. */

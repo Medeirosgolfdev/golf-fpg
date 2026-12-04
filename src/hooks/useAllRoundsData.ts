@@ -70,6 +70,9 @@ export interface RdData {
 
 interface PRow {
   key: string;
+  /** O jogador da prova — o nome desenha-se com a peça comum (`NomeNaTabela`: bandeira, ficha,
+   *  seta do Kids 2) e o destaque da linha (Manuel, português) sai dele. */
+  player: Player;
   name: string;
   club: string;
   fed?: string;
@@ -94,6 +97,8 @@ interface PRow {
 interface FlatRow {
   key: string;
   playerKey: string;
+  /** O jogador da prova (ver `PRow.player`). */
+  player: Player;
   name: string;
   club: string;
   fed?: string;
@@ -317,6 +322,7 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
       const totalTP = validRds.length && validRds.every((r) => r.toPar != null) ? somaDe(validRds, r => (r.toPar as number)) : null;
       return {
         key: p.scoreId || p.name,
+        player: p,
         name: p.name,
         club: p.club || "",
         fed: (p as any).fed || p.fedCode,
@@ -336,6 +342,12 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
       };
     });
   }, [players, playedRounds, resolveEscFn]);
+
+  // Volta A DECORRER (`_openRound` — resultados ao vivo, 04/12/2026): um cartão a meio dessa volta
+  // não é desistência, é quem ainda está a jogar. O lugar sai do ±par de todos os que o têm (com
+  // quem vai a meio ou ainda não saiu para a de hoje), como no leaderboard da fonte — pelo total
+  // de pancadas, quem levava 4 buracos ficava em 1.º e os outros todos apareciam como «WD».
+  const voltaAberta = tournament._openRound ?? null;
 
   const rankedGrouped = useMemo(() => {
     const fullCount = Math.max(0, ...groupedRows.map((r) => r._rdCount));
@@ -357,17 +369,19 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
     // curta: conta o gross. Curta é o cartão começado e por acabar.
     const hasShortRound = (r: PRow) =>
       r.rds.some((rd, ri) => {
-        if (rd == null) return false;
+        if (rd == null || ri + 1 === voltaAberta) return false;
         const n = rd.scores.filter((s) => s > 0).length;
         return (n > 0 || !rd.gross) && n < (stdHoles[ri] || 0);
       });
     const pm = new Map<string, number>();
+    const aoVivo = voltaAberta != null;
+    const valor = (r: PRow): number => (aoVivo ? r.totalTP! : r.total!);
     const complete = groupedRows
-      .filter((r) => r._rdCount === fullCount && r.total != null && !r.isWD && !hasShortRound(r))
-      .sort((a, b) => a.total! - b.total!);
+      .filter((r) => (aoVivo ? r.totalTP != null : r._rdCount === fullCount) && r.total != null && !r.isWD && !hasShortRound(r))
+      .sort((a, b) => valor(a) - valor(b));
     let cnt = 1;
     complete.forEach((r, i) => {
-      if (i > 0 && r.total !== complete[i - 1].total) cnt = i + 1;
+      if (i > 0 && valor(r) !== valor(complete[i - 1])) cnt = i + 1;
       pm.set(r.key, cnt);
     });
     // Quem não terminou (ronda parcial) é marcado WD → vai para o fundo da tabela.
@@ -377,7 +391,7 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
       pos: pm.get(r.key) ?? null,
       _fullCount: fullCount,
     }));
-  }, [groupedRows, playedRounds]);
+  }, [groupedRows, playedRounds, voltaAberta]);
 
   /* ── Flat rows ── */
   const flatRows: FlatRow[] = useMemo(() => {
@@ -390,6 +404,7 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
         out.push({
           key: `${p.scoreId || p.name}_${ri}`,
           playerKey: p.scoreId || p.name,
+          player: p,
           name: p.name,
           club: p.club || "",
           fed: (p as any).fed || p.fedCode,
@@ -411,15 +426,17 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
   }, [players, playedRounds, resolveEscFn]);
 
   const rankedFlat = useMemo(() => {
-    const valid = [...flatRows.filter((r) => !r.isWD)].sort((a, b) => a.rd.gross - b.rd.gross);
+    // Ao vivo, pelo ±par (há voltas a meio); sem ±par, fica sem lugar.
+    const valor = (r: FlatRow): number | null => (voltaAberta != null ? r.rd.toPar : r.rd.gross);
+    const valid = [...flatRows.filter((r) => !r.isWD && valor(r) != null)].sort((a, b) => valor(a)! - valor(b)!);
     const pm = new Map<string, number>();
     let cnt = 1;
     valid.forEach((r, i) => {
-      if (i > 0 && r.rd.gross !== valid[i - 1].rd.gross) cnt = i + 1;
+      if (i > 0 && valor(r) !== valor(valid[i - 1])) cnt = i + 1;
       pm.set(r.key, cnt);
     });
     return flatRows.map((r) => ({ ...r, pos: pm.get(r.key) ?? null }));
-  }, [flatRows]);
+  }, [flatRows, voltaAberta]);
 
   /* ── Sorting ── */
   // Regex específica para sort por buraco (h0..h17). Não confundir com "hcp",

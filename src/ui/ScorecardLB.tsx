@@ -7,7 +7,7 @@
  * Columns: ESC · FED · CLUBE · HCP · TEE · Tot · ± · SD · 🐦 · Par · ■
  */
 import { birthCells } from "./BirthCells";
-import React, { useState, useMemo } from "react";
+import { useState, useMemo } from "react";
 import { normLoose } from "../utils/normName";
 import type { EscLookup } from "../utils/playerUtils";
 import type { Player, Tournament, ScorecardOptions, PlayerFilter, SDResult } from "../data/fpgTypes";
@@ -23,21 +23,20 @@ import { fmtSignTipo } from "../utils/format";
 import { toneClass } from "../utils/scoreDisplay";
 import { modoDaModalidade, type ModoClassif } from "../data/fpgModalidades";
 import { flag as flagOf, nomePais, normCountry } from "../utils/flagUtils";
-import { semBandeira, clubeEhPais } from "../utils/clubePais";
+import { clubesSaoPaises as clubesDaProvaSaoPaises } from "../utils/clubePais";
+import { nomeNaTabela, destaqueDaLinha } from "./NomeNaTabela";
 import { EMPTY_FILTER } from "./multiRoundTypes";
 import { ScorecardLeaderboard, type ScorecardRow } from "./ScorecardLeaderboard";
 import { EscPill } from "./PillBadge";
 import { HoleBadge, MUTED } from "./tableCells";
 import { InfoGroup, InfoItem, RatingFontes, TeeDistances } from "./InfoLine";
 import TeeSwatch from "./TeeSwatch";
-import SexBadge from "./SexBadge";
 import SortableHdr from "./SortableHdr";
 import EmptyState from "./EmptyState";
 import {
   isManuel,
   fmtTP,
   TeeDot,
-  TournPName,
   SDPill,
   type PlayersDB,
 } from "./tournamentPrimitives";
@@ -48,21 +47,6 @@ import ShareRoundPanel from "./ShareRoundPanel";
 import { shareOptionsForRound } from "./overlay/shareOptions";
 import ModoClassifTabs from "./ModoClassifTabs";
 import { soma, somaDe } from "../utils/mathUtils";
-
-/* PName — alias local */
-const PName = ({
-  name,
-  fedCode,
-  playersDB,
-  highlight,
-  country,
-}: {
-  name: string;
-  fedCode?: string;
-  playersDB: PlayersDB;
-  highlight?: boolean;
-  country?: string;
-}) => <TournPName name={name} fedCode={fedCode} playersDB={playersDB} highlight={highlight} country={country} />;
 
 /* SortKey — usado pelo ScorecardLB */
 type SortKey =
@@ -137,7 +121,7 @@ export function ScorecardLB({
   // da Mariana, 20/10/2026). Com clubes a sério a coluna fica.
   // O código pode vir sozinho («IT») ou já com a bandeira à frente («🇮🇹 IT», USKids).
   // (leitura partilhada com o Resumo — utils/clubePais)
-  const clubesSaoPaises = tournament.players.some((p) => p.club) && tournament.players.every((p) => !p.club || clubeEhPais(p.club));
+  const clubesSaoPaises = clubesDaProvaSaoPaises(tournament.players);
   const hideClub_ = (options?.hideClub ?? false) || !temOutros((p) => !!p.club) || clubesSaoPaises;
   const showAge_ = options?.showAge ?? false;
   const showClass_ = options?.showClass ?? false;
@@ -286,11 +270,22 @@ export function ScorecardLB({
   const emCurso = (p: Player) => holesOf(p) < nh && (!(numGross(p) > 0)
     || isRoundInProgress({ gross: numGross(p), scores: p.roundScores?.[0]?.scores ?? p.scores, pars: p.roundScores?.[0]?.pars ?? p.par }));
   const done = (p: Player) => (anyHoles ? (emCurso(p) ? 0 : 1) : 1);
-  const byGross = [...nonWD].sort((a, b) => (done(b) - done(a)) || (numGross(a) - numGross(b)));
+  // Volta A DECORRER segundo a fonte (`_openRound` — resultados ao vivo, 04/12/2026): o lugar é o
+  // do ±par dos buracos jogados, como em qualquer leaderboard ao vivo (GolfBox, live da FPG) — pelo
+  // gross, quem só tinha jogado 4 buracos ficava em 1.º. Só com o par de todos os buracos jogados;
+  // senão, e nas voltas acabadas, a regra de sempre (acabados primeiro, pelo gross).
+  const toParJogado = (p: Player): number | null => resumoJogado(p.scores ?? [], playerPar(p), 0, nh).toPar;
+  const lugarAoVivo = tournament._openRound != null && nonWD.some(emCurso) && nonWD.every((p) => toParJogado(p) != null);
+  const byGross = [...nonWD].sort((a, b) => lugarAoVivo
+    ? (toParJogado(a)! - toParJogado(b)!) || (holesOf(b) - holesOf(a))
+    : (done(b) - done(a)) || (numGross(a) - numGross(b)));
   let posCounter = 1;
   byGross.forEach((p, i) => {
     const prev = byGross[i - 1];
-    if (i > 0 && (numGross(p) !== numGross(prev) || done(p) !== done(prev))) posCounter = i + 1;
+    const outroLugar = (): boolean => (lugarAoVivo
+      ? toParJogado(p) !== toParJogado(prev)
+      : numGross(p) !== numGross(prev) || done(p) !== done(prev));
+    if (i > 0 && outroLugar()) posCounter = i + 1;
     (p as any)._pos = posCounter;
   });
   wdOnly.forEach((p) => {
@@ -343,7 +338,8 @@ export function ScorecardLB({
     return holesOf(p) === nh
       || !isRoundInProgress({ gross: g, scores: p.roundScores?.[0]?.scores ?? p.scores, pars: p.roundScores?.[0]?.pars ?? p.par });
   });
-  const grosses = (complete.length ? complete : byGross).map((p) => numGross(p)).filter((g) => !isNaN(g));
+  // Ao vivo, só quem já acabou (sem ninguém, não há média: «Média 43.1 (−30)» a meio da R1).
+  const grosses = (complete.length || tournament._openRound != null ? complete : byGross).map((p) => numGross(p)).filter((g) => !isNaN(g));
   const avg = grosses.length ? soma(grosses) / grosses.length : 0;
   // Só as voltas mesmo a meio (sem contar os «sem cartão», que são WD).
   const nIncompletos = byGross.filter((p) => temCartao(numGross(p))).length - complete.length;
@@ -561,9 +557,8 @@ export function ScorecardLB({
       isWDPlayer ? "WD" : semModo ? "–" : sortKey === "pos" || sortKey === "modo" ? (showPos ? medalEmoji ?? dp : "") : medalEmoji ?? dp;
     const esc = resolveEsc(p, escLookup, { tournamentDate: tournament.date, playersDB, fedBirthdates }) || tournament.escalao || "";
     const { sd } = sdOf(p);
-    const rowManuel = isManuel(p);
-    // Conterrâneo (FFG, etc.) — adaptador de página marca via _isPortuguese.
-    const rowPortuguese = !rowManuel && !!(p as any)._isPortuguese;
+    // Manuel e conterrâneo (`_isPortuguese`, marcado pelo construtor das provas de fora).
+    const { isManuel: rowManuel, isPortuguese: rowPortuguese } = destaqueDaLinha(p);
     const rowBg = rowManuel ? "var(--bg-success-subtle)" : undefined;
     const stickyBg = rowManuel ? "var(--bg-manuel-sticky)" : undefined;
 
@@ -596,75 +591,8 @@ export function ScorecardLB({
       isManuel: rowManuel,
       isPortuguese: rowPortuguese,
       fedCode: p.fedCode || undefined,
-      nameContent: ((): React.ReactNode => {
-        const sex = (p as any)._sex as ("M" | "F" | null | undefined);
-        const noLink = options?.noPlayerLink === true;
-        // Em RFEG (noPlayerLink), licenças espanholas não correspondem a fed codes
-        // FPG — render plain text para não criar link /jogadores/{fed} inútil.
-        const baseInner = noLink ? (
-          // Mesma classe que TournPName usa noutras páginas (.tourn-pname =
-          // font-weight 700) — sem isto os nomes RFEG ficavam normais enquanto
-          // os das vistas Resumo/Inscritos e das outras páginas são bold.
-          <span className="tourn-pname">{p.name}</span>
-        ) : (
-          <PName
-            name={p.name}
-            fedCode={p.fedCode}
-            playersDB={playersDB}
-            highlight={isManuel(p)}
-            // O país do «clube» vai para DENTRO do nome: o TournPName desenha UMA
-            // bandeira (a da ficha do Kids 2 ou esta). Pô-la também aqui fora dava
-            // duas bandeiras a quem tem ficha (USKids, 20/11/2026).
-            country={clubesSaoPaises ? semBandeira(p.club) || undefined : undefined}
-          />
-        );
-        // Bandeira ANTES do nome só no ramo `noLink` (RFEG/LGS: um <span> nu; a
-        // fonte marca o país em `_country` ou no «clube»). No ramo com TournPName
-        // a bandeira vem SEMPRE de lá (o país do «clube» vai-lhe por prop).
-        // ⚠ Aqui os PORTUGUESES levam bandeira também. Na maior parte da app PT
-        // é o default e a bandeira seria ruído; num torneio estrangeiro é o
-        // contrário — é a razão de se olhar para a lista. A linha continua
-        // destacada (`_isPortuguese`); as duas coisas somam-se.
-        const ccFonte = (p as { _country?: string | null })._country;
-        const cc = noLink ? (ccFonte || (clubesSaoPaises ? semBandeira(p.club) || null : null)) : null;
-        const withFlag = cc ? (
-          <span className="u-d-inline-flex u-ai-center u-gap-4px">
-            <span aria-label={nomePais(cc) || cc} title={nomePais(cc) || cc}>{flagOf(cc)}</span>
-            {baseInner}
-          </span>
-        ) : baseInner;
-        // Pill de sexo após o nome (só renderiza se _sex foi injectado pelo
-        // adapter da página — RFEG/intl). Usa SexBadge (NUNCA texto/símbolo Unicode).
-        const decorated = sex === "M" || sex === "F" ? (
-          <span className="u-d-inline-flex u-ai-center u-gap-4px">
-            {withFlag}
-            <SexBadge sex={sex} />
-          </span>
-        ) : withFlag;
-        // ⚠ O `nameDecorator` das paginas de circuito (TournamentDetail, MajorPage)
-        // serve so para acrescentar a seta ↗ do kids2 -- e o <TournPName> acima
-        // JA a desenha. Aplica-lo aos dois punha DUAS setas em cada linha (o
-        // mesmo bug que o comentario em tournamentPrimitives.tsx ja descreve;
-        // ficou por corrigir deste lado). So no ramo `noLink` (RFEG), onde o
-        // nome e um <span> simples sem TournPName, e que a seta tem de vir daqui.
-        //
-        // Nunca se perde uma seta com isto: o TournPName resolve por juniorId,
-        // kidsHash E KidsLinkCtx, enquanto o <KidsLink> do decorator so le o
-        // KidsLinkCtx -- e portanto um SUBCONJUNTO do que o TournPName ja cobre.
-        const base: React.ReactNode = nameDecorator_ && noLink
-          ? nameDecorator_(p.name, decorated)
-          : decorated;
-        // Marker para jogadores acrescentados de torneio simultâneo (ex: Sub 12
-        // que jogou no Absoluto). _absolutoNote dá o tooltip completo.
-        if (!(p as any)._fromAbsoluto) return base;
-        return (
-          <span className="u-d-inline-flex u-ai-center u-gap-4px u-fwr-wrap">
-            {base}
-            <span title={(p as any)._absolutoNote || "Jogou em torneio simultâneo"}
-              className="u-fs-fs-9 u-lh-1_4 u-p-1px-6px u-br-radius-lg u-bg-var-bg-warn-subtle-fef3c7 u-c-color-warn-dark u-bd-1px-solid-color-warn u-cur-help u-fw-700 u-ws-nowrap">⚠ Abs</span>
-          </span>
-        );
-      })(),
+      // O nome (bandeira, ficha, seta do Kids 2, sexo): a mesma peça dos Scorecards.
+      nameContent: nomeNaTabela(p, { playersDB, clubesSaoPaises, noPlayerLink: options?.noPlayerLink, nameDecorator: nameDecorator_ }),
       prefixCells: (
         <>
           {!hideEsc && (

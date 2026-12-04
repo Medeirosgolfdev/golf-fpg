@@ -15,6 +15,8 @@ export interface MRRound {
   scorecardId?: string | null;
   /** Par da ronda (usado para calcular ±par por ronda) */
   parPerRound?: number;
+  /** Buracos jogados numa volta A DECORRER («·14b» ao lado do gross); sem ele, a volta acabou. */
+  buracos?: number | null;
   /** Scoring Differential */
   sd?: number | null;
   /** Contadores de score */

@@ -18,3 +18,9 @@ export function clubeEhPais(c?: string | null): boolean {
   const u = semBandeira(c).toUpperCase();
   return /^[A-Z]{2,3}(-[A-Z]{2,4})?$/.test(u) && flag(u) !== "🏳️";
 }
+
+/** Os «clubes» dos jogadores de uma prova são todos países (há algum, e nenhum é um clube a
+ *  sério)? A volta e os Scorecards passam então a bandeira para dentro do nome (`NomeNaTabela`). */
+export function clubesSaoPaises(players: readonly { club?: string | null }[]): boolean {
+  return players.some((p) => p.club) && players.every((p) => !p.club || clubeEhPais(p.club));
+}

@@ -96,7 +96,9 @@ traz-se à mão: na página da prova, no Chrome dela, pedir os mesmos handlers p
 `{ competitionId, competition, info, teetimes, leaderboards: { [classId]: … } }` e correr
 `node scripts/golfbox-draw-manual.js --de <ficheiro>` (junta-se a `--dry`/`--publicar`; só corre a competição do
 ficheiro). Assim veio a R1 do Morgado a 03/12/2026. O `scrape-golfbox.js` (provas do GolfBox na /major) também
-fica parado enquanto durar.
+fica parado enquanto durar. Desde 04/12/2026 a leitura no Chrome tem receita com código e testes,
+`scripts/golfbox-leitura-chrome.js` (ver «Resultados ao vivo das provas em destaque», abaixo); o «compacto-1» dela
+não traz os tee times — para o draw continua o `--de`.
 
 **Edições anteriores das provas de jovens da Quinta do Lago (2026-11-12):** as edições
 de 2024 e 2025 vêm sem `escalao`, com o escalão colado ao nome («… - U12», «… - Under 14»)
@@ -183,6 +185,52 @@ node scripts/scrape-classif-node.js --scope scripts/aroeira-2026-scope.json --co
 - `node scripts/merge-courses.js` — consolida campos duplicados
 - `node scripts/find-tcodes.js` — varre ccode/tcode, imprime torneios (movido da raiz em 2026-06-23)
 - `node scripts/validate-encoding.js` — valida encoding dos JSON
+
+### Resultados ao vivo das provas em destaque
+
+`scripts/resultados-ao-vivo.js` (04/12/2026, pedidos dela: «podes já fazer scrape dos resultados
+até agora?» — o Morgado, no GolfBox — e «e neste também?» — o Castro Marim U14, no live da FPG).
+Uma prova em destaque com tcode provisório não tem resultados da FPG enquanto decorre: isto põe na
+/FPG o que a fonte ao vivo já mostra, até haver os oficiais.
+
+- **Que entrada recebe o quê:** `scripts/resultados-ao-vivo-scope.json` — por prova, a `fonte`
+  (`golfbox` + `competitionId`, ou `fpg-livescoring` + `ccode`/`tcode`) e as `entradas` do site
+  (`classes: boys|girls` no GolfBox; `sexo: M|F` no live da FPG, que joga rapazes e raparigas num
+  só tcode). Cada entrada fica com quem está na SUA lista de inscritos (nunca se adivinha: quem está
+  nas duas ou em nenhuma fica de fora, com aviso) e o lugar conta-se dentro dela. Nome, federado,
+  clube e país vêm das inscrições da mesma entrada (`casarInscrito`).
+- **GolfBox — no Chrome dela** (o `scores.golfbox.dk` pôs a Cloudflare a 03/12/2026; não se
+  contorna): receita do `scripts/golfbox-leitura-chrome.js` — abrir a página do leaderboard no
+  Chrome dela (desafio interactivo → é ela que o faz) → `--codigo <id> [classIds]` dá o código para
+  o `javascript_tool` (sem classes, lê todas) → `get_page_text` → `--do-transcript <conversa.jsonl>
+  --saida <ficheiro>` tira os bytes exactos do ÚLTIMO dump que as ferramentas devolveram (nunca do
+  que se escreveu na conversa; o ficheiro fica no scratchpad) → `resultados-ao-vivo.js --golfbox
+  <ficheiro>`. O leaderboard traz todas as voltas de cada jogador (`Rounds`). Quem acaba uma volta
+  passa a ter no «thru» (`HoleText`) a hora da seguinte («09:40»): os buracos vêm então do cartão.
+- **Live da FPG:** `node scripts/scrape-fpg-livescoring-browser.js --tcodes 000:10946` →
+  `public/data/fpg-livescoring.json` (quando a volta muda, a última captura da anterior fica em
+  `voltasAnteriores` — é daí que sai a R1 fechada durante a R2) → `node scripts/resultados-ao-vivo.js`
+  (sem `--golfbox` lê só o live; com ele, as duas fontes). ⚠ O live só mostra um jogador depois de
+  lançado o cartão dos 9 buracos, 3h20 a 3h50 depois da hora de saída (Castro Marim, 04/12/2026).
+  A classificação só se actualiza de 9 em 9 buracos e o cartão pode ir à frente (`_cartaoDiverge`;
+  04/12, 13:42: Aylin Baudy com 18 buracos no cartão — 76, +4 — e «+2» aos 9 na classificação):
+  contam então os buracos e o ±par do CARTÃO, o mais recente (da 2.ª volta em diante, as anteriores
+  pelo total da classificação menos o «Hoje»); sem o par dos 18, ficam os da classificação, com aviso.
+- **Saída:** `public/data/resultados-ao-vivo.json` (`{ geradoEm, provas: { "ccode-tcode": … } }`,
+  `writeJsonGuarded`); `--dry` mostra sem gravar; a prova que não se lê nesta corrida fica como
+  estava. Exit 0 gravou · 2 nada de novo · 1 erro.
+- **No site** (`src/data/resultadosAoVivo.ts`, pelo `fpgPageLoader`): só entra numa prova SEM
+  jogadores — os oficiais ganham sempre, e a prova deixa de usar o ficheiro sozinha quando a FPG os
+  publicar — e só quando alguém já jogou um buraco (antes disso fica o draw). A volta a meio vai
+  marcada (`_emCurso`, `_holesPlayed`; `_openRound` na prova) e a nota diz a fonte, a hora da
+  leitura e como se conta o lugar. Com uma volta aberta, a volta (`ScorecardLB`), o Resumo
+  (`AccumulatedLB`) e os Scorecards (`useAllRoundsData`) ordenam pelo ±par dos buracos jogados, como
+  o leaderboard da fonte (pelo total, quem levava 4 buracos ficava em 1.º); as médias são só de quem
+  acabou; a «Dificuldade por buraco» diz «N a meio da volta» e tira-os da média (`resumoDaVolta`).
+  No Morgado os rapazes U23 (brancas) e U14 (azuis) vão numa só lista pelo ±par — o GolfBox
+  classifica por classe; a nota di-lo.
+- **Testes:** `scripts/resultados-ao-vivo.test.js`, `scripts/golfbox-leitura-chrome.test.js`,
+  `src/data/__tests__/resultadosAoVivo.test.tsx`, `src/data/__tests__/dificuldadeBuraco.test.ts`.
 
 ### Refresh de federados (`scrape-federados-node.js`)
 

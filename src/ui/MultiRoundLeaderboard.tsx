@@ -606,7 +606,7 @@ export function MultiRoundLeaderboard({
                         const rtp = rd.parPerRound ? (rd.gross ?? 0) - rd.parPerRound : null;
                         return (
                           <React.Fragment key={r}>
-                            <td className="lb-rnd">{rd.gross}</td>
+                            <td className="lb-rnd">{rd.gross}{rd.buracos != null && <span title={`${rd.buracos} buracos jogados`}> ·{rd.buracos}b</span>}</td>
                             {showRoundToPar && <td className={`lb-rnd-tp ${toneClass(rtp)}`}>{fmtTP(rtp)}</td>}
                             {showRoundStats && <>
                               {hasAnySD && <td className="lb-rnd-sd">

@@ -128,13 +128,22 @@ navega o gate, lê a tabela e abre o cartão de cada jogador em jogo, um de cada
 vez (~45 s para 23 cartões; a página recarrega-se sozinha a cada 120 s).
 Grava em `fpg-livescoring.json` com `par/si/metros/gross` por jogador; cartão
 que não bate com o resultado da tabela (o jogador avançou entretanto) fica com
-`_cartaoDiverge`. As colunas lêem-se pelo cabeçalho: da 2.ª volta em diante a
+`_cartaoDiverge` (no site contam então os buracos e o ±par do cartão — ver «Resultados ao vivo»
+em `fpg-pipeline/scripts-fpg-pipeline-2.md`). As colunas lêem-se pelo cabeçalho: da 2.ª volta em diante a
 FPG acrescenta «Hoje» (±par da volta, gravado em `hoje`; é com ele que o cartão
 se confere) e «V1», «V2»… (gross das voltas anteriores, em `voltas`). Com `r=0`
 a chave é a mesma todos os dias: ao mudar de volta (`volta`, lida do «(Round N)»
 do título), a última captura da anterior fica em `voltasAnteriores`. Para repetir durante uma prova: tarefa do Agendador do Windows
-(scrape → commit só desse ficheiro → pull → push). Ainda nenhuma página lê este
-ficheiro.
+(scrape → commit só desse ficheiro → pull → push).
+
+**Quem o lê (04/12/2026, Castro Marim U14, 000/10946):** o `scripts/resultados-ao-vivo.js` passa-o
+às entradas do site — as provisórias 000/90872 (rapazes) e 000/90873 (raparigas): a FPG joga os
+dois num só tcode, cada entrada fica com quem está na SUA lista de inscritos e o lugar conta-se
+dentro dela — em `public/data/resultados-ao-vivo.json`, que a /FPG mostra até haver resultados
+oficiais. Receita: [scripts-fpg-pipeline-2.md](../fpg-pipeline/scripts-fpg-pipeline-2.md#resultados-ao-vivo-das-provas-em-destaque).
+⚠ Nessa prova o live só mostrava um jogador depois de lançado o cartão dos 9 buracos (todos a «9»),
+3h20 a 3h50 depois da hora de saída: às 12:30 ia nos grupos das 09:10, às 13:11 e às 13:23 nos
+das 09:35. Quem saiu do 10 vem com os buracos 10–18 no sítio certo.
 
 **O `ack` é universal cross-domain** (mesma infra ASP.NET partilhada) — `XH256YF450` para admissions, `8428ACK987` para draw/classif, iguais em ambos os domínios.
 

@@ -134,7 +134,11 @@
   sinal → `fmtSign`; HCP → `fmtHcp` (plus = «+1.2»); números com PONTO decimal; zero do
   ±par = «E»; um só cinzento esbatido (`--text-muted` = `--text-3`);
   abrir/fechar → `ExpandArrow` (▸/▾); link para fora → `ExtLink` (nada de
-  `<a target="_blank">` à mão); nome que abre a ficha → `PlayerLink`; cabeçalho
+  `<a target="_blank">` à mão); nome que abre a ficha → `PlayerLink`; nome de
+  um jogador nas tabelas de cartões (a volta e os Scorecards: bandeira, sexo, seta
+  do Kids 2) e o destaque da linha (Manuel, português) → `nomeNaTabela` e
+  `destaqueDaLinha` (`ui/NomeNaTabela.tsx`; 04/12/2026 — os Scorecards escreviam o
+  nome à mão e ficavam sem bandeira nem portugueses destacados); cabeçalho
   ordenável → `SortableHdr` (▲▼); a carregar / sem dados → `LoadingState` /
   `EmptyState`; cartão de torneio na barra lateral → `SidebarCard`; número com
   ícone dos campos → `HeroStat`; tirar acentos → `stripAccents`; ordem dos

@@ -16,6 +16,7 @@ import { HoleBadge } from "./tableCells";
 import { InfoGroup, InfoItem, RatingFontes, TeeDistances } from "./InfoLine";
 import EmptyState from "./EmptyState";
 import { isManuel, type PlayersDB } from "./tournamentPrimitives";
+import { destaqueDaLinha } from "./NomeNaTabela";
 import { useFedBirthdates } from "./InscricoesComponents";
 import { birthFieldsOf } from "./BirthCells";
 import type { MultiRoundRow as MRRow, MRRound, ExtraColumn } from "./multiRoundTypes";
@@ -50,7 +51,15 @@ export function AccumulatedLB({
   extraColumns?: ExtraColumn<MRRow & { _pos?: number | null }>[];
   renderName?: (row: MRRow) => React.ReactNode;
 }) {
-  const rawPlayers = tournament.players;
+  // Volta A DECORRER (`_openRound` — resultados ao vivo, 04/12/2026): quem ainda não saiu fica só
+  // no Draw (aqui era uma linha «999») e a classificação é a do GolfBox e do live scoring — pelo
+  // ±par dos buracos jogados, com quem vai a meio lá dentro (ver `linhasAoVivo`). Pelo total de
+  // pancadas, quem só tinha jogado 4 buracos (18 pancadas) aparecia em 1.º.
+  const aoVivo = tournament._openRound != null;
+  const rawPlayers = useMemo(
+    () => (aoVivo ? tournament.players.filter((p) => p.roundScores?.length) : tournament.players),
+    [tournament.players, aoVivo],
+  );
   const fedBirthdates = useFedBirthdates();
 
   // Classificados = quem acabou (sem cortados nem desistentes). Antes contava
@@ -152,6 +161,8 @@ export function AccumulatedLB({
           // Par SÓ dos buracos jogados — numa volta a decorrer os restantes vêm
           // a zero e comparar 9 buracos com o par de 18 dava "36 (−36)".
           parPerRound: (playedParTotal(rs, parPerRound ?? 0) || parPerRound) ?? undefined,
+          // Volta a meio: quantos buracos leva (o «·14b» ao lado do gross).
+          buracos: isRoundInProgress(rs) ? (rs.scores ?? []).filter((x) => x > 0).length : undefined,
           sd,
           eagles: dist.eagles,
           birdies: dist.birdies,
@@ -180,12 +191,29 @@ export function AccumulatedLB({
         isWD: !!p._wd,
         isCut: !!p._cut,
         isHighlighted: isManuel(p),
-        // Marca conterrâneo (.row-portuguese) — usado em FFG e outras páginas intl.
-        isPortuguese: !isManuel(p) && !!(p as any)._isPortuguese,
+        // Marca conterrâneo (.row-portuguese) — a mesma regra da volta e dos Scorecards.
+        isPortuguese: destaqueDaLinha(p).isPortuguese,
         rounds: mappedRounds,
       };
     }) as MRRow[];
   }, [rawPlayers, escLookup, nRounds, parPerRound, playersDB, tournament.date, tournament.escalao, fedBirthdates]);
+
+  // Ao vivo: o lugar pelo ±par (empatados com o mesmo lugar), também para quem vai a meio da volta
+  // ou ainda não saiu para a de hoje — como no leaderboard da fonte. Vai como lugar «oficial».
+  const linhasAoVivo: MRRow[] = useMemo(() => {
+    if (!aoVivo) return rows;
+    const chave = (r: MRRow) => r.key || r.name;
+    const ordem = rows.filter((r) => !r.isWD && !r.isCut && r.toPar != null).sort((a, b) => a.toPar! - b.toPar!);
+    const lugar = new Map<string, number>();
+    ordem.forEach((r, i) => {
+      const ant = ordem[i - 1];
+      lugar.set(chave(r), i > 0 && r.toPar === ant.toPar ? lugar.get(chave(ant))! : i + 1);
+    });
+    return rows.map((r) => {
+      const l = lugar.get(chave(r));
+      return l != null ? { ...r, pos: l, isIncomplete: false } : r;
+    });
+  }, [rows, aoVivo]);
 
   // Referência para meta-informação do campo (mesmo que ScorecardLB)
   const refP0 = complete[0] ?? rawPlayers[0];
@@ -206,7 +234,8 @@ export function AccumulatedLB({
     return rss.length >= nRounds && rss.every(roundDone);
   });
   const nEmCurso = complete.length - fully.length;
-  const grosses = (fully.length ? fully : complete).map((p) => numGross(p)).filter((g) => !isNaN(g) && g > 0);
+  // Ao vivo, só quem já acabou entra na média (sem ninguém, não há média).
+  const grosses = (fully.length || aoVivo ? fully : complete).map((p) => numGross(p)).filter((g) => !isNaN(g) && g > 0);
   const avgGross = grosses.length
     ? soma(grosses) / grosses.length
     : null;
@@ -266,7 +295,7 @@ export function AccumulatedLB({
         )}
       </div>
       <MultiRoundLeaderboard
-        rows={rows}
+        rows={linhasAoVivo}
         nRounds={nRounds}
         playersDB={playersDB}
         showCols={{ ...(showColsProp ?? { esc: true, fed: true, tee: true }), ...(parPerRound == null ? { roundToPar: false } : {}) }}
@@ -277,7 +306,7 @@ export function AccumulatedLB({
         renderName={renderName}
         sdEstimate={tournament._sdEstimate}
         rankBy={rankBy}
-        officialPos={!!tournament._officialPos}
+        officialPos={!!tournament._officialPos || aoVivo}
       />
     </div>
   );

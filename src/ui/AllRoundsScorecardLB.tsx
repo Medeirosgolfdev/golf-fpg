@@ -10,10 +10,11 @@ import React, { useMemo } from "react";
 import type { EscLookup } from "../utils/playerUtils";
 import type { Player, Tournament, ScorecardOptions } from "../data/fpgTypes";
 import { resolveEsc, computeSD } from "../data/fpgUtils";
-import { fmtHcp, abreviarNome, medal, fmtDobPt } from "../utils/format";
+import { fmtHcp, medal, fmtDobPt } from "../utils/format";
+import { clubesSaoPaises } from "../utils/clubePais";
 import SortableHdr from "./SortableHdr";
 import EmptyState from "./EmptyState";
-import PlayerLink from "./PlayerLink";
+import { nomeNaTabela, destaqueDaLinha } from "./NomeNaTabela";
 import { ScorecardLeaderboard, type ScorecardRow } from "./ScorecardLeaderboard";
 import { RowsFilterBar } from "./PlayerFilterBar";
 import { SDPill, type PlayersDB } from "./tournamentPrimitives";
@@ -44,6 +45,8 @@ export function AllRoundsScorecardLB({
   const showAge = options?.showAge ?? false;
   const startHole = options?.startHole ?? 1;
   const nameDecorator = options?.nameDecorator;
+  const noPlayerLink = options?.noPlayerLink;
+  const clubesPaises = clubesSaoPaises(tournament.players);
 
   // SD de cada ronda: o oficial da FPG ou, sem ele, o calculado com o HCP da
   // inscrição (ver computeSD).
@@ -106,14 +109,13 @@ export function AllRoundsScorecardLB({
   const postCols = (hideSD ? 0 : 1) + 4; // SD(opcional) 🦅 🐦 Par ■
 
   type Line = {
-    name: string; fed?: string; age: number | null; dob: string | null; teeName?: string;
+    player: Player; age: number | null; dob: string | null; teeName?: string;
     hcp: number | null; hcpEst?: boolean; isWD: boolean; pos: number | null;
   };
   const posStr = (r: Line) => (r.isWD ? "WD" : r.pos != null ? medal(r.pos) ?? String(r.pos) : "–");
-  const nameOf = (r: Line) => {
-    const inner = r.fed ? <PlayerLink fed={r.fed} name={abreviarNome(r.name)} /> : abreviarNome(r.name);
-    return <span className="fw-600">{nameDecorator ? nameDecorator(r.name, inner) : inner}</span>;
-  };
+  // O nome com a peça da volta (bandeira, ficha, seta do Kids 2, sexo) — escrito aqui à mão ficava
+  // sem bandeira (04/12/2026, ela: «aqui nos scorecards não está a mostrar a bandeira junto ao nome»).
+  const nameOf = (r: Line) => nomeNaTabela(r.player, { playersDB, clubesSaoPaises: clubesPaises, noPlayerLink, nameDecorator });
   /** Linha de separação (a mesma do ScorecardLeaderboard): classe a juntar às células. */
   const sepCls = (sep?: "strong" | "light") => sep === "strong" ? " u-bt-2px-solid-border" : sep === "light" ? " u-bt-1px-solid-border-light" : "";
   /** Células entre o nome e o ±: IDADE · Tee · HCP · Rnd. Nas voltas seguintes
@@ -159,6 +161,8 @@ export function AllRoundsScorecardLB({
           const sep = first && playerIdx > 0 ? "strong" as const : undefined;
           return [{
             key: `${row.key}:${ri}`, fedCode: row.fed,
+            // Manuel e portugueses destacados em todas as voltas do jogador, como na volta.
+            ...destaqueDaLinha(row.player),
             pos: first && showPos ? posStr(row) : "",
             gross: rd.gross, toPar: rd.toPar, scores: rd.scores,
             holePars: rd.holePars.length ? rd.holePars : par,
@@ -177,6 +181,7 @@ export function AllRoundsScorecardLB({
       const sep = idx > 0 ? "light" as const : undefined;
       return {
         key: row.key, fedCode: row.fed,
+        ...destaqueDaLinha(row.player),
         pos: showPos ? posStr(row) : "",
         gross: row.rd.gross, toPar: row.rd.toPar, scores: row.rd.scores,
         holePars: row.rd.holePars.length ? row.rd.holePars : par,
@@ -187,7 +192,7 @@ export function AllRoundsScorecardLB({
       };
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [groupMode, gDisplayed, displayed, par, showAge, hideHCP, hideSD, nameDecorator]);
+  }, [groupMode, gDisplayed, displayed, par, showAge, hideHCP, hideSD, nameDecorator, noPlayerLink, playersDB, clubesPaises]);
 
   if (!tournament.players.length) return <EmptyState size="sm" message="Sem dados." />;
 

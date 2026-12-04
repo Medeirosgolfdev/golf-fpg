@@ -253,11 +253,13 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
     // ⚠ E só ENQUANTO a prova decorre (10/11/2026): a Taça João Salazar de Sousa
     // (12/09/2026, só a R1 nos dados) mostrava «Draw R2 estimado… a FPG ainda não
     // publicou» dois meses depois. A regra está em `provaAindaDecorre` (detailTabs.ts).
+    // ⚠ E nunca com uma volta ainda A DECORRER (`_openRound`, resultados ao vivo — 04/12/2026):
+    // o acumulado a meio da volta não é a classificação que faz o draw seguinte.
     const nR = tournament.rounds || 1;
     const playedRounds = Math.max(0, ...(tournament.players ?? []).map(p => p.roundScores?.length ?? 0));
     const nextRound = playedRounds + 1;
     const aDecorrer = provaAindaDecorre(tournament.date, nR, todayIso());
-    if (synthDraws && aDecorrer && nextRound >= 2 && nextRound <= nR && !out.has(nextRound)) {
+    if (synthDraws && aDecorrer && tournament._openRound == null && nextRound >= 2 && nextRound <= nR && !out.has(nextRound)) {
       const synth = synthesizeDrawFromCumulative(tournament, nextRound);
       if (synth && (synth.groups?.length ?? 0) > 0) out.set(nextRound, synth);
     }

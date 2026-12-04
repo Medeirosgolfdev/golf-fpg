@@ -110,7 +110,9 @@ export function DificuldadePorBuraco({ voltas, total, rotulo, numVolta }: {
   // Linha-resumo do campo (todos os tees).
   const nVoltas = voltas.length;
   const r = total ? resumoDoTotal(total) : resumoDaVolta(voltas[0]);
-  const todos = total ? r.jogadores + r.outros : r.jogadores;
+  // Volta a decorrer (resultados ao vivo): quem vai a meio joga, mas fica fora da média.
+  const aMeio = r.aMeio ?? 0;
+  const todos = total ? r.jogadores + r.outros : r.jogadores + aMeio;
   const semCartao = !varios && comCartao < todos ? ` · ${comCartao} com scorecard` : "";
   const vsPar = (media: number, n: number) => (parTotal != null ? <> ({fmtToPar(Math.round(media - parTotal * n))})</> : null);
   const resumo = total ? (
@@ -122,8 +124,8 @@ export function DificuldadePorBuraco({ voltas, total, rotulo, numVolta }: {
     </>
   ) : (
     <>
-      {r.jogadores} jogadores{parTotal != null ? ` · Par ${parTotal}` : ""}
-      {r.media != null && <> · Média{numVolta ? ` R${numVolta}` : ""}: {r.media.toFixed(1)}{vsPar(r.media, 1)}</>}{semCartao}
+      {todos} jogadores{aMeio ? `, ${aMeio} a meio da volta` : ""}{parTotal != null ? ` · Par ${parTotal}` : ""}
+      {r.media != null && <> · Média{numVolta ? ` R${numVolta}` : ""}: {r.media.toFixed(1)}{vsPar(r.media, 1)}{aMeio ? ", só de quem acabou" : ""}</>}{semCartao}
     </>
   );
 
