@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T14:34:01.615Z",
+  "gerado_em": "2026-12-04T14:46:28.486Z",
   "source": "captura DOM via browser (scoring.fpg.pt/live-scoring) — ver _nota",
   "_nota": "Snapshot tirado da TABELA RENDERIDA da página, não do PageMethod lsClassifLST (que devolve 500 a partir de Node — ver cabeçalho de scripts/scrape-fpg-livescoring.js). Por isso só tem as colunas visíveis (pos, jogador, clube, buraco, resultado): faltam scoreId, to-par do dia e totais por ronda, que só vêm no JSON do PageMethod. Guardado porque o live scoring é EFÉMERO — desaparece quando a prova fecha e não há backfill possível. Serve também de fixture real para acabar de validar o scraper.",
   "tournaments": {
@@ -7262,12 +7262,100 @@
       "campo": null,
       "classi": "1",
       "classiLabel": "Gross",
-      "capturedAt": "2026-12-04T14:34:01.528Z",
+      "capturedAt": "2026-12-04T14:46:28.419Z",
       "_via": "playwright",
       "totalJogadores": 84,
       "emJogo": 84,
       "porSair": 0,
       "jogadores": [
+        {
+          "pos": 1,
+          "nome": "Louisa Fournier",
+          "clube": "FRA",
+          "buracos": 18,
+          "teeTime": null,
+          "resultado": "-4",
+          "par": [
+            5,
+            3,
+            4,
+            5,
+            3,
+            4,
+            5,
+            4,
+            3,
+            5,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            5,
+            4
+          ],
+          "si": [
+            1,
+            17,
+            5,
+            9,
+            15,
+            11,
+            3,
+            7,
+            13,
+            2,
+            10,
+            14,
+            6,
+            16,
+            4,
+            18,
+            12,
+            8
+          ],
+          "metros": [
+            391,
+            91,
+            279,
+            377,
+            87,
+            320,
+            425,
+            295,
+            90,
+            474,
+            291,
+            113,
+            426,
+            114,
+            288,
+            85,
+            406,
+            237
+          ],
+          "gross": [
+            5,
+            3,
+            4,
+            3,
+            3,
+            4,
+            4,
+            4,
+            3,
+            6,
+            3,
+            2,
+            5,
+            3,
+            4,
+            3,
+            5,
+            4
+          ]
+        },
         {
           "pos": 1,
           "nome": "Althys Ferbus-Boisdet",
@@ -7357,7 +7445,7 @@
           ]
         },
         {
-          "pos": 2,
+          "pos": 3,
           "nome": "Chloe Huang Xu",
           "clube": "ESP",
           "buracos": 18,
@@ -7445,95 +7533,7 @@
           ]
         },
         {
-          "pos": 2,
-          "nome": "Louisa Fournier",
-          "clube": "FRA",
-          "buracos": 9,
-          "teeTime": null,
-          "resultado": "-3",
-          "par": [
-            5,
-            3,
-            4,
-            5,
-            3,
-            4,
-            5,
-            4,
-            3,
-            5,
-            4,
-            3,
-            5,
-            3,
-            4,
-            3,
-            5,
-            4
-          ],
-          "si": [
-            1,
-            17,
-            5,
-            9,
-            15,
-            11,
-            3,
-            7,
-            13,
-            2,
-            10,
-            14,
-            6,
-            16,
-            4,
-            18,
-            12,
-            8
-          ],
-          "metros": [
-            391,
-            91,
-            279,
-            377,
-            87,
-            320,
-            425,
-            295,
-            90,
-            474,
-            291,
-            113,
-            426,
-            114,
-            288,
-            85,
-            406,
-            237
-          ],
-          "gross": [
-            5,
-            3,
-            4,
-            3,
-            3,
-            4,
-            4,
-            4,
-            3,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ]
-        },
-        {
-          "pos": 2,
+          "pos": 3,
           "nome": "Nolan Yu Chip Lin",
           "clube": "FRA",
           "buracos": 9,
@@ -7621,7 +7621,7 @@
           ]
         },
         {
-          "pos": 2,
+          "pos": 3,
           "nome": "Thibaut Francillon",
           "clube": "FRA",
           "buracos": 9,
@@ -7709,7 +7709,7 @@
           ]
         },
         {
-          "pos": 2,
+          "pos": 3,
           "nome": "Paul Joly",
           "clube": "FRA",
           "buracos": 9,
@@ -7797,7 +7797,7 @@
           ]
         },
         {
-          "pos": 2,
+          "pos": 3,
           "nome": "Marcus Latt",
           "clube": "EST",
           "buracos": 9,
@@ -7885,7 +7885,7 @@
           ]
         },
         {
-          "pos": 2,
+          "pos": 3,
           "nome": "Télo Larvor",
           "clube": "FRA",
           "buracos": 9,
@@ -9294,94 +9294,6 @@
         },
         {
           "pos": 24,
-          "nome": "Cornelia Bermudo del Rio",
-          "clube": "ESP",
-          "buracos": 9,
-          "teeTime": null,
-          "resultado": "+1",
-          "par": [
-            5,
-            3,
-            4,
-            5,
-            3,
-            4,
-            5,
-            4,
-            3,
-            5,
-            4,
-            3,
-            5,
-            3,
-            4,
-            3,
-            5,
-            4
-          ],
-          "si": [
-            1,
-            17,
-            5,
-            9,
-            15,
-            11,
-            3,
-            7,
-            13,
-            2,
-            10,
-            14,
-            6,
-            16,
-            4,
-            18,
-            12,
-            8
-          ],
-          "metros": [
-            391,
-            91,
-            279,
-            377,
-            87,
-            320,
-            425,
-            295,
-            90,
-            474,
-            291,
-            113,
-            426,
-            114,
-            288,
-            85,
-            406,
-            237
-          ],
-          "gross": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            5,
-            4,
-            3,
-            5,
-            3,
-            5,
-            3,
-            5,
-            4
-          ]
-        },
-        {
-          "pos": 24,
           "nome": "Moïra Humbert",
           "clube": "FRA",
           "buracos": 9,
@@ -10261,7 +10173,7 @@
           ]
         },
         {
-          "pos": 35,
+          "pos": 34,
           "nome": "Morgane da Eira",
           "clube": "FRA",
           "buracos": 18,
@@ -10349,95 +10261,7 @@
           ]
         },
         {
-          "pos": 35,
-          "nome": "Clemence Hebert",
-          "clube": "FRA",
-          "buracos": 9,
-          "teeTime": null,
-          "resultado": "+2",
-          "par": [
-            5,
-            3,
-            4,
-            5,
-            3,
-            4,
-            5,
-            4,
-            3,
-            5,
-            4,
-            3,
-            5,
-            3,
-            4,
-            3,
-            5,
-            4
-          ],
-          "si": [
-            1,
-            17,
-            5,
-            9,
-            15,
-            11,
-            3,
-            7,
-            13,
-            2,
-            10,
-            14,
-            6,
-            16,
-            4,
-            18,
-            12,
-            8
-          ],
-          "metros": [
-            391,
-            91,
-            279,
-            377,
-            87,
-            320,
-            425,
-            295,
-            90,
-            474,
-            291,
-            113,
-            426,
-            114,
-            288,
-            85,
-            406,
-            237
-          ],
-          "gross": [
-            5,
-            3,
-            4,
-            6,
-            3,
-            4,
-            5,
-            4,
-            4,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ]
-        },
-        {
-          "pos": 35,
+          "pos": 34,
           "nome": "Alan Rode",
           "clube": "FRA",
           "buracos": 9,
@@ -10525,7 +10349,7 @@
           ]
         },
         {
-          "pos": 35,
+          "pos": 34,
           "nome": "Sunil Ramsamy",
           "clube": "FRA",
           "buracos": 9,
@@ -10613,7 +10437,7 @@
           ]
         },
         {
-          "pos": 35,
+          "pos": 34,
           "nome": "Arthur Rolland Rolland",
           "clube": "FRA",
           "buracos": 9,
@@ -10701,7 +10525,7 @@
           ]
         },
         {
-          "pos": 35,
+          "pos": 34,
           "nome": "Tom Legueu",
           "clube": "FRA",
           "buracos": 9,
@@ -10789,7 +10613,7 @@
           ]
         },
         {
-          "pos": 35,
+          "pos": 34,
           "nome": "Noa Warin",
           "clube": "FRA",
           "buracos": 9,
@@ -10877,7 +10701,7 @@
           ]
         },
         {
-          "pos": 35,
+          "pos": 34,
           "nome": "Aodhán Christopher Fitzgerald",
           "clube": "UAE",
           "buracos": 9,
@@ -10965,7 +10789,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Ginevra Tassoni Teg",
           "clube": "ITA",
           "buracos": 18,
@@ -11053,7 +10877,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Safaa Assbai",
           "clube": "FRA",
           "buracos": 18,
@@ -11141,7 +10965,95 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
+          "nome": "Cornelia Bermudo del Rio",
+          "clube": "ESP",
+          "buracos": 18,
+          "teeTime": null,
+          "resultado": "+3",
+          "par": [
+            5,
+            3,
+            4,
+            5,
+            3,
+            4,
+            5,
+            4,
+            3,
+            5,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            5,
+            4
+          ],
+          "si": [
+            1,
+            17,
+            5,
+            9,
+            15,
+            11,
+            3,
+            7,
+            13,
+            2,
+            10,
+            14,
+            6,
+            16,
+            4,
+            18,
+            12,
+            8
+          ],
+          "metros": [
+            391,
+            91,
+            279,
+            377,
+            87,
+            320,
+            425,
+            295,
+            90,
+            474,
+            291,
+            113,
+            426,
+            114,
+            288,
+            85,
+            406,
+            237
+          ],
+          "gross": [
+            5,
+            3,
+            4,
+            6,
+            3,
+            4,
+            5,
+            5,
+            3,
+            5,
+            4,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            4
+          ]
+        },
+        {
+          "pos": 41,
           "nome": "Catarina Sousa Conceição",
           "clube": "POR",
           "buracos": 9,
@@ -11229,7 +11141,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Zoe Zavoralova",
           "clube": "CZE",
           "buracos": 9,
@@ -11317,7 +11229,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Lily Rose Kostelnik",
           "clube": "FRA",
           "buracos": 9,
@@ -11405,7 +11317,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Gabriela Delgado Pascual",
           "clube": "ESP",
           "buracos": 9,
@@ -11493,7 +11405,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Riana Kohler",
           "clube": "SUI",
           "buracos": 9,
@@ -11581,7 +11493,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Liliane Binet",
           "clube": "FRA",
           "buracos": 9,
@@ -11669,7 +11581,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Leo Taylor",
           "clube": "SVK",
           "buracos": 9,
@@ -11757,7 +11669,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Theophile Galle",
           "clube": "FRA",
           "buracos": 9,
@@ -11845,7 +11757,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Candide Remoleur",
           "clube": "FRA",
           "buracos": 9,
@@ -11933,7 +11845,7 @@
           ]
         },
         {
-          "pos": 43,
+          "pos": 41,
           "nome": "Victor Bernardini",
           "clube": "FRA",
           "buracos": 9,
@@ -12021,7 +11933,7 @@
           ]
         },
         {
-          "pos": 55,
+          "pos": 54,
           "nome": "Clarisse Bonnard",
           "clube": "FRA",
           "buracos": 18,
@@ -12109,7 +12021,7 @@
           ]
         },
         {
-          "pos": 55,
+          "pos": 54,
           "nome": "Liria Siyi Hao Zhang",
           "clube": "ESP",
           "buracos": 18,
@@ -12197,7 +12109,7 @@
           ]
         },
         {
-          "pos": 55,
+          "pos": 54,
           "nome": "Aylin Baudy",
           "clube": "FRA",
           "buracos": 18,
@@ -12285,7 +12197,7 @@
           ]
         },
         {
-          "pos": 55,
+          "pos": 54,
           "nome": "Anouchka Sandrini",
           "clube": "FRA",
           "buracos": 18,
@@ -12373,7 +12285,7 @@
           ]
         },
         {
-          "pos": 55,
+          "pos": 54,
           "nome": "Emma Bonvin",
           "clube": "SUI",
           "buracos": 9,
@@ -12440,15 +12352,15 @@
             237
           ],
           "gross": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
+            5,
+            4,
+            5,
+            5,
+            3,
+            4,
+            9,
+            5,
+            3,
             6,
             4,
             3,
@@ -12458,10 +12370,14 @@
             3,
             6,
             8
-          ]
+          ],
+          "_cartaoDiverge": {
+            "cartao": "+11",
+            "buracos": 18
+          }
         },
         {
-          "pos": 55,
+          "pos": 54,
           "nome": "Anna Schmohl",
           "clube": "FRA",
           "buracos": 9,
@@ -12549,7 +12465,7 @@
           ]
         },
         {
-          "pos": 55,
+          "pos": 54,
           "nome": "William Harran",
           "clube": "SUI",
           "buracos": 9,
@@ -12637,7 +12553,7 @@
           ]
         },
         {
-          "pos": 62,
+          "pos": 61,
           "nome": "Fabiola Merello Lloret",
           "clube": "ESP",
           "buracos": 18,
@@ -12725,7 +12641,7 @@
           ]
         },
         {
-          "pos": 62,
+          "pos": 61,
           "nome": "Zélie Guilloux",
           "clube": "FRA",
           "buracos": 18,
@@ -12813,7 +12729,7 @@
           ]
         },
         {
-          "pos": 62,
+          "pos": 61,
           "nome": "Valentina Marciniak",
           "clube": "FRA",
           "buracos": 18,
@@ -12901,7 +12817,95 @@
           ]
         },
         {
-          "pos": 62,
+          "pos": 61,
+          "nome": "Clemence Hebert",
+          "clube": "FRA",
+          "buracos": 18,
+          "teeTime": null,
+          "resultado": "+5",
+          "par": [
+            5,
+            3,
+            4,
+            5,
+            3,
+            4,
+            5,
+            4,
+            3,
+            5,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            5,
+            4
+          ],
+          "si": [
+            1,
+            17,
+            5,
+            9,
+            15,
+            11,
+            3,
+            7,
+            13,
+            2,
+            10,
+            14,
+            6,
+            16,
+            4,
+            18,
+            12,
+            8
+          ],
+          "metros": [
+            391,
+            91,
+            279,
+            377,
+            87,
+            320,
+            425,
+            295,
+            90,
+            474,
+            291,
+            113,
+            426,
+            114,
+            288,
+            85,
+            406,
+            237
+          ],
+          "gross": [
+            5,
+            3,
+            4,
+            6,
+            3,
+            4,
+            5,
+            4,
+            4,
+            5,
+            6,
+            3,
+            5,
+            2,
+            5,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "pos": 61,
           "nome": "Nathan Bonefant",
           "clube": "FRA",
           "buracos": 9,
@@ -12989,7 +12993,7 @@
           ]
         },
         {
-          "pos": 62,
+          "pos": 61,
           "nome": "Tomás Rente",
           "clube": "POR",
           "buracos": 9,
@@ -13077,7 +13081,7 @@
           ]
         },
         {
-          "pos": 62,
+          "pos": 61,
           "nome": "Raul Pazos (jr)",
           "clube": "POR",
           "buracos": 9,
@@ -13241,16 +13245,20 @@
             5,
             4,
             4,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ]
+            5,
+            4,
+            3,
+            5,
+            4,
+            4,
+            2,
+            5,
+            4
+          ],
+          "_cartaoDiverge": {
+            "cartao": "+6",
+            "buracos": 18
+          }
         },
         {
           "pos": 68,
@@ -13584,15 +13592,15 @@
             237
           ],
           "gross": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
+            7,
+            3,
+            5,
+            5,
+            3,
+            5,
+            6,
+            4,
+            3,
             8,
             4,
             5,
@@ -13602,97 +13610,9 @@
             3,
             7,
             4
-          ]
-        },
-        {
-          "pos": 73,
-          "nome": "Margarida Silva Pinto",
-          "clube": "POR",
-          "buracos": 9,
-          "teeTime": null,
-          "resultado": "+9",
-          "par": [
-            5,
-            3,
-            4,
-            5,
-            3,
-            4,
-            5,
-            4,
-            3,
-            5,
-            4,
-            3,
-            5,
-            3,
-            4,
-            3,
-            5,
-            4
-          ],
-          "si": [
-            1,
-            17,
-            5,
-            9,
-            15,
-            11,
-            3,
-            7,
-            13,
-            2,
-            10,
-            14,
-            6,
-            16,
-            4,
-            18,
-            12,
-            8
-          ],
-          "metros": [
-            391,
-            91,
-            279,
-            377,
-            87,
-            320,
-            425,
-            295,
-            90,
-            474,
-            291,
-            113,
-            426,
-            114,
-            288,
-            85,
-            406,
-            237
-          ],
-          "gross": [
-            6,
-            4,
-            4,
-            6,
-            3,
-            5,
-            8,
-            6,
-            3,
-            6,
-            6,
-            3,
-            6,
-            3,
-            6,
-            3,
-            5,
-            7
           ],
           "_cartaoDiverge": {
-            "cartao": "+18",
+            "cartao": "+13",
             "buracos": 18
           }
         },
@@ -13873,7 +13793,7 @@
           ]
         },
         {
-          "pos": 76,
+          "pos": 75,
           "nome": "Iona Lage Vilella",
           "clube": "ESP",
           "buracos": 18,
@@ -13961,7 +13881,7 @@
           ]
         },
         {
-          "pos": 76,
+          "pos": 75,
           "nome": "Julia Salvadores",
           "clube": "ESP",
           "buracos": 18,
@@ -14049,7 +13969,7 @@
           ]
         },
         {
-          "pos": 76,
+          "pos": 75,
           "nome": "Ruby Caremier",
           "clube": "FRA",
           "buracos": 18,
@@ -14137,7 +14057,7 @@
           ]
         },
         {
-          "pos": 76,
+          "pos": 75,
           "nome": "João Balixa",
           "clube": "POR",
           "buracos": 9,
@@ -14225,7 +14145,7 @@
           ]
         },
         {
-          "pos": 80,
+          "pos": 79,
           "nome": "Laura Santos",
           "clube": "POR",
           "buracos": 18,
@@ -14313,7 +14233,7 @@
           ]
         },
         {
-          "pos": 80,
+          "pos": 79,
           "nome": "Paula Jiménez Tirado",
           "clube": "ESP",
           "buracos": 18,
@@ -14401,7 +14321,7 @@
           ]
         },
         {
-          "pos": 82,
+          "pos": 81,
           "nome": "Louna Latard",
           "clube": "FRA",
           "buracos": 18,
@@ -14489,7 +14409,7 @@
           ]
         },
         {
-          "pos": 83,
+          "pos": 82,
           "nome": "Romy Tertian",
           "clube": "FRA",
           "buracos": 18,
@@ -14577,7 +14497,7 @@
           ]
         },
         {
-          "pos": 83,
+          "pos": 82,
           "nome": "Valentine Arosio",
           "clube": "FRA",
           "buracos": 18,
@@ -14663,6 +14583,94 @@
             6,
             6
           ]
+        },
+        {
+          "pos": 84,
+          "nome": "Margarida Silva Pinto",
+          "clube": "POR",
+          "buracos": 18,
+          "teeTime": null,
+          "resultado": "+18",
+          "par": [
+            5,
+            3,
+            4,
+            5,
+            3,
+            4,
+            5,
+            4,
+            3,
+            5,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            5,
+            4
+          ],
+          "si": [
+            1,
+            17,
+            5,
+            9,
+            15,
+            11,
+            3,
+            7,
+            13,
+            2,
+            10,
+            14,
+            6,
+            16,
+            4,
+            18,
+            12,
+            8
+          ],
+          "metros": [
+            391,
+            91,
+            279,
+            377,
+            87,
+            320,
+            425,
+            295,
+            90,
+            474,
+            291,
+            113,
+            426,
+            114,
+            288,
+            85,
+            406,
+            237
+          ],
+          "gross": [
+            6,
+            4,
+            4,
+            6,
+            3,
+            5,
+            8,
+            6,
+            3,
+            6,
+            6,
+            3,
+            6,
+            3,
+            6,
+            3,
+            5,
+            7
+          ]
         }
       ],
       "history": [
@@ -14722,6 +14730,12 @@
         },
         {
           "capturedAt": "2026-12-04T14:29:09.235Z",
+          "emJogo": 84,
+          "lider": "Althys Ferbus-Boisdet",
+          "liderResultado": "-4"
+        },
+        {
+          "capturedAt": "2026-12-04T14:34:01.528Z",
           "emJogo": 84,
           "lider": "Althys Ferbus-Boisdet",
           "liderResultado": "-4"
