@@ -50,6 +50,9 @@ export function nomeNaTabela(p: Player, o: OpcoesDoNome): React.ReactNode {
       // bandeira (a da ficha do Kids 2 ou esta). Pô-la também aqui fora dava
       // duas bandeiras a quem tem ficha (USKids, 20/11/2026).
       country={o.clubesSaoPaises ? semBandeira(p.club) || undefined : undefined}
+      // O sexo também vai para DENTRO: o TournPName já desenha o seu badge
+      // (o da ficha ou este). Pô-lo também aqui fora dava dois «F» (04/12/2026).
+      sex={sex === "M" || sex === "F" ? sex : undefined}
     />
   );
   // Bandeira ANTES do nome só no ramo `noLink` (RFEG/LGS: um <span> nu; a
@@ -69,7 +72,7 @@ export function nomeNaTabela(p: Player, o: OpcoesDoNome): React.ReactNode {
   ) : baseInner;
   // Pill de sexo após o nome (só renderiza se _sex foi injectado pelo
   // adapter da página — RFEG/intl). Usa SexBadge (NUNCA texto/símbolo Unicode).
-  const decorated = sex === "M" || sex === "F" ? (
+  const decorated = noLink && (sex === "M" || sex === "F") ? (
     <span className="u-d-inline-flex u-ai-center u-gap-4px">
       {withFlag}
       <SexBadge sex={sex} />
