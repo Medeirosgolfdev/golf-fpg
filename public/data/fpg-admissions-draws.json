@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-11-29T21:05:41.359Z",
-  "total": 1954,
+  "scrapedAt": "2026-12-04T21:06:18.387Z",
+  "total": 1956,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -753633,684 +753633,239 @@
       "_drawsFonte": "GolfBox, competição 5897611 (U23 Girls + U14 Girls), por scripts/golfbox-draw-manual.js"
     },
     {
-      "ccode": "966",
-      "tcode": "96603",
-      "name": "Millennium International Junior Classic 2027 - Rapazes",
-      "date": "2027-01-04",
-      "campo": "Vilamoura - Millennium",
-      "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista.",
+      "ccode": "051",
+      "tcode": "10550",
+      "name": "Torneio de Natal e Encerramento 2026 by Onix",
+      "date": "2026-12-12",
+      "expectedYear": "2026",
       "admissions": {
-        "name": "Millennium International Junior Classic 2027 - Rapazes",
-        "date": "2027-01-04",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 23 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
-        "totalInscritos": 15,
-        "reservas": 0,
-        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:53 (manual)",
-        "players": [
-          {
-            "pos": 1,
-            "fed": null,
-            "nome": "Hart Oskar Aoveer",
-            "clube": null,
-            "hcp": -3.9,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 2,
-            "fed": null,
-            "nome": "David Bohill",
-            "clube": null,
-            "hcp": -3.8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Ireland",
-            "sex": "M"
-          },
-          {
-            "pos": 3,
-            "fed": null,
-            "nome": "Louis Goodman",
-            "clube": null,
-            "hcp": -1.7,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Ireland",
-            "sex": "M"
-          },
-          {
-            "pos": 4,
-            "fed": null,
-            "nome": "Kaur-Mattias Kuuskme",
-            "clube": null,
-            "hcp": -0.6,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 5,
-            "fed": null,
-            "nome": "Seb Creaser",
-            "clube": null,
-            "hcp": 1.1,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "England",
-            "sex": "M"
-          },
-          {
-            "pos": 6,
-            "fed": null,
-            "nome": "Aleksander Kraag",
-            "clube": null,
-            "hcp": 2.1,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 7,
-            "fed": null,
-            "nome": "Roberts Augusts Dombrovskis",
-            "clube": null,
-            "hcp": 2.2,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Latvia",
-            "sex": "M"
-          },
-          {
-            "pos": 8,
-            "fed": "58534",
-            "nome": "Isaac Chin",
-            "clube": "Vilamoura, C. G",
-            "hcp": 2.8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "United Kingdom",
-            "dob": "2011-12-16",
-            "sex": "M"
-          },
-          {
-            "pos": 9,
-            "fed": null,
-            "nome": "Kristofers Ventinieks",
-            "clube": null,
-            "hcp": 3.6,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Latvia",
-            "sex": "M"
-          },
-          {
-            "pos": 10,
-            "fed": null,
-            "nome": "Lui Saat",
-            "clube": null,
-            "hcp": 4.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 11,
-            "fed": null,
-            "nome": "Kermo Sikaste",
-            "clube": null,
-            "hcp": 4.6,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 12,
-            "fed": null,
-            "nome": "Platon Oja",
-            "clube": null,
-            "hcp": 8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 13,
-            "fed": null,
-            "nome": "Hugo Erik Pääsuke",
-            "clube": null,
-            "hcp": 12.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 14,
-            "fed": null,
-            "nome": "Andreas Rebecchi",
-            "clube": null,
-            "hcp": 17,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 15,
-            "fed": null,
-            "nome": "Oliver Gorbunov",
-            "clube": null,
-            "hcp": 28.6,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          }
-        ]
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "966",
-      "tcode": "96604",
-      "name": "Millennium International Junior Classic 2027 - Raparigas",
-      "date": "2027-01-04",
-      "campo": "Vilamoura - Millennium",
-      "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista.",
-      "admissions": {
-        "name": "Millennium International Junior Classic 2027 - Raparigas",
-        "date": "2027-01-04",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 23 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
-        "totalInscritos": 8,
-        "reservas": 0,
-        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:53 (manual)",
-        "players": [
-          {
-            "pos": 1,
-            "fed": null,
-            "nome": "Amelie Stewart",
-            "clube": null,
-            "hcp": 0,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "United Kingdom",
-            "sex": "F"
-          },
-          {
-            "pos": 2,
-            "fed": null,
-            "nome": "Elena Leblond",
-            "clube": null,
-            "hcp": 0,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "France",
-            "sex": "F"
-          },
-          {
-            "pos": 3,
-            "fed": null,
-            "nome": "Keita Dzirniece",
-            "clube": null,
-            "hcp": 0,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Latvia",
-            "sex": "F"
-          },
-          {
-            "pos": 4,
-            "fed": null,
-            "nome": "Rosanna Veskimeister",
-            "clube": null,
-            "hcp": 16.2,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "F"
-          },
-          {
-            "pos": 5,
-            "fed": null,
-            "nome": "Nora Linda Pääsuke",
-            "clube": null,
-            "hcp": 17.8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "F"
-          },
-          {
-            "pos": 6,
-            "fed": null,
-            "nome": "Lumia Saat",
-            "clube": null,
-            "hcp": 18.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "F"
-          },
-          {
-            "pos": 7,
-            "fed": null,
-            "nome": "Gloria Veskimeister",
-            "clube": null,
-            "hcp": 21.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "F"
-          },
-          {
-            "pos": 8,
-            "fed": null,
-            "nome": "Sandra Liis Ränk",
-            "clube": null,
-            "hcp": 37.4,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "F"
-          }
-        ]
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "966",
-      "tcode": "96605",
-      "name": "Laguna International Junior Classic 2027 - Rapazes",
-      "date": "2027-01-09",
-      "campo": "Vilamoura - Laguna",
-      "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz.",
-      "admissions": {
-        "name": "Laguna International Junior Classic 2027 - Rapazes",
-        "date": "2027-01-09",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 11 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
-        "totalInscritos": 9,
-        "reservas": 0,
-        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:51 (manual)",
-        "players": [
-          {
-            "pos": 1,
-            "fed": null,
-            "nome": "Kaur-Mattias Kuuskme",
-            "clube": null,
-            "hcp": 0.6,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 2,
-            "fed": null,
-            "nome": "Aleksander Kraag",
-            "clube": null,
-            "hcp": 2.1,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 3,
-            "fed": null,
-            "nome": "Roberts Augusts Dombrovskis",
-            "clube": null,
-            "hcp": 2.2,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Latvia",
-            "sex": "M"
-          },
-          {
-            "pos": 4,
-            "fed": "58534",
-            "nome": "Isaac Chin",
-            "clube": "Vilamoura, C. G",
-            "hcp": 2.8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "United Kingdom",
-            "dob": "2011-12-16",
-            "sex": "M"
-          },
-          {
-            "pos": 5,
-            "fed": null,
-            "nome": "Hart Oskar Aoveer",
-            "clube": null,
-            "hcp": 3.9,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 6,
-            "fed": null,
-            "nome": "Lui Saat",
-            "clube": null,
-            "hcp": 4.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 7,
-            "fed": null,
-            "nome": "Kermo Sikaste",
-            "clube": null,
-            "hcp": 4.6,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 8,
-            "fed": null,
-            "nome": "Platon Oja",
-            "clube": null,
-            "hcp": 8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 9,
-            "fed": null,
-            "nome": "Hugo Erik Pääsuke",
-            "clube": null,
-            "hcp": 12.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          }
-        ]
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "966",
-      "tcode": "96606",
-      "name": "Laguna International Junior Classic 2027 - Raparigas",
-      "date": "2027-01-09",
-      "campo": "Vilamoura - Laguna",
-      "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz.",
-      "admissions": {
-        "name": "Laguna International Junior Classic 2027 - Raparigas",
-        "date": "2027-01-09",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 11 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
-        "totalInscritos": 2,
-        "reservas": 0,
-        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:51 (manual)",
-        "players": [
-          {
-            "pos": 1,
-            "fed": null,
-            "nome": "Amelie Stewart",
-            "clube": null,
-            "hcp": 0,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "United Kingdom",
-            "sex": "F"
-          },
-          {
-            "pos": 2,
-            "fed": null,
-            "nome": "Elena Leblond",
-            "clube": null,
-            "hcp": 0,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "France",
-            "sex": "F"
-          }
-        ]
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "966",
-      "tcode": "96607",
-      "name": "Vilamoura International Junior Championship 2027 - Rapazes",
-      "date": "2027-01-14",
-      "campo": "Vilamoura - Pinhal",
-      "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January (prova «Championship»)), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/portuguese-international-u16-championship), actualizado a 02/12/2026 10:51:54 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Vilamoura_International_Junior_Championship_Entry_List.pdf): «10 players» + 10 lugares reservados «PJT» sem nome — o Aleksander Kraag aparece duas vezes (2.1 «Estonia» e 2.1 «Estonian») e fica uma vez só: 9 rapazes, nenhuma rapariga (o tcode 96608 fica guardado para elas). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Pinhal Vilamoura Golf Course, 14–16/01/2027 (treino a 13/01), WAGR, 54 buracos (3 × 18) sem cut; até 21 anos — Overall dos 14 aos 21 (WAGR, HI máx. 10,0), sem Sub-14; prémios: vencedor Overall e 1.º/2.º/3.º Sub-21, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão). O endereço da prova no site do PJT ainda é o antigo, «portuguese-international-u16-championship». Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima do HI máximo dos Termos (10,0) a 02/12: Hugo Erik Pääsuke 12,3. O Seb Creaser vem «United Kingdom» (no Millennium, «England») — fica o de cada PDF.",
-      "admissions": {
-        "name": "Vilamoura International Junior Championship 2027 - Rapazes",
-        "date": "2027-01-14",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 10 jogadores (o Aleksander Kraag está duas vezes) + 10 lugares reservados · inscrições até 01/12 às 18:00",
-        "totalInscritos": 9,
-        "reservas": 0,
-        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:51 (manual)",
-        "players": [
-          {
-            "pos": 1,
-            "fed": null,
-            "nome": "Arun Padam Mehta",
-            "clube": null,
-            "hcp": -1,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "United Kingdom",
-            "sex": "M"
-          },
-          {
-            "pos": 2,
-            "fed": null,
-            "nome": "Seb Creaser",
-            "clube": null,
-            "hcp": 1.1,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "United Kingdom",
-            "sex": "M"
-          },
-          {
-            "pos": 3,
-            "fed": null,
-            "nome": "Aleksander Kraag",
-            "clube": null,
-            "hcp": 2.1,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 4,
-            "fed": null,
-            "nome": "Roberts Augusts Dombrovskis",
-            "clube": null,
-            "hcp": 2.2,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Latvia",
-            "sex": "M"
-          },
-          {
-            "pos": 5,
-            "fed": "58534",
-            "nome": "Isaac Chin",
-            "clube": "Vilamoura, C. G",
-            "hcp": 2.8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "United Kingdom",
-            "dob": "2011-12-16",
-            "sex": "M"
-          },
-          {
-            "pos": 6,
-            "fed": null,
-            "nome": "Lui Saat",
-            "clube": null,
-            "hcp": 4.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 7,
-            "fed": null,
-            "nome": "Kermo Sikaste",
-            "clube": null,
-            "hcp": 4.6,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 8,
-            "fed": null,
-            "nome": "Platon Oja",
-            "clube": null,
-            "hcp": 8,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          },
-          {
-            "pos": 9,
-            "fed": null,
-            "nome": "Hugo Erik Pääsuke",
-            "clube": null,
-            "hcp": 12.3,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Estonia",
-            "sex": "M"
-          }
-        ]
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "966",
-      "tcode": "96609",
-      "name": "Palmares International Junior Classic 2027",
-      "date": "2027-01-22",
-      "campo": "Palmares Ocean Living & Golf",
-      "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 3 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-palmares-junior-classic), actualizado a 02/12/2026 10:52:15 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Palmares_International_Junior_Classic_Entry_List.pdf): 0 jogadores + 58 lugares reservados sem nome (PJT 10, Team Finland 28, Team TGC 20) — ainda ninguém com nome, por isso uma entrada só, sem sexo; quando houver nomes, passa a «- Rapazes» (96609) e «- Raparigas» (96610). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Palmares Ocean Living & Golf, 22–24/01/2027 (treino a 21/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00. O PJT não diz que percurso se joga (o Palmares tem três: Alvor, Lagos e Praia), por isso o campo fica com o nome do PJT e não liga a nenhum da lista.",
-      "admissions": {
-        "name": "Palmares International Junior Classic 2027",
-        "date": "2027-01-22",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 0 jogadores + 58 lugares reservados · inscrições até 01/01 às 18:00",
+        "name": "Torneio de Natal e Encerramento 2026 by Onix",
+        "date": "2026-12-12",
         "totalInscritos": 0,
         "reservas": 0,
-        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:52 (manual)",
-        "reservados": [
-          {
-            "grupo": "PJT",
-            "lugares": 10
-          },
-          {
-            "grupo": "Team Finland",
-            "lugares": 28
-          },
-          {
-            "grupo": "Team TGC",
-            "lugares": 20
-          }
-        ],
+        "status": "Inscrições em curso",
+        "rounds": 1,
+        "tcode": "10550",
+        "ccode": "051",
         "players": []
       },
       "draws": {}
     },
     {
-      "ccode": "966",
-      "tcode": "96611",
-      "name": "Palmares International Junior Classic II 2027 - Rapazes",
-      "date": "2027-01-27",
-      "campo": "Palmares Ocean Living & Golf",
-      "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 3 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-palmares-junior-classic-ii), actualizado a 02/12/2026 10:52:43 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Palmares_International_Junior_Classic_II_Entry_List.pdf): 1 jogador (rapaz) + 51 lugares reservados sem nome (PJT 10, Team Finland 28, Team TGC 13); nenhuma rapariga (o tcode 96612 fica guardado para elas). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Palmares Ocean Living & Golf, 27–29/01/2027 (treino a 26/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00. O PJT não diz que percurso se joga (Alvor, Lagos ou Praia), por isso o campo fica com o nome do PJT e não liga a nenhum da lista. Felix Joergens (Germany, 0.2): sem federado FPG.",
+      "ccode": "051",
+      "tcode": "10551",
+      "name": "Torneio e Natal e Encerramento 2026 by ONIX",
+      "date": "2026-12-12",
+      "expectedYear": "2026",
       "admissions": {
-        "name": "Palmares International Junior Classic II 2027 - Rapazes",
-        "date": "2027-01-27",
-        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 1 jogador + 51 lugares reservados (PJT 10, Team Finland 28, Team TGC 13) · inscrições até 01/01 às 18:00",
-        "totalInscritos": 1,
+        "name": "Torneio e Natal e Encerramento 2026 by ONIX",
+        "date": "2026-12-12",
+        "totalInscritos": 20,
         "reservas": 0,
-        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:52 (manual)",
+        "status": "Inscrições em curso",
+        "rounds": 1,
+        "tcode": "10551",
+        "ccode": "051",
         "players": [
           {
             "pos": 1,
-            "fed": null,
-            "nome": "Felix Joergens",
-            "clube": null,
-            "hcp": 0.2,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Germany",
-            "sex": "M"
+            "fed": "37577",
+            "nome": "António Luis Menezes",
+            "clube": "António Luis Menezes/Patrícia Medeiros",
+            "hcp": 17.9,
+            "vacf": null,
+            "registo": "2026/12/04 18:20",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "51852",
+            "nome": "Patrícia Medeiros",
+            "clube": "António Luis Menezes/Patrícia Medeiros",
+            "hcp": 32.8,
+            "vacf": null,
+            "registo": "2026/12/04 18:20",
+            "status": "confirmed"
+          },
+          {
+            "pos": 3,
+            "fed": "40448",
+            "nome": "João Couto",
+            "clube": "João Couto/Andre Ribeiro",
+            "hcp": 9,
+            "vacf": null,
+            "registo": "2026/12/04 18:26",
+            "status": "confirmed"
+          },
+          {
+            "pos": 4,
+            "fed": "57482",
+            "nome": "Andre Ribeiro",
+            "clube": "João Couto/Andre Ribeiro",
+            "hcp": 20.4,
+            "vacf": null,
+            "registo": "2026/12/04 18:26",
+            "status": "confirmed"
+          },
+          {
+            "pos": 5,
+            "fed": "7577",
+            "nome": "Antonio Ferin",
+            "clube": "Antonio Ferin/Raul Resendes",
+            "hcp": 18.8,
+            "vacf": null,
+            "registo": "2026/12/04 18:31",
+            "status": "confirmed"
+          },
+          {
+            "pos": 6,
+            "fed": "40828",
+            "nome": "Raul Resendes",
+            "clube": "Antonio Ferin/Raul Resendes",
+            "hcp": 15.2,
+            "vacf": null,
+            "registo": "2026/12/04 18:31",
+            "status": "confirmed"
+          },
+          {
+            "pos": 7,
+            "fed": "53723",
+            "nome": "Dimas Sousa",
+            "clube": "Dimas Sousa/Antonio Alves",
+            "hcp": 13.1,
+            "vacf": null,
+            "registo": "2026/12/04 18:36",
+            "status": "confirmed"
+          },
+          {
+            "pos": 8,
+            "fed": "55610",
+            "nome": "Antonio Alves",
+            "clube": "Dimas Sousa/Antonio Alves",
+            "hcp": 13.1,
+            "vacf": null,
+            "registo": "2026/12/04 18:36",
+            "status": "confirmed"
+          },
+          {
+            "pos": 9,
+            "fed": "40858",
+            "nome": "Michela Costa",
+            "clube": "Michela Costa/Teresa Antunes",
+            "hcp": 24.8,
+            "vacf": null,
+            "registo": "2026/12/04 18:44",
+            "status": "confirmed"
+          },
+          {
+            "pos": 10,
+            "fed": "45877",
+            "nome": "Teresa Antunes",
+            "clube": "Michela Costa/Teresa Antunes",
+            "hcp": 25,
+            "vacf": null,
+            "registo": "2026/12/04 18:44",
+            "status": "confirmed"
+          },
+          {
+            "pos": 11,
+            "fed": "40857",
+            "nome": "Roberto Rico",
+            "clube": "Roberto Rico/Margarida Rico",
+            "hcp": 6.1,
+            "vacf": null,
+            "registo": "2026/12/04 19:27",
+            "status": "confirmed"
+          },
+          {
+            "pos": 12,
+            "fed": "38633",
+            "nome": "Margarida Rico",
+            "clube": "Roberto Rico/Margarida Rico",
+            "hcp": 5.4,
+            "vacf": null,
+            "registo": "2026/12/04 19:27",
+            "status": "confirmed"
+          },
+          {
+            "pos": 13,
+            "fed": "60043",
+            "nome": "Inna Bladen",
+            "clube": "Inna Bladen/John Alfred Birch",
+            "hcp": 12.5,
+            "vacf": null,
+            "registo": "2026/12/04 19:31",
+            "status": "confirmed"
+          },
+          {
+            "pos": 14,
+            "fed": "34458",
+            "nome": "John Alfred Birch",
+            "clube": "Inna Bladen/John Alfred Birch",
+            "hcp": 11.4,
+            "vacf": null,
+            "registo": "2026/12/04 19:31",
+            "status": "confirmed"
+          },
+          {
+            "pos": 15,
+            "fed": "55370",
+            "nome": "Luis Inacio",
+            "clube": "Luis Inacio/Francisco Garcia",
+            "hcp": 15.3,
+            "vacf": null,
+            "registo": "2026/12/04 19:33",
+            "status": "confirmed"
+          },
+          {
+            "pos": 16,
+            "fed": "59015",
+            "nome": "Francisco Garcia",
+            "clube": "Luis Inacio/Francisco Garcia",
+            "hcp": 33,
+            "vacf": null,
+            "registo": "2026/12/04 19:33",
+            "status": "confirmed"
+          },
+          {
+            "pos": 17,
+            "fed": "59171",
+            "nome": "Christopher Lutkin",
+            "clube": "Christopher Lutkin/Gonçalo Branco",
+            "hcp": 24.2,
+            "vacf": null,
+            "registo": "2026/12/04 20:14",
+            "status": "confirmed"
+          },
+          {
+            "pos": 18,
+            "fed": "53959",
+            "nome": "Gonçalo Branco",
+            "clube": "Christopher Lutkin/Gonçalo Branco",
+            "hcp": 25.3,
+            "vacf": null,
+            "registo": "2026/12/04 20:14",
+            "status": "confirmed"
+          },
+          {
+            "pos": 19,
+            "fed": "46111",
+            "nome": "Alberto Mendonça Machado",
+            "clube": "Alberto Mendonça Machado/Pedro Silva",
+            "hcp": 11.2,
+            "vacf": null,
+            "registo": "2026/12/04 20:44",
+            "status": "confirmed"
+          },
+          {
+            "pos": 20,
+            "fed": "34593",
+            "nome": "Pedro Silva",
+            "clube": "Alberto Mendonça Machado/Pedro Silva",
+            "hcp": null,
+            "vacf": null,
+            "registo": "2026/12/04 20:44",
+            "status": "confirmed"
           }
         ]
       },
@@ -755429,6 +754984,496 @@
       "draws": {}
     },
     {
+      "ccode": "966",
+      "tcode": "96603",
+      "name": "Millennium International Junior Classic 2027 - Rapazes",
+      "date": "2027-01-04",
+      "campo": "Vilamoura - Millennium",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista.",
+      "admissions": {
+        "name": "Millennium International Junior Classic 2027 - Rapazes",
+        "date": "2027-01-04",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 23 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
+        "totalInscritos": 15,
+        "reservas": 0,
+        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:53 (manual)",
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Hart Oskar Aoveer",
+            "clube": null,
+            "hcp": -3.9,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 2,
+            "fed": null,
+            "nome": "David Bohill",
+            "clube": null,
+            "hcp": -3.8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Ireland",
+            "sex": "M"
+          },
+          {
+            "pos": 3,
+            "fed": null,
+            "nome": "Louis Goodman",
+            "clube": null,
+            "hcp": -1.7,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Ireland",
+            "sex": "M"
+          },
+          {
+            "pos": 4,
+            "fed": null,
+            "nome": "Kaur-Mattias Kuuskme",
+            "clube": null,
+            "hcp": -0.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 5,
+            "fed": null,
+            "nome": "Seb Creaser",
+            "clube": null,
+            "hcp": 1.1,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "England",
+            "sex": "M"
+          },
+          {
+            "pos": 6,
+            "fed": null,
+            "nome": "Aleksander Kraag",
+            "clube": null,
+            "hcp": 2.1,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 7,
+            "fed": null,
+            "nome": "Roberts Augusts Dombrovskis",
+            "clube": null,
+            "hcp": 2.2,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "sex": "M"
+          },
+          {
+            "pos": 8,
+            "fed": "58534",
+            "nome": "Isaac Chin",
+            "clube": "Vilamoura, C. G",
+            "hcp": 2.8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "dob": "2011-12-16",
+            "sex": "M"
+          },
+          {
+            "pos": 9,
+            "fed": null,
+            "nome": "Kristofers Ventinieks",
+            "clube": null,
+            "hcp": 3.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "sex": "M"
+          },
+          {
+            "pos": 10,
+            "fed": null,
+            "nome": "Lui Saat",
+            "clube": null,
+            "hcp": 4.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 11,
+            "fed": null,
+            "nome": "Kermo Sikaste",
+            "clube": null,
+            "hcp": 4.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 12,
+            "fed": null,
+            "nome": "Platon Oja",
+            "clube": null,
+            "hcp": 8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 13,
+            "fed": null,
+            "nome": "Hugo Erik Pääsuke",
+            "clube": null,
+            "hcp": 12.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 14,
+            "fed": null,
+            "nome": "Andreas Rebecchi",
+            "clube": null,
+            "hcp": 17,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 15,
+            "fed": null,
+            "nome": "Oliver Gorbunov",
+            "clube": null,
+            "hcp": 28.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "966",
+      "tcode": "96604",
+      "name": "Millennium International Junior Classic 2027 - Raparigas",
+      "date": "2027-01-04",
+      "campo": "Vilamoura - Millennium",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista.",
+      "admissions": {
+        "name": "Millennium International Junior Classic 2027 - Raparigas",
+        "date": "2027-01-04",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 23 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
+        "totalInscritos": 8,
+        "reservas": 0,
+        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:53 (manual)",
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Amelie Stewart",
+            "clube": null,
+            "hcp": 0,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "sex": "F"
+          },
+          {
+            "pos": 2,
+            "fed": null,
+            "nome": "Elena Leblond",
+            "clube": null,
+            "hcp": 0,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "France",
+            "sex": "F"
+          },
+          {
+            "pos": 3,
+            "fed": null,
+            "nome": "Keita Dzirniece",
+            "clube": null,
+            "hcp": 0,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "sex": "F"
+          },
+          {
+            "pos": 4,
+            "fed": null,
+            "nome": "Rosanna Veskimeister",
+            "clube": null,
+            "hcp": 16.2,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "F"
+          },
+          {
+            "pos": 5,
+            "fed": null,
+            "nome": "Nora Linda Pääsuke",
+            "clube": null,
+            "hcp": 17.8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "F"
+          },
+          {
+            "pos": 6,
+            "fed": null,
+            "nome": "Lumia Saat",
+            "clube": null,
+            "hcp": 18.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "F"
+          },
+          {
+            "pos": 7,
+            "fed": null,
+            "nome": "Gloria Veskimeister",
+            "clube": null,
+            "hcp": 21.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "F"
+          },
+          {
+            "pos": 8,
+            "fed": null,
+            "nome": "Sandra Liis Ränk",
+            "clube": null,
+            "hcp": 37.4,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "F"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "966",
+      "tcode": "96605",
+      "name": "Laguna International Junior Classic 2027 - Rapazes",
+      "date": "2027-01-09",
+      "campo": "Vilamoura - Laguna",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz.",
+      "admissions": {
+        "name": "Laguna International Junior Classic 2027 - Rapazes",
+        "date": "2027-01-09",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 11 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
+        "totalInscritos": 9,
+        "reservas": 0,
+        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:51 (manual)",
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Kaur-Mattias Kuuskme",
+            "clube": null,
+            "hcp": 0.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 2,
+            "fed": null,
+            "nome": "Aleksander Kraag",
+            "clube": null,
+            "hcp": 2.1,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 3,
+            "fed": null,
+            "nome": "Roberts Augusts Dombrovskis",
+            "clube": null,
+            "hcp": 2.2,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "sex": "M"
+          },
+          {
+            "pos": 4,
+            "fed": "58534",
+            "nome": "Isaac Chin",
+            "clube": "Vilamoura, C. G",
+            "hcp": 2.8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "dob": "2011-12-16",
+            "sex": "M"
+          },
+          {
+            "pos": 5,
+            "fed": null,
+            "nome": "Hart Oskar Aoveer",
+            "clube": null,
+            "hcp": 3.9,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 6,
+            "fed": null,
+            "nome": "Lui Saat",
+            "clube": null,
+            "hcp": 4.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 7,
+            "fed": null,
+            "nome": "Kermo Sikaste",
+            "clube": null,
+            "hcp": 4.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 8,
+            "fed": null,
+            "nome": "Platon Oja",
+            "clube": null,
+            "hcp": 8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 9,
+            "fed": null,
+            "nome": "Hugo Erik Pääsuke",
+            "clube": null,
+            "hcp": 12.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "966",
+      "tcode": "96606",
+      "name": "Laguna International Junior Classic 2027 - Raparigas",
+      "date": "2027-01-09",
+      "campo": "Vilamoura - Laguna",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz.",
+      "admissions": {
+        "name": "Laguna International Junior Classic 2027 - Raparigas",
+        "date": "2027-01-09",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 11 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
+        "totalInscritos": 2,
+        "reservas": 0,
+        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:51 (manual)",
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Amelie Stewart",
+            "clube": null,
+            "hcp": 0,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "sex": "F"
+          },
+          {
+            "pos": 2,
+            "fed": null,
+            "nome": "Elena Leblond",
+            "clube": null,
+            "hcp": 0,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "France",
+            "sex": "F"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
       "ccode": "000",
       "tcode": "10948",
       "name": "1º Torneio Circuito Portugal Golf_Morgado + 18 H",
@@ -755576,6 +755621,168 @@
         "rounds": 1,
         "tcode": "10955",
         "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "966",
+      "tcode": "96607",
+      "name": "Vilamoura International Junior Championship 2027 - Rapazes",
+      "date": "2027-01-14",
+      "campo": "Vilamoura - Pinhal",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January (prova «Championship»)), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/portuguese-international-u16-championship), actualizado a 02/12/2026 10:51:54 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Vilamoura_International_Junior_Championship_Entry_List.pdf): «10 players» + 10 lugares reservados «PJT» sem nome — o Aleksander Kraag aparece duas vezes (2.1 «Estonia» e 2.1 «Estonian») e fica uma vez só: 9 rapazes, nenhuma rapariga (o tcode 96608 fica guardado para elas). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Pinhal Vilamoura Golf Course, 14–16/01/2027 (treino a 13/01), WAGR, 54 buracos (3 × 18) sem cut; até 21 anos — Overall dos 14 aos 21 (WAGR, HI máx. 10,0), sem Sub-14; prémios: vencedor Overall e 1.º/2.º/3.º Sub-21, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão). O endereço da prova no site do PJT ainda é o antigo, «portuguese-international-u16-championship». Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima do HI máximo dos Termos (10,0) a 02/12: Hugo Erik Pääsuke 12,3. O Seb Creaser vem «United Kingdom» (no Millennium, «England») — fica o de cada PDF.",
+      "admissions": {
+        "name": "Vilamoura International Junior Championship 2027 - Rapazes",
+        "date": "2027-01-14",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 10 jogadores (o Aleksander Kraag está duas vezes) + 10 lugares reservados · inscrições até 01/12 às 18:00",
+        "totalInscritos": 9,
+        "reservas": 0,
+        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:51 (manual)",
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Arun Padam Mehta",
+            "clube": null,
+            "hcp": -1,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "sex": "M"
+          },
+          {
+            "pos": 2,
+            "fed": null,
+            "nome": "Seb Creaser",
+            "clube": null,
+            "hcp": 1.1,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "sex": "M"
+          },
+          {
+            "pos": 3,
+            "fed": null,
+            "nome": "Aleksander Kraag",
+            "clube": null,
+            "hcp": 2.1,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 4,
+            "fed": null,
+            "nome": "Roberts Augusts Dombrovskis",
+            "clube": null,
+            "hcp": 2.2,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "sex": "M"
+          },
+          {
+            "pos": 5,
+            "fed": "58534",
+            "nome": "Isaac Chin",
+            "clube": "Vilamoura, C. G",
+            "hcp": 2.8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "dob": "2011-12-16",
+            "sex": "M"
+          },
+          {
+            "pos": 6,
+            "fed": null,
+            "nome": "Lui Saat",
+            "clube": null,
+            "hcp": 4.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 7,
+            "fed": null,
+            "nome": "Kermo Sikaste",
+            "clube": null,
+            "hcp": 4.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 8,
+            "fed": null,
+            "nome": "Platon Oja",
+            "clube": null,
+            "hcp": 8,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 9,
+            "fed": null,
+            "nome": "Hugo Erik Pääsuke",
+            "clube": null,
+            "hcp": 12.3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Estonia",
+            "sex": "M"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "966",
+      "tcode": "96609",
+      "name": "Palmares International Junior Classic 2027",
+      "date": "2027-01-22",
+      "campo": "Palmares Ocean Living & Golf",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 3 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-palmares-junior-classic), actualizado a 02/12/2026 10:52:15 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Palmares_International_Junior_Classic_Entry_List.pdf): 0 jogadores + 58 lugares reservados sem nome (PJT 10, Team Finland 28, Team TGC 20) — ainda ninguém com nome, por isso uma entrada só, sem sexo; quando houver nomes, passa a «- Rapazes» (96609) e «- Raparigas» (96610). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Palmares Ocean Living & Golf, 22–24/01/2027 (treino a 21/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00. O PJT não diz que percurso se joga (o Palmares tem três: Alvor, Lagos e Praia), por isso o campo fica com o nome do PJT e não liga a nenhum da lista.",
+      "admissions": {
+        "name": "Palmares International Junior Classic 2027",
+        "date": "2027-01-22",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 0 jogadores + 58 lugares reservados · inscrições até 01/01 às 18:00",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:52 (manual)",
+        "reservados": [
+          {
+            "grupo": "PJT",
+            "lugares": 10
+          },
+          {
+            "grupo": "Team Finland",
+            "lugares": 28
+          },
+          {
+            "grupo": "Team TGC",
+            "lugares": 20
+          }
+        ],
         "players": []
       },
       "draws": {}
@@ -755729,6 +755936,38 @@
         "tcode": "10246",
         "ccode": "982",
         "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "966",
+      "tcode": "96611",
+      "name": "Palmares International Junior Classic II 2027 - Rapazes",
+      "date": "2027-01-27",
+      "campo": "Palmares Ocean Living & Golf",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 3 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-palmares-junior-classic-ii), actualizado a 02/12/2026 10:52:43 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Palmares_International_Junior_Classic_II_Entry_List.pdf): 1 jogador (rapaz) + 51 lugares reservados sem nome (PJT 10, Team Finland 28, Team TGC 13); nenhuma rapariga (o tcode 96612 fica guardado para elas). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Palmares Ocean Living & Golf, 27–29/01/2027 (treino a 26/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00. O PJT não diz que percurso se joga (Alvor, Lagos ou Praia), por isso o campo fica com o nome do PJT e não liga a nenhum da lista. Felix Joergens (Germany, 0.2): sem federado FPG.",
+      "admissions": {
+        "name": "Palmares International Junior Classic II 2027 - Rapazes",
+        "date": "2027-01-27",
+        "status": "Entry List do Portugal Junior Tour de 02/12/2026 · 1 jogador + 51 lugares reservados (PJT 10, Team Finland 28, Team TGC 13) · inscrições até 01/01 às 18:00",
+        "totalInscritos": 1,
+        "reservas": 0,
+        "_source": "PDF Entry List do Portugal Junior Tour, 02/12/2026 10:52 (manual)",
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Felix Joergens",
+            "clube": null,
+            "hcp": 0.2,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Germany",
+            "sex": "M"
+          }
+        ]
       },
       "draws": {}
     },
