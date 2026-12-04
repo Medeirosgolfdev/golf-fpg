@@ -1695,6 +1695,17 @@
       "type": 6
     },
     {
+      "t": 23996,
+      "name": "Crowfield Golf Club (Tour Championship)",
+      "date_inicio": "2/21/2027",
+      "date_fim": "2/21/2027",
+      "rondas": 1,
+      "campo": "Crowfield Golf Club",
+      "fee_18": "57.00",
+      "tour": "Charleston, SC Tour",
+      "type": 6
+    },
+    {
       "t": 23772,
       "name": "Al Hamra Golf Club",
       "date_inicio": "2/28/2027",
@@ -1926,6 +1937,17 @@
       "type": 8
     },
     {
+      "t": 23988,
+      "name": "Teen Series at Palouse Ridge (WA)",
+      "date_inicio": "4/10/2027",
+      "date_fim": "4/11/2027",
+      "rondas": 2,
+      "campo": "Palouse Ridge Golf Club",
+      "fee_18": "325.00",
+      "tour": "Teen Series Tour",
+      "type": 2
+    },
+    {
       "t": 23716,
       "name": "Australian Masters 2027",
       "date_inicio": "4/15/2027",
@@ -1959,8 +1981,8 @@
       "type": 8
     }
   ],
-  "gerado_em": "2026-12-02T12:07:16.992Z",
-  "varredura_max_t": 23987,
+  "gerado_em": "2026-12-04T15:30:23.364Z",
+  "varredura_max_t": 23997,
   "varredura": {
     "fim": "rate-limit",
     "pedidos": 1,
@@ -1969,9 +1991,9 @@
     "catalogo": 1655,
     "backfill_falta": 0
   },
-  "fronteira_max_t_visto": 23987,
-  "fronteira_avancou_em": "2026-12-02",
+  "fronteira_max_t_visto": 23997,
+  "fronteira_avancou_em": "2026-12-04",
   "dias_sem_descoberta": 2,
   "dias_sem_avanco": 2,
-  "ultima_descoberta": "2026-12-02"
+  "ultima_descoberta": "2026-12-04"
 }
