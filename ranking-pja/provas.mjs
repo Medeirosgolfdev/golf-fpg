@@ -12,7 +12,7 @@ const MES_C = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "o
 const DIA_C = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 /* Cores reais das marcas (as de shared/tee-colors.json da app). */
 const COR_MARCA = { BRANCAS: "#ffffff", AMARELAS: "#ffff00", AZUIS: "#0000ff", VERMELHAS: "#ff0000", VERDES: "#008000", ROXAS: "#a000a0", PRETAS: "#000000", DOURADAS: "#daa520", LARANJAS: "#ff8000" };
-const CIRC_COR = { dt: "#16a34a", cpg: "#7c3aed", rn: "#2563eb", nac: "#b45309", pja: "#0f766e", gjg: "#0891b2", pjt: "#db2777" };
+const CIRC_COR = { dt: "#16a34a", dc: "#9333ea", cpg: "#7c3aed", rn: "#2563eb", nac: "#b45309", pja: "#0f766e", gjg: "#0891b2", pjt: "#db2777" };
 const GUARDA = "pja_provas_v2";
 const MIN_VOLTAS = 5;
 
@@ -237,7 +237,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
   function desenhar() {
     // O PJA primeiro (pedido dela), depois os outros circuitos pela ordem de sempre.
     const cs = Object.entries(D.circuitos).filter(([k]) => D.provas.some((p) => p.circ === k)).sort((a, b) => (b[0] === "pja") - (a[0] === "pja"));
-    let h = '<p class="pv-intro">Provas de ' + ano + " em Portugal para jovens: Drive Tour, circuitos e campeonatos da Federação, os torneios do PJA, Global Junior Golf e Portugal Junior Tour. " +
+    let h = '<p class="pv-intro">Provas de ' + ano + " em Portugal para jovens: Drive Tour, Drive Challenge, circuitos e campeonatos da Federação, os torneios do PJA, Global Junior Golf e Portugal Junior Tour. " +
       "Em cada prova: datas, formato, preço, quem pode jogar, a marca e a distância de cada escalão e a análise do campo. Onde o regulamento de " + ano + " ainda não saiu, indica-se de que ano é a informação.</p>";
     h += filtro("Escalão:", "escs", ESC.map((e) => [e, ESC_NOME[e]]), st.escs, "Todos");
     h += filtro("Provas:", "circs", cs.map(([k, c]) => [k, esc(c.nome)]), st.circs, "Todas");
@@ -297,6 +297,8 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       let dir;
       if (!mk) dir = '<span class="muted pv-span3">a confirmar</span>';
       else if (mk.falta) dir = pillMarca(mk.nome) + '<span class="pv-aviso pv-span2">o campo não tem</span>';
+      // Sem campo (ex.: Drive Challenge, 9 ou 18 buracos): só a marca, sem metros.
+      else if (mk.semCampo) dir = pillMarca(mk.nome) + '<span class="muted pv-span2"></span>';
       else dir = pillMarca(mk.nome, mk.cor) + "<b>" + (mk.metros || "—") + " m</b>" + sdCurto(mk.sdPar);
       return '<span class="pv-esc">' + pillEsc(e) + dir + "</span>";
     }).join("") + fonte;
@@ -324,6 +326,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       (p.semDatas ? kpi("Datas", "Por anunciar", "em 2026: " + fmtDatas(p.data2026, p.data2026))
         : kpi("Datas", fmtDatas(p.ini, p.fim), diasDaSemana(p.ini, p.fim) + (umaVoltaAoDomingo(p) ? ' · <span class="pv-dom">uma volta ao domingo</span>' : ""))) +
       (nv ? kpi("Formato", (pillVoltas(nv) || "") + " " + voltas, (fonteV ? fonteV + " · " : "") + "18 buracos por volta")
+        : p.circ === "dc" ? kpi("Formato", "9 ou 18 buracos", "Termos 2027 · ver abaixo")
         : kpi("Formato", p.dias + (p.dias === 1 ? " dia" : " dias"), "calendário geral da FPG · formato por publicar")) +
       kpi("Preço", esc(precoDe(p) || "Por publicar"), p.preco && precoDe(p) !== p.preco ? "ver abaixo" : "") +
       kpi("Campo", esc(campo ? campo.nome : p.local), campo && campo.par ? "par " + campo.par : "") + "</div>";
@@ -363,6 +366,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       const on = st.escs.size && st.escs.has(e) ? ' class="pv-on"' : "";
       if (!mk) { h += "<tr" + on + "><td>" + pillEsc(e) + '</td><td colspan="6" class="muted">a confirmar</td></tr>'; continue; }
       if (mk.falta) { h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome) + '</td><td colspan="5" class="pv-aviso">o campo não tem esta marca</td></tr>'; continue; }
+      if (mk.semCampo) { h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome) + '</td><td colspan="5" class="muted">sem metros: o campo e os buracos (9 ou 18) não estão definidos</td></tr>'; continue; }
       const extra = mk.metrosCampo ? ' <span class="muted" title="O cartão do campo dá ' + mk.metrosCampo + ' m">*</span>' : "";
       h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome, mk.cor) + '</td><td class="r">' + (mk.metros || "—") + " m" + extra + '</td><td class="r">' + (mk.par || "") +
         '</td><td class="r">' + (mk.cr != null ? fmtNum(mk.cr) : "") + '</td><td class="r">' + (mk.slope || "") + '</td><td class="r">' + fmtSD(mk.sdPar) + "</td></tr>";

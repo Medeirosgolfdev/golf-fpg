@@ -121,13 +121,14 @@ describe("build-pja-provas — fichas GJG e utilitários", () => {
 
 describe("pja-provas-2027.config — datas iguais às do calendário da app", () => {
   const iso = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  const CAL = { dt: ["drive_tour"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"] };
+  const CAL = { dt: ["drive_tour"], dc: ["drive_chall", "drive_chall_cont", "drive_final"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"] };
 
   it.each(PROVAS.filter((p) => !p.semDatas).map((p) => [p.nome + " " + p.ini, p]))("%s", (_, p) => {
     expect(CIRCUITOS[p.circ]).toBeTruthy();
-    const ev = EVENTS.find((e) => CAL[p.circ].includes(e.calId) && iso(e.date) === p.ini);
-    expect(ev, "sem evento no calendário a " + p.ini).toBeTruthy();
-    expect(iso(ev.endDate || ev.date)).toBe(p.fim);
+    // No mesmo dia pode haver vários (ex.: Drive Challenge de regiões diferentes): procura-se pelo início e pelo fim.
+    const doDia = EVENTS.filter((e) => CAL[p.circ].includes(e.calId) && iso(e.date) === p.ini);
+    expect(doDia.length, "sem evento no calendário a " + p.ini).toBeGreaterThan(0);
+    expect(doDia.map((e) => iso(e.endDate || e.date))).toContain(p.fim);
   });
 });
 
