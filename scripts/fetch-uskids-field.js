@@ -16,9 +16,15 @@ const path = require('path');
 const { chromium } = require('playwright');
 const { extrairAncoras, fundirAncoras, aplicarDatasInscricao } = require('./lib/uskids-reg-dates');
 const {
-  criarFronteira, proximoNumero, aplicarResultado, buracosARever, planoBackfill,
+  criarFronteira, proximoNumero, aplicarResultado, buracosARever, buracosRecentes, planoBackfill,
   planearFase2, ordemFase2, BACKFILL_POR_CORRIDA, PISO_BACKFILL,
 } = require('./lib/uskids-frontier');
+
+/** A lista de buracos que a consola do browser revê (`buracos_rever`, 04/12/2026): os números
+ *  sem entrada no catálogo nos últimos 1000 abaixo da fronteira. */
+function marcarBuracosARever(cache, cat) {
+  cache.buracos_rever = buracosRecentes(new Set(Object.keys(cat.entradas || {}).map(Number)), cache.fronteira_max_t_visto || 0);
+}
 const {
   erroRateLimit, deveRecusarEscrita, PERDA_MAXIMA,
 } = require('./lib/uskids-rate-guard');
@@ -534,6 +540,7 @@ async function descobrirTorneios() {
   cache.dias_sem_descoberta = idade(cache.ultima_descoberta);
   cache.dias_sem_avanco     = idade(cache.fronteira_avancou_em);
 
+  marcarBuracosARever(cache, cat);
   fs.mkdirSync(DIR, { recursive: true });
   writeAtomic(CACHE_PATH, JSON.stringify(cache, null, 2), 'utf8');
   cat.gerado_em = cache.gerado_em;
@@ -584,6 +591,7 @@ function aplicarNumeros(numeros) {
   cache.torneios.sort((a, b) => (parsearDataISO(a.date_inicio) || '').localeCompare(parsearDataISO(b.date_inicio) || ''));
   cache.gerado_em = new Date().toISOString();
   cat.gerado_em = cache.gerado_em;
+  marcarBuracosARever(cache, cat);
   writeAtomic(CACHE_PATH, JSON.stringify(cache, null, 2), 'utf8');
   gravarCatalogo(cat);
   console.log(`   📚 Números da consola (${numeros.inicio}–${numeros.fim ?? '?'}): ${novosCat} novos no catálogo · ${radar} entram na descoberta`);

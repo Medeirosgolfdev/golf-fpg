@@ -99,6 +99,24 @@ function buracosARever(buracos, hoje, dias = DIAS_BURACO) {
   return { rever: rever.sort((a, b) => a - b), expirados };
 }
 
+/**
+ * Buracos que a consola do browser revê em cada corrida (04/12/2026, ela: «só os últimos 1000»):
+ * os números que NÃO estão no catálogo, nos JANELA_BURACOS_CONSOLA números abaixo da fronteira.
+ * Os workflows estão parados (recusa 403 desde 07/11/2026) e a revisão de DIAS_BURACO dias só
+ * corria lá — a 04/12/2026 havia 71 números vazios nunca mais pedidos e um deles (23714, Royal
+ * Malta TC) já existia. Vai em `buracos_rever` na uskids-discovery-cache.json (a app serve-a; o
+ * catálogo não). Ascendente.
+ */
+const JANELA_BURACOS_CONSOLA = 1000;
+function buracosRecentes(catalogados, fronteira, janela = JANELA_BURACOS_CONSOLA) {
+  const out = [];
+  if (!(fronteira > 0)) return out;
+  for (let t = Math.max(PISO_BACKFILL, fronteira - janela + 1); t < fronteira; t++) {
+    if (!catalogados.has(t)) out.push(t);
+  }
+  return out;
+}
+
 // ── Catálogo para trás ───────────────────────────────────────────────────
 
 /** Números a pedir nesta corrida, do cursor para baixo, sem os já catalogados. */
@@ -149,6 +167,7 @@ function ordemFase2(torneios, plano, { doManuel, diarios, dataISO }) {
 
 module.exports = {
   MARGEM, MAX_PEDIDOS_FRONTEIRA, DIAS_BURACO, BACKFILL_POR_CORRIDA, PISO_BACKFILL,
+  JANELA_BURACOS_CONSOLA,
   criarFronteira, proximoNumero, aplicarResultado,
-  buracosARever, planoBackfill, planearFase2, ordemFase2,
+  buracosARever, buracosRecentes, planoBackfill, planearFase2, ordemFase2,
 };

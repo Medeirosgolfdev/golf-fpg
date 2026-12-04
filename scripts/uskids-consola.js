@@ -29,6 +29,9 @@
 //      não tem, ou só tem a meio (índice `parciais`) — GetMeta inteiro e, nos escalões Boys, as
 //      listas de cada volta, página a página até ter o flight todo.
 //   4. NÚMEROS NOVOS de torneios: do último número conhecido para a frente, até 25 vazios seguidos.
+//      Depois, os BURACOS (04/12/2026, ela: «e será que não aparecem números para trás?» → «só os
+//      últimos 1000»): os números sem torneio nos últimos 1000 abaixo da fronteira (`buracos_rever`
+//      da descoberta), um pedido cada. A 04/12 eram 32 (~1,5 min) e o 23714 já existia.
 //   5. Descarrega um ficheiro `uskids-AAAA-MM-DD-HHMM.json` com as respostas tal como vieram
 //      (aparadas ao que a app usa). A tarefa «USKids - aplicar ficheiro da consola» apanha-o nas
 //      Transferências e aplica-o sozinha; à mão é:
@@ -153,6 +156,8 @@
   const resFeitos = [], resRespostas = {}, resLinhas = [], resTodos = [];
   const numEntradas = {}, numVazios = [];
   let numFim = null, numCompleto = false;
+  let numBuracosVistos = 0;
+  const numBuracosAchados = [];
   let gravacoes = 0;
   function gravar(parcial) {
     const agora = new Date();
@@ -161,7 +166,8 @@
       torneios: [...feitos], alteracoes: [...alteracoes], respostas,
       resultados: { torneios: [...resFeitos], todos_escaloes: [...resTodos], respostas: resRespostas },
       draws: { torneios: [...drawFeitos], respostas: drawRespostas },
-      numeros: { inicio: numInicio, fim: numFim, completo: numCompleto, entradas: { ...numEntradas }, vazios: [...numVazios] } };
+      numeros: { inicio: numInicio, fim: numFim, completo: numCompleto, entradas: { ...numEntradas }, vazios: [...numVazios],
+        buracos_vistos: numBuracosVistos, buracos_achados: [...numBuracosAchados] } };
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(ficheiro)], { type: "application/json" }));
     a.download = `uskids-${carimbo}${parcial ? "-parcial" : ""}${gravacoes++ ? `-${gravacoes}` : ""}.json`;
@@ -338,6 +344,24 @@
   // Os vazios do fim não interessam (são só a fronteira); os do meio são buracos.
   while (numVazios.length && numVazios[numVazios.length - 1] > Math.max(0, ...Object.keys(numEntradas).map(Number))) numVazios.pop();
 
+  // ── 4b. Buracos para trás ─────────────────────────────────────────────────
+  // Os que continuam vazios não vão para `vazios` (já se sabe que são buracos); os que passaram a
+  // existir entram nos números como os novos.
+  const buracos = Array.isArray(cache.buracos_rever) ? cache.buracos_rever : [];
+  if (buracos.length) console.log(`🕳️ A rever ${buracos.length} buraco(s) dos últimos 1000 números…`);
+  for (const t of buracos) {
+    if (recusa || pedidos >= MAX_PEDIDOS) break;
+    const m = await pedir("GetMeta", `t=${t}`);
+    if (!m) break;
+    numBuracosVistos++;
+    const tn = m.tournament;
+    if (!tn?.name) continue;
+    numEntradas[t] = { n: tn.name.trim(), ty: tn.type ?? null, tour: tn.tour || null, s: tn.start_date || null, e: tn.end_date || null,
+      st: tn.status ?? null, r: tn.rounds ?? null, c: tn.courses || null, f: tn.fee_18 || null };
+    numBuracosAchados.push(t);
+    console.log(`🆕 ${t} (era buraco) · ${tn.name.trim()} · ${tn.start_date || ""} · ${tn.tour || ""}`);
+  }
+
   } catch (err) {
     console.error("❌ Erro inesperado — gravo o que já veio:", err);
   } finally {
@@ -349,7 +373,8 @@
   if (pedidos >= MAX_PEDIDOS) console.warn(`⚠️ Parei no tecto de ${MAX_PEDIDOS} pedidos.`);
   const nNum = Object.keys(numEntradas).length;
   console.log(`📊 Draws: ${drawFeitos.length} de ${comDraw.length} · Inscritos: ${feitos.length} de ${torneios.length} torneios vistos · ${alteracoes.length} alterações · ` +
-    `Resultados: ${resFeitos.length} de ${acabados.length} · Números novos: ${nNum}${numFim ? ` (vistos ${numInicio}–${numFim})` : ""} · ${pedidos} pedidos`);
+    `Resultados: ${resFeitos.length} de ${acabados.length} · Números novos: ${nNum}${numFim ? ` (vistos ${numInicio}–${numFim})` : ""}` +
+    `${numBuracosVistos ? ` · Buracos: ${numBuracosAchados.length} de ${numBuracosVistos} passaram a existir` : ""} · ${pedidos} pedidos`);
   if (drawLinhas.length) { console.log("⛳ O Manuel no draw:"); console.table(drawLinhas); }
   else if (drawFeitos.length) console.log("⛳ O draw ainda não tem o Manuel em nenhuma volta (ainda não saiu?).");
   if (alteracoes.length) console.table(alteracoes); else console.log("Sem alterações aos inscritos.");

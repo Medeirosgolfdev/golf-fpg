@@ -49,6 +49,14 @@ uma vez (os draws e os inscritos partilham-no).
   `via: "consola DD/MM/AAAA"`), buracos, descoberta pela classificação de sempre (`incluirTorneio`), e a fronteira
   (`varredura_max_t` = `fronteira_max_t_visto` = último que existe); exit 2 se nada for novo. Os inscritos dos torneios
   acabados de descobrir só vêm na recolha seguinte (a consola lê a lista da app).
+- **Buracos para trás** (04/12/2026, ela: «e será que não aparecem números para trás?» → «só os últimos 1000»): a
+  revisão dos buracos (`DIAS_BURACO`) só corria no workflow, parado desde 07/11 — a 04/12 havia 71 números vazios entre
+  22240 e 23987 nunca mais pedidos, e o 23714 (Royal Malta TC) já existia. Agora o `--numeros` (e a Fase 1) grava na
+  descoberta `buracos_rever` = os números SEM entrada no catálogo nos 1000 abaixo da fronteira (`buracosRecentes`,
+  `lib/uskids-frontier.js`; o catálogo não é servido pela app — 404 —, a descoberta é). A consola, depois dos números
+  novos, pede cada um uma vez (31 a 04/12, ~1,5 min); os que existem entram em `numeros.entradas` como os novos
+  (`buracos_vistos`, `buracos_achados` no ficheiro), os que continuam vazios não vão para `vazios`. A lista só se
+  refaz quando um ficheiro com números é aplicado.
 - **Resultados a decorrer** (18/11/2026, ela: «mas não apanha os resultados de cada dia, só quando o torneio acaba?»):
   a secção de resultados pede também os torneios que já começaram e ainda não acabaram (as voltas jogadas; as por jogar
   ficam vazias, como fazia o workflow com `estaEmCursoOuRecente`). O `uskids-results-index.json` ganhou `parciais`:

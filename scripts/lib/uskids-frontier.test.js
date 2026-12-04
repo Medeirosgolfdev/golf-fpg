@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import f from './uskids-frontier.js';
 
-const { criarFronteira, proximoNumero, aplicarResultado, buracosARever,
-        planoBackfill, planearFase2, ordemFase2, MARGEM } = f;
+const { criarFronteira, proximoNumero, aplicarResultado, buracosARever, buracosRecentes,
+        planoBackfill, planearFase2, ordemFase2, MARGEM, PISO_BACKFILL, JANELA_BURACOS_CONSOLA } = f;
 
 /** Corre a fronteira contra um "servidor" dado por uma função t → resultado. */
 function correr(inicio, resposta, opts = {}) {
@@ -107,5 +107,23 @@ describe('inscritos — quem se pede hoje', () => {
     const plano = new Map([[1, 'contagens'], [21, 'contagens'], [14, 'contagens']]);
     const o = ordemFase2(tt, plano, { ...base, dataISO: (s) => s });
     expect(o.map(x => x.t)).toEqual([21, 14, 1]);
+  });
+});
+
+describe('buracos que a consola revê (04/12/2026: «só os últimos 1000»)', () => {
+  it('só os números sem catálogo nos 1000 abaixo da fronteira, por ordem', () => {
+    const fronteira = 23987;
+    const catalogados = new Set();
+    for (let t = PISO_BACKFILL; t <= fronteira; t++) catalogados.add(t);
+    for (const t of [22985, 22988, 23714, 23872]) catalogados.delete(t); // 22985 fica fora da janela
+    expect(JANELA_BURACOS_CONSOLA).toBe(1000);
+    expect(buracosRecentes(catalogados, fronteira)).toEqual([22988, 23714, 23872]);
+  });
+  it('a fronteira não é buraco e nada abaixo do piso entra', () => {
+    expect(buracosRecentes(new Set(), PISO_BACKFILL + 3)).toEqual([PISO_BACKFILL, PISO_BACKFILL + 1, PISO_BACKFILL + 2]);
+  });
+  it('sem fronteira não há buracos', () => {
+    expect(buracosRecentes(new Set(), 0)).toEqual([]);
+    expect(buracosRecentes(new Set(), undefined)).toEqual([]);
   });
 });
