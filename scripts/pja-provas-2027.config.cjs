@@ -27,17 +27,20 @@ const TODOS = (m, f) => ({ sub12m: m, sub14m: m, sub16m: m, sub18m: m, sub12f: f
 const CIRCUITOS = {
   dt: {
     nome: "Drive Tour",
-    regulamento: { url: UP + "2026/11/Drive-Tour-_-Termos-de-Competicao.pdf", rotulo: "Termos de Competição 2027", ano: 2027 },
+    regulamento: { url: UP + "2026/11/Drive-Tour-_-Termos-de-CompeticaoII.pdf", rotulo: "Termos de Competição 2027 (2.ª versão, 03/12/2026)", ano: 2027 },
     quem: "Jogadores amadores Sub 18 filiados na FPG, com índice de handicap até 27,0. O Sub 16 joga no escalão Sub 18.",
     classificacoes: "Geral, Raparigas, Sub 18, Sub 14 e Sub 12 (sem distinção de género, excepto a de Raparigas).",
-    precoPorDias: { 1: "15 €", 2: "30 €", 3: "35 €" },
+    precoPorDias: { 1: "18 €", 2: "36 €", 3: "54 €" }, // Termos v2: 18 € (18 buracos) · 36 € (36) · 54 € (54); 18 buracos por dia
+    aviso: "Actualizado a 04/12/2026: a FPG substituiu a 03/12/2026 os Termos de Competição do Drive Tour 2027 por uma 2.ª versão. A inscrição passa a 18 € (18 buracos), 36 € (36) e 54 € (54) — na 1.ª versão era 15 €, 30 € e 35 € — e passa a haver provas de 54 buracos. A 1.ª versão já não está no site da FPG.",
     inscricao: "Online, na página da prova em competicoes.fpg.pt, até às 12:00 do dia indicado no formulário. Pagamento por referência Multibanco até às 12:00 da quarta-feira anterior ao torneio.",
     regras: [
       "Stroke play, com resultado máximo de 10 pancadas por buraco.",
+      "Empates: decidem-se pelos melhores últimos 18, 9, 6, 3 e último buraco, depois a favor do handicap mais alto e por fim por sorteio; nas provas de 54 buracos, um empate no 1.º lugar do Sub 18 decide-se por play-off de morte súbita.",
       "Com mais inscritos do que vagas, têm prioridade os jogadores dos clubes da região do torneio; depois, os de VAC-F mais baixo.",
       "Não são permitidos caddies.",
       "É obrigatório ter a quota da FPG em dia e o Exame Médico-Desportivo válido.",
       "Ranking por região: cada jogador conta numa só região (a escolha faz-se até 1 de Fevereiro de 2027; sem escolha, conta a região do clube). A Final Nacional junta os 15 primeiros de cada região com pelo menos 3 torneios.",
+      "Os jogadores «RIO» (assim nos Termos) contam no ranking da região da morada registada na FPG; o pedido para mudar de região tem de levar comprovativo de morada.",
     ],
     marcas: { sub12m: "Vermelhas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
     marcasFonte: "Termos de Competição 2027",
@@ -130,7 +133,7 @@ const CIRCUITOS = {
  * edição anterior nas provas já jogadas no mesmo campo.
  */
 const PROVAS = [
-  // ── Drive Tour 2027 (o que a FPG publicou até 30/11/2026) ──
+  // ── Drive Tour 2027 (o que a FPG publicou até 04/12/2026: os mesmos 10 desde 30/11) ──
   { circ: "dt", nome: "1.º Torneio Drive Tour Tejo", ini: "2027-01-17", fim: "2027-01-17", campo: "montado", local: "Montado Golf Resort", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-montado-golf-resort/" },
   { circ: "dt", nome: "2.º Torneio Drive Tour Sul", ini: "2027-02-06", fim: "2027-02-06", campo: "quinta-do-vale", local: "Quinta do Vale", regiao: "Sul", link: FPG + "2o-torneio-drive-tour-sul-quinta-do-vale/" },
   { circ: "dt", nome: "2.º Torneio Drive Tour Tejo", ini: "2027-03-07", fim: "2027-03-07", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-oeiras-green-valley/" },
@@ -158,22 +161,24 @@ const PROVAS = [
     ref2026: { url: UP + "2025/09/6o-Torneio-do-Circuito-AQUAPOR-2026-2.pdf", rotulo: "Termos 2026 (AQUAPOR, Belas)" }, anterior: "aquapor|circuito portugal" },
 
   // ── Torneios do Ranking Nacional (* elegível WAGR) ──
-  { circ: "rn", nome: "Taça Kendall", ini: "2027-04-24", fim: "2027-04-25", campo: "oporto", local: "Oporto GC", link: FPG + "taca-kendall-oporto-gc-2/", anterior: "kendall",
-    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 24–25 de Abril; a página da prova na FPG indica 23–24 de Abril." },
+  { circ: "rn", nome: "Taça Kendall", ini: "2027-04-23", fim: "2027-04-25", campo: "oporto", local: "Oporto GC", link: FPG + "taca-kendall-oporto-gc-2/", anterior: "kendall",
+    formato: "3 dias, segundo a página da prova na FPG (alterada a 04/12/2026); formato de 2027 por publicar.",
+    aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 23–25 de Abril (3 dias; antes dizia 23–24). O calendário geral da FPG (actualizado a 17/11/2026) indica 24–25 de Abril." },
   { circ: "rn", nome: "Lisbon Cup", wagr: true, ini: "2027-05-14", fim: "2027-05-16", campo: "lisbon-sports-club", local: "Lisbon Sports Club", link: FPG + "110o-lisbon-cup/", anterior: "lisbon cup",
     regulamento: { url: UP + "2025/09/TERMOSDECOMPETICAOLISBONCUP2026.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
     quem: "Em 2026: índice de handicap até 17,1 (homens) e 16,0 (senhoras); até 40 vagas para quem não é sócio do Lisbon Sports Club.",
-    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 14–16 de Maio; a página da prova na FPG indica 15–16 de Maio.",
-    formato: "Em 2026: 36 buracos em stroke play, em 2 dias. Para 2027 o calendário geral da FPG indica 3 dias e a página da prova 2 dias.",
+    aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 14–16 de Maio (antes dizia 15–16), como o calendário geral da FPG.",
+    formato: "Em 2026: 36 buracos em stroke play, em 2 dias. Para 2027 a FPG indica 3 dias (14–16 de Maio).",
     preco: "Em 2026, não sócios: 20 € até aos 24 anos · 60 € a partir dos 25.",
     precoCurto: "20 € (2026)",
     inscricao: "Em 2026: na secretaria do Lisbon Sports Club (geral@lisbonclub.com · 214 310 077) ou no site do clube, até às 17:00 de 6 de Maio (3 dias antes).",
     marcas: TODOS("Brancas", "Vermelhas"), marcasFonte: "Termos de Competição 2026", marcasFonteCurta: "Marcas do regulamento 2026" },
   { circ: "rn", nome: "Aberto do Estoril", ini: "2027-05-29", fim: "2027-05-30", campo: "estoril", local: "Clube de Golf do Estoril", link: FPG + "torneio-aberto-do-estoril-2/", anterior: "estoril" },
   { circ: "rn", nome: "Taça RS Yeatman", wagr: true, ini: "2027-06-18", fim: "2027-06-20", campo: "miramar", local: "CG Miramar", link: FPG + "taca-rs-yeatman-miramar-3/", anterior: "yeatman",
-    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 18–20 de Junho; a página da prova na FPG indica 19–20 de Junho." },
-  { circ: "rn", nome: "Taça Mendes D'Almeida", wagr: true, ini: "2027-08-13", fim: "2027-08-15", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "taca-mendes-dalmeida-3/", anterior: "mendes d",
-    aviso: "O calendário geral da FPG (actualizado a 17/11/2026) indica 13–15 de Agosto; a página da prova na FPG indica 14–15 de Agosto." },
+    aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 18–20 de Junho (antes dizia 19–20), como o calendário geral da FPG." },
+  { circ: "rn", nome: "Taça Mendes D'Almeida", wagr: true, ini: "2027-08-13", fim: "2027-08-14", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "taca-mendes-dalmeida-3/", anterior: "mendes d",
+    formato: "2 dias, segundo a página da prova na FPG (alterada a 04/12/2026); formato de 2027 por publicar.",
+    aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 13–14 de Agosto (2 dias; antes dizia 14–15). O calendário geral da FPG (actualizado a 17/11/2026) indica 13–15 de Agosto." },
 
   // ── Nacionais de jovens ──
   { circ: "nac", nome: "Campeonato Nacional de Clubes Sub 14 & Sub 18", wagr: "Sub 18", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-03-23", fim: "2027-03-25", campo: "montado", local: "Montado Golf Resort", link: FPG + "campeonato-nacional-de-clubes-sub14-sub-18-montado/",

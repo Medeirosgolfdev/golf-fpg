@@ -339,12 +339,12 @@ export const EVENTS: CalEvent[] = [
   ev("fpg_torneios", "Aberto do Estoril",       new Date(2026,4,23), "CG Estoril",    "Strokeplay", new Date(2026,4,24)),
   ev("fpg_torneios", "Taça RS Yeatman",         new Date(2026,5,20), "CG Miramar",    "Strokeplay", new Date(2026,5,21)),
   ev("fpg_torneios", "Taça Mendes D'Almeida",   new Date(2026,7,15), "Vidago Palace", "Strokeplay", new Date(2026,7,16)),
-  // 2027 — Calendário Geral FPG 2027.
-  ev("fpg_torneios", "Taça Kendall",            new Date(2027,3,24), "Oporto GC",     "Strokeplay", new Date(2027,3,25)),
+  // 2027 — Calendário Geral FPG 2027; a Kendall e a Mendes D'Almeida com as datas que a FPG mudou na página da prova a 04/12/2026.
+  ev("fpg_torneios", "Taça Kendall",            new Date(2027,3,23), "Oporto GC",     "Strokeplay", new Date(2027,3,25)),
   ev("fpg_torneios", "Lisbon Cup",              new Date(2027,4,14), "Lisbon SC",     "Strokeplay · WAGR", new Date(2027,4,16)),
   ev("fpg_torneios", "Aberto do Estoril",       new Date(2027,4,29), "CG Estoril",    "Strokeplay", new Date(2027,4,30)),
   ev("fpg_torneios", "Taça RS Yeatman",         new Date(2027,5,18), "CG Miramar",    "Strokeplay · WAGR", new Date(2027,5,20)),
-  ev("fpg_torneios", "Taça Mendes D'Almeida",   new Date(2027,7,13), "Vidago Palace", "Strokeplay · WAGR", new Date(2027,7,15)),
+  ev("fpg_torneios", "Taça Mendes D'Almeida",   new Date(2027,7,13), "Vidago Palace", "Strokeplay · WAGR", new Date(2027,7,14)),
 
   /* ══════════════════════════════════════
      FPG — Campeonatos Nacionais (os de jovens e o de clubes Sub14 & 18

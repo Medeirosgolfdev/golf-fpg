@@ -544,7 +544,8 @@ async function montar() {
       inscricao: p.inscricao || circ.inscricao || null,
       regras: [...(circ.regras || []), ...(p.regras || [])],
       condicoesFicha: ficha ? condicoesPublicas(ficha.elegibilidade) : null,
-      aviso: p.aviso || null,
+      // O aviso do circuito (ex.: Termos trocados pela FPG) vem antes do da prova.
+      aviso: [circ.aviso, p.aviso].filter(Boolean).join(" ") || null,
       marcas, marcasFonte, marcasFonteCurta,
       anterior,
     };
