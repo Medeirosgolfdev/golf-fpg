@@ -23,6 +23,7 @@ import type { MultiRoundRow as MRRow, MRRound, ExtraColumn } from "./multiRoundT
 import { medalNet, stablefordNet } from "../utils/whsCalc";
 import { modoDaModalidade, type ModoClassif } from "../data/fpgModalidades";
 import ModoClassifTabs from "./ModoClassifTabs";
+import { ToggleChip } from "./FilterField";
 import { isNoCardGross } from "../data/intlCommon";
 import { temCartao } from "../utils/classificacao";
 import { soma, somaDe } from "../utils/mathUtils";
@@ -260,6 +261,19 @@ export function AccumulatedLB({
 
   const fmtDelta = (x: number) => fmtSign(x, 1);
 
+  // «✓ Só quem acabou» (Mariana, 04/12/2026): ao vivo, esconde quem ainda vai a meio da volta de
+  // hoje. Os lugares continuam os do campo todo (vêm de `linhasAoVivo`). Mesmo botão da volta.
+  const [soAcabados, setSoAcabados] = useState(false);
+  const acabouHoje = (p: (typeof rawPlayers)[number]): boolean => {
+    const rs = (p.roundScores || []).find((r) => r.round === tournament._openRound);
+    return !!rs && roundDone(rs);
+  };
+  const chavesAcabadas = new Set(rawPlayers.filter(acabouHoje).map((p) => p.scoreId || p.name));
+  const temEmCurso = aoVivo && chavesAcabadas.size < rawPlayers.filter((p) => !p._wd).length;
+  const linhasMostradas = soAcabados && temEmCurso
+    ? linhasAoVivo.filter((r) => chavesAcabadas.has(r.key || r.name))
+    : linhasAoVivo;
+
   // Early return seguro — useMemo já foi chamado acima
   if (!rawPlayers.length) return <EmptyState size="sm" message="Sem resultados." />;
 
@@ -294,8 +308,15 @@ export function AccumulatedLB({
           <ModoClassifTabs active={modo} onChange={setModo} modoDaProva={modoDaProva} acumulado />
         )}
       </div>
+      {temEmCurso && (
+        <div className="filter-bar">
+          <ToggleChip checked={soAcabados} onChange={setSoAcabados}
+            label={`✓ Só quem acabou (${chavesAcabadas.size})`}
+            title="Esconde quem ainda está a jogar a volta de hoje; os lugares são os do campo todo" />
+        </div>
+      )}
       <MultiRoundLeaderboard
-        rows={linhasAoVivo}
+        rows={linhasMostradas}
         nRounds={nRounds}
         playersDB={playersDB}
         showCols={{ ...(showColsProp ?? { esc: true, fed: true, tee: true }), ...(parPerRound == null ? { roundToPar: false } : {}) }}

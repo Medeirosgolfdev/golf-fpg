@@ -41,6 +41,7 @@ import {
   type PlayersDB,
 } from "./tournamentPrimitives";
 import { PlayerFilterBar } from "./PlayerFilterBar";
+import { ToggleChip } from "./FilterField";
 import { useFedBirthdates } from "./InscricoesComponents";
 import { displayFed } from "../utils/fedKeys";
 import ShareRoundPanel from "./ShareRoundPanel";
@@ -357,9 +358,15 @@ export function ScorecardLB({
     (5 - (hideEsc ? 1 : 0) - (hideFed ? 1 : 0) - (hideClub_ ? 1 : 0) - (hideHCP_ ? 1 : 0) - (hideTee ? 1 : 0)
        + (showAge_ ? 1 : 0) + (showClass_ ? 1 : 0)))
     + (modoAtivo !== "stroke" ? 1 : 0);
+  // «✓ Só quem acabou» (Mariana, 04/12/2026): numa volta a decorrer, esconde quem
+  // ainda vai a meio. Os lugares continuam os do campo todo (calculados acima).
+  const [soAcabados, setSoAcabados] = useState(false);
+  const temEmCurso = anyHoles && nonWD.some(emCurso);
   const filteredPlayers = useMemo(
-    () => filterPlayers(rawPlayers, filter, escLookup, playersDB, { tournamentDate: tournament.date, fedBirthdates }),
-    [rawPlayers, filter, escLookup, playersDB, tournament.date, fedBirthdates]
+    () => filterPlayers(rawPlayers, filter, escLookup, playersDB, { tournamentDate: tournament.date, fedBirthdates })
+      .filter((p) => !(soAcabados && temEmCurso) || (!semCartao(p) && !emCurso(p))),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [rawPlayers, filter, escLookup, playersDB, tournament.date, fedBirthdates, soAcabados, temEmCurso]
   );
 
   /** Stats por jogador (birds/pars/bogs) + scores/inferred — calculados uma
@@ -797,15 +804,24 @@ export function ScorecardLB({
         </>
       }
       filterBar={
-        <PlayerFilterBar
-          players={rawPlayers}
-          filter={filter}
-          onChange={setFilter}
-          escLookup={escLookup}
-          playersDB={playersDB}
-          total={rawPlayers.length}
-          tournamentDate={tournament.date}
-        />
+        <>
+          {temEmCurso && (
+            <div className="filter-bar">
+              <ToggleChip checked={soAcabados} onChange={setSoAcabados}
+                label={`✓ Só quem acabou (${complete.length})`}
+                title="Esconde quem ainda está a jogar a volta; os lugares são os do campo todo" />
+            </div>
+          )}
+          <PlayerFilterBar
+            players={rawPlayers}
+            filter={filter}
+            onChange={setFilter}
+            escLookup={escLookup}
+            playersDB={playersDB}
+            total={rawPlayers.length}
+            tournamentDate={tournament.date}
+          />
+        </>
       }
       prefixHeaderCells={
         <>

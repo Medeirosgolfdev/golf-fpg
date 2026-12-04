@@ -299,19 +299,43 @@ const PAIS_FPG = { POR: 'PT', ESP: 'ES', FRA: 'FR', ITA: 'IT', ENG: 'GB-ENG', SC
 
 const comPancadas = (a) => Array.isArray(a) && a.some((x) => Number.isFinite(x) && x > 0);
 
+/** CR/Slope de um tee pelos metros dos 18 buracos e pelo sexo, no master-courses.json (o live da
+ *  FPG não os traz e sem eles não há SD — 04/12/2026, ela: «porque nao aparece o SD ?»). Só quando
+ *  um único CR/Slope casa; senão fica sem, nunca se adivinha. */
+let _master = null;
+function crSlopePorMetros(metros, sexo) {
+  if (!metros || !sexo) return null;
+  if (_master == null) {
+    try { _master = lerJson(path.join(RAIZ, 'public/data/master-courses.json'), 'master-courses').courses || []; }
+    catch { _master = []; }
+  }
+  const achados = new Map();
+  for (const c of _master) {
+    for (const t of (c.master && c.master.tees) || []) {
+      if (t.sex !== sexo || !Array.isArray(t.holes) || t.holes.length !== 18) continue;
+      if (!t.holes.every((h, i) => h && h.distance === metros[i])) continue;
+      const r = t.ratings && t.ratings.holes18;
+      if (r && Number.isFinite(r.courseRating) && Number.isFinite(r.slopeRating)) achados.set(`${r.courseRating}/${r.slopeRating}`, { cr: r.courseRating, slope: r.slopeRating });
+    }
+  }
+  return achados.size === 1 ? [...achados.values()][0] : null;
+}
+
 /** Uma volta do live da FPG (o cartão de um jogador numa captura). */
-function voltaFpg(volta, j) {
+function voltaFpg(volta, j, sexo) {
   if (!comPancadas(j.gross)) return null;
   const scores = j.gross.slice(0, 18).map((x) => (Number.isFinite(x) && x > 0 ? x : null));
   const jogados = scores.filter((x) => x != null);
   const tudo = (a) => (Array.isArray(a) && a.length >= 18 && a.slice(0, 18).every((x) => Number.isFinite(x) && x > 0) ? a.slice(0, 18) : null);
   const metros = tudo(j.metros);
+  const rating = crSlopePorMetros(metros, sexo);
   return {
     volta,
     gross: soma(jogados),
     scores,
     par: tudo(j.par), si: tudo(j.si), metros,
     tee: metros ? `${soma(metros)} m` : null,
+    ...(rating || {}),
     ...(jogados.length < 18 ? { emCurso: true } : {}),
   };
 }
@@ -345,10 +369,10 @@ function provasDoLiveFpg(comp, live, adm, nomesFed, log) {
     const { x, insc } = cands[0];
     const voltas = [];
     for (const [n, porNome] of anteriores) {
-      const v = porNome.has(j.nome) ? voltaFpg(n, porNome.get(j.nome)) : null;
+      const v = porNome.has(j.nome) ? voltaFpg(n, porNome.get(j.nome), x.en.sexo) : null;
       if (v) { delete v.emCurso; voltas.push(v); } // volta anterior = fechada (cartão como ficou na última captura)
     }
-    const agora = voltaFpg(voltaAgora, j);
+    const agora = voltaFpg(voltaAgora, j, x.en.sexo);
     if (agora) voltas.push(agora);
     // A classificação da FPG só se actualiza de nove em nove buracos e o cartão pode já ir à frente
     // (04/12/2026, 13:42: Aylin Baudy com os 18 buracos no cartão — 76, +4 — e ainda «+2» aos 9 na
@@ -479,4 +503,4 @@ function main() {
 if (require.main === module) {
   try { main(); } catch (e) { console.error('FATAL:', e.message); process.exit(1); }
 }
-module.exports = { toParDoTexto, lugaresPeloToPar, cartaoGb, campoDoTee, ratingDaVolta, voltaGb, escalaoMaisNovo, jogadorGb, normalizarGolfbox, provasDoGolfbox, voltaFpg, provasDoLiveFpg, semHoras };
+module.exports = { toParDoTexto, lugaresPeloToPar, cartaoGb, campoDoTee, ratingDaVolta, voltaGb, escalaoMaisNovo, jogadorGb, normalizarGolfbox, provasDoGolfbox, voltaFpg, crSlopePorMetros, provasDoLiveFpg, semHoras };

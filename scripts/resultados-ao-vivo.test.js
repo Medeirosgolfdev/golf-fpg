@@ -7,7 +7,7 @@ import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 const {
   toParDoTexto, lugaresPeloToPar, cartaoGb, campoDoTee, ratingDaVolta, voltaGb, escalaoMaisNovo,
-  normalizarGolfbox, provasDoGolfbox, voltaFpg, provasDoLiveFpg, semHoras,
+  normalizarGolfbox, provasDoGolfbox, voltaFpg, provasDoLiveFpg, semHoras, crSlopePorMetros,
 } = require('./resultados-ao-vivo.js');
 
 const INT_MIN = -2147483648;
@@ -249,6 +249,17 @@ describe('voltaFpg', () => {
     expect(v.scores.slice(8, 11)).toEqual([null, 6, 3]); // começou no 10: os buracos ficam no sítio
     expect(voltaFpg(1, { ...LIVE_JOG[0], par: PAR.slice(0, 9) }).par).toBeNull();
     expect(voltaFpg(1, LIVE_JOG[2])).toBeNull();
+  });
+
+  it('CR/Slope do tee pelos metros dos 18 e pelo sexo, do master-courses (sem eles não há SD)', () => {
+    // Quinta do Vale, amarelas (5487 m): 70.6/127 os rapazes, 76.6/137 as raparigas.
+    const METROS = [439, 142, 350, 411, 117, 366, 457, 312, 138, 514, 340, 157, 450, 142, 355, 97, 427, 273];
+    const j = { ...LIVE_JOG[0], gross: METROS.map(() => 4), metros: METROS };
+    expect(crSlopePorMetros(METROS, 'M')).toEqual({ cr: 70.6, slope: 127 });
+    expect(crSlopePorMetros(METROS, 'F')).toEqual({ cr: 76.6, slope: 137 });
+    expect(voltaFpg(1, j, 'M')).toMatchObject({ cr: 70.6, slope: 127 });
+    expect(voltaFpg(1, j)).not.toHaveProperty('cr'); // sem sexo não se escolhe tee
+    expect(crSlopePorMetros(METROS.map((m) => m + 1), 'M')).toBeNull(); // nenhum tee casa
   });
 });
 

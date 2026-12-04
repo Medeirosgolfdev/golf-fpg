@@ -6,10 +6,12 @@
  * é a RowsFilterBar. Dois modos: agrupado (as voltas de cada jogador seguidas)
  * e independente (uma linha por volta).
  */
-import React, { useMemo } from "react";
+import React, { useMemo, useState } from "react";
 import type { EscLookup } from "../utils/playerUtils";
 import type { Player, Tournament, ScorecardOptions } from "../data/fpgTypes";
-import { resolveEsc, computeSD } from "../data/fpgUtils";
+import { resolveEsc, computeSD, isRoundInProgress, playerDob } from "../data/fpgUtils";
+import { birthCells, birthFieldsOf } from "./BirthCells";
+import { ToggleChip } from "./FilterField";
 import { fmtHcp, medal, fmtDobPt } from "../utils/format";
 import { clubesSaoPaises } from "../utils/clubePais";
 import SortableHdr from "./SortableHdr";
@@ -84,7 +86,7 @@ export function AllRoundsScorecardLB({
 
   const {
     par, si, meters, teeMeters, hasSI, hasMeters, playedRounds, parTot,
-    gDisplayed, displayed, allGrouped,
+    gDisplayed: gDisplayedTodos, displayed: displayedTodos, allGrouped,
     groupMode, setGroupMode, showSC, setShowSC,
     filter, setFilter,
     sortKey, sortDir, toggleSort,
@@ -105,7 +107,14 @@ export function AllRoundsScorecardLB({
     );
   }
 
-  const prefixCols = (showAge ? 1 : 0) + 1 + (hideHCP ? 0 : 1) + 1; // IDADE · Tee · HCP · Rnd
+  // Ano de nascimento (Mariana, 04/12/2026: «quero tambem que nos scorecards me metas o ano de
+  // nascimento dos jogadores») — a mesma pílula da coluna «Nasc.» do Resumo (BirthCells), só o ano.
+  const nascOf = (p: Player) => birthCells({ dob: playerDob(p, { playersDB, fedBirthdates }), showDate: false, ...birthFieldsOf(p) }, tournament.date);
+  const showNasc = tournament.players.some((p) => {
+    const b = nascOf(p);
+    return b.nasc !== MUTED;
+  });
+  const prefixCols = (showAge ? 1 : 0) + (showNasc ? 1 : 0) + 1 + (hideHCP ? 0 : 1) + 1; // IDADE · Nasc. · Tee · HCP · Rnd
   const postCols = (hideSD ? 0 : 1) + 4; // SD(opcional) 🦅 🐦 Par ■
 
   type Line = {
@@ -123,6 +132,7 @@ export function AllRoundsScorecardLB({
   const prefixCells = (r: Line, rdLabel: string, first: boolean, sep?: "strong" | "light") => (
     <>
       {showAge && <td className={"lb-age u-ta-center" + sepCls(sep)}>{first ? <AgePill age={r.age} dob={r.dob} /> : ""}</td>}
+      {showNasc && (() => { const b = nascOf(r.player); return <td className={"lb-age u-ta-center" + sepCls(sep)} title={first ? b.tip || undefined : undefined}>{first ? b.nasc : ""}</td>; })()}
       <td className={"lb-club" + sepCls(sep)}>{first ? <TeeLabel tee={r.teeName} /> : ""}</td>
       {!hideHCP && (
         <td className={"lb-hcp" + (first ? "" : " u-c-text-muted") + sepCls(sep)}>
@@ -145,6 +155,20 @@ export function AllRoundsScorecardLB({
       <td className={"lb-bog" + sepCls(sep)}>{rd.bogs || ""}</td>
     </>
   );
+
+  // «✓ Só quem acabou» (Mariana, 04/12/2026) — o mesmo botão do Resumo e da volta: ao vivo,
+  // esconde quem ainda vai a meio da volta de hoje; os lugares ficam os do campo todo.
+  const [soAcabados, setSoAcabados] = useState(false);
+  const acabouHoje = (p: Player): boolean => {
+    const rs = (p.roundScores || []).find((r) => r.round === tournament._openRound);
+    return !!rs && (rs.gross ?? 0) > 0 && !isRoundInProgress(rs);
+  };
+  const vivos = tournament._openRound != null ? allGrouped.filter((r) => !r.isWD) : [];
+  const nAcabados = vivos.filter((r) => acabouHoje(r.player)).length;
+  const temEmCurso = nAcabados < vivos.length;
+  const filtra = soAcabados && temEmCurso;
+  const gDisplayed = filtra ? gDisplayedTodos.filter((r) => acabouHoje(r.player)) : gDisplayedTodos;
+  const displayed = filtra ? displayedTodos.filter((r) => acabouHoje(r.player)) : displayedTodos;
 
   const rows: ScorecardRow[] = useMemo(() => {
     if (groupMode) {
@@ -192,7 +216,7 @@ export function AllRoundsScorecardLB({
       };
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [groupMode, gDisplayed, displayed, par, showAge, hideHCP, hideSD, nameDecorator, noPlayerLink, playersDB, clubesPaises]);
+  }, [groupMode, gDisplayed, displayed, par, showAge, showNasc, fedBirthdates, hideHCP, hideSD, nameDecorator, noPlayerLink, playersDB, clubesPaises]);
 
   if (!tournament.players.length) return <EmptyState size="sm" message="Sem dados." />;
 
@@ -220,11 +244,23 @@ export function AllRoundsScorecardLB({
             tabs={[{ key: true, label: "Agrupado" }, { key: false, label: "Independente" }]} />
         </span>
       }
-      filterBar={<RowsFilterBar rows={allGrouped} filter={filter} onChange={setFilter} total={allGrouped.length} playersDB={playersDB} />}
+      filterBar={
+        <>
+          {temEmCurso && (
+            <div className="filter-bar">
+              <ToggleChip checked={soAcabados} onChange={setSoAcabados}
+                label={`✓ Só quem acabou (${nAcabados})`}
+                title="Esconde quem ainda está a jogar a volta de hoje; os lugares são os do campo todo" />
+            </div>
+          )}
+          <RowsFilterBar rows={allGrouped} filter={filter} onChange={setFilter} total={allGrouped.length} playersDB={playersDB} />
+        </>
+      }
       parLabelColSpan={prefixCols}
       prefixHeaderCells={
         <>
           {showAge && hdr("age", "lb-age", "IDADE")}
+          {showNasc && hdr("age", "lb-age", "Nasc.")}
           {hdr("tee", "lb-club", "Tee")}
           {!hideHCP && hdr("hcp", "lb-hcp", "HCP")}
           <th className="lb-tee fs-10 c-muted fw-600">Rnd</th>
