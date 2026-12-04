@@ -28,7 +28,7 @@ const path = require("path");
 const { pathToFileURL } = require("url");
 const { writeAtomic } = require("./lib/atomic-write");
 const whs = require("./lib/whs.cjs");
-const { CIRCUITOS, PROVAS, ESCALOES } = require("./pja-provas-2027.config.cjs");
+const { CIRCUITOS, PROVAS, ESCALOES, RN_NIVEIS, RANKING_NACIONAL } = require("./pja-provas-2027.config.cjs");
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "public", "data");
@@ -538,11 +538,19 @@ async function montar() {
       regiao: p.regiao || null,
       link, linkRotulo,
       regulamento, refRegulamento,
+      // Outros documentos (ex.: regulamento do ranking, regulamento antigo da prova): links a mais.
+      links: [...(circ.links || []), ...(p.links || [])],
       quem: p.quem || circ.quem || null,
+      // Nível no Ranking Nacional BPI 2027 (A, B ou C), quando a prova conta para ele.
+      nivel: p.nivel || circ.nivel || null,
+      nivelNota: p.nivelNota || circ.nivelNota || null,
       classificacoes: p.classificacoes || circ.classificacoes || null,
       formato, preco, precoCurto,
       inscricao: p.inscricao || circ.inscricao || null,
-      regras: [...(circ.regras || []), ...(p.regras || [])],
+      regras: [
+        ...((p.nivel || circ.nivel) ? [RN_NIVEIS[p.nivel || circ.nivel] + ((p.nivelNota || circ.nivelNota) ? " " + (p.nivelNota || circ.nivelNota) : "")] : []),
+        ...(circ.regras || []), ...(p.regras || []),
+      ],
       condicoesFicha: ficha ? condicoesPublicas(ficha.elegibilidade) : null,
       // O aviso do circuito (ex.: Termos trocados pela FPG) vem antes do da prova.
       aviso: [circ.aviso, p.aviso].filter(Boolean).join(" ") || null,
@@ -577,6 +585,8 @@ async function montar() {
     escaloes: ESCALOES,
     circuitos: Object.fromEntries(Object.entries(CIRCUITOS).map(([k, c]) => [k, { nome: c.nome }])),
     provas: todas,
+    // Todas as provas do Ranking Nacional BPI 2027, por nível (quadro no topo do separador).
+    rankingNacional: RANKING_NACIONAL,
     campos,
     _stats: { torneios: torneios.length, voltasCasadas: Object.values(dif).reduce((a, t) => a + Object.values(t).reduce((b, d) => b + d.n, 0), 0) },
   };

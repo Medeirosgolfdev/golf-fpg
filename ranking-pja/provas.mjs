@@ -160,6 +160,22 @@ function pillMetros(nome, cor, metros) {
 }
 function pillVoltas(n) { return n >= 2 && n <= 4 ? '<span class="p p-sm p-tourn p-round p-round-' + n + '">' + n + "R</span>" : ""; }
 function pillCirc(p, nome) { const c = CIRC_COR[p.circ] || "#64748b"; return '<span class="pv-circ" style="color:' + c + '">' + esc(nome) + "</span>"; }
+/** Nível no Ranking Nacional BPI (A, B ou C), quando a prova conta para ele. */
+function etiquetaNivel(p) {
+  return p.nivel ? '<span class="pv-nivel" title="' + esc("Nível " + p.nivel + " do Ranking Nacional BPI 2027" + (p.nivelNota ? ". " + p.nivelNota : "")) + '">' + (p.circ === "rn" ? "" : "Ranking Nacional · ") + "Nível " + esc(p.nivel) + "</span>" : "";
+}
+/** Quadro com todas as provas do Ranking Nacional, por nível, como no regulamento. */
+export function quadroRN(rn) {
+  if (!rn || !rn.niveis) return "";
+  let h = '<div class="pv-rn"><div class="pv-rn-tit"><b>' + esc(rn.titulo) + "</b> — todas as provas que contam, por nível " +
+    (rn.regulamento ? "(" + link(rn.regulamento.url, "regulamento publicado a " + rn.publicado) + ")" : "") + "</div>";
+  h += '<table><thead><tr><th>Nível</th><th>Pontos (1.º · 2.º · 3.º)</th><th>Provas</th></tr></thead><tbody>';
+  for (const n of rn.niveis) h += "<tr><td>" + esc(n.nivel) + "</td><td>" + esc(n.pontos) + "</td><td>" + n.provas.map(esc).join(" · ") + "</td></tr>";
+  h += "</tbody></table>";
+  if (rn.internacionais) h += "<p>" + esc(rn.internacionais) + "</p>";
+  if (rn.mudancas) h += "<p>" + esc(rn.mudancas) + "</p>";
+  return h + "</div>";
+}
 function link(url, txt) { return url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(txt) + " ↗</a>" : ""; }
 function th(id, k, txt, st, cls) {
   const s = st.sort[id] || {};
@@ -235,7 +251,8 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     const ps = filtradas();
     if (!ps.length) return '<div class="pv-estado">Sem provas neste filtro.</div>';
     const hoje = dataISO(new Date());
-    let h = "", mesAtual = "";
+    // Filtro no Ranking Nacional: primeiro o quadro com todas as provas do ranking e o nível de cada uma.
+    let h = st.circs.has("rn") ? quadroRN(D.rankingNacional) : "", mesAtual = "";
     for (const p of ps) {
       const d = p.semDatas ? null : dia(p.ini), f = p.semDatas ? null : dia(p.fim || p.ini);
       const mes = p.semDatas ? "Datas de 2027 por anunciar" : MES[d.getMonth()] + " " + d.getFullYear();
@@ -248,7 +265,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
         '<span class="pv-data"><b>' + d.getDate() + (p.fim !== p.ini ? "–" + f.getDate() : "") + "</b><span>" + MES_C[d.getMonth()] + (f.getMonth() !== d.getMonth() ? "–" + MES_C[f.getMonth()] : "") + "</span>" +
         '<span class="pv-dia' + (domingo ? " pv-dom" : "") + '"' + (domingo ? ' title="Prova de uma volta ao domingo"' : "") + ">" + diasDaSemana(p.ini, p.fim) + "</span></span>";
       h += '<span class="pv-meio"><span class="pv-nome">' + esc(p.nome) + "</span>" +
-        '<span class="pv-tags">' + pillCirc(p, circ) + etiquetaWAGR(p) + pillVoltas(p.semDatas ? p.voltas2026 : p.voltas) +
+        '<span class="pv-tags">' + pillCirc(p, circ) + etiquetaNivel(p) + etiquetaWAGR(p) + pillVoltas(p.semDatas ? p.voltas2026 : p.voltas) +
         ' <span class="pv-local">' + esc(p.local) + (p.regiao ? " · " + esc(p.regiao) : "") + "</span></span>" +
         (precoDe(p) ? '<span class="pv-resumo">' + esc(precoDe(p)) + "</span>" : "") + "</span>";
       h += '<span class="pv-escs">' + escalaoMarcas(p) + "</span>";
@@ -293,6 +310,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     if (p.regulamento) links.push(link(p.regulamento.url, p.regulamento.rotulo || "Regulamento"));
     else if (p.refRegulamento) links.push('<span class="muted">Regulamento de ' + ano + " por publicar</span> " + link(p.refRegulamento.url, p.refRegulamento.rotulo));
     else links.push('<span class="muted">Regulamento de ' + ano + " por publicar</span>");
+    for (const l of p.links || []) links.push(link(l.url, l.rotulo));
     links.push('<button type="button" class="pv-copiar-prova" data-copiar>🔗 Copiar o link desta prova</button>');
     h += '<div class="pv-links">' + links.filter(Boolean).join('<span class="pv-sep">·</span>') + "</div>";
     if (p.aviso) h += '<div class="notice notice-warn">⚠️ ' + esc(p.aviso) + "</div>";

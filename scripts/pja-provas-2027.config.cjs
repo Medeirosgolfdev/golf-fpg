@@ -20,6 +20,30 @@
 
 const FPG = "https://competicoes.fpg.pt/evento/";
 const UP = "https://competicoes.fpg.pt/wp-content/uploads/";
+// Regulamentos dos rankings (não das provas). Cópias em Golfe\Arquivo_GOLF7 (para se ver o que muda).
+const RN_REG = { url: UP + "2026/12/Ranking-Nacional-BPI-2027.pdf", rotulo: "Regulamento do Ranking Nacional BPI 2027 (03/12/2026)" };
+const CPG_REG = { url: UP + "2026/12/Regulamento-do-Circuito-Portugal_Golf_2027.pdf", rotulo: "Regulamento do Ranking do Circuito Portugal Golf 2027 (03/12/2026)" };
+
+/** Níveis do Ranking Nacional BPI 2027 (regulamento de 03/12/2026): a linha que vai nas regras de cada prova. */
+const RN_NIVEIS = {
+  A: "Ranking Nacional BPI 2027 — Nível A: 500 pontos ao 1.º, 330 ao 2.º, 188 ao 3.º.",
+  B: "Ranking Nacional BPI 2027 — Nível B: 250 pontos ao 1.º, 165 ao 2.º, 94 ao 3.º.",
+  C: "Ranking Nacional BPI 2027 — Nível C: 125 pontos ao 1.º, 83 ao 2.º, 47 ao 3.º.",
+};
+
+/** Todas as provas do Ranking Nacional BPI 2027, por nível, como no regulamento (quadro do separador). */
+const RANKING_NACIONAL = {
+  titulo: "Ranking Nacional BPI 2027",
+  regulamento: RN_REG,
+  publicado: "03/12/2026",
+  niveis: [
+    { nivel: "A", pontos: "500 · 330 · 188", provas: ["Campeonato Nacional Absoluto – Lexus", "Taça da Federação Portuguesa de Golfe – BPI", "Campeonato Nacional de Profissionais (sem data no calendário da FPG)"] },
+    { nivel: "B", pontos: "250 · 165 · 94", provas: ["Timestamp Golf Tour (sem datas de 2027 no calendário da FPG)", "Taça RS Yeatman", "Aberto do Estoril", "Taça Kendall", "Lisbon Cup", "Taça Mendes D'Almeida", "Classificação geral do Circuito Portugal Golf (sem os escalões Sub 14)"] },
+    { nivel: "C", pontos: "125 · 83 · 47", provas: ["Stroke play do Campeonato Nacional de Clubes – Solverde", "Stroke play da Taça da Federação Portuguesa de Golfe"] },
+  ],
+  internacionais: "Contam também as provas internacionais elegíveis para o WAGR, no escalão absoluto (também as que se jogam em Portugal): os pontos são o Power Ranking × 50 (em 2026 era × 10).",
+  mudancas: "Face a 2026: as cinco provas abertas (Kendall, Lisbon Cup, Estoril, Yeatman, Mendes D'Almeida) sobem do Nível C ao B; o Circuito Portugal Golf deixa de contar prova a prova e conta a classificação geral; sai o PT Tour; entra o Campeonato Nacional de Profissionais.",
+};
 
 const TODOS = (m, f) => ({ sub12m: m, sub14m: m, sub16m: m, sub18m: m, sub12f: f, sub14f: f, sub16f: f, sub18f: f });
 
@@ -50,6 +74,9 @@ const CIRCUITOS = {
   cpg: {
     nome: "Circuito Portugal Golf",
     regulamento: null,
+    links: [CPG_REG, RN_REG],
+    nivel: "B",
+    nivelNota: "No Ranking Nacional conta a classificação geral do circuito, sem os escalões Sub 14 (não cada torneio, como em 2026).",
     quem: "O regulamento de 2027 ainda não foi publicado. No 1.º torneio (Morgado do Reguengo) a FPG abriu classificações Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas. Em 2026 (Circuito AQUAPOR) o circuito era aberto a amadores com VAC-F até 82,0.",
     classificacoes: "No 1.º torneio: Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas (códigos das provas na FPG); nos outros ainda não foram publicadas.",
     formato: "Em 2026: 36 buracos em stroke play, 18 por dia.",
@@ -57,6 +84,7 @@ const CIRCUITOS = {
     precoCurto: "35 € (2026)",
     inscricao: "Online, na página da prova na FPG. Em 2026 fechavam na segunda-feira da semana da prova, às 12:00, e pagava-se até às 12:00 de quarta-feira.",
     regras: [
+      "Ranking do circuito 2027 (regulamento de 03/12/2026): contam os 5 torneios e a Final, por escalão. Torneios: 25 pontos ao 1.º, 17 ao 2.º, 10 ao 3.º, 8, 7, 6, 5, 4, 4 e 3 ao 10.º; Final: 50, 33, 19, 15, 13, 11, 9, 8, 7 e 6. Prémios para os três primeiros do ranking gross. O calendário da FPG tem 6 torneios; o regulamento lista 5 e a Final.",
       "Em 2026 havia vagas reservadas a 2 homens e 2 senhoras dos Açores e a 2 homens e 2 senhoras da Madeira, para quem tem clube de filiação e residência na região, por ordem de VAC-F.",
       "Em 2026 o field era de 78 a 96 jogadores (metade homens, metade senhoras); com mais inscritos, saíam os VAC-F mais altos.",
       "Em 2026 ficavam impedidos os jogadores que não devolveram o cartão ou faltaram sem justificação num torneio anterior do circuito.",
@@ -77,6 +105,8 @@ const CIRCUITOS = {
     formato: null,
     preco: null,
     inscricao: "Regulamento de 2027 por publicar: ver a página da prova.",
+    // Regulamento do ranking (não da prova): vai como link a mais em todas as provas do circuito.
+    links: [RN_REG],
     regras: [],
     observado: true,
     marcasFonte: "Como na edição anterior (a confirmar no regulamento de 2027)",
@@ -161,10 +191,11 @@ const PROVAS = [
     ref2026: { url: UP + "2025/09/6o-Torneio-do-Circuito-AQUAPOR-2026-2.pdf", rotulo: "Termos 2026 (AQUAPOR, Belas)" }, anterior: "aquapor|circuito portugal" },
 
   // ── Torneios do Ranking Nacional (* elegível WAGR) ──
-  { circ: "rn", nome: "Taça Kendall", ini: "2027-04-23", fim: "2027-04-25", campo: "oporto", local: "Oporto GC", link: FPG + "taca-kendall-oporto-gc-2/", anterior: "kendall",
+  { circ: "rn", nivel: "B", nome: "Taça Kendall", ini: "2027-04-23", fim: "2027-04-25", campo: "oporto", local: "Oporto GC", link: FPG + "taca-kendall-oporto-gc-2/", anterior: "kendall",
+    links: [{ url: UP + "2024/03/kendall.pdf", rotulo: "Regulamento da prova (sem ano; o último que a FPG tem, de Mar/2024)" }],
     formato: "3 dias, segundo a página da prova na FPG (alterada a 04/12/2026); formato de 2027 por publicar.",
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 23–25 de Abril (3 dias; antes dizia 23–24). O calendário geral da FPG (actualizado a 17/11/2026) indica 24–25 de Abril." },
-  { circ: "rn", nome: "Lisbon Cup", wagr: true, ini: "2027-05-14", fim: "2027-05-16", campo: "lisbon-sports-club", local: "Lisbon Sports Club", link: FPG + "110o-lisbon-cup/", anterior: "lisbon cup",
+  { circ: "rn", nivel: "B", nome: "Lisbon Cup", wagr: true, ini: "2027-05-14", fim: "2027-05-16", campo: "lisbon-sports-club", local: "Lisbon Sports Club", link: FPG + "110o-lisbon-cup/", anterior: "lisbon cup",
     regulamento: { url: UP + "2025/09/TERMOSDECOMPETICAOLISBONCUP2026.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
     quem: "Em 2026: índice de handicap até 17,1 (homens) e 16,0 (senhoras); até 40 vagas para quem não é sócio do Lisbon Sports Club.",
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 14–16 de Maio (antes dizia 15–16), como o calendário geral da FPG.",
@@ -173,12 +204,31 @@ const PROVAS = [
     precoCurto: "20 € (2026)",
     inscricao: "Em 2026: na secretaria do Lisbon Sports Club (geral@lisbonclub.com · 214 310 077) ou no site do clube, até às 17:00 de 6 de Maio (3 dias antes).",
     marcas: TODOS("Brancas", "Vermelhas"), marcasFonte: "Termos de Competição 2026", marcasFonteCurta: "Marcas do regulamento 2026" },
-  { circ: "rn", nome: "Aberto do Estoril", ini: "2027-05-29", fim: "2027-05-30", campo: "estoril", local: "Clube de Golf do Estoril", link: FPG + "torneio-aberto-do-estoril-2/", anterior: "estoril" },
-  { circ: "rn", nome: "Taça RS Yeatman", wagr: true, ini: "2027-06-18", fim: "2027-06-20", campo: "miramar", local: "CG Miramar", link: FPG + "taca-rs-yeatman-miramar-3/", anterior: "yeatman",
+  { circ: "rn", nivel: "B", nome: "Aberto do Estoril", ini: "2027-05-29", fim: "2027-05-30", campo: "estoril", local: "Clube de Golf do Estoril", link: FPG + "torneio-aberto-do-estoril-2/", anterior: "estoril",
+    links: [{ url: UP + "2024/03/2024_Torn.-Aberto-do-Estoril.pdf", rotulo: "Regulamento de 2024 (o último que a FPG tem)" }] },
+  { circ: "rn", nivel: "B", nome: "Taça RS Yeatman", wagr: true, ini: "2027-06-18", fim: "2027-06-20", campo: "miramar", local: "CG Miramar", link: FPG + "taca-rs-yeatman-miramar-3/", anterior: "yeatman",
+    links: [{ url: UP + "2024/03/regtaca-r-s-yeatman2024_1204.pdf", rotulo: "Termos de Competição de 2024 (os últimos que a FPG tem)" }],
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 18–20 de Junho (antes dizia 19–20), como o calendário geral da FPG." },
-  { circ: "rn", nome: "Taça Mendes D'Almeida", wagr: true, ini: "2027-08-13", fim: "2027-08-14", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "taca-mendes-dalmeida-3/", anterior: "mendes d",
+  { circ: "rn", nivel: "B", nome: "Taça Mendes D'Almeida", wagr: true, ini: "2027-08-13", fim: "2027-08-14", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "taca-mendes-dalmeida-3/", anterior: "mendes d",
+    links: [{ url: UP + "2024/03/Regulamento-Mendes-D%C2%B4almeida.pdf", rotulo: "Regulamento da prova (sem ano; o último que a FPG tem, de Mar/2024)" }],
     formato: "2 dias, segundo a página da prova na FPG (alterada a 04/12/2026); formato de 2027 por publicar.",
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 13–14 de Agosto (2 dias; antes dizia 14–15). O calendário geral da FPG (actualizado a 17/11/2026) indica 13–15 de Agosto." },
+
+  // As outras provas do Ranking Nacional BPI 2027 com data no calendário da FPG (pedido dela a 04/12/2026:
+  // «todas as provas do ranking deveriam aparecer lá, e com o nível»). Sem regulamento de 2027 ainda.
+  { circ: "rn", nivel: "A", nome: "Campeonato Nacional Absoluto", ini: "2027-06-10", fim: "2027-06-13", campo: "royal-obidos", local: "Royal Óbidos", link: FPG + "campeonato-nacional-absoluto-royal-obidos/",
+    nivelNota: "Em 2027 com o patrocínio Lexus.",
+    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado", marcasFonteCurta: "Marcas por confirmar",
+    quem: "Escalão absoluto. Regulamento de 2027 por publicar." },
+  { circ: "rn", nivel: "C", nome: "Campeonato Nacional de Clubes – Solverde", ini: "2027-09-08", fim: "2027-09-11", campo: "oporto", local: "Oporto GC", link: FPG + "campeonato-nacional-de-clubes-solverde-oporto/",
+    nivelNota: "Conta só a fase de stroke play.",
+    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado", marcasFonteCurta: "Marcas por confirmar",
+    quem: "Equipas dos clubes. Regulamento de 2027 por publicar." },
+  { circ: "rn", nivel: "A", nome: "Taça da Federação Portuguesa de Golfe – BPI", ini: "2027-10-07", fim: "2027-10-10", campo: "santo-estevao-golf", local: "Santo Estêvão", link: FPG + "taca-da-federacao-portuguesa-de-golfe-bpi-tba/",
+    nivelNota: "A fase de stroke play conta também, à parte, no Nível C (125 pontos ao 1.º).",
+    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado", marcasFonteCurta: "Marcas por confirmar",
+    quem: "Escalão absoluto. Regulamento de 2027 por publicar.",
+    formato: "4 dias, segundo o calendário da FPG; em 2026 foi stroke play e match play. Formato de 2027 por publicar." },
 
   // ── Nacionais de jovens ──
   { circ: "nac", nome: "Campeonato Nacional de Clubes Sub 14 & Sub 18", wagr: "Sub 18", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-03-23", fim: "2027-03-25", campo: "montado", local: "Montado Golf Resort", link: FPG + "campeonato-nacional-de-clubes-sub14-sub-18-montado/",
@@ -278,4 +328,4 @@ const ESCALOES = [
   { id: "sub18", nome: "Sub-18" },
 ];
 
-module.exports = { CIRCUITOS, PROVAS, ESCALOES };
+module.exports = { CIRCUITOS, PROVAS, ESCALOES, RN_NIVEIS, RANKING_NACIONAL };

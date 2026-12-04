@@ -121,7 +121,7 @@ describe("build-pja-provas — fichas GJG e utilitários", () => {
 
 describe("pja-provas-2027.config — datas iguais às do calendário da app", () => {
   const iso = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  const CAL = { dt: ["drive_tour"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"] };
+  const CAL = { dt: ["drive_tour"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"] };
 
   it.each(PROVAS.filter((p) => !p.semDatas).map((p) => [p.nome + " " + p.ini, p]))("%s", (_, p) => {
     expect(CIRCUITOS[p.circ]).toBeTruthy();
