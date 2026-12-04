@@ -50,10 +50,12 @@ function sexOf(own: string | null | undefined, fed: string | null | undefined, n
 
 /* ── Linhas (MultiRoundRow, ou só os campos que o filtro lê) ── */
 
-export type FilterableRow = Pick<MultiRoundRow, "name" | "club" | "esc" | "teeName" | "sex" | "fed" | "dob">;
+export type FilterableRow = Pick<MultiRoundRow, "name" | "club" | "esc" | "teeName" | "sex" | "fed" | "dob"> & Partial<Pick<MultiRoundRow, "birthYear">>;
 
+/** Ano de nascimento para o filtro «Nasc.»: o da data, senão o ano CERTO sem data (Federgolf,
+ *  GolfBox — 04/12/2026, o Matteo Durando, 2014, ficava de fora do filtro). Nunca a estimativa. */
 function rowBirthYear(row: FilterableRow, playersDB?: PlayersDB): number | null {
-  return birthYearOf(row.dob || (row.fed ? (playersDB?.[row.fed] as any)?.dob ?? null : null));
+  return birthYearOf(row.dob || (row.fed ? (playersDB?.[row.fed] as any)?.dob ?? null : null)) ?? row.birthYear ?? null;
 }
 
 export function filterRows<T extends FilterableRow>(rows: T[], f: PlayerFilter, playersDB?: PlayersDB, byName?: Map<string, string>): T[] {

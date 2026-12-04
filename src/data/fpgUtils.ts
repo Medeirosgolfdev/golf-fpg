@@ -319,6 +319,15 @@ export function resolveEsc(
       const calc = escalaoAtDate(dob, opts.tournamentDate);
       if (calc) return calc;
     }
+    // 1b) Sem data mas com o ano CERTO (Federgolf, GolfBox — vem do Kids 2 por `withKidsDob`):
+    //     a regra é pelo ano civil, por isso o ano chega. Nunca o ano ESTIMADO (`birthYearEst`).
+    //     04/12/2026, ela: Matteo Durando (2014, Federgolf) aparecia «Sub 14» no Castro Marim U14
+    //     — o escalão da prova — em vez de «Sub 12».
+    const ano = (p as { birthYear?: number | null }).birthYear;
+    if (!dob && typeof ano === "number") {
+      const calc = escalaoAtDate(`${ano}-01-01`, opts.tournamentDate);
+      if (calc) return calc;
+    }
   }
   // 2) Histórico do registo do torneio (escalão guardado no scrape)
   const historic = (p as any).escalao || (p as any).ageCategory;

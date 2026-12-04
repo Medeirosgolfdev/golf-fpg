@@ -84,6 +84,8 @@ interface PRow {
   age: number | null;
   /** DOB completa quando a fonte a traz — tooltip da coluna IDADE. */
   dob: string | null;
+  /** Ano CERTO sem data (Federgolf, GolfBox) — o filtro «Nasc.» (04/12/2026). */
+  birthYear?: number | null;
   teeName?: string;
   rds: (RdData | null)[];
   total: number | null;
@@ -108,6 +110,8 @@ interface FlatRow {
   esc: string;
   age: number | null;
   dob: string | null;
+  /** Ano CERTO sem data (Federgolf, GolfBox) — o filtro «Nasc.» (04/12/2026). */
+  birthYear?: number | null;
   teeName?: string;
   rd: RdData;
   ri: number;
@@ -331,6 +335,7 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
         esc: resolveEscFn ? resolveEscFn(p) : "",
         age: (p as any)._age ?? null,
         dob: (p as any).dob ?? null,
+        birthYear: (p as any).birthYear ?? null,
         teeName: p.teeName,
         rds,
         total,
@@ -413,6 +418,7 @@ export function useAllRoundsData(opts: UseAllRoundsOptions): AllRoundsResult {
           esc: resolveEscFn ? resolveEscFn(p) : "",
           age: (p as any)._age ?? null,
           dob: (p as any).dob ?? null,
+          birthYear: (p as any).birthYear ?? null,
           teeName: p.teeName,
           rd,
           ri,

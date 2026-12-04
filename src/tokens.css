@@ -454,8 +454,9 @@
 
   /* ── 15. Tipografia ────────────────────────────────────────── */
   /* Famílias (antes hardcoded em App.css). */
-  --font-sans: 'DM Sans', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  /* 'Twemoji Country Flags' só desenha bandeiras (unicode-range, @font-face no App.css). */
+  --font-sans: 'Twemoji Country Flags', 'DM Sans', sans-serif;
+  --font-mono: 'Twemoji Country Flags', 'JetBrains Mono', monospace;
 
   /* Escala de tamanhos — nomeada por px para mapeamento 1:1 com as
      utility-classes .fs-N e com os tamanhos inline existentes.
