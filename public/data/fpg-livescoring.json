@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T13:43:13.539Z",
+  "gerado_em": "2026-12-05T13:50:19.398Z",
   "source": "captura DOM via browser (scoring.fpg.pt/live-scoring) — ver _nota",
   "_nota": "Snapshot tirado da TABELA RENDERIDA da página, não do PageMethod lsClassifLST (que devolve 500 a partir de Node — ver cabeçalho de scripts/scrape-fpg-livescoring.js). Por isso só tem as colunas visíveis (pos, jogador, clube, buraco, resultado): faltam scoreId, to-par do dia e totais por ronda, que só vêm no JSON do PageMethod. Guardado porque o live scoring é EFÉMERO — desaparece quando a prova fecha e não há backfill possível. Serve também de fixture real para acabar de validar o scraper.",
   "tournaments": {
@@ -7262,12 +7262,104 @@
       "campo": null,
       "classi": "1",
       "classiLabel": "Gross",
-      "capturedAt": "2026-12-05T13:43:13.474Z",
+      "capturedAt": "2026-12-05T13:50:19.332Z",
       "_via": "playwright",
       "totalJogadores": 84,
       "emJogo": 79,
       "porSair": 5,
       "jogadores": [
+        {
+          "pos": 1,
+          "nome": "Louisa Fournier",
+          "clube": "FRA",
+          "buracos": 18,
+          "teeTime": null,
+          "resultado": "-7",
+          "hoje": "-3",
+          "voltas": {
+            "1": 68
+          },
+          "par": [
+            5,
+            3,
+            4,
+            5,
+            3,
+            4,
+            5,
+            4,
+            3,
+            5,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            5,
+            4
+          ],
+          "si": [
+            1,
+            17,
+            5,
+            9,
+            15,
+            11,
+            3,
+            7,
+            13,
+            2,
+            10,
+            14,
+            6,
+            16,
+            4,
+            18,
+            12,
+            8
+          ],
+          "metros": [
+            391,
+            91,
+            279,
+            377,
+            87,
+            320,
+            425,
+            295,
+            90,
+            474,
+            291,
+            113,
+            426,
+            114,
+            288,
+            85,
+            406,
+            237
+          ],
+          "gross": [
+            5,
+            3,
+            4,
+            4,
+            3,
+            4,
+            5,
+            4,
+            2,
+            5,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            4,
+            4
+          ]
+        },
         {
           "pos": 1,
           "nome": "Artyom Becerra",
@@ -7453,7 +7545,7 @@
           ]
         },
         {
-          "pos": 3,
+          "pos": 4,
           "nome": "Chloe Huang Xu",
           "clube": "ESP",
           "buracos": 9,
@@ -7545,99 +7637,7 @@
           ]
         },
         {
-          "pos": 4,
-          "nome": "Louisa Fournier",
-          "clube": "FRA",
-          "buracos": 9,
-          "teeTime": null,
-          "resultado": "-5",
-          "hoje": "-1",
-          "voltas": {
-            "1": 68
-          },
-          "par": [
-            5,
-            3,
-            4,
-            5,
-            3,
-            4,
-            5,
-            4,
-            3,
-            5,
-            4,
-            3,
-            5,
-            3,
-            4,
-            3,
-            5,
-            4
-          ],
-          "si": [
-            1,
-            17,
-            5,
-            9,
-            15,
-            11,
-            3,
-            7,
-            13,
-            2,
-            10,
-            14,
-            6,
-            16,
-            4,
-            18,
-            12,
-            8
-          ],
-          "metros": [
-            391,
-            91,
-            279,
-            377,
-            87,
-            320,
-            425,
-            295,
-            90,
-            474,
-            291,
-            113,
-            426,
-            114,
-            288,
-            85,
-            406,
-            237
-          ],
-          "gross": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            5,
-            4,
-            3,
-            5,
-            3,
-            4,
-            3,
-            4,
-            4
-          ]
-        },
-        {
-          "pos": 4,
+          "pos": 5,
           "nome": "Marcus Latt",
           "clube": "EST",
           "buracos": 9,
@@ -11080,15 +11080,15 @@
             237
           ],
           "gross": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
+            5,
+            4,
+            3,
+            6,
+            3,
+            5,
+            5,
+            5,
+            3,
             6,
             4,
             3,
@@ -11098,7 +11098,11 @@
             5,
             4,
             4
-          ]
+          ],
+          "_cartaoDiverge": {
+            "cartao": "+5",
+            "buracos": 18
+          }
         },
         {
           "pos": 46,
@@ -14116,15 +14120,15 @@
             237
           ],
           "gross": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
+            6,
+            3,
+            4,
+            5,
+            3,
+            4,
+            6,
+            5,
+            5,
             7,
             5,
             3,
@@ -14134,7 +14138,11 @@
             3,
             6,
             4
-          ]
+          ],
+          "_cartaoDiverge": {
+            "cartao": "+9",
+            "buracos": 18
+          }
         },
         {
           "pos": 79,
@@ -14727,6 +14735,12 @@
         {
           "capturedAt": "2026-12-05T13:01:04.415Z",
           "emJogo": 57,
+          "lider": "Artyom Becerra",
+          "liderResultado": "-7"
+        },
+        {
+          "capturedAt": "2026-12-05T13:43:13.474Z",
+          "emJogo": 79,
           "lider": "Artyom Becerra",
           "liderResultado": "-7"
         }
