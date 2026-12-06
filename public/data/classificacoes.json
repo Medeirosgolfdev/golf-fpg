@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T08:15:15.562Z",
+  "generated": "2026-12-06T07:27:18.458Z",
   "year": "2026",
   "source": "build-classificacoes.js",
   "anchors": [
@@ -24,6 +24,12 @@
       "tcode": "10028",
       "date": "2026-11-28",
       "campo": "Terras da Comporta Dunas Golf Course",
+      "clube": "192",
+      "circuit": "tour",
+      "series": "tour",
+      "region": "outro",
+      "escalao": null,
+      "num": 1,
       "rounds": 2,
       "playerCount": 18,
       "players": [
@@ -148,41 +154,11 @@
           "_dob": "2006-05-04"
         },
         {
-          "scoreId": "1697",
-          "pos": 5,
-          "name": "PALMARES JR.,Nuno",
-          "grossTotal": 147,
-          "toPar": 5,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 0.8,
-          "teeName": "VERDES",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 72,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            },
-            {
-              "round": 2,
-              "gross": 75,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            }
-          ],
-          "fedCode": "49124",
-          "escalao": "Sub 14",
-          "sex": "M",
-          "club": "Estoril",
-          "_dob": "2012-04-28"
-        },
-        {
           "scoreId": "1713",
           "pos": 5,
           "name": "ZIYANG,Guo",
-          "grossTotal": 147,
-          "toPar": 5,
+          "grossTotal": 148,
+          "toPar": 6,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 8,
@@ -196,7 +172,7 @@
             },
             {
               "round": 2,
-              "gross": 73,
+              "gross": 74,
               "parTotal": 71,
               "teeName": "AMARELAS"
             }
@@ -209,7 +185,7 @@
         },
         {
           "scoreId": "1704",
-          "pos": 7,
+          "pos": 6,
           "name": "IVO DE CARVALHO,Salvador",
           "grossTotal": 148,
           "toPar": 6,
@@ -236,6 +212,36 @@
           "sex": "M",
           "club": "Estoril",
           "_dob": "2012-01-23"
+        },
+        {
+          "scoreId": "1697",
+          "pos": 7,
+          "name": "PALMARES JR.,Nuno",
+          "grossTotal": 148,
+          "toPar": 6,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 0.8,
+          "teeName": "VERDES",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 72,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 76,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            }
+          ],
+          "fedCode": "49124",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "Estoril",
+          "_dob": "2012-04-28"
         },
         {
           "scoreId": "1709",
@@ -271,8 +277,8 @@
           "scoreId": "1703",
           "pos": 9,
           "name": "MORAIS,Martim Sousa de",
-          "grossTotal": 153,
-          "toPar": 11,
+          "grossTotal": 152,
+          "toPar": 10,
           "parTotal": 71,
           "nholes": 18,
           "hcpExact": 3.7,
@@ -280,7 +286,7 @@
           "roundScores": [
             {
               "round": 1,
-              "gross": 78,
+              "gross": 77,
               "parTotal": 71,
               "teeName": "BRANCAS"
             },
@@ -329,7 +335,7 @@
         },
         {
           "scoreId": "1708",
-          "pos": 10,
+          "pos": 11,
           "name": "BENESI,Rafael Gonçales",
           "grossTotal": 154,
           "toPar": 12,
@@ -356,36 +362,6 @@
           "sex": "M",
           "club": "Estoril",
           "_dob": "2011-02-27"
-        },
-        {
-          "scoreId": "1705",
-          "pos": 12,
-          "name": "GAO,William",
-          "grossTotal": 156,
-          "toPar": 14,
-          "parTotal": 71,
-          "nholes": 18,
-          "hcpExact": 4.1,
-          "teeName": "VERDES",
-          "roundScores": [
-            {
-              "round": 1,
-              "gross": 77,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            },
-            {
-              "round": 2,
-              "gross": 79,
-              "parTotal": 71,
-              "teeName": "VERDES"
-            }
-          ],
-          "fedCode": "51524",
-          "escalao": "Sub 14",
-          "sex": "M",
-          "club": "Quinta do Peru",
-          "_dob": "2012-11-14"
         },
         {
           "scoreId": "1710",
@@ -416,6 +392,36 @@
           "sex": "M",
           "club": "Quinta do Peru",
           "_dob": "2013-03-02"
+        },
+        {
+          "scoreId": "1705",
+          "pos": 13,
+          "name": "GAO,William",
+          "grossTotal": 156,
+          "toPar": 14,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 4.1,
+          "teeName": "VERDES",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 77,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            },
+            {
+              "round": 2,
+              "gross": 79,
+              "parTotal": 71,
+              "teeName": "VERDES"
+            }
+          ],
+          "fedCode": "51524",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "Quinta do Peru",
+          "_dob": "2012-11-14"
         },
         {
           "scoreId": "1706",
@@ -536,9 +542,32 @@
           "sex": "M",
           "club": "Quinta do Peru",
           "_dob": "2011-03-19"
+        },
+        {
+          "scoreId": "1699",
+          "pos": "-",
+          "name": "GAO,Angelina",
+          "grossTotal": null,
+          "toPar": null,
+          "parTotal": 71,
+          "nholes": 18,
+          "hcpExact": 2.4,
+          "teeName": "LARANJAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 999,
+              "parTotal": 71,
+              "teeName": "LARANJAS"
+            }
+          ],
+          "fedCode": "51523",
+          "escalao": "Sub 16",
+          "sex": "F",
+          "club": "Quinta do Peru",
+          "_dob": "2011-06-09"
         }
       ],
-      "_provisorio": "R2 do Golf GameBook (29/11); substituir pela FPG quando publicar",
       "_anchors": [
         "49124"
       ],
@@ -1628,7 +1657,7 @@
       "players": [
         {
           "scoreId": "56643",
-          "pos": 2,
+          "pos": 1,
           "name": "Bernardo Costa Pinheiro",
           "grossTotal": 140,
           "toPar": -4,
@@ -1658,7 +1687,7 @@
         },
         {
           "scoreId": "56694",
-          "pos": 3,
+          "pos": 5,
           "name": "Camila Pazos",
           "grossTotal": 149,
           "toPar": 5,
@@ -1688,7 +1717,7 @@
         },
         {
           "scoreId": "56646",
-          "pos": 4,
+          "pos": 3,
           "name": "Afonso Rui Oliveira",
           "grossTotal": 144,
           "toPar": 0,
@@ -1718,7 +1747,7 @@
         },
         {
           "scoreId": "56655",
-          "pos": 5,
+          "pos": 9,
           "name": "Pedro Ferreira",
           "grossTotal": 150,
           "toPar": 6,
@@ -1748,7 +1777,7 @@
         },
         {
           "scoreId": "56652",
-          "pos": 6,
+          "pos": 5,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 149,
           "toPar": 5,
@@ -1778,7 +1807,7 @@
         },
         {
           "scoreId": "56657",
-          "pos": 7,
+          "pos": 19,
           "name": "Tomás Afonso Araujo",
           "grossTotal": 156,
           "toPar": 12,
@@ -1808,7 +1837,7 @@
         },
         {
           "scoreId": "56667",
-          "pos": 8,
+          "pos": 9,
           "name": "António Mendes",
           "grossTotal": 150,
           "toPar": 6,
@@ -1838,7 +1867,7 @@
         },
         {
           "scoreId": "56695",
-          "pos": 9,
+          "pos": 13,
           "name": "Grace Gordon",
           "grossTotal": 152,
           "toPar": 8,
@@ -1868,7 +1897,7 @@
         },
         {
           "scoreId": "56648",
-          "pos": 10,
+          "pos": 29,
           "name": "Gabriel Sardo",
           "grossTotal": 159,
           "toPar": 15,
@@ -1958,7 +1987,7 @@
         },
         {
           "scoreId": "56668",
-          "pos": 14,
+          "pos": 23,
           "name": "Dinis Silva",
           "grossTotal": 157,
           "toPar": 13,
@@ -1988,7 +2017,7 @@
         },
         {
           "scoreId": "56660",
-          "pos": 15,
+          "pos": 11,
           "name": "Nuno Palmares Jr.",
           "grossTotal": 151,
           "toPar": 7,
@@ -2018,7 +2047,7 @@
         },
         {
           "scoreId": "56654",
-          "pos": 16,
+          "pos": 23,
           "name": "Francisco Reis",
           "grossTotal": 157,
           "toPar": 13,
@@ -2048,7 +2077,7 @@
         },
         {
           "scoreId": "56651",
-          "pos": 18,
+          "pos": 5,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 149,
           "toPar": 5,
@@ -2078,7 +2107,7 @@
         },
         {
           "scoreId": "56696",
-          "pos": 19,
+          "pos": 18,
           "name": "Maria Francisca Santos",
           "grossTotal": 154,
           "toPar": 10,
@@ -2108,7 +2137,7 @@
         },
         {
           "scoreId": "56673",
-          "pos": 20,
+          "pos": 15,
           "name": "Tiago Abrantes",
           "grossTotal": 153,
           "toPar": 9,
@@ -2138,7 +2167,7 @@
         },
         {
           "scoreId": "56650",
-          "pos": 23,
+          "pos": 25,
           "name": "João Setúbal",
           "grossTotal": 158,
           "toPar": 14,
@@ -2168,7 +2197,7 @@
         },
         {
           "scoreId": "56669",
-          "pos": 25,
+          "pos": 19,
           "name": "Jorge Xavier Graça Silva",
           "grossTotal": 156,
           "toPar": 12,
@@ -2198,7 +2227,7 @@
         },
         {
           "scoreId": "56670",
-          "pos": 26,
+          "pos": 33,
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 162,
           "toPar": 18,
@@ -2228,7 +2257,7 @@
         },
         {
           "scoreId": "56658",
-          "pos": 27,
+          "pos": 34,
           "name": "Rodrigo Sousa Correia",
           "grossTotal": 163,
           "toPar": 19,
@@ -2258,7 +2287,7 @@
         },
         {
           "scoreId": "56663",
-          "pos": 28,
+          "pos": 19,
           "name": "Ashton Everest",
           "grossTotal": 156,
           "toPar": 12,
@@ -2288,7 +2317,7 @@
         },
         {
           "scoreId": "56693",
-          "pos": 29,
+          "pos": 19,
           "name": "Eva Silva",
           "grossTotal": 156,
           "toPar": 12,
@@ -2318,7 +2347,7 @@
         },
         {
           "scoreId": "56661",
-          "pos": 30,
+          "pos": 31,
           "name": "Pedro Ataíde e Sá",
           "grossTotal": 161,
           "toPar": 17,
@@ -2348,7 +2377,7 @@
         },
         {
           "scoreId": "56662",
-          "pos": 31,
+          "pos": 25,
           "name": "Finn Gordon",
           "grossTotal": 158,
           "toPar": 14,
@@ -2378,7 +2407,7 @@
         },
         {
           "scoreId": "56698",
-          "pos": 32,
+          "pos": 34,
           "name": "Catarina Sousa Conceição",
           "grossTotal": 163,
           "toPar": 19,
@@ -2408,7 +2437,7 @@
         },
         {
           "scoreId": "56659",
-          "pos": 33,
+          "pos": 25,
           "name": "Francisco Nunes (jr)",
           "grossTotal": 158,
           "toPar": 14,
@@ -2438,7 +2467,7 @@
         },
         {
           "scoreId": "56687",
-          "pos": 34,
+          "pos": 39,
           "name": "Diogo Marques Lopes",
           "grossTotal": 167,
           "toPar": 23,
@@ -2468,7 +2497,7 @@
         },
         {
           "scoreId": "56680",
-          "pos": 35,
+          "pos": 30,
           "name": "Francisco Costa Mendes",
           "grossTotal": 160,
           "toPar": 16,
@@ -2498,7 +2527,7 @@
         },
         {
           "scoreId": "56675",
-          "pos": 36,
+          "pos": 25,
           "name": "Francisco Saraiva",
           "grossTotal": 158,
           "toPar": 14,
@@ -2528,7 +2557,7 @@
         },
         {
           "scoreId": "56674",
-          "pos": 37,
+          "pos": 43,
           "name": "Ryan Dantas",
           "grossTotal": 170,
           "toPar": 26,
@@ -2558,7 +2587,7 @@
         },
         {
           "scoreId": "56676",
-          "pos": 38,
+          "pos": 37,
           "name": "Jack Murtagh",
           "grossTotal": 165,
           "toPar": 21,
@@ -2588,7 +2617,7 @@
         },
         {
           "scoreId": "56685",
-          "pos": 39,
+          "pos": 45,
           "name": "André Von Hafe",
           "grossTotal": 174,
           "toPar": 30,
@@ -2618,7 +2647,7 @@
         },
         {
           "scoreId": "56683",
-          "pos": 40,
+          "pos": 39,
           "name": "Diogo Lima",
           "grossTotal": 167,
           "toPar": 23,
@@ -2648,7 +2677,7 @@
         },
         {
           "scoreId": "56671",
-          "pos": 40,
+          "pos": 39,
           "name": "Tomás Rente",
           "grossTotal": 167,
           "toPar": 23,
@@ -2678,7 +2707,7 @@
         },
         {
           "scoreId": "56665",
-          "pos": 42,
+          "pos": 31,
           "name": "Gabriel Marques Guerreiro",
           "grossTotal": 161,
           "toPar": 17,
@@ -2708,7 +2737,7 @@
         },
         {
           "scoreId": "56664",
-          "pos": 43,
+          "pos": 36,
           "name": "João Araújo",
           "grossTotal": 164,
           "toPar": 20,
@@ -2738,7 +2767,7 @@
         },
         {
           "scoreId": "56678",
-          "pos": 44,
+          "pos": 48,
           "name": "Afonso de Sousa Pinto",
           "grossTotal": 175,
           "toPar": 31,
@@ -2798,7 +2827,7 @@
         },
         {
           "scoreId": "56682",
-          "pos": 46,
+          "pos": 49,
           "name": "Sebastião Soares",
           "grossTotal": 177,
           "toPar": 33,
@@ -2828,7 +2857,7 @@
         },
         {
           "scoreId": "56681",
-          "pos": 47,
+          "pos": 43,
           "name": "Pedro Aires",
           "grossTotal": 170,
           "toPar": 26,
@@ -2858,7 +2887,7 @@
         },
         {
           "scoreId": "56666",
-          "pos": 48,
+          "pos": 42,
           "name": "Rodrigo Faria Constantino",
           "grossTotal": 169,
           "toPar": 25,
@@ -2888,7 +2917,7 @@
         },
         {
           "scoreId": "56688",
-          "pos": 49,
+          "pos": 51,
           "name": "Afonso Paiva Gonçalves",
           "grossTotal": 178,
           "toPar": 34,
@@ -2918,7 +2947,7 @@
         },
         {
           "scoreId": "56679",
-          "pos": 50,
+          "pos": 45,
           "name": "Henrique Pereira",
           "grossTotal": 174,
           "toPar": 30,
@@ -2948,7 +2977,7 @@
         },
         {
           "scoreId": "56690",
-          "pos": 51,
+          "pos": 53,
           "name": "Marc Costa",
           "grossTotal": 183,
           "toPar": 39,
@@ -2978,7 +3007,7 @@
         },
         {
           "scoreId": "56684",
-          "pos": 52,
+          "pos": 49,
           "name": "António Maria Cavalinhos",
           "grossTotal": 177,
           "toPar": 33,
@@ -3008,7 +3037,7 @@
         },
         {
           "scoreId": "56689",
-          "pos": 53,
+          "pos": 51,
           "name": "Pedro Luís Fernandes",
           "grossTotal": 178,
           "toPar": 34,
@@ -3068,7 +3097,7 @@
         },
         {
           "scoreId": "56692",
-          "pos": 55,
+          "pos": 54,
           "name": "José Maria Pereira",
           "grossTotal": 191,
           "toPar": 47,
@@ -6909,7 +6938,7 @@
         },
         {
           "scoreId": "1472",
-          "pos": "ND",
+          "pos": "-",
           "name": "SEQUEIRA,Diogo",
           "grossTotal": 1997,
           "toPar": 1853,
@@ -9887,7 +9916,7 @@
         },
         {
           "scoreId": "16679",
-          "pos": 3,
+          "pos": 5,
           "name": "Eva Silva",
           "grossTotal": 144,
           "toPar": 0,
@@ -9947,7 +9976,7 @@
         },
         {
           "scoreId": "16675",
-          "pos": 7,
+          "pos": 6,
           "name": "Afonso Rui Oliveira",
           "grossTotal": 145,
           "toPar": 1,
@@ -10007,7 +10036,7 @@
         },
         {
           "scoreId": "16691",
-          "pos": 9,
+          "pos": 10,
           "name": "Maria Loureiro",
           "grossTotal": 148,
           "toPar": 4,
@@ -10037,7 +10066,7 @@
         },
         {
           "scoreId": "16688",
-          "pos": 11,
+          "pos": 17,
           "name": "Francisco Saraiva",
           "grossTotal": 156,
           "toPar": 12,
@@ -10067,7 +10096,7 @@
         },
         {
           "scoreId": "16690",
-          "pos": 12,
+          "pos": 19,
           "name": "Maria Cunha",
           "grossTotal": 163,
           "toPar": 19,
@@ -10097,7 +10126,7 @@
         },
         {
           "scoreId": "16728",
-          "pos": 14,
+          "pos": 15,
           "name": "Jorge Xavier Graça Silva",
           "grossTotal": 153,
           "toPar": 9,
@@ -10127,7 +10156,7 @@
         },
         {
           "scoreId": "16689",
-          "pos": 15,
+          "pos": 16,
           "name": "Gabriel Marques Guerreiro",
           "grossTotal": 156,
           "toPar": 12,
@@ -10157,7 +10186,7 @@
         },
         {
           "scoreId": "16680",
-          "pos": 17,
+          "pos": 9,
           "name": "João Setúbal",
           "grossTotal": 148,
           "toPar": 4,
@@ -10187,7 +10216,7 @@
         },
         {
           "scoreId": "16678",
-          "pos": 18,
+          "pos": 11,
           "name": "Santiago Dias",
           "grossTotal": 151,
           "toPar": 7,
@@ -10217,7 +10246,7 @@
         },
         {
           "scoreId": "16695",
-          "pos": 21,
+          "pos": 22,
           "name": "Sebastião Soares",
           "grossTotal": 167,
           "toPar": 23,
@@ -10247,7 +10276,7 @@
         },
         {
           "scoreId": "16686",
-          "pos": 23,
+          "pos": 21,
           "name": "Dinis Silva",
           "grossTotal": 166,
           "toPar": 22,
@@ -10307,7 +10336,7 @@
         },
         {
           "scoreId": "16698",
-          "pos": 30,
+          "pos": 23,
           "name": "André Von Hafe",
           "grossTotal": 167,
           "toPar": 23,
@@ -10337,7 +10366,7 @@
         },
         {
           "scoreId": "16708",
-          "pos": 43,
+          "pos": 40,
           "name": "Inês Morais",
           "grossTotal": 199,
           "toPar": 55,
@@ -10367,7 +10396,7 @@
         },
         {
           "scoreId": "16725",
-          "pos": 44,
+          "pos": 38,
           "name": "André Gonçalves",
           "grossTotal": 194,
           "toPar": 50,
@@ -10419,7 +10448,7 @@
       "players": [
         {
           "scoreId": "14941",
-          "pos": 1,
+          "pos": 4,
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 234,
           "toPar": 18,
@@ -10455,7 +10484,7 @@
         },
         {
           "scoreId": "14938",
-          "pos": 2,
+          "pos": 5,
           "name": "William Gao",
           "grossTotal": 236,
           "toPar": 20,
@@ -10491,7 +10520,7 @@
         },
         {
           "scoreId": "14936",
-          "pos": 3,
+          "pos": 1,
           "name": "Nuno Palmares Jr.",
           "grossTotal": 221,
           "toPar": 5,
@@ -10527,7 +10556,7 @@
         },
         {
           "scoreId": "14937",
-          "pos": 4,
+          "pos": 2,
           "name": "João Rocha",
           "grossTotal": 226,
           "toPar": 10,
@@ -10563,7 +10592,7 @@
         },
         {
           "scoreId": "14942",
-          "pos": 5,
+          "pos": 6,
           "name": "Finn Gordon",
           "grossTotal": 239,
           "toPar": 23,
@@ -10599,7 +10628,7 @@
         },
         {
           "scoreId": "14943",
-          "pos": 6,
+          "pos": 3,
           "name": "Seb Toft",
           "grossTotal": 230,
           "toPar": 14,
@@ -10635,7 +10664,7 @@
         },
         {
           "scoreId": "14947",
-          "pos": 7,
+          "pos": 8,
           "name": "Tomás Lima Pinto",
           "grossTotal": 244,
           "toPar": 28,
@@ -10671,7 +10700,7 @@
         },
         {
           "scoreId": "14946",
-          "pos": 8,
+          "pos": 11,
           "name": "Martim Moreira",
           "grossTotal": 249,
           "toPar": 33,
@@ -10707,7 +10736,7 @@
         },
         {
           "scoreId": "14939",
-          "pos": 9,
+          "pos": 7,
           "name": "Francisco Saraiva",
           "grossTotal": 241,
           "toPar": 25,
@@ -10743,7 +10772,7 @@
         },
         {
           "scoreId": "14944",
-          "pos": 10,
+          "pos": 9,
           "name": "Catarina Sousa Conceição",
           "grossTotal": 246,
           "toPar": 30,
@@ -10779,7 +10808,7 @@
         },
         {
           "scoreId": "14940",
-          "pos": 11,
+          "pos": 10,
           "name": "João Balixa",
           "grossTotal": 248,
           "toPar": 32,
@@ -11178,7 +11207,7 @@
         },
         {
           "scoreId": "22639",
-          "pos": 7,
+          "pos": 15,
           "name": "Gaspard Maes",
           "grossTotal": 141,
           "toPar": -1,
@@ -11208,7 +11237,7 @@
         },
         {
           "scoreId": "22619",
-          "pos": 14,
+          "pos": 8,
           "name": "Gabriel Sardo",
           "grossTotal": 138,
           "toPar": -4,
@@ -11238,7 +11267,7 @@
         },
         {
           "scoreId": "22623",
-          "pos": 15,
+          "pos": 17,
           "name": "João Iglésias",
           "grossTotal": 142,
           "toPar": 0,
@@ -11268,7 +11297,7 @@
         },
         {
           "scoreId": "22643",
-          "pos": 20,
+          "pos": 29,
           "name": "Dinis Silva",
           "grossTotal": 152,
           "toPar": 10,
@@ -11328,7 +11357,7 @@
         },
         {
           "scoreId": "22638",
-          "pos": 25,
+          "pos": 24,
           "name": "Tomás Afonso Araujo",
           "grossTotal": 149,
           "toPar": 7,
@@ -11358,7 +11387,7 @@
         },
         {
           "scoreId": "22609",
-          "pos": 28,
+          "pos": 17,
           "name": "Afonso Rui Oliveira",
           "grossTotal": 142,
           "toPar": 0,
@@ -11388,7 +11417,7 @@
         },
         {
           "scoreId": "22645",
-          "pos": 30,
+          "pos": 35,
           "name": "Martim Sousa de Morais",
           "grossTotal": 163,
           "toPar": 21,
@@ -11439,7 +11468,7 @@
       "players": [
         {
           "scoreId": "56315",
-          "pos": 1,
+          "pos": 4,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 140,
           "toPar": -4,
@@ -11469,7 +11498,7 @@
         },
         {
           "scoreId": "56321",
-          "pos": 2,
+          "pos": 3,
           "name": "Pedro Santos Pereira",
           "grossTotal": 139,
           "toPar": -5,
@@ -11499,7 +11528,7 @@
         },
         {
           "scoreId": "56332",
-          "pos": 4,
+          "pos": 6,
           "name": "Martim Pinto Johansen",
           "grossTotal": 141,
           "toPar": -3,
@@ -11529,7 +11558,7 @@
         },
         {
           "scoreId": "56322",
-          "pos": 5,
+          "pos": 8,
           "name": "João Iglésias",
           "grossTotal": 144,
           "toPar": 0,
@@ -11559,7 +11588,7 @@
         },
         {
           "scoreId": "56324",
-          "pos": 6,
+          "pos": 7,
           "name": "José Miguel Franco de Sousa",
           "grossTotal": 143,
           "toPar": -1,
@@ -11589,7 +11618,7 @@
         },
         {
           "scoreId": "56325",
-          "pos": 7,
+          "pos": 12,
           "name": "Rodrigo Marques Santos",
           "grossTotal": 150,
           "toPar": 6,
@@ -11619,7 +11648,7 @@
         },
         {
           "scoreId": "56326",
-          "pos": 8,
+          "pos": 2,
           "name": "Gaspard Maes",
           "grossTotal": 138,
           "toPar": -6,
@@ -11649,7 +11678,7 @@
         },
         {
           "scoreId": "56323",
-          "pos": 9,
+          "pos": 17,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 151,
           "toPar": 7,
@@ -11679,7 +11708,7 @@
         },
         {
           "scoreId": "56319",
-          "pos": 10,
+          "pos": 12,
           "name": "Miguel Silveira",
           "grossTotal": 150,
           "toPar": 6,
@@ -11709,7 +11738,7 @@
         },
         {
           "scoreId": "56317",
-          "pos": 12,
+          "pos": 10,
           "name": "Afonso Rui Oliveira",
           "grossTotal": 146,
           "toPar": 2,
@@ -11739,7 +11768,7 @@
         },
         {
           "scoreId": "56318",
-          "pos": 13,
+          "pos": 4,
           "name": "Luis António Silva",
           "grossTotal": 140,
           "toPar": -4,
@@ -11769,7 +11798,7 @@
         },
         {
           "scoreId": "56314",
-          "pos": 14,
+          "pos": 8,
           "name": "Bernardo Costa Pinheiro",
           "grossTotal": 144,
           "toPar": 0,
@@ -11799,7 +11828,7 @@
         },
         {
           "scoreId": "56393",
-          "pos": 15,
+          "pos": 25,
           "name": "Maria Loureiro",
           "grossTotal": 154,
           "toPar": 10,
@@ -11829,7 +11858,7 @@
         },
         {
           "scoreId": "56339",
-          "pos": 17,
+          "pos": 34,
           "name": "Ethan Prybys Orton",
           "grossTotal": 158,
           "toPar": 14,
@@ -11859,7 +11888,7 @@
         },
         {
           "scoreId": "56343",
-          "pos": 18,
+          "pos": 25,
           "name": "Dinis Silva",
           "grossTotal": 154,
           "toPar": 10,
@@ -11889,7 +11918,7 @@
         },
         {
           "scoreId": "56335",
-          "pos": 19,
+          "pos": 17,
           "name": "Nuno Palmares Jr.",
           "grossTotal": 151,
           "toPar": 7,
@@ -11919,7 +11948,7 @@
         },
         {
           "scoreId": "56336",
-          "pos": 20,
+          "pos": 12,
           "name": "Dinis Silva Rebelo",
           "grossTotal": 150,
           "toPar": 6,
@@ -11949,7 +11978,7 @@
         },
         {
           "scoreId": "56387",
-          "pos": 21,
+          "pos": 33,
           "name": "Francisca Ferreira da Costa",
           "grossTotal": 157,
           "toPar": 13,
@@ -11979,7 +12008,7 @@
         },
         {
           "scoreId": "56350",
-          "pos": 22,
+          "pos": 12,
           "name": "Ashton Everest",
           "grossTotal": 150,
           "toPar": 6,
@@ -12039,7 +12068,7 @@
         },
         {
           "scoreId": "56329",
-          "pos": 24,
+          "pos": 12,
           "name": "Pedro Ferreira",
           "grossTotal": 150,
           "toPar": 6,
@@ -12069,7 +12098,7 @@
         },
         {
           "scoreId": "56389",
-          "pos": 25,
+          "pos": 34,
           "name": "Camila Pazos",
           "grossTotal": 158,
           "toPar": 14,
@@ -12099,7 +12128,7 @@
         },
         {
           "scoreId": "56348",
-          "pos": 26,
+          "pos": 21,
           "name": "João Rocha",
           "grossTotal": 152,
           "toPar": 8,
@@ -12129,7 +12158,7 @@
         },
         {
           "scoreId": "56378",
-          "pos": 27,
+          "pos": 50,
           "name": "Clementy Tarasov",
           "grossTotal": 165,
           "toPar": 21,
@@ -12159,7 +12188,7 @@
         },
         {
           "scoreId": "56386",
-          "pos": 28,
+          "pos": 17,
           "name": "Eva Silva",
           "grossTotal": 151,
           "toPar": 7,
@@ -12189,7 +12218,7 @@
         },
         {
           "scoreId": "56347",
-          "pos": 29,
+          "pos": 17,
           "name": "Matteo Balzer",
           "grossTotal": 151,
           "toPar": 7,
@@ -12219,7 +12248,7 @@
         },
         {
           "scoreId": "56327",
-          "pos": 30,
+          "pos": 11,
           "name": "Santiago Dias",
           "grossTotal": 149,
           "toPar": 5,
@@ -12249,7 +12278,7 @@
         },
         {
           "scoreId": "56359",
-          "pos": 31,
+          "pos": 25,
           "name": "Duarte Soares Franco",
           "grossTotal": 154,
           "toPar": 10,
@@ -12279,7 +12308,7 @@
         },
         {
           "scoreId": "56340",
-          "pos": 32,
+          "pos": 21,
           "name": "António Mendes",
           "grossTotal": 152,
           "toPar": 8,
@@ -12309,7 +12338,7 @@
         },
         {
           "scoreId": "56354",
-          "pos": 33,
+          "pos": 34,
           "name": "Sebastiao Sardinha Saraiva",
           "grossTotal": 158,
           "toPar": 14,
@@ -12339,7 +12368,7 @@
         },
         {
           "scoreId": "56333",
-          "pos": 34,
+          "pos": 28,
           "name": "João Maria Ivo de Carvalho",
           "grossTotal": 156,
           "toPar": 12,
@@ -12369,7 +12398,7 @@
         },
         {
           "scoreId": "56364",
-          "pos": 35,
+          "pos": 28,
           "name": "André Gonçalves",
           "grossTotal": 156,
           "toPar": 12,
@@ -12399,7 +12428,7 @@
         },
         {
           "scoreId": "56355",
-          "pos": 36,
+          "pos": 42,
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 161,
           "toPar": 17,
@@ -12429,7 +12458,7 @@
         },
         {
           "scoreId": "56346",
-          "pos": 37,
+          "pos": 28,
           "name": "Rodrigo Sousa Correia",
           "grossTotal": 156,
           "toPar": 12,
@@ -12459,7 +12488,7 @@
         },
         {
           "scoreId": "56345",
-          "pos": 38,
+          "pos": 34,
           "name": "João Araújo",
           "grossTotal": 158,
           "toPar": 14,
@@ -12489,7 +12518,7 @@
         },
         {
           "scoreId": "56358",
-          "pos": 39,
+          "pos": 34,
           "name": "Paul Devillers",
           "grossTotal": 158,
           "toPar": 14,
@@ -12519,7 +12548,7 @@
         },
         {
           "scoreId": "56372",
-          "pos": 41,
+          "pos": 50,
           "name": "José Pedro Miranda",
           "grossTotal": 165,
           "toPar": 21,
@@ -12579,7 +12608,7 @@
         },
         {
           "scoreId": "56376",
-          "pos": 44,
+          "pos": 47,
           "name": "Miguel Silva",
           "grossTotal": 163,
           "toPar": 19,
@@ -12609,7 +12638,7 @@
         },
         {
           "scoreId": "56341",
-          "pos": 45,
+          "pos": 34,
           "name": "Filipe Pinheiro",
           "grossTotal": 158,
           "toPar": 14,
@@ -12639,7 +12668,7 @@
         },
         {
           "scoreId": "56356",
-          "pos": 46,
+          "pos": 43,
           "name": "Jorge Xavier Graça Silva",
           "grossTotal": 162,
           "toPar": 18,
@@ -12669,7 +12698,7 @@
         },
         {
           "scoreId": "56368",
-          "pos": 47,
+          "pos": 43,
           "name": "Afonso de Sousa Pinto",
           "grossTotal": 162,
           "toPar": 18,
@@ -12699,7 +12728,7 @@
         },
         {
           "scoreId": "56367",
-          "pos": 48,
+          "pos": 40,
           "name": "Diogo Marques Lopes",
           "grossTotal": 160,
           "toPar": 16,
@@ -12729,7 +12758,7 @@
         },
         {
           "scoreId": "56380",
-          "pos": 49,
+          "pos": 67,
           "name": "António Maria Cavalinhos",
           "grossTotal": 171,
           "toPar": 27,
@@ -12759,7 +12788,7 @@
         },
         {
           "scoreId": "56388",
-          "pos": 50,
+          "pos": 48,
           "name": "Laura Santos",
           "grossTotal": 164,
           "toPar": 20,
@@ -12789,7 +12818,7 @@
         },
         {
           "scoreId": "56353",
-          "pos": 51,
+          "pos": 50,
           "name": "João Balixa",
           "grossTotal": 165,
           "toPar": 21,
@@ -12819,7 +12848,7 @@
         },
         {
           "scoreId": "56342",
-          "pos": 52,
+          "pos": 50,
           "name": "Pedro Costa Alemão",
           "grossTotal": 165,
           "toPar": 21,
@@ -12849,7 +12878,7 @@
         },
         {
           "scoreId": "56357",
-          "pos": 53,
+          "pos": 58,
           "name": "Afonso Silva Pinto",
           "grossTotal": 168,
           "toPar": 24,
@@ -12879,7 +12908,7 @@
         },
         {
           "scoreId": "56334",
-          "pos": 54,
+          "pos": 48,
           "name": "Francisco Nunes (jr)",
           "grossTotal": 164,
           "toPar": 20,
@@ -12909,7 +12938,7 @@
         },
         {
           "scoreId": "56396",
-          "pos": 55,
+          "pos": 63,
           "name": "Catarina Sousa Conceição",
           "grossTotal": 169,
           "toPar": 25,
@@ -12939,7 +12968,7 @@
         },
         {
           "scoreId": "56374",
-          "pos": 56,
+          "pos": 58,
           "name": "Gonçalo Maia",
           "grossTotal": 168,
           "toPar": 24,
@@ -12969,7 +12998,7 @@
         },
         {
           "scoreId": "56382",
-          "pos": 57,
+          "pos": 67,
           "name": "Marc Costa",
           "grossTotal": 171,
           "toPar": 27,
@@ -12999,7 +13028,7 @@
         },
         {
           "scoreId": "56365",
-          "pos": 58,
+          "pos": 63,
           "name": "Salvador Rodrigues",
           "grossTotal": 169,
           "toPar": 25,
@@ -13029,7 +13058,7 @@
         },
         {
           "scoreId": "56363",
-          "pos": 59,
+          "pos": 57,
           "name": "Raul Pazos (jr)",
           "grossTotal": 167,
           "toPar": 23,
@@ -13059,7 +13088,7 @@
         },
         {
           "scoreId": "56390",
-          "pos": 60,
+          "pos": 40,
           "name": "Grace Gordon",
           "grossTotal": 160,
           "toPar": 16,
@@ -13089,7 +13118,7 @@
         },
         {
           "scoreId": "56395",
-          "pos": 61,
+          "pos": 69,
           "name": "Sabrina Ribeiro Crisóstomo",
           "grossTotal": 172,
           "toPar": 28,
@@ -13119,7 +13148,7 @@
         },
         {
           "scoreId": "56392",
-          "pos": 63,
+          "pos": 50,
           "name": "Maria Cunha",
           "grossTotal": 165,
           "toPar": 21,
@@ -13149,7 +13178,7 @@
         },
         {
           "scoreId": "56371",
-          "pos": 64,
+          "pos": 43,
           "name": "Jack Murtagh",
           "grossTotal": 162,
           "toPar": 18,
@@ -13179,7 +13208,7 @@
         },
         {
           "scoreId": "56344",
-          "pos": 65,
+          "pos": 58,
           "name": "Ethan Sutherland",
           "grossTotal": 168,
           "toPar": 24,
@@ -13209,7 +13238,7 @@
         },
         {
           "scoreId": "56361",
-          "pos": 66,
+          "pos": 65,
           "name": "Finn Gordon",
           "grossTotal": 170,
           "toPar": 26,
@@ -13239,7 +13268,7 @@
         },
         {
           "scoreId": "56384",
-          "pos": 68,
+          "pos": 69,
           "name": "Tomás Lima Pinto",
           "grossTotal": 172,
           "toPar": 28,
@@ -13269,7 +13298,7 @@
         },
         {
           "scoreId": "56391",
-          "pos": 69,
+          "pos": 55,
           "name": "Maria Francisca Santos",
           "grossTotal": 166,
           "toPar": 22,
@@ -13299,7 +13328,7 @@
         },
         {
           "scoreId": "56366",
-          "pos": 72,
+          "pos": 69,
           "name": "Joe Short",
           "grossTotal": 172,
           "toPar": 28,
@@ -13329,7 +13358,7 @@
         },
         {
           "scoreId": "56381",
-          "pos": 73,
+          "pos": "-",
           "name": "Igor Kostyn",
           "grossTotal": 1087,
           "toPar": 943,
@@ -13359,7 +13388,7 @@
         },
         {
           "scoreId": "56328",
-          "pos": 74,
+          "pos": 55,
           "name": "Francisco Anahory Assis",
           "grossTotal": 166,
           "toPar": 22,
@@ -13389,7 +13418,7 @@
         },
         {
           "scoreId": "56369",
-          "pos": 75,
+          "pos": 58,
           "name": "Tomás Rente",
           "grossTotal": 168,
           "toPar": 24,
@@ -13419,7 +13448,7 @@
         },
         {
           "scoreId": "56383",
-          "pos": 76,
+          "pos": 79,
           "name": "Gustavo Pinto",
           "grossTotal": 185,
           "toPar": 41,
@@ -13449,7 +13478,7 @@
         },
         {
           "scoreId": "56379",
-          "pos": 78,
+          "pos": 80,
           "name": "Sebastião Soares",
           "grossTotal": 193,
           "toPar": 49,
@@ -13479,7 +13508,7 @@
         },
         {
           "scoreId": "56394",
-          "pos": 79,
+          "pos": 74,
           "name": "Margarida Silva Pinto",
           "grossTotal": 179,
           "toPar": 35,
@@ -13509,7 +13538,7 @@
         },
         {
           "scoreId": "56377",
-          "pos": 80,
+          "pos": 76,
           "name": "Afonso Paiva Gonçalves",
           "grossTotal": 181,
           "toPar": 37,
@@ -13539,7 +13568,7 @@
         },
         {
           "scoreId": "56362",
-          "pos": 81,
+          "pos": 76,
           "name": "Diogo Lima",
           "grossTotal": 181,
           "toPar": 37,
@@ -13569,7 +13598,7 @@
         },
         {
           "scoreId": "56360",
-          "pos": 82,
+          "pos": 78,
           "name": "Miguel Teles de Menezes",
           "grossTotal": 183,
           "toPar": 39,
@@ -13694,7 +13723,7 @@
         },
         {
           "scoreId": "15810",
-          "pos": 3,
+          "pos": 5,
           "name": "Filipe Pinheiro",
           "grossTotal": 207,
           "toPar": -3,
@@ -13730,7 +13759,7 @@
         },
         {
           "scoreId": "15808",
-          "pos": 4,
+          "pos": 6,
           "name": "Nuno Palmares Jr.",
           "grossTotal": 208,
           "toPar": -2,
@@ -13766,7 +13795,7 @@
         },
         {
           "scoreId": "15809",
-          "pos": 5,
+          "pos": 14,
           "name": "Pedro Costa Alemão",
           "grossTotal": 220,
           "toPar": 10,
@@ -13802,7 +13831,7 @@
         },
         {
           "scoreId": "15817",
-          "pos": 6,
+          "pos": 10,
           "name": "Ryan Dantas",
           "grossTotal": 216,
           "toPar": 6,
@@ -13838,7 +13867,7 @@
         },
         {
           "scoreId": "15823",
-          "pos": 7,
+          "pos": 9,
           "name": "Francisco Anahory Assis",
           "grossTotal": 214,
           "toPar": 4,
@@ -13874,7 +13903,7 @@
         },
         {
           "scoreId": "15814",
-          "pos": 8,
+          "pos": 6,
           "name": "João Rocha",
           "grossTotal": 208,
           "toPar": -2,
@@ -13910,7 +13939,7 @@
         },
         {
           "scoreId": "15811",
-          "pos": 9,
+          "pos": 12,
           "name": "William Gao",
           "grossTotal": 217,
           "toPar": 7,
@@ -13946,7 +13975,7 @@
         },
         {
           "scoreId": "15819",
-          "pos": 10,
+          "pos": 16,
           "name": "Rafael Gonçales Benesi",
           "grossTotal": 223,
           "toPar": 13,
@@ -13982,7 +14011,7 @@
         },
         {
           "scoreId": "15812",
-          "pos": 11,
+          "pos": 10,
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 216,
           "toPar": 6,
@@ -14018,7 +14047,7 @@
         },
         {
           "scoreId": "15807",
-          "pos": 12,
+          "pos": 3,
           "name": "João Setúbal",
           "grossTotal": 203,
           "toPar": -7,
@@ -14054,7 +14083,7 @@
         },
         {
           "scoreId": "15806",
-          "pos": 13,
+          "pos": 12,
           "name": "João Maria Ivo de Carvalho",
           "grossTotal": 217,
           "toPar": 7,
@@ -14090,7 +14119,7 @@
         },
         {
           "scoreId": "15805",
-          "pos": 14,
+          "pos": 4,
           "name": "Francisco Reis",
           "grossTotal": 206,
           "toPar": -4,
@@ -14126,7 +14155,7 @@
         },
         {
           "scoreId": "15818",
-          "pos": 15,
+          "pos": 18,
           "name": "David Filip Jr",
           "grossTotal": 232,
           "toPar": 22,
@@ -14162,7 +14191,7 @@
         },
         {
           "scoreId": "15815",
-          "pos": 16,
+          "pos": 15,
           "name": "Angelina Gao",
           "grossTotal": 222,
           "toPar": 12,
@@ -14198,7 +14227,7 @@
         },
         {
           "scoreId": "15813",
-          "pos": 17,
+          "pos": 8,
           "name": "Tiago Abrantes",
           "grossTotal": 213,
           "toPar": 3,
@@ -14234,7 +14263,7 @@
         },
         {
           "scoreId": "15816",
-          "pos": 18,
+          "pos": 17,
           "name": "Clara Trindade",
           "grossTotal": 226,
           "toPar": 16,
@@ -14674,7 +14703,7 @@
       "players": [
         {
           "scoreId": "27803",
-          "pos": 1,
+          "pos": 2,
           "name": "PALMARES JR.,Nuno",
           "grossTotal": 214,
           "toPar": 7,
@@ -14710,7 +14739,7 @@
         },
         {
           "scoreId": "27804",
-          "pos": 2,
+          "pos": 1,
           "name": "COSTA ALEMÃO,Pedro",
           "grossTotal": 213,
           "toPar": 6,
@@ -14818,7 +14847,7 @@
         },
         {
           "scoreId": "27831",
-          "pos": 5,
+          "pos": 8,
           "name": "THAPA,Reuben",
           "grossTotal": 232,
           "toPar": 25,
@@ -14854,7 +14883,7 @@
         },
         {
           "scoreId": "27808",
-          "pos": 6,
+          "pos": "-",
           "name": "GAO,William",
           "grossTotal": 1147,
           "toPar": 940,
@@ -14890,7 +14919,7 @@
         },
         {
           "scoreId": "27811",
-          "pos": 7,
+          "pos": 10,
           "name": "ROCHA,João",
           "grossTotal": 235,
           "toPar": 28,
@@ -14926,7 +14955,7 @@
         },
         {
           "scoreId": "27812",
-          "pos": 8,
+          "pos": 7,
           "name": "DEVILLERS,Paul",
           "grossTotal": 231,
           "toPar": 24,
@@ -14962,7 +14991,7 @@
         },
         {
           "scoreId": "27807",
-          "pos": 9,
+          "pos": "-",
           "name": "LI,Ruiqi",
           "grossTotal": 1161,
           "toPar": 954,
@@ -14998,7 +15027,7 @@
         },
         {
           "scoreId": "27805",
-          "pos": 10,
+          "pos": 12,
           "name": "LEAL GOUVEIA,Matilde",
           "grossTotal": 243,
           "toPar": 36,
@@ -15034,7 +15063,7 @@
         },
         {
           "scoreId": "27810",
-          "pos": 11,
+          "pos": 9,
           "name": "GAO,Angelina",
           "grossTotal": 234,
           "toPar": 27,
@@ -15070,7 +15099,7 @@
         },
         {
           "scoreId": "27806",
-          "pos": 12,
+          "pos": 5,
           "name": "PINHEIRO,Filipe",
           "grossTotal": 230,
           "toPar": 23,
@@ -15106,7 +15135,7 @@
         },
         {
           "scoreId": "27834",
-          "pos": 13,
+          "pos": 5,
           "name": "BENESI,Rafael Gonçales",
           "grossTotal": 230,
           "toPar": 23,
@@ -15142,7 +15171,7 @@
         },
         {
           "scoreId": "27815",
-          "pos": 14,
+          "pos": 13,
           "name": "FILIP JR,David",
           "grossTotal": 256,
           "toPar": 49,
@@ -15178,7 +15207,7 @@
         },
         {
           "scoreId": "27819",
-          "pos": 15,
+          "pos": 14,
           "name": "PENUCHO,Mateus",
           "grossTotal": 261,
           "toPar": 54,
@@ -15214,7 +15243,7 @@
         },
         {
           "scoreId": "27814",
-          "pos": 16,
+          "pos": 11,
           "name": "DANTAS,Ryan",
           "grossTotal": 237,
           "toPar": 30,
@@ -15250,7 +15279,7 @@
         },
         {
           "scoreId": "27822",
-          "pos": 17,
+          "pos": 15,
           "name": "EKINCI,Bulut Hikmet",
           "grossTotal": 265,
           "toPar": 58,
@@ -15286,7 +15315,7 @@
         },
         {
           "scoreId": "27818",
-          "pos": 18,
+          "pos": 16,
           "name": "MOREIRA,Martim",
           "grossTotal": 267,
           "toPar": 60,
@@ -15322,7 +15351,7 @@
         },
         {
           "scoreId": "27821",
-          "pos": 19,
+          "pos": 18,
           "name": "BECKER,Leonardo",
           "grossTotal": 277,
           "toPar": 70,
@@ -15358,7 +15387,7 @@
         },
         {
           "scoreId": "27823",
-          "pos": 20,
+          "pos": "-",
           "name": "GUEDES,Nuno",
           "grossTotal": 1092,
           "toPar": 954,
@@ -15388,7 +15417,7 @@
         },
         {
           "scoreId": "27833",
-          "pos": 21,
+          "pos": 17,
           "name": "FREITAS DE ALMEIDA,Maria Luiza",
           "grossTotal": 275,
           "toPar": 68,
@@ -15424,7 +15453,7 @@
         },
         {
           "scoreId": "27820",
-          "pos": 22,
+          "pos": 19,
           "name": "FERREIRA,Miguel Maria Neves",
           "grossTotal": 279,
           "toPar": 72,
@@ -15460,7 +15489,7 @@
         },
         {
           "scoreId": "27817",
-          "pos": 23,
+          "pos": "-",
           "name": "SCARANTINO,Asher",
           "grossTotal": 1210,
           "toPar": 1003,
@@ -15784,7 +15813,7 @@
         },
         {
           "scoreId": "27700",
-          "pos": 2,
+          "pos": 5,
           "name": "FRANCO,Duarte Soares",
           "grossTotal": 148,
           "toPar": 10,
@@ -15814,7 +15843,7 @@
         },
         {
           "scoreId": "27692",
-          "pos": 7,
+          "pos": 4,
           "name": "ROCHA,João",
           "grossTotal": 148,
           "toPar": 10,
@@ -15844,7 +15873,7 @@
         },
         {
           "scoreId": "27687",
-          "pos": 8,
+          "pos": 7,
           "name": "COSTA ALEMÃO,Pedro",
           "grossTotal": 150,
           "toPar": 12,
@@ -15874,7 +15903,7 @@
         },
         {
           "scoreId": "27691",
-          "pos": 9,
+          "pos": 14,
           "name": "IVO DE CARVALHO,Salvador",
           "grossTotal": 162,
           "toPar": 24,
@@ -15904,7 +15933,7 @@
         },
         {
           "scoreId": "27704",
-          "pos": 13,
+          "pos": 12,
           "name": "BENESI,Rafael Gonçales",
           "grossTotal": 158,
           "toPar": 20,
@@ -15934,7 +15963,7 @@
         },
         {
           "scoreId": "27681",
-          "pos": 16,
+          "pos": 2,
           "name": "MIKIRTUMOV,Konstantin",
           "grossTotal": 147,
           "toPar": 9,
@@ -15964,7 +15993,7 @@
         },
         {
           "scoreId": "27683",
-          "pos": 17,
+          "pos": 6,
           "name": "IVO DE CARVALHO,João Maria",
           "grossTotal": 150,
           "toPar": 12,
@@ -15994,7 +16023,7 @@
         },
         {
           "scoreId": "27685",
-          "pos": 20,
+          "pos": 8,
           "name": "PALMARES JR.,Nuno",
           "grossTotal": 151,
           "toPar": 13,
@@ -16024,7 +16053,7 @@
         },
         {
           "scoreId": "27693",
-          "pos": 21,
+          "pos": 20,
           "name": "DEVILLERS,Paul",
           "grossTotal": 167,
           "toPar": 29,
@@ -16054,7 +16083,7 @@
         },
         {
           "scoreId": "27697",
-          "pos": 25,
+          "pos": 17,
           "name": "CASTRO FERREIRA,Ricardo",
           "grossTotal": 166,
           "toPar": 28,
@@ -16084,7 +16113,7 @@
         },
         {
           "scoreId": "27743",
-          "pos": 27,
+          "pos": 21,
           "name": "ZIYANG,Guo",
           "grossTotal": 168,
           "toPar": 30,
@@ -16114,7 +16143,7 @@
         },
         {
           "scoreId": "27729",
-          "pos": 39,
+          "pos": 29,
           "name": "FERREIRA,Miguel Maria Neves",
           "grossTotal": 175,
           "toPar": 37,
@@ -16144,7 +16173,7 @@
         },
         {
           "scoreId": "27706",
-          "pos": 40,
+          "pos": "-",
           "name": "SGANZERLA,Gino Vassily",
           "grossTotal": 1092,
           "toPar": 954,
@@ -16174,7 +16203,7 @@
         },
         {
           "scoreId": "27732",
-          "pos": 41,
+          "pos": 34,
           "name": "PALMQVIST,William",
           "grossTotal": 187,
           "toPar": 49,
@@ -16204,7 +16233,7 @@
         },
         {
           "scoreId": "27713",
-          "pos": 44,
+          "pos": "-",
           "name": "EKINCI,Bulut Hikmet",
           "grossTotal": 1094,
           "toPar": 956,
@@ -16234,7 +16263,7 @@
         },
         {
           "scoreId": "27734",
-          "pos": 47,
+          "pos": "-",
           "name": "BECKER,Leonardo",
           "grossTotal": 1098,
           "toPar": 960,
@@ -16264,7 +16293,7 @@
         },
         {
           "scoreId": "27733",
-          "pos": 49,
+          "pos": 37,
           "name": "KHONTULEV,Mikhail",
           "grossTotal": 200,
           "toPar": 62,
@@ -16375,7 +16404,7 @@
         },
         {
           "scoreId": "29265",
-          "pos": 3,
+          "pos": 8,
           "name": "João Balixa",
           "grossTotal": 152,
           "toPar": 12,
@@ -16405,7 +16434,7 @@
         },
         {
           "scoreId": "29259",
-          "pos": 4,
+          "pos": 3,
           "name": "Francisco Nunes (jr)",
           "grossTotal": 143,
           "toPar": 3,
@@ -16435,7 +16464,7 @@
         },
         {
           "scoreId": "29340",
-          "pos": 5,
+          "pos": 6,
           "name": "João Araújo",
           "grossTotal": 146,
           "toPar": 6,
@@ -16465,7 +16494,7 @@
         },
         {
           "scoreId": "29256",
-          "pos": 6,
+          "pos": 4,
           "name": "Gaspard Maes",
           "grossTotal": 144,
           "toPar": 4,
@@ -16525,7 +16554,7 @@
         },
         {
           "scoreId": "29263",
-          "pos": 10,
+          "pos": 11,
           "name": "Sebastiao Sardinha Saraiva",
           "grossTotal": 155,
           "toPar": 15,
@@ -16555,7 +16584,7 @@
         },
         {
           "scoreId": "29348",
-          "pos": 11,
+          "pos": 8,
           "name": "Francisco Saraiva",
           "grossTotal": 152,
           "toPar": 12,
@@ -16585,7 +16614,7 @@
         },
         {
           "scoreId": "29268",
-          "pos": 12,
+          "pos": 23,
           "name": "Tomás Rente",
           "grossTotal": 165,
           "toPar": 25,
@@ -16615,7 +16644,7 @@
         },
         {
           "scoreId": "29255",
-          "pos": 13,
+          "pos": 5,
           "name": "Tomás Afonso Araujo",
           "grossTotal": 145,
           "toPar": 5,
@@ -16645,7 +16674,7 @@
         },
         {
           "scoreId": "29281",
-          "pos": 14,
+          "pos": 20,
           "name": "Ricardo Rocha Ferreira",
           "grossTotal": 163,
           "toPar": 23,
@@ -16705,7 +16734,7 @@
         },
         {
           "scoreId": "29271",
-          "pos": 16,
+          "pos": 13,
           "name": "Henrique Pereira",
           "grossTotal": 157,
           "toPar": 17,
@@ -16735,7 +16764,7 @@
         },
         {
           "scoreId": "29354",
-          "pos": 19,
+          "pos": 17,
           "name": "Gonçalo Maia",
           "grossTotal": 160,
           "toPar": 20,
@@ -16765,7 +16794,7 @@
         },
         {
           "scoreId": "29267",
-          "pos": 21,
+          "pos": 17,
           "name": "Raul Pazos (jr)",
           "grossTotal": 160,
           "toPar": 20,
@@ -16795,7 +16824,7 @@
         },
         {
           "scoreId": "29264",
-          "pos": 22,
+          "pos": 15,
           "name": "Afonso Silva Pinto",
           "grossTotal": 159,
           "toPar": 19,
@@ -16855,7 +16884,7 @@
         },
         {
           "scoreId": "29337",
-          "pos": 25,
+          "pos": 17,
           "name": "Santiago Dias",
           "grossTotal": 160,
           "toPar": 20,
@@ -16885,7 +16914,7 @@
         },
         {
           "scoreId": "29260",
-          "pos": 28,
+          "pos": 26,
           "name": "Margarida Silva Pinto",
           "grossTotal": 169,
           "toPar": 29,
@@ -16915,7 +16944,7 @@
         },
         {
           "scoreId": "29269",
-          "pos": 30,
+          "pos": 31,
           "name": "António Maria Cavalinhos",
           "grossTotal": 171,
           "toPar": 31,
@@ -16945,7 +16974,7 @@
         },
         {
           "scoreId": "29339",
-          "pos": 34,
+          "pos": 26,
           "name": "Maria Loureiro",
           "grossTotal": 169,
           "toPar": 29,
@@ -16975,7 +17004,7 @@
         },
         {
           "scoreId": "29357",
-          "pos": 37,
+          "pos": 26,
           "name": "Sebastião Soares",
           "grossTotal": 169,
           "toPar": 29,
@@ -17035,7 +17064,7 @@
         },
         {
           "scoreId": "29287",
-          "pos": 39,
+          "pos": 37,
           "name": "José Maria Pereira",
           "grossTotal": 181,
           "toPar": 41,
@@ -17170,7 +17199,7 @@
         },
         {
           "scoreId": "55731",
-          "pos": 3,
+          "pos": 4,
           "name": "Santiago Dias",
           "grossTotal": 282,
           "toPar": -2,
@@ -17212,7 +17241,7 @@
         },
         {
           "scoreId": "55755",
-          "pos": 4,
+          "pos": 12,
           "name": "Pedro Ferreira",
           "grossTotal": 288,
           "toPar": 4,
@@ -17254,7 +17283,7 @@
         },
         {
           "scoreId": "55726",
-          "pos": 5,
+          "pos": 10,
           "name": "Luis António Silva",
           "grossTotal": 287,
           "toPar": 3,
@@ -17296,7 +17325,7 @@
         },
         {
           "scoreId": "55735",
-          "pos": 7,
+          "pos": 10,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 287,
           "toPar": 3,
@@ -17338,7 +17367,7 @@
         },
         {
           "scoreId": "55736",
-          "pos": 8,
+          "pos": 6,
           "name": "José Miguel Franco de Sousa",
           "grossTotal": 284,
           "toPar": 0,
@@ -17380,7 +17409,7 @@
         },
         {
           "scoreId": "55724",
-          "pos": 9,
+          "pos": 6,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 284,
           "toPar": 0,
@@ -17422,7 +17451,7 @@
         },
         {
           "scoreId": "55727",
-          "pos": 10,
+          "pos": 3,
           "name": "João Iglésias",
           "grossTotal": 281,
           "toPar": -3,
@@ -17464,7 +17493,7 @@
         },
         {
           "scoreId": "55734",
-          "pos": 11,
+          "pos": 6,
           "name": "Pedro Santos Pereira",
           "grossTotal": 284,
           "toPar": 0,
@@ -17506,7 +17535,7 @@
         },
         {
           "scoreId": "55744",
-          "pos": 12,
+          "pos": 13,
           "name": "João Setúbal",
           "grossTotal": 289,
           "toPar": 5,
@@ -17548,7 +17577,7 @@
         },
         {
           "scoreId": "55723",
-          "pos": 13,
+          "pos": 16,
           "name": "Miguel Silveira",
           "grossTotal": 294,
           "toPar": 10,
@@ -17590,7 +17619,7 @@
         },
         {
           "scoreId": "55740",
-          "pos": 14,
+          "pos": 26,
           "name": "Martim Pinto Johansen",
           "grossTotal": 305,
           "toPar": 21,
@@ -17632,7 +17661,7 @@
         },
         {
           "scoreId": "55738",
-          "pos": 15,
+          "pos": 17,
           "name": "João Maria Ivo de Carvalho",
           "grossTotal": 295,
           "toPar": 11,
@@ -17674,7 +17703,7 @@
         },
         {
           "scoreId": "55760",
-          "pos": 16,
+          "pos": 18,
           "name": "Francisco Nunes (jr)",
           "grossTotal": 298,
           "toPar": 14,
@@ -17716,7 +17745,7 @@
         },
         {
           "scoreId": "55729",
-          "pos": 18,
+          "pos": 15,
           "name": "Rodrigo Marques Santos",
           "grossTotal": 293,
           "toPar": 9,
@@ -17758,7 +17787,7 @@
         },
         {
           "scoreId": "55765",
-          "pos": 19,
+          "pos": 31,
           "name": "Rodrigo Sousa Correia",
           "grossTotal": 312,
           "toPar": 28,
@@ -17800,7 +17829,7 @@
         },
         {
           "scoreId": "55788",
-          "pos": 20,
+          "pos": 27,
           "name": "Miguel Teles de Menezes",
           "grossTotal": 306,
           "toPar": 22,
@@ -17842,7 +17871,7 @@
         },
         {
           "scoreId": "55743",
-          "pos": 21,
+          "pos": "-",
           "name": "António Teixeira e Costa",
           "grossTotal": 235,
           "toPar": 22,
@@ -17878,7 +17907,7 @@
         },
         {
           "scoreId": "55751",
-          "pos": 22,
+          "pos": 23,
           "name": "Dinis Silva Rebelo",
           "grossTotal": 303,
           "toPar": 19,
@@ -17920,7 +17949,7 @@
         },
         {
           "scoreId": "55748",
-          "pos": 23,
+          "pos": 14,
           "name": "Henrique Montenegro",
           "grossTotal": 291,
           "toPar": 7,
@@ -17962,7 +17991,7 @@
         },
         {
           "scoreId": "55771",
-          "pos": 26,
+          "pos": "-",
           "name": "João Rocha",
           "grossTotal": 236,
           "toPar": 23,
@@ -17998,7 +18027,7 @@
         },
         {
           "scoreId": "55737",
-          "pos": 28,
+          "pos": 20,
           "name": "Francisco Reis",
           "grossTotal": 300,
           "toPar": 16,
@@ -18040,7 +18069,7 @@
         },
         {
           "scoreId": "55749",
-          "pos": 29,
+          "pos": "-",
           "name": "Nuno Palmares Jr.",
           "grossTotal": 235,
           "toPar": 22,
@@ -18076,7 +18105,7 @@
         },
         {
           "scoreId": "55780",
-          "pos": 32,
+          "pos": 23,
           "name": "João Araújo",
           "grossTotal": 303,
           "toPar": 19,
@@ -18118,7 +18147,7 @@
         },
         {
           "scoreId": "55778",
-          "pos": 34,
+          "pos": "-",
           "name": "Finn Gordon",
           "grossTotal": 239,
           "toPar": 26,
@@ -18154,7 +18183,7 @@
         },
         {
           "scoreId": "55746",
-          "pos": 35,
+          "pos": 19,
           "name": "Gaspard Maes",
           "grossTotal": 299,
           "toPar": 15,
@@ -18196,7 +18225,7 @@
         },
         {
           "scoreId": "55770",
-          "pos": 37,
+          "pos": "-",
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 242,
           "toPar": 29,
@@ -18232,7 +18261,7 @@
         },
         {
           "scoreId": "55785",
-          "pos": 38,
+          "pos": "-",
           "name": "João Balixa",
           "grossTotal": 244,
           "toPar": 31,
@@ -18268,7 +18297,7 @@
         },
         {
           "scoreId": "55741",
-          "pos": 39,
+          "pos": "-",
           "name": "Tomás Afonso Araujo",
           "grossTotal": 80,
           "toPar": 9,
@@ -18292,7 +18321,7 @@
         },
         {
           "scoreId": "55757",
-          "pos": 41,
+          "pos": 25,
           "name": "Pedro Costa Alemão",
           "grossTotal": 304,
           "toPar": 20,
@@ -18334,7 +18363,7 @@
         },
         {
           "scoreId": "55761",
-          "pos": 42,
+          "pos": "-",
           "name": "André Castro Mendes",
           "grossTotal": 236,
           "toPar": 23,
@@ -18370,7 +18399,7 @@
         },
         {
           "scoreId": "55783",
-          "pos": 43,
+          "pos": "-",
           "name": "Jorge Xavier Graça Silva",
           "grossTotal": 246,
           "toPar": 33,
@@ -18406,7 +18435,7 @@
         },
         {
           "scoreId": "55773",
-          "pos": 45,
+          "pos": "-",
           "name": "Francisco Costa Mendes",
           "grossTotal": 246,
           "toPar": 33,
@@ -18442,7 +18471,7 @@
         },
         {
           "scoreId": "55774",
-          "pos": 46,
+          "pos": "-",
           "name": "William Gao",
           "grossTotal": 248,
           "toPar": 35,
@@ -18478,7 +18507,7 @@
         },
         {
           "scoreId": "55775",
-          "pos": 47,
+          "pos": "-",
           "name": "Afonso Silva Pinto",
           "grossTotal": 250,
           "toPar": 37,
@@ -18514,7 +18543,7 @@
         },
         {
           "scoreId": "55753",
-          "pos": 48,
+          "pos": 30,
           "name": "António Mendes",
           "grossTotal": 310,
           "toPar": 26,
@@ -18556,7 +18585,7 @@
         },
         {
           "scoreId": "55769",
-          "pos": 49,
+          "pos": "-",
           "name": "Gabriel Marques Guerreiro",
           "grossTotal": 242,
           "toPar": 29,
@@ -18592,7 +18621,7 @@
         },
         {
           "scoreId": "55733",
-          "pos": 50,
+          "pos": 20,
           "name": "João Crasi Alves",
           "grossTotal": 300,
           "toPar": 16,
@@ -18634,7 +18663,7 @@
         },
         {
           "scoreId": "55763",
-          "pos": 51,
+          "pos": "-",
           "name": "Gabriel Fantasia Leite",
           "grossTotal": 241,
           "toPar": 28,
@@ -18670,7 +18699,7 @@
         },
         {
           "scoreId": "55772",
-          "pos": 52,
+          "pos": "-",
           "name": "Miguel Dinis Ferreira",
           "grossTotal": 245,
           "toPar": 32,
@@ -18706,7 +18735,7 @@
         },
         {
           "scoreId": "55779",
-          "pos": 53,
+          "pos": "-",
           "name": "Afonso Guedes",
           "grossTotal": 245,
           "toPar": 32,
@@ -18742,7 +18771,7 @@
         },
         {
           "scoreId": "55776",
-          "pos": 54,
+          "pos": "-",
           "name": "Diogo Marques Lopes",
           "grossTotal": 251,
           "toPar": 38,
@@ -18778,7 +18807,7 @@
         },
         {
           "scoreId": "55782",
-          "pos": 55,
+          "pos": 31,
           "name": "Sebastiao Sardinha Saraiva",
           "grossTotal": 312,
           "toPar": 28,
@@ -18820,7 +18849,7 @@
         },
         {
           "scoreId": "55791",
-          "pos": 56,
+          "pos": "-",
           "name": "Sebastião Soares",
           "grossTotal": 253,
           "toPar": 40,
@@ -18856,7 +18885,7 @@
         },
         {
           "scoreId": "55759",
-          "pos": 58,
+          "pos": 29,
           "name": "Filipe Pinheiro",
           "grossTotal": 308,
           "toPar": 24,
@@ -18898,7 +18927,7 @@
         },
         {
           "scoreId": "55786",
-          "pos": 59,
+          "pos": "-",
           "name": "Tomás Rente",
           "grossTotal": 257,
           "toPar": 44,
@@ -18934,7 +18963,7 @@
         },
         {
           "scoreId": "55764",
-          "pos": 60,
+          "pos": "-",
           "name": "Tiago Abrantes",
           "grossTotal": 241,
           "toPar": 28,
@@ -18970,7 +18999,7 @@
         },
         {
           "scoreId": "55758",
-          "pos": 61,
+          "pos": "-",
           "name": "Dinis Silva",
           "grossTotal": 242,
           "toPar": 29,
@@ -19006,7 +19035,7 @@
         },
         {
           "scoreId": "55781",
-          "pos": 62,
+          "pos": "-",
           "name": "Duarte Soares Franco",
           "grossTotal": 249,
           "toPar": 36,
@@ -19042,7 +19071,7 @@
         },
         {
           "scoreId": "55784",
-          "pos": 63,
+          "pos": "-",
           "name": "Francisco Saraiva",
           "grossTotal": 242,
           "toPar": 29,
@@ -19078,7 +19107,7 @@
         },
         {
           "scoreId": "55756",
-          "pos": 65,
+          "pos": "-",
           "name": "Rodrigo Faria Constantino",
           "grossTotal": 242,
           "toPar": 29,
@@ -19114,7 +19143,7 @@
         },
         {
           "scoreId": "55793",
-          "pos": 66,
+          "pos": "-",
           "name": "Henrique Pereira",
           "grossTotal": 262,
           "toPar": 49,
@@ -19150,7 +19179,7 @@
         },
         {
           "scoreId": "55787",
-          "pos": 67,
+          "pos": "-",
           "name": "Afonso de Sousa Pinto",
           "grossTotal": 266,
           "toPar": 53,
@@ -19186,7 +19215,7 @@
         },
         {
           "scoreId": "55792",
-          "pos": 68,
+          "pos": "-",
           "name": "Gonçalo Maia",
           "grossTotal": 253,
           "toPar": 40,
@@ -19222,7 +19251,7 @@
         },
         {
           "scoreId": "55789",
-          "pos": 70,
+          "pos": "-",
           "name": "Raul Pazos (jr)",
           "grossTotal": 255,
           "toPar": 42,
@@ -19258,7 +19287,7 @@
         },
         {
           "scoreId": "55790",
-          "pos": 71,
+          "pos": "-",
           "name": "Tomás Lima Pinto",
           "grossTotal": 184,
           "toPar": 42,
@@ -19288,7 +19317,7 @@
         },
         {
           "scoreId": "55739",
-          "pos": "RET",
+          "pos": "-",
           "name": "André Neto Lopes",
           "grossTotal": null,
           "toPar": null,
@@ -19365,7 +19394,7 @@
         },
         {
           "scoreId": "46624",
-          "pos": 2,
+          "pos": 3,
           "name": "Luis António Silva",
           "grossTotal": 140,
           "toPar": -2,
@@ -19395,7 +19424,7 @@
         },
         {
           "scoreId": "46623",
-          "pos": 3,
+          "pos": 2,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 140,
           "toPar": -2,
@@ -19425,7 +19454,7 @@
         },
         {
           "scoreId": "46630",
-          "pos": 4,
+          "pos": 7,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 149,
           "toPar": 7,
@@ -19485,7 +19514,7 @@
         },
         {
           "scoreId": "46632",
-          "pos": 7,
+          "pos": 8,
           "name": "André Neto Lopes",
           "grossTotal": 153,
           "toPar": 11,
@@ -19515,7 +19544,7 @@
         },
         {
           "scoreId": "46625",
-          "pos": 8,
+          "pos": 5,
           "name": "João Iglésias",
           "grossTotal": 148,
           "toPar": 6,
@@ -19545,7 +19574,7 @@
         },
         {
           "scoreId": "46629",
-          "pos": 9,
+          "pos": 10,
           "name": "Santiago Dias",
           "grossTotal": 154,
           "toPar": 12,
@@ -19575,7 +19604,7 @@
         },
         {
           "scoreId": "46643",
-          "pos": 15,
+          "pos": 18,
           "name": "Teresa Ferreira",
           "grossTotal": 166,
           "toPar": 24,
@@ -19605,7 +19634,7 @@
         },
         {
           "scoreId": "46638",
-          "pos": 16,
+          "pos": 12,
           "name": "Maria Francisca Santos",
           "grossTotal": 159,
           "toPar": 17,
@@ -19635,7 +19664,7 @@
         },
         {
           "scoreId": "46631",
-          "pos": 21,
+          "pos": 20,
           "name": "Eva Silva",
           "grossTotal": 168,
           "toPar": 26,
@@ -19665,7 +19694,7 @@
         },
         {
           "scoreId": "46639",
-          "pos": 22,
+          "pos": 15,
           "name": "Maria Loureiro",
           "grossTotal": 164,
           "toPar": 22,
@@ -19695,7 +19724,7 @@
         },
         {
           "scoreId": "46654",
-          "pos": 28,
+          "pos": 24,
           "name": "Catarina Loureiro",
           "grossTotal": 185,
           "toPar": 43,
@@ -19746,7 +19775,7 @@
       "players": [
         {
           "scoreId": "27381",
-          "pos": 1,
+          "pos": 2,
           "name": "MAES,Gaspard",
           "grossTotal": 139,
           "toPar": 1,
@@ -19776,7 +19805,7 @@
         },
         {
           "scoreId": "27375",
-          "pos": 2,
+          "pos": 1,
           "name": "SANTOS PEREIRA,Pedro",
           "grossTotal": 134,
           "toPar": -4,
@@ -19836,7 +19865,7 @@
         },
         {
           "scoreId": "27374",
-          "pos": 4,
+          "pos": 5,
           "name": "OLIVEIRA,Afonso Rui",
           "grossTotal": 142,
           "toPar": 4,
@@ -19866,7 +19895,7 @@
         },
         {
           "scoreId": "27376",
-          "pos": 6,
+          "pos": 4,
           "name": "FRANCO DE SOUSA,José Miguel",
           "grossTotal": 141,
           "toPar": 3,
@@ -19896,7 +19925,7 @@
         },
         {
           "scoreId": "27372",
-          "pos": 7,
+          "pos": 6,
           "name": "MIKIRTUMOV,Konstantin",
           "grossTotal": 144,
           "toPar": 6,
@@ -19926,7 +19955,7 @@
         },
         {
           "scoreId": "27384",
-          "pos": 8,
+          "pos": 6,
           "name": "PALMARES JR.,Nuno",
           "grossTotal": 144,
           "toPar": 6,
@@ -19956,7 +19985,7 @@
         },
         {
           "scoreId": "27393",
-          "pos": 9,
+          "pos": 11,
           "name": "COSTA ALEMÃO,Pedro",
           "grossTotal": 149,
           "toPar": 11,
@@ -19986,7 +20015,7 @@
         },
         {
           "scoreId": "27383",
-          "pos": 10,
+          "pos": 12,
           "name": "MONTENEGRO,Henrique",
           "grossTotal": 150,
           "toPar": 12,
@@ -20016,7 +20045,7 @@
         },
         {
           "scoreId": "27390",
-          "pos": 11,
+          "pos": 12,
           "name": "PINHEIRO,Filipe",
           "grossTotal": 150,
           "toPar": 12,
@@ -20046,7 +20075,7 @@
         },
         {
           "scoreId": "27379",
-          "pos": 12,
+          "pos": 8,
           "name": "SETÚBAL,João",
           "grossTotal": 145,
           "toPar": 7,
@@ -20076,7 +20105,7 @@
         },
         {
           "scoreId": "27378",
-          "pos": 14,
+          "pos": 10,
           "name": "REIS,Francisco",
           "grossTotal": 148,
           "toPar": 10,
@@ -20106,7 +20135,7 @@
         },
         {
           "scoreId": "27386",
-          "pos": 15,
+          "pos": 18,
           "name": "FERREIRA,Pedro",
           "grossTotal": 154,
           "toPar": 16,
@@ -20136,7 +20165,7 @@
         },
         {
           "scoreId": "27397",
-          "pos": 16,
+          "pos": 8,
           "name": "CORREIA,Rodrigo Sousa",
           "grossTotal": 145,
           "toPar": 7,
@@ -20196,7 +20225,7 @@
         },
         {
           "scoreId": "27398",
-          "pos": 18,
+          "pos": 12,
           "name": "LI,Ruiqi",
           "grossTotal": 150,
           "toPar": 12,
@@ -20226,7 +20255,7 @@
         },
         {
           "scoreId": "27410",
-          "pos": 19,
+          "pos": 34,
           "name": "GAO,William",
           "grossTotal": 162,
           "toPar": 24,
@@ -20256,7 +20285,7 @@
         },
         {
           "scoreId": "27387",
-          "pos": 20,
+          "pos": 31,
           "name": "MENDES,António",
           "grossTotal": 161,
           "toPar": 23,
@@ -20316,7 +20345,7 @@
         },
         {
           "scoreId": "27373",
-          "pos": 26,
+          "pos": 15,
           "name": "SANTOS,Rodrigo Marques",
           "grossTotal": 152,
           "toPar": 14,
@@ -20346,7 +20375,7 @@
         },
         {
           "scoreId": "27407",
-          "pos": 27,
+          "pos": 23,
           "name": "ROCHA,João",
           "grossTotal": 156,
           "toPar": 18,
@@ -20376,7 +20405,7 @@
         },
         {
           "scoreId": "27377",
-          "pos": 28,
+          "pos": 18,
           "name": "IVO DE CARVALHO,João Maria",
           "grossTotal": 154,
           "toPar": 16,
@@ -20406,7 +20435,7 @@
         },
         {
           "scoreId": "27406",
-          "pos": 32,
+          "pos": 35,
           "name": "CASTRO FERREIRA,Ricardo",
           "grossTotal": 163,
           "toPar": 25,
@@ -20436,7 +20465,7 @@
         },
         {
           "scoreId": "27388",
-          "pos": 34,
+          "pos": 26,
           "name": "LEAL GOUVEIA,Matilde",
           "grossTotal": 158,
           "toPar": 20,
@@ -20466,7 +20495,7 @@
         },
         {
           "scoreId": "27420",
-          "pos": 35,
+          "pos": 40,
           "name": "FILIP JR,David",
           "grossTotal": 167,
           "toPar": 29,
@@ -20496,7 +20525,7 @@
         },
         {
           "scoreId": "27389",
-          "pos": 37,
+          "pos": 23,
           "name": "FARIA CONSTANTINO,Rodrigo",
           "grossTotal": 156,
           "toPar": 18,
@@ -20526,7 +20555,7 @@
         },
         {
           "scoreId": "27395",
-          "pos": 38,
+          "pos": 35,
           "name": "DEVILLERS,Paul",
           "grossTotal": 163,
           "toPar": 25,
@@ -20556,7 +20585,7 @@
         },
         {
           "scoreId": "27413",
-          "pos": 40,
+          "pos": 44,
           "name": "FRANCO,Duarte Soares",
           "grossTotal": 171,
           "toPar": 33,
@@ -20586,7 +20615,7 @@
         },
         {
           "scoreId": "27414",
-          "pos": 42,
+          "pos": 40,
           "name": "BENESI,Rafael Gonçales",
           "grossTotal": 167,
           "toPar": 29,
@@ -20646,7 +20675,7 @@
         },
         {
           "scoreId": "27419",
-          "pos": 44,
+          "pos": 49,
           "name": "CAPELLO MORAES,Eduardo",
           "grossTotal": 178,
           "toPar": 40,
@@ -20676,7 +20705,7 @@
         },
         {
           "scoreId": "27421",
-          "pos": 45,
+          "pos": 44,
           "name": "SGANZERLA,Gino Vassily",
           "grossTotal": 171,
           "toPar": 33,
@@ -20706,7 +20735,7 @@
         },
         {
           "scoreId": "27417",
-          "pos": 46,
+          "pos": 39,
           "name": "DANTAS,Ryan",
           "grossTotal": 166,
           "toPar": 28,
@@ -20736,7 +20765,7 @@
         },
         {
           "scoreId": "27416",
-          "pos": 47,
+          "pos": 38,
           "name": "TRINDADE,Clara",
           "grossTotal": 164,
           "toPar": 26,
@@ -20766,7 +20795,7 @@
         },
         {
           "scoreId": "27401",
-          "pos": 49,
+          "pos": 28,
           "name": "MORAIS,Martim Sousa de",
           "grossTotal": 160,
           "toPar": 22,
@@ -20796,7 +20825,7 @@
         },
         {
           "scoreId": "27392",
-          "pos": 56,
+          "pos": 50,
           "name": "CABRAL,Tiago",
           "grossTotal": 179,
           "toPar": 41,
@@ -20848,7 +20877,7 @@
       "players": [
         {
           "scoreId": "46504",
-          "pos": 1,
+          "pos": 2,
           "name": "Bernardo Costa Pinheiro",
           "grossTotal": 133,
           "toPar": -9,
@@ -20878,7 +20907,7 @@
         },
         {
           "scoreId": "46502",
-          "pos": 2,
+          "pos": 3,
           "name": "João Iglésias",
           "grossTotal": 137,
           "toPar": -5,
@@ -20908,7 +20937,7 @@
         },
         {
           "scoreId": "46500",
-          "pos": 3,
+          "pos": 4,
           "name": "Luis António Silva",
           "grossTotal": 138,
           "toPar": -4,
@@ -20938,7 +20967,7 @@
         },
         {
           "scoreId": "46501",
-          "pos": 5,
+          "pos": 1,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 130,
           "toPar": -12,
@@ -21028,7 +21057,7 @@
         },
         {
           "scoreId": "46511",
-          "pos": 10,
+          "pos": 12,
           "name": "Dinis Silva",
           "grossTotal": 153,
           "toPar": 11,
@@ -21058,7 +21087,7 @@
         },
         {
           "scoreId": "46506",
-          "pos": 11,
+          "pos": 8,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 150,
           "toPar": 8,
@@ -21088,7 +21117,7 @@
         },
         {
           "scoreId": "46539",
-          "pos": 17,
+          "pos": 19,
           "name": "Sebastião Soares",
           "grossTotal": 161,
           "toPar": 19,
@@ -21148,7 +21177,7 @@
         },
         {
           "scoreId": "46528",
-          "pos": 26,
+          "pos": 23,
           "name": "Afonso de Sousa Pinto",
           "grossTotal": 164,
           "toPar": 22,
@@ -21178,7 +21207,7 @@
         },
         {
           "scoreId": "46544",
-          "pos": 27,
+          "pos": 21,
           "name": "Diogo Guilherme",
           "grossTotal": 163,
           "toPar": 21,
@@ -21208,7 +21237,7 @@
         },
         {
           "scoreId": "46525",
-          "pos": 32,
+          "pos": 20,
           "name": "Francisco Saraiva",
           "grossTotal": 162,
           "toPar": 20,
@@ -21268,7 +21297,7 @@
         },
         {
           "scoreId": "46532",
-          "pos": 38,
+          "pos": 34,
           "name": "Gustavo Pinto",
           "grossTotal": 175,
           "toPar": 33,
@@ -21298,7 +21327,7 @@
         },
         {
           "scoreId": "46522",
-          "pos": 39,
+          "pos": "-",
           "name": "Miguel Teles de Menezes",
           "grossTotal": 1090,
           "toPar": 948,
@@ -21378,7 +21407,7 @@
         },
         {
           "scoreId": "55314",
-          "pos": 9,
+          "pos": 7,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 150,
           "toPar": 6,
@@ -21408,7 +21437,7 @@
         },
         {
           "scoreId": "55371",
-          "pos": 11,
+          "pos": 10,
           "name": "Francisca Rocha",
           "grossTotal": 151,
           "toPar": 7,
@@ -21438,7 +21467,7 @@
         },
         {
           "scoreId": "55335",
-          "pos": 17,
+          "pos": 15,
           "name": "Pedro Ferreira",
           "grossTotal": 154,
           "toPar": 10,
@@ -21468,7 +21497,7 @@
         },
         {
           "scoreId": "55332",
-          "pos": 26,
+          "pos": 24,
           "name": "Gaspard Maes",
           "grossTotal": 157,
           "toPar": 13,
@@ -21498,7 +21527,7 @@
         },
         {
           "scoreId": "55323",
-          "pos": 4,
+          "pos": 3,
           "name": "Afonso Rui Oliveira",
           "grossTotal": 146,
           "toPar": 2,
@@ -21528,7 +21557,7 @@
         },
         {
           "scoreId": "55374",
-          "pos": 28,
+          "pos": 27,
           "name": "Eva Silva",
           "grossTotal": 158,
           "toPar": 14,
@@ -21558,7 +21587,7 @@
         },
         {
           "scoreId": "55322",
-          "pos": 8,
+          "pos": 7,
           "name": "Santiago Dias",
           "grossTotal": 150,
           "toPar": 6,
@@ -21648,7 +21677,7 @@
         },
         {
           "scoreId": "55324",
-          "pos": 19,
+          "pos": 18,
           "name": "Francisco Reis",
           "grossTotal": 155,
           "toPar": 11,
@@ -21708,7 +21737,7 @@
         },
         {
           "scoreId": "55376",
-          "pos": 34,
+          "pos": 33,
           "name": "Laura Santos",
           "grossTotal": 162,
           "toPar": 18,
@@ -21738,7 +21767,7 @@
         },
         {
           "scoreId": "55336",
-          "pos": 16,
+          "pos": 15,
           "name": "Nuno Palmares Jr.",
           "grossTotal": 154,
           "toPar": 10,
@@ -21828,7 +21857,7 @@
         },
         {
           "scoreId": "55327",
-          "pos": 31,
+          "pos": 29,
           "name": "Martim Pinto Johansen",
           "grossTotal": 159,
           "toPar": 15,
@@ -21888,7 +21917,7 @@
         },
         {
           "scoreId": "55352",
-          "pos": 37,
+          "pos": 34,
           "name": "João Rocha",
           "grossTotal": 163,
           "toPar": 19,
@@ -21918,7 +21947,7 @@
         },
         {
           "scoreId": "55328",
-          "pos": 23,
+          "pos": 20,
           "name": "João Setúbal",
           "grossTotal": 156,
           "toPar": 12,
@@ -21978,7 +22007,7 @@
         },
         {
           "scoreId": "55315",
-          "pos": 30,
+          "pos": "-",
           "name": "João Iglésias",
           "grossTotal": 159,
           "toPar": 15,
@@ -22008,7 +22037,7 @@
         },
         {
           "scoreId": "55326",
-          "pos": 22,
+          "pos": 20,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 156,
           "toPar": 12,
@@ -22068,7 +22097,7 @@
         },
         {
           "scoreId": "55320",
-          "pos": 21,
+          "pos": 20,
           "name": "João Crasi Alves",
           "grossTotal": 156,
           "toPar": 12,
@@ -22098,7 +22127,7 @@
         },
         {
           "scoreId": "55377",
-          "pos": 14,
+          "pos": 13,
           "name": "Camila Pazos",
           "grossTotal": 153,
           "toPar": 9,
@@ -22128,7 +22157,7 @@
         },
         {
           "scoreId": "55333",
-          "pos": 25,
+          "pos": 24,
           "name": "Henrique Montenegro",
           "grossTotal": 157,
           "toPar": 13,
@@ -22158,7 +22187,7 @@
         },
         {
           "scoreId": "55375",
-          "pos": 33,
+          "pos": 31,
           "name": "Francisca Salgado",
           "grossTotal": 161,
           "toPar": 17,
@@ -22218,7 +22247,7 @@
         },
         {
           "scoreId": "55357",
-          "pos": 38,
+          "pos": 37,
           "name": "Finn Gordon",
           "grossTotal": 164,
           "toPar": 20,
@@ -22248,7 +22277,7 @@
         },
         {
           "scoreId": "55345",
-          "pos": 52,
+          "pos": 47,
           "name": "Tiago Abrantes",
           "grossTotal": 171,
           "toPar": 27,
@@ -22278,7 +22307,7 @@
         },
         {
           "scoreId": "55342",
-          "pos": 54,
+          "pos": 52,
           "name": "Rodrigo Sousa Correia",
           "grossTotal": 172,
           "toPar": 28,
@@ -22308,7 +22337,7 @@
         },
         {
           "scoreId": "55334",
-          "pos": 40,
+          "pos": 39,
           "name": "António Mendes",
           "grossTotal": 166,
           "toPar": 22,
@@ -22398,7 +22427,7 @@
         },
         {
           "scoreId": "55338",
-          "pos": 36,
+          "pos": 34,
           "name": "Rodrigo Faria Constantino",
           "grossTotal": 163,
           "toPar": 19,
@@ -22428,7 +22457,7 @@
         },
         {
           "scoreId": "55381",
-          "pos": 42,
+          "pos": 41,
           "name": "Maria Loureiro",
           "grossTotal": 167,
           "toPar": 23,
@@ -22458,7 +22487,7 @@
         },
         {
           "scoreId": "55378",
-          "pos": 53,
+          "pos": 52,
           "name": "Margarida Silva Pinto",
           "grossTotal": 172,
           "toPar": 28,
@@ -22488,7 +22517,7 @@
         },
         {
           "scoreId": "55382",
-          "pos": 60,
+          "pos": 56,
           "name": "Maria Cunha",
           "grossTotal": 175,
           "toPar": 31,
@@ -22518,7 +22547,7 @@
         },
         {
           "scoreId": "55359",
-          "pos": 51,
+          "pos": 47,
           "name": "Pedro Aires",
           "grossTotal": 171,
           "toPar": 27,
@@ -22548,7 +22577,7 @@
         },
         {
           "scoreId": "55340",
-          "pos": 47,
+          "pos": 44,
           "name": "Pedro Costa Alemão",
           "grossTotal": 170,
           "toPar": 26,
@@ -22578,7 +22607,7 @@
         },
         {
           "scoreId": "55343",
-          "pos": 35,
+          "pos": 34,
           "name": "Ashton Everest",
           "grossTotal": 163,
           "toPar": 19,
@@ -22608,7 +22637,7 @@
         },
         {
           "scoreId": "55355",
-          "pos": 62,
+          "pos": 60,
           "name": "João Araújo",
           "grossTotal": 176,
           "toPar": 32,
@@ -22638,7 +22667,7 @@
         },
         {
           "scoreId": "55379",
-          "pos": 43,
+          "pos": 42,
           "name": "Maria Francisca Santos",
           "grossTotal": 168,
           "toPar": 24,
@@ -22668,7 +22697,7 @@
         },
         {
           "scoreId": "55360",
-          "pos": 46,
+          "pos": 44,
           "name": "Jorge Xavier Graça Silva",
           "grossTotal": 170,
           "toPar": 26,
@@ -22698,7 +22727,7 @@
         },
         {
           "scoreId": "55351",
-          "pos": 50,
+          "pos": 47,
           "name": "Afonso Silva Pinto",
           "grossTotal": 171,
           "toPar": 27,
@@ -22728,7 +22757,7 @@
         },
         {
           "scoreId": "55348",
-          "pos": 59,
+          "pos": 56,
           "name": "Diogo Marques Lopes",
           "grossTotal": 175,
           "toPar": 31,
@@ -22758,7 +22787,7 @@
         },
         {
           "scoreId": "55347",
-          "pos": 39,
+          "pos": 38,
           "name": "Martim Sousa de Morais",
           "grossTotal": 165,
           "toPar": 21,
@@ -22788,7 +22817,7 @@
         },
         {
           "scoreId": "55356",
-          "pos": 49,
+          "pos": 47,
           "name": "Salvador Rodrigues",
           "grossTotal": 171,
           "toPar": 27,
@@ -22818,7 +22847,7 @@
         },
         {
           "scoreId": "55366",
-          "pos": 57,
+          "pos": 56,
           "name": "Afonso de Sousa Pinto",
           "grossTotal": 175,
           "toPar": 31,
@@ -22848,7 +22877,7 @@
         },
         {
           "scoreId": "55358",
-          "pos": 48,
+          "pos": 47,
           "name": "Sebastiao Sardinha Saraiva",
           "grossTotal": 171,
           "toPar": 27,
@@ -22878,7 +22907,7 @@
         },
         {
           "scoreId": "55383",
-          "pos": 55,
+          "pos": 54,
           "name": "Madalena Figueiredo",
           "grossTotal": 173,
           "toPar": 29,
@@ -22908,7 +22937,7 @@
         },
         {
           "scoreId": "55362",
-          "pos": 65,
+          "pos": 64,
           "name": "João Balixa",
           "grossTotal": 179,
           "toPar": 35,
@@ -22938,7 +22967,7 @@
         },
         {
           "scoreId": "55365",
-          "pos": 68,
+          "pos": 66,
           "name": "Raul Pazos (jr)",
           "grossTotal": 181,
           "toPar": 37,
@@ -22968,7 +22997,7 @@
         },
         {
           "scoreId": "55346",
-          "pos": 45,
+          "pos": 44,
           "name": "Gabriel Marques Guerreiro",
           "grossTotal": 170,
           "toPar": 26,
@@ -22998,7 +23027,7 @@
         },
         {
           "scoreId": "55384",
-          "pos": 56,
+          "pos": 55,
           "name": "Catarina Sousa Conceição",
           "grossTotal": 174,
           "toPar": 30,
@@ -23028,7 +23057,7 @@
         },
         {
           "scoreId": "55361",
-          "pos": 64,
+          "pos": 62,
           "name": "Francisco Saraiva",
           "grossTotal": 178,
           "toPar": 34,
@@ -23058,7 +23087,7 @@
         },
         {
           "scoreId": "55364",
-          "pos": 67,
+          "pos": 66,
           "name": "José Pedro Miranda",
           "grossTotal": 181,
           "toPar": 37,
@@ -23088,7 +23117,7 @@
         },
         {
           "scoreId": "55349",
-          "pos": 63,
+          "pos": 62,
           "name": "Francisco Costa Mendes",
           "grossTotal": 178,
           "toPar": 34,
@@ -23118,7 +23147,7 @@
         },
         {
           "scoreId": "55344",
-          "pos": 61,
+          "pos": 60,
           "name": "André Castro Mendes",
           "grossTotal": 176,
           "toPar": 32,
@@ -23148,7 +23177,7 @@
         },
         {
           "scoreId": "55367",
-          "pos": 69,
+          "pos": 68,
           "name": "Gonçalo Maia",
           "grossTotal": 183,
           "toPar": 39,
@@ -23178,7 +23207,7 @@
         },
         {
           "scoreId": "55370",
-          "pos": 72,
+          "pos": 71,
           "name": "Henrique Pereira",
           "grossTotal": 188,
           "toPar": 44,
@@ -23208,7 +23237,7 @@
         },
         {
           "scoreId": "55354",
-          "pos": 73,
+          "pos": 72,
           "name": "André Gonçalves",
           "grossTotal": 205,
           "toPar": 61,
@@ -23238,7 +23267,7 @@
         },
         {
           "scoreId": "55363",
-          "pos": 71,
+          "pos": 70,
           "name": "Miguel Teles de Menezes",
           "grossTotal": 186,
           "toPar": 42,
@@ -23321,7 +23350,7 @@
         },
         {
           "scoreId": "38381",
-          "pos": 3,
+          "pos": 5,
           "name": "OLIVEIRA,Afonso Rui",
           "grossTotal": 146,
           "toPar": 8,
@@ -23351,7 +23380,7 @@
         },
         {
           "scoreId": "38384",
-          "pos": 4,
+          "pos": 3,
           "name": "FRANCO DE SOUSA,José Miguel",
           "grossTotal": 142,
           "toPar": 4,
@@ -23381,7 +23410,7 @@
         },
         {
           "scoreId": "38394",
-          "pos": 5,
+          "pos": 6,
           "name": "MENDES,António",
           "grossTotal": 150,
           "toPar": 12,
@@ -23411,7 +23440,7 @@
         },
         {
           "scoreId": "38380",
-          "pos": 6,
+          "pos": 4,
           "name": "PINHEIRO,Bernardo Costa",
           "grossTotal": 145,
           "toPar": 7,
@@ -23441,7 +23470,7 @@
         },
         {
           "scoreId": "38379",
-          "pos": 7,
+          "pos": 8,
           "name": "REIS,Luciana",
           "grossTotal": 151,
           "toPar": 13,
@@ -23471,7 +23500,7 @@
         },
         {
           "scoreId": "38389",
-          "pos": 8,
+          "pos": 9,
           "name": "SILVA,Eva",
           "grossTotal": 154,
           "toPar": 16,
@@ -23501,7 +23530,7 @@
         },
         {
           "scoreId": "38393",
-          "pos": 10,
+          "pos": 22,
           "name": "SANTOS,Laura",
           "grossTotal": 163,
           "toPar": 25,
@@ -23531,7 +23560,7 @@
         },
         {
           "scoreId": "38386",
-          "pos": 12,
+          "pos": 7,
           "name": "SETÚBAL,João",
           "grossTotal": 151,
           "toPar": 13,
@@ -23561,7 +23590,7 @@
         },
         {
           "scoreId": "38383",
-          "pos": 13,
+          "pos": "-",
           "name": "REIS,Francisco",
           "grossTotal": 1074,
           "toPar": 936,
@@ -23591,7 +23620,7 @@
         },
         {
           "scoreId": "38395",
-          "pos": 15,
+          "pos": 16,
           "name": "PALMARES JR.,Nuno",
           "grossTotal": 159,
           "toPar": 21,
@@ -23621,7 +23650,7 @@
         },
         {
           "scoreId": "38391",
-          "pos": 16,
+          "pos": 15,
           "name": "FERREIRA,Pedro",
           "grossTotal": 159,
           "toPar": 21,
@@ -23651,7 +23680,7 @@
         },
         {
           "scoreId": "38388",
-          "pos": 17,
+          "pos": 14,
           "name": "IVO DE CARVALHO,João Maria",
           "grossTotal": 159,
           "toPar": 21,
@@ -23681,7 +23710,7 @@
         },
         {
           "scoreId": "38415",
-          "pos": 19,
+          "pos": 13,
           "name": "IVO DE CARVALHO,Salvador",
           "grossTotal": 158,
           "toPar": 20,
@@ -23771,7 +23800,7 @@
         },
         {
           "scoreId": "38397",
-          "pos": 26,
+          "pos": 23,
           "name": "COSTA ALEMÃO,Pedro",
           "grossTotal": 165,
           "toPar": 27,
@@ -23801,7 +23830,7 @@
         },
         {
           "scoreId": "38420",
-          "pos": 28,
+          "pos": 24,
           "name": "DANTAS,Ryan",
           "grossTotal": 168,
           "toPar": 30,
@@ -23831,7 +23860,7 @@
         },
         {
           "scoreId": "38385",
-          "pos": 29,
+          "pos": "-",
           "name": "JOHANSEN,Martim Pinto",
           "grossTotal": 1080,
           "toPar": 942,
@@ -23861,7 +23890,7 @@
         },
         {
           "scoreId": "38396",
-          "pos": 30,
+          "pos": 11,
           "name": "SILVA,Dinis",
           "grossTotal": 157,
           "toPar": 19,
@@ -23891,7 +23920,7 @@
         },
         {
           "scoreId": "38404",
-          "pos": 35,
+          "pos": 31,
           "name": "MORAIS,Martim Sousa de",
           "grossTotal": 173,
           "toPar": 35,
@@ -23921,7 +23950,7 @@
         },
         {
           "scoreId": "38425",
-          "pos": 37,
+          "pos": 29,
           "name": "GOMES,João",
           "grossTotal": 170,
           "toPar": 32,
@@ -23951,7 +23980,7 @@
         },
         {
           "scoreId": "38417",
-          "pos": 38,
+          "pos": 28,
           "name": "FRANCO,Duarte Soares",
           "grossTotal": 170,
           "toPar": 32,
@@ -23981,7 +24010,7 @@
         },
         {
           "scoreId": "38408",
-          "pos": 46,
+          "pos": 27,
           "name": "LOUREIRO,Maria",
           "grossTotal": 170,
           "toPar": 32,
@@ -24011,7 +24040,7 @@
         },
         {
           "scoreId": "38433",
-          "pos": 51,
+          "pos": 36,
           "name": "ZIYANG,Guo",
           "grossTotal": 177,
           "toPar": 39,
@@ -24041,7 +24070,7 @@
         },
         {
           "scoreId": "38464",
-          "pos": 58,
+          "pos": 46,
           "name": "VAZ PINTO,Manuel",
           "grossTotal": 191,
           "toPar": 53,
@@ -24071,7 +24100,7 @@
         },
         {
           "scoreId": "38416",
-          "pos": 63,
+          "pos": 35,
           "name": "FERNANDES,Lourenço de Castro",
           "grossTotal": 177,
           "toPar": 39,
@@ -24101,7 +24130,7 @@
         },
         {
           "scoreId": "38455",
-          "pos": 68,
+          "pos": 50,
           "name": "VALÉRIO,Catarina",
           "grossTotal": 197,
           "toPar": 59,
@@ -24183,7 +24212,7 @@
         },
         {
           "scoreId": "45850",
-          "pos": 3,
+          "pos": 4,
           "name": "João Crasi Alves",
           "grossTotal": 143,
           "toPar": 1,
@@ -24213,7 +24242,7 @@
         },
         {
           "scoreId": "45851",
-          "pos": 4,
+          "pos": 3,
           "name": "Afonso Rui Oliveira",
           "grossTotal": 140,
           "toPar": -2,
@@ -24243,7 +24272,7 @@
         },
         {
           "scoreId": "45859",
-          "pos": 5,
+          "pos": 6,
           "name": "António Mendes",
           "grossTotal": 144,
           "toPar": 2,
@@ -24273,7 +24302,7 @@
         },
         {
           "scoreId": "45860",
-          "pos": 6,
+          "pos": 8,
           "name": "Henrique Montenegro",
           "grossTotal": 145,
           "toPar": 3,
@@ -24303,7 +24332,7 @@
         },
         {
           "scoreId": "45849",
-          "pos": 7,
+          "pos": 9,
           "name": "Tomás Afonso Araujo",
           "grossTotal": 145,
           "toPar": 3,
@@ -24333,7 +24362,7 @@
         },
         {
           "scoreId": "45852",
-          "pos": 8,
+          "pos": 10,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 146,
           "toPar": 4,
@@ -24363,7 +24392,7 @@
         },
         {
           "scoreId": "45854",
-          "pos": 9,
+          "pos": 7,
           "name": "Santiago Dias",
           "grossTotal": 145,
           "toPar": 3,
@@ -24393,7 +24422,7 @@
         },
         {
           "scoreId": "45857",
-          "pos": 10,
+          "pos": 5,
           "name": "Pedro Ferreira",
           "grossTotal": 144,
           "toPar": 2,
@@ -24423,7 +24452,7 @@
         },
         {
           "scoreId": "45853",
-          "pos": 12,
+          "pos": 11,
           "name": "André Neto Lopes",
           "grossTotal": 147,
           "toPar": 5,
@@ -24453,7 +24482,7 @@
         },
         {
           "scoreId": "45858",
-          "pos": 13,
+          "pos": 17,
           "name": "Pedro Ataíde e Sá",
           "grossTotal": 155,
           "toPar": 13,
@@ -24483,7 +24512,7 @@
         },
         {
           "scoreId": "45862",
-          "pos": 14,
+          "pos": 16,
           "name": "Dinis Silva",
           "grossTotal": 151,
           "toPar": 9,
@@ -24513,7 +24542,7 @@
         },
         {
           "scoreId": "45864",
-          "pos": 18,
+          "pos": 19,
           "name": "João Santos",
           "grossTotal": 157,
           "toPar": 15,
@@ -24543,7 +24572,7 @@
         },
         {
           "scoreId": "45883",
-          "pos": 19,
+          "pos": 23,
           "name": "João Balixa",
           "grossTotal": 160,
           "toPar": 18,
@@ -24573,7 +24602,7 @@
         },
         {
           "scoreId": "45906",
-          "pos": 20,
+          "pos": 18,
           "name": "Filipe Pinheiro",
           "grossTotal": 156,
           "toPar": 14,
@@ -24663,7 +24692,7 @@
         },
         {
           "scoreId": "45881",
-          "pos": 26,
+          "pos": 32,
           "name": "António Maria Cavalinhos",
           "grossTotal": 163,
           "toPar": 21,
@@ -24693,7 +24722,7 @@
         },
         {
           "scoreId": "45882",
-          "pos": 31,
+          "pos": 45,
           "name": "Miguel Teles de Menezes",
           "grossTotal": 173,
           "toPar": 31,
@@ -24723,7 +24752,7 @@
         },
         {
           "scoreId": "45911",
-          "pos": 33,
+          "pos": 31,
           "name": "Jorge Xavier Graça Silva",
           "grossTotal": 163,
           "toPar": 21,
@@ -24753,7 +24782,7 @@
         },
         {
           "scoreId": "45889",
-          "pos": 37,
+          "pos": 29,
           "name": "Francisco Saraiva",
           "grossTotal": 163,
           "toPar": 21,
@@ -24783,7 +24812,7 @@
         },
         {
           "scoreId": "45868",
-          "pos": 39,
+          "pos": 34,
           "name": "Diogo Marques Lopes",
           "grossTotal": 164,
           "toPar": 22,
@@ -24813,7 +24842,7 @@
         },
         {
           "scoreId": "45897",
-          "pos": 40,
+          "pos": "-",
           "name": "Gustavo Pinto",
           "grossTotal": 1084,
           "toPar": 942,
@@ -24843,7 +24872,7 @@
         },
         {
           "scoreId": "45892",
-          "pos": 44,
+          "pos": 37,
           "name": "Gonçalo Maia",
           "grossTotal": 170,
           "toPar": 28,
@@ -24873,7 +24902,7 @@
         },
         {
           "scoreId": "45880",
-          "pos": 53,
+          "pos": 46,
           "name": "Tomás Rente",
           "grossTotal": 174,
           "toPar": 32,
@@ -24903,7 +24932,7 @@
         },
         {
           "scoreId": "45895",
-          "pos": 55,
+          "pos": 48,
           "name": "Raul Pazos (jr)",
           "grossTotal": 176,
           "toPar": 34,
@@ -25239,7 +25268,7 @@
       "players": [
         {
           "scoreId": "54108",
-          "pos": 1,
+          "pos": 4,
           "name": "Nuno Palmares Jr.",
           "grossTotal": 239,
           "toPar": 26,
@@ -25275,7 +25304,7 @@
         },
         {
           "scoreId": "54118",
-          "pos": 2,
+          "pos": 1,
           "name": "William Gao",
           "grossTotal": 235,
           "toPar": 22,
@@ -25311,7 +25340,7 @@
         },
         {
           "scoreId": "54106",
-          "pos": 3,
+          "pos": 2,
           "name": "Santiago Dias",
           "grossTotal": 236,
           "toPar": 23,
@@ -25347,7 +25376,7 @@
         },
         {
           "scoreId": "54107",
-          "pos": 4,
+          "pos": 7,
           "name": "Margarida Silva Pinto",
           "grossTotal": 247,
           "toPar": 34,
@@ -25383,7 +25412,7 @@
         },
         {
           "scoreId": "54123",
-          "pos": 5,
+          "pos": "-",
           "name": "Henrique Pereira",
           "grossTotal": 170,
           "toPar": 28,
@@ -25413,7 +25442,7 @@
         },
         {
           "scoreId": "54110",
-          "pos": 6,
+          "pos": 3,
           "name": "João Rocha",
           "grossTotal": 239,
           "toPar": 26,
@@ -25449,7 +25478,7 @@
         },
         {
           "scoreId": "54111",
-          "pos": 7,
+          "pos": 5,
           "name": "Francisco Nunes (jr)",
           "grossTotal": 241,
           "toPar": 28,
@@ -25485,7 +25514,7 @@
         },
         {
           "scoreId": "54113",
-          "pos": 8,
+          "pos": 10,
           "name": "David Filip Jr",
           "grossTotal": 252,
           "toPar": 39,
@@ -25521,7 +25550,7 @@
         },
         {
           "scoreId": "54116",
-          "pos": 9,
+          "pos": 6,
           "name": "Ricardo Castro Ferreira",
           "grossTotal": 246,
           "toPar": 33,
@@ -25557,7 +25586,7 @@
         },
         {
           "scoreId": "54115",
-          "pos": 10,
+          "pos": 9,
           "name": "Francisco Saraiva",
           "grossTotal": 252,
           "toPar": 39,
@@ -25593,7 +25622,7 @@
         },
         {
           "scoreId": "54129",
-          "pos": 11,
+          "pos": 13,
           "name": "Pedro Luís Fernandes",
           "grossTotal": 259,
           "toPar": 46,
@@ -25629,7 +25658,7 @@
         },
         {
           "scoreId": "54109",
-          "pos": 12,
+          "pos": "-",
           "name": "Ruiqi Li",
           "grossTotal": 165,
           "toPar": 23,
@@ -25659,7 +25688,7 @@
         },
         {
           "scoreId": "54124",
-          "pos": 13,
+          "pos": 14,
           "name": "Marc Costa",
           "grossTotal": 260,
           "toPar": 47,
@@ -25695,7 +25724,7 @@
         },
         {
           "scoreId": "54122",
-          "pos": 14,
+          "pos": 8,
           "name": "Diogo Lima",
           "grossTotal": 250,
           "toPar": 37,
@@ -25767,7 +25796,7 @@
         },
         {
           "scoreId": "54125",
-          "pos": 16,
+          "pos": 12,
           "name": "Afonso Paiva Gonçalves",
           "grossTotal": 258,
           "toPar": 45,
@@ -25803,7 +25832,7 @@
         },
         {
           "scoreId": "54133",
-          "pos": 17,
+          "pos": 16,
           "name": "Diogo Guilherme",
           "grossTotal": 269,
           "toPar": 56,
@@ -25839,7 +25868,7 @@
         },
         {
           "scoreId": "54120",
-          "pos": 18,
+          "pos": "-",
           "name": "Afonso de Sousa Pinto",
           "grossTotal": 176,
           "toPar": 34,
@@ -25869,7 +25898,7 @@
         },
         {
           "scoreId": "54130",
-          "pos": 19,
+          "pos": 18,
           "name": "Ricardo Rocha Ferreira",
           "grossTotal": 281,
           "toPar": 68,
@@ -25905,7 +25934,7 @@
         },
         {
           "scoreId": "54112",
-          "pos": 20,
+          "pos": "-",
           "name": "Tomás Rente",
           "grossTotal": 171,
           "toPar": 29,
@@ -25935,7 +25964,7 @@
         },
         {
           "scoreId": "54119",
-          "pos": 21,
+          "pos": 11,
           "name": "João Balixa",
           "grossTotal": 256,
           "toPar": 43,
@@ -25971,7 +26000,7 @@
         },
         {
           "scoreId": "54117",
-          "pos": 22,
+          "pos": "-",
           "name": "Tomás Lima Pinto",
           "grossTotal": 1183,
           "toPar": 970,
@@ -26007,7 +26036,7 @@
         },
         {
           "scoreId": "54136",
-          "pos": 23,
+          "pos": 17,
           "name": "José Maria Pereira",
           "grossTotal": 273,
           "toPar": 60,
@@ -26043,7 +26072,7 @@
         },
         {
           "scoreId": "54134",
-          "pos": 24,
+          "pos": 21,
           "name": "Madalena Policarpo",
           "grossTotal": 284,
           "toPar": 71,
@@ -26079,7 +26108,7 @@
         },
         {
           "scoreId": "54127",
-          "pos": 25,
+          "pos": "-",
           "name": "Sebastião Soares",
           "grossTotal": 194,
           "toPar": 52,
@@ -26109,7 +26138,7 @@
         },
         {
           "scoreId": "54138",
-          "pos": 26,
+          "pos": 25,
           "name": "Eduardo Rocha Ferreira",
           "grossTotal": 300,
           "toPar": 87,
@@ -26145,7 +26174,7 @@
         },
         {
           "scoreId": "54139",
-          "pos": 27,
+          "pos": 20,
           "name": "Gil Ribeiro",
           "grossTotal": 284,
           "toPar": 71,
@@ -26181,7 +26210,7 @@
         },
         {
           "scoreId": "54140",
-          "pos": 28,
+          "pos": 23,
           "name": "Ricardo Ferreira",
           "grossTotal": 295,
           "toPar": 82,
@@ -26217,7 +26246,7 @@
         },
         {
           "scoreId": "54128",
-          "pos": 28,
+          "pos": "-",
           "name": "Tomás Sarmento de Beires",
           "grossTotal": 188,
           "toPar": 46,
@@ -26247,7 +26276,7 @@
         },
         {
           "scoreId": "54121",
-          "pos": 30,
+          "pos": 19,
           "name": "Catarina Sousa Conceição",
           "grossTotal": 282,
           "toPar": 69,
@@ -26283,7 +26312,7 @@
         },
         {
           "scoreId": "54135",
-          "pos": 31,
+          "pos": 22,
           "name": "Catarina Loureiro",
           "grossTotal": 290,
           "toPar": 77,
@@ -26319,7 +26348,7 @@
         },
         {
           "scoreId": "54137",
-          "pos": 32,
+          "pos": 24,
           "name": "João Pedro Frade",
           "grossTotal": 299,
           "toPar": 86,
@@ -26355,7 +26384,7 @@
         },
         {
           "scoreId": "54132",
-          "pos": 33,
+          "pos": 26,
           "name": "Gil Martins Gonçalves",
           "grossTotal": 305,
           "toPar": 92,
@@ -26391,7 +26420,7 @@
         },
         {
           "scoreId": "54143",
-          "pos": 34,
+          "pos": 30,
           "name": "Diogo Vaz Pinto Jr.",
           "grossTotal": 319,
           "toPar": 106,
@@ -26427,7 +26456,7 @@
         },
         {
           "scoreId": "54145",
-          "pos": 35,
+          "pos": 29,
           "name": "Beatriz Mendes",
           "grossTotal": 317,
           "toPar": 104,
@@ -26463,7 +26492,7 @@
         },
         {
           "scoreId": "54146",
-          "pos": 36,
+          "pos": 33,
           "name": "Filipe Delicado",
           "grossTotal": 328,
           "toPar": 115,
@@ -26499,7 +26528,7 @@
         },
         {
           "scoreId": "54149",
-          "pos": 37,
+          "pos": 31,
           "name": "Mário Novaes Moura",
           "grossTotal": 325,
           "toPar": 112,
@@ -26535,7 +26564,7 @@
         },
         {
           "scoreId": "54131",
-          "pos": 38,
+          "pos": 28,
           "name": "Catarina Valério",
           "grossTotal": 311,
           "toPar": 98,
@@ -26571,7 +26600,7 @@
         },
         {
           "scoreId": "54142",
-          "pos": 39,
+          "pos": 32,
           "name": "Maksim Mutalapov",
           "grossTotal": 326,
           "toPar": 113,
@@ -26607,7 +26636,7 @@
         },
         {
           "scoreId": "54144",
-          "pos": 40,
+          "pos": 34,
           "name": "David Stocksreiter Ferreira",
           "grossTotal": 334,
           "toPar": 121,
@@ -26643,7 +26672,7 @@
         },
         {
           "scoreId": "54126",
-          "pos": 41,
+          "pos": 27,
           "name": "Guido Martins Gonçalves",
           "grossTotal": 309,
           "toPar": 96,
@@ -26679,7 +26708,7 @@
         },
         {
           "scoreId": "54148",
-          "pos": 42,
+          "pos": 35,
           "name": "Guilherme Pereira",
           "grossTotal": 344,
           "toPar": 131,
@@ -26715,7 +26744,7 @@
         },
         {
           "scoreId": "54196",
-          "pos": 43,
+          "pos": 36,
           "name": "Vicente Poeira",
           "grossTotal": 348,
           "toPar": 135,
@@ -26751,7 +26780,7 @@
         },
         {
           "scoreId": "54147",
-          "pos": 44,
+          "pos": "-",
           "name": "Miguel Silva",
           "grossTotal": 254,
           "toPar": 112,
@@ -26781,7 +26810,7 @@
         },
         {
           "scoreId": "54154",
-          "pos": 1,
+          "pos": 2,
           "name": "Francisco Reis",
           "grossTotal": 227,
           "toPar": 14,
@@ -26817,7 +26846,7 @@
         },
         {
           "scoreId": "54157",
-          "pos": 1,
+          "pos": 5,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 238,
           "toPar": 25,
@@ -26853,7 +26882,7 @@
         },
         {
           "scoreId": "54159",
-          "pos": 3,
+          "pos": "-",
           "name": "Gaspard Maes",
           "grossTotal": 158,
           "toPar": 16,
@@ -26883,7 +26912,7 @@
         },
         {
           "scoreId": "54155",
-          "pos": 4,
+          "pos": 3,
           "name": "Pedro Ferreira",
           "grossTotal": 232,
           "toPar": 19,
@@ -26919,7 +26948,7 @@
         },
         {
           "scoreId": "54156",
-          "pos": 5,
+          "pos": 4,
           "name": "João Setúbal",
           "grossTotal": 234,
           "toPar": 21,
@@ -26955,7 +26984,7 @@
         },
         {
           "scoreId": "54197",
-          "pos": 5,
+          "pos": "-",
           "name": "Henrique Montenegro",
           "grossTotal": 156,
           "toPar": 14,
@@ -27021,7 +27050,7 @@
         },
         {
           "scoreId": "54150",
-          "pos": 7,
+          "pos": 1,
           "name": "Luis António Silva",
           "grossTotal": 221,
           "toPar": 8,
@@ -27057,7 +27086,7 @@
         },
         {
           "scoreId": "54151",
-          "pos": 9,
+          "pos": 11,
           "name": "João Maria Ivo de Carvalho",
           "grossTotal": 253,
           "toPar": 40,
@@ -27093,7 +27122,7 @@
         },
         {
           "scoreId": "54160",
-          "pos": 9,
+          "pos": "-",
           "name": "Paul Devillers",
           "grossTotal": 169,
           "toPar": 27,
@@ -27123,7 +27152,7 @@
         },
         {
           "scoreId": "54152",
-          "pos": 9,
+          "pos": 6,
           "name": "Francisca Ferreira da Costa",
           "grossTotal": 239,
           "toPar": 26,
@@ -27159,7 +27188,7 @@
         },
         {
           "scoreId": "54166",
-          "pos": 12,
+          "pos": 8,
           "name": "Pedro Costa Alemão",
           "grossTotal": 247,
           "toPar": 34,
@@ -27231,7 +27260,7 @@
         },
         {
           "scoreId": "54173",
-          "pos": 14,
+          "pos": 15,
           "name": "Henrique Almeida da Silva",
           "grossTotal": 256,
           "toPar": 43,
@@ -27267,7 +27296,7 @@
         },
         {
           "scoreId": "54179",
-          "pos": 14,
+          "pos": 9,
           "name": "Jorge Xavier Graça Silva",
           "grossTotal": 248,
           "toPar": 35,
@@ -27303,7 +27332,7 @@
         },
         {
           "scoreId": "54164",
-          "pos": 16,
+          "pos": 18,
           "name": "Diogo Sequeira",
           "grossTotal": 263,
           "toPar": 50,
@@ -27339,7 +27368,7 @@
         },
         {
           "scoreId": "54182",
-          "pos": 17,
+          "pos": 15,
           "name": "Jack Murtagh",
           "grossTotal": 256,
           "toPar": 43,
@@ -27375,7 +27404,7 @@
         },
         {
           "scoreId": "54167",
-          "pos": 18,
+          "pos": 11,
           "name": "Gabriel Marques Guerreiro",
           "grossTotal": 253,
           "toPar": 40,
@@ -27411,7 +27440,7 @@
         },
         {
           "scoreId": "54163",
-          "pos": 19,
+          "pos": 17,
           "name": "Rodrigo Sousa Correia",
           "grossTotal": 259,
           "toPar": 46,
@@ -27447,7 +27476,7 @@
         },
         {
           "scoreId": "54165",
-          "pos": 19,
+          "pos": 14,
           "name": "Angelina Gao",
           "grossTotal": 255,
           "toPar": 42,
@@ -27483,7 +27512,7 @@
         },
         {
           "scoreId": "54169",
-          "pos": 19,
+          "pos": 21,
           "name": "Maria Cunha",
           "grossTotal": 267,
           "toPar": 54,
@@ -27519,7 +27548,7 @@
         },
         {
           "scoreId": "54180",
-          "pos": 22,
+          "pos": "-",
           "name": "Clara Trindade",
           "grossTotal": 192,
           "toPar": 50,
@@ -27549,7 +27578,7 @@
         },
         {
           "scoreId": "54194",
-          "pos": 22,
+          "pos": "-",
           "name": "Reuben Thapa",
           "grossTotal": 168,
           "toPar": 26,
@@ -27579,7 +27608,7 @@
         },
         {
           "scoreId": "54175",
-          "pos": 24,
+          "pos": 21,
           "name": "André Gonçalves",
           "grossTotal": 267,
           "toPar": 54,
@@ -27615,7 +27644,7 @@
         },
         {
           "scoreId": "54162",
-          "pos": 24,
+          "pos": 10,
           "name": "Filipe Pinheiro",
           "grossTotal": 252,
           "toPar": 39,
@@ -27651,7 +27680,7 @@
         },
         {
           "scoreId": "54174",
-          "pos": 26,
+          "pos": 21,
           "name": "Teresa Ferreira",
           "grossTotal": 267,
           "toPar": 54,
@@ -27687,7 +27716,7 @@
         },
         {
           "scoreId": "54177",
-          "pos": 26,
+          "pos": 25,
           "name": "José Pedro Miranda",
           "grossTotal": 270,
           "toPar": 57,
@@ -27723,7 +27752,7 @@
         },
         {
           "scoreId": "54161",
-          "pos": 28,
+          "pos": 25,
           "name": "Camila Pazos",
           "grossTotal": 270,
           "toPar": 57,
@@ -27759,7 +27788,7 @@
         },
         {
           "scoreId": "54170",
-          "pos": 28,
+          "pos": "-",
           "name": "Afonso Silva Pinto",
           "grossTotal": 185,
           "toPar": 43,
@@ -27789,7 +27818,7 @@
         },
         {
           "scoreId": "54176",
-          "pos": 30,
+          "pos": "-",
           "name": "Ryan Dantas",
           "grossTotal": 178,
           "toPar": 36,
@@ -27819,7 +27848,7 @@
         },
         {
           "scoreId": "54186",
-          "pos": 31,
+          "pos": 20,
           "name": "André Von Hafe",
           "grossTotal": 265,
           "toPar": 52,
@@ -27855,7 +27884,7 @@
         },
         {
           "scoreId": "54171",
-          "pos": 31,
+          "pos": "-",
           "name": "Maria Loureiro",
           "grossTotal": 185,
           "toPar": 43,
@@ -27885,7 +27914,7 @@
         },
         {
           "scoreId": "54172",
-          "pos": 31,
+          "pos": 18,
           "name": "Salvador Rodrigues",
           "grossTotal": 263,
           "toPar": 50,
@@ -27921,7 +27950,7 @@
         },
         {
           "scoreId": "54187",
-          "pos": 31,
+          "pos": 24,
           "name": "Manuel Rouco Castro",
           "grossTotal": 268,
           "toPar": 55,
@@ -27957,7 +27986,7 @@
         },
         {
           "scoreId": "54168",
-          "pos": 35,
+          "pos": "-",
           "name": "Maria Francisca Santos",
           "grossTotal": 188,
           "toPar": 46,
@@ -27987,7 +28016,7 @@
         },
         {
           "scoreId": "54178",
-          "pos": 36,
+          "pos": 27,
           "name": "Madalena Alexandra Van Zeller",
           "grossTotal": 277,
           "toPar": 64,
@@ -28023,7 +28052,7 @@
         },
         {
           "scoreId": "54190",
-          "pos": 37,
+          "pos": 29,
           "name": "Manuel Vaz Pinto",
           "grossTotal": 300,
           "toPar": 87,
@@ -28059,7 +28088,7 @@
         },
         {
           "scoreId": "54184",
-          "pos": 38,
+          "pos": 28,
           "name": "Ana Bianchi",
           "grossTotal": 294,
           "toPar": 81,
@@ -28095,7 +28124,7 @@
         },
         {
           "scoreId": "54188",
-          "pos": 38,
+          "pos": "-",
           "name": "Afonso Poiarez",
           "grossTotal": 202,
           "toPar": 60,
@@ -28125,7 +28154,7 @@
         },
         {
           "scoreId": "54189",
-          "pos": 40,
+          "pos": 30,
           "name": "Francisca Vilela",
           "grossTotal": 306,
           "toPar": 93,
@@ -28161,7 +28190,7 @@
         },
         {
           "scoreId": "54192",
-          "pos": 41,
+          "pos": 32,
           "name": "Salvador Paulo Rodrigues",
           "grossTotal": 335,
           "toPar": 122,
@@ -28197,7 +28226,7 @@
         },
         {
           "scoreId": "54185",
-          "pos": 42,
+          "pos": "-",
           "name": "Maria Fonseca Azevedo",
           "grossTotal": 216,
           "toPar": 74,
@@ -28227,7 +28256,7 @@
         },
         {
           "scoreId": "54195",
-          "pos": 42,
+          "pos": 31,
           "name": "Tomás Valadão",
           "grossTotal": 326,
           "toPar": 113,
@@ -28263,7 +28292,7 @@
         },
         {
           "scoreId": "54198",
-          "pos": 44,
+          "pos": "-",
           "name": "João Lucas Fagundes",
           "grossTotal": 223,
           "toPar": 81,
@@ -28898,7 +28927,7 @@
       "players": [
         {
           "scoreId": "26749",
-          "pos": 1,
+          "pos": "-",
           "name": "MIKIRTUMOV,Konstantin",
           "grossTotal": 1071,
           "toPar": 933,
@@ -28958,7 +28987,7 @@
         },
         {
           "scoreId": "26748",
-          "pos": 3,
+          "pos": 1,
           "name": "FRANCO DE SOUSA,José Miguel",
           "grossTotal": 144,
           "toPar": 6,
@@ -28988,7 +29017,7 @@
         },
         {
           "scoreId": "26801",
-          "pos": 9,
+          "pos": 21,
           "name": "ZIYANG,Guo",
           "grossTotal": 174,
           "toPar": 36,
@@ -29018,7 +29047,7 @@
         },
         {
           "scoreId": "26752",
-          "pos": 12,
+          "pos": 16,
           "name": "THAPA,Reuben",
           "grossTotal": 167,
           "toPar": 29,
@@ -29048,7 +29077,7 @@
         },
         {
           "scoreId": "26754",
-          "pos": 13,
+          "pos": 3,
           "name": "LI,Ruiqi",
           "grossTotal": 154,
           "toPar": 16,
@@ -29078,7 +29107,7 @@
         },
         {
           "scoreId": "26753",
-          "pos": 17,
+          "pos": 11,
           "name": "COSTA ALEMÃO,Pedro",
           "grossTotal": 163,
           "toPar": 25,
@@ -29108,7 +29137,7 @@
         },
         {
           "scoreId": "26759",
-          "pos": 18,
+          "pos": 12,
           "name": "ROCHA,João",
           "grossTotal": 164,
           "toPar": 26,
@@ -29138,7 +29167,7 @@
         },
         {
           "scoreId": "26751",
-          "pos": 20,
+          "pos": 8,
           "name": "DEVILLERS,Paul",
           "grossTotal": 161,
           "toPar": 23,
@@ -29198,7 +29227,7 @@
         },
         {
           "scoreId": "26766",
-          "pos": 23,
+          "pos": 19,
           "name": "IVO DE CARVALHO,Salvador",
           "grossTotal": 171,
           "toPar": 33,
@@ -29228,7 +29257,7 @@
         },
         {
           "scoreId": "26777",
-          "pos": 30,
+          "pos": 31,
           "name": "ABREU,Henrique",
           "grossTotal": 198,
           "toPar": 60,
@@ -29258,7 +29287,7 @@
         },
         {
           "scoreId": "26791",
-          "pos": 39,
+          "pos": "-",
           "name": "D OREY,António Seruya",
           "grossTotal": 1114,
           "toPar": 976,
@@ -29288,7 +29317,7 @@
         },
         {
           "scoreId": "26761",
-          "pos": "ND",
+          "pos": "-",
           "name": "BENESI,Rafael Gonçales",
           "grossTotal": null,
           "toPar": null,
@@ -29333,7 +29362,7 @@
       "players": [
         {
           "scoreId": "30552",
-          "pos": 3,
+          "pos": 2,
           "name": "João Setúbal",
           "grossTotal": 218,
           "toPar": 2,
@@ -29369,7 +29398,7 @@
         },
         {
           "scoreId": "30553",
-          "pos": 5,
+          "pos": 4,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 223,
           "toPar": 7,
@@ -29405,7 +29434,7 @@
         },
         {
           "scoreId": "30559",
-          "pos": 9,
+          "pos": 14,
           "name": "Cooper Britton",
           "grossTotal": 251,
           "toPar": 35,
@@ -29441,7 +29470,7 @@
         },
         {
           "scoreId": "30549",
-          "pos": 14,
+          "pos": 6,
           "name": "Callum Pearce",
           "grossTotal": 230,
           "toPar": 14,
@@ -29477,7 +29506,7 @@
         },
         {
           "scoreId": "30558",
-          "pos": 19,
+          "pos": 18,
           "name": "Morgan Inozentsev",
           "grossTotal": 277,
           "toPar": 61,
@@ -29563,7 +29592,7 @@
         },
         {
           "scoreId": "53951",
-          "pos": 6,
+          "pos": 5,
           "name": "João Setúbal",
           "grossTotal": 149,
           "toPar": 5,
@@ -29653,7 +29682,7 @@
         },
         {
           "scoreId": "54003",
-          "pos": 16,
+          "pos": 15,
           "name": "Francisca Salgado",
           "grossTotal": 156,
           "toPar": 12,
@@ -29683,7 +29712,7 @@
         },
         {
           "scoreId": "53954",
-          "pos": 17,
+          "pos": 15,
           "name": "Santiago Dias",
           "grossTotal": 156,
           "toPar": 12,
@@ -29713,7 +29742,7 @@
         },
         {
           "scoreId": "53973",
-          "pos": 19,
+          "pos": 18,
           "name": "Brooks Barker",
           "grossTotal": 157,
           "toPar": 13,
@@ -29743,7 +29772,7 @@
         },
         {
           "scoreId": "53963",
-          "pos": 21,
+          "pos": 20,
           "name": "Ethan Prybys Orton",
           "grossTotal": 158,
           "toPar": 14,
@@ -29773,7 +29802,7 @@
         },
         {
           "scoreId": "54002",
-          "pos": 22,
+          "pos": 20,
           "name": "Francisca Ferreira da Costa",
           "grossTotal": 158,
           "toPar": 14,
@@ -29803,7 +29832,7 @@
         },
         {
           "scoreId": "53982",
-          "pos": 36,
+          "pos": 34,
           "name": "Martim Sousa de Morais",
           "grossTotal": 164,
           "toPar": 20,
@@ -29833,7 +29862,7 @@
         },
         {
           "scoreId": "53950",
-          "pos": 14,
+          "pos": 13,
           "name": "Pedro Ferreira",
           "grossTotal": 155,
           "toPar": 11,
@@ -29863,7 +29892,7 @@
         },
         {
           "scoreId": "53944",
-          "pos": 12,
+          "pos": 10,
           "name": "Gabriel Sardo",
           "grossTotal": 154,
           "toPar": 10,
@@ -29923,7 +29952,7 @@
         },
         {
           "scoreId": "53974",
-          "pos": 31,
+          "pos": 28,
           "name": "Nuno Palmares Jr.",
           "grossTotal": 162,
           "toPar": 18,
@@ -29953,7 +29982,7 @@
         },
         {
           "scoreId": "54010",
-          "pos": 30,
+          "pos": 28,
           "name": "Ruiqi Li",
           "grossTotal": 162,
           "toPar": 18,
@@ -30013,7 +30042,7 @@
         },
         {
           "scoreId": "53955",
-          "pos": 11,
+          "pos": 10,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 154,
           "toPar": 10,
@@ -30043,7 +30072,7 @@
         },
         {
           "scoreId": "53956",
-          "pos": 24,
+          "pos": 23,
           "name": "Rodrigo Faria Constantino",
           "grossTotal": 159,
           "toPar": 15,
@@ -30073,7 +30102,7 @@
         },
         {
           "scoreId": "53976",
-          "pos": 26,
+          "pos": 25,
           "name": "Tiago Abrantes",
           "grossTotal": 160,
           "toPar": 16,
@@ -30133,7 +30162,7 @@
         },
         {
           "scoreId": "53949",
-          "pos": 29,
+          "pos": 28,
           "name": "Francisco Reis",
           "grossTotal": 162,
           "toPar": 18,
@@ -30253,7 +30282,7 @@
         },
         {
           "scoreId": "54004",
-          "pos": 42,
+          "pos": 38,
           "name": "Eva Silva",
           "grossTotal": 166,
           "toPar": 22,
@@ -30283,7 +30312,7 @@
         },
         {
           "scoreId": "54011",
-          "pos": 41,
+          "pos": 38,
           "name": "Maria Francisca Santos",
           "grossTotal": 166,
           "toPar": 22,
@@ -30313,7 +30342,7 @@
         },
         {
           "scoreId": "53966",
-          "pos": 48,
+          "pos": 45,
           "name": "Matteo Balzer",
           "grossTotal": 168,
           "toPar": 24,
@@ -30373,7 +30402,7 @@
         },
         {
           "scoreId": "54005",
-          "pos": 35,
+          "pos": 34,
           "name": "Laura Santos",
           "grossTotal": 164,
           "toPar": 20,
@@ -30403,7 +30432,7 @@
         },
         {
           "scoreId": "53972",
-          "pos": 33,
+          "pos": 32,
           "name": "Pedro Costa Alemão",
           "grossTotal": 163,
           "toPar": 19,
@@ -30433,7 +30462,7 @@
         },
         {
           "scoreId": "54020",
-          "pos": 53,
+          "pos": 50,
           "name": "Duarte Soares Franco",
           "grossTotal": 170,
           "toPar": 26,
@@ -30463,7 +30492,7 @@
         },
         {
           "scoreId": "54007",
-          "pos": 40,
+          "pos": 38,
           "name": "Matilde Leal Gouveia",
           "grossTotal": 166,
           "toPar": 22,
@@ -30493,7 +30522,7 @@
         },
         {
           "scoreId": "53967",
-          "pos": 47,
+          "pos": 45,
           "name": "Rodrigo Sousa Correia",
           "grossTotal": 168,
           "toPar": 24,
@@ -30553,7 +30582,7 @@
         },
         {
           "scoreId": "54013",
-          "pos": 52,
+          "pos": 50,
           "name": "Maria Cunha",
           "grossTotal": 170,
           "toPar": 26,
@@ -30583,7 +30612,7 @@
         },
         {
           "scoreId": "54008",
-          "pos": 56,
+          "pos": 55,
           "name": "Angelina Gao",
           "grossTotal": 172,
           "toPar": 28,
@@ -30613,7 +30642,7 @@
         },
         {
           "scoreId": "53995",
-          "pos": 68,
+          "pos": 60,
           "name": "José Pedro Miranda",
           "grossTotal": 174,
           "toPar": 30,
@@ -30643,7 +30672,7 @@
         },
         {
           "scoreId": "54016",
-          "pos": 67,
+          "pos": 60,
           "name": "Sabrina Ribeiro Crisóstomo",
           "grossTotal": 174,
           "toPar": 30,
@@ -30673,7 +30702,7 @@
         },
         {
           "scoreId": "54023",
-          "pos": 66,
+          "pos": 60,
           "name": "Jack Murtagh",
           "grossTotal": 174,
           "toPar": 30,
@@ -30703,7 +30732,7 @@
         },
         {
           "scoreId": "53983",
-          "pos": 39,
+          "pos": 38,
           "name": "Francisco Costa Mendes",
           "grossTotal": 166,
           "toPar": 22,
@@ -30883,7 +30912,7 @@
         },
         {
           "scoreId": "53977",
-          "pos": 44,
+          "pos": 43,
           "name": "Gabriel Marques Guerreiro",
           "grossTotal": 167,
           "toPar": 23,
@@ -30913,7 +30942,7 @@
         },
         {
           "scoreId": "53990",
-          "pos": 60,
+          "pos": 57,
           "name": "João Araújo",
           "grossTotal": 173,
           "toPar": 29,
@@ -30943,7 +30972,7 @@
         },
         {
           "scoreId": "53996",
-          "pos": 65,
+          "pos": 60,
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 174,
           "toPar": 30,
@@ -30973,7 +31002,7 @@
         },
         {
           "scoreId": "53968",
-          "pos": 46,
+          "pos": 45,
           "name": "Dinis Silva",
           "grossTotal": 168,
           "toPar": 24,
@@ -31003,7 +31032,7 @@
         },
         {
           "scoreId": "53987",
-          "pos": 59,
+          "pos": 57,
           "name": "Henrique Almeida da Silva",
           "grossTotal": 173,
           "toPar": 29,
@@ -31063,7 +31092,7 @@
         },
         {
           "scoreId": "54009",
-          "pos": 63,
+          "pos": 60,
           "name": "Margarida Silva Pinto",
           "grossTotal": 174,
           "toPar": 30,
@@ -31093,7 +31122,7 @@
         },
         {
           "scoreId": "53986",
-          "pos": 64,
+          "pos": 60,
           "name": "Salvador Rodrigues",
           "grossTotal": 174,
           "toPar": 30,
@@ -31153,7 +31182,7 @@
         },
         {
           "scoreId": "53964",
-          "pos": 71,
+          "pos": 69,
           "name": "João Santos",
           "grossTotal": 177,
           "toPar": 33,
@@ -31183,7 +31212,7 @@
         },
         {
           "scoreId": "53985",
-          "pos": 62,
+          "pos": 60,
           "name": "Tomás Rente",
           "grossTotal": 174,
           "toPar": 30,
@@ -31213,7 +31242,7 @@
         },
         {
           "scoreId": "54015",
-          "pos": 78,
+          "pos": 76,
           "name": "Madalena Alexandra Van Zeller",
           "grossTotal": 184,
           "toPar": 40,
@@ -31273,7 +31302,7 @@
         },
         {
           "scoreId": "53994",
-          "pos": 73,
+          "pos": 72,
           "name": "Ryan Dantas",
           "grossTotal": 179,
           "toPar": 35,
@@ -31303,7 +31332,7 @@
         },
         {
           "scoreId": "54022",
-          "pos": 81,
+          "pos": 79,
           "name": "Tomás Lima Pinto",
           "grossTotal": 187,
           "toPar": 43,
@@ -31363,7 +31392,7 @@
         },
         {
           "scoreId": "53979",
-          "pos": 58,
+          "pos": 57,
           "name": "Diogo Marques Lopes",
           "grossTotal": 173,
           "toPar": 29,
@@ -31393,7 +31422,7 @@
         },
         {
           "scoreId": "54017",
-          "pos": 69,
+          "pos": 68,
           "name": "Clara Trindade",
           "grossTotal": 175,
           "toPar": 31,
@@ -31423,7 +31452,7 @@
         },
         {
           "scoreId": "53997",
-          "pos": 70,
+          "pos": 69,
           "name": "Francisco Saraiva",
           "grossTotal": 177,
           "toPar": 33,
@@ -31453,7 +31482,7 @@
         },
         {
           "scoreId": "54014",
-          "pos": 61,
+          "pos": 60,
           "name": "Maria Loureiro",
           "grossTotal": 174,
           "toPar": 30,
@@ -31483,7 +31512,7 @@
         },
         {
           "scoreId": "54006",
-          "pos": 76,
+          "pos": 75,
           "name": "Rafaela Pinto",
           "grossTotal": 183,
           "toPar": 39,
@@ -31513,7 +31542,7 @@
         },
         {
           "scoreId": "54019",
-          "pos": 75,
+          "pos": 74,
           "name": "Catarina Sousa Conceição",
           "grossTotal": 182,
           "toPar": 38,
@@ -31543,7 +31572,7 @@
         },
         {
           "scoreId": "53989",
-          "pos": 79,
+          "pos": 78,
           "name": "Rafael Gonçales Benesi",
           "grossTotal": 185,
           "toPar": 41,
@@ -31573,7 +31602,7 @@
         },
         {
           "scoreId": "54021",
-          "pos": 82,
+          "pos": 81,
           "name": "William Gao",
           "grossTotal": 189,
           "toPar": 45,
@@ -31603,7 +31632,7 @@
         },
         {
           "scoreId": "53980",
-          "pos": 77,
+          "pos": 76,
           "name": "Afonso Silva Pinto",
           "grossTotal": 184,
           "toPar": 40,
@@ -31633,7 +31662,7 @@
         },
         {
           "scoreId": "53969",
-          "pos": "ND",
+          "pos": "-",
           "name": "Diogo Sequeira",
           "grossTotal": null,
           "toPar": null,
@@ -31740,7 +31769,7 @@
         },
         {
           "scoreId": "27418",
-          "pos": 3,
+          "pos": 6,
           "name": "Tomás Lima Pinto",
           "grossTotal": 166,
           "toPar": 22,
@@ -31800,7 +31829,7 @@
         },
         {
           "scoreId": "27416",
-          "pos": 5,
+          "pos": 8,
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 168,
           "toPar": 24,
@@ -31830,7 +31859,7 @@
         },
         {
           "scoreId": "27417",
-          "pos": 6,
+          "pos": 9,
           "name": "William Gao",
           "grossTotal": 170,
           "toPar": 26,
@@ -31890,7 +31919,7 @@
         },
         {
           "scoreId": "27412",
-          "pos": 8,
+          "pos": 3,
           "name": "Seb Toft",
           "grossTotal": 161,
           "toPar": 17,
@@ -31920,7 +31949,7 @@
         },
         {
           "scoreId": "27419",
-          "pos": 10,
+          "pos": 11,
           "name": "Afonso de Sousa Pinto",
           "grossTotal": 175,
           "toPar": 31,
@@ -31950,7 +31979,7 @@
         },
         {
           "scoreId": "27421",
-          "pos": 11,
+          "pos": 10,
           "name": "José Silva",
           "grossTotal": 173,
           "toPar": 29,
@@ -32091,7 +32120,7 @@
       "players": [
         {
           "scoreId": "27379",
-          "pos": 1,
+          "pos": 5,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 225,
           "toPar": 9,
@@ -32127,7 +32156,7 @@
         },
         {
           "scoreId": "27378",
-          "pos": 2,
+          "pos": 3,
           "name": "Francisco Reis",
           "grossTotal": 222,
           "toPar": 6,
@@ -32163,7 +32192,7 @@
         },
         {
           "scoreId": "27376",
-          "pos": 3,
+          "pos": 1,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 206,
           "toPar": -10,
@@ -32199,7 +32228,7 @@
         },
         {
           "scoreId": "27375",
-          "pos": 4,
+          "pos": "-",
           "name": "João Crasi Alves",
           "grossTotal": 1148,
           "toPar": 932,
@@ -32235,7 +32264,7 @@
         },
         {
           "scoreId": "27385",
-          "pos": 5,
+          "pos": 4,
           "name": "Ethan Prybys Orton",
           "grossTotal": 224,
           "toPar": 8,
@@ -32271,7 +32300,7 @@
         },
         {
           "scoreId": "27380",
-          "pos": 6,
+          "pos": 13,
           "name": "Santiago Dias",
           "grossTotal": 241,
           "toPar": 25,
@@ -32307,7 +32336,7 @@
         },
         {
           "scoreId": "27374",
-          "pos": 7,
+          "pos": 2,
           "name": "João Maria Ivo de Carvalho",
           "grossTotal": 221,
           "toPar": 5,
@@ -32343,7 +32372,7 @@
         },
         {
           "scoreId": "27377",
-          "pos": 8,
+          "pos": 6,
           "name": "Martim Pinto Johansen",
           "grossTotal": 227,
           "toPar": 11,
@@ -32379,7 +32408,7 @@
         },
         {
           "scoreId": "27387",
-          "pos": 10,
+          "pos": 9,
           "name": "Pedro Costa Alemão",
           "grossTotal": 236,
           "toPar": 20,
@@ -32415,7 +32444,7 @@
         },
         {
           "scoreId": "27397",
-          "pos": 11,
+          "pos": 15,
           "name": "Angelina Gao",
           "grossTotal": 251,
           "toPar": 35,
@@ -32451,7 +32480,7 @@
         },
         {
           "scoreId": "27381",
-          "pos": 12,
+          "pos": 11,
           "name": "Rodrigo Sousa Correia",
           "grossTotal": 239,
           "toPar": 23,
@@ -32487,7 +32516,7 @@
         },
         {
           "scoreId": "27383",
-          "pos": 13,
+          "pos": 12,
           "name": "Dinis Silva",
           "grossTotal": 241,
           "toPar": 25,
@@ -32523,7 +32552,7 @@
         },
         {
           "scoreId": "27382",
-          "pos": 14,
+          "pos": 8,
           "name": "Filipe Pinheiro",
           "grossTotal": 236,
           "toPar": 20,
@@ -32559,7 +32588,7 @@
         },
         {
           "scoreId": "27390",
-          "pos": 15,
+          "pos": 19,
           "name": "Ryan Dantas",
           "grossTotal": 264,
           "toPar": 48,
@@ -32595,7 +32624,7 @@
         },
         {
           "scoreId": "27386",
-          "pos": 16,
+          "pos": 10,
           "name": "Matteo Balzer",
           "grossTotal": 237,
           "toPar": 21,
@@ -32631,7 +32660,7 @@
         },
         {
           "scoreId": "27407",
-          "pos": 17,
+          "pos": 20,
           "name": "Miguel Teles de Menezes",
           "grossTotal": 268,
           "toPar": 52,
@@ -32667,7 +32696,7 @@
         },
         {
           "scoreId": "27395",
-          "pos": 18,
+          "pos": 16,
           "name": "Igor Kostyn",
           "grossTotal": 253,
           "toPar": 37,
@@ -32703,7 +32732,7 @@
         },
         {
           "scoreId": "27393",
-          "pos": 20,
+          "pos": 24,
           "name": "Beau Delfortrie",
           "grossTotal": 280,
           "toPar": 64,
@@ -32739,7 +32768,7 @@
         },
         {
           "scoreId": "27392",
-          "pos": 21,
+          "pos": 18,
           "name": "Jack Murtagh",
           "grossTotal": 260,
           "toPar": 44,
@@ -32775,7 +32804,7 @@
         },
         {
           "scoreId": "27388",
-          "pos": 22,
+          "pos": 17,
           "name": "Diogo Sequeira",
           "grossTotal": 253,
           "toPar": 37,
@@ -32811,7 +32840,7 @@
         },
         {
           "scoreId": "27436",
-          "pos": 23,
+          "pos": 22,
           "name": "Maximilian O`callaghan",
           "grossTotal": 276,
           "toPar": 60,
@@ -32847,7 +32876,7 @@
         },
         {
           "scoreId": "27391",
-          "pos": 24,
+          "pos": 21,
           "name": "Madalena Figueiredo",
           "grossTotal": 274,
           "toPar": 58,
@@ -32919,7 +32948,7 @@
         },
         {
           "scoreId": "27394",
-          "pos": 26,
+          "pos": 23,
           "name": "Ethan Hutchinson",
           "grossTotal": 277,
           "toPar": 61,
@@ -32976,7 +33005,7 @@
       "players": [
         {
           "scoreId": "53575",
-          "pos": 9,
+          "pos": "-",
           "name": "Gabriel Sardo",
           "grossTotal": 224,
           "toPar": 8,
@@ -33012,7 +33041,7 @@
         },
         {
           "scoreId": "53580",
-          "pos": 16,
+          "pos": 35,
           "name": "Diogo Silva Pinto Rocha",
           "grossTotal": 299,
           "toPar": 11,
@@ -33054,7 +33083,7 @@
         },
         {
           "scoreId": "53569",
-          "pos": 26,
+          "pos": "-",
           "name": "Bernardo Costa Pinheiro",
           "grossTotal": 223,
           "toPar": 7,
@@ -33090,7 +33119,7 @@
         },
         {
           "scoreId": "53555",
-          "pos": 35,
+          "pos": 40,
           "name": "Luis António Silva",
           "grossTotal": 303,
           "toPar": 15,
@@ -33132,7 +33161,7 @@
         },
         {
           "scoreId": "53577",
-          "pos": 36,
+          "pos": 22,
           "name": "Alexander Amey",
           "grossTotal": 294,
           "toPar": 6,
@@ -33174,7 +33203,7 @@
         },
         {
           "scoreId": "53566",
-          "pos": 51,
+          "pos": "-",
           "name": "João Crasi Alves",
           "grossTotal": 236,
           "toPar": 20,
@@ -33210,7 +33239,7 @@
         },
         {
           "scoreId": "53576",
-          "pos": 64,
+          "pos": "-",
           "name": "Martim Pinto Johansen",
           "grossTotal": 230,
           "toPar": 14,
@@ -33246,7 +33275,7 @@
         },
         {
           "scoreId": "53582",
-          "pos": 71,
+          "pos": "-",
           "name": "João Setúbal",
           "grossTotal": 244,
           "toPar": 28,
@@ -33282,7 +33311,7 @@
         },
         {
           "scoreId": "53573",
-          "pos": 72,
+          "pos": "-",
           "name": "José Miguel Franco de Sousa",
           "grossTotal": 235,
           "toPar": 19,
@@ -33318,7 +33347,7 @@
         },
         {
           "scoreId": "53571",
-          "pos": 81,
+          "pos": "-",
           "name": "Afonso Rui Oliveira",
           "grossTotal": 231,
           "toPar": 15,
@@ -33354,7 +33383,7 @@
         },
         {
           "scoreId": "53581",
-          "pos": 83,
+          "pos": "-",
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 245,
           "toPar": 29,
@@ -33390,7 +33419,7 @@
         },
         {
           "scoreId": "53578",
-          "pos": 86,
+          "pos": "-",
           "name": "Tomás Afonso Araujo",
           "grossTotal": 241,
           "toPar": 25,
@@ -33426,7 +33455,7 @@
         },
         {
           "scoreId": "53676",
-          "pos": 87,
+          "pos": "-",
           "name": "João Maria Ivo de Carvalho",
           "grossTotal": 234,
           "toPar": 18,
@@ -33462,7 +33491,7 @@
         },
         {
           "scoreId": "53579",
-          "pos": 88,
+          "pos": "-",
           "name": "Francisco Reis",
           "grossTotal": 238,
           "toPar": 22,
@@ -33498,7 +33527,7 @@
         },
         {
           "scoreId": "53584",
-          "pos": 89,
+          "pos": "-",
           "name": "Santiago Dias",
           "grossTotal": 238,
           "toPar": 22,
@@ -33534,7 +33563,7 @@
         },
         {
           "scoreId": "53583",
-          "pos": 90,
+          "pos": "-",
           "name": "Gaspard Maes",
           "grossTotal": 1162,
           "toPar": 946,
@@ -33711,7 +33740,7 @@
         },
         {
           "scoreId": "53011",
-          "pos": 11,
+          "pos": 10,
           "name": "João Crasi Alves",
           "grossTotal": 151,
           "toPar": 5,
@@ -33741,7 +33770,7 @@
         },
         {
           "scoreId": "53015",
-          "pos": 9,
+          "pos": 8,
           "name": "Konstantin Mikirtumov",
           "grossTotal": 150,
           "toPar": 4,
@@ -33801,7 +33830,7 @@
         },
         {
           "scoreId": "53025",
-          "pos": 28,
+          "pos": 25,
           "name": "Rodrigo Faria Constantino",
           "grossTotal": 160,
           "toPar": 14,
@@ -33861,7 +33890,7 @@
         },
         {
           "scoreId": "53026",
-          "pos": 56,
+          "pos": 55,
           "name": "Gaspard Maes",
           "grossTotal": 170,
           "toPar": 24,
@@ -33891,7 +33920,7 @@
         },
         {
           "scoreId": "53019",
-          "pos": 13,
+          "pos": 12,
           "name": "Tomás Afonso Araujo",
           "grossTotal": 152,
           "toPar": 6,
@@ -33981,7 +34010,7 @@
         },
         {
           "scoreId": "53029",
-          "pos": 20,
+          "pos": 18,
           "name": "Henrique Montenegro",
           "grossTotal": 158,
           "toPar": 12,
@@ -34011,7 +34040,7 @@
         },
         {
           "scoreId": "53030",
-          "pos": 15,
+          "pos": 14,
           "name": "Pedro Ataíde e Sá",
           "grossTotal": 154,
           "toPar": 8,
@@ -34041,7 +34070,7 @@
         },
         {
           "scoreId": "53014",
-          "pos": 21,
+          "pos": 18,
           "name": "João Maria Ivo de Carvalho",
           "grossTotal": 158,
           "toPar": 12,
@@ -34161,7 +34190,7 @@
         },
         {
           "scoreId": "53064",
-          "pos": 31,
+          "pos": 30,
           "name": "Pedro Aires",
           "grossTotal": 162,
           "toPar": 16,
@@ -34191,7 +34220,7 @@
         },
         {
           "scoreId": "53092",
-          "pos": 24,
+          "pos": 22,
           "name": "Laura Santos",
           "grossTotal": 159,
           "toPar": 13,
@@ -34221,7 +34250,7 @@
         },
         {
           "scoreId": "53047",
-          "pos": 37,
+          "pos": 33,
           "name": "Afonso Silva Pinto",
           "grossTotal": 163,
           "toPar": 17,
@@ -34251,7 +34280,7 @@
         },
         {
           "scoreId": "53040",
-          "pos": 23,
+          "pos": 22,
           "name": "Ethan Prybys Orton",
           "grossTotal": 159,
           "toPar": 13,
@@ -34281,7 +34310,7 @@
         },
         {
           "scoreId": "53049",
-          "pos": 48,
+          "pos": 47,
           "name": "João Araújo",
           "grossTotal": 167,
           "toPar": 21,
@@ -34341,7 +34370,7 @@
         },
         {
           "scoreId": "53023",
-          "pos": 19,
+          "pos": 18,
           "name": "Pedro Ferreira",
           "grossTotal": 158,
           "toPar": 12,
@@ -34371,7 +34400,7 @@
         },
         {
           "scoreId": "53093",
-          "pos": 51,
+          "pos": 49,
           "name": "Angelina Gao",
           "grossTotal": 168,
           "toPar": 22,
@@ -34521,7 +34550,7 @@
         },
         {
           "scoreId": "53032",
-          "pos": 36,
+          "pos": 33,
           "name": "Dinis Silva Rebelo",
           "grossTotal": 163,
           "toPar": 17,
@@ -34551,7 +34580,7 @@
         },
         {
           "scoreId": "53046",
-          "pos": 45,
+          "pos": 43,
           "name": "Tomás Rente",
           "grossTotal": 166,
           "toPar": 20,
@@ -34581,7 +34610,7 @@
         },
         {
           "scoreId": "53027",
-          "pos": 27,
+          "pos": 25,
           "name": "Santiago Dias",
           "grossTotal": 160,
           "toPar": 14,
@@ -34611,7 +34640,7 @@
         },
         {
           "scoreId": "53096",
-          "pos": 26,
+          "pos": 25,
           "name": "Maria Francisca Santos",
           "grossTotal": 160,
           "toPar": 14,
@@ -34641,7 +34670,7 @@
         },
         {
           "scoreId": "53024",
-          "pos": 35,
+          "pos": 33,
           "name": "João Setúbal",
           "grossTotal": 163,
           "toPar": 17,
@@ -34701,7 +34730,7 @@
         },
         {
           "scoreId": "53031",
-          "pos": 59,
+          "pos": 57,
           "name": "João Santos",
           "grossTotal": 171,
           "toPar": 25,
@@ -34731,7 +34760,7 @@
         },
         {
           "scoreId": "53022",
-          "pos": 46,
+          "pos": 43,
           "name": "Guilherme Grabner Moreira",
           "grossTotal": 166,
           "toPar": 20,
@@ -34761,7 +34790,7 @@
         },
         {
           "scoreId": "53050",
-          "pos": 41,
+          "pos": 39,
           "name": "Sebastiao Sardinha Saraiva",
           "grossTotal": 165,
           "toPar": 19,
@@ -34791,7 +34820,7 @@
         },
         {
           "scoreId": "53038",
-          "pos": 42,
+          "pos": 39,
           "name": "Pedro Costa Alemão",
           "grossTotal": 165,
           "toPar": 19,
@@ -34821,7 +34850,7 @@
         },
         {
           "scoreId": "53042",
-          "pos": 40,
+          "pos": 39,
           "name": "Martim Sousa de Morais",
           "grossTotal": 165,
           "toPar": 19,
@@ -34851,7 +34880,7 @@
         },
         {
           "scoreId": "53037",
-          "pos": 34,
+          "pos": 33,
           "name": "João Rocha",
           "grossTotal": 163,
           "toPar": 17,
@@ -34911,7 +34940,7 @@
         },
         {
           "scoreId": "53066",
-          "pos": 44,
+          "pos": 43,
           "name": "Duarte Soares Franco",
           "grossTotal": 166,
           "toPar": 20,
@@ -34941,7 +34970,7 @@
         },
         {
           "scoreId": "53053",
-          "pos": 53,
+          "pos": 52,
           "name": "Finn Gordon",
           "grossTotal": 169,
           "toPar": 23,
@@ -34971,7 +35000,7 @@
         },
         {
           "scoreId": "53044",
-          "pos": 54,
+          "pos": 52,
           "name": "Diogo Sequeira",
           "grossTotal": 169,
           "toPar": 23,
@@ -35061,7 +35090,7 @@
         },
         {
           "scoreId": "53094",
-          "pos": 62,
+          "pos": 60,
           "name": "Maria Cunha",
           "grossTotal": 172,
           "toPar": 26,
@@ -35121,7 +35150,7 @@
         },
         {
           "scoreId": "53099",
-          "pos": 58,
+          "pos": 57,
           "name": "Teresa Ferreira",
           "grossTotal": 171,
           "toPar": 25,
@@ -35181,7 +35210,7 @@
         },
         {
           "scoreId": "53095",
-          "pos": 50,
+          "pos": 49,
           "name": "Margarida Rico",
           "grossTotal": 168,
           "toPar": 22,
@@ -35271,7 +35300,7 @@
         },
         {
           "scoreId": "53101",
-          "pos": 69,
+          "pos": 67,
           "name": "Madalena Alexandra Van Zeller",
           "grossTotal": 178,
           "toPar": 32,
@@ -35331,7 +35360,7 @@
         },
         {
           "scoreId": "53060",
-          "pos": 64,
+          "pos": 63,
           "name": "Tomás Trigo Pereira",
           "grossTotal": 173,
           "toPar": 27,
@@ -35361,7 +35390,7 @@
         },
         {
           "scoreId": "53062",
-          "pos": 61,
+          "pos": 60,
           "name": "Salvador Ivo de Carvalho",
           "grossTotal": 172,
           "toPar": 26,
@@ -35511,7 +35540,7 @@
         },
         {
           "scoreId": "53039",
-          "pos": 68,
+          "pos": 67,
           "name": "Ethan Sutherland",
           "grossTotal": 178,
           "toPar": 32,
@@ -35571,7 +35600,7 @@
         },
         {
           "scoreId": "53045",
-          "pos": 72,
+          "pos": 70,
           "name": "Diogo Marques Lopes",
           "grossTotal": 179,
           "toPar": 33,
@@ -35601,7 +35630,7 @@
         },
         {
           "scoreId": "53058",
-          "pos": 71,
+          "pos": 70,
           "name": "Francisco Saraiva",
           "grossTotal": 179,
           "toPar": 33,
@@ -35721,7 +35750,7 @@
         },
         {
           "scoreId": "53104",
-          "pos": "RET",
+          "pos": "-",
           "name": "João Balixa",
           "grossTotal": null,
           "toPar": null,
