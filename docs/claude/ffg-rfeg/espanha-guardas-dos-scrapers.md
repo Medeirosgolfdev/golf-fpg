@@ -55,6 +55,7 @@ Scripts (lib partilhada `scripts/lib/rfeg-web.js`):
   (`--years`, `--comites juvenil,masculino…`). O id do post no nome acabou com a
   colisão de 26/06 (slug cortado aos 48 caracteres: Zona 6/8/9 M×F gravavam-se
   uns por cima dos outros); os 42 ficheiros antigos (`cb300750e7`) saíram.
+- **Pesquisa de hándicap da RFEG bloqueada desde 01/12/2026** (HTTP 403 a todos os pedidos automáticos, do GitHub e de casa; não se contorna): quando TODOS os pedidos dão 403 e nenhum responde, o `scrape-federados-es.js` deixa um `::warning::` e sai com 2, sem regravar o `rfeg-hcp.json` — a action fica verde com aviso amarelo e volta a ler sozinha quando a RFEG levantar o bloqueio (06/12/2026). 403 só nalguns, ou outro erro, continua vermelho.
 - **`scrape-federados-es.js`** → `public/data/rfeg-hcp.json` (`byLicencia`, chave =
   licença pedida). **Não enriquece as ~17 mil licenças** (o `--enrich` de 26/06
   parou aos 500): só os juniores do kids2 com licença RFEG nascidos 2010–2018

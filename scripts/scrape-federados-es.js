@@ -168,7 +168,7 @@ if (require.main === module) {
       total: Object.keys(store).length, byLicencia: store,
     }, { count: (d) => Object.keys(d.byLicencia).length, maxDrop: 0.5, force, spaces: 0, label: "rfeg-hcp.json" });
 
-    let ok = 0, nao = 0, erros = 0, mudou = 0, parou = null;
+    let ok = 0, nao = 0, erros = 0, e403 = 0, mudou = 0, parou = null;
     for (let i = 0; i < fila.length; i++) {
       const { lic, nome } = fila[i];
       try {
@@ -180,12 +180,23 @@ if (require.main === module) {
         if (reg) ok++; else nao++;
       } catch (e) {
         erros++;
+        if (/^HTTP 403\b/.test(e.message)) e403++;
         console.warn(`  ! ${lic}: ${e.message}`);
         if (/429 repetido/.test(e.message)) { parou = e.message; break; }
         if (erros >= 20 && ok === 0) { parou = "20 erros seguidos sem nenhum sucesso"; break; }
       }
       if ((i + 1) % 100 === 0) { gravar(); console.log(`  ${i + 1}/${fila.length} — ${ok} com hcp, ${nao} não encontradas, ${erros} erros`); }
       await sleep(DELAY);
+    }
+    // Fonte bloqueada (06/12/2026): desde 01/12 a pesquisa da RFEG responde 403 a
+    // todos os pedidos automáticos (do GitHub e de casa) — não se contorna. Se TODOS
+    // os pedidos deram 403 e nenhum respondeu, é aviso (amarelo) e exit 2 («nada de
+    // novo»), não erro: o rfeg-hcp.json fica como estava (nem se regrava) e a action
+    // volta a ler sozinha quando a RFEG levantar o bloqueio. Outra falha continua erro.
+    if (erros > 0 && e403 === erros && ok === 0 && nao === 0) {
+      console.log(`::warning::RFEG bloqueada: a pesquisa de hándicap respondeu HTTP 403 a todos os ${erros} pedidos — nada consultado, rfeg-hcp.json fica como estava.`);
+      process.exitCode = 2;
+      return;
     }
     const w = gravar();
     console.log(`Feito: ${ok} com hcp, ${nao} não encontradas, ${erros} erros, ${mudou} mudaram. rfeg-hcp.json: ${Object.keys(store).length} licenças${w.written ? "" : " (NÃO gravado)"}.`);

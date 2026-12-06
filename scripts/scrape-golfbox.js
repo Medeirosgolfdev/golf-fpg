@@ -480,7 +480,7 @@ async function main() {
     process.exit(1);
   }
 
-  let changed = 0, failed = 0;
+  let changed = 0, failed = 0, bloqueados = 0;
   for (const t of targets) {
     try {
       const { out, file, name } = await scrapeOne(t.competitionId, t);
@@ -494,11 +494,22 @@ async function main() {
       }
     } catch (e) {
       failed++;
+      if (/^HTTP 403\b/.test(e.message)) bloqueados++;
       console.error(`   ❌ competição ${t.competitionId}: ${e.message}`);
     }
   }
 
   console.log(`\n🏁 ${changed} gravado(s) · ${targets.length - changed - failed} sem alterações · ${failed} erro(s).`);
+  // Fonte bloqueada (06/12/2026): desde 03/12 o scores.golfbox.dk põe a
+  // Cloudflare a tudo o que não é browser e responde 403 a TODOS os pedidos —
+  // não se contorna. Quando TODOS falham com 403 e nada se leu, não é avaria
+  // nossa: aviso (amarelo) e exit 2, para a action não ficar vermelha todos os
+  // dias. Volta a ler sozinha quando o GolfBox levantar o bloqueio. Qualquer
+  // outra falha (ou 403 só nalgumas) continua a ser erro.
+  if (failed && !changed && bloqueados === failed && failed === targets.length) {
+    console.log(`::warning::GolfBox bloqueado (HTTP 403 da Cloudflare em todas as ${failed} competições) — nada lido; ler pelo Chrome (scripts/golfbox-leitura-chrome.js).`);
+    process.exit(2);
+  }
   if (failed && !changed) process.exit(1);   // tudo falhou → erro real
   process.exit(changed ? 0 : 2);             // 0 = houve novidades · 2 = nada novo
 }
