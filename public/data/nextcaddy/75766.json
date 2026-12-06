@@ -1,7 +1,7 @@
 {
   "tourId": 75766,
   "url": "https://www.nextcaddy.com/tour/75766",
-  "scrapedAt": "2026-11-30T15:06:06.261Z",
+  "scrapedAt": "2026-12-06T10:10:16.016Z",
   "meta": {
     "name": "AIGS DECEMBER 1ST",
     "organizer": null,
@@ -63,20 +63,13 @@
     },
     {
       "orden": 6,
-      "name": "Anne Gleeson",
-      "licencia": "AMJ5522534",
-      "hcp": 29.1,
-      "nivel": "S"
-    },
-    {
-      "orden": 7,
       "name": "Sholeh Battegay",
       "licencia": "AMJ5323495",
       "hcp": 15.5,
       "nivel": "S"
     },
     {
-      "orden": 8,
+      "orden": 7,
       "name": "Diane Bradbury",
       "licencia": "AMJ5965877",
       "hcp": 14.7,
@@ -172,13 +165,6 @@
       "licencia": "AMJ5077910",
       "hcp": 15.2,
       "nivel": "S"
-    },
-    {
-      "orden": 14,
-      "name": "Carl Van Gemerden",
-      "licencia": "AMJ5417528",
-      "hcp": 7.7,
-      "nivel": "J"
     }
   ],
   "horarios": [
@@ -285,15 +271,6 @@
           "nivel": "S"
         },
         {
-          "time": "09:50",
-          "tee": 1,
-          "name": "Anne Gleeson",
-          "hcp": 29.1,
-          "ins": "2461056",
-          "jid": "81262",
-          "nivel": "S"
-        },
-        {
           "time": "10:00",
           "tee": 1,
           "name": "Anthony Booth",
@@ -359,15 +336,6 @@
         {
           "time": "10:30",
           "tee": 1,
-          "name": "Carl Van Gemerden",
-          "hcp": 7.7,
-          "ins": "2461070",
-          "jid": "81262",
-          "nivel": "J"
-        },
-        {
-          "time": "10:30",
-          "tee": 1,
           "name": "Nick D`heere Pierre",
           "hcp": 15.2,
           "ins": "2461068",
@@ -401,7 +369,79 @@
       "roundId": 81262
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "D`heere  Pierre, Nick",
+          "holeNumber": 9,
+          "createdAt": "01/12/26 12:40:55",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "D`heere  Pierre, Nick",
+          "holeNumber": 11,
+          "createdAt": "01/12/26 13:06:55",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Thornet, Ian",
+          "holeNumber": 15,
+          "createdAt": "01/12/26 13:10:44",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Janet Mary, Heywood",
+          "holeNumber": 14,
+          "createdAt": "01/12/26 14:11:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Macmorran, James Duncan",
+          "holeNumber": 13,
+          "createdAt": "01/12/26 15:05:27",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Battegay, Sholeh",
+          "holeNumber": 15,
+          "createdAt": "01/12/26 15:08:04",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Goffaerts, Andre",
+          "holeNumber": 3,
+          "createdAt": "01/12/26 15:10:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Van Leeuwen Boomkamp Caballero, Silvia",
+          "holeNumber": 13,
+          "createdAt": "01/12/26 15:11:40",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ingham, John Richard",
+          "holeNumber": 3,
+          "createdAt": "01/12/26 15:16:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ingham, John Richard",
+          "holeNumber": 8,
+          "createdAt": "01/12/26 15:16:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ingham, John Richard",
+          "holeNumber": 13,
+          "createdAt": "01/12/26 15:16:03",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/2697510741_75766-aigs-december-1st.pdf"

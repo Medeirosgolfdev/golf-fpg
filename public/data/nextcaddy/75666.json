@@ -1,7 +1,7 @@
 {
   "tourId": 75666,
   "url": "https://www.nextcaddy.com/tour/75666",
-  "scrapedAt": "2026-11-30T15:06:10.185Z",
+  "scrapedAt": "2026-12-06T10:10:25.700Z",
   "meta": {
     "name": "COMPETICION SEMANAL 05/12",
     "organizer": null,
@@ -21,24 +21,287 @@
     "dateIso": "2026-12-05",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
-  "inscritos": [
+  "course": {
+    "parTotal": 34,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
     {
-      "orden": 1,
-      "name": "David Robert Lethbridge",
-      "licencia": "AM83321938",
-      "hcp": 25.9,
-      "nivel": "S"
-    },
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Fernando Ferruz Guerrero",
+          "licencia": "AM04923299",
+          "hcp": 3.2,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2460147
+        },
+        {
+          "pos": 2,
+          "name": "Jarmo Kuljunlahti",
+          "licencia": "AM83012594",
+          "hcp": 8.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2463271
+        },
+        {
+          "pos": 3,
+          "name": "Nicolas Meixner",
+          "licencia": "AM84083045",
+          "hcp": 2.8,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2463048
+        },
+        {
+          "pos": 4,
+          "name": "Jose Manuel Galvez Del Postigo Guerrero",
+          "licencia": "AM83349770",
+          "hcp": 23.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2463064
+        },
+        {
+          "pos": 5,
+          "name": "Victoria Ariza Zambrana",
+          "licencia": "AM83493736",
+          "hcp": 21.9,
+          "nivel": "J",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2463047
+        },
+        {
+          "pos": 6,
+          "name": "Tobias Becker",
+          "licencia": "AM83354541",
+          "hcp": 13.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2463061
+        },
+        {
+          "pos": 7,
+          "name": "Jose Marin Herraez",
+          "licencia": "AM83353796",
+          "hcp": 32.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2463063
+        },
+        {
+          "pos": 8,
+          "name": "Juan Jesus Pino Villegas",
+          "licencia": "AM83814297",
+          "hcp": 10.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2463223
+        },
+        {
+          "pos": 9,
+          "name": "Jose Antonio Ariza Ruiz",
+          "licencia": "AM83353024",
+          "hcp": 22.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2463046
+        },
+        {
+          "pos": 10,
+          "name": "Carlos Martin Mendoza",
+          "licencia": "AM68959336",
+          "hcp": 8,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2463062
+        },
+        {
+          "pos": 11,
+          "name": "Denis Thibault",
+          "licencia": "AM83745299",
+          "hcp": 22.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2463043
+        },
+        {
+          "pos": 12,
+          "name": "Valtteri Tiainen",
+          "licencia": "AM61466688",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2463059
+        },
+        {
+          "pos": 13,
+          "name": "Antonio Garcia Rios",
+          "licencia": "AM83981327",
+          "hcp": 17.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": 18,
+          "inscribedId": 2463044
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 13
+    }
+  },
+  "inscritos": [
     {
       "orden": 1,
       "name": "Fernando Ferruz Guerrero",
       "licencia": "AM04923299",
       "hcp": 3.2,
       "nivel": "Mid"
+    },
+    {
+      "orden": 2,
+      "name": "Nicolas Meixner",
+      "licencia": "AM84083045",
+      "hcp": 2.8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Valtteri Tiainen",
+      "licencia": "AM61466688",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 4,
+      "name": "Tobias Becker",
+      "licencia": "AM83354541",
+      "hcp": 13.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Jarmo Kuljunlahti",
+      "licencia": "AM83012594",
+      "hcp": 8.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Denis Thibault",
+      "licencia": "AM83745299",
+      "hcp": 22.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Antonio Garcia Rios",
+      "licencia": "AM83981327",
+      "hcp": 17.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Jose Antonio Ariza Ruiz",
+      "licencia": "AM83353024",
+      "hcp": 22.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Carlos Martin Mendoza",
+      "licencia": "AM68959336",
+      "hcp": 8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Jose Marin Herraez",
+      "licencia": "AM83353796",
+      "hcp": 32.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Jose Manuel Galvez Del Postigo Guerrero",
+      "licencia": "AM83349770",
+      "hcp": 23.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Juan Jesus Pino Villegas",
+      "licencia": "AM83814297",
+      "hcp": 10.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Victoria Ariza Zambrana",
+      "licencia": "AM83493736",
+      "hcp": 21.9,
+      "nivel": "J"
     }
   ],
   "horarios": [],
@@ -57,10 +320,82 @@
       "roundId": 81157
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Ferruz Guerrero, Fernando",
+          "holeNumber": 3,
+          "createdAt": "05/12/26 09:49:20",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Meixner, Nicolas",
+          "holeNumber": 8,
+          "createdAt": "05/12/26 10:41:38",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Kuljunlahti, Jarmo",
+          "holeNumber": 9,
+          "createdAt": "05/12/26 10:54:46",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ferruz Guerrero, Fernando",
+          "holeNumber": 8,
+          "createdAt": "05/12/26 11:01:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Kuljunlahti, Jarmo",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 11:28:11",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Meixner, Nicolas",
+          "holeNumber": 11,
+          "createdAt": "05/12/26 11:43:42",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Meixner, Nicolas",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 11:43:42",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Martin Mendoza, Carlos",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 12:13:56",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Meixner, Nicolas",
+          "holeNumber": 17,
+          "createdAt": "05/12/26 12:40:22",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Garcia Rios, Antonio",
+          "holeNumber": 3,
+          "createdAt": "05/12/26 13:38:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Thibault, Denis",
+          "holeNumber": 3,
+          "createdAt": "05/12/26 13:38:52",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/2852874947_75666-competicion-semanal-05-12.pdf"
   ],
-  "horariosScrapedAt": "2026-11-30T15:07:09.061Z"
+  "horariosScrapedAt": "2026-12-06T10:11:52.223Z"
 }

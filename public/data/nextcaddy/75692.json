@@ -1,7 +1,7 @@
 {
   "tourId": 75692,
   "url": "https://www.nextcaddy.com/tour/75692",
-  "scrapedAt": "2026-11-30T15:06:04.423Z",
+  "scrapedAt": "2026-12-06T10:10:14.087Z",
   "meta": {
     "name": "Sherry International Golf Group (SIGG) - Tuesday 1st December 2026 (Grupo privado)",
     "organizer": null,
@@ -21,10 +21,388 @@
     "dateIso": "2026-12-01",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 32,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 29,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Antonio Guindo Guindo",
+          "licencia": "AMC3937809",
+          "hcp": 27.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2460493
+        },
+        {
+          "pos": 2,
+          "name": "Juan Carlos Monge Martinez",
+          "licencia": "AM00388228",
+          "hcp": 18.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460520
+        },
+        {
+          "pos": 3,
+          "name": "Lorenzo Carrion Mata",
+          "licencia": "AME7220403",
+          "hcp": 30,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460530
+        },
+        {
+          "pos": 4,
+          "name": "Raul Barroso Benitez",
+          "licencia": "AM00356412",
+          "hcp": 13.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2460497
+        },
+        {
+          "pos": 5,
+          "name": "Manuel Peña Perez",
+          "licencia": "AM32317125",
+          "hcp": 15.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2460510
+        },
+        {
+          "pos": 6,
+          "name": "Jose Luis Postigo Perez",
+          "licencia": "CM00419264",
+          "hcp": 26.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2460522
+        },
+        {
+          "pos": 7,
+          "name": "Linda Jameson",
+          "licencia": "AMC3605716",
+          "hcp": 36.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2460483
+        },
+        {
+          "pos": 8,
+          "name": "Antonio Diaz Rivera",
+          "licencia": "AM00898678",
+          "hcp": 17.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460490
+        },
+        {
+          "pos": 9,
+          "name": "Dean Jannone",
+          "licencia": "AM25818745",
+          "hcp": 19,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460495
+        },
+        {
+          "pos": 10,
+          "name": "Jose Manuel Salido Hedrera",
+          "licencia": "AMC3899113",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460521
+        },
+        {
+          "pos": 11,
+          "name": "Antonio Manuel Ureña Serrano",
+          "licencia": "AM32612444",
+          "hcp": 7.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460509
+        },
+        {
+          "pos": 12,
+          "name": "Matias Galindo Doblas",
+          "licencia": "AME7246000",
+          "hcp": 15.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460498
+        },
+        {
+          "pos": 13,
+          "name": "Peter Green",
+          "licencia": "AMC3904584",
+          "hcp": 17.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460489
+        },
+        {
+          "pos": 14,
+          "name": "Jesus Cantos Ruiz",
+          "licencia": "AMC3921569",
+          "hcp": 18.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460491
+        },
+        {
+          "pos": 15,
+          "name": "Manuel Gil Cano",
+          "licencia": "AMC3763068",
+          "hcp": 23.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460533
+        },
+        {
+          "pos": 16,
+          "name": "Christopher J. Jameson",
+          "licencia": "AMC3605717",
+          "hcp": 21.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2460485
+        },
+        {
+          "pos": 17,
+          "name": "Mark Glading",
+          "licencia": "AMC3029818",
+          "hcp": 18,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2460499
+        },
+        {
+          "pos": 18,
+          "name": "James Major",
+          "licencia": "AMC9820109",
+          "hcp": 10.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2460514
+        },
+        {
+          "pos": 19,
+          "name": "Adriana Verwater",
+          "licencia": "AM29893741",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2460515
+        },
+        {
+          "pos": 20,
+          "name": "Jose Luis Lafuente Ojuel",
+          "licencia": "VB08422510",
+          "hcp": 20,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2460511
+        },
+        {
+          "pos": 21,
+          "name": "Javier Rodrigo Antona",
+          "licencia": "AMC3082204",
+          "hcp": 0.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460496
+        },
+        {
+          "pos": 22,
+          "name": "Juan Manuel Maraver Delgado",
+          "licencia": "AM00204419",
+          "hcp": 11.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460528
+        },
+        {
+          "pos": 23,
+          "name": "Antonio Corrochano Reviriego",
+          "licencia": "AMC3612205",
+          "hcp": 21.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460518
+        },
+        {
+          "pos": 24,
+          "name": "Amaro De La Calle Moya",
+          "licencia": "AMC3792985",
+          "hcp": 20.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460513
+        },
+        {
+          "pos": 25,
+          "name": "Miguel Angel Parra Cano",
+          "licencia": "AM32612640",
+          "hcp": 19.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2460501
+        },
+        {
+          "pos": null,
+          "name": "Antonio Seto Cala",
+          "licencia": "AME7242706",
+          "hcp": 15.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2460512
+        },
+        {
+          "pos": null,
+          "name": "Lucia Mendicuti Rodriguez",
+          "licencia": "AMC3204420",
+          "hcp": 35.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2460526
+        },
+        {
+          "pos": null,
+          "name": "Miguel Angel Becerra Moya",
+          "licencia": "AMC3810193",
+          "hcp": 11.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2460504
+        },
+        {
+          "pos": null,
+          "name": "Tomas Romero Abad",
+          "licencia": "AM32611302",
+          "hcp": 22.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2460506
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 29
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -56,23 +434,37 @@
     },
     {
       "orden": 2,
+      "name": "Antonio Guindo Guindo",
+      "licencia": "AMC3937809",
+      "hcp": 27.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
       "name": "Tomas Romero Abad",
       "licencia": "AM32611302",
       "hcp": 22.4,
       "nivel": "S"
     },
     {
-      "orden": 3,
+      "orden": 4,
       "name": "Juan Carlos Monge Martinez",
       "licencia": "AM00388228",
       "hcp": 18.5,
       "nivel": "S"
     },
     {
-      "orden": 4,
+      "orden": 5,
       "name": "Jose Manuel Salido Hedrera",
       "licencia": "AMC3899113",
       "hcp": 26.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Lorenzo Carrion Mata",
+      "licencia": "AME7220403",
+      "hcp": 30,
       "nivel": "S"
     },
     {
@@ -98,132 +490,118 @@
     },
     {
       "orden": 4,
-      "name": "Antonio Guindo Guindo",
-      "licencia": "AMC3937809",
-      "hcp": 27.7,
-      "nivel": "S"
-    },
-    {
-      "orden": 5,
       "name": "Dean Jannone",
       "licencia": "AM25818745",
       "hcp": 19,
       "nivel": "S"
     },
     {
-      "orden": 6,
+      "orden": 5,
       "name": "Javier Rodrigo Antona",
       "licencia": "AMC3082204",
       "hcp": 0.9,
       "nivel": "S"
     },
     {
-      "orden": 7,
+      "orden": 6,
       "name": "Raul Barroso Benitez",
       "licencia": "AM00356412",
       "hcp": 13.6,
       "nivel": "S"
     },
     {
-      "orden": 8,
+      "orden": 7,
       "name": "Matias Galindo Doblas",
       "licencia": "AME7246000",
       "hcp": 15.1,
       "nivel": "S"
     },
     {
-      "orden": 9,
+      "orden": 8,
       "name": "Mark Glading",
       "licencia": "AMC3029818",
       "hcp": 18,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 9,
       "name": "Miguel Angel Parra Cano",
       "licencia": "AM32612640",
       "hcp": 19.1,
       "nivel": "S"
     },
     {
-      "orden": 11,
+      "orden": 10,
       "name": "Miguel Angel Becerra Moya",
       "licencia": "AMC3810193",
       "hcp": 11.9,
       "nivel": "S"
     },
     {
-      "orden": 12,
+      "orden": 11,
       "name": "Antonio Manuel Ureña Serrano",
       "licencia": "AM32612444",
       "hcp": 7.4,
       "nivel": "S"
     },
     {
-      "orden": 13,
+      "orden": 12,
       "name": "Manuel Peña Perez",
       "licencia": "AM32317125",
       "hcp": 15.7,
       "nivel": "S"
     },
     {
-      "orden": 14,
+      "orden": 13,
       "name": "Jose Luis Lafuente Ojuel",
       "licencia": "VB08422510",
       "hcp": 20,
       "nivel": "S"
     },
     {
-      "orden": 15,
+      "orden": 14,
       "name": "Antonio Seto Cala",
       "licencia": "AME7242706",
       "hcp": 15.9,
       "nivel": "S"
     },
     {
-      "orden": 16,
+      "orden": 15,
       "name": "Amaro De La Calle Moya",
       "licencia": "AMC3792985",
       "hcp": 20.4,
       "nivel": "S"
     },
     {
-      "orden": 17,
+      "orden": 16,
       "name": "James Major",
       "licencia": "AMC9820109",
       "hcp": 10.6,
       "nivel": "S"
     },
     {
-      "orden": 18,
+      "orden": 17,
       "name": "Antonio Corrochano Reviriego",
       "licencia": "AMC3612205",
       "hcp": 21.2,
       "nivel": "S"
     },
     {
-      "orden": 19,
+      "orden": 18,
       "name": "Jose Luis Postigo Perez",
       "licencia": "CM00419264",
       "hcp": 26.6,
       "nivel": "S"
     },
     {
-      "orden": 20,
+      "orden": 19,
       "name": "Juan Manuel Maraver Delgado",
       "licencia": "AM00204419",
       "hcp": 11.4,
       "nivel": "S"
     },
     {
-      "orden": 21,
-      "name": "Lorenzo Carrion Mata",
-      "licencia": "AME7220403",
-      "hcp": 30,
-      "nivel": "S"
-    },
-    {
-      "orden": 22,
+      "orden": 20,
       "name": "Manuel Gil Cano",
       "licencia": "AMC3763068",
       "hcp": 23.9,
@@ -513,7 +891,61 @@
       "roundId": 81184
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Rodrigo Antona, Javier",
+          "holeNumber": 4,
+          "createdAt": "01/12/26 12:30:27",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rodrigo Antona, Javier",
+          "holeNumber": 7,
+          "createdAt": "01/12/26 13:10:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Barroso Benitez, Raul",
+          "holeNumber": 3,
+          "createdAt": "01/12/26 11:42:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ureña Serrano, Antonio Manuel",
+          "holeNumber": 6,
+          "createdAt": "01/12/26 10:23:05",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Verwater, Adriana",
+          "holeNumber": 16,
+          "createdAt": "01/12/26 11:06:47",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Monge Martinez, Juan Carlos",
+          "holeNumber": 7,
+          "createdAt": "01/12/26 10:30:24",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Postigo Perez, Jose Luis",
+          "holeNumber": 12,
+          "createdAt": "01/12/26 09:53:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Maraver Delgado, Juan Manuel",
+          "holeNumber": 11,
+          "createdAt": "01/12/26 12:14:56",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
   ]

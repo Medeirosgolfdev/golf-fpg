@@ -1,7 +1,7 @@
 {
   "tourId": 75726,
   "url": "https://www.nextcaddy.com/tour/75726",
-  "scrapedAt": "2026-11-30T15:06:06.487Z",
+  "scrapedAt": "2026-12-06T10:10:16.598Z",
   "meta": {
     "name": "SWEDISH WEDNESDAY CLUB 2.12.26 SUR",
     "organizer": null,
@@ -19,10 +19,232 @@
     "dateIso": "2026-12-02",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 30,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 16,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Anders Lindquist",
+          "licencia": "AM51062921",
+          "hcp": 11,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2460355
+        },
+        {
+          "pos": 2,
+          "name": "Peder Bjornander",
+          "licencia": "AM51886621",
+          "hcp": 21.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460353
+        },
+        {
+          "pos": 3,
+          "name": "Anders Nordstrom",
+          "licencia": "AM51064636",
+          "hcp": 27.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460370
+        },
+        {
+          "pos": 4,
+          "name": "Kaj Hed",
+          "licencia": "AM51948774",
+          "hcp": 15.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2460363
+        },
+        {
+          "pos": 5,
+          "name": "Sten Olsson",
+          "licencia": "AM51281489",
+          "hcp": 24.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2460356
+        },
+        {
+          "pos": 6,
+          "name": "Leif Svensson",
+          "licencia": "AM51967919",
+          "hcp": 6.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460373
+        },
+        {
+          "pos": 7,
+          "name": "Dan Olsson",
+          "licencia": "AM51415116",
+          "hcp": 10.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460371
+        },
+        {
+          "pos": 8,
+          "name": "Claes Wretlind",
+          "licencia": "AM51280129",
+          "hcp": 21.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460359
+        },
+        {
+          "pos": 9,
+          "name": "Billy Hoglund Lars",
+          "licencia": "AM51345824",
+          "hcp": 26.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460351
+        },
+        {
+          "pos": 10,
+          "name": "Fabian Carlsson",
+          "licencia": "AM51236689",
+          "hcp": 31,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460352
+        },
+        {
+          "pos": 11,
+          "name": "Jan Iwarsson",
+          "licencia": "AM51950961",
+          "hcp": 22.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2460357
+        },
+        {
+          "pos": 12,
+          "name": "Thomas Strandberg",
+          "licencia": "AM09320810",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2460372
+        },
+        {
+          "pos": 13,
+          "name": "Arne Lindstrom",
+          "licencia": "AM51072462",
+          "hcp": 28.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2460369
+        },
+        {
+          "pos": 14,
+          "name": "Peter Gavrell",
+          "licencia": "AM51603867",
+          "hcp": 23,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460354
+        },
+        {
+          "pos": 15,
+          "name": "Hans Osterberg",
+          "licencia": "AM51986381",
+          "hcp": 21.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2460374
+        },
+        {
+          "pos": 16,
+          "name": "Per Stefan Lundgren",
+          "licencia": "AM51612195",
+          "hcp": 35.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2460358
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 16
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -42,7 +264,7 @@
       "orden": 3,
       "name": "Sten Olsson",
       "licencia": "AM51281489",
-      "hcp": 25,
+      "hcp": 24.9,
       "nivel": "S"
     },
     {
@@ -50,13 +272,6 @@
       "name": "Per Stefan Lundgren",
       "licencia": "AM51612195",
       "hcp": 35.1,
-      "nivel": "S"
-    },
-    {
-      "orden": 5,
-      "name": "Arne Lindstrom",
-      "licencia": "AM51072462",
-      "hcp": 28.2,
       "nivel": "S"
     },
     {
@@ -84,7 +299,7 @@
       "orden": 4,
       "name": "Jan Iwarsson",
       "licencia": "AM51950961",
-      "hcp": 23.1,
+      "hcp": 22.3,
       "nivel": "S"
     },
     {
@@ -105,39 +320,46 @@
       "orden": 7,
       "name": "Kaj Hed",
       "licencia": "AM51948774",
-      "hcp": 16.2,
+      "hcp": 15.5,
       "nivel": "S"
     },
     {
       "orden": 8,
+      "name": "Arne Lindstrom",
+      "licencia": "AM51072462",
+      "hcp": 28.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
       "name": "Anders Nordstrom",
       "licencia": "AM51064636",
       "hcp": 27.5,
       "nivel": "S"
     },
     {
-      "orden": 9,
+      "orden": 10,
       "name": "Dan Olsson",
       "licencia": "AM51415116",
       "hcp": 10.9,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 11,
       "name": "Thomas Strandberg",
       "licencia": "AM09320810",
-      "hcp": 17.6,
-      "nivel": "S"
-    },
-    {
-      "orden": 11,
-      "name": "Leif Svensson",
-      "licencia": "AM51967919",
-      "hcp": 7.7,
+      "hcp": 16.2,
       "nivel": "S"
     },
     {
       "orden": 12,
+      "name": "Leif Svensson",
+      "licencia": "AM51967919",
+      "hcp": 6.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 13,
       "name": "Hans Osterberg",
       "licencia": "AM51986381",
       "hcp": 21.3,
@@ -319,7 +541,55 @@
       "roundId": 81218
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Lindquist, Anders",
+          "holeNumber": 15,
+          "createdAt": "02/12/26 14:54:57",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Iwarsson, Jan",
+          "holeNumber": 12,
+          "createdAt": "02/12/26 15:06:16",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olsson, Dan",
+          "holeNumber": 12,
+          "createdAt": "02/12/26 15:26:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lindquist, Anders",
+          "holeNumber": 17,
+          "createdAt": "02/12/26 15:39:44",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olsson, Dan",
+          "holeNumber": 17,
+          "createdAt": "02/12/26 16:36:42",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Hed, Kaj",
+          "holeNumber": 17,
+          "createdAt": "02/12/26 16:53:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Strandberg, Thomas",
+          "holeNumber": 14,
+          "createdAt": "02/12/26 16:55:02",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/1212067731_75726-swedish-wednesday-club-2-12-26-sur.pdf"

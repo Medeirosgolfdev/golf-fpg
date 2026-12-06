@@ -1,9 +1,9 @@
 {
   "tourId": 75716,
   "url": "https://www.nextcaddy.com/tour/75716",
-  "scrapedAt": "2026-11-30T15:06:04.553Z",
+  "scrapedAt": "2026-12-06T10:10:15.144Z",
   "meta": {
-    "name": "DAMAS DRIVE IN AM-AM SHOTGUN 18H 01.12.26",
+    "name": "DAMAS DRIVE IN AM-AM SHOTGUN 18H       01.12.26",
     "organizer": null,
     "course": "Real Club de Golf Guadalmina",
     "courseCode": "AM51",
@@ -94,41 +94,6 @@
       "name": "Sylvia Van Der Zwaard",
       "licencia": "AM51602305",
       "hcp": 15.3,
-      "nivel": "S"
-    },
-    {
-      "orden": null,
-      "name": "Equipo 4",
-      "licencia": "",
-      "hcp": null,
-      "nivel": ""
-    },
-    {
-      "orden": null,
-      "name": "Anne Okeeffe",
-      "licencia": "AM51353677",
-      "hcp": 22.8,
-      "nivel": "S"
-    },
-    {
-      "orden": null,
-      "name": "Helen Cosgrove",
-      "licencia": "AM51945042",
-      "hcp": 23,
-      "nivel": "S"
-    },
-    {
-      "orden": null,
-      "name": "Marie Fahey",
-      "licencia": "AM51064684",
-      "hcp": 23.3,
-      "nivel": "S"
-    },
-    {
-      "orden": null,
-      "name": "Maria Grandon",
-      "licencia": "AM51904564",
-      "hcp": 33,
       "nivel": "S"
     },
     {
@@ -800,18 +765,18 @@
         {
           "time": "09:30",
           "tee": 2,
-          "name": "Eva Israelsson",
+          "name": "Ann-Charlotte Ekstrom",
           "hcp": 12.9,
-          "ins": "2460201",
+          "ins": "2460202",
           "jid": "81208",
           "nivel": "S"
         },
         {
           "time": "09:30",
           "tee": 2,
-          "name": "Ann-Charlotte Ekstrom",
+          "name": "Eva Israelsson",
           "hcp": 12.9,
-          "ins": "2460202",
+          "ins": "2460201",
           "jid": "81208",
           "nivel": "S"
         },
@@ -1037,42 +1002,6 @@
           "name": "Maria Sonia Ballesteros Rodriguez",
           "hcp": 36.9,
           "ins": "2460157",
-          "jid": "81208",
-          "nivel": "S"
-        },
-        {
-          "time": "09:30",
-          "tee": 9,
-          "name": "Anne Okeeffe",
-          "hcp": 22.8,
-          "ins": "2460167",
-          "jid": "81208",
-          "nivel": "S"
-        },
-        {
-          "time": "09:30",
-          "tee": 9,
-          "name": "Helen Cosgrove",
-          "hcp": 23,
-          "ins": "2460168",
-          "jid": "81208",
-          "nivel": "S"
-        },
-        {
-          "time": "09:30",
-          "tee": 9,
-          "name": "Marie Fahey",
-          "hcp": 23.3,
-          "ins": "2460169",
-          "jid": "81208",
-          "nivel": "S"
-        },
-        {
-          "time": "09:30",
-          "tee": 9,
-          "name": "Maria Grandon",
-          "hcp": 33,
-          "ins": "2460170",
           "jid": "81208",
           "nivel": "S"
         },
@@ -1526,7 +1455,12 @@
       "roundId": 81208
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": []
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/229287286_75716-damas-drive-in-am-am-shotgun-18h-01-12-26.pdf"

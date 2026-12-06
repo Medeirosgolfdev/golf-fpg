@@ -1,0 +1,148 @@
+{
+  "gameId": "6b12a7f6819ddf6e50b9fbd1",
+  "fetchedAt": "2026-12-06T10:14:04.274Z",
+  "game": {
+    "_id": "6b12a7f6819ddf6e50b9fbd1",
+    "name": "MENSUAL JUVENIL - SERENA GOLF",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-01-17T10:45:41.989Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b12a7f6819ddf6e50b9fbff",
+      "name": "MENSUAL JUVENIL - SERENA GOLF",
+      "clientName": "Federación de Golf de la Región de Murcia",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a734d36dfe90dea3941",
+      "name": "SERENA GOLF",
+      "city": "LOS ALCÁZARES",
+      "state": "MURCIA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a734d36dfe90dea3949",
+      "name": "LA SERENA - La Serena",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73.2,
+        "slope": 136,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fcaa"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.8,
+        "slope": 133,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fcc3"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.6,
+        "slope": 122,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fcf5"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 66.7,
+        "slope": 121,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fd27"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.7,
+        "slope": 140,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fcdc"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.5,
+        "slope": 134,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fd0e"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 80.1,
+        "slope": 151,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fd40"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 78.1,
+        "slope": 147,
+        "par": 72,
+        "_id": "6b12a7f6819ddf6e50b9fd5a"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b12a7f6819ddf6e50b9fc17",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b12a7f6819ddf6e50b9fc1a",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

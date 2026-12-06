@@ -1,7 +1,7 @@
 {
   "tourId": 75768,
   "url": "https://www.nextcaddy.com/tour/75768",
-  "scrapedAt": "2026-11-30T15:06:06.362Z",
+  "scrapedAt": "2026-12-06T10:10:15.987Z",
   "meta": {
     "name": "MOHANIE 01/12/2026",
     "organizer": null,
@@ -21,10 +21,374 @@
     "dateIso": "2026-12-01",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 28,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Susan Wood",
+          "licencia": "AM83931328",
+          "hcp": 20.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2461092
+        },
+        {
+          "pos": 2,
+          "name": "Gordon Adam",
+          "licencia": "AM83017301",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2461100
+        },
+        {
+          "pos": 3,
+          "name": "Leena Sairo",
+          "licencia": "AM83929969",
+          "hcp": 11.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2461097
+        },
+        {
+          "pos": 4,
+          "name": "Harald Sundene Kindt",
+          "licencia": "AM83529825",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2461099
+        },
+        {
+          "pos": 5,
+          "name": "Alan Trevor Maslen",
+          "licencia": "AM83072810",
+          "hcp": 6.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2461098
+        },
+        {
+          "pos": 6,
+          "name": "Maria Escamilla Banderas",
+          "licencia": "AM83783189",
+          "hcp": 16.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2461095
+        },
+        {
+          "pos": 7,
+          "name": "Alison Gould",
+          "licencia": "AM83494079",
+          "hcp": 15.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2461094
+        },
+        {
+          "pos": 8,
+          "name": "Ruth Eyre Pugh",
+          "licencia": "AM83064436",
+          "hcp": 15.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2461105
+        },
+        {
+          "pos": 9,
+          "name": "Mohanie Sookdeo Dodebier",
+          "licencia": "AM83287758",
+          "hcp": 21.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2461096
+        },
+        {
+          "pos": 10,
+          "name": "Steven Gould",
+          "licencia": "AM83519480",
+          "hcp": 21.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2461101
+        },
+        {
+          "pos": 11,
+          "name": "Janet Cox",
+          "licencia": "AM83791391",
+          "hcp": 16,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2461102
+        },
+        {
+          "pos": 12,
+          "name": "Vibeke Sundere Kindt",
+          "licencia": "AM83001357",
+          "hcp": 20.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2461091
+        },
+        {
+          "pos": 13,
+          "name": "Sian Maslen",
+          "licencia": "AM83495721",
+          "hcp": 29.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": 18,
+          "inscribedId": 2461093
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Susan Wood",
+          "licencia": "AM83931328",
+          "hcp": 20.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2461092
+        },
+        {
+          "pos": 2,
+          "name": "Gordon Adam",
+          "licencia": "AM83017301",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2461100
+        },
+        {
+          "pos": 3,
+          "name": "Leena Sairo",
+          "licencia": "AM83929969",
+          "hcp": 11.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2461097
+        },
+        {
+          "pos": 4,
+          "name": "Harald Sundene Kindt",
+          "licencia": "AM83529825",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2461099
+        },
+        {
+          "pos": 5,
+          "name": "Alan Trevor Maslen",
+          "licencia": "AM83072810",
+          "hcp": 6.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2461098
+        },
+        {
+          "pos": 6,
+          "name": "Maria Escamilla Banderas",
+          "licencia": "AM83783189",
+          "hcp": 16.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2461095
+        },
+        {
+          "pos": 7,
+          "name": "Alison Gould",
+          "licencia": "AM83494079",
+          "hcp": 15.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2461094
+        },
+        {
+          "pos": 8,
+          "name": "Ruth Eyre Pugh",
+          "licencia": "AM83064436",
+          "hcp": 15.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2461105
+        },
+        {
+          "pos": 9,
+          "name": "Mohanie Sookdeo Dodebier",
+          "licencia": "AM83287758",
+          "hcp": 21.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2461096
+        },
+        {
+          "pos": 10,
+          "name": "Steven Gould",
+          "licencia": "AM83519480",
+          "hcp": 21.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2461101
+        },
+        {
+          "pos": 11,
+          "name": "Janet Cox",
+          "licencia": "AM83791391",
+          "hcp": 16,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2461102
+        },
+        {
+          "pos": 12,
+          "name": "Vibeke Sundere Kindt",
+          "licencia": "AM83001357",
+          "hcp": 20.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2461091
+        },
+        {
+          "pos": 13,
+          "name": "Sian Maslen",
+          "licencia": "AM83495721",
+          "hcp": 29.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": 18,
+          "inscribedId": 2461093
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 13
+    },
+    "2": {
+      "name": "Handicap Individual",
+      "jugadores": 13
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -257,7 +621,19 @@
       "roundId": 81264
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Kindt, Vibeke Sundere",
+          "holeNumber": 4,
+          "createdAt": "01/12/26 10:47:18",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/212092770_75768-mohanie-01-12-2026.pdf"

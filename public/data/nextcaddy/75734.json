@@ -1,7 +1,7 @@
 {
   "tourId": 75734,
   "url": "https://www.nextcaddy.com/tour/75734",
-  "scrapedAt": "2026-11-30T15:06:06.516Z",
+  "scrapedAt": "2026-12-06T10:10:17.340Z",
   "meta": {
     "name": "NORDICOS NORTE 02.12",
     "organizer": null,
@@ -21,10 +21,682 @@
     "dateIso": "2026-12-02",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 40,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual Femenino",
+      "expectedJugadores": 12,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Christina Sjoblon",
+          "licencia": "AM51798925",
+          "hcp": 31.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2460508
+        },
+        {
+          "pos": 2,
+          "name": "Lena Hoglund Karin",
+          "licencia": "AM51345826",
+          "hcp": 17.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460531
+        },
+        {
+          "pos": 3,
+          "name": "Marie-Louise Gantoft Andersson",
+          "licencia": "AM51983261",
+          "hcp": 25.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2460537
+        },
+        {
+          "pos": 4,
+          "name": "Eun Hee Eriksson",
+          "licencia": "AM51615541",
+          "hcp": 24.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460519
+        },
+        {
+          "pos": 5,
+          "name": "Marie Nilsson",
+          "licencia": "AM51796871",
+          "hcp": 33.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460535
+        },
+        {
+          "pos": 6,
+          "name": "Margareta Dworak",
+          "licencia": "AM51405298",
+          "hcp": 27.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460517
+        },
+        {
+          "pos": 7,
+          "name": "Irene Lundgren Berit",
+          "licencia": "AM51612200",
+          "hcp": 27.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460523
+        },
+        {
+          "pos": 8,
+          "name": "Ulla Lindeen",
+          "licencia": "AM51072291",
+          "hcp": 36.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460503
+        },
+        {
+          "pos": 9,
+          "name": "Mia Arvidsson",
+          "licencia": "AM51614582",
+          "hcp": 28.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2460532
+        },
+        {
+          "pos": 10,
+          "name": "Lotta Strandberg",
+          "licencia": "AM09320809",
+          "hcp": 20.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2460516
+        },
+        {
+          "pos": 11,
+          "name": "Christina Redelius Inger",
+          "licencia": "AM51611029",
+          "hcp": 35,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2460507
+        },
+        {
+          "pos": 12,
+          "name": "Lena Goldschmidt",
+          "licencia": "AM51618421",
+          "hcp": 38.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 25,
+          "inscribedId": 2460505
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap Individual Femenino",
+      "expectedJugadores": 12,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Christina Sjoblon",
+          "licencia": "AM51798925",
+          "hcp": 31.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2460508
+        },
+        {
+          "pos": 2,
+          "name": "Lena Hoglund Karin",
+          "licencia": "AM51345826",
+          "hcp": 17.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460531
+        },
+        {
+          "pos": 3,
+          "name": "Marie-Louise Gantoft Andersson",
+          "licencia": "AM51983261",
+          "hcp": 25.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2460537
+        },
+        {
+          "pos": 4,
+          "name": "Eun Hee Eriksson",
+          "licencia": "AM51615541",
+          "hcp": 24.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460519
+        },
+        {
+          "pos": 5,
+          "name": "Marie Nilsson",
+          "licencia": "AM51796871",
+          "hcp": 33.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460535
+        },
+        {
+          "pos": 6,
+          "name": "Margareta Dworak",
+          "licencia": "AM51405298",
+          "hcp": 27.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460517
+        },
+        {
+          "pos": 7,
+          "name": "Irene Lundgren Berit",
+          "licencia": "AM51612200",
+          "hcp": 27.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460523
+        },
+        {
+          "pos": 8,
+          "name": "Ulla Lindeen",
+          "licencia": "AM51072291",
+          "hcp": 36.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460503
+        },
+        {
+          "pos": 9,
+          "name": "Mia Arvidsson",
+          "licencia": "AM51614582",
+          "hcp": 28.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2460532
+        },
+        {
+          "pos": 10,
+          "name": "Lotta Strandberg",
+          "licencia": "AM09320809",
+          "hcp": 20.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2460516
+        },
+        {
+          "pos": 11,
+          "name": "Christina Redelius Inger",
+          "licencia": "AM51611029",
+          "hcp": 35,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2460507
+        },
+        {
+          "pos": 12,
+          "name": "Lena Goldschmidt",
+          "licencia": "AM51618421",
+          "hcp": 38.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 25,
+          "inscribedId": 2460505
+        }
+      ]
+    },
+    {
+      "category": 3,
+      "categoryName": "Handicap Individual Femenino",
+      "expectedJugadores": 12,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Christina Sjoblon",
+          "licencia": "AM51798925",
+          "hcp": 31.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2460508
+        },
+        {
+          "pos": 2,
+          "name": "Lena Hoglund Karin",
+          "licencia": "AM51345826",
+          "hcp": 17.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2460531
+        },
+        {
+          "pos": 3,
+          "name": "Marie-Louise Gantoft Andersson",
+          "licencia": "AM51983261",
+          "hcp": 25.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2460537
+        },
+        {
+          "pos": 4,
+          "name": "Eun Hee Eriksson",
+          "licencia": "AM51615541",
+          "hcp": 24.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460519
+        },
+        {
+          "pos": 5,
+          "name": "Marie Nilsson",
+          "licencia": "AM51796871",
+          "hcp": 33.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460535
+        },
+        {
+          "pos": 6,
+          "name": "Margareta Dworak",
+          "licencia": "AM51405298",
+          "hcp": 27.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460517
+        },
+        {
+          "pos": 7,
+          "name": "Irene Lundgren Berit",
+          "licencia": "AM51612200",
+          "hcp": 27.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2460523
+        },
+        {
+          "pos": 8,
+          "name": "Ulla Lindeen",
+          "licencia": "AM51072291",
+          "hcp": 36.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460503
+        },
+        {
+          "pos": 9,
+          "name": "Mia Arvidsson",
+          "licencia": "AM51614582",
+          "hcp": 28.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2460532
+        },
+        {
+          "pos": 10,
+          "name": "Lotta Strandberg",
+          "licencia": "AM09320809",
+          "hcp": 20.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2460516
+        },
+        {
+          "pos": 11,
+          "name": "Christina Redelius Inger",
+          "licencia": "AM51611029",
+          "hcp": 35,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2460507
+        },
+        {
+          "pos": 12,
+          "name": "Lena Goldschmidt",
+          "licencia": "AM51618421",
+          "hcp": 38.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 25,
+          "inscribedId": 2460505
+        }
+      ]
+    },
+    {
+      "category": 4,
+      "categoryName": "Handicap Individual Masculino",
+      "expectedJugadores": 12,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Atef Qundos",
+          "licencia": "AM51793770",
+          "hcp": 26.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460500
+        },
+        {
+          "pos": 2,
+          "name": "Staffan Norgren",
+          "licencia": "AM51698528",
+          "hcp": 31.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460527
+        },
+        {
+          "pos": 3,
+          "name": "Hans-Christer Holgersson",
+          "licencia": "AM51968727",
+          "hcp": 19,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460525
+        },
+        {
+          "pos": 4,
+          "name": "Wilhelm Redelius Arne",
+          "licencia": "AM51611034",
+          "hcp": 26,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2460494
+        },
+        {
+          "pos": 5,
+          "name": "Sune Backan",
+          "licencia": "AM51078500",
+          "hcp": 29.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460484
+        },
+        {
+          "pos": 6,
+          "name": "Ake Sjoblom",
+          "licencia": "AM51696352",
+          "hcp": 26.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2460524
+        },
+        {
+          "pos": 7,
+          "name": "Christer Forsstrom",
+          "licencia": "AM51416484",
+          "hcp": 27.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2460488
+        },
+        {
+          "pos": 8,
+          "name": "Gunnar Wickstrom",
+          "licencia": "AM51414510",
+          "hcp": 29.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2460487
+        },
+        {
+          "pos": 9,
+          "name": "Bengt-Ake Gyllenberg",
+          "licencia": "AM51760903",
+          "hcp": 29.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2460482
+        },
+        {
+          "pos": 10,
+          "name": "Jan Eriksson",
+          "licencia": "AM51615542",
+          "hcp": 30.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2460529
+        },
+        {
+          "pos": 11,
+          "name": "Ebbe Dworak",
+          "licencia": "AM51617096",
+          "hcp": 32.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460486
+        },
+        {
+          "pos": 12,
+          "name": "Arne Karlsson",
+          "licencia": "AM51911490",
+          "hcp": 40.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2460502
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual Femenino",
+      "jugadores": 12
+    },
+    "2": {
+      "name": "Handicap Individual Femenino",
+      "jugadores": 12
+    },
+    "3": {
+      "name": "Handicap Individual Femenino",
+      "jugadores": 12
+    },
+    "4": {
+      "name": "Handicap Individual Masculino",
+      "jugadores": 12
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -35,76 +707,76 @@
     },
     {
       "orden": 2,
-      "name": "Ebbe Dworak",
-      "licencia": "AM51617096",
-      "hcp": 32.4,
-      "nivel": "S"
-    },
-    {
-      "orden": 1,
       "name": "Sune Backan",
       "licencia": "AM51078500",
       "hcp": 29.7,
       "nivel": "S"
     },
     {
-      "orden": 2,
+      "orden": 3,
+      "name": "Ebbe Dworak",
+      "licencia": "AM51617096",
+      "hcp": 32.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
       "name": "Gunnar Wickstrom",
       "licencia": "AM51414510",
       "hcp": 29.7,
       "nivel": "S"
     },
     {
-      "orden": 3,
+      "orden": 1,
       "name": "Christer Forsstrom",
       "licencia": "AM51416484",
       "hcp": 27.8,
       "nivel": "S"
     },
     {
-      "orden": 4,
+      "orden": 2,
       "name": "Wilhelm Redelius Arne",
       "licencia": "AM51611034",
       "hcp": 26,
       "nivel": "S"
     },
     {
-      "orden": 5,
+      "orden": 3,
       "name": "Atef Qundos",
       "licencia": "AM51793770",
       "hcp": 26.2,
       "nivel": "S"
     },
     {
-      "orden": 6,
+      "orden": 4,
       "name": "Arne Karlsson",
       "licencia": "AM51911490",
       "hcp": 40.1,
       "nivel": "S"
     },
     {
-      "orden": 7,
+      "orden": 5,
       "name": "Ake Sjoblom",
       "licencia": "AM51696352",
       "hcp": 26.7,
       "nivel": "S"
     },
     {
-      "orden": 8,
+      "orden": 6,
       "name": "Hans-Christer Holgersson",
       "licencia": "AM51968727",
-      "hcp": 18.8,
+      "hcp": 19,
       "nivel": "S"
     },
     {
-      "orden": 9,
+      "orden": 7,
       "name": "Staffan Norgren",
       "licencia": "AM51698528",
       "hcp": 31.8,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 8,
       "name": "Jan Eriksson",
       "licencia": "AM51615542",
       "hcp": 30.2,
@@ -433,7 +1105,19 @@
       "roundId": 81226
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Wickstrom, Gunnar",
+          "holeNumber": 10,
+          "createdAt": "02/12/26 13:18:33",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/1821348039_75734-nordicos-norte-02-12.pdf"

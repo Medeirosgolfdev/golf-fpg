@@ -1,9 +1,9 @@
 {
   "gameId": "6aabd386ac3438945f4d5ec3",
-  "fetchedAt": "2026-11-30T15:10:17.442Z",
+  "fetchedAt": "2026-12-06T10:14:00.800Z",
   "game": {
     "_id": "6aabd386ac3438945f4d5ec3",
-    "name": "Ronda 1",
+    "name": "CAMPEONATO ABSOLUTO JUVENIL - GOLF ALTORREAL",
     "status": "scheduled",
     "scheduleStartDate": "2026-12-19T07:00:19.918Z",
     "scheduleEndDate": null,
@@ -16,7 +16,7 @@
       "_id": "6aabd386ac3438945f4d5eed",
       "name": "CAMPEONATO ABSOLUTO JUVENIL - GOLF ALTORREAL",
       "clientName": "Federación de Golf de la Región de Murcia",
-      "isSingleGame": false
+      "isSingleGame": true
     },
     "club": {
       "_id": "5de79a734d36dfe90dea3906",
@@ -34,13 +34,13 @@
     "teesMale": [
       {
         "gender": "M",
-        "color": "yellow",
+        "color": "white",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 71.6,
-        "slope": 127,
+        "rating": 72.9,
+        "slope": 128,
         "par": 72,
-        "_id": "6aabd386ac3438945f4d6a4b"
+        "_id": "6aabd386ac3438945f4d6a38"
       },
       {
         "gender": "M",
@@ -54,6 +54,16 @@
       },
       {
         "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.6,
+        "slope": 127,
+        "par": 72,
+        "_id": "6aabd386ac3438945f4d6a4b"
+      },
+      {
+        "gender": "M",
         "color": "red",
         "displayNumber": null,
         "lap": "lap18",
@@ -61,16 +71,6 @@
         "slope": 115,
         "par": 72,
         "_id": "6aabd386ac3438945f4d6a97"
-      },
-      {
-        "gender": "M",
-        "color": "white",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 72.9,
-        "slope": 128,
-        "par": 72,
-        "_id": "6aabd386ac3438945f4d6a38"
       }
     ],
     "teesFemale": [

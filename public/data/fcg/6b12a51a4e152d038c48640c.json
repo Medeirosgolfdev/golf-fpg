@@ -1,0 +1,168 @@
+{
+  "gameId": "6b12a51a4e152d038c48640c",
+  "fetchedAt": "2026-12-06T10:14:02.894Z",
+  "game": {
+    "_id": "6b12a51a4e152d038c48640c",
+    "name": "MENSUAL JUVENIL - RODA GOLF COURSE",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-01-10T10:30:57.244Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b12a51a4e152d038c486441",
+      "name": "MENSUAL JUVENIL - RODA GOLF COURSE",
+      "clientName": "Federación de Golf de la Región de Murcia",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a734d36dfe90dea393b",
+      "name": "RODA GOLF",
+      "city": "RODA (SAN JAVIER)",
+      "state": "MURCIA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a734d36dfe90dea393c",
+      "name": "RODA GOLF",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.5,
+        "slope": 133,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c48654a"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 70.4,
+        "slope": 131,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c486563"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 66.2,
+        "slope": 111,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c486595"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.6,
+        "slope": 126,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c4865c7"
+      },
+      {
+        "gender": "M",
+        "color": "orange",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 63.7,
+        "slope": 105,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c4865f9"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.7,
+        "slope": 130,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c48657c"
+      },
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.9,
+        "slope": 132,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c4865ae"
+      },
+      {
+        "gender": "F",
+        "color": "orange",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.5,
+        "slope": 120,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c4865e0"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 79.7,
+        "slope": 135,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c486612"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 77,
+        "slope": 132,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c48662b"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b12a51a4e152d038c486459",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b12a51a4e152d038c48645c",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

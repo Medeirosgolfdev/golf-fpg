@@ -1,7 +1,7 @@
 {
   "tourId": 61254,
   "url": "https://www.nextcaddy.com/tour/61254",
-  "scrapedAt": "2026-11-30T15:06:08.747Z",
+  "scrapedAt": "2026-12-06T10:10:24.752Z",
   "meta": {
     "name": "Final Circuito Senior",
     "organizer": "Real Federacion Andaluza de Golf",
@@ -21,10 +21,1108 @@
     "dateIso": "2026-12-05",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 30,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Senior 1A Categoria",
+      "expectedJugadores": 15,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Carlos Nardiz Martinez",
+          "licencia": "AMG8360893",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2447375
+        },
+        {
+          "pos": 2,
+          "name": "Carlos Ortega Amezaga",
+          "licencia": "AM07027058",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2447377
+        },
+        {
+          "pos": 3,
+          "name": "James Dorman Greene",
+          "licencia": "AM60915470",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2448216
+        },
+        {
+          "pos": 4,
+          "name": "Francisco Farfan Rueda",
+          "licencia": "AMD7606274",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2447322
+        },
+        {
+          "pos": 5,
+          "name": "Mario Muñoz Macias",
+          "licencia": "AM75964518",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2449861
+        },
+        {
+          "pos": 6,
+          "name": "Kari Tapani Sairo",
+          "licencia": "AM83928742",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2447308
+        },
+        {
+          "pos": 7,
+          "name": "Rhys Wheeler",
+          "licencia": "AM83167387",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460986
+        },
+        {
+          "pos": 8,
+          "name": "Paul Holliday",
+          "licencia": "AM16961754",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2450794
+        },
+        {
+          "pos": 9,
+          "name": "Salvador Gonzalez Martin",
+          "licencia": "AM83361544",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2447370
+        },
+        {
+          "pos": 10,
+          "name": "Ernesto Ruiz Martinez",
+          "licencia": "AM58149384",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2447324
+        },
+        {
+          "pos": 11,
+          "name": "Jesus Manuel Ferreiro Dieguez",
+          "licencia": "AMG3904039",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2447323
+        },
+        {
+          "pos": 12,
+          "name": "Frank Scheelings",
+          "licencia": "AME2930861",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2460944
+        },
+        {
+          "pos": 13,
+          "name": "Hern Suk Mun",
+          "licencia": "AM06319737",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2447311
+        },
+        {
+          "pos": 14,
+          "name": "Juan Angel Ortiz Burgoa",
+          "licencia": "AM58605263",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2447321
+        },
+        {
+          "pos": 15,
+          "name": "Emilio Jimenez Mateos",
+          "licencia": "AM71601188",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2447309
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap Senior 2A Categoria",
+      "expectedJugadores": 11,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Angel Jose Garcia-Valdecasas Alex",
+          "licencia": "AM65156952",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2447346
+        },
+        {
+          "pos": 2,
+          "name": "Juan Jesus Cardenas Jimenez",
+          "licencia": "AM22700962",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2450645
+        },
+        {
+          "pos": 3,
+          "name": "Ignacio Iturbe Escolano",
+          "licencia": "AM58192896",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460950
+        },
+        {
+          "pos": 4,
+          "name": "Carlos Walter Azpitarte Fernandez",
+          "licencia": "AMB5967449",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2447359
+        },
+        {
+          "pos": 5,
+          "name": "Djamel Derguini",
+          "licencia": "AM24345010",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2446324
+        },
+        {
+          "pos": 6,
+          "name": "Fco Javier Bermudez Cabello",
+          "licencia": "AM75700416",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2450817
+        },
+        {
+          "pos": 7,
+          "name": "Daniel Jose Aguilar Cava",
+          "licencia": "AM06952696",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2447351
+        },
+        {
+          "pos": 8,
+          "name": "David Reynolds",
+          "licencia": "AM83927437",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2447352
+        },
+        {
+          "pos": 9,
+          "name": "Miguel Astorga Nuño",
+          "licencia": "AM75313245",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2446341
+        },
+        {
+          "pos": null,
+          "name": "Juan Carlos Espinosa Siles",
+          "licencia": "AMI5819211",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2460854
+        },
+        {
+          "pos": null,
+          "name": "Sergio Haro Rodriguez",
+          "licencia": "AM83696534",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2455291
+        }
+      ]
+    },
+    {
+      "category": 3,
+      "categoryName": "Handicap Senior 3A Categoria",
+      "expectedJugadores": 10,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Fco Javier Garcia Fernandez",
+          "licencia": "AM58346352",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2460964
+        },
+        {
+          "pos": 2,
+          "name": "Fernando Ramirez Vega",
+          "licencia": "AMG6003584",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2460956
+        },
+        {
+          "pos": 3,
+          "name": "Manuel Enrique Cabezon Caliani",
+          "licencia": "AM01950843",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2460955
+        },
+        {
+          "pos": 4,
+          "name": "Juan Carlos Caño Delgado",
+          "licencia": "AMJ9091054",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2460952
+        },
+        {
+          "pos": 5,
+          "name": "Raimundo Cerezuela Cazalilla",
+          "licencia": "AM45983553",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2447355
+        },
+        {
+          "pos": 6,
+          "name": "Miguel Fernandez Serrano",
+          "licencia": "AMI5051304",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2447479
+        },
+        {
+          "pos": 7,
+          "name": "Cristobal Rojas Gonzalez",
+          "licencia": "AMG8481527",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2447357
+        },
+        {
+          "pos": 8,
+          "name": "Laureano Guillen Montoya",
+          "licencia": "AM62802848",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2460959
+        },
+        {
+          "pos": 9,
+          "name": "Jose Antonio Gallardo Gonzalez",
+          "licencia": "AM04701355",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2446332
+        },
+        {
+          "pos": 10,
+          "name": "Joaquin Alberto Morales Martinez",
+          "licencia": "AM06168882",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 20,
+          "inscribedId": 2447452
+        }
+      ]
+    },
+    {
+      "category": 4,
+      "categoryName": "Handicap Damas Senior 1A Categoria",
+      "expectedJugadores": 14,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Maria Murillo De La Cuadra",
+          "licencia": "AM04023544",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2446329
+        },
+        {
+          "pos": 2,
+          "name": "Maria Dolores Perez Saavedra",
+          "licencia": "AM75326537",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2460866
+        },
+        {
+          "pos": 3,
+          "name": "Begoña Martin Mendoza",
+          "licencia": "AM23053804",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2446313
+        },
+        {
+          "pos": 4,
+          "name": "Maria Del Pilar Bravo Casas",
+          "licencia": "AM65202988",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460899
+        },
+        {
+          "pos": 5,
+          "name": "Mª Jose Santiago Sanchez",
+          "licencia": "AM04815737",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2446320
+        },
+        {
+          "pos": 6,
+          "name": "Angela Wheeler",
+          "licencia": "AM83905571",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2446421
+        },
+        {
+          "pos": 7,
+          "name": "Inmaculada Felices Esteban",
+          "licencia": "AMC7601781",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2460897
+        },
+        {
+          "pos": 8,
+          "name": "Alicia Morant Lopez",
+          "licencia": "AMA2211763",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2446327
+        },
+        {
+          "pos": 9,
+          "name": "Maria Teresa Lorenzo-Arroyo Poullet",
+          "licencia": "AM75234256",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2448010
+        },
+        {
+          "pos": 10,
+          "name": "Leena Sairo",
+          "licencia": "AM83929969",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2460982
+        },
+        {
+          "pos": 11,
+          "name": "Ni Li",
+          "licencia": "AM76937265",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2446424
+        },
+        {
+          "pos": 12,
+          "name": "Kaisa Arovaara",
+          "licencia": "AM61306380",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2446317
+        },
+        {
+          "pos": 13,
+          "name": "Celia Nebot Lorente",
+          "licencia": "AM95195497",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2450644
+        },
+        {
+          "pos": 14,
+          "name": "Josiane Derguini",
+          "licencia": "AM24345040",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2446322
+        }
+      ]
+    },
+    {
+      "category": 5,
+      "categoryName": "Handicap Damas Senior 2A Categoria",
+      "expectedJugadores": 9,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Maria Ines Robles Barrionuevo",
+          "licencia": "AM04931087",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2446338
+        },
+        {
+          "pos": 2,
+          "name": "Carmen Jimenez Bustos",
+          "licencia": "AM04772923",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2446330
+        },
+        {
+          "pos": 3,
+          "name": "Rosa Espada Hinojosa",
+          "licencia": "AM04955479",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2460921
+        },
+        {
+          "pos": 4,
+          "name": "Mari Carmen Lopez Carrillo",
+          "licencia": "AMI5051299",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2461080
+        },
+        {
+          "pos": 5,
+          "name": "Francisca Garcia Torres",
+          "licencia": "AMI9169551",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2461124
+        },
+        {
+          "pos": 6,
+          "name": "Rosario Sanchez Tentor",
+          "licencia": "AM75353729",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2460967
+        },
+        {
+          "pos": 7,
+          "name": "Mª Dolores Ruiz De Morales Rivero",
+          "licencia": "AM65696479",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2460997
+        },
+        {
+          "pos": 8,
+          "name": "Klaudia Luise Ilg",
+          "licencia": "AM76809386",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2457764
+        },
+        {
+          "pos": 9,
+          "name": "Maria Elena Villalba Linares",
+          "licencia": "AMJ9165030",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": 18,
+          "inscribedId": 2460924
+        }
+      ]
+    },
+    {
+      "category": 6,
+      "categoryName": "Handicap Super Seniors",
+      "expectedJugadores": 10,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Manuel Gomez Escudero",
+          "licencia": "AM59342795",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2446408
+        },
+        {
+          "pos": 2,
+          "name": "Francisco Bernardez Sarabia",
+          "licencia": "AMC9757378",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2446414
+        },
+        {
+          "pos": 3,
+          "name": "Kees De Cock",
+          "licencia": "AM22237045",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2446393
+        },
+        {
+          "pos": 4,
+          "name": "Braulio Moreno Muñoz",
+          "licencia": "AM01043530",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2446378
+        },
+        {
+          "pos": 5,
+          "name": "Juan Manuel La Chica Damas",
+          "licencia": "AM65095074",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2446401
+        },
+        {
+          "pos": 6,
+          "name": "Antonio Navarro Del Amo",
+          "licencia": "AM00108014",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2446420
+        },
+        {
+          "pos": 7,
+          "name": "Manuel Sousa Muros",
+          "licencia": "AM65208793",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2460420
+        },
+        {
+          "pos": 8,
+          "name": "Carlos Ramon De Fata Gonzalez",
+          "licencia": "AM00222495",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2460926
+        },
+        {
+          "pos": 9,
+          "name": "Manuel Cardona Quesada",
+          "licencia": "AM65093338",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2446396
+        },
+        {
+          "pos": 10,
+          "name": "Juan Delgado Gazquez",
+          "licencia": "AM00355611",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2446390
+        }
+      ]
+    },
+    {
+      "category": 7,
+      "categoryName": "Handicap Paralelo",
+      "expectedJugadores": 9,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Antonia Requena Aranda",
+          "licencia": "AM75115178",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2461270
+        },
+        {
+          "pos": 2,
+          "name": "Miguel Angel De Castro Guerrero",
+          "licencia": "AM65696480",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2461273
+        },
+        {
+          "pos": 3,
+          "name": "Alberto Saavedra Aubert",
+          "licencia": "AM04822139",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2461307
+        },
+        {
+          "pos": 4,
+          "name": "Jose Maria Varona Perez",
+          "licencia": "AM04205092",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2461269
+        },
+        {
+          "pos": 5,
+          "name": "Juan Manuel Alvarez Perez",
+          "licencia": "AMJ9165023",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2461276
+        },
+        {
+          "pos": 6,
+          "name": "Francisco Galan Asensio",
+          "licencia": "AM75100398",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2461271
+        },
+        {
+          "pos": 7,
+          "name": "Encarnación Moreno Calderón",
+          "licencia": "AMK3002851",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2461277
+        },
+        {
+          "pos": 8,
+          "name": "Bernardo Borland De Diego",
+          "licencia": "AM75234255",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2461286
+        },
+        {
+          "pos": 9,
+          "name": "Matilde De La Peña Perez",
+          "licencia": "AMI9377641",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 6,
+          "toPar": 30,
+          "inscribedId": 2461525
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Senior 1A Categoria",
+      "jugadores": 15
+    },
+    "2": {
+      "name": "Handicap Senior 2A Categoria",
+      "jugadores": 11
+    },
+    "3": {
+      "name": "Handicap Senior 3A Categoria",
+      "jugadores": 10
+    },
+    "4": {
+      "name": "Handicap Damas Senior 1A Categoria",
+      "jugadores": 14
+    },
+    "5": {
+      "name": "Handicap Damas Senior 2A Categoria",
+      "jugadores": 9
+    },
+    "6": {
+      "name": "Handicap Super Seniors",
+      "jugadores": 10
+    },
+    "7": {
+      "name": "Handicap Paralelo",
+      "jugadores": 9
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -163,7 +1261,7 @@
       "orden": 20,
       "name": "Leena Sairo",
       "licencia": "AM83929969",
-      "hcp": 11.4,
+      "hcp": 11.3,
       "nivel": "S"
     },
     {
@@ -178,6 +1276,34 @@
       "name": "Mari Carmen Lopez Carrillo",
       "licencia": "AMI5051299",
       "hcp": 28.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 23,
+      "name": "Francisca Garcia Torres",
+      "licencia": "AMI9169551",
+      "hcp": 28.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 24,
+      "name": "Antonia Requena Aranda",
+      "licencia": "AM75115178",
+      "hcp": 29.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 25,
+      "name": "Encarnación Moreno Calderón",
+      "licencia": "AMK3002851",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 26,
+      "name": "Matilde De La Peña Perez",
+      "licencia": "AMI9377641",
+      "hcp": null,
       "nivel": "S"
     },
     {
@@ -203,336 +1329,1422 @@
     },
     {
       "orden": 4,
-      "name": "Braulio Moreno Muñoz",
-      "licencia": "AM01043530",
-      "hcp": 23.7,
-      "nivel": "S"
-    },
-    {
-      "orden": 5,
-      "name": "Juan Delgado Gazquez",
-      "licencia": "AM00355611",
-      "hcp": 23.5,
-      "nivel": "S"
-    },
-    {
-      "orden": 6,
-      "name": "Kees De Cock",
-      "licencia": "AM22237045",
-      "hcp": 21.6,
-      "nivel": "S"
-    },
-    {
-      "orden": 7,
-      "name": "Manuel Cardona Quesada",
-      "licencia": "AM65093338",
-      "hcp": 15.3,
-      "nivel": "S"
-    },
-    {
-      "orden": 8,
-      "name": "Juan Manuel La Chica Damas",
-      "licencia": "AM65095074",
-      "hcp": 13.9,
-      "nivel": "S"
-    },
-    {
-      "orden": 9,
-      "name": "Manuel Gomez Escudero",
-      "licencia": "AM59342795",
-      "hcp": 20,
-      "nivel": "S"
-    },
-    {
-      "orden": 10,
-      "name": "Francisco Bernardez Sarabia",
-      "licencia": "AMC9757378",
-      "hcp": 23.7,
-      "nivel": "S"
-    },
-    {
-      "orden": 11,
-      "name": "Antonio Navarro Del Amo",
-      "licencia": "AM00108014",
-      "hcp": 14,
-      "nivel": "S"
-    },
-    {
-      "orden": 12,
       "name": "Kari Tapani Sairo",
       "licencia": "AM83928742",
       "hcp": 6.8,
       "nivel": "S"
     },
     {
-      "orden": 13,
+      "orden": 5,
       "name": "Emilio Jimenez Mateos",
       "licencia": "AM71601188",
       "hcp": 11.8,
       "nivel": "S"
     },
     {
-      "orden": 14,
+      "orden": 6,
       "name": "Hern Suk Mun",
       "licencia": "AM06319737",
       "hcp": 10.1,
       "nivel": "S"
     },
     {
-      "orden": 15,
+      "orden": 7,
       "name": "Juan Angel Ortiz Burgoa",
       "licencia": "AM58605263",
       "hcp": 11.5,
       "nivel": "S"
     },
     {
-      "orden": 16,
+      "orden": 8,
       "name": "Francisco Farfan Rueda",
       "licencia": "AMD7606274",
       "hcp": 6.5,
       "nivel": "S"
     },
     {
-      "orden": 17,
+      "orden": 9,
       "name": "Jesus Manuel Ferreiro Dieguez",
       "licencia": "AMG3904039",
       "hcp": 10.9,
       "nivel": "S"
     },
     {
-      "orden": 18,
+      "orden": 10,
       "name": "Ernesto Ruiz Martinez",
       "licencia": "AM58149384",
       "hcp": 10.9,
       "nivel": "S"
     },
     {
-      "orden": 19,
+      "orden": 11,
       "name": "Angel Jose Garcia-Valdecasas Alex",
       "licencia": "AM65156952",
       "hcp": 17.7,
       "nivel": "S"
     },
     {
-      "orden": 20,
+      "orden": 12,
       "name": "Daniel Jose Aguilar Cava",
       "licencia": "AM06952696",
       "hcp": 14.9,
       "nivel": "S"
     },
     {
-      "orden": 21,
+      "orden": 13,
       "name": "David Reynolds",
-      "licencia": "AMI5927437",
+      "licencia": "AM83927437",
       "hcp": 16.1,
       "nivel": "S"
     },
     {
-      "orden": 22,
+      "orden": 14,
       "name": "Raimundo Cerezuela Cazalilla",
       "licencia": "AM45983553",
       "hcp": 23.6,
       "nivel": "S"
     },
     {
-      "orden": 23,
+      "orden": 15,
       "name": "Cristobal Rojas Gonzalez",
       "licencia": "AMG8481527",
       "hcp": 21.8,
       "nivel": "S"
     },
     {
-      "orden": 24,
+      "orden": 16,
       "name": "Carlos Walter Azpitarte Fernandez",
       "licencia": "AMB5967449",
       "hcp": 15.2,
       "nivel": "S"
     },
     {
-      "orden": 25,
-      "name": "Manuel Jesus Maldonado Tornero",
-      "licencia": "AMC7354660",
-      "hcp": 20.3,
-      "nivel": "S"
-    },
-    {
-      "orden": 26,
+      "orden": 17,
       "name": "Salvador Gonzalez Martin",
       "licencia": "AM83361544",
       "hcp": 2.5,
       "nivel": "S"
     },
     {
-      "orden": 27,
+      "orden": 18,
       "name": "Carlos Nardiz Martinez",
       "licencia": "AMG8360893",
-      "hcp": 2.2,
+      "hcp": 2.6,
       "nivel": "S"
     },
     {
-      "orden": 28,
+      "orden": 19,
       "name": "Carlos Ortega Amezaga",
       "licencia": "AM07027058",
       "hcp": null,
       "nivel": "S"
     },
     {
-      "orden": 29,
+      "orden": 20,
       "name": "Joaquin Alberto Morales Martinez",
       "licencia": "AM06168882",
       "hcp": 20.8,
       "nivel": "S"
     },
     {
-      "orden": 30,
+      "orden": 21,
       "name": "Miguel Fernandez Serrano",
       "licencia": "AMI5051304",
       "hcp": 24.9,
       "nivel": "S"
     },
     {
-      "orden": 31,
+      "orden": 22,
       "name": "James Dorman Greene",
       "licencia": "AM60915470",
       "hcp": 4.9,
       "nivel": "S"
     },
     {
-      "orden": 32,
-      "name": "Antonio Corral Valero",
-      "licencia": "AMI5231969",
-      "hcp": 6.3,
-      "nivel": "S"
-    },
-    {
-      "orden": 33,
+      "orden": 23,
       "name": "Mario Muñoz Macias",
       "licencia": "AM75964518",
       "hcp": 2.2,
       "nivel": "S"
     },
     {
-      "orden": 34,
+      "orden": 24,
       "name": "Juan Jesus Cardenas Jimenez",
       "licencia": "AM22700962",
       "hcp": 18,
       "nivel": "S"
     },
     {
-      "orden": 35,
+      "orden": 25,
       "name": "Paul Holliday",
       "licencia": "AM16961754",
-      "hcp": 4.2,
+      "hcp": 4.5,
       "nivel": "S"
     },
     {
-      "orden": 36,
+      "orden": 26,
       "name": "Fco Javier Bermudez Cabello",
       "licencia": "AM75700416",
       "hcp": 14.7,
       "nivel": "S"
     },
     {
-      "orden": 37,
+      "orden": 27,
       "name": "Sergio Haro Rodriguez",
       "licencia": "AM83696534",
       "hcp": 18.6,
       "nivel": "S"
     },
     {
-      "orden": 38,
-      "name": "Manuel Sousa Muros",
-      "licencia": "AM65208793",
-      "hcp": 8.9,
-      "nivel": "S"
-    },
-    {
-      "orden": 39,
+      "orden": 28,
       "name": "Juan Carlos Espinosa Siles",
       "licencia": "AMI5819211",
       "hcp": 17.7,
       "nivel": "S"
     },
     {
-      "orden": 40,
-      "name": "Carlos Ramon De Fata Gonzalez",
-      "licencia": "AM00222495",
-      "hcp": 27,
-      "nivel": "S"
-    },
-    {
-      "orden": 41,
+      "orden": 29,
       "name": "Frank Scheelings",
       "licencia": "AME2930861",
       "hcp": 9.4,
       "nivel": "S"
     },
     {
-      "orden": 42,
-      "name": "Jose Duarte Aguilar",
-      "licencia": "AMC2058468",
-      "hcp": 17.6,
-      "nivel": "S"
-    },
-    {
-      "orden": 43,
+      "orden": 30,
       "name": "Ignacio Iturbe Escolano",
       "licencia": "AM58192896",
       "hcp": 19.8,
       "nivel": "S"
     },
     {
-      "orden": 44,
+      "orden": 31,
       "name": "Juan Carlos Caño Delgado",
       "licencia": "AMJ9091054",
       "hcp": 29.2,
       "nivel": "S"
     },
     {
-      "orden": 45,
+      "orden": 32,
       "name": "Manuel Enrique Cabezon Caliani",
       "licencia": "AM01950843",
       "hcp": 24.8,
       "nivel": "S"
     },
     {
-      "orden": 46,
+      "orden": 33,
       "name": "Fernando Ramirez Vega",
       "licencia": "AMG6003584",
       "hcp": 22.8,
       "nivel": "S"
     },
     {
-      "orden": 47,
+      "orden": 34,
       "name": "Laureano Guillen Montoya",
       "licencia": "AM62802848",
       "hcp": 22,
       "nivel": "S"
     },
     {
-      "orden": 48,
+      "orden": 35,
       "name": "Fco Javier Garcia Fernandez",
       "licencia": "AM58346352",
       "hcp": 23.8,
       "nivel": "S"
     },
     {
-      "orden": 49,
+      "orden": 36,
       "name": "Rhys Wheeler",
       "licencia": "AM83167387",
       "hcp": 6.4,
       "nivel": "S"
+    },
+    {
+      "orden": 37,
+      "name": "Jose Maria Varona Perez",
+      "licencia": "AM04205092",
+      "hcp": 18.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 38,
+      "name": "Francisco Galan Asensio",
+      "licencia": "AM75100398",
+      "hcp": 11.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 39,
+      "name": "Miguel Angel De Castro Guerrero",
+      "licencia": "AM65696480",
+      "hcp": 18.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 40,
+      "name": "Juan Manuel Alvarez Perez",
+      "licencia": "AMJ9165023",
+      "hcp": 25.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 41,
+      "name": "Bernardo Borland De Diego",
+      "licencia": "AM75234255",
+      "hcp": 14.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 42,
+      "name": "Alberto Saavedra Aubert",
+      "licencia": "AM04822139",
+      "hcp": 16.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Braulio Moreno Muñoz",
+      "licencia": "AM01043530",
+      "hcp": 23.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Juan Delgado Gazquez",
+      "licencia": "AM00355611",
+      "hcp": 23.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Kees De Cock",
+      "licencia": "AM22237045",
+      "hcp": 21.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Manuel Cardona Quesada",
+      "licencia": "AM65093338",
+      "hcp": 15.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Juan Manuel La Chica Damas",
+      "licencia": "AM65095074",
+      "hcp": 13.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Manuel Gomez Escudero",
+      "licencia": "AM59342795",
+      "hcp": 20,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Francisco Bernardez Sarabia",
+      "licencia": "AMC9757378",
+      "hcp": 23.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Antonio Navarro Del Amo",
+      "licencia": "AM00108014",
+      "hcp": 14,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "Manuel Sousa Muros",
+      "licencia": "AM65208793",
+      "hcp": 8.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 10,
+      "name": "Carlos Ramon De Fata Gonzalez",
+      "licencia": "AM00222495",
+      "hcp": 27,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Maria Murillo De La Cuadra",
+          "hcp": 4.4,
+          "ins": "2446329",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Alicia Morant Lopez",
+          "hcp": 8.3,
+          "ins": "2446327",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Begoña Martin Mendoza",
+          "hcp": 9.8,
+          "ins": "2446313",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Celia Nebot Lorente",
+          "hcp": 11.3,
+          "ins": "2450644",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Mª Jose Santiago Sanchez",
+          "hcp": 14.8,
+          "ins": "2446320",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Angela Wheeler",
+          "hcp": 14.9,
+          "ins": "2446421",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Inmaculada Felices Esteban",
+          "hcp": 17.6,
+          "ins": "2460897",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Maria Del Pilar Bravo Casas",
+          "hcp": 18,
+          "ins": "2460899",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Maria Teresa Lorenzo-Arroyo Poullet",
+          "hcp": 18.3,
+          "ins": "2448010",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Josiane Derguini",
+          "hcp": 19.4,
+          "ins": "2446322",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Rosario Sanchez Tentor",
+          "hcp": 21.5,
+          "ins": "2460967",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 3,
+          "name": "Mª Dolores Ruiz De Morales Rivero",
+          "hcp": 24.5,
+          "ins": "2460997",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Maria Elena Villalba Linares",
+          "hcp": 24.9,
+          "ins": "2460924",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Carmen Jimenez Bustos",
+          "hcp": 27.9,
+          "ins": "2446330",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Francisca Garcia Torres",
+          "hcp": 28.2,
+          "ins": "2461124",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 4,
+          "name": "Klaudia Luise Ilg",
+          "hcp": 28.5,
+          "ins": "2457764",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 5,
+          "name": "Maria Ines Robles Barrionuevo",
+          "hcp": 23.7,
+          "ins": "2446338",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 5,
+          "name": "Mari Carmen Lopez Carrillo",
+          "hcp": 28.4,
+          "ins": "2461080",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 5,
+          "name": "Rosa Espada Hinojosa",
+          "hcp": 30.4,
+          "ins": "2460921",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Carlos Ortega Amezaga",
+          "hcp": 1.9,
+          "ins": "2447377",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Mario Muñoz Macias",
+          "hcp": 2.2,
+          "ins": "2449861",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Salvador Gonzalez Martin",
+          "hcp": 2.5,
+          "ins": "2447370",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 6,
+          "name": "Carlos Nardiz Martinez",
+          "hcp": 2.6,
+          "ins": "2447375",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "Paul Holliday",
+          "hcp": 4.5,
+          "ins": "2450794",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "James Dorman Greene",
+          "hcp": 4.9,
+          "ins": "2448216",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "Rhys Wheeler",
+          "hcp": 6.4,
+          "ins": "2460986",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 7,
+          "name": "Francisco Farfan Rueda",
+          "hcp": 6.5,
+          "ins": "2447322",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Kari Tapani Sairo",
+          "hcp": 6.8,
+          "ins": "2447308",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Frank Scheelings",
+          "hcp": 9.4,
+          "ins": "2460944",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Hern Suk Mun",
+          "hcp": 10.1,
+          "ins": "2447311",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 8,
+          "name": "Ernesto Ruiz Martinez",
+          "hcp": 10.9,
+          "ins": "2447324",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Daniel Jose Aguilar Cava",
+          "hcp": 14.9,
+          "ins": "2447351",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Carlos Walter Azpitarte Fernandez",
+          "hcp": 15.2,
+          "ins": "2447359",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Miguel Astorga Nuño",
+          "hcp": 16.6,
+          "ins": "2446341",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 9,
+          "name": "Juan Carlos Espinosa Siles",
+          "hcp": 17.7,
+          "ins": "2460854",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Angel Jose Garcia-Valdecasas Alex",
+          "hcp": 17.7,
+          "ins": "2447346",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Djamel Derguini",
+          "hcp": 17.9,
+          "ins": "2446324",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Juan Jesus Cardenas Jimenez",
+          "hcp": 18,
+          "ins": "2450645",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 10,
+          "name": "Sergio Haro Rodriguez",
+          "hcp": 18.6,
+          "ins": "2455291",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "David Reynolds",
+          "hcp": 16.1,
+          "ins": "2447352",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "Ignacio Iturbe Escolano",
+          "hcp": 19.8,
+          "ins": "2460950",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "Cristobal Rojas Gonzalez",
+          "hcp": 21.8,
+          "ins": "2447357",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 11,
+          "name": "Jose Antonio Gallardo Gonzalez",
+          "hcp": 21.9,
+          "ins": "2446332",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Joaquin Alberto Morales Martinez",
+          "hcp": 20.8,
+          "ins": "2447452",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Laureano Guillen Montoya",
+          "hcp": 22,
+          "ins": "2460959",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Fernando Ramirez Vega",
+          "hcp": 22.8,
+          "ins": "2460956",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 12,
+          "name": "Raimundo Cerezuela Cazalilla",
+          "hcp": 23.6,
+          "ins": "2447355",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Manuel Sousa Muros",
+          "hcp": 8.9,
+          "ins": "2460420",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Juan Manuel La Chica Damas",
+          "hcp": 13.9,
+          "ins": "2446401",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Antonio Navarro Del Amo",
+          "hcp": 14,
+          "ins": "2446420",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 13,
+          "name": "Manuel Cardona Quesada",
+          "hcp": 15.3,
+          "ins": "2446396",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 14,
+          "name": "Manuel Gomez Escudero",
+          "hcp": 20,
+          "ins": "2446408",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 14,
+          "name": "Juan Delgado Gazquez",
+          "hcp": 23.5,
+          "ins": "2446390",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 14,
+          "name": "Francisco Bernardez Sarabia",
+          "hcp": 23.7,
+          "ins": "2446414",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 15,
+          "name": "Kees De Cock",
+          "hcp": 21.6,
+          "ins": "2446393",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 15,
+          "name": "Braulio Moreno Muñoz",
+          "hcp": 23.7,
+          "ins": "2446378",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 15,
+          "name": "Carlos Ramon De Fata Gonzalez",
+          "hcp": 27,
+          "ins": "2460926",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 16,
+          "name": "Francisco Galan Asensio",
+          "hcp": 11.2,
+          "ins": "2461271",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 16,
+          "name": "Bernardo Borland De Diego",
+          "hcp": 14.6,
+          "ins": "2461286",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 16,
+          "name": "Miguel Angel De Castro Guerrero",
+          "hcp": 18.2,
+          "ins": "2461273",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 17,
+          "name": "Alberto Saavedra Aubert",
+          "hcp": 16.9,
+          "ins": "2461307",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 17,
+          "name": "Jose Maria Varona Perez",
+          "hcp": 18.8,
+          "ins": "2461269",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 17,
+          "name": "Juan Manuel Alvarez Perez",
+          "hcp": 25.2,
+          "ins": "2461276",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 18,
+          "name": "Antonia Requena Aranda",
+          "hcp": 29.8,
+          "ins": "2461270",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 18,
+          "name": "Encarnación Moreno Calderón",
+          "hcp": 36,
+          "ins": "2461277",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 18,
+          "name": "Matilde De La Peña Perez",
+          "hcp": 36,
+          "ins": "2461525",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Leena Sairo",
+          "hcp": 11.3,
+          "ins": "2460982",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Ni Li",
+          "hcp": 11.9,
+          "ins": "2446424",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Maria Dolores Perez Saavedra",
+          "hcp": 13.1,
+          "ins": "2460866",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Kaisa Arovaara",
+          "hcp": 14.4,
+          "ins": "2446317",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 8,
+          "name": "Jesus Manuel Ferreiro Dieguez",
+          "hcp": 10.9,
+          "ins": "2447323",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 8,
+          "name": "Juan Angel Ortiz Burgoa",
+          "hcp": 11.5,
+          "ins": "2447321",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 8,
+          "name": "Emilio Jimenez Mateos",
+          "hcp": 11.8,
+          "ins": "2447309",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 8,
+          "name": "Fco Javier Bermudez Cabello",
+          "hcp": 14.7,
+          "ins": "2450817",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 12,
+          "name": "Fco Javier Garcia Fernandez",
+          "hcp": 23.8,
+          "ins": "2460964",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 12,
+          "name": "Manuel Enrique Cabezon Caliani",
+          "hcp": 24.8,
+          "ins": "2460955",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 12,
+          "name": "Miguel Fernandez Serrano",
+          "hcp": 24.9,
+          "ins": "2447479",
+          "jid": "64946",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 12,
+          "name": "Juan Carlos Caño Delgado",
+          "hcp": 29.2,
+          "ins": "2460952",
+          "jid": "64946",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
-    "0": {},
-    "1": {},
-    "2": {},
-    "3": {},
-    "4": {},
-    "5": {},
-    "6": {}
+    "0": {
+      "p": {
+        "id": 162760,
+        "datos": [
+          [
+            "Tipo",
+            "Total"
+          ],
+          [
+            "Par",
+            204
+          ],
+          [
+            "Birdie",
+            27
+          ],
+          [
+            "Eagle",
+            0
+          ],
+          [
+            "Bogey",
+            489
+          ],
+          [
+            "Peor",
+            512
+          ]
+        ]
+      },
+      "bvg": {
+        "id": 162761,
+        "datos": [
+          [
+            "Hoyo",
+            "Sobrepar"
+          ],
+          [
+            "1",
+            96
+          ],
+          [
+            "2",
+            66
+          ],
+          [
+            "3",
+            112
+          ],
+          [
+            "4",
+            81
+          ],
+          [
+            "5",
+            116
+          ],
+          [
+            "6",
+            88
+          ],
+          [
+            "7",
+            123
+          ],
+          [
+            "8",
+            89
+          ],
+          [
+            "9",
+            69
+          ],
+          [
+            "10",
+            82
+          ],
+          [
+            "11",
+            66
+          ],
+          [
+            "12",
+            109
+          ],
+          [
+            "13",
+            101
+          ],
+          [
+            "14",
+            80
+          ],
+          [
+            "15",
+            122
+          ],
+          [
+            "16",
+            84
+          ],
+          [
+            "17",
+            107
+          ],
+          [
+            "18",
+            103
+          ]
+        ]
+      }
+    },
+    "1": {
+      "lxy": {
+        "id": 162762,
+        "datos": [
+          [
+            "Hoyo",
+            "ANTONIA REQUENA ARANDA",
+            "CARLOS NARDIZ MARTINEZ",
+            "FCO JAVIER  GARCIA FERNANDEZ"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 2",
+            2,
+            0,
+            0
+          ],
+          [
+            "Hoyo 3",
+            2,
+            2,
+            -1
+          ],
+          [
+            "Hoyo 4",
+            -1,
+            1,
+            -3
+          ],
+          [
+            "Hoyo 5",
+            -1,
+            1,
+            -4
+          ],
+          [
+            "Hoyo 6",
+            -1,
+            1,
+            -4
+          ],
+          [
+            "Hoyo 7",
+            1,
+            2,
+            -5
+          ],
+          [
+            "Hoyo 8",
+            1,
+            1,
+            -6
+          ],
+          [
+            "Hoyo 9",
+            1,
+            2,
+            -4
+          ],
+          [
+            "Hoyo 10",
+            0,
+            2,
+            -3
+          ],
+          [
+            "Hoyo 11",
+            -2,
+            2,
+            -3
+          ],
+          [
+            "Hoyo 12",
+            -3,
+            1,
+            -3
+          ],
+          [
+            "Hoyo 13",
+            -4,
+            2,
+            -3
+          ],
+          [
+            "Hoyo 14",
+            -4,
+            2,
+            -3
+          ],
+          [
+            "Hoyo 15",
+            -3,
+            1,
+            -2
+          ],
+          [
+            "Hoyo 16",
+            -2,
+            0,
+            -2
+          ],
+          [
+            "Hoyo 17",
+            -3,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 18",
+            -2,
+            0,
+            0
+          ]
+        ]
+      },
+      "hvg": {
+        "id": 162763,
+        "datos": [
+          [
+            "Hoyo",
+            "ANTONIA REQUENA ARANDA",
+            "CARLOS NARDIZ MARTINEZ",
+            "FCO JAVIER  GARCIA FERNANDEZ"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 2",
+            2,
+            0,
+            1
+          ],
+          [
+            "Hoyo 3",
+            0,
+            2,
+            -1
+          ],
+          [
+            "Hoyo 4",
+            -3,
+            -1,
+            -2
+          ],
+          [
+            "Hoyo 5",
+            0,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 6",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 7",
+            2,
+            1,
+            -1
+          ],
+          [
+            "Hoyo 8",
+            0,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 9",
+            0,
+            1,
+            2
+          ],
+          [
+            "Hoyo 10",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 11",
+            -2,
+            0,
+            0
+          ],
+          [
+            "Hoyo 12",
+            -1,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 13",
+            -1,
+            1,
+            0
+          ],
+          [
+            "Hoyo 14",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 15",
+            1,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 16",
+            1,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 17",
+            -1,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 18",
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    }
   },
   "roundIds": [
     {
@@ -540,10 +2752,179 @@
       "roundId": 64946
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Santiago Sanchez, Mª Jose",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 15:20:37",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Jimenez Bustos, Carmen",
+          "holeNumber": 11,
+          "createdAt": "05/12/26 15:20:39",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Moreno Muñoz, Braulio",
+          "holeNumber": 5,
+          "createdAt": "05/12/26 15:20:40",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "La Chica Damas, Juan Manuel",
+          "holeNumber": 2,
+          "createdAt": "05/12/26 15:20:41",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "La Chica Damas, Juan Manuel",
+          "holeNumber": 17,
+          "createdAt": "05/12/26 15:20:41",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sairo, Kari Tapani",
+          "holeNumber": 15,
+          "createdAt": "05/12/26 15:20:43",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Farfan Rueda, Francisco",
+          "holeNumber": 17,
+          "createdAt": "05/12/26 15:20:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Azpitarte Fernandez, Carlos Walter",
+          "holeNumber": 11,
+          "createdAt": "05/12/26 15:20:48",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Martin, Salvador",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 15:20:48",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Nardiz Martinez, Carlos",
+          "holeNumber": 8,
+          "createdAt": "05/12/26 15:20:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Nardiz Martinez, Carlos",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 15:20:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Nardiz Martinez, Carlos",
+          "holeNumber": 15,
+          "createdAt": "05/12/26 15:20:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Nardiz Martinez, Carlos",
+          "holeNumber": 16,
+          "createdAt": "05/12/26 15:20:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Nardiz Martinez, Carlos",
+          "holeNumber": 17,
+          "createdAt": "05/12/26 15:20:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ortega Amezaga, Carlos",
+          "holeNumber": 11,
+          "createdAt": "05/12/26 15:20:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Fernandez Serrano, Miguel",
+          "holeNumber": 7,
+          "createdAt": "05/12/26 15:20:50",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Greene, James Dorman",
+          "holeNumber": 3,
+          "createdAt": "05/12/26 15:20:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Greene, James Dorman",
+          "holeNumber": 11,
+          "createdAt": "05/12/26 15:20:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Greene, James Dorman",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 15:20:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Greene, James Dorman",
+          "holeNumber": 17,
+          "createdAt": "05/12/26 15:20:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Muñoz Macias, Mario",
+          "holeNumber": 5,
+          "createdAt": "05/12/26 15:20:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Muñoz Macias, Mario",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 15:20:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Holliday, Paul",
+          "holeNumber": 2,
+          "createdAt": "05/12/26 15:20:53",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Wheeler, Rhys",
+          "holeNumber": 12,
+          "createdAt": "05/12/26 15:21:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Garcia  Torres, Francisca",
+          "holeNumber": 10,
+          "createdAt": "05/12/26 15:21:05",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Requena Aranda, Antonia",
+          "holeNumber": 4,
+          "createdAt": "05/12/26 15:21:06",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Moreno  Calderón, Encarnación",
+          "holeNumber": 5,
+          "createdAt": "05/12/26 15:21:08",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
-    "/uploads/circular/2026/539256dd2240e917cb5b247e369c5c30.pdf"
-  ],
-  "horariosScrapedAt": "2026-11-30T15:06:32.782Z"
+    "/uploads/competiciones/pdf/3972623711_pin_pos.pdf",
+    "/uploads/circular/2026/539256dd2240e917cb5b247e369c5c30.pdf",
+    "/uploads/competiciones/pdf/2566531487_reglas_locales_bellavista.pdf"
+  ]
 }

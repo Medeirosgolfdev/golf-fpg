@@ -1,10 +1,10 @@
 {
   "gameId": "6994457a99611b1cda0084ef",
-  "fetchedAt": "2026-11-30T15:09:55.563Z",
+  "fetchedAt": "2026-12-06T10:13:45.657Z",
   "game": {
     "_id": "6994457a99611b1cda0084ef",
     "name": "IX Prueba Circuito Junior 18 hoyos - Final",
-    "status": "running",
+    "status": "finished",
     "scheduleStartDate": "2026-11-21T08:00:16.979Z",
     "scheduleEndDate": null,
     "federation": "ESP",
@@ -34,6 +34,16 @@
     "teesMale": [
       {
         "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.6,
+        "slope": 143,
+        "par": 72,
+        "_id": "6994457a99611b1cda0085aa"
+      },
+      {
+        "gender": "M",
         "color": "yellow",
         "displayNumber": null,
         "lap": "lap18",
@@ -51,16 +61,6 @@
         "slope": 132,
         "par": 72,
         "_id": "6994457a99611b1cda0085e3"
-      },
-      {
-        "gender": "M",
-        "color": "white",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 72.6,
-        "slope": 143,
-        "par": 72,
-        "_id": "6994457a99611b1cda0085aa"
       },
       {
         "gender": "M",
@@ -4227,8 +4227,8 @@
           "hcpExact": 36,
           "hcpGame": 41,
           "gameTeeColor": "yellow",
-          "isCardFinished": false,
-          "isCardClosed": true,
+          "isCardFinished": true,
+          "isCardClosed": false,
           "teeTimeHour": "10:20",
           "teeTime": "2026-11-21T10:20:16.979Z",
           "teeNumber": 1,
@@ -4374,8 +4374,8 @@
           "hcpExact": 36,
           "hcpGame": 41,
           "gameTeeColor": "yellow",
-          "isCardFinished": false,
-          "isCardClosed": true,
+          "isCardFinished": true,
+          "isCardClosed": false,
           "teeTimeHour": "10:20",
           "teeTime": "2026-11-21T10:20:16.979Z",
           "teeNumber": 1,
@@ -8513,8 +8513,8 @@
           "hcpExact": 36,
           "hcpGame": 41,
           "gameTeeColor": "yellow",
-          "isCardFinished": false,
-          "isCardClosed": true,
+          "isCardFinished": true,
+          "isCardClosed": false,
           "teeTimeHour": "10:20",
           "teeTime": "2026-11-21T10:20:16.979Z",
           "teeNumber": 1,
