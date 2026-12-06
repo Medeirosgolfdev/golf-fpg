@@ -26975,6 +26975,179 @@
       }
     },
     {
+      "courseKey": "away-morgado-morgado-do-reguengo-golf-course",
+      "master": {
+        "courseId": "away-morgado-morgado-do-reguengo-golf-course",
+        "name": "Morgado (Morgado do Reguengo) Golf Course",
+        "links": {
+          "fpg": null,
+          "scorecards": null
+        },
+        "tees": [
+          {
+            "teeId": "away-morgado-morgado-do-reguengo-golf-course-0",
+            "sex": "M",
+            "lastPlayed": "2026-12-05",
+            "teeName": "AMARELAS",
+            "ratings": {
+              "holes18": {
+                "par": 73,
+                "courseRating": 68.4,
+                "slopeRating": 125
+              },
+              "holes9Front": {
+                "par": 36,
+                "courseRating": 34.2,
+                "slopeRating": 125
+              },
+              "holes9Back": {
+                "par": 37,
+                "courseRating": 34.2,
+                "slopeRating": 125
+              }
+            },
+            "holes": [
+              {
+                "hole": 1,
+                "par": 4,
+                "si": 14,
+                "distance": 288
+              },
+              {
+                "hole": 2,
+                "par": 4,
+                "si": 5,
+                "distance": 328
+              },
+              {
+                "hole": 3,
+                "par": 5,
+                "si": 1,
+                "distance": 478
+              },
+              {
+                "hole": 4,
+                "par": 4,
+                "si": 8,
+                "distance": 303
+              },
+              {
+                "hole": 5,
+                "par": 3,
+                "si": 10,
+                "distance": 152
+              },
+              {
+                "hole": 6,
+                "par": 4,
+                "si": 11,
+                "distance": 309
+              },
+              {
+                "hole": 7,
+                "par": 5,
+                "si": 12,
+                "distance": 432
+              },
+              {
+                "hole": 8,
+                "par": 3,
+                "si": 9,
+                "distance": 158
+              },
+              {
+                "hole": 9,
+                "par": 4,
+                "si": 18,
+                "distance": 239
+              },
+              {
+                "hole": 10,
+                "par": 5,
+                "si": 4,
+                "distance": 447
+              },
+              {
+                "hole": 11,
+                "par": 3,
+                "si": 16,
+                "distance": 133
+              },
+              {
+                "hole": 12,
+                "par": 4,
+                "si": 17,
+                "distance": 292
+              },
+              {
+                "hole": 13,
+                "par": 5,
+                "si": 7,
+                "distance": 430
+              },
+              {
+                "hole": 14,
+                "par": 4,
+                "si": 15,
+                "distance": 302
+              },
+              {
+                "hole": 15,
+                "par": 4,
+                "si": 6,
+                "distance": 265
+              },
+              {
+                "hole": 16,
+                "par": 5,
+                "si": 2,
+                "distance": 468
+              },
+              {
+                "hole": 17,
+                "par": 3,
+                "si": 13,
+                "distance": 145
+              },
+              {
+                "hole": 18,
+                "par": 4,
+                "si": 3,
+                "distance": 352
+              }
+            ],
+            "distances": {
+              "total": 5521,
+              "front9": 2687,
+              "back9": 2834,
+              "holesCount": 18,
+              "complete18": true
+            }
+          }
+        ],
+        "_players": {
+          "52856": [
+            {
+              "date": "2026-12-05",
+              "gross": 73,
+              "toPar": 0,
+              "tee": "AMARELAS",
+              "event": "PJT Morgado International Junior Classic D2",
+              "sd": 4.2
+            },
+            {
+              "date": "2026-12-04",
+              "gross": 73,
+              "toPar": 0,
+              "tee": "AMARELAS",
+              "event": "PJT Morgado International Junior Classic",
+              "sd": 4.2
+            }
+          ]
+        }
+      }
+    },
+    {
       "courseKey": "away-new-mexico-state-university-gc",
       "master": {
         "courseId": "away-new-mexico-state-university-gc",

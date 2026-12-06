@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T07:27:18.458Z",
+  "generated": "2026-12-06T09:58:38.211Z",
   "year": "2026",
   "source": "build-classificacoes.js",
   "anchors": [
@@ -18,6 +18,448 @@
   ],
   "maxJuniorAge": 21,
   "tournaments": [
+    {
+      "name": "2nd Castro Marim Portuguese Int. U14 Championship",
+      "ccode": "000",
+      "tcode": "10946",
+      "date": "2026-12-04",
+      "campo": "Quinta do Vale",
+      "clube": "000",
+      "circuit": "tour",
+      "series": "tour",
+      "region": "nacional",
+      "escalao": null,
+      "num": 1,
+      "rounds": 3,
+      "playerCount": 84,
+      "players": [
+        {
+          "scoreId": "57149",
+          "pos": 4,
+          "name": "Nuno Palmares Jr.",
+          "grossTotal": 137,
+          "toPar": -7,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 0.9,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 72,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 65,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "49124",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2012-04-28"
+        },
+        {
+          "scoreId": "57150",
+          "pos": 14,
+          "name": "Francisco Nunes (jr)",
+          "grossTotal": 142,
+          "toPar": -2,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 1.2,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 71,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 71,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "46299",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2012-12-28"
+        },
+        {
+          "scoreId": "57146",
+          "pos": 21,
+          "name": "Santiago Dias",
+          "grossTotal": 144,
+          "toPar": 0,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": -2.1,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 72,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 72,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "42908",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2012-05-29"
+        },
+        {
+          "scoreId": "57151",
+          "pos": 28,
+          "name": "João Rocha",
+          "grossTotal": 147,
+          "toPar": 3,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 2.4,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 76,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 71,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "48297",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2012-09-02"
+        },
+        {
+          "scoreId": "57154",
+          "pos": 33,
+          "name": "Salvador Ivo de Carvalho",
+          "grossTotal": 148,
+          "toPar": 4,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 3.6,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 73,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 75,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "43968",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2012-01-23"
+        },
+        {
+          "scoreId": "57148",
+          "pos": 40,
+          "name": "Zoe Zavoralova",
+          "grossTotal": 151,
+          "toPar": 7,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 0.7,
+          "teeName": "VERMELHAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 79,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            },
+            {
+              "round": 2,
+              "gross": 72,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            }
+          ],
+          "fedCode": "58886",
+          "escalao": "Sub 14",
+          "sex": "F",
+          "club": "CZE",
+          "_dob": "2012-11-27"
+        },
+        {
+          "scoreId": "57147",
+          "pos": 62,
+          "name": "Laura Santos",
+          "grossTotal": 157,
+          "toPar": 13,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": -1.2,
+          "teeName": "VERMELHAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 83,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            },
+            {
+              "round": 2,
+              "gross": 74,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            }
+          ],
+          "fedCode": "45393",
+          "escalao": "Sub 14",
+          "sex": "F",
+          "club": "POR",
+          "_dob": "2012-02-12"
+        },
+        {
+          "scoreId": "57152",
+          "pos": 63,
+          "name": "Ricardo Castro Ferreira",
+          "grossTotal": 157,
+          "toPar": 13,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 2.6,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 82,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 75,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "49085",
+          "escalao": "Sub 12",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2015-07-02"
+        },
+        {
+          "scoreId": "57232",
+          "pos": 70,
+          "name": "Raul Pazos (jr)",
+          "grossTotal": 163,
+          "toPar": 19,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 5.8,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 81,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 82,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "46296",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2013-02-08"
+        },
+        {
+          "scoreId": "57155",
+          "pos": 74,
+          "name": "Sabrina Ribeiro Crisóstomo",
+          "grossTotal": 164,
+          "toPar": 20,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 3.8,
+          "teeName": "VERMELHAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 79,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            },
+            {
+              "round": 2,
+              "gross": 85,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            }
+          ],
+          "fedCode": "48971",
+          "escalao": "Sub 12",
+          "sex": "F",
+          "club": "POR",
+          "_dob": "2014-02-27"
+        },
+        {
+          "scoreId": "57158",
+          "pos": 75,
+          "name": "Catarina Sousa Conceição",
+          "grossTotal": 165,
+          "toPar": 21,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 5,
+          "teeName": "VERMELHAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 82,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            },
+            {
+              "round": 2,
+              "gross": 83,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            }
+          ],
+          "fedCode": "48794",
+          "escalao": "Sub 14",
+          "sex": "F",
+          "club": "POR",
+          "_dob": "2012-08-11"
+        },
+        {
+          "scoreId": "57157",
+          "pos": 78,
+          "name": "Margarida Silva Pinto",
+          "grossTotal": 171,
+          "toPar": 27,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 4.9,
+          "teeName": "VERMELHAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 90,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            },
+            {
+              "round": 2,
+              "gross": 81,
+              "parTotal": 72,
+              "teeName": "VERMELHAS"
+            }
+          ],
+          "fedCode": "46310",
+          "escalao": "Sub 14",
+          "sex": "F",
+          "club": "POR",
+          "_dob": "2013-06-14"
+        },
+        {
+          "scoreId": "57156",
+          "pos": 80,
+          "name": "Tomás Rente",
+          "grossTotal": 173,
+          "toPar": 29,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 4,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 84,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 89,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "46311",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2012-10-04"
+        },
+        {
+          "scoreId": "57153",
+          "pos": 82,
+          "name": "João Balixa",
+          "grossTotal": 176,
+          "toPar": 32,
+          "parTotal": 72,
+          "nholes": 18,
+          "hcpExact": 3.3,
+          "teeName": "AMARELAS",
+          "roundScores": [
+            {
+              "round": 1,
+              "gross": 94,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            },
+            {
+              "round": 2,
+              "gross": 82,
+              "parTotal": 72,
+              "teeName": "AMARELAS"
+            }
+          ],
+          "fedCode": "46038",
+          "escalao": "Sub 14",
+          "sex": "M",
+          "club": "POR",
+          "_dob": "2012-08-10"
+        }
+      ],
+      "_anchors": [
+        "49124",
+        "42908"
+      ],
+      "_sourceFile": "pull-torneios002.json"
+    },
     {
       "name": "PJA Race to Dunas G. Final 2026",
       "ccode": "192",
