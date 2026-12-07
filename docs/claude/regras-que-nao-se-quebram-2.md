@@ -198,8 +198,8 @@
   automatizado (dá 403). A única excepção é o directório do England Golf.
 - **USKids:** procura só para a frente, um pedido de cada vez, e parar à primeira
   recusa. Não voltar a varreduras em massa — a USKids já nos bloqueou. → [uskids.md](docs/claude/uskids.md)
-- **BJGT, WJGC, EOWAGR, FCG, JWGC:** ficheiros históricos; os scrapers antigos
-  em `scripts/` não se correm.
+- **BJGT, WJGC, EOWAGR, FCG, JWGC (BlueGolf):** o site dá 403 aos pedidos
+  automáticos desde 30/11/2026.
 - **Live scoring da FPG:** só se lê navegando a página num browser e só existe
   durante a prova.
 - **Ranking PJA:** as regras vivem só em `ranking-pja/pja-rules.mjs`, que é

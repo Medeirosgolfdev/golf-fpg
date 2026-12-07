@@ -9,7 +9,7 @@
  * bandeira. O `splitGradYearCountry` foi corrigido — este script aplica a
  * correcção aos ficheiros existentes.
  *
- * ⚠ BlueGolf está descontinuado (ver CLAUDE.md) — NÃO re-scrapar. A string
+ * Este script não vai à rede (a BlueGolf dá 403 desde 30/11/2026). A string
  * original do perfil é reconstruída do que ficou guardado (`hometown` quando
  * existe, senão `country`), que é exactamente a parte da localidade.
  *

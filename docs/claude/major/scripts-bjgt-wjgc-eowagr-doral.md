@@ -4,11 +4,10 @@
 
 ## Scripts — BJGT / WJGC / EOWAGR / Doral
 
-> ⛔ Os ficheiros BJGT / WJGC / EOWAGR / FCG / JWGC (`brjgt*_*`, `wjgc_*`,
-> `eowagr*`, `fcg*`, `jwgc*`) são **históricos** e já não são actualizados —
-> os scrapers antigos ainda estão em `scripts/` mas **não se correm** desde
-> 2026-07-09. Continuam a ser lidos pela
-> `/major` e pelo agregador.
+> Os ficheiros BJGT / WJGC / EOWAGR / FCG / JWGC (`brjgt*_*`, `wjgc_*`,
+> `eowagr*`, `fcg*`, `jwgc*`) vêm da BlueGolf, que dá **403** aos pedidos
+> automáticos desde 30/11/2026.
+> São lidos pela `/major` e pelo agregador.
 
 Se um ficheiro destes for acrescentado à mão: copiar o JSON para `public/data/` e garantir que o adapter do agregador (`scripts/aggregator/sources/wjgc.js`) o lê → `node scripts/aggregator/index.js` (o `KIDSdataLoader` já não tem lista de ficheiros; lê o canónico).
 
@@ -128,8 +127,8 @@ formatos de output e dois caminhos de scrape:
 | **Estonian Junior Tour** (circuito EGA estónio, 5-7 etapas/ano U9-U21 + o EJO como major do circuito) | GolfBox | comps 2026: `5417113` (EGCC, 1 Jun) · `5417123` (White Beach, 29 Jun) · `5417127` (Rae, 21 Jul) · `5417128` (Saaremaa, 11 Ago) · `5417129` (Otepää, 19 Ago) · `5417080` (FINAL Pärnu Bay, 24-25 Ago). **Histórico 2021-2025 (34 provas)**: IDs descobertos via `OrderOfMeritsHandler/GetOrderOfMerit/OrderOfMeritId/{id}` (os OoMs por categoria listam as provas da época; IDs dos OoMs na página golf.ee/voistlused/estonian-junior-tour) | `scrape-golfbox.js` — **1º circuito MULTI-EVENTO/ano**: 1 ficheiro por etapa, `stop` no scope → id `ejt:{ano}:{n}` (catálogo + MajorPage, range 1-8); `classRe` filtra as vistas HCP-Stroke/Scratch (e as LAT de 2023 — jogadores letões confirmados presentes nas classes por escalão) | `ejt{1..7}_{2021..2026}.json` (JobFile, 8 divisões Boys/Girls U9-U21) | ✅ ligado (source `ejt`, showAges) — 6 etapas 2026 no scope do cron (futuras dormentes até terem scores); histórico scrapeado ad-hoc (não está no scope — nunca muda); tab "Época" (`seasonKey`) junta as etapas do ano, "Edições anteriores" compara a MESMA etapa entre anos |
 | **EGA — European Boys' Team Championship, Div. 2** | GolfBox | `ega-golf.ch/…#/competition/5731554/leaderboard` | `scrape-golfbox.js` | `ebtc2_2026.json` (JobFile) | ✅ ligado (source `ebtc2`) — começa 7 Jul 2026 |
 | **EGA — European Girls' Team Championship (U18)** | GolfBox | `ega-golf.ch/…#/competition/5478100/` | `scrape-golfbox.js` | `egtc_2026.json` (JobFile) | ✅ ligado (source `egtc`) — U18, GCC Zürich; começa 7 Jul 2026 |
-| **FCG Callaway World Championship** | — | — | scraper antigo (⛔ não correr) | `fcg251_*` (2025) + `fcg268_{cat}.json` (2026; formato BJGT) | ⛔ histórico — não é actualizado desde 2026-07-09 |
-| **Uswing Mojing Junior World (JWGC)** | — | — | scraper antigo (⛔ não correr) | `jwgc261_{cat}.json` (formato BJGT) | ⛔ idem |
+| **FCG Callaway World Championship** | — | — | `scrape-bluegolf.js` (site dá 403 desde 30/11/2026) | `fcg251_*` (2025) + `fcg268_{cat}.json` (2026; formato BJGT) | último scrape a 2026-07-08 |
+| **Uswing Mojing Junior World (JWGC)** | — | — | `scrape-bluegolf.js` (idem) | `jwgc261_{cat}.json` (formato BJGT) | idem |
 
 ### GolfBox (`scores.golfbox.dk`) — EGA European Team Championships + avtrophy
 
