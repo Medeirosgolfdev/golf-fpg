@@ -1347,13 +1347,17 @@ const ELEGIBILIDADE = {
   "datas2027": "por publicar"
  },
  "it_open18": {
-  "estado": "confirmar",
-  "texto": "Trofeo Giovanile Federale U18 WAGR (Lucio Visonà, PGAI Junior Trophy, Iservice Open): as normas técnicas da federação italiana admitem estrangeiros com o cartão da federação de origem (versões de 2016 e 2020), com inscrição por email à federação; entram primeiro os da Ordem de Mérito italiana e depois por HCP. As normas de 2026 não estão em acesso aberto. Em 2025 jogaram 2 alemães. O Milano Junior Trophy era uma prova da AJGA (12–19 anos, por candidatura), que não tem prova em Itália no calendário de 2027.",
-  "datas2027": "por publicar (2026: Visonà 2–5 Jun Folgaria; Iservice 8–10 Out Olgiata)"
+  "estado": "condicao",
+  "texto": "Trofei Giovanili Federali WAGR da federação italiana (Lucio Visonà, PGAI Junior Trophy, Iservice Open; Normativa Tecnica 2026): abertos a estrangeiros com a licença da sua federação e atestado médico de aptidão desportiva para o golfe. Nascidos em 2008 ou depois (regra de 2026). HCP máx. 18,4; 100 rapazes, primeiro os da Ordem de Mérito italiana com mais de 3 pontos e depois pelo HCP; mais 2 wild cards do clube. Inscrição no site da federação italiana; fecha 5 dias úteis antes. O Milano Junior Trophy de 2025 era da AJGA; em 2026 passou a Trofeo Giovanile Federale U16 (HCP 24,4).",
+  "datas2027": "por publicar (2026: Visonà 2–5 Jun Folgaria; Iservice 8–10 Out Olgiata)",
+  "preco": "até 70 € (2026)",
+  "hcp": 18.4
  },
  "it_jr16": {
-  "estado": "confirmar",
-  "texto": "O Junior Trophy é um Trofeo Federale U16 do circuito T. Soldati (Lácio; 13 Set 2026). Regras para estrangeiros não encontradas; do Menaggio Legacy 16 Trophy não há regulamento publicado."
+  "estado": "condicao",
+  "texto": "Trofei Giovanili Federali U16 da federação italiana (Junior Trophy, Menaggio Legacy U16 Trophy; Normativa Tecnica 2026): abertos a estrangeiros com a licença da sua federação e atestado médico de aptidão desportiva para o golfe. Nascidos em 2010 ou depois (regra de 2026). HCP máx. 24,4; 100 rapazes, primeiro os da Ordem de Mérito italiana com mais de 3 pontos e depois pelo HCP; mais 2 wild cards do clube. Inscrição no site da federação italiana; fecha 5 dias úteis antes.",
+  "preco": "até 40 € (2026)",
+  "hcp": 24.4
  },
  "be_open": {
   "estado": "confirmar",
@@ -1552,14 +1556,18 @@ const ELEGIBILIDADE = {
   "datas2027": "DJGA Spring Open 3–4 Abr; Dormy Elite Tour 1 8–9 Mai; Kokkedal U16 2 Ago"
  },
  "it_vergnano": {
-  "estado": "confirmar",
-  "texto": "Trofeo Caffè Vergnano 1882 (La Mandria): regulamento não acessível. Nas provas jovens da federação italiana costumam entrar estrangeiros com cartão da sua federação e atestado médico desportivo; em 2026 não jogou nenhum.",
-  "datas2027": "por publicar (2026: 3–5 Jun)"
+  "estado": "condicao",
+  "texto": "Gara Nazionale 54/54 da federação italiana (Circolo Golf Torino – La Mandria, Junho; Normativa Tecnica 2026): sem limite de idade; aberta a estrangeiros com a licença da sua federação e atestado médico de aptidão desportiva para o golfe. HCP máx. 11,4; 98 jogadores, primeiro os da Ordem de Mérito italiana com mais de 3 pontos e depois pelo HCP. Inscrição no site da federação italiana.",
+  "datas2027": "por publicar (2026: 3–5 Jun)",
+  "preco": "65 € para menores de 18 (135 € adultos; 2026)",
+  "hcp": 11.4
  },
  "it_asolo": {
-  "estado": "confirmar",
-  "texto": "Trofeo Rocca d'Asolo (Asolo GC): regulamento não acessível. Nas provas jovens da federação italiana costumam entrar estrangeiros com cartão da sua federação e atestado médico desportivo; em 2026 não jogou nenhum.",
-  "datas2027": "por publicar (2026: 24–25 Out)"
+  "estado": "condicao",
+  "texto": "Trofeo Giovanile Federale U18 da federação italiana (Asolo, Outubro; Normativa Tecnica 2026): aberto a estrangeiros com a licença da sua federação e atestado médico de aptidão desportiva para o golfe. Nascidos em 2008 ou depois (regra de 2026). HCP máx. 18,4; 100 rapazes, primeiro os da Ordem de Mérito italiana com mais de 3 pontos e depois pelo HCP; mais 2 wild cards do clube. Inscrição no site da federação italiana.",
+  "datas2027": "por publicar (2026: 24–25 Out)",
+  "preco": "até 45 € (2026)",
+  "hcp": 18.4
  },
  "south_eng": {
   "estado": "confirmar",
