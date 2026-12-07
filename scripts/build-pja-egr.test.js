@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
-import { podeEntrar, hcpUsado, escaloesDoJogador, recentes, lugarPorTotal, melhores, lerEndereco, escreverEndereco, fmtSobreCR, fmtHcpMax, NIVEIS as NIVEIS_PAGINA } from "../ranking-pja/egr.mjs";
+import { podeEntrar, hcpUsado, data2027, escaloesDoJogador, recentes, lugarPorTotal, melhores, lerEndereco, escreverEndereco, fmtSobreCR, fmtHcpMax, NIVEIS as NIVEIS_PAGINA } from "../ranking-pja/egr.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-egr.js");
@@ -134,6 +134,16 @@ describe("ranking-pja/egr.mjs", () => {
     expect(lerEndereco("#egr")).toEqual({ esc: "U14", niv: 12, hcp: null, acima: true, so: false });
     expect(escreverEndereco(lerEndereco("#egr"))).toBe("#egr");
     expect(lerEndereco("#egr?esc=U99&niv=7")).toMatchObject({ esc: "U14", niv: 12 });
+  });
+
+  it("data de 2027: a da prova dentro de um circuito com várias datas", () => {
+    const d = "27–29 Jan European Invitational (Sotogrande) · 17–19 Fev European Open (San Roque)";
+    expect(data2027(d, "Triple A European Open")).toBe("17–19 Fev European Open (San Roque)");
+    expect(data2027("3–4 Abr Tain/Royal Dornoch · 1–2 Mai Portpatrick", "Junior Tour Royal Dornoch Boys")).toBe("3–4 Abr Tain/Royal Dornoch");
+    expect(data2027("3–4 Abr Tain · 26–27 Jun Forrester Park", "Junior Tour Hilton Park Boys")).toBe("2 datas (ver o circuito)");
+    expect(data2027(d)).toBe("2 datas (ver o circuito)");
+    expect(data2027("28–30 Jul", "x")).toBe("28–30 Jul");
+    expect(data2027(undefined, "x")).toBe("");
   });
 
   it("formatos com ponto decimal", () => {

@@ -33,6 +33,29 @@ export function podeEntrar(c, hcp) {
 /** Os escalões onde um jogador do escalão `e` pode jogar (o dele e, se `acima`, os mais velhos). */
 /** O handicap com que se vê quem pode entrar: o escolhido ou, sem ele, o nível (quem joga a +12 do CR
    não tem handicap 1.4 — sem isto as provas de elite apareciam como «fáceis»). */
+/**
+ * A data de 2027 a mostrar numa linha. Circuitos com várias datas («a · b · c»): para uma prova,
+ * a data cujo texto partilha mais palavras com o nome dela; sem nenhuma (ou para o circuito
+ * inteiro), «N datas» — a lista toda está no detalhe do circuito.
+ */
+export function data2027(datas, nome) {
+  if (!datas) return "";
+  const seg = datas.split(" · ");
+  if (seg.length === 1) return datas;
+  if (nome) {
+    const pal = String(nome).toLowerCase().split(/[^a-zà-ÿ0-9]+/).filter((w) => w.length >= 4 && !["junior", "tour", "boys", "golf"].includes(w));
+    let melhor = null, pts = 0;
+    // uma palavra genérica sozinha («Park», «Open») não chega: Hilton Park ≠ Forrester Park
+    const GEN = ["park", "open", "royal", "club", "international", "european", "masters", "trophy", "series", "championship", "cup"];
+    for (const s of seg) {
+      const ws = pal.filter((w) => s.toLowerCase().includes(w));
+      const n = ws.length >= 2 || ws.some((w) => !GEN.includes(w)) ? ws.length : 0;
+      if (n > pts) { pts = n; melhor = s; }
+    }
+    if (melhor) return melhor;
+  }
+  return seg.length + " datas (ver o circuito)";
+}
 /** O handicap escrito («6.4», «6,4», «+2» = −2); vazio ou inválido → null. */
 export function lerHcp(v) { const s = String(v == null ? "" : v).trim().replace(",", "."); if (s === "" || isNaN(+s)) return null; return s.startsWith("+") ? -Math.abs(+s) : +s; }
 export function hcpUsado(st) { return st.hcp != null ? st.hcp : st.niv; }
@@ -119,7 +142,7 @@ function linhaCirculo(c, st) {
   const melhor = r.eds.reduce((a, e) => Math.max(a, pontos(e, st.niv) || 0), 0);
   const somaAno = r.eds.reduce((a, e) => a + (pontos(e, st.niv) || 0), 0);
   return { c, nome: c.nome, pais: c.pais, entra: podeEntrar(c, hcpUsado(st)) ? 1 : 0, hcp: c.eleg.hcp == null ? null : c.eleg.hcp,
-    datas: c.eleg.datas2027 || "", provas: r.eds.length, ano: r.ano, N: ult && ult.N, pool: ult && ult.pool,
+    datas: data2027(c.eleg.datas2027), provas: r.eds.length, ano: r.ano, N: ult && ult.N, pool: ult && ult.pool,
     corte: ult && ult.corte, lugar: ult && lugar(ult, st.niv), pts: melhor, soma: somaAno };
 }
 
@@ -184,7 +207,7 @@ export function iniciarEgr(raiz) {
     }
     else {
       h += '<div class="u-ox-auto"><table class="dtable"><thead><tr><th>#</th><th>Prova (edição de ' + ultimo + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
-      m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + x.c.esc + "</td><td>" + esc(x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(x.c.eleg.datas2027 || "") + "</td><td>" + pill(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
+      m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + x.c.esc + "</td><td>" + esc(x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(data2027(x.c.eleg.datas2027, x.e.nome)) + "</td><td>" + pill(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
       h += '<tr><td></td><td colspan="7"><b>Total → lugar no ranking ' + st.esc + " de hoje</b></td><td class=\"r\"><b>" + fmtInt(tot) + " → " + lugarPorTotal(rk, tot) + ".º</b></td></tr></tbody></table></div>";
       h += '<p class="pv-nota">Quando a mesma prova tem dois quadros nos mesmos dias, ou duas provas calham nos mesmos dias em 2027, conta só a que dá mais.' + (st.acima ? " Inclui as provas dos escalões acima." : "") + "</p>";
     }
