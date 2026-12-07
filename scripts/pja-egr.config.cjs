@@ -1245,6 +1245,7 @@ const ELEGIBILIDADE = {
  "bav18": {
   "estado": "condicao",
   "texto": "Rapazes HCPI ≤ 7,4, sócios de clube DGV ou de clube estrangeiro filiado. 54 buracos, corte aos 36.",
+  "preco": "90 € (2025)",
   "datas2027": "3–5 Ago",
   "hcp": 7.4
  },
@@ -1364,11 +1365,13 @@ const ELEGIBILIDADE = {
  "be_open": {
   "estado": "confirmar",
   "texto": "Junior Opens de clube belgas (WAGR, 54 buracos, Julho): regra para quem não tem cartão belga não encontrada; no Hainaut 2026 jogou uma francesa. Durbuy não encontrado.",
+  "preco": "45 € + 30 € de green fee (2026; 3 voltas)",
   "datas2027": "por publicar (2026: Hainaut 6 Jul, Arlon 20 Jul, Oudenaarde 28 Jul)"
  },
  "lt_lv18": {
   "estado": "sim",
-  "texto": "Abertas a estrangeiros. No quadro U18 quase só pontuam os primeiros."
+  "texto": "Abertas a estrangeiros. No quadro U18 quase só pontuam os primeiros.",
+  "preco": "120 € (Lituânia 2026) · 50–100 € (Letónia 2024)"
  },
  "bjgt18": {
   "estado": "sim",
@@ -1396,20 +1399,24 @@ const ELEGIBILIDADE = {
  "malta21": {
   "estado": "condicao",
   "texto": "Aberta (2026: 99 jogadores de 23 países). HCP máx. no U21: 6,0 em 2027 (era 18 em 2026), pelo calendário EGA. Critério de selecção e preço não publicados.",
+  "preco": "175 € (2026; inclui volta de treino)",
   "datas2027": "21–24 Mar, Royal Malta GC",
   "hcp": 6.0
  },
  "at21": {
   "estado": "sim",
-  "texto": "Austrian Girls & Boys (ÖGV): aceita sócios de clubes estrangeiros, que jogam a classificação internacional (o título é só para austríacos). HCP máx. do U21 não confirmado."
+  "texto": "Austrian Girls & Boys (ÖGV): aceita sócios de clubes estrangeiros, que jogam a classificação internacional (o título é só para austríacos). HCP máx. do U21 não confirmado.",
+  "preco": "130 (2026; inclui volta de treino)"
  },
  "fr21": {
   "estado": "confirmar",
-  "texto": "Por confirmar."
+  "texto": "Por confirmar.",
+  "preco": "120 € para não licenciados em França (tabela ffgolf 2026)"
  },
  "se_jt": {
   "estado": "confirmar",
-  "texto": "Por confirmar."
+  "texto": "Por confirmar.",
+  "preco": "565–665 SEK por prova + 485 SEK de quota anual (2026)"
  },
  "jmi": {
   "estado": "varia",
@@ -1420,6 +1427,7 @@ const ELEGIBILIDADE = {
  "dk21": {
   "estado": "varia",
   "texto": "Dormy Elite Tour Drenge (DGU): só jogadores de clubes dinamarqueses; estrangeiros por wild card. HCP máx. 5,0; máx. 72. Opens U22 (Skanderborg HCP 10,9, Viborg 18, Sydsjælland 53,9, Haderslev 15): regras para estrangeiros não publicadas.",
+  "preco": "825 DKK por prova no Dormy Elite Tour (2026)",
   "datas2027": "por publicar (2026: Mai–Ago)"
  },
  "fjt21": {
@@ -1466,11 +1474,13 @@ const ELEGIBILIDADE = {
  },
  "prodream": {
   "estado": "confirmar",
-  "texto": "ProDreamUSA: regras não publicadas no site oficial (UAE Open 2025: até 20 anos, sem limite de HCP referido na imprensa)."
+  "texto": "ProDreamUSA: regras não publicadas no site oficial (UAE Open 2025: até 20 anos, sem limite de HCP referido na imprensa).",
+  "preco": "£80–£120 (2026)"
  },
  "falk21": {
   "estado": "sim",
-  "texto": "Falkenstein International Junior Open: aberta a estrangeiros (clube filiado na sua federação); HCP máx. do U21 não confirmado."
+  "texto": "Falkenstein International Junior Open: aberta a estrangeiros (clube filiado na sua federação); HCP máx. do U21 não confirmado.",
+  "preco": "219 € (2026)"
  },
  "hanse": {
   "estado": "condicao",
@@ -1493,7 +1503,8 @@ const ELEGIBILIDADE = {
  },
  "dutch_jo": {
   "estado": "confirmar",
-  "texto": "Por confirmar."
+  "texto": "Por confirmar.",
+  "preco": "300 € (2027; inclui alojamento e refeições)"
  },
  "dgv21": {
   "estado": "nao",
@@ -1501,7 +1512,8 @@ const ELEGIBILIDADE = {
  },
  "bjgt21": {
   "estado": "sim",
-  "texto": "British Junior Golf Tour: aberto por inscrição (paga); quase só pontuam os primeiros."
+  "texto": "British Junior Golf Tour: aberto por inscrição (paga); quase só pontuam os primeiros.",
+  "preco": "£30 (9 buracos) ou £40 (18 buracos) por prova (2027)"
  },
  "u21_outras": {
   "estado": "varia",
