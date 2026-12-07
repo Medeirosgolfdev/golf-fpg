@@ -28,7 +28,7 @@ import { loadFpgPlayersDB } from "./fpgPlayersDB";
 import { loadDriveMonthly, type DriveMonthlyPrefix } from "./drive/driveLoader";
 import { buildEscLookup, normalizePlayer, type EscLookup } from "../utils/playerUtils";
 import {
-  loadFpgAdmissionsDraws, indexFpgAdmissionsDraws,
+  loadFpgAdmissionsDraws, indexFpgAdmissionsDraws, comPortuguesesDeFora,
   type FpgTournamentData, type FpgAdmissionsDrawsFile,
 } from "./nacional2026Loader";
 import { FEATURED_TOURNAMENTS, buildFeaturedSynthetic, drawsDaLista, inferEscalao, stripEscalaoSuffix } from "./featuredTournaments";
@@ -263,7 +263,7 @@ export function useFpgMainData(): FpgMainData {
         const [{ idx }, clubes] = await Promise.all([admP, clubesP]);
         if (alive) {
           const base = [...pulled.tournaments.map(t => enrichAdmDraws(t, idx)), ...clubes];
-          setTournaments([...base, ...featuredClubeSynthetics(base, idx)]);
+          setTournaments([...base, ...featuredClubeSynthetics(base, idx)].map(comPortuguesesDeFora));
           setLoading(false);
         }
       } catch {
@@ -489,7 +489,9 @@ export function useFpgJovensData(): FpgJovensData {
         group: "admissions",
       }];
       setState({
-        jovensTournaments: aplicarResultadosAoVivo(mergeJovensWithAdmissions([...years.flat(), ...historico], adm.idx), aoVivo),
+        // Portugueses destacados também nos resultados oficiais das provas com estrangeiros
+        // (07/12/2026, Castro Marim U14: os «ao vivo» marcavam-nos, os da FPG não).
+        jovensTournaments: aplicarResultadosAoVivo(mergeJovensWithAdmissions([...years.flat(), ...historico], adm.idx), aoVivo).map(comPortuguesesDeFora),
         jovensLoaded: true,
         jovensMeta: meta,
         admissionsMeta,

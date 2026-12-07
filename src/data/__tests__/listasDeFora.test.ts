@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
+import type { Tournament } from "../fpgTypes";
 import { drawsDaLista, inscritoDaLista, naLista } from "../featuredTournaments";
-import { marcarPortuguesesDeFora, type FpgAdmissionPlayer, type FpgDraw } from "../nacional2026Loader";
+import { comPortuguesesDeFora, marcarPortuguesesDeFora, type FpgAdmissionPlayer, type FpgDraw } from "../nacional2026Loader";
 
 /**
  * Listas e draws de provas de fora na /FPG (03/12/2026, Castro Marim U14): os portugueses
@@ -55,5 +56,22 @@ describe("drawsDaLista: o jogador do draw da FPG com os dados da lista", () => {
     const dois = [insc("Joao Silva", { fed: "1" }), insc("Joao Silva", { fed: "2" })];
     expect(naLista({ nome: "João Silva" }, dois)).toBe(true);
     expect(inscritoDaLista({ nome: "João Silva" }, dois)).toBeNull();
+  });
+});
+
+describe("comPortuguesesDeFora: portugueses destacados nos resultados oficiais da FPG", () => {
+  // 07/12/2026: a classificação da FPG do Castro Marim U14 traz o país no «clube» («POR», «FRA»).
+  const t = (clubs: (string | null)[]) => ({ name: "X", ccode: "000", tcode: "90872",
+    players: clubs.map((club, i) => ({ name: `J${i}`, club })) }) as unknown as Tournament;
+  const marca = (x: Tournament) => (x.players ?? []).map((p) => !!p._isPortuguese);
+
+  it("prova com estrangeiros: os «POR» levam a marca, os outros não", () => {
+    expect(marca(comPortuguesesDeFora(t(["FRA", "POR", "EE", "POR"])))).toEqual([false, true, false, true]);
+  });
+  it("prova só de portugueses ou com clubes a sério fica igual (o mesmo objecto)", () => {
+    const so = t(["POR", "POR"]);
+    expect(comPortuguesesDeFora(so)).toBe(so);
+    const clubes = t(["Miramar", "Amendoeira", "Vilamoura"]);
+    expect(comPortuguesesDeFora(clubes)).toBe(clubes);
   });
 });

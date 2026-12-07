@@ -11,6 +11,8 @@
 
 import { cachedFetchJson, invalidateCache, memoAsync, type MemoAsync } from "./fetchCache";
 import { isPtCountry } from "../utils/flagUtils";
+import { clubeEhPais, semBandeira } from "../utils/clubePais";
+import type { Tournament } from "./fpgTypes";
 
 // ── Tipos ──────────────────────────────────────────────────────────
 
@@ -225,6 +227,22 @@ function normalizePlayer(p: any): FpgAdmissionPlayer {
 export function marcarPortuguesesDeFora(jogadores: Array<{ country?: string | null; isPortuguese?: boolean }>): void {
   if (!jogadores.some(p => p.country && !isPtCountry(p.country))) return;
   for (const p of jogadores) if (isPtCountry(p.country)) p.isPortuguese = true;
+}
+
+/** A mesma regra nos RESULTADOS da FPG (07/12/2026, Mariana, no Castro Marim U14 depois de a FPG
+ *  publicar a classificação: «porque é que esta sem os portugueses destacados outra vez?!»). Os
+ *  «ao vivo» marcavam-nos pelo país; os oficiais chegam com o país no «clube» («POR», «FRA») e sem
+ *  marca. Numa prova com estrangeiros — algum «clube» que é um país e não Portugal — quem tem
+ *  «clube» português leva `_isPortuguese` (o destaque da volta, dos Scorecards e da classificação
+ *  acumulada, `destaqueDaLinha`). Provas só com clubes a sério ou só com portugueses ficam iguais.
+ *  Devolve o mesmo objecto se nada muda. */
+export function comPortuguesesDeFora(t: Tournament): Tournament {
+  const ps = t.players;
+  if (!ps?.length) return t;
+  const paisDe = (c?: string | null) => (clubeEhPais(c) ? semBandeira(c) : null);
+  if (!ps.some(p => { const c = paisDe(p.club); return !!c && !isPtCountry(c); })) return t;
+  if (!ps.some(p => !p._isPortuguese && isPtCountry(paisDe(p.club)))) return t;
+  return { ...t, players: ps.map(p => (!p._isPortuguese && isPtCountry(paisDe(p.club)) ? { ...p, _isPortuguese: true } : p)) };
 }
 
 const semAdmissoes = (): FpgAdmissionsDrawsFile => ({ scrapedAt: null, total: 0, tournaments: [] });

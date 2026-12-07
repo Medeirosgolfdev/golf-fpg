@@ -219,6 +219,11 @@
   USKids e Espanha (`rfegPlayerFlag`) somam a lista única de portugueses por nome
   (`isPT`/`isPTByName`, `utils/ptPlayers.ts`: portugueses com licença ou bandeira de
   outro país — Ricardo Castro Ferreira, Sabrina Crisóstomo…); acrescentar lá.
+  Nas provas da /FPG com estrangeiros a regra vale em TODAS as fases (07/12/2026, «porque é
+  que esta sem os portugueses destacados outra vez?!»): inscrições e draw →
+  `marcarPortuguesesDeFora`; resultados oficiais da FPG (país no «clube»: POR, FRA) →
+  `comPortuguesesDeFora` (os dois em `nacional2026Loader.ts`); resultados ao vivo → pelo país
+  no `buildFPGTournament`.
 - **MAJOR:** correr `node scripts/build-major-catalog.js` sempre que um ficheiro
   de dados MAJOR muda (o workflow fá-lo em push). → [major.md](docs/claude/major.md)
 
