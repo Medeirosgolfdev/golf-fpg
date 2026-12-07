@@ -208,6 +208,7 @@
      dentro das células e em ecrãs estreitos saem as colunas secundárias. */
   #vista-egr table.dtable{width:100%}
   #vista-egr td{white-space:normal;vertical-align:top}
+  #vista-egr td{overflow-wrap:break-word}
   #vista-egr td.r,#vista-egr th.r,#vista-egr .eg-tag{white-space:nowrap}
   #vista-egr th{white-space:normal}
   #vista-egr .eg-preco{font-size:var(--fs-11);margin-top:var(--space-2)}
@@ -215,6 +216,7 @@
   #vista-egr th.eg-ord{cursor:pointer;user-select:none}
   #vista-egr .pv-intro{color:var(--text-3);font-size:var(--fs-12);margin:0 0 var(--space-12)}
   #vista-egr .pv-nota{font-size:var(--fs-12);color:var(--text-3);margin:var(--space-6) 0}
+  #vista-egr .eg-total{margin:var(--space-6) 0}
   #vista-egr .pv-estado{color:var(--text-3);font-size:var(--fs-12);padding:var(--space-18) var(--space-4)}
   #vista-egr .filter-pill-row{margin:0 0 var(--space-6)}
   #vista-egr .eg-rot{margin-right:var(--space-4)}
@@ -236,8 +238,20 @@
     #vista-egr .eg-tab-e tr>:is(:nth-child(3),:nth-child(4),:nth-child(5),:nth-child(7),:nth-child(8),:nth-child(9)){display:none}
   }
   @media (max-width:640px){
-    #vista-egr .eg-tab-m tr:not(.eg-tot)>:is(:nth-child(1),:nth-child(3),:nth-child(4),:nth-child(5)){display:none}
-    #vista-egr .eg-tab-m tr.eg-tot>td:first-child{display:none}
+    #vista-egr .eg-tab-m tr>:is(:nth-child(1),:nth-child(3),:nth-child(4),:nth-child(5)){display:none}
+    /* larguras fixas: um nome comprido (#weareglobaljuniorgolf, Chester-le-Street) parte em vez de alargar a tabela */
+    #vista-egr .eg-tab-m{table-layout:fixed}
+    #vista-egr .eg-tab-m th:nth-child(2){width:31%}
+    #vista-egr .eg-tab-m th:nth-child(6){width:22%}
+    #vista-egr .eg-tab-m th:nth-child(7){width:22%}
+    #vista-egr .eg-tab-m th:nth-child(8){width:10%}
+    #vista-egr .eg-tab-m th:nth-child(9){width:15%}
+    #vista-egr .eg-tab-c{table-layout:fixed}
+    #vista-egr .eg-tab-c th:nth-child(1){width:33%}
+    #vista-egr .eg-tab-c th:nth-child(3){width:22%}
+    #vista-egr .eg-tab-c th:nth-child(4){width:20%}
+    #vista-egr .eg-tab-c th:nth-child(9){width:10%}
+    #vista-egr .eg-tab-c th:nth-child(10){width:15%}
     #vista-egr .eg-tag{white-space:normal}
     #vista-egr table.dtable td,#vista-egr table.dtable th{padding-left:var(--space-4);padding-right:var(--space-4)}
   }

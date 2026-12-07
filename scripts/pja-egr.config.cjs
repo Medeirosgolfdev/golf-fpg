@@ -875,6 +875,13 @@ const CIRCUITOS = [
   "nome": "Outras provas U21",
   "pais": "vários",
   "esc": "U21"
+ },
+ {
+  "chave": "gjg_tour",
+  "regex": "GJG|Global Junior|globaljuniorgolf",
+  "nome": "Global Junior Golf — GJG Tour (todas as idades)",
+  "pais": "vários",
+  "esc": "U23"
  }
 ];
 
@@ -918,6 +925,7 @@ const ELEGIBILIDADE = {
  "scot14": {
   "estado": "sim",
   "texto": "Misto, 36 buracos em 2 dias, ~144 jogadores. HCP máx. 34,4 (calendário EGA 2027). Idade-limite e preço não encontrados.",
+  "preco": "£50 (2026)",
   "datas2027": "9–10 Ago",
   "hcp": 34.4
  },
@@ -969,6 +977,7 @@ const ELEGIBILIDADE = {
  "fr_int": {
   "estado": "condicao",
   "texto": "Aberta, por ordem de índex: HCP ≤ 7,4, nascidos em 2013 ou depois; ~56 rapazes; corte aos 36. Inscrição online na ffgolf.",
+  "preco": "120 € para não licenciados em França (tabela ffgolf 2026)",
   "datas2027": "Abr, por publicar",
   "hcp": 7.4
  },
@@ -985,11 +994,13 @@ const ELEGIBILIDADE = {
  "fr_gp": {
   "estado": "sim",
   "texto": "Grand Prix Jeunes Majeur U14: estrangeiros com licença de federação reconhecida, certificado de HCP e atestado médico. Campos muito fortes.",
+  "preco": "120 € para não licenciados em França (tabela ffgolf 2026)",
   "datas2027": "Mar, Mai, Jun e Ago, por publicar"
  },
  "pt_int": {
   "estado": "condicao",
   "texto": "Em 2026: HI máx. 6,0, nascidos em 2012 ou depois, 42 rapazes por ordem de HCP + nomeações da FPG.",
+  "preco": "240 € (2026; inclui volta de treino)",
   "datas2027": "3–5 Dez",
   "hcp": 6.0
  },
@@ -1000,6 +1011,7 @@ const ELEGIBILIDADE = {
  "gjg": {
   "estado": "sim",
   "texto": "Global Junior Golf: membro GJG e de um clube registado; classe 14 = máx. 14 anos no início; HCP U14 rapazes 14–17. Campos U14 pequenos.",
+  "preco": "200–389 € por prova (2026)",
   "datas2027": "época 2026/27 (ver fichas GJG)"
  },
  "it_closed": {
@@ -1044,6 +1056,7 @@ const ELEGIBILIDADE = {
  "ajgt": {
   "estado": "sim",
   "texto": "Austrian Juniors Golf Tour: aceita estrangeiros (alemães, eslovenos, belgas…); inscrição pelo golf.at. 2–3 voltas; HCP por etapa.",
+  "preco": "90–110 € (2026; inclui volta de treino)",
   "datas2027": "3–4 Abr · 1–2 Mai · 22–23 Mai · 19–20 Jun · 11–13 Jul · 18–19 Set · Final Out"
  },
  "fin_int": {
@@ -1095,6 +1108,7 @@ const ELEGIBILIDADE = {
  "mcgregor": {
   "estado": "condicao",
   "texto": "Aberta a todas as nacionalidades; menos de 16 anos a 1 de Janeiro. HCP máx. 5,0 (calendário EGA 2027). 72 buracos, corte aos 36; 144 jogadores. Em 2026 todo o campo levou pontos.",
+  "preco": "£80 (2026)",
   "datas2027": "13–15 Jul",
   "hcp": 5.0,
   "choca": [
@@ -1114,6 +1128,7 @@ const ELEGIBILIDADE = {
  "eym": {
   "estado": "selecao",
   "texto": "Só por selecção nacional (até 2 rapazes e 2 raparigas por país, escolhidos pela federação).",
+  "preco": "paga a federação: €720 por equipa de 4 (2026)",
   "datas2027": "22–24 Jul"
  },
  "scot16": {
@@ -1135,6 +1150,7 @@ const ELEGIBILIDADE = {
  "fin16": {
   "estado": "sim",
   "texto": "Mesma prova e dias do Finnish International U14: quadro U16, HCP rapazes ≤ 14,0 (EGA 2027). Aberta a amadores de qualquer país (GolfBox). 54 buracos sem corte. Só o U16 conta para o WAGR.",
+  "preco": "120 € (2026; inclui 1 volta de treino e trolley)",
   "datas2027": "30 Jun – 2 Jul, Espoo",
   "hcp": 14.0,
   "choca": [
@@ -1333,6 +1349,7 @@ const ELEGIBILIDADE = {
  "fjt16": {
   "estado": "confirmar",
   "texto": "Match play nacional finlandês: os jogadores vêm de uma prova de qualificação cujos lugares seguem as categorias do FootJoy Finnish Junior Tour. O campeonato absoluto de match play é só para finlandeses; o júnior não diz.",
+  "preco": "80–120 € por prova",
   "datas2027": "por publicar"
  },
  "it_open18": {
@@ -1580,6 +1597,12 @@ const ELEGIBILIDADE = {
   "estado": "nao",
   "texto": "Só com licença da RFEG filiada na federação catalã ou licença de Andorra.",
   "datas2027": "por publicar (2026: 2–4 Out, Fontanals)"
+ },
+ "gjg_tour": {
+  "estado": "sim",
+  "texto": "Global Junior Golf: provas abertas a amadores até aos 23 anos, de qualquer nacionalidade, sócios de um clube e com a assinatura GJG Core; por ordem de inscrição, com lista de espera. O limite de handicap é o de cada prova (ex.: rapazes 10 na Danish Junior International 2027). As provas em Portugal são em Fevereiro (Praia d'El Rey, Lisboa, Algarve) e em Novembro–Dezembro.",
+  "preco": "200–389 € por prova (2026)",
+  "datas2027": "ver o calendário GJG"
  }
 };
 
@@ -1591,6 +1614,9 @@ const ESCALOES = {
   U16: { nome: "U16", idades: "15–16 anos", contam: 9, egr: ["U16"] },
   U18: { nome: "U18", idades: "17–18 anos", contam: 9, egr: ["U18"] },
   U21: { nome: "U21", idades: "19–21 anos", contam: 9, egr: ["U21"] },
+  // «U23» do EGR: provas abertas a todas as idades até aos 23 (quase todas da Global Junior Golf).
+  // Não é um botão: aparecem em todos os escalões («Incluir Global Junior Golf»).
+  U23: { nome: "Todas", idades: "até 23 anos", contam: 9, egr: ["U23"], todas: true },
 };
 const ANOS = [2025, 2026];
 

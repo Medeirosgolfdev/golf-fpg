@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
-import { podeEntrar, hcpUsado, data2027, escaloesDoJogador, recentes, lugarPorTotal, melhores, lerEndereco, escreverEndereco, fmtSobreCR, fmtHcpMax, NIVEIS as NIVEIS_PAGINA } from "../ranking-pja/egr.mjs";
+import { podeEntrar, hcpUsado, data2027, escaloesDoJogador, recentes, lugarPorTotal, melhores, lerEndereco, escreverEndereco, escaloesVistos, passaPT, fmtSobreCR, fmtHcpMax, NIVEIS as NIVEIS_PAGINA } from "../ranking-pja/egr.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-egr.js");
@@ -135,11 +135,34 @@ describe("ranking-pja/egr.mjs", () => {
     expect(melhores(D, { esc: "U14", niv: 6, hcp: 6.4, acima: false }).map((x) => x.c.chave)).toEqual(["irl14", "est"]);
   });
 
+  it("Global Junior Golf (todas as idades) entra em qualquer escalão, e pode tirar-se; filtro Portugal", () => {
+    expect(escaloesVistos({ esc: "U14", acima: false, gjg: true })).toEqual(["U14", "U23"]);
+    expect(escaloesVistos({ esc: "U14", acima: false, gjg: false })).toEqual(["U14"]);
+    expect(passaPT({ pais: "ESP" }, { pt: true })).toBe(false);
+    expect(passaPT({ pais: "PRT" }, { pt: true })).toBe(true);
+    expect(passaPT({ pais: "ESP" }, { pt: false })).toBe(true);
+    const D = {
+      anos: [2025, 2026], escaloes: { U14: { contam: 8 } },
+      circuitos: [
+        circ("gjg_tour", "U23", { estado: "sim" }, [Object.assign(ed(2026, "2026-02-01", 80), { pais: "PRT" }), Object.assign(ed(2026, "2026-06-01", 120), { pais: "DEU" })]),
+        circ("irl14", "U14", { estado: "sim" }, [Object.assign(ed(2026, "2026-07-01", 100), { pais: "IRL" })]),
+      ],
+    };
+    const base = { esc: "U14", niv: 6, hcp: 6.4, acima: false };
+    expect(melhores(D, { ...base, gjg: true, pt: false }).length).toBe(3);
+    expect(melhores(D, { ...base, gjg: false, pt: false }).map((x) => x.c.chave)).toEqual(["irl14"]);
+    expect(melhores(D, { ...base, gjg: true, pt: true }).map((x) => x.e.pais)).toEqual(["PRT"]);
+    // sem provas em Portugal em 2026 → a época anterior
+    D.circuitos[0].eds[0] = Object.assign(ed(2025, "2025-02-01", 80), { pais: "PRT" });
+    const r = melhores(D, { ...base, gjg: true, pt: true });
+    expect([r.length, r.ano]).toEqual([1, 2025]);
+  });
+
   it("endereço: ler e escrever dão a volta; valores fora da lista ficam no de omissão", () => {
-    const st = { esc: "U16", niv: 9, hcp: 6.4, acima: true, so: true };
-    expect(escreverEndereco(st)).toBe("#egr?esc=U16&niv=9&hcp=6.4&acima=1&so=1");
+    const st = { esc: "U16", niv: 9, hcp: 6.4, acima: true, so: true, gjg: false, pt: true };
+    expect(escreverEndereco(st)).toBe("#egr?esc=U16&niv=9&hcp=6.4&acima=1&so=1&gjg=0&pt=1");
     expect(lerEndereco(escreverEndereco(st))).toEqual(st);
-    expect(lerEndereco("#egr")).toEqual({ esc: "U14", niv: 12, hcp: null, acima: false, so: false });
+    expect(lerEndereco("#egr")).toEqual({ esc: "U14", niv: 12, hcp: null, acima: false, so: false, gjg: true, pt: false });
     expect(escreverEndereco(lerEndereco("#egr"))).toBe("#egr");
     expect(lerEndereco("#egr?esc=U99&niv=7")).toMatchObject({ esc: "U14", niv: 12 });
   });

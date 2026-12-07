@@ -10,7 +10,7 @@ export const ESCS = ["U14", "U16", "U18", "U21"];
 const EST = { sim: "Aberta", condicao: "Com limite", nao: "Fechada", selecao: "Só selecção", confirmar: "Por confirmar", varia: "Várias" };
 const MES_C = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 export const NIVEIS = [0, 3, 6, 9, 12, 15];
-const OMISSAO = { esc: "U14", niv: 12, hcp: null, acima: false, so: false }; // por omissão só o escalão escolhido (ela, 07/12: «no U14 estás a mostrar provas U18»)
+const OMISSAO = { esc: "U14", niv: 12, hcp: null, acima: false, so: false, gjg: true, pt: false }; // por omissão só o escalão escolhido (ela, 07/12: «no U14 estás a mostrar provas U18»)
 
 /* ---------- utilitários (puros, testados) ---------- */
 export function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
@@ -60,9 +60,17 @@ export function data2027(datas, nome) {
 export function lerHcp(v) { const s = String(v == null ? "" : v).trim().replace(",", "."); if (s === "" || isNaN(+s)) return null; return s.startsWith("+") ? -Math.abs(+s) : +s; }
 export function hcpUsado(st) { return st.hcp != null ? st.hcp : st.niv; }
 export function escaloesDoJogador(e, acima) { const i = ESCS.indexOf(e); return acima ? ESCS.slice(i) : [e]; }
+/** «U23» do EGR = provas abertas a todas as idades até aos 23 (quase todas da Global Junior Golf). */
+export const TODAS = "U23";
+/** Os escalões cujas provas se vêem: os do jogador e, com `gjg`, as abertas a todas as idades. */
+export function escaloesVistos(st) { return escaloesDoJogador(st.esc, st.acima).concat(st.gjg ? [TODAS] : []); }
+/** A edição passa o filtro «Só provas em Portugal»? */
+export function passaPT(e, st) { return !st.pt || e.pais === "PRT"; }
+const PAISES = { PRT: "Portugal", ESP: "Espanha", DEU: "Alemanha", FRA: "França", ITA: "Itália", ENG: "Inglaterra", SCO: "Escócia", WAL: "País de Gales", IRL: "Irlanda", NIR: "Irlanda do Norte", NLD: "Países Baixos", BEL: "Bélgica", DNK: "Dinamarca", SWE: "Suécia", NOR: "Noruega", FIN: "Finlândia", ISL: "Islândia", POL: "Polónia", CZE: "Chéquia", SVK: "Eslováquia", AUT: "Áustria", CHE: "Suíça", HUN: "Hungria", EST: "Estónia", LVA: "Letónia", LTU: "Lituânia", MLT: "Malta", GRC: "Grécia", TUR: "Turquia", CYP: "Chipre", ZAF: "África do Sul", MUS: "Maurícia", ARE: "Emirados Árabes Unidos", CAN: "Canadá", USA: "Estados Unidos", SVN: "Eslovénia", HRV: "Croácia", BGR: "Bulgária", ROU: "Roménia", LUX: "Luxemburgo", MAR: "Marrocos" };
+export function nomePais(cod) { return cod ? PAISES[cod] || cod : ""; }
 /** O ano mais recente com resultados de um circuito e as suas edições. */
-export function recentes(c) {
-  const com = c.eds.filter((e) => e.N);
+export function recentes(c, st = {}) {
+  const com = c.eds.filter((e) => e.N && passaPT(e, st));
   if (!com.length) return { ano: null, eds: [] };
   const ano = Math.max(...com.map((e) => e.ano));
   return { ano, eds: com.filter((e) => e.ano === ano) };
@@ -76,12 +84,17 @@ export function lugarPorTotal(ranking, t) { let i = 0; while (i < ranking.length
  * em 2027 calham nos mesmos dias (`choca`) contam uma vez só — fica a que dá mais.
  */
 export function melhores(D, st) {
-  const escs = escaloesDoJogador(st.esc, st.acima);
-  const ultimo = Math.max(...D.anos);
-  const t = [];
-  for (const c of D.circuitos) {
-    if (!escs.includes(c.esc) || !podeEntrar(c, hcpUsado(st))) continue;
-    for (const e of c.eds) if (e.ano === ultimo && e.N && pontos(e, st.niv) > 0) t.push({ c, e });
+  const escs = escaloesVistos(st);
+  // A época mais recente que tenha provas que dêem pontos (com o filtro Portugal, 2026 pode não ter nenhuma).
+  let t = [], ano = Math.max(...D.anos);
+  for (const a of D.anos.slice().sort((x, y) => y - x)) {
+    t = [];
+    for (const c of D.circuitos) {
+      if (!escs.includes(c.esc) || !podeEntrar(c, hcpUsado(st))) continue;
+      for (const e of c.eds) if (e.ano === a && e.N && passaPT(e, st) && pontos(e, st.niv) > 0) t.push({ c, e });
+    }
+    ano = a;
+    if (t.length) break;
   }
   t.sort((a, b) => pontos(b.e, st.niv) - pontos(a.e, st.niv));
   const vistos = new Set(), out = [];
@@ -96,6 +109,7 @@ export function melhores(D, st) {
     out.push(x);
     if (out.length >= contam) break;
   }
+  out.ano = ano;
   return out;
 }
 
@@ -111,6 +125,8 @@ export function lerEndereco(h) {
     if (k === "hcp" && v !== "" && !isNaN(+v)) st.hcp = +v;
     if (k === "acima") st.acima = v === "1";
     if (k === "so") st.so = v === "1";
+    if (k === "gjg") st.gjg = v !== "0";
+    if (k === "pt") st.pt = v === "1";
   }
   return st;
 }
@@ -121,6 +137,8 @@ export function escreverEndereco(st) {
   if (st.hcp != null) q.push("hcp=" + st.hcp);
   if (st.acima) q.push("acima=1");
   if (st.so) q.push("so=1");
+  if (!st.gjg) q.push("gjg=0");
+  if (st.pt) q.push("pt=1");
   return "#egr" + (q.length ? "?" + q.join("&") : "");
 }
 
@@ -139,7 +157,7 @@ function botoes(rotulo, attr, itens, ativo) {
 }
 
 function linhaCirculo(c, st) {
-  const r = recentes(c);
+  const r = recentes(c, st);
   const ult = r.eds[r.eds.length - 1] || null;
   const melhor = r.eds.reduce((a, e) => Math.max(a, pontos(e, st.niv) || 0), 0);
   const somaAno = r.eds.reduce((a, e) => a + (pontos(e, st.niv) || 0), 0);
@@ -155,7 +173,7 @@ const COLS = [
 
 function edicoes(c, st) {
   let h = '<div class="eg-tabw"><table class="dtable dt-compact eg-tab-e"><thead><tr><th>Prova (EGR)</th><th>Data</th><th class="r">Jogadores</th><th class="r">Pontuaram</th><th class="r">Voltas</th><th class="r">CR</th><th>Vencedor</th><th class="r">Pontos em jogo</th><th class="r">Pontua até</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
-  for (const e of c.eds.slice().reverse()) {
+  for (const e of c.eds.slice().reverse().filter((e) => passaPT(e, st))) {
     h += "<tr><td>" + link(e.id, e.nome) + "</td><td>" + fmtData(e.ini) + '</td><td class="r">' + (e.N || "sem resultados") + '</td><td class="r">' + (e.N ? e.pontuaram : "") +
       '</td><td class="r">' + (e.voltas || "") + '</td><td class="r">' + (e.cr == null ? "—" : e.cr.toFixed(1)) + "</td><td>" + esc(e.vencedor || "") +
       '</td><td class="r">' + fmtInt(e.pool) + '</td><td class="r">' + fmtSobreCR(e.corte) + '</td><td class="r">' + (lugar(e, st.niv) ? lugar(e, st.niv) + ".º" : "—") +
@@ -183,40 +201,46 @@ export function iniciarEgr(raiz) {
     h += botoes("Nível:", "data-niv", D.niveis.map((n) => [n, "+" + n]), st.niv);
     h += '<div class="filter-pill-row"><span class="muted eg-rot">Handicap:</span><input type="text" inputmode="decimal" class="eg-hcp" id="eg-hcp" placeholder="= nível" value="' + (st.hcp == null ? "" : st.hcp) + '">' +
       '<button type="button" class="tourn-tab tourn-tab-sm' + (st.acima ? " active" : "") + '" data-acima="1">Incluir provas dos escalões acima</button>' +
-      '<button type="button" class="tourn-tab tourn-tab-sm' + (st.so ? " active" : "") + '" data-so="1">Só onde pode entrar</button></div>';
+      '<button type="button" class="tourn-tab tourn-tab-sm' + (st.so ? " active" : "") + '" data-so="1">Só onde pode entrar</button>' +
+      '<button type="button" class="tourn-tab tourn-tab-sm' + (st.gjg ? " active" : "") + '" data-gjg="1">Incluir Global Junior Golf (todas as idades)</button>' +
+      '<button type="button" class="tourn-tab tourn-tab-sm' + (st.pt ? " active" : "") + '" data-pt="1">🇵🇹 Só provas em Portugal</button></div>';
 
     h += '<ul class="eg-regras muted">' +
       "<li>No ranking contam as <b>" + E.contam + " melhores provas</b> (" + st.esc + "). Os pontos de cada prova dependem da força do campo (handicaps dos jogadores).</li>" +
       "<li><b>Desde 2026, os Majors e os campeonatos nacionais dão pontos a todo o campo</b>, também a quem falha o corte. Aí o difícil é o limite de handicap para entrar.</li>" +
-      "<li><b>Jogar num escalão acima conta</b>: os pontos entram no ranking do escalão do jogador.</li>" +
+      "<li><b>Jogar num escalão acima conta</b>: os pontos entram no ranking do escalão do jogador. As provas da <b>Global Junior Golf</b> são abertas a todas as idades até aos 23 anos e também contam.</li>" +
       "<li>«Pontua até» = a média sobre o CR do último jogador que levou pontos. «Lugar» e «Pontos» = os dos jogadores que fizeram essa média na edição de " + ultimo + " (estimativa: depende do campo de cada ano).</li></ul>";
 
     // As melhores provas
     const m = melhores(D, st);
     const tot = m.reduce((a, x) => a + pontos(x.e, st.niv), 0);
     h += '<div class="kpi-row">' +
-      kpi("Provas " + st.esc + " no EGR", D.circuitos.filter((c) => c.esc === st.esc).reduce((a, c) => a + c.eds.length, 0), D.anos.join("–")) +
+      kpi("Provas " + st.esc + " no EGR" + (st.pt ? " em Portugal" : ""), D.circuitos.filter((c) => c.esc === st.esc).reduce((a, c) => a + c.eds.filter((e) => passaPT(e, st)).length, 0), D.anos.join("–")) +
       kpi("Circuitos onde pode entrar", D.circuitos.filter((c) => c.esc === st.esc && podeEntrar(c, hcpUsado(st))).length + " de " + D.circuitos.filter((c) => c.esc === st.esc).length, st.hcp == null ? "handicap = nível (" + st.niv + ")" : "com handicap " + fmtHcpMax(st.hcp)) +
       kpi("Pontos nessas " + m.length + " provas", fmtInt(tot) + " pts", "a jogar a +" + st.niv) +
       kpi("Com esses pontos ficava em", (m.length ? lugarPorTotal(rk, tot) + ".º" : "—"), "no ranking " + st.esc + " do EGR de hoje, entre " + fmtInt(rk.length) + " rapazes") + "</div>";
     h += '<h3 class="h-sm section-title">' + (m.length === 1 ? "A prova que mais pontos daria" : "As " + m.length + " provas que mais pontos dariam") + " a quem jogue a +" + st.niv +
       "</h3>" + (m.length && m.length < E.contam ? '<p class="pv-nota">No ranking ' + st.esc + " contam as " + E.contam + " melhores provas, mas com este nível e este handicap só há " + m.length + " em que se pode entrar e que dão pontos. «Incluir provas dos escalões acima» junta as dos mais velhos, que também contam.</p>" : "");
+    if (m.length && m.ano < ultimo) h += '<p class="pv-nota">Em ' + ultimo + " não há nenhuma prova" + (st.pt ? " em Portugal" : "") + " que dê pontos com este nível e este handicap; mostram-se as de " + m.ano + ".</p>";
     if (!m.length) {
-      const doEsc = D.circuitos.filter((c) => escaloesDoJogador(st.esc, st.acima).includes(c.esc));
+      const doEsc = D.circuitos.filter((c) => escaloesVistos(st).includes(c.esc) && c.eds.some((e) => passaPT(e, st)));
       const porConfirmar = doEsc.filter((c) => c.eleg.estado === "confirmar").length;
-      h += '<div class="pv-estado">Nenhuma prova com entrada confirmada dá pontos com este nível e este handicap.' + (porConfirmar
+      h += '<div class="pv-estado">' + (st.pt && !doEsc.length ? "Não há provas " + st.esc + " do EGR em Portugal" + (st.gjg ? "." : "; com «Incluir Global Junior Golf» aparecem as da GJG jogadas em Portugal.")
+        : "Nenhuma prova" + (st.pt ? " em Portugal" : "") + " com entrada confirmada dá pontos com este nível e este handicap.") + (porConfirmar
         ? " Em " + porConfirmar + " circuito" + (porConfirmar > 1 ? "s" : "") + " quem pode entrar ainda está por confirmar nos regulamentos: veja os pontos de cada um na tabela abaixo."
         : "") + "</div>";
     }
     else {
-      h += '<div class="eg-tabw"><table class="dtable eg-tab-m"><thead><tr><th>#</th><th>Prova (edição de ' + ultimo + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada e preço</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
-      m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + x.c.esc + "</td><td>" + esc(x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(data2027(x.c.eleg.datas2027, x.e.nome)) + "</td><td>" + entrada(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
-      h += '<tr class="eg-tot"><td></td><td colspan="7"><b>Quem jogasse estas ' + m.length + " provas a +" + st.niv + " somava " + fmtInt(tot) + " pontos e ficava hoje em " + lugarPorTotal(rk, tot) + ".º no ranking " + st.esc + " do EGR</b></td><td class=\"r\"><b>" + fmtInt(tot) + "</b></td></tr></tbody></table></div>";
+      h += '<div class="eg-tabw"><table class="dtable eg-tab-m"><thead><tr><th>#</th><th>Prova (edição de ' + m.ano + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada e preço</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
+      m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + (x.c.esc === TODAS ? "Todas" : x.c.esc) + "</td><td>" + esc(nomePais(x.e.pais) || x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(data2027(x.c.eleg.datas2027, x.e.nome)) + "</td><td>" + entrada(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
+      // o total fica por baixo da tabela: uma célula a ocupar várias colunas empurrava os pontos para fora do ecrã no telemóvel
+      h += "</tbody></table></div>";
+      h += '<p class="eg-total"><b>Quem jogasse estas ' + m.length + " provas a +" + st.niv + " somava " + fmtInt(tot) + " pontos e ficava hoje em " + lugarPorTotal(rk, tot) + ".º no ranking " + st.esc + " do EGR.</b></p>";
       h += '<p class="pv-nota">Quando a mesma prova tem dois quadros nos mesmos dias, ou duas provas calham nos mesmos dias em 2027, conta só a que dá mais.' + (st.acima ? " Inclui as provas dos escalões acima." : "") + "</p>";
     }
 
     // Circuitos do escalão
-    let L = D.circuitos.filter((c) => c.esc === st.esc).map((c) => linhaCirculo(c, st)).filter((r) => !st.so || r.entra);
+    let L = D.circuitos.filter((c) => (c.esc === st.esc || (st.gjg && c.esc === TODAS)) && c.eds.some((e) => passaPT(e, st))).map((c) => linhaCirculo(c, st)).filter((r) => !st.so || r.entra);
     L.sort((a, b) => {
       const x = a[ord.k], y = b[ord.k], d = ord.dir === "asc" ? 1 : -1;
       if (x == null || x === "") return y == null || y === "" ? 0 : 1; // vazios sempre no fim
@@ -239,12 +263,14 @@ export function iniciarEgr(raiz) {
   function kpi(lbl, val, sub) { return '<div class="kpi"><div class="kpi-lbl">' + lbl + '</div><div class="kpi-val">' + val + "</div>" + (sub ? '<div class="kpi-sub">' + sub + "</div>" : "") + "</div>"; }
 
   raiz.addEventListener("click", (ev) => {
-    const b = ev.target.closest("[data-esc],[data-niv],[data-acima],[data-so],[data-ord],tr.eg-circ");
+    const b = ev.target.closest("[data-esc],[data-niv],[data-acima],[data-so],[data-gjg],[data-pt],[data-ord],tr.eg-circ");
     if (!b || !D) return;
     if (b.dataset.esc) st.esc = b.dataset.esc;
     else if (b.dataset.niv) st.niv = +b.dataset.niv;
     else if (b.dataset.acima) st.acima = !st.acima;
     else if (b.dataset.so) st.so = !st.so;
+    else if (b.dataset.gjg) st.gjg = !st.gjg;
+    else if (b.dataset.pt) st.pt = !st.pt;
     else if (b.dataset.ord) { const k = b.dataset.ord; ord = ord.k === k ? { k, dir: ord.dir === "asc" ? "desc" : "asc" } : { k, dir: ["nome", "pais", "datas"].includes(k) ? "asc" : "desc" }; }
     else if (b.dataset.c) { const k = b.dataset.c; if (abertos.has(k)) abertos.delete(k); else abertos.add(k); }
     gravar(); desenhar();
