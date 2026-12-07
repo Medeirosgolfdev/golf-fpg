@@ -195,9 +195,10 @@ export function iniciarEgr(raiz) {
     h += '<div class="kpi-row">' +
       kpi("Provas " + st.esc + " no EGR", D.circuitos.filter((c) => c.esc === st.esc).reduce((a, c) => a + c.eds.length, 0), D.anos.join("–")) +
       kpi("Circuitos onde pode entrar", D.circuitos.filter((c) => c.esc === st.esc && podeEntrar(c, hcpUsado(st))).length + " de " + D.circuitos.filter((c) => c.esc === st.esc).length, st.hcp == null ? "handicap = nível (" + st.niv + ")" : "com handicap " + fmtHcpMax(st.hcp)) +
-      kpi("Soma das " + E.contam + " provas", fmtInt(tot) + " pts", "para quem jogue a +" + st.niv) +
-      kpi("Lugar que essa soma daria", (m.length ? lugarPorTotal(rk, tot) + ".º" : "—"), "no ranking " + st.esc + " de hoje (" + fmtInt(rk.length) + " rapazes)") + "</div>";
-    h += '<h3 class="h-sm section-title">As ' + E.contam + " provas que mais pontos dariam a quem jogue a +" + st.niv + "</h3>";
+      kpi("Pontos nessas " + m.length + " provas", fmtInt(tot) + " pts", "a jogar a +" + st.niv) +
+      kpi("Com esses pontos ficava em", (m.length ? lugarPorTotal(rk, tot) + ".º" : "—"), "no ranking " + st.esc + " do EGR de hoje, entre " + fmtInt(rk.length) + " rapazes") + "</div>";
+    h += '<h3 class="h-sm section-title">' + (m.length === 1 ? "A prova que mais pontos daria" : "As " + m.length + " provas que mais pontos dariam") + " a quem jogue a +" + st.niv +
+      "</h3>" + (m.length && m.length < E.contam ? '<p class="pv-nota">No ranking ' + st.esc + " contam as " + E.contam + " melhores provas, mas com este nível e este handicap só há " + m.length + " em que se pode entrar e que dão pontos. «Incluir provas dos escalões acima» junta as dos mais velhos, que também contam.</p>" : "");
     if (!m.length) {
       const doEsc = D.circuitos.filter((c) => escaloesDoJogador(st.esc, st.acima).includes(c.esc));
       const porConfirmar = doEsc.filter((c) => c.eleg.estado === "confirmar").length;
@@ -208,7 +209,7 @@ export function iniciarEgr(raiz) {
     else {
       h += '<div class="u-ox-auto"><table class="dtable"><thead><tr><th>#</th><th>Prova (edição de ' + ultimo + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
       m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + x.c.esc + "</td><td>" + esc(x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(data2027(x.c.eleg.datas2027, x.e.nome)) + "</td><td>" + pill(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
-      h += '<tr><td></td><td colspan="7"><b>Soma destas provas e o lugar que daria hoje no ranking ' + st.esc + "</b></td><td class=\"r\"><b>" + fmtInt(tot) + " → " + lugarPorTotal(rk, tot) + ".º</b></td></tr></tbody></table></div>";
+      h += '<tr><td></td><td colspan="7"><b>Quem jogasse estas ' + m.length + " provas a +" + st.niv + " somava " + fmtInt(tot) + " pontos e ficava hoje em " + lugarPorTotal(rk, tot) + ".º no ranking " + st.esc + " do EGR</b></td><td class=\"r\"><b>" + fmtInt(tot) + "</b></td></tr></tbody></table></div>";
       h += '<p class="pv-nota">Quando a mesma prova tem dois quadros nos mesmos dias, ou duas provas calham nos mesmos dias em 2027, conta só a que dá mais.' + (st.acima ? " Inclui as provas dos escalões acima." : "") + "</p>";
     }
 
