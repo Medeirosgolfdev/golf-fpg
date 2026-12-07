@@ -380,6 +380,48 @@ const CIRCUITOS = [
   "esc": "U16"
  },
  {
+  "chave": "north_eng16",
+  "regex": "North of England U16",
+  "nome": "North of England U16",
+  "pais": "Inglaterra",
+  "esc": "U16"
+ },
+ {
+  "chave": "midlands16",
+  "regex": "Midlands U16",
+  "nome": "Midlands U16 Boys Open Amateur Stroke Play",
+  "pais": "Inglaterra",
+  "esc": "U16"
+ },
+ {
+  "chave": "irl_prov16",
+  "regex": "(Connacht|Leinster|Munster|Ulster).*U16",
+  "nome": "Irlanda — provinciais U16 (Connacht, Leinster, Munster, Ulster)",
+  "pais": "Irlanda",
+  "esc": "U16"
+ },
+ {
+  "chave": "es_rank16",
+  "regex": "Spanish National.*Rankings? Event",
+  "nome": "Espanha — provas do ranking nacional U14/U16",
+  "pais": "Espanha",
+  "esc": "U16"
+ },
+ {
+  "chave": "dk16",
+  "regex": "DJGA|Kokkedal|Drenge U16",
+  "nome": "Dinamarca — opens U16 (DJGA, Kokkedal, Dormy)",
+  "pais": "Dinamarca",
+  "esc": "U16"
+ },
+ {
+  "chave": "it_vergnano",
+  "regex": "Vergnano",
+  "nome": "Trofeo Caffè Vergnano 1882",
+  "pais": "Itália",
+  "esc": "U16"
+ },
+ {
   "chave": "u16_outras",
   "regex": ".",
   "nome": "Outras provas U16",
@@ -573,6 +615,69 @@ const CIRCUITOS = [
   "regex": "BJGT",
   "nome": "BJGT (British Junior Golf Tour) U18",
   "pais": "vários",
+  "esc": "U18"
+ },
+ {
+  "chave": "irl_prov18",
+  "regex": "(Connacht|Leinster|Munster|Ulster).*U18|Wicklow Boys",
+  "nome": "Irlanda — provinciais U18 e Wicklow Boys",
+  "pais": "Irlanda",
+  "esc": "U18"
+ },
+ {
+  "chave": "south_eng",
+  "regex": "South of England Boys",
+  "nome": "South of England Boys",
+  "pais": "Inglaterra",
+  "esc": "U18"
+ },
+ {
+  "chave": "yorkshire",
+  "regex": "Yorkshire Boys",
+  "nome": "Yorkshire Boys' Championship",
+  "pais": "Inglaterra",
+  "esc": "U18"
+ },
+ {
+  "chave": "dk18",
+  "regex": "Danish Juniors|Marb.k",
+  "nome": "Danish Juniors International (Marbæk)",
+  "pais": "Dinamarca",
+  "esc": "U18"
+ },
+ {
+  "chave": "de_inv",
+  "regex": "Planet Golf|GolfData24",
+  "nome": "Alemanha — Planet Golf Junior Invitational e GolfData24 Open",
+  "pais": "Alemanha",
+  "esc": "U18"
+ },
+ {
+  "chave": "sco_masters",
+  "regex": "Barrie Douglas",
+  "nome": "Barrie Douglas Scottish Junior Masters",
+  "pais": "Escócia",
+  "esc": "U18"
+ },
+ {
+  "chave": "it_asolo",
+  "regex": "Asolo",
+  "nome": "Trofeo Rocca d'Asolo",
+  "pais": "Itália",
+  "esc": "U18"
+ },
+ {
+  "chave": "fr_u18",
+  "regex": "Championnat U18",
+  "nome": "França — Championnat U18 Garçons",
+  "pais": "França",
+  "esc": "U18"
+ },
+ {
+  "chave": "cat",
+  "regex": "Catalunya",
+  "nome": "Campionat de Catalunya U16/U18",
+  "pais": "Espanha",
   "esc": "U18"
  },
  {
