@@ -202,7 +202,7 @@
   @media (max-width:400px){
     #vista-provas .pv-escs{padding-left:0}
   }
-  /* Separador «Fáceis de pontuar no European» (ranking-pja/egr.mjs): as peças da app, como as Provas. */
+  /* Separador «Probabilidade de pontuar no EGR» (ranking-pja/egr.mjs): as peças da app, como as Provas. */
   #vista-egr th{text-transform:none;letter-spacing:0;user-select:auto}
   #vista-egr td{white-space:nowrap}
   #vista-egr tbody tr:nth-child(even){background:transparent}
@@ -234,7 +234,7 @@
   <div class="vistas" id="vistas"><div class="segmented-toggle">
     <button type="button" class="seg-btn active" data-vista="ranking"><span class="seg-label">🏆 Ranking 2026</span></button>
     <button type="button" class="seg-btn" data-vista="provas"><span class="seg-label">⛳ Provas Federação 2027</span></button>
-    <button type="button" class="seg-btn" data-vista="egr"><span class="seg-label">🇪🇺 Fáceis de pontuar no European</span></button>
+    <button type="button" class="seg-btn" data-vista="egr"><span class="seg-label">🇪🇺 Probabilidade de pontuar no EGR</span></button>
   </div></div>
   <div id="vista-provas" hidden></div>
   <div id="vista-egr" hidden></div>
@@ -270,7 +270,7 @@
 
 <script type="module">
 /* Vistas da página: o ranking, o separador «Provas 2027» (#provas no endereço) e o
-   «Fáceis de pontuar no European» (#egr). */
+   «Probabilidade de pontuar no EGR» (#egr). */
 import { iniciarProvas } from "./provas.mjs";
 import { iniciarEgr } from "./egr.mjs";
 var iniciadas = {};

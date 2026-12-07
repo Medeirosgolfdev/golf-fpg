@@ -1,4 +1,4 @@
-/* ===== Separador «🇪🇺 Fáceis de pontuar no European» =====
+/* ===== Separador «🇪🇺 Probabilidade de pontuar no EGR» =====
    Lê /data/pja-egr-provas.json (scripts/build-pja-egr.js) e mostra, por escalão
    (U14, U16, U18, U21), as provas do European Golf Rankings (EGR) de 2025 e 2026
    juntas por circuito: quem pode entrar, o limite de handicap, quantos pontos e

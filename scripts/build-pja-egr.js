@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * build-pja-egr.js — escreve `public/data/pja-egr-provas.json`, os dados do
- * separador «🇪🇺 Fáceis de pontuar no European» do site do ranking PJA
+ * separador «🇪🇺 Probabilidade de pontuar no EGR» do site do ranking PJA
  * (ranking-pja.vercel.app/#egr). Pedido da Mariana, 07/12/2026: as provas do
  * European Golf Rankings (EGR) onde é mais fácil pontuar, para cada escalão
  * (U14, U16, U18 e U21), com quem pode entrar.

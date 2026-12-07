@@ -1,6 +1,6 @@
 /**
  * pja-egr.config.cjs — circuitos e quem pode entrar, para o separador
- * «🇪🇺 Fáceis de pontuar no European» do ranking PJA (build-pja-egr.js).
+ * «🇪🇺 Probabilidade de pontuar no EGR» do ranking PJA (build-pja-egr.js).
  *
  * circuitos: a 1.ª regex do escalão (esc) que bate no nome da prova do EGR dá o
  *   circuito; «mesma» = o mesmo torneio noutro quadro (Irish U16 = Irish U14),

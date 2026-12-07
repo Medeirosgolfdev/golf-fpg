@@ -245,7 +245,9 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
 - Provas novas (Drive Tour Sul 1 e 4, Norte 1 e 4, Madeira, Terceira, Final; regulamentos de
   2027) entram na config — e no calendário da app, com a mesma data.
 
-## Separador «🇪🇺 Fáceis de pontuar no European» (07/12/2026)
+## Separador «🇪🇺 Probabilidade de pontuar no EGR» (07/12/2026)
+
+Nome escolhido por ela a 07/12/2026 (era «Fáceis de pontuar no European»: «não é o mais indicado»).
 
 Pedido dela, 07/12/2026: «um separador chamado provas "faceis de pontuar para o european"… para
 cada escalao (u14, u16 e u18 e u21)». Endereço `#egr?esc=U16&niv=9&hcp=6.4&acima=1&so=1`. Por omissão mostra só as provas do escalão escolhido; «Incluir provas dos escalões acima» junta as dos mais velhos (ela, 07/12: «no U14 estás a mostrar provas U18»).
