@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T11:44:02.138Z",
+  "generatedAt": "2026-12-07T12:10:49.940Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -13247,6 +13247,27 @@
       "editionsCount": 11
     },
     {
+      "id": "uskids-bukit-kemuning-golf-country-resort",
+      "label": "Bukit Kemuning Golf & Country Resort",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-17842",
+        "uskids-17843",
+        "uskids-17846",
+        "uskids-17844",
+        "uskids-17845",
+        "uskids-20352",
+        "uskids-20353",
+        "uskids-20354",
+        "uskids-20350",
+        "uskids-20351",
+        "uskids-23095"
+      ],
+      "firstDate": "2024-11-09",
+      "lastDate": "2026-12-06",
+      "editionsCount": 11
+    },
+    {
       "id": "uskids-lima-golf-club",
       "label": "Lima Golf Club",
       "sourceId": "uskids",
@@ -14887,26 +14908,6 @@
       ],
       "firstDate": "2023-09-02",
       "lastDate": "2026-07-12",
-      "editionsCount": 10
-    },
-    {
-      "id": "uskids-bukit-kemuning-golf-country-resort",
-      "label": "Bukit Kemuning Golf & Country Resort",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-17842",
-        "uskids-17843",
-        "uskids-17846",
-        "uskids-17844",
-        "uskids-17845",
-        "uskids-20352",
-        "uskids-20353",
-        "uskids-20354",
-        "uskids-20350",
-        "uskids-20351"
-      ],
-      "firstDate": "2024-11-09",
-      "lastDate": "2025-10-18",
       "editionsCount": 10
     },
     {
@@ -55218,6 +55219,18 @@
       "editionsCount": 2
     },
     {
+      "id": "uskids-florida-winter-state-invitational",
+      "label": "Florida - Winter State Invitational",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-20879",
+        "uskids-23428"
+      ],
+      "firstDate": "2025-12-13",
+      "lastDate": "2026-12-05",
+      "editionsCount": 2
+    },
+    {
       "id": "uskids-south-carolina-state-invitational",
       "label": "South Carolina State Invitational",
       "sourceId": "uskids",
@@ -79464,17 +79477,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-florida-winter-state-invitational",
-      "label": "Florida - Winter State Invitational",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-20879"
-      ],
-      "firstDate": "2025-12-13",
-      "lastDate": "2025-12-13",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-sandestin-championship",
       "label": "Sandestin Championship",
       "sourceId": "uskids",
@@ -94652,6 +94654,61 @@
       ],
       "firstDate": "2026-04-19",
       "lastDate": "2026-04-19",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-the-montgomerie-rabat-tour-championship",
+      "label": "The Montgomerie - Rabat (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23824"
+      ],
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-montelupo-golf-club-tour-championship",
+      "label": "Montelupo Golf Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23241"
+      ],
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-delaware-springs-golf-course-tour-championship",
+      "label": "Delaware Springs Golf Course (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23131"
+      ],
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-el-camaleon-golf-course-at-mayakoba-tour-championship",
+      "label": "El Camaleón Golf Course at Mayakoba (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23724"
+      ],
+      "firstDate": null,
+      "lastDate": null,
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-yering-meadows-golf-club-tour-championship",
+      "label": "Yering Meadows Golf Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23782"
+      ],
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
       "editionsCount": 1
     },
     {
