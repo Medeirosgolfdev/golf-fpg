@@ -35,6 +35,10 @@ describe("buildPins — top 5 do Nacional + 5 HCP mais baixos de cada escalão",
     expect(buildPins([]).get("53838")?.origem).toBe("escolha");
   });
 
+  it("o Francisco Vilardell Carvalho (52856) fica fixado à mão, no Sub-14 M (07/12/2026)", () => {
+    expect(buildPins([]).get("52856")?.origem).toBe("escolha");
+  });
+
   it("quem está nas duas listas conta uma vez; o Nacional fica mesmo com HCP alto", () => {
     expect(pins.get("49085")?.origem).toBe("ambos");
     expect(pins.get("48946")?.origem).toBe("nacional");

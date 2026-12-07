@@ -49,6 +49,9 @@ const ESCOLHIDOS: Readonly<Record<string, readonly string[]>> = {
   // Gabriel Costa (Amendoeira, HCP 12.0 — 9.º Sub-12 M por HCP a 30/11/2026):
   // «põe o gabriel também nos fixados» (30/11/2026).
   "Sub-12|M": ["53838"],
+  // Francisco Vilardell Carvalho (Vale Pisão, nascido em 2013, HCP 4.9 a 07/12/2026):
+  // «quero que o FRANCISCO #52856 seja um dos jogadores em destaque desta lista» (07/12/2026).
+  "Sub-14|M": ["52856"],
 };
 const ESCOLHIDO = new Set(Object.values(ESCOLHIDOS).flat());
 
