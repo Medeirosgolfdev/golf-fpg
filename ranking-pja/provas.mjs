@@ -12,7 +12,7 @@ const MES_C = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "o
 const DIA_C = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 /* Cores reais das marcas (as de shared/tee-colors.json da app). */
 const COR_MARCA = { BRANCAS: "#ffffff", AMARELAS: "#ffff00", AZUIS: "#0000ff", VERMELHAS: "#ff0000", VERDES: "#008000", ROXAS: "#a000a0", PRETAS: "#000000", DOURADAS: "#daa520", LARANJAS: "#ff8000" };
-const CIRC_COR = { dt: "#16a34a", dc: "#9333ea", cpg: "#7c3aed", rn: "#2563eb", nac: "#b45309", pja: "#0f766e", gjg: "#0891b2", pjt: "#db2777" };
+const CIRC_COR = { dt: "#16a34a", dc: "#9333ea", cpg: "#7c3aed", rn: "#2563eb", nac: "#b45309", pja: "#0f766e", gjg: "#0891b2", pjt: "#db2777", intl: "#dc2626" };
 const GUARDA = "pja_provas_v2";
 const MIN_VOLTAS = 5;
 
@@ -63,6 +63,8 @@ export function pillWAGR(p) {
   return "";
 }
 /** Conta para o WAGR: o regulamento de 2027 diz que sim, ou contou em 2026 (lista do WAGR). */
+/** A prova já acabou (o último dia é antes de hoje). Sem datas, não. */
+export function jaDecorreu(p, hoje) { return !p.semDatas && (p.fim || p.ini) < hoje; }
 export function contaWAGR(p) { return Boolean(p.wagr || p.wagr2026); }
 /** A frase da análise: de onde vem o WAGR. */
 function notaWAGR(p) {
@@ -155,6 +157,7 @@ export function escreverEndereco(e) {
   if (e.esc && e.esc.length) q.push("esc=" + e.esc.join(","));
   if (e.circ && e.circ.length) q.push("circ=" + e.circ.join(","));
   if (e.wagr) q.push("wagr=1");
+  if (e.passadas) q.push("passadas=1");
   if (e.prova) {
     q.push("prova=" + encodeURIComponent(e.prova));
     if (e.aba && e.aba !== "buracos") q.push("aba=" + e.aba);
@@ -280,7 +283,7 @@ export function resultadosDaProva(av, chaves) {
 
 /* ---------- o separador ---------- */
 export function iniciarProvas(raiz, { ano = 2027 } = {}) {
-  const st = { escs: new Set(), circs: new Set(), wagr: false, vista: "lista", aberta: null, aba: {}, marca: {}, drive: "", segunda: "", sort: {} };
+  const st = { escs: new Set(), circs: new Set(), wagr: false, passadas: false, vista: "lista", aberta: null, aba: {}, marca: {}, drive: "", segunda: "", sort: {} };
   try {
     const g = JSON.parse(localStorage.getItem(GUARDA) || "{}");
     if (Array.isArray(g.escs)) st.escs = new Set(g.escs.filter((e) => ESC.includes(e)));
@@ -293,12 +296,14 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     if (e.esc !== undefined) st.escs = new Set(String(e.esc).split(",").filter((x) => ESC.includes(x)));
     st.circs = new Set(e.circ ? String(e.circ).split(",").filter(Boolean) : []);
     st.wagr = e.wagr === "1";
+    // Por omissão escondem-se as provas que já acabaram (pedido dela, 07/12/2026).
+    st.passadas = e.passadas === "1";
     if (st.aberta && e.aba) st.aba[st.aberta] = e.aba;
     if (st.aberta && e.marca) st.marca[st.aberta] = e.marca;
   }
   aplicarEndereco(lerEndereco(location.hash));
   function guardarEndereco() {
-    const novo = escreverEndereco({ vista: st.vista, esc: ESC.filter((e) => st.escs.has(e)), circ: [...st.circs], wagr: st.wagr, prova: st.vista === "lista" ? st.aberta : null,
+    const novo = escreverEndereco({ vista: st.vista, esc: ESC.filter((e) => st.escs.has(e)), circ: [...st.circs], wagr: st.wagr, passadas: st.passadas, prova: st.vista === "lista" ? st.aberta : null,
       aba: st.aberta ? st.aba[st.aberta] : null, marca: st.aberta ? st.marca[st.aberta] : null });
     if (location.hash !== novo) { try { history.replaceState(null, "", location.pathname + location.search + novo); } catch (e) { /* ignora */ } }
   }
@@ -323,7 +328,9 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
 
   const escolhidos = () => (st.escs.size ? ESC.filter((e) => st.escs.has(e)) : ESC);
   const marcaDe = (p, e) => (p.marcas || {})[e + "m"] || null;
-  const filtradas = () => D.provas.filter((p) => (!st.circs.size || st.circs.has(p.circ)) && (!st.wagr || contaWAGR(p))).slice().sort((a, b) => (a.ini || "9999-" + (a.data2026 || "")).localeCompare(b.ini || "9999-" + (b.data2026 || "")) || a.nome.localeCompare(b.nome, "pt"));
+  const hojeISO = () => dataISO(new Date());
+  // A prova aberta por um link fica sempre à vista, mesmo já decorrida.
+  const filtradas = () => D.provas.filter((p) => (!st.circs.size || st.circs.has(p.circ)) && (!st.wagr || contaWAGR(p)) && (st.passadas || !jaDecorreu(p, hojeISO()) || p.id === st.aberta)).slice().sort((a, b) => (a.ini || "9999-" + (a.data2026 || "")).localeCompare(b.ini || "9999-" + (b.data2026 || "")) || a.nome.localeCompare(b.nome, "pt"));
   const teeDoCampo = (campo, nome) => campo.tees.find((t) => norm(t.nome) === norm(nome)) || null;
 
   function desenhar() {
@@ -333,7 +340,8 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       "Em cada prova: datas, formato, preço, quem pode jogar, a marca e a distância de cada escalão e a análise do campo. Onde o regulamento de " + ano + " ainda não saiu, indica-se de que ano é a informação.</p>";
     h += filtro("Escalão:", "escs", ESC.map((e) => [e, ESC_NOME[e]]), st.escs, "Todos");
     h += filtro("Provas:", "circs", cs.map(([k, c]) => [k, esc(c.nome)]), st.circs, "Todas");
-    h += '<div class="filter-pill-row"><span class="muted pv-rot">WAGR:</span><button type="button" class="tourn-tab tourn-tab-sm' + (st.wagr ? " active" : "") + '" data-wagr>🌍 Só as que contam para o WAGR (' + D.provas.filter(contaWAGR).length + ")</button></div>";
+    h += '<div class="filter-pill-row"><span class="muted pv-rot">Mostrar:</span><button type="button" class="tourn-tab tourn-tab-sm' + (st.wagr ? " active" : "") + '" data-wagr>🌍 Só as que contam para o WAGR (' + D.provas.filter(contaWAGR).length + ")</button>" +
+      '<button type="button" class="tourn-tab tourn-tab-sm' + (st.passadas ? "" : " active") + '" data-passadas>🗓️ Ocultar as já decorridas (' + D.provas.filter((p) => jaDecorreu(p, hojeISO())).length + ")</button></div>";
     h += '<div class="pv-barra-vista">' + separadores([["lista", "📅 Calendário e análise"], ["comparar", "📏 Comparar campos"], ["frequencia", "📊 Frequência do campo"]], st.vista, "data-vista-pv") + '<button type="button" class="tourn-tab tourn-tab-sm pv-copiar" data-copiar>🔗 Copiar link</button></div>';
     raiz.innerHTML = h + '<div id="pv-corpo">' + (st.vista === "comparar" ? comparar() : st.vista === "frequencia" ? frequencia() : lista()) + "</div>";
     guardarEndereco();
@@ -715,9 +723,10 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
 
   /* ----- interacção ----- */
   raiz.addEventListener("click", (ev) => {
-    const b = ev.target.closest("[data-tog],[data-limpar],[data-vista-pv],[data-abrir],[data-aba-k],[data-marca],[data-sort],[data-ir],[data-copiar],[data-wagr]");
+    const b = ev.target.closest("[data-tog],[data-limpar],[data-vista-pv],[data-abrir],[data-aba-k],[data-marca],[data-sort],[data-ir],[data-copiar],[data-wagr],[data-passadas]");
     if (!b || !D) return;
     if (b.hasAttribute("data-wagr")) { st.wagr = !st.wagr; desenhar(); return; }
+    if (b.hasAttribute("data-passadas")) { st.passadas = !st.passadas; desenhar(); return; }
     if (b.hasAttribute("data-copiar")) {
       guardarEndereco();
       const url = location.href, txt = b.textContent;

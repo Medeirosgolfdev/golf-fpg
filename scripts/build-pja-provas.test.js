@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
 import { EVENTS } from "../src/data/calendarEvents";
-import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves, pillWAGR, contaWAGR, resultadosDaProva, ehPortugues } from "../ranking-pja/provas.mjs";
+import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves, pillWAGR, contaWAGR, resultadosDaProva, ehPortugues, jaDecorreu } from "../ranking-pja/provas.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-provas.js");
@@ -219,13 +219,13 @@ describe("pja-provas-2027.config — WAGR", () => {
 
 describe("pja-provas-2027.config — datas iguais às do calendário da app", () => {
   const iso = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  const CAL = { dt: ["drive_tour"], dc: ["drive_chall", "drive_chall_cont", "drive_final"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"] };
+  const CAL = { dt: ["drive_tour"], dc: ["drive_chall", "drive_chall_cont", "drive_final"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"], intl: ["dest_intl"] };
 
   it.each(PROVAS.filter((p) => !p.semDatas).map((p) => [p.nome + " " + p.ini, p]))("%s", (_, p) => {
     expect(CIRCUITOS[p.circ]).toBeTruthy();
     // No mesmo dia pode haver vários (ex.: Drive Challenge de regiões diferentes): procura-se pelo início e pelo fim.
-    const doDia = EVENTS.filter((e) => CAL[p.circ].includes(e.calId) && iso(e.date) === p.ini);
-    expect(doDia.length, "sem evento no calendário a " + p.ini).toBeGreaterThan(0);
+    const doDia = EVENTS.filter((e) => CAL[p.circ].includes(e.calId) && iso(e.date) === (p.calIni || p.ini));
+    expect(doDia.length, "sem evento no calendário a " + (p.calIni || p.ini)).toBeGreaterThan(0);
     expect(doDia.map((e) => iso(e.endDate || e.date))).toContain(p.fim);
   });
 });
@@ -336,5 +336,19 @@ describe("resultados na página das provas", () => {
   it("portugueses pelo país em qualquer grafia", () => {
     expect(["PT", "PRT", "POR", "Portugal"].every(ehPortugues)).toBe(true);
     expect(ehPortugues("France")).toBe(false);
+  });
+});
+
+describe("provas já decorridas", () => {
+  it("acabou quando o último dia é antes de hoje; sem datas, nunca", () => {
+    expect(jaDecorreu({ ini: "2026-12-04", fim: "2026-12-06" }, "2026-12-07")).toBe(true);
+    expect(jaDecorreu({ ini: "2026-12-04", fim: "2026-12-06" }, "2026-12-06")).toBe(false);
+    expect(jaDecorreu({ ini: "2026-12-06", fim: null }, "2026-12-07")).toBe(true);
+    expect(jaDecorreu({ semDatas: true, ini: null }, "2026-12-07")).toBe(false);
+  });
+  it("mostrar as decorridas vai no endereço; escondê-las é o de omissão", () => {
+    expect(escreverEndereco({ passadas: true })).toContain("passadas=1");
+    expect(escreverEndereco({ passadas: false })).not.toContain("passadas");
+    expect(lerEndereco("#provas?passadas=1").passadas).toBe("1");
   });
 });

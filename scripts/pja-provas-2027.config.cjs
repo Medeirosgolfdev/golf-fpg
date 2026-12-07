@@ -169,6 +169,17 @@ const CIRCUITOS = {
     marcasFonte: "Marcas jogadas por cada escalão na edição de 2026, lidas nos cartões (a confirmar no regulamento de 2027)",
     marcasFonteCurta: "Marcas jogadas em 2026",
   },
+  intl: {
+    nome: "Internacionais da FPG",
+    regulamento: null,
+    quem: null,
+    formato: null,
+    inscricao: null,
+    regras: [],
+    marcas: null,
+    marcasFonte: "Por confirmar",
+    marcasFonteCurta: "Marcas por confirmar",
+  },
   pjt: {
     nome: "Portugal Junior Tour",
     regulamento: null,
@@ -366,6 +377,22 @@ const PROVAS = [
   { circ: "gjg", nome: "GJG Spring Junior Games 2027", ini: "2027-03-26", fim: "2027-03-28", campo: "pga-aroeira-no2", local: "PGA Aroeira 2", ficha: "GJG Spring Junior Games 2027 (Portugal)", precoCurto: "385 €" },
   { circ: "gjg", nome: "GJG Juniors International 2027", ini: "2027-03-30", fim: "2027-04-01", campo: "pga-aroeira-no1", local: "PGA Aroeira 1", ficha: "GJG Juniors International 2027 (Portugal)", precoCurto: "385 €" },
 
+  // ── Campeonatos internacionais organizados pela FPG ──
+  // Castro Marim U14: treino a 3/12, voltas a 4, 5 e 6/12 (Termos); no calendário da app começa no treino (`calIni`).
+  // Marcas dos Termos: rapazes Amarelas, raparigas Vermelhas (CASTRO_MARIM_U14_TEE_RULE em src/utils/teeRegulation.ts).
+  { circ: "intl", nome: "2nd Castro Marim Portuguese International U14 Championship", ini: "2026-12-04", fim: "2026-12-06", calIni: "2026-12-03", campo: "quinta-do-vale", local: "Quinta do Vale",
+    link: FPG + "2nd-portuguese-international-u14-championship/",
+    regulamento: { url: "https://competicoes.fpg.pt/wp-content/uploads/2025/09/2nd-Castro-Marim-Term-Of-Competition.pdf", rotulo: "Termos da Competição", ano: 2026 },
+    quem: "Rapazes e raparigas Sub-14.",
+    formato: "54 buracos em stroke play (18 por dia), com volta de treino na véspera.",
+    inscricao: "Pelo formulário da página da prova na FPG; fechadas.",
+    voltas: 3, voltasFonte: "Termos da Competição",
+    marcas: { sub12m: "Amarelas", sub14m: "Amarelas", sub12f: "Vermelhas", sub14f: "Vermelhas" },
+    marcasFonte: "Termos da Competição: rapazes das Amarelas, raparigas das Vermelhas",
+    marcasFonteCurta: "Marcas dos Termos",
+    // Resultados: as chaves do public/data/resultados-ao-vivo.json (rapazes, raparigas).
+    aoVivo: ["000-90872", "000-90873"] },
+
   // ── Portugal Junior Tour 2026/27 (portugaljuniortour.pt/schedule) ──
   { circ: "pjt", nome: "Morgado International Junior Classic", ini: "2026-12-04", fim: "2026-12-06", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic/", inscricao: "No site do circuito; fecharam a 1 de Novembro de 2026, às 18:00.",
     // Os Termos não dizem as marcas; o draw da R1 no GolfBox (03/12/2026) diz: rapazes U23 das
@@ -375,8 +402,8 @@ const PROVAS = [
     marcasFonteCurta: "Marcas do draw da 1.ª volta",
     // Resultados ao vivo/finais: as chaves do public/data/resultados-ao-vivo.json (rapazes, raparigas).
     aoVivo: ["966-96601", "966-96602"] },
-  { circ: "pjt", nome: "Millennium International Junior Classic", ini: "2027-01-04", fim: "2027-01-06", campo: "vilamoura-millennium", local: "Millennium Vilamoura", link: FPG + "millennium-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 15 de Dezembro de 2026, às 18:00." },
-  { circ: "pjt", nome: "Laguna International Junior Classic", ini: "2027-01-09", fim: "2027-01-11", campo: "vilamoura-laguna", local: "Laguna Vilamoura", link: FPG + "laguna-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00." },
+  { circ: "pjt", nome: "Millennium International Junior Classic", ini: "2027-01-04", fim: "2027-01-06", campo: "vilamoura-millennium", marcas: MARCAS_MORGADO_PJT, marcasFonte: "Prováveis: como no Morgado International Junior Classic de 4–6 de Dezembro de 2026 (o mesmo circuito; draw da 1.ª volta no GolfBox): rapazes U23 das Brancas, rapazes U14 e todas as raparigas das Azuis. Os Termos desta prova não dizem as marcas; a confirmar no draw", marcasFonteCurta: "Prováveis (como no Morgado de Dez. 2026)", local: "Millennium Vilamoura", link: FPG + "millennium-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 15 de Dezembro de 2026, às 18:00." },
+  { circ: "pjt", nome: "Laguna International Junior Classic", ini: "2027-01-09", fim: "2027-01-11", campo: "vilamoura-laguna", marcas: MARCAS_MORGADO_PJT, marcasFonte: "Prováveis: como no Morgado International Junior Classic de 4–6 de Dezembro de 2026 (o mesmo circuito; draw da 1.ª volta no GolfBox): rapazes U23 das Brancas, rapazes U14 e todas as raparigas das Azuis. Os Termos desta prova não dizem as marcas; a confirmar no draw", marcasFonteCurta: "Prováveis (como no Morgado de Dez. 2026)", local: "Laguna Vilamoura", link: FPG + "laguna-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00." },
   { circ: "pjt", nome: "Vilamoura International Junior Championship", ini: "2027-01-14", fim: "2027-01-16", campo: "ncourse-008-1", local: "Pinhal Vilamoura", link: FPG + "vilamoura-international-junior-championship/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00.",
     quem: "Portugal Junior Tour 2026/27: para menores de 21 (classificação geral dos 14 aos 21 anos), handicap máximo 10,0; sem competição Sub-14. Prémios do 1.º ao 3.º U21.",
     regulamento: { url: "https://portugaljuniortour.pt/events/portuguese-international-u16-championship/terms", rotulo: "Termos da prova (PJT)", ano: 2027 } },
