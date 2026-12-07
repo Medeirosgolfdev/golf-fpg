@@ -1,7 +1,7 @@
 {
   "tourId": 75911,
   "url": "https://www.nextcaddy.com/tour/75911",
-  "scrapedAt": "2026-12-06T10:10:33.833Z",
+  "scrapedAt": "2026-12-07T14:50:40.353Z",
   "meta": {
     "name": "LEGS 07/12/2026",
     "organizer": null,
@@ -9,7 +9,7 @@
     "courseCode": "AM83",
     "dateStart": "2026-12-07",
     "dateEnd": null,
-    "format": "Stableford (Handicap)  Caballeros  Señor",
+    "format": "Medal Play (Handicap)  Caballeros  Señor",
     "categories": [
       "Caballeros",
       "Señoras",
@@ -21,10 +21,634 @@
     "dateIso": "2026-12-07",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 32,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Scratch Individual",
+      "expectedJugadores": 11,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Ian Sandells",
+          "licencia": "AM83907255",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464075
+        },
+        {
+          "pos": 2,
+          "name": "Markus Ruulio",
+          "licencia": "AM83040750",
+          "hcp": 10.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": 18,
+          "inscribedId": 2464071
+        },
+        {
+          "pos": 3,
+          "name": "Michael Barnes",
+          "licencia": "AM83611565",
+          "hcp": 20.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2464081
+        },
+        {
+          "pos": 4,
+          "name": "Maria Escamilla Banderas",
+          "licencia": "AM83783189",
+          "hcp": 16.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 13,
+          "toPar": 23,
+          "inscribedId": 2464076
+        },
+        {
+          "pos": 5,
+          "name": "Tomas Acha Garcia",
+          "licencia": "AM83287132",
+          "hcp": 20.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 24,
+          "inscribedId": 2464074
+        },
+        {
+          "pos": 6,
+          "name": "Alison Gould",
+          "licencia": "AM83494079",
+          "hcp": 15.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 25,
+          "inscribedId": 2464072
+        },
+        {
+          "pos": 7,
+          "name": "Karen Grant",
+          "licencia": "AM83603624",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2464079
+        },
+        {
+          "pos": 8,
+          "name": "Stephen Broadway May",
+          "licencia": "AM83480761",
+          "hcp": 21.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2464077
+        },
+        {
+          "pos": 9,
+          "name": "Ruth Eyre Pugh",
+          "licencia": "AM83064436",
+          "hcp": 15.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 27,
+          "inscribedId": 2464073
+        },
+        {
+          "pos": 10,
+          "name": "Norma Mcintyre Harrison",
+          "licencia": "AM83287762",
+          "hcp": 30.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 6,
+          "toPar": 30,
+          "inscribedId": 2464080
+        },
+        {
+          "pos": 11,
+          "name": "Bruce Mcintyre",
+          "licencia": "AM83287761",
+          "hcp": 23.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 4,
+          "toPar": 32,
+          "inscribedId": 2464078
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 11,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Ian Sandells",
+          "licencia": "AM83907255",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2464075
+        },
+        {
+          "pos": 2,
+          "name": "Michael Barnes",
+          "licencia": "AM83611565",
+          "hcp": 20.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464081
+        },
+        {
+          "pos": 3,
+          "name": "Markus Ruulio",
+          "licencia": "AM83040750",
+          "hcp": 10.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464071
+        },
+        {
+          "pos": 4,
+          "name": "Maria Escamilla Banderas",
+          "licencia": "AM83783189",
+          "hcp": 16.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464076
+        },
+        {
+          "pos": 5,
+          "name": "Tomas Acha Garcia",
+          "licencia": "AM83287132",
+          "hcp": 20.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464074
+        },
+        {
+          "pos": 6,
+          "name": "Karen Grant",
+          "licencia": "AM83603624",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2464079
+        },
+        {
+          "pos": 7,
+          "name": "Norma Mcintyre Harrison",
+          "licencia": "AM83287762",
+          "hcp": 30.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2464080
+        },
+        {
+          "pos": 8,
+          "name": "Alison Gould",
+          "licencia": "AM83494079",
+          "hcp": 15.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464072
+        },
+        {
+          "pos": 9,
+          "name": "Stephen Broadway May",
+          "licencia": "AM83480761",
+          "hcp": 21.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464077
+        },
+        {
+          "pos": 10,
+          "name": "Ruth Eyre Pugh",
+          "licencia": "AM83064436",
+          "hcp": 15.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464073
+        },
+        {
+          "pos": 11,
+          "name": "Bruce Mcintyre",
+          "licencia": "AM83287761",
+          "hcp": 23.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464078
+        }
+      ]
+    },
+    {
+      "category": 3,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 11,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Ian Sandells",
+          "licencia": "AM83907255",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2464075
+        },
+        {
+          "pos": 2,
+          "name": "Michael Barnes",
+          "licencia": "AM83611565",
+          "hcp": 20.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464081
+        },
+        {
+          "pos": 3,
+          "name": "Markus Ruulio",
+          "licencia": "AM83040750",
+          "hcp": 10.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464071
+        },
+        {
+          "pos": 4,
+          "name": "Maria Escamilla Banderas",
+          "licencia": "AM83783189",
+          "hcp": 16.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464076
+        },
+        {
+          "pos": 5,
+          "name": "Tomas Acha Garcia",
+          "licencia": "AM83287132",
+          "hcp": 20.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464074
+        },
+        {
+          "pos": 6,
+          "name": "Karen Grant",
+          "licencia": "AM83603624",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2464079
+        },
+        {
+          "pos": 7,
+          "name": "Norma Mcintyre Harrison",
+          "licencia": "AM83287762",
+          "hcp": 30.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2464080
+        },
+        {
+          "pos": 8,
+          "name": "Alison Gould",
+          "licencia": "AM83494079",
+          "hcp": 15.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464072
+        },
+        {
+          "pos": 9,
+          "name": "Stephen Broadway May",
+          "licencia": "AM83480761",
+          "hcp": 21.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464077
+        },
+        {
+          "pos": 10,
+          "name": "Ruth Eyre Pugh",
+          "licencia": "AM83064436",
+          "hcp": 15.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464073
+        },
+        {
+          "pos": 11,
+          "name": "Bruce Mcintyre",
+          "licencia": "AM83287761",
+          "hcp": 23.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464078
+        }
+      ]
+    },
+    {
+      "category": 4,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 11,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Ian Sandells",
+          "licencia": "AM83907255",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2464075
+        },
+        {
+          "pos": 2,
+          "name": "Michael Barnes",
+          "licencia": "AM83611565",
+          "hcp": 20.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464081
+        },
+        {
+          "pos": 3,
+          "name": "Markus Ruulio",
+          "licencia": "AM83040750",
+          "hcp": 10.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464071
+        },
+        {
+          "pos": 4,
+          "name": "Maria Escamilla Banderas",
+          "licencia": "AM83783189",
+          "hcp": 16.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464076
+        },
+        {
+          "pos": 5,
+          "name": "Tomas Acha Garcia",
+          "licencia": "AM83287132",
+          "hcp": 20.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464074
+        },
+        {
+          "pos": 6,
+          "name": "Karen Grant",
+          "licencia": "AM83603624",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2464079
+        },
+        {
+          "pos": 7,
+          "name": "Norma Mcintyre Harrison",
+          "licencia": "AM83287762",
+          "hcp": 30.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2464080
+        },
+        {
+          "pos": 8,
+          "name": "Alison Gould",
+          "licencia": "AM83494079",
+          "hcp": 15.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464072
+        },
+        {
+          "pos": 9,
+          "name": "Stephen Broadway May",
+          "licencia": "AM83480761",
+          "hcp": 21.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464077
+        },
+        {
+          "pos": 10,
+          "name": "Ruth Eyre Pugh",
+          "licencia": "AM83064436",
+          "hcp": 15.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464073
+        },
+        {
+          "pos": 11,
+          "name": "Bruce Mcintyre",
+          "licencia": "AM83287761",
+          "hcp": 23.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464078
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Scratch Individual",
+      "jugadores": 11
+    },
+    "2": {
+      "name": "Handicap Individual",
+      "jugadores": 11
+    },
+    "3": {
+      "name": "Handicap Individual",
+      "jugadores": 11
+    },
+    "4": {
+      "name": "Handicap Individual",
+      "jugadores": 11
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -225,7 +849,37 @@
       "roundId": 81412
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Barnes, Michael",
+          "holeNumber": 2,
+          "createdAt": "07/12/26 09:38:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Acha Garcia, Tomas",
+          "holeNumber": 3,
+          "createdAt": "07/12/26 09:49:32",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Barnes, Michael",
+          "holeNumber": 3,
+          "createdAt": "07/12/26 09:51:52",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sandells, Ian",
+          "holeNumber": 11,
+          "createdAt": "07/12/26 12:19:54",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/3941848061_75911-legs-07-12-2026.pdf"

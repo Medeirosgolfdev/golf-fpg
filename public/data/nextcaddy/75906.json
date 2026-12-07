@@ -1,7 +1,7 @@
 {
   "tourId": 75906,
   "url": "https://www.nextcaddy.com/tour/75906",
-  "scrapedAt": "2026-12-06T10:10:33.757Z",
+  "scrapedAt": "2026-12-07T14:50:39.965Z",
   "meta": {
     "name": "Monday Club",
     "organizer": null,
@@ -21,10 +21,278 @@
     "dateIso": "2026-12-07",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 38,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 9,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Mark Charles Rose",
+          "licencia": "AM86520379",
+          "hcp": 11.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 39,
+          "toPar": -3,
+          "inscribedId": 2463928
+        },
+        {
+          "pos": 2,
+          "name": "Thomas Mack",
+          "licencia": "AM86519804",
+          "hcp": 14.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2463932
+        },
+        {
+          "pos": 3,
+          "name": "Yuri Blyumin",
+          "licencia": "AM86893229",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2463931
+        },
+        {
+          "pos": 4,
+          "name": "Stephen Boyle",
+          "licencia": "AM24816812",
+          "hcp": 8.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2463925
+        },
+        {
+          "pos": 5,
+          "name": "Peter Madden",
+          "licencia": "AM86371774",
+          "hcp": 17.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464345
+        },
+        {
+          "pos": 6,
+          "name": "Peter Andrew Mutch",
+          "licencia": "AM86001536",
+          "hcp": 10.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2463923
+        },
+        {
+          "pos": 7,
+          "name": "Robert Fulcher",
+          "licencia": "AM86915230",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2463937
+        },
+        {
+          "pos": 8,
+          "name": "Paul Parkins",
+          "licencia": "AM86486539",
+          "hcp": 21,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2463930
+        },
+        {
+          "pos": 9,
+          "name": "Neil Duncan",
+          "licencia": "AM86961736",
+          "hcp": 15.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2463922
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 9,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Mark Charles Rose",
+          "licencia": "AM86520379",
+          "hcp": 11.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 39,
+          "toPar": -3,
+          "inscribedId": 2463928
+        },
+        {
+          "pos": 2,
+          "name": "Thomas Mack",
+          "licencia": "AM86519804",
+          "hcp": 14.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2463932
+        },
+        {
+          "pos": 3,
+          "name": "Yuri Blyumin",
+          "licencia": "AM86893229",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2463931
+        },
+        {
+          "pos": 4,
+          "name": "Stephen Boyle",
+          "licencia": "AM24816812",
+          "hcp": 8.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2463925
+        },
+        {
+          "pos": 5,
+          "name": "Peter Madden",
+          "licencia": "AM86371774",
+          "hcp": 17.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464345
+        },
+        {
+          "pos": 6,
+          "name": "Peter Andrew Mutch",
+          "licencia": "AM86001536",
+          "hcp": 10.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2463923
+        },
+        {
+          "pos": 7,
+          "name": "Robert Fulcher",
+          "licencia": "AM86915230",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2463937
+        },
+        {
+          "pos": 8,
+          "name": "Paul Parkins",
+          "licencia": "AM86486539",
+          "hcp": 21,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2463930
+        },
+        {
+          "pos": 9,
+          "name": "Neil Duncan",
+          "licencia": "AM86961736",
+          "hcp": 15.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2463922
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 9
+    },
+    "2": {
+      "name": "Handicap Individual",
+      "jugadores": 9
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -49,72 +317,44 @@
     },
     {
       "orden": 4,
-      "name": "Paul Harrison",
-      "licencia": "AM86022509",
-      "hcp": 11.8,
-      "nivel": "S"
-    },
-    {
-      "orden": 5,
       "name": "Mark Charles Rose",
       "licencia": "AM86520379",
       "hcp": 11.7,
       "nivel": "S"
     },
     {
-      "orden": 6,
-      "name": "Ernst Husa",
-      "licencia": "AM86348124",
-      "hcp": 15.1,
-      "nivel": "S"
-    },
-    {
-      "orden": 7,
+      "orden": 5,
       "name": "Paul Parkins",
       "licencia": "AM86486539",
       "hcp": 21,
       "nivel": "S"
     },
     {
-      "orden": 8,
+      "orden": 6,
       "name": "Yuri Blyumin",
       "licencia": "AM86893229",
       "hcp": 18.9,
       "nivel": "S"
     },
     {
-      "orden": 9,
+      "orden": 7,
       "name": "Thomas Mack",
       "licencia": "AM86519804",
       "hcp": 14.3,
       "nivel": "S"
     },
     {
-      "orden": 10,
-      "name": "Eugene Pigott",
-      "licencia": "AM86474665",
-      "hcp": 14.5,
-      "nivel": "S"
-    },
-    {
-      "orden": 11,
-      "name": "David Sharpe",
-      "licencia": "AM86611666",
-      "hcp": 13.1,
-      "nivel": "S"
-    },
-    {
-      "orden": 12,
-      "name": "Eugene Christopher Suffredini",
-      "licencia": "AM86353823",
-      "hcp": 16.9,
-      "nivel": "S"
-    },
-    {
-      "orden": 13,
+      "orden": 8,
       "name": "Robert Fulcher",
       "licencia": "AM86915230",
       "hcp": 18.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "Peter Madden",
+      "licencia": "AM86371774",
+      "hcp": 17.8,
       "nivel": "S"
     }
   ],
@@ -134,10 +374,22 @@
       "roundId": 81407
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Blyumin, Yuri",
+          "holeNumber": 15,
+          "createdAt": "07/12/26 12:38:28",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/3460206741_75906-monday-club.pdf"
   ],
-  "horariosScrapedAt": "2026-12-06T10:11:54.124Z"
+  "horariosScrapedAt": "2026-12-07T14:51:53.183Z"
 }
