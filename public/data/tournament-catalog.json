@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:51:37.857Z",
+  "generatedAt": "2026-12-07T11:44:02.138Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -205,6 +205,7 @@
         "rfeg-nc61241_benjamín_m_sc",
         "rfeg-nc61243_benjamín_f_sc",
         "rfeg-nc61243_benjamín_m_sc",
+        "rfeg-nc61250_benjamín_sc",
         "rfeg-nc61283_alevín",
         "rfeg-nc61283_infantil",
         "rfeg-nc61681_benjamín_hcp",
@@ -782,8 +783,8 @@
         "rfeg-rfeg14308_cadete_m"
       ],
       "firstDate": "2020-03-06",
-      "lastDate": "2026-11-29",
-      "editionsCount": 773
+      "lastDate": "2026-12-05",
+      "editionsCount": 774
     },
     {
       "id": "ffgolf-gp-jeunes",
@@ -1231,6 +1232,12 @@
         "rfeg-nc61244_infantil_m_sc",
         "rfeg-nc61244_cadete_f_sc",
         "rfeg-nc61244_cadete_m_sc",
+        "rfeg-nc61251_alevín_f_sc",
+        "rfeg-nc61251_alevín_m_sc",
+        "rfeg-nc61251_infantil_f_sc",
+        "rfeg-nc61251_infantil_m_sc",
+        "rfeg-nc61251_cadete_f_sc",
+        "rfeg-nc61251_cadete_m_sc",
         "rfeg-nc68587_juvenil_hcp",
         "rfeg-nc68588_juvenil_hcp",
         "rfeg-nc68591_juvenil",
@@ -1240,8 +1247,8 @@
         "rfeg-nc69392_alevín_m_sc"
       ],
       "firstDate": "2026-02-14",
-      "lastDate": "2026-11-22",
-      "editionsCount": 112
+      "lastDate": "2026-12-05",
+      "editionsCount": 118
     },
     {
       "id": "dgv-jugend",
@@ -19546,6 +19553,24 @@
       "editionsCount": 8
     },
     {
+      "id": "gd-comunitat-valenciana",
+      "label": "Federación de Golf Comunitat Valenciana",
+      "sourceId": "fcg",
+      "tournamentIds": [
+        "fcg-fcg693d7f5568ed0088ed990917_Sub-18_990954",
+        "fcg-fcg693d7f5568ed0088ed990917_Sub-18_990957",
+        "fcg-fcg693d7f5568ed0088ed990917_Junior_990960",
+        "fcg-fcg693d7f5568ed0088ed990917_Junior_990963",
+        "fcg-fcg6ae492f3524439f9a172e6e1_Junior_72e729",
+        "fcg-fcg6ae606628f4f6415e08c0a35_Sub-18_8c0a71",
+        "fcg-fcg6ae606628f4f6415e08c0a35_Sub-18_8c0a74",
+        "fcg-fcg6ae606628f4f6415e08c0a35_Junior_8c0a7d"
+      ],
+      "firstDate": "2025-12-14",
+      "lastDate": "2026-11-01",
+      "editionsCount": 8
+    },
+    {
       "id": "estonian-junior-open",
       "label": "Estonian Junior Open",
       "sourceId": "ejo",
@@ -22368,23 +22393,6 @@
       ],
       "firstDate": "2019-06-23",
       "lastDate": "2026-06-21",
-      "editionsCount": 7
-    },
-    {
-      "id": "gd-comunitat-valenciana",
-      "label": "Federación de Golf Comunitat Valenciana",
-      "sourceId": "fcg",
-      "tournamentIds": [
-        "fcg-fcg693d7f5568ed0088ed990917_Sub-18_990954",
-        "fcg-fcg693d7f5568ed0088ed990917_Sub-18_990957",
-        "fcg-fcg693d7f5568ed0088ed990917_Junior_990960",
-        "fcg-fcg693d7f5568ed0088ed990917_Junior_990963",
-        "fcg-fcg6ae492f3524439f9a172e6e1_Sub-18_72e71d",
-        "fcg-fcg6ae492f3524439f9a172e6e1_Sub-18_72e720",
-        "fcg-fcg6ae492f3524439f9a172e6e1_Junior_72e729"
-      ],
-      "firstDate": "2025-12-14",
-      "lastDate": "2026-10-31",
       "editionsCount": 7
     },
     {
@@ -94996,6 +95004,17 @@
       ],
       "firstDate": "2026-06-12",
       "lastDate": "2026-06-12",
+      "editionsCount": 1
+    },
+    {
+      "id": "fpg-2nd-castro-marim-portuguese-int-u14-championship",
+      "label": "2nd Castro Marim Portuguese Int. U14 Championship",
+      "sourceId": "fpg",
+      "tournamentIds": [
+        "fpg-000-10946-20261204-all"
+      ],
+      "firstDate": "2026-12-04",
+      "lastDate": "2026-12-04",
       "editionsCount": 1
     },
     {
