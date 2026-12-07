@@ -737,13 +737,6 @@ const CIRCUITOS = [
   "esc": "U21"
  },
  {
-  "chave": "fr21",
-  "regex": "Internationaux de France U21|International French U21",
-  "nome": "Internationaux de France U21",
-  "pais": "França",
-  "esc": "U21"
- },
- {
   "chave": "se_jt",
   "regex": "Swedish Junior (Elite )?Tour|Swedish Junior Elite|Stenson Sunesson|Vikingaskeppet",
   "nome": "Swedish Junior Tour Elite",
@@ -931,7 +924,7 @@ const ELEGIBILIDADE = {
  },
  "sgf": {
   "estado": "confirmar",
-  "texto": "Stephen Gallacher Foundation U15 (Escócia): regulamento actual não publicado. A final (Race to the Machrie) é só por convite, para os melhores das fundações."
+  "texto": "Stephen Gallacher Foundation U15 (Escócia): regulamento actual não publicado (inscrição no GolfGenius). Nas condições antigas (2017 e 2019) era aberta a quem tivesse handicap CONGU, ou seja, handicap britânico. Todos os campeões de 2015 a 2026 são de clubes escoceses. A final (Race to the Machrie) é só por convite."
  },
  "welsh": {
   "estado": "nao",
@@ -1342,31 +1335,31 @@ const ELEGIBILIDADE = {
   "datas2027": "3–4 Abr · 1–2 Mai · 22–23 Mai · 19–20 Jun · 11–13 Jul · 18–19 Set"
  },
  "fjt18": {
-  "estado": "confirmar",
-  "texto": "FootJoy Finnish Junior Tour: aberto a amadores 8–21 anos de qualquer nacionalidade, mas os estrangeiros entram pelas 24 wild cards (federação e internacionais), depois WAGR, ranking finlandês e HCP. A Finaali U18 é só para os 36 primeiros do ranking finlandês da época. 80–120 € por prova.",
-  "preco": "80–120 € por prova",
+  "estado": "condicao",
+  "texto": "FootJoy Finnish Junior Tour (regulamento de 2026): aberto a amadores dos 8 aos 21 anos, de qualquer nacionalidade. Entra-se por categorias: vencedores; wild cards (24 rapazes, da federação e internacionais, mais 3 do clube); todos os jogadores com WAGR e o ranking finlandês U18; top 16 da prova anterior; outros rankings; por fim o HCP. Quem não tem ranking entra por wild card ou pelo HCP, se houver lugar. HCP máximo e número de lugares publicados prova a prova; corte aos 36 buracos. A Finaali junta os 36 rapazes com mais pontos do ranking finlandês U18 na época, de qualquer nacionalidade.",
+  "preco": "80–120 € por prova; Finaali 100 € (2026)",
   "datas2027": "por publicar"
  },
  "fjt16": {
   "estado": "confirmar",
-  "texto": "Match play nacional finlandês: os jogadores vêm de uma prova de qualificação cujos lugares seguem as categorias do FootJoy Finnish Junior Tour. O campeonato absoluto de match play é só para finlandeses; o júnior não diz.",
+  "texto": "Match play nacional finlandês U16: entra-se por uma prova de qualificação que segue as categorias do FootJoy Finnish Junior Tour U18. O regulamento do match play júnior não diz se admite estrangeiros; o match play absoluto de 2026 é só para cidadãos finlandeses.",
   "preco": "80–120 € por prova",
   "datas2027": "por publicar"
  },
  "it_open18": {
   "estado": "confirmar",
-  "texto": "Trofeo Giovanile Federale U18 WAGR (Lucio Visonà, Iservice Open): as normas técnicas da federação italiana (versão de 2016) admitem estrangeiros com o cartão da federação de origem; entram primeiro os da Ordem de Mérito italiana e depois por HCP. HCP máx. 18,4 (Visonà). As normas de 2026 não estão em acesso aberto. Em 2025 jogaram 2 alemães.",
+  "texto": "Trofeo Giovanile Federale U18 WAGR (Lucio Visonà, PGAI Junior Trophy, Iservice Open): as normas técnicas da federação italiana admitem estrangeiros com o cartão da federação de origem (versões de 2016 e 2020), com inscrição por email à federação; entram primeiro os da Ordem de Mérito italiana e depois por HCP. As normas de 2026 não estão em acesso aberto. Em 2025 jogaram 2 alemães. O Milano Junior Trophy era uma prova da AJGA (12–19 anos, por candidatura), que não tem prova em Itália no calendário de 2027.",
   "datas2027": "por publicar (2026: Visonà 2–5 Jun Folgaria; Iservice 8–10 Out Olgiata)"
  },
  "it_jr16": {
   "estado": "confirmar",
-  "texto": "Junior Trophy e Menaggio Legacy 16 Trophy: regras não encontradas."
+  "texto": "O Junior Trophy é um Trofeo Federale U16 do circuito T. Soldati (Lácio; 13 Set 2026). Regras para estrangeiros não encontradas; do Menaggio Legacy 16 Trophy não há regulamento publicado."
  },
  "be_open": {
   "estado": "confirmar",
-  "texto": "Junior Opens de clube belgas (WAGR, 54 buracos, Julho): regra para quem não tem cartão belga não encontrada; no Hainaut 2026 jogou uma francesa. Durbuy não encontrado.",
+  "texto": "Junior Opens de clube belgas (WAGR, 54 buracos): a regra para quem não tem cartão belga não está publicada (nem na Golf Belgium nem na AFGolf). Indícios: no Hainaut 2026 jogou uma francesa, e o Juniors Trophy regional da AFGolf aceita estrangeiros sócios de clube de uma federação reconhecida.",
   "preco": "45 € + 30 € de green fee (2026; 3 voltas)",
-  "datas2027": "por publicar (2026: Hainaut 6 Jul, Arlon 20 Jul, Oudenaarde 28 Jul)"
+  "datas2027": "6 Abr Oudenaarde; 28 Abr Enghien; 5 Jul Rigenée; 27 Jul Sart Tilman; 18 Set Bois d'Arlon (provisório)"
  },
  "lt_lv18": {
   "estado": "sim",
@@ -1408,15 +1401,12 @@ const ELEGIBILIDADE = {
   "texto": "Austrian Girls & Boys (ÖGV): aceita sócios de clubes estrangeiros, que jogam a classificação internacional (o título é só para austríacos). HCP máx. do U21 não confirmado.",
   "preco": "130 (2026; inclui volta de treino)"
  },
- "fr21": {
-  "estado": "confirmar",
-  "texto": "Por confirmar.",
-  "preco": "120 € para não licenciados em França (tabela ffgolf 2026)"
- },
  "se_jt": {
-  "estado": "confirmar",
-  "texto": "Por confirmar.",
-  "preco": "565–665 SEK por prova + 485 SEK de quota anual (2026)"
+  "estado": "condicao",
+  "texto": "Swedish Junior Tour Elit, incluindo os JSM (manual de 2026): aceita sócios de clube sueco ou de clube de uma federação estrangeira; nascidos 2005–2013 (regra de 2026). HCP máx. 4,0 (a página web diz 3,0); 54 rapazes por prova, pela ordem: subidas de divisão, wild cards (federação, clube e distrito), ranking sueco e HCP. Inscrição no Min Golf. Stenson Sunesson Junior Challenge: condições de 2027 não publicadas. Vikingaskeppet: regulamento não encontrado.",
+  "preco": "565–665 SEK por prova + 485 SEK de quota anual (2026)",
+  "datas2027": "Stenson Sunesson Junior Challenge: 7–9 Jul, PGA National Sweden",
+  "hcp": 4.0
  },
  "jmi": {
   "estado": "varia",
@@ -1431,9 +1421,9 @@ const ELEGIBILIDADE = {
   "datas2027": "por publicar (2026: Mai–Ago)"
  },
  "fjt21": {
-  "estado": "confirmar",
-  "texto": "FootJoy Finnish Junior Tour: aberto a amadores 8–21 anos de qualquer nacionalidade; os estrangeiros entram pelas 24 wild cards (federação e internacionais), depois WAGR e HCP. 80–120 € por prova.",
-  "preco": "80–120 € por prova"
+  "estado": "varia",
+  "texto": "Provas U21 do FootJoy Finnish Junior Tour: as mesmas regras do U18 (qualquer nacionalidade; wild cards, WAGR, rankings finlandeses e depois HCP); a Finaali U21 junta os 72 rapazes com mais pontos na época. Lauro Finnish Open (Lauro Golf, Málaga; menos de 21 anos a 1 de Janeiro): 84 lugares (36 Finlândia, 36 Andaluzia), os estrangeiros só pelas 11 wild cards da comissão, pedidas com certificado de HCP. Campeonato nacional (SM) de stroke play: regulamento júnior não encontrado; os SM absolutos de 2026 são só para cidadãos finlandeses.",
+  "preco": "80–120 € por prova; Finaali 120 €; Lauro 125 € (2026)"
  },
  "sco_jt": {
   "estado": "sim",
@@ -1473,9 +1463,9 @@ const ELEGIBILIDADE = {
   "datas2027": "28–30 Jun Lituânia (The Capitals GC, Vilnius) · 3–5 Ago Estónia"
  },
  "prodream": {
-  "estado": "confirmar",
-  "texto": "ProDreamUSA: regras não publicadas no site oficial (UAE Open 2025: até 20 anos, sem limite de HCP referido na imprensa).",
-  "preco": "£80–£120 (2026)"
+  "estado": "varia",
+  "texto": "Regras próprias de cada prova; nenhuma restringe a nacionalidade. Irish Open 2026 (Blackwood): menos de 21 anos a 1 de Janeiro; HCP máx. 8,4; 80 lugares (até 10 por convite, os outros pelo HCP mais baixo). UAE Open 2025 (The Els Club, Dubai): 20 anos ou menos; basta handicap WHS; até 90 lugares. A organização pode dar prioridade a clientes e antigos participantes.",
+  "preco": "£80–£120 (Irish Open 2026) · £350 (UAE Open 2025)"
  },
  "falk21": {
   "estado": "sim",
@@ -1490,9 +1480,11 @@ const ELEGIBILIDADE = {
   "hcp": 10.0
  },
  "midland": {
-  "estado": "confirmar",
-  "texto": "Midland Golf Union: «Open», mas as regras de entrada não estão publicadas.",
-  "datas2027": "30 Jun–2 Jul, Stoke Rochford"
+  "estado": "condicao",
+  "texto": "Aberta a sócios de clube filiado numa federação estrangeira reconhecida: quem vem de fora inscreve-se através da sua federação (a FPG). Menos de 21 anos a 1 de Janeiro. HCP máx. 8,4; 120 lugares, com sorteio entre os HCP mais altos. 72 buracos com corte.",
+  "datas2027": "30 Jun–2 Jul, Stoke Rochford (inscrições a partir de 1 Jan)",
+  "preco": "£75 (2026)",
+  "hcp": 8.4
  },
  "albatross": {
   "estado": "condicao",
@@ -1502,9 +1494,11 @@ const ELEGIBILIDADE = {
   "hcp": 4.0
  },
  "dutch_jo": {
-  "estado": "confirmar",
-  "texto": "Por confirmar.",
-  "preco": "300 € (2027; inclui alojamento e refeições)"
+  "estado": "condicao",
+  "texto": "Aberto a amadores de todas as nacionalidades, até 21 anos no último dia. HCP máx. 3,0; cerca de 80 rapazes, pela ordem: antigos vencedores, Monday Qualifier, convites, WAGR, EGR e HCP. Uma federação que inscreva 3 jogadores dentro do limite pode inscrever um 4.º sem limite de HCP.",
+  "preco": "300 € (2027; inclui transfer, alojamento em famílias e refeições)",
+  "datas2027": "14–17 Jul, Toxandria",
+  "hcp": 3.0
  },
  "dgv21": {
   "estado": "nao",
@@ -1544,7 +1538,7 @@ const ELEGIBILIDADE = {
  },
  "wicklow": {
   "estado": "confirmar",
-  "texto": "Scratch cup de 72 buracos (Greystones). Condições de entrada não publicadas; em 2026 só jogaram irlandeses.",
+  "texto": "Scratch cup de 72 buracos (Greystones). Condições de entrada não publicadas, nem no clube nem na Golf Ireland; em 2026 jogaram 89 rapazes, todos irlandeses.",
   "datas2027": "por publicar (2026: 10–11 Ago)"
  },
  "es_rank16": {
@@ -1554,7 +1548,8 @@ const ELEGIBILIDADE = {
  },
  "dk16": {
   "estado": "confirmar",
-  "texto": "Opens U16 dinamarqueses (DJGA Spring Open, Kokkedal U16 Boys Open, Dormy Elite Tour): condições para estrangeiros não publicadas; o Dormy Elite Tour é só para clubes dinamarqueses."
+  "texto": "Opens U16 dinamarqueses: condições para estrangeiros não publicadas — a federação dinamarquesa diz que, nas provas de ranking, a idade, o HCP e as condições são fixados por cada organizador. Calendário de 2027: DJGA Spring Open (HCP até 18), Kokkedal U16 Boys Open (até 15 anos, HCP até 14) e Dormy Elite Tour Drenge (até 21 anos, HCP até 5).",
+  "datas2027": "DJGA Spring Open 3–4 Abr; Dormy Elite Tour 1 8–9 Mai; Kokkedal U16 2 Ago"
  },
  "it_vergnano": {
   "estado": "confirmar",
@@ -1568,13 +1563,15 @@ const ELEGIBILIDADE = {
  },
  "south_eng": {
   "estado": "confirmar",
-  "texto": "South of England Boys (U18): condições não publicadas; em 2026 jogaram 65 ingleses e 1 escocês.",
+  "texto": "South of England Boys (U18; Dorset Golf, Yeovil; 72 buracos em 2 dias): condições não publicadas — a página das regras está vazia. Em 2026 jogaram 66 rapazes, todos de clubes ingleses salvo um de Jersey.",
   "datas2027": "por publicar (2026: 4–5 Ago, Sherborne e Yeovil)"
  },
  "yorkshire": {
-  "estado": "confirmar",
-  "texto": "Campeonato do condado; condições não publicadas (em 2026 só jogaram ingleses).",
-  "datas2027": "por publicar (2026: 28 Mai, Rotherham)"
+  "estado": "nao",
+  "texto": "Só para amadores sócios de clubes filiados na Yorkshire Union of Golf Clubs (regulamento de 2026). Menos de 18 anos a 1 de Janeiro; HCP máx. 11,4; 72 lugares, com sorteio entre os HCP mais altos. 36 buracos.",
+  "datas2027": "3 Jun, Garforth",
+  "preco": "£30 (2026)",
+  "hcp": 11.4
  },
  "dk18": {
   "estado": "condicao",
