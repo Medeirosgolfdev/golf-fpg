@@ -82,6 +82,7 @@ const CIRCUITOS = {
     formato: "Stroke play de 9 ou de 18 buracos, com resultado máximo de 10 pancadas por buraco (os Termos não dizem que escalão joga quantos buracos).",
     preco: "13 € (9 buracos) · 26 € (18 buracos). Em 2026 era 10 € e 20 €.",
     precoCurto: "13 € / 26 €",
+    precoPorBuracos: { 9: "13 €", 18: "26 €" }, // o curto, quando se sabe quantos buracos (cartões da edição anterior)
     inscricao: "Online, na página da prova em competicoes.fpg.pt, até às 12:00 do dia indicado no formulário. Pagamento por referência Multibanco até às 12:00 da quarta-feira anterior ao torneio. Máximo de 20 jogadores por escalão; com mais inscritos, têm prioridade os dos clubes da região e saem os VAC-F mais altos.",
     regras: [
       "Ranking por região (Gross e Net): contam os 4 melhores resultados dos torneios antes da Final Regional. Pontos: 250 ao 1.º, 165 ao 2.º, 94 ao 3.º, 75, 64, 53, 45, 38, 33, 30 ao 10.º… Na Final Regional: 375, 248, 141, 113, 96, 80, 68, 57, 50, 45 ao 10.º…",
@@ -116,10 +117,13 @@ const CIRCUITOS = {
     ],
     voltas: 2,
     voltasFonte: "como em 2026",
-    // O regulamento de 2027 ainda não saiu e o de 2026 não diz as marcas: ficam
-    // por confirmar (nunca as de outro circuito — ela, 30/11/2026: «onde é que
-    // tiraste a info que vai ser das vermelhas e das amarelas»).
+    // O regulamento de 2027 ainda não saiu e o de 2026 não diz as marcas. Nunca as de
+    // outro circuito (ela, 30/11/2026: «onde é que tiraste a info que vai ser das
+    // vermelhas e das amarelas»): as que os rapazes jogaram no próprio circuito em 2026
+    // (AQUAPOR), lidas nos cartões — ela, 07/12/2026: «porquê é que há campos que estão
+    // sem marcas? … Temos isso tudo».
     marcas: null,
+    observadoCircuito: { nome: "Circuito AQUAPOR", re: "aquapor", ano: 2026, ficheiros: "^aquapor-data-\\d{4}-\\d{2}\\.json$" },
     marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado e o de 2026 não indicava as marcas",
     marcasFonteCurta: "Marcas por confirmar",
   },
@@ -187,6 +191,10 @@ const CIRCUITOS = {
  * confirmar). `anterior` (só onde `observado`) = expressão que encontra a
  * edição anterior nas provas já jogadas no mesmo campo.
  */
+// O draw do Morgado do PJT de Dezembro de 2026 (GolfBox, R1): U23 rapazes Brancas, U14 e raparigas Azuis.
+// Vale também para os Classics II e III no mesmo campo, até haver o draw deles.
+const MARCAS_MORGADO_PJT = { sub12m: "Azuis", sub14m: "Azuis", sub16m: "Brancas", sub18m: "Brancas", sub12f: "Azuis", sub14f: "Azuis", sub16f: "Azuis", sub18f: "Azuis" };
+
 const PROVAS = [
   // ── Drive Tour 2027 (o que a FPG publicou até 04/12/2026: os mesmos 10 desde 30/11) ──
   { circ: "dt", nome: "1.º Torneio Drive Tour Tejo", ini: "2027-01-17", fim: "2027-01-17", campo: "montado", local: "Montado Golf Resort", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-montado-golf-resort/" },
@@ -240,37 +248,37 @@ const PROVAS = [
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 13–14 de Agosto (2 dias; antes dizia 14–15). O calendário geral da FPG (actualizado a 17/11/2026) indica 13–15 de Agosto." },
 
   // ── Drive Challenge 2027 (crianças): torneios da FPG a 04/12/2026; locais «TBC» como no calendário em PDF ──
-  { circ: "dc", nome: "1.º Torneio Drive Challenge Sul", ini: "2027-01-10", fim: "2027-01-10", local: "Laguna GC", regiao: "Sul", link: FPG + "1o-torneio-drive-challenge-sul-laguna-g-c/" },
-  { circ: "dc", nome: "1.º Torneio Drive Challenge Tejo", ini: "2027-01-23", fim: "2027-01-23", local: "Quinta do Peru", regiao: "Tejo", link: FPG + "1o-torneio-drive-challenge-tejo-quinta-do-peru/" },
-  { circ: "dc", nome: "1.º Torneio Drive Challenge Madeira", ini: "2027-01-23", fim: "2027-01-23", local: "Palheiro", regiao: "Madeira", link: FPG + "1o-torneio-drive-challenge-madeira-palheiro-2/" },
-  { circ: "dc", nome: "2.º Torneio Drive Challenge Sul", ini: "2027-01-24", fim: "2027-01-24", local: "Millennium", regiao: "Sul", link: FPG + "2o-torneio-drive-challenge-sul-millenium/" },
-  { circ: "dc", nome: "1.º Torneio Drive Challenge Norte", ini: "2027-02-08", fim: "2027-02-08", local: "CG Miramar", regiao: "Norte", link: FPG + "1o-torneio-drive-challenge-norte-c-g-miramar/" },
-  { circ: "dc", nome: "3.º Torneio Drive Challenge Sul", ini: "2027-02-14", fim: "2027-02-14", local: "Amendoeira", regiao: "Sul", link: FPG + "3o-torneio-drive-challenge-sul-2/" },
-  { circ: "dc", nome: "2.º Torneio Drive Challenge Tejo", ini: "2027-02-27", fim: "2027-02-27", local: "Montado (buracos 1 a 9)", regiao: "Tejo", link: FPG + "2o-torneio-drive-challenge-tejo-montado-2/" },
-  { circ: "dc", nome: "2.º Torneio Drive Challenge Madeira", ini: "2027-02-27", fim: "2027-02-27", local: "Santo da Serra", regiao: "Madeira", link: FPG + "2o-torneio-drive-challenge-madeira-santo-da-serra-2/" },
-  { circ: "dc", nome: "3.º Torneio Drive Challenge Tejo", ini: "2027-03-20", fim: "2027-03-20", local: "Estoril Blue Course", regiao: "Tejo", link: FPG + "3o-torneio-drive-challenge-tejo-estoril-blue-course/" },
-  { circ: "dc", nome: "3.º Torneio Drive Challenge Madeira", ini: "2027-03-20", fim: "2027-03-20", local: "Santo da Serra", regiao: "Madeira", link: FPG + "5o-torneio-drive-challenge-madeira-santo-da-serra-3/" },
-  { circ: "dc", nome: "2.º Torneio Drive Challenge Norte", ini: "2027-03-21", fim: "2027-03-21", local: "Vidago Palace", regiao: "Norte", link: FPG + "2o-torneio-drive-challenge-norte-vidago-palace/" },
-  { circ: "dc", nome: "4.º Torneio Drive Challenge Sul", ini: "2027-04-11", fim: "2027-04-11", local: "Penina Resort", regiao: "Sul", link: FPG + "4o-torneio-drive-challenge-sul-penina-resort-2/" },
-  { circ: "dc", nome: "3.º Torneio Drive Challenge Norte", ini: "2027-04-11", fim: "2027-04-11", local: "Por confirmar (no calendário da FPG: Estela GC)", regiao: "Norte", link: FPG + "3o-torneio-drive-challenge-norte-tbc/" },
-  { circ: "dc", nome: "4.º Torneio Drive Challenge Norte", ini: "2027-04-24", fim: "2027-04-25", local: "Quinta da Barca", regiao: "Norte", link: FPG + "5o-torneio-drive-challenge-norte-quinta-da-barca/" },
-  { circ: "dc", nome: "4.º Torneio Drive Challenge Tejo", ini: "2027-04-24", fim: "2027-04-25", local: "Oeiras Valley", regiao: "Tejo", link: FPG + "4o-torneio-drive-challenge-tejo-oeiras-valley/" },
-  { circ: "dc", nome: "4.º Torneio Drive Challenge Madeira", ini: "2027-04-24", fim: "2027-04-25", local: "Porto Santo", regiao: "Madeira", link: FPG + "4o-torneio-drive-challenge-madeira-porto-santo-3/" },
-  { circ: "dc", nome: "5.º Torneio Drive Challenge Norte", ini: "2027-05-22", fim: "2027-05-22", local: "Vale Pisão", regiao: "Norte", link: FPG + "4o-torneio-drive-challenge-norte-vale-pisao-3/" },
-  { circ: "dc", nome: "5.º Torneio Drive Challenge Tejo", ini: "2027-05-22", fim: "2027-05-22", local: "Belas Clube de Campo", regiao: "Tejo", link: FPG + "5o-torneio-drive-challenge-tejo-power-by-belas-clube-de-campo-golf-course-belas-c-c/" },
-  { circ: "dc", nome: "5.º Torneio Drive Challenge Madeira", ini: "2027-05-22", fim: "2027-05-22", local: "Palheiro", regiao: "Madeira", link: FPG + "3o-torneio-drive-challenge-madeira-palheiro-2/" },
-  { circ: "dc", nome: "5.º Torneio Drive Challenge Sul", ini: "2027-05-23", fim: "2027-05-23", local: "Pine Cliffs", regiao: "Sul", link: FPG + "5o-torneio-drive-challenge-sul-pine-cliffs/" },
+  { circ: "dc", nome: "1.º Torneio Drive Challenge Sul", ini: "2027-01-10", fim: "2027-01-10", local: "Laguna GC", regiao: "Sul", dcCampo: "Laguna", link: FPG + "1o-torneio-drive-challenge-sul-laguna-g-c/" },
+  { circ: "dc", nome: "1.º Torneio Drive Challenge Tejo", ini: "2027-01-23", fim: "2027-01-23", local: "Quinta do Peru", regiao: "Tejo", dcCampo: "Quinta do Peru", link: FPG + "1o-torneio-drive-challenge-tejo-quinta-do-peru/" },
+  { circ: "dc", nome: "1.º Torneio Drive Challenge Madeira", ini: "2027-01-23", fim: "2027-01-23", local: "Palheiro", regiao: "Madeira", dcCampo: "Palheiro", link: FPG + "1o-torneio-drive-challenge-madeira-palheiro-2/" },
+  { circ: "dc", nome: "2.º Torneio Drive Challenge Sul", ini: "2027-01-24", fim: "2027-01-24", local: "Millennium", regiao: "Sul", campo: "vilamoura-millennium", dcCampo: "Millenn?ium", link: FPG + "2o-torneio-drive-challenge-sul-millenium/" },
+  { circ: "dc", nome: "1.º Torneio Drive Challenge Norte", ini: "2027-02-08", fim: "2027-02-08", local: "CG Miramar", regiao: "Norte", dcCampo: "^Miramar$", link: FPG + "1o-torneio-drive-challenge-norte-c-g-miramar/" },
+  { circ: "dc", nome: "3.º Torneio Drive Challenge Sul", ini: "2027-02-14", fim: "2027-02-14", local: "Amendoeira", regiao: "Sul", dcCampo: "Faldo Course|O.?Connor", link: FPG + "3o-torneio-drive-challenge-sul-2/" },
+  { circ: "dc", nome: "2.º Torneio Drive Challenge Tejo", ini: "2027-02-27", fim: "2027-02-27", local: "Montado (buracos 1 a 9)", regiao: "Tejo", dcCampo: "^Montado$", noves: "1-9", link: FPG + "2o-torneio-drive-challenge-tejo-montado-2/" },
+  { circ: "dc", nome: "2.º Torneio Drive Challenge Madeira", ini: "2027-02-27", fim: "2027-02-27", local: "Santo da Serra", regiao: "Madeira", dcCampo: "Santo da Serra", link: FPG + "2o-torneio-drive-challenge-madeira-santo-da-serra-2/" },
+  { circ: "dc", nome: "3.º Torneio Drive Challenge Tejo", ini: "2027-03-20", fim: "2027-03-20", local: "Estoril Blue Course", regiao: "Tejo", dcCampo: "Estoril Blue", link: FPG + "3o-torneio-drive-challenge-tejo-estoril-blue-course/" },
+  { circ: "dc", nome: "3.º Torneio Drive Challenge Madeira", ini: "2027-03-20", fim: "2027-03-20", local: "Santo da Serra", regiao: "Madeira", dcCampo: "Santo da Serra", link: FPG + "5o-torneio-drive-challenge-madeira-santo-da-serra-3/" },
+  { circ: "dc", nome: "2.º Torneio Drive Challenge Norte", ini: "2027-03-21", fim: "2027-03-21", local: "Vidago Palace", regiao: "Norte", dcCampo: "Vidago", link: FPG + "2o-torneio-drive-challenge-norte-vidago-palace/" },
+  { circ: "dc", nome: "4.º Torneio Drive Challenge Sul", ini: "2027-04-11", fim: "2027-04-11", local: "Penina Resort", regiao: "Sul", dcCampo: "Penina Resort", link: FPG + "4o-torneio-drive-challenge-sul-penina-resort-2/" },
+  { circ: "dc", nome: "3.º Torneio Drive Challenge Norte", ini: "2027-04-11", fim: "2027-04-11", local: "Por confirmar (no calendário da FPG: Estela GC)", regiao: "Norte", dcCampo: "^Estela$", link: FPG + "3o-torneio-drive-challenge-norte-tbc/" },
+  { circ: "dc", nome: "4.º Torneio Drive Challenge Norte", ini: "2027-04-24", fim: "2027-04-25", local: "Quinta da Barca", regiao: "Norte", dcCampo: "Quinta da Barca", link: FPG + "5o-torneio-drive-challenge-norte-quinta-da-barca/" },
+  { circ: "dc", nome: "4.º Torneio Drive Challenge Tejo", ini: "2027-04-24", fim: "2027-04-25", local: "Oeiras Valley", regiao: "Tejo", campo: "ncourse-105-1", dcCampo: "^Oeiras", link: FPG + "4o-torneio-drive-challenge-tejo-oeiras-valley/" },
+  { circ: "dc", nome: "4.º Torneio Drive Challenge Madeira", ini: "2027-04-24", fim: "2027-04-25", local: "Porto Santo", regiao: "Madeira", dcCampo: "Porto Santo", link: FPG + "4o-torneio-drive-challenge-madeira-porto-santo-3/" },
+  { circ: "dc", nome: "5.º Torneio Drive Challenge Norte", ini: "2027-05-22", fim: "2027-05-22", local: "Vale Pisão", regiao: "Norte", dcCampo: "Vale Pis", link: FPG + "4o-torneio-drive-challenge-norte-vale-pisao-3/" },
+  { circ: "dc", nome: "5.º Torneio Drive Challenge Tejo", ini: "2027-05-22", fim: "2027-05-22", local: "Belas Clube de Campo", regiao: "Tejo", dcCampo: "^Belas$", link: FPG + "5o-torneio-drive-challenge-tejo-power-by-belas-clube-de-campo-golf-course-belas-c-c/" },
+  { circ: "dc", nome: "5.º Torneio Drive Challenge Madeira", ini: "2027-05-22", fim: "2027-05-22", local: "Palheiro", regiao: "Madeira", dcCampo: "Palheiro", link: FPG + "3o-torneio-drive-challenge-madeira-palheiro-2/" },
+  { circ: "dc", nome: "5.º Torneio Drive Challenge Sul", ini: "2027-05-23", fim: "2027-05-23", local: "Pine Cliffs", regiao: "Sul", dcCampo: "Pine Cliffs", link: FPG + "5o-torneio-drive-challenge-sul-pine-cliffs/" },
   { circ: "dc", nome: "6.º Torneio Drive Challenge Norte", ini: "2027-06-26", fim: "2027-06-27", local: "City Golfe", regiao: "Norte", link: FPG + "6o-torneio-drive-challenge-norte-city-golfe/" },
-  { circ: "dc", nome: "6.º Torneio Drive Challenge Tejo", ini: "2027-06-26", fim: "2027-06-26", local: "Montado (buracos 10 a 18)", regiao: "Tejo", link: FPG + "6o-torneio-drive-challenge-tejo-montado/" },
-  { circ: "dc", nome: "6.º Torneio Drive Challenge Madeira", ini: "2027-06-26", fim: "2027-06-26", local: "Porto Santo", regiao: "Madeira", link: FPG + "6o-torneio-drive-challenge-madeira-porto-santo-2/" },
-  { circ: "dc", nome: "6.º Torneio Drive Challenge Sul", ini: "2027-06-27", fim: "2027-06-27", local: "Vila Sol", regiao: "Sul", link: FPG + "6o-torneio-drive-challenge-sul-vila-sol-2/" },
-  { circ: "dc", nome: "7.º Torneio Drive Challenge Madeira", ini: "2027-07-03", fim: "2027-07-03", local: "Santo da Serra", regiao: "Madeira", link: FPG + "7o-torneio-drive-challenge-madeira-santo-da-serra-2/" },
-  { circ: "dc", nome: "7.º Torneio Drive Challenge Sul", ini: "2027-07-10", fim: "2027-07-11", local: "Benamor", regiao: "Sul", link: FPG + "7o-torneio-drive-challenge-sul/" },
-  { circ: "dc", nome: "7.º Torneio Drive Challenge Tejo", ini: "2027-07-10", fim: "2027-07-10", local: "Por confirmar (no calendário da FPG: Lisbon SC)", regiao: "Tejo", link: FPG + "7o-torneio-drive-challenge-tejo/" },
-  { circ: "dc", nome: "Final Regional Drive Challenge Madeira", ini: "2027-07-11", fim: "2027-07-11", local: "Porto Santo", regiao: "Madeira", link: FPG + "final-regional-drive-challenge-madeira-porto-santo-2/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
-  { circ: "dc", nome: "Final Regional Drive Challenge Norte", ini: "2027-09-05", fim: "2027-09-05", local: "Oporto GC", regiao: "Norte", link: FPG + "final-regional-drive-challenge-norte-oporto-g-c/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
-  { circ: "dc", nome: "Final Regional Drive Challenge Tejo", ini: "2027-09-10", fim: "2027-09-10", local: "Oeiras Valley", regiao: "Tejo", link: FPG + "final-regional-drive-challenge-tejo-oeiras-valley/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
-  { circ: "dc", nome: "Final Regional Drive Challenge Sul", ini: "2027-09-12", fim: "2027-09-12", local: "Quinta do Vale", regiao: "Sul", link: FPG + "final-regional-drive-challenge-sul-quinta-do-vale/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
+  { circ: "dc", nome: "6.º Torneio Drive Challenge Tejo", ini: "2027-06-26", fim: "2027-06-26", local: "Montado (buracos 10 a 18)", regiao: "Tejo", dcCampo: "^Montado$", noves: "10-18", link: FPG + "6o-torneio-drive-challenge-tejo-montado/" },
+  { circ: "dc", nome: "6.º Torneio Drive Challenge Madeira", ini: "2027-06-26", fim: "2027-06-26", local: "Porto Santo", regiao: "Madeira", dcCampo: "Porto Santo", link: FPG + "6o-torneio-drive-challenge-madeira-porto-santo-2/" },
+  { circ: "dc", nome: "6.º Torneio Drive Challenge Sul", ini: "2027-06-27", fim: "2027-06-27", local: "Vila Sol", regiao: "Sul", dcCampo: "Vila Sol", link: FPG + "6o-torneio-drive-challenge-sul-vila-sol-2/" },
+  { circ: "dc", nome: "7.º Torneio Drive Challenge Madeira", ini: "2027-07-03", fim: "2027-07-03", local: "Santo da Serra", regiao: "Madeira", dcCampo: "Santo da Serra", link: FPG + "7o-torneio-drive-challenge-madeira-santo-da-serra-2/" },
+  { circ: "dc", nome: "7.º Torneio Drive Challenge Sul", ini: "2027-07-10", fim: "2027-07-11", local: "Benamor", regiao: "Sul", dcCampo: "Benamor", link: FPG + "7o-torneio-drive-challenge-sul/" },
+  { circ: "dc", nome: "7.º Torneio Drive Challenge Tejo", ini: "2027-07-10", fim: "2027-07-10", local: "Por confirmar (no calendário da FPG: Lisbon SC)", regiao: "Tejo", dcCampo: "Lisbon Sports Club", link: FPG + "7o-torneio-drive-challenge-tejo/" },
+  { circ: "dc", nome: "Final Regional Drive Challenge Madeira", ini: "2027-07-11", fim: "2027-07-11", local: "Porto Santo", regiao: "Madeira", dcCampo: "Porto Santo", link: FPG + "final-regional-drive-challenge-madeira-porto-santo-2/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
+  { circ: "dc", nome: "Final Regional Drive Challenge Norte", ini: "2027-09-05", fim: "2027-09-05", local: "Oporto GC", regiao: "Norte", dcCampo: "^Oporto$", link: FPG + "final-regional-drive-challenge-norte-oporto-g-c/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
+  { circ: "dc", nome: "Final Regional Drive Challenge Tejo", ini: "2027-09-10", fim: "2027-09-10", local: "Oeiras Valley", regiao: "Tejo", campo: "ncourse-105-1", dcCampo: "^Oeiras", link: FPG + "final-regional-drive-challenge-tejo-oeiras-valley/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
+  { circ: "dc", nome: "Final Regional Drive Challenge Sul", ini: "2027-09-12", fim: "2027-09-12", local: "Quinta do Vale", regiao: "Sul", dcCampo: "Quinta do Vale", link: FPG + "final-regional-drive-challenge-sul-quinta-do-vale/", formato: "Final Regional: 9 buracos em stroke play, com resultado máximo de 10 pancadas por buraco.", preco: "10 €", precoCurto: "10 €", inscricao: "Automática para os apurados (os 15 primeiros de cada escalão do ranking gross da região, com pelo menos 3 torneios)." },
   { circ: "dc", nome: "Final Nacional Drive Challenge", ini: "2027-10-09", fim: "2027-10-10", local: "Local por anunciar", regiao: null, link: null,
     formato: "18 buracos em stroke play (Sub 10: 9), com resultado máximo de 10 pancadas por buraco.", preco: null, precoCurto: null,
     inscricao: "Automática para os apurados: o 1.º e o 2.º do ranking gross e o 1.º do ranking net de cada escalão e região. Ainda sem página na FPG (data do calendário em PDF de 17/11/2026).",
@@ -279,17 +287,14 @@ const PROVAS = [
 
   // As outras provas do Ranking Nacional BPI 2027 com data no calendário da FPG (pedido dela a 04/12/2026:
   // «todas as provas do ranking deveriam aparecer lá, e com o nível»). Sem regulamento de 2027 ainda.
-  { circ: "rn", nivel: "A", nome: "Campeonato Nacional Absoluto", ini: "2027-06-10", fim: "2027-06-13", campo: "royal-obidos", local: "Royal Óbidos", link: FPG + "campeonato-nacional-absoluto-royal-obidos/",
+  { circ: "rn", nivel: "A", nome: "Campeonato Nacional Absoluto", ini: "2027-06-10", fim: "2027-06-13", campo: "royal-obidos", local: "Royal Óbidos", anterior: "campeonato nacional absoluto", link: FPG + "campeonato-nacional-absoluto-royal-obidos/",
     nivelNota: "Em 2027 com o patrocínio Lexus.",
-    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado", marcasFonteCurta: "Marcas por confirmar",
     quem: "Escalão absoluto. Regulamento de 2027 por publicar." },
-  { circ: "rn", nivel: "C", nome: "Campeonato Nacional de Clubes – Solverde", ini: "2027-09-08", fim: "2027-09-11", campo: "oporto", local: "Oporto GC", link: FPG + "campeonato-nacional-de-clubes-solverde-oporto/",
+  { circ: "rn", nivel: "C", nome: "Campeonato Nacional de Clubes – Solverde", ini: "2027-09-08", fim: "2027-09-11", campo: "oporto", local: "Oporto GC", anterior: "nacional de clubes solverde", link: FPG + "campeonato-nacional-de-clubes-solverde-oporto/",
     nivelNota: "Conta só a fase de stroke play.",
-    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado", marcasFonteCurta: "Marcas por confirmar",
     quem: "Equipas dos clubes. Regulamento de 2027 por publicar." },
-  { circ: "rn", nivel: "A", nome: "Taça da Federação Portuguesa de Golfe – BPI", ini: "2027-10-07", fim: "2027-10-10", campo: "santo-estevao-golf", local: "Santo Estêvão", link: FPG + "taca-da-federacao-portuguesa-de-golfe-bpi-tba/",
+  { circ: "rn", nivel: "A", nome: "Taça da Federação Portuguesa de Golfe – BPI", ini: "2027-10-07", fim: "2027-10-10", campo: "santo-estevao-golf", local: "Santo Estêvão", anterior: "ta[cç]a da federa[cç][aã]o portuguesa", link: FPG + "taca-da-federacao-portuguesa-de-golfe-bpi-tba/",
     nivelNota: "A fase de stroke play conta também, à parte, no Nível C (125 pontos ao 1.º).",
-    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado", marcasFonteCurta: "Marcas por confirmar",
     quem: "Escalão absoluto. Regulamento de 2027 por publicar.",
     formato: "4 dias, segundo o calendário da FPG; em 2026 foi stroke play e match play. Formato de 2027 por publicar." },
 
@@ -363,7 +368,7 @@ const PROVAS = [
   { circ: "pjt", nome: "Morgado International Junior Classic", ini: "2026-12-04", fim: "2026-12-06", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic/", inscricao: "No site do circuito; fecharam a 1 de Novembro de 2026, às 18:00.",
     // Os Termos não dizem as marcas; o draw da R1 no GolfBox (03/12/2026) diz: rapazes U23 das
     // Brancas, rapazes U14 e todas as raparigas das Azuis (Mariana, 03/12/2026).
-    marcas: { sub12m: "Azuis", sub14m: "Azuis", sub16m: "Brancas", sub18m: "Brancas", sub12f: "Azuis", sub14f: "Azuis", sub16f: "Azuis", sub18f: "Azuis" },
+    marcas: MARCAS_MORGADO_PJT,
     marcasFonte: "Draw da 1.ª volta no GolfBox (3 de Dezembro de 2026): rapazes U23 das Brancas, rapazes U14 e todas as raparigas das Azuis",
     marcasFonteCurta: "Marcas do draw da 1.ª volta" },
   { circ: "pjt", nome: "Millennium International Junior Classic", ini: "2027-01-04", fim: "2027-01-06", campo: "vilamoura-millennium", local: "Millennium Vilamoura", link: FPG + "millennium-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 15 de Dezembro de 2026, às 18:00." },
@@ -373,9 +378,9 @@ const PROVAS = [
     regulamento: { url: "https://portugaljuniortour.pt/events/portuguese-international-u16-championship/terms", rotulo: "Termos da prova (PJT)", ano: 2027 } },
   { circ: "pjt", nome: "Palmares International Junior Classic", ini: "2027-01-22", fim: "2027-01-24", campo: null, local: "Palmares", link: FPG + "palmares-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00.", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar." },
   { circ: "pjt", nome: "Palmares International Junior Classic II", ini: "2027-01-27", fim: "2027-01-29", campo: null, local: "Palmares", link: FPG + "palmares-international-junior-classic-ii/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00.", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar." },
-  { circ: "pjt", nome: "Morgado International Junior Classic II", ini: "2027-02-05", fim: "2027-02-07", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic-ii/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
+  { circ: "pjt", nome: "Morgado International Junior Classic II", ini: "2027-02-05", fim: "2027-02-07", campo: "morgado-golf", local: "NAU Morgado", marcas: MARCAS_MORGADO_PJT, marcasFonte: "Como no Morgado International Junior Classic de 4–6 de Dezembro de 2026 (o mesmo circuito e o mesmo campo), pelo draw da 1.ª volta no GolfBox: rapazes U23 das Brancas, rapazes U14 e todas as raparigas das Azuis. A confirmar no draw desta prova", marcasFonteCurta: "Marcas do Morgado de Dez. 2026", link: FPG + "morgado-international-junior-classic-ii/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
   { circ: "pjt", nome: "Palmares International Junior Classic III", ini: "2027-02-10", fim: "2027-02-12", campo: null, local: "Palmares", link: FPG + "palmares-international-junior-classic-iii/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00.", aviso: "O Palmares tem 27 buracos; a combinação está por confirmar." },
-  { circ: "pjt", nome: "Morgado International Junior Classic III", ini: "2027-02-17", fim: "2027-02-19", campo: "morgado-golf", local: "NAU Morgado", link: FPG + "morgado-international-junior-classic-ii-2/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
+  { circ: "pjt", nome: "Morgado International Junior Classic III", ini: "2027-02-17", fim: "2027-02-19", campo: "morgado-golf", local: "NAU Morgado", marcas: MARCAS_MORGADO_PJT, marcasFonte: "Como no Morgado International Junior Classic de 4–6 de Dezembro de 2026 (o mesmo circuito e o mesmo campo), pelo draw da 1.ª volta no GolfBox: rapazes U23 das Brancas, rapazes U14 e todas as raparigas das Azuis. A confirmar no draw desta prova", marcasFonteCurta: "Marcas do Morgado de Dez. 2026", link: FPG + "morgado-international-junior-classic-ii-2/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
   { circ: "pjt", nome: "Álamos International Junior Classic II", ini: "2027-02-22", fim: "2027-02-24", campo: "alamos-golf", local: "NAU Álamos", link: FPG + "alamos-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Janeiro de 2027, às 18:00." },
   { circ: "pjt", nome: "Óbidos International Junior Championship", ini: "2027-03-05", fim: "2027-03-07", campo: "bom-sucesso", local: "Guardian Bom Sucesso", link: FPG + "obidos-international-junior-championship/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Fevereiro de 2027, às 18:00.",
     quem: "Portugal Junior Tour 2026/27: para menores de 18 (classificação geral dos 14 aos 18 anos).",

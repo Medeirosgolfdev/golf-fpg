@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
 import { EVENTS } from "../src/data/calendarEvents";
-import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco } from "../ranking-pja/provas.mjs";
+import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves } from "../ranking-pja/provas.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-provas.js");
@@ -66,6 +66,63 @@ describe("build-pja-provas — campos", () => {
   });
 });
 
+describe("build-pja-provas — Drive Challenge (9 buracos, marcas dos cartões)", () => {
+  const nove = (t, a, b2, cr, slope) => ({ ...t, ratings: { ...t.ratings, holes9Front: { courseRating: cr, slopeRating: slope }, holes9Back: { courseRating: cr + 1, slopeRating: slope - 2 } } });
+  // Metades diferentes (as de M_AM são iguais): a 10–18 com mais 40 m por buraco.
+  const M_DC = M_AM.map((x, i) => (i >= 9 ? x + 40 : x));
+  const campo = b.campoDoMaster({ courseKey: "x", master: { name: "Campo X", tees: [nove(tee("AMARELAS", "M", M_DC, PAR), 0, 9, 33.5, 120), tee("VERMELHAS", "F", M_DC.map((x) => x - 60), PAR)] } });
+
+  it("ordem no circuito: «2º Torn.», «2 ºTorn.», as finais", () => {
+    expect(b.ordemDC("2º Torneio Drive Challenge Sul-Qtª do Vale")).toBe("2");
+    expect(b.ordemDC("2 ºTorn.Drive Challenge Madeira-Stº da Serra")).toBe("2");
+    expect(b.ordemDC("Final Drive Challenge Norte-Oporto")).toBe("final-regional");
+    expect(b.ordemDC("Final Regional Drive Challenge Sul")).toBe("final-regional");
+    expect(b.ordemDC("Final Nacional Drive Challenge")).toBe("final-nacional");
+    expect(b.ordemDC("Torneio Drive Challenge_Prep. 2027 Sub 10 - Oporto")).toBe(null);
+  });
+
+  it("descobre a metade do campo (1–9 ou 10–18) pelos metros do cartão", () => {
+    const am = campo.tees.find((t) => t.nome === "Amarelas");
+    expect(b.noveDoCartao(am, M_DC.slice(0, 9))).toBe("1-9");
+    expect(b.noveDoCartao(am, M_DC.slice(9).map((x) => x + 3))).toBe("10-18"); // dentro dos 5 m
+    expect(b.noveDoCartao(am, M_DC.slice(0, 9).map((x) => x + 20))).toBe(null);
+  });
+
+  it("marca de 9 buracos: metros, par e CR/Slope dessa metade; sem rating do sexo, sem CR", () => {
+    const m = b.marcaNove(campo, "Amarelas", "M", "10-18");
+    expect(m).toMatchObject({ nome: "Amarelas", metros: M_DC.slice(9).reduce((a, x) => a + x, 0), par: PAR.slice(9).reduce((a, x) => a + x, 0), cr: 34.5, slope: 118, buracos: 9, noves: "10-18" });
+    expect(b.marcaNove(campo, "Vermelhas", "M", "1-9")).toMatchObject({ cr: null, slope: null, semRating: true, buracos: 9 });
+    expect(b.marcaNove(campo, "Roxas", "M", "1-9")).toMatchObject({ falta: true });
+  });
+
+  const volta = (tee, meters) => ({ teeName: tee, roundScores: [{ meters, pars: PAR.slice(0, meters.length), courseRating: 33, slope: 120 }] });
+  const t = (date, campoTxt, region, escalao, players, name = "3º Torneio Drive Challenge Tejo") => ({ series: "challenge", name: name + " - " + escalao, date, campo: campoTxt, region, escalao, players });
+  const torneios = [
+    t("2025-03-01", "Campo X", "tejo", "Sub 14", [{ fedCode: "1", ...volta("VERDES", M_DC.slice(0, 9)) }]),
+    t("2026-03-01", "Campo X", "tejo", "Sub 14", [{ fedCode: "1", ...volta("AMARELAS", M_DC.slice(0, 9)) }, { fedCode: "2", ...volta("AMARELAS", M_DC.slice(0, 9)) }, { fedCode: "3", ...volta("VERMELHAS", M_DC.slice(0, 9)) }]),
+    t("2026-03-01", "Campo X", "tejo", "Sub 18", [{ fedCode: "1", ...volta("AMARELAS", M_DC.slice(0, 9)) }]),
+    t("2026-06-01", "Campo X", "tejo", "Sub 14", [{ fedCode: "1", ...volta("AMARELAS", M_DC.slice(9)) }], "5º Torneio Drive Challenge Tejo"),
+    t("2026-05-01", "Campo X", "sul", "Sub 14", [{ fedCode: "1", ...volta("AMARELAS", M_DC.slice(0, 9)) }]),
+  ];
+  const sexo = (f) => (f === "3" ? "F" : "M");
+
+  it("edição anterior: mesma ordem no circuito e região; senão a mais recente", () => {
+    const p = { nome: "3.º Torneio Drive Challenge Tejo", ini: "2027-03-20", regiao: "Tejo", dcCampo: "^Campo X$" };
+    expect(b.edicaoDriveChallenge(p, torneios).data).toBe("2026-03-01");
+    expect(b.edicaoDriveChallenge({ ...p, nome: "7.º Torneio Drive Challenge Tejo" }, torneios).data).toBe("2026-06-01");
+    expect(b.edicaoDriveChallenge({ ...p, dcCampo: "Outro" }, torneios)).toBe(null);
+  });
+
+  it("marca mais jogada por escalão e sexo; o Sub 16 é o Sub 18 (em 2027 não há Sub 16)", () => {
+    const ed = b.edicaoDriveChallenge({ nome: "3.º Torneio Drive Challenge Tejo", ini: "2027-03-20", regiao: "Tejo", dcCampo: "Campo X" }, torneios);
+    const m = b.marcasDaEdicaoDC(ed, sexo);
+    expect(m.sub14m).toMatchObject({ tee: "AMARELAS", n: 2 });
+    expect(m.sub14f).toMatchObject({ tee: "VERMELHAS", n: 1 });
+    expect(m.sub16m).toBe(m.sub18m);
+    expect(m.sub12m).toBeUndefined();
+  });
+});
+
 describe("build-pja-provas — fichas GJG e utilitários", () => {
   it("SD do par: (113 / Slope) × (Par − CR), a uma casa; sem rating não há", () => {
     expect(b.sdDoPar(72, 73.2, 130)).toBe(-1);
@@ -119,6 +176,16 @@ describe("build-pja-provas — fichas GJG e utilitários", () => {
   });
 });
 
+describe("pja-provas-2027.config — Drive Challenge com campo", () => {
+  // Ela, 07/12/2026: «porquê é que não colocaste nos drives todos?» — cada torneio com local
+  // conhecido diz em que campo se joga (dcCampo: a edição anterior lá); só ficam sem campo
+  // a Final Nacional (local por anunciar) e o City Golfe (campo por identificar).
+  const SEM = ["Final Nacional Drive Challenge", "6.º Torneio Drive Challenge Norte"];
+  it.each(PROVAS.filter((p) => p.circ === "dc" && !SEM.includes(p.nome)).map((p) => [p.nome, p]))("%s", (_, p) => {
+    expect(p.dcCampo || p.campo).toBeTruthy();
+  });
+});
+
 describe("pja-provas-2027.config — datas iguais às do calendário da app", () => {
   const iso = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   const CAL = { dt: ["drive_tour"], dc: ["drive_chall", "drive_chall_cont", "drive_final"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"] };
@@ -133,6 +200,15 @@ describe("pja-provas-2027.config — datas iguais às do calendário da app", ()
 });
 
 describe("ranking-pja/provas.mjs — contas da página", () => {
+  it("metros de uma marca: os do campo, as duas metades quando não se sabe que 9 buracos, ou «—»", () => {
+    expect(metrosDaMarca({ metros: 2428, buracos: 9, noves: "1-9" })).toBe("2428");
+    expect(metrosDaMarca({ metros: null, buracos: 9, metros9: [1877, 1944] })).toBe("1877 / 1944");
+    expect(metrosDaMarca({ nome: "Verdes", semCampo: true })).toBe("—");
+    expect(textoNoves({ buracos: 9, noves: "10-18" })).toBe("buracos 10–18");
+    expect(textoNoves({ buracos: 9, noves: null })).toBe("buracos por anunciar");
+    expect(textoNoves({ metros: 5000 })).toBe("");
+  });
+
   it("o que falta ao green", () => {
     expect(faltaAoGreen(150, 3, 180, 140)).toEqual({ saida: 150, longo: false });
     expect(faltaAoGreen(200, 3, 180, 140)).toEqual({ saida: 200, longo: true });
