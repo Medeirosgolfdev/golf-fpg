@@ -1360,9 +1360,9 @@ const ELEGIBILIDADE = {
   "hcp": 24.4
  },
  "be_open": {
-  "estado": "confirmar",
-  "texto": "Junior Opens de clube belgas (WAGR, 54 buracos): a regra para quem não tem cartão belga não está publicada (nem na Golf Belgium nem na AFGolf). Indícios: no Hainaut 2026 jogou uma francesa, e o Juniors Trophy regional da AFGolf aceita estrangeiros sócios de clube de uma federação reconhecida.",
-  "preco": "45 € + 30 € de green fee (2026; 3 voltas)",
+  "estado": "nao",
+  "texto": "Junior Opens belgas (WAGR, 54 buracos): são competições federais da federação belga, e o regulamento geral de 2026 (art. 1.1) só as abre a quem tem o cartão federal belga e a amadores belgas sócios de clubes estrangeiros. Pela regra, os estrangeiros que aparecem nos resultados (franceses, espanhóis, ingleses) só podem ter entrado com esse cartão. Inscrição 45 € (3 voltas) mais green fee.",
+  "preco": "45 € (3 voltas) + green fee 30 € (2026)",
   "datas2027": "6 Abr Oudenaarde; 28 Abr Enghien; 5 Jul Rigenée; 27 Jul Sart Tilman; 18 Set Bois d'Arlon (provisório)"
  },
  "lt_lv18": {
@@ -1552,7 +1552,7 @@ const ELEGIBILIDADE = {
  },
  "dk16": {
   "estado": "confirmar",
-  "texto": "Opens U16 dinamarqueses: condições para estrangeiros não publicadas — a federação dinamarquesa diz que, nas provas de ranking, a idade, o HCP e as condições são fixados por cada organizador. Calendário de 2027: DJGA Spring Open (HCP até 18), Kokkedal U16 Boys Open (até 15 anos, HCP até 14) e Dormy Elite Tour Drenge (até 21 anos, HCP até 5).",
+  "texto": "Opens U16 dinamarqueses: as fichas GolfBox só põem idade, HCP e lugares, sem regra de nacionalidade, e a inscrição online faz-se no GolfBox dinamarquês. Dormy Elite Tour Drenge U16 (federação dinamarquesa, 2026): até 15 anos, HCP máx. 8,0, só 12 lugares, pelo HCP mais baixo. Kokkedal U16 Boys Open: até 15 anos, HCP até 14, cerca de 30 rapazes, todos dinamarqueses em 2026. DJGA Spring Open: HCP até 18; jogaram um alemão (2025) e um indiano (2026).",
   "datas2027": "DJGA Spring Open 3–4 Abr; Dormy Elite Tour 1 8–9 Mai; Kokkedal U16 2 Ago"
  },
  "it_vergnano": {
