@@ -204,7 +204,12 @@
   }
   /* Separador «Probabilidade de pontuar no EGR» (ranking-pja/egr.mjs): as peças da app, como as Provas. */
   #vista-egr th{text-transform:none;letter-spacing:0;user-select:auto}
-  #vista-egr td{white-space:nowrap}
+  /* Sem scroll horizontal: as tabelas ficam da largura da página (pedido dela, 07/12/2026), o texto parte
+     dentro das células e em ecrãs estreitos saem as colunas secundárias. */
+  #vista-egr table.dtable{width:100%}
+  #vista-egr td{white-space:normal;vertical-align:top}
+  #vista-egr td.r,#vista-egr th.r,#vista-egr .eg-tag{white-space:nowrap}
+  #vista-egr th{white-space:normal}
   #vista-egr tbody tr:nth-child(even){background:transparent}
   #vista-egr th.eg-ord{cursor:pointer;user-select:none}
   #vista-egr .pv-intro{color:var(--text-3);font-size:var(--fs-12);margin:0 0 var(--space-12)}
@@ -225,7 +230,16 @@
   #vista-egr .eg-condicao{background:var(--accent-light);color:var(--text);border-color:var(--accent)}
   #vista-egr .eg-nao{color:var(--color-danger)}
   #vista-egr .eg-selecao,#vista-egr .eg-confirmar,#vista-egr .eg-varia{color:var(--text-3)}
-  #vista-egr .u-ox-auto{padding-bottom:var(--space-8)}
+  @media (max-width:900px){
+    #vista-egr .eg-tab-c tr:not(.eg-det)>:is(:nth-child(2),:nth-child(5),:nth-child(6),:nth-child(7),:nth-child(8),:nth-child(11)),
+    #vista-egr .eg-tab-e tr>:is(:nth-child(3),:nth-child(4),:nth-child(5),:nth-child(7),:nth-child(8),:nth-child(9)){display:none}
+  }
+  @media (max-width:640px){
+    #vista-egr .eg-tab-m tr:not(.eg-tot)>:is(:nth-child(1),:nth-child(3),:nth-child(4),:nth-child(5)){display:none}
+    #vista-egr .eg-tab-m tr.eg-tot>td:first-child{display:none}
+    #vista-egr .eg-tag{white-space:normal}
+    #vista-egr table.dtable td,#vista-egr table.dtable th{padding-left:var(--space-4);padding-right:var(--space-4)}
+  }
 </style>
 </head>
 <body>

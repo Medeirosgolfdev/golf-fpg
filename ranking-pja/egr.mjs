@@ -152,7 +152,7 @@ const COLS = [
 ];
 
 function edicoes(c, st) {
-  let h = '<div class="u-ox-auto"><table class="dtable dt-compact"><thead><tr><th>Prova (EGR)</th><th>Data</th><th class="r">Jogadores</th><th class="r">Pontuaram</th><th class="r">Voltas</th><th class="r">CR</th><th>Vencedor</th><th class="r">Pontos em jogo</th><th class="r">Pontua até</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
+  let h = '<div class="eg-tabw"><table class="dtable dt-compact eg-tab-e"><thead><tr><th>Prova (EGR)</th><th>Data</th><th class="r">Jogadores</th><th class="r">Pontuaram</th><th class="r">Voltas</th><th class="r">CR</th><th>Vencedor</th><th class="r">Pontos em jogo</th><th class="r">Pontua até</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
   for (const e of c.eds.slice().reverse()) {
     h += "<tr><td>" + link(e.id, e.nome) + "</td><td>" + fmtData(e.ini) + '</td><td class="r">' + (e.N || "sem resultados") + '</td><td class="r">' + (e.N ? e.pontuaram : "") +
       '</td><td class="r">' + (e.voltas || "") + '</td><td class="r">' + (e.cr == null ? "—" : e.cr.toFixed(1)) + "</td><td>" + esc(e.vencedor || "") +
@@ -207,9 +207,9 @@ export function iniciarEgr(raiz) {
         : "") + "</div>";
     }
     else {
-      h += '<div class="u-ox-auto"><table class="dtable"><thead><tr><th>#</th><th>Prova (edição de ' + ultimo + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
+      h += '<div class="eg-tabw"><table class="dtable eg-tab-m"><thead><tr><th>#</th><th>Prova (edição de ' + ultimo + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
       m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + x.c.esc + "</td><td>" + esc(x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(data2027(x.c.eleg.datas2027, x.e.nome)) + "</td><td>" + pill(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
-      h += '<tr><td></td><td colspan="7"><b>Quem jogasse estas ' + m.length + " provas a +" + st.niv + " somava " + fmtInt(tot) + " pontos e ficava hoje em " + lugarPorTotal(rk, tot) + ".º no ranking " + st.esc + " do EGR</b></td><td class=\"r\"><b>" + fmtInt(tot) + "</b></td></tr></tbody></table></div>";
+      h += '<tr class="eg-tot"><td></td><td colspan="7"><b>Quem jogasse estas ' + m.length + " provas a +" + st.niv + " somava " + fmtInt(tot) + " pontos e ficava hoje em " + lugarPorTotal(rk, tot) + ".º no ranking " + st.esc + " do EGR</b></td><td class=\"r\"><b>" + fmtInt(tot) + "</b></td></tr></tbody></table></div>";
       h += '<p class="pv-nota">Quando a mesma prova tem dois quadros nos mesmos dias, ou duas provas calham nos mesmos dias em 2027, conta só a que dá mais.' + (st.acima ? " Inclui as provas dos escalões acima." : "") + "</p>";
     }
 
@@ -222,7 +222,7 @@ export function iniciarEgr(raiz) {
       return typeof x === "string" ? d * x.localeCompare(y, "pt") : d * (x - y);
     });
     h += '<h3 class="h-sm section-title">Circuitos ' + st.esc + ' <span class="section-title-sub">' + L.length + "</span></h3>";
-    h += '<div class="u-ox-auto"><table class="dtable"><thead><tr>' + COLS.map(([k, t, cl]) => '<th class="eg-ord ' + (cl || "") + '" data-ord="' + k + '">' + t + (ord.k === k ? (ord.dir === "asc" ? " ▲" : " ▼") : "") + "</th>").join("") + "</tr></thead><tbody>";
+    h += '<div class="eg-tabw"><table class="dtable eg-tab-c"><thead><tr>' + COLS.map(([k, t, cl]) => '<th class="eg-ord ' + (cl || "") + '" data-ord="' + k + '">' + t + (ord.k === k ? (ord.dir === "asc" ? " ▲" : " ▼") : "") + "</th>").join("") + "</tr></thead><tbody>";
     for (const r of L) {
       const ab = abertos.has(r.c.chave);
       h += '<tr class="eg-circ' + (ab ? " eg-on" : "") + '" data-c="' + r.c.chave + '"><td><b>' + (ab ? "▾ " : "▸ ") + esc(r.nome) + "</b></td><td>" + esc(r.pais) + "</td><td>" + pill(r.c, hcpUsado(st)) + "</td><td>" + esc(r.datas) +

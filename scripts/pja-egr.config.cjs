@@ -619,8 +619,8 @@ const CIRCUITOS = [
  },
  {
   "chave": "irl_prov18",
-  "regex": "(Connacht|Leinster|Munster|Ulster).*U18|Wicklow Boys",
-  "nome": "Irlanda — provinciais U18 e Wicklow Boys",
+  "regex": "(Connacht|Leinster|Munster|Ulster).*U18",
+  "nome": "Irlanda — provinciais U18 (Connacht, Leinster, Munster, Ulster)",
   "pais": "Irlanda",
   "esc": "U18"
  },
@@ -647,8 +647,8 @@ const CIRCUITOS = [
  },
  {
   "chave": "de_inv",
-  "regex": "Planet Golf|GolfData24",
-  "nome": "Alemanha — Planet Golf Junior Invitational e GolfData24 Open",
+  "regex": "GolfData24",
+  "nome": "GolfData24 Open (German Junior Golf Tour)",
   "pais": "Alemanha",
   "esc": "U18"
  },
@@ -678,6 +678,20 @@ const CIRCUITOS = [
   "regex": "Catalunya",
   "nome": "Campionat de Catalunya U16/U18",
   "pais": "Espanha",
+  "esc": "U18"
+ },
+ {
+  "chave": "planet",
+  "regex": "Planet Golf",
+  "nome": "Planet Golf Junior Invitational",
+  "pais": "Alemanha",
+  "esc": "U18"
+ },
+ {
+  "chave": "wicklow",
+  "regex": "Wicklow Boys",
+  "nome": "Wicklow Boys",
+  "pais": "Irlanda",
   "esc": "U18"
  },
  {
@@ -1442,6 +1456,94 @@ const ELEGIBILIDADE = {
  "u21_outras": {
   "estado": "varia",
   "texto": "Provas nacionais, regionais e de clube (quase só pontuam os primeiros)."
+ },
+ "north_eng16": {
+  "estado": "condicao",
+  "texto": "Aberta a amadores de todas as nacionalidades; menos de 16 anos a 1 de Janeiro. HCP máx. 7,4. 72 buracos, corte aos 36. Em 2026 as inscrições fecharam um mês antes.",
+  "datas2027": "por publicar (2026: 26–28 Ago, Heswall)",
+  "hcp": 7.4
+ },
+ "midlands16": {
+  "estado": "nao",
+  "texto": "Só para jogadores de clubes filiados numa county union inglesa. Menos de 16 anos a 1 de Janeiro; HCP máx. 7,4; £80.",
+  "datas2027": "1–2 Abr, Hawkstone Park"
+ },
+ "irl_prov16": {
+  "estado": "condicao",
+  "texto": "Golf Ireland: estrangeiros entram sendo membros da sua federação (sócios do clube por onde se inscrevem). Menos de 16 anos a 1 de Janeiro; HCP máx. 14,0; lugares pelo HCP mais baixo no fecho (Leinster 120, Munster 132, Ulster 120). Em 2026 o Irish U16 foi ganho por um estrangeiro.",
+  "datas2027": "por publicar (2026: Munster 19 Jun, Ulster 6–7 Jul, Connacht 8–10 Jul)",
+  "hcp": 14.0
+ },
+ "irl_prov18": {
+  "estado": "condicao",
+  "texto": "Golf Ireland: estrangeiros entram sendo membros da sua federação (sócios do clube por onde se inscrevem). Menos de 18 anos a 1 de Janeiro; HCP máx. 7,0; lugares pelo HCP mais baixo no fecho (Leinster 132, Munster 150, Ulster 90).",
+  "datas2027": "por publicar",
+  "hcp": 7.0
+ },
+ "wicklow": {
+  "estado": "confirmar",
+  "texto": "Scratch cup de 72 buracos (Greystones). Condições de entrada não publicadas; em 2026 só jogaram irlandeses.",
+  "datas2027": "por publicar (2026: 10–11 Ago)"
+ },
+ "es_rank16": {
+  "estado": "nao",
+  "texto": "Ranking nacional da RFEG: a entrada é pelo 3.º melhor handicap em voltas designadas pela RFEG e pelas federações autonómicas (mínimo 3 voltas), sem excepção para quem vive no estrangeiro. Na prática só para quem joga em Espanha.",
+  "datas2027": "5–7 Fev Puntuable Juvenil (Real Guadalhorce) · Mar Ranking Cadete"
+ },
+ "dk16": {
+  "estado": "confirmar",
+  "texto": "Opens U16 dinamarqueses (DJGA Spring Open, Kokkedal U16 Boys Open, Dormy Elite Tour): condições para estrangeiros não publicadas; o Dormy Elite Tour é só para clubes dinamarqueses."
+ },
+ "it_vergnano": {
+  "estado": "confirmar",
+  "texto": "Trofeo Caffè Vergnano 1882 (La Mandria): regulamento não acessível. Nas provas jovens da federação italiana costumam entrar estrangeiros com cartão da sua federação e atestado médico desportivo; em 2026 não jogou nenhum.",
+  "datas2027": "por publicar (2026: 3–5 Jun)"
+ },
+ "it_asolo": {
+  "estado": "confirmar",
+  "texto": "Trofeo Rocca d'Asolo (Asolo GC): regulamento não acessível. Nas provas jovens da federação italiana costumam entrar estrangeiros com cartão da sua federação e atestado médico desportivo; em 2026 não jogou nenhum.",
+  "datas2027": "por publicar (2026: 24–25 Out)"
+ },
+ "south_eng": {
+  "estado": "confirmar",
+  "texto": "South of England Boys (U18): condições não publicadas; em 2026 jogaram 65 ingleses e 1 escocês.",
+  "datas2027": "por publicar (2026: 4–5 Ago, Sherborne e Yeovil)"
+ },
+ "yorkshire": {
+  "estado": "confirmar",
+  "texto": "Campeonato do condado; condições não publicadas (em 2026 só jogaram ingleses).",
+  "datas2027": "por publicar (2026: 28 Mai, Rotherham)"
+ },
+ "dk18": {
+  "estado": "condicao",
+  "texto": "Danish Junior International (Global Junior Golf): aberta a amadores sócios de um clube, com a assinatura GJG Core; 12–18 anos; HCP máx. rapazes 10; 84 lugares por ordem de chegada; DKK 1.645.",
+  "datas2027": "25–28 Mar, Esbjerg (fecha 25 Fev)",
+  "hcp": 10.0
+ },
+ "de_inv": {
+  "estado": "sim",
+  "texto": "German Junior Golf Tour: amadores nascidos depois de 1/1/2007, sócios de um clube reconhecido no país ou no estrangeiro; por ordem de chegada; HCP máx. não indicado. 239 €.",
+  "datas2027": "31 Mar–3 Abr, Berliner GC Stolper Heide"
+ },
+ "planet": {
+  "estado": "confirmar",
+  "texto": "Planet Golf Junior Invitational (GC Hannover): condições não publicadas; pelo nome e por um campo só de alemães, parece ser por convite.",
+  "datas2027": "por publicar (2026: 4–6 Ago)"
+ },
+ "sco_masters": {
+  "estado": "sim",
+  "texto": "Paul Lawrie Foundation: aceita estrangeiros (em 2026 jogaram alemães, um belga, um espanhol e um irlandês). HCP máx. de 2026 não publicado (2021: entre 6,4 e 9,4); havendo sorteio ficam os HCP mais baixos; até 18 wild cards; £60.",
+  "datas2027": "por publicar (2026: 5–7 Jun, Strathmore)"
+ },
+ "fr_u18": {
+  "estado": "nao",
+  "texto": "Championnat U18 Garçons: só nacionalidade francesa com licença ffgolf (regulamento de 2025).",
+  "datas2027": "por publicar (2026: Mar e Out)"
+ },
+ "cat": {
+  "estado": "nao",
+  "texto": "Só com licença da RFEG filiada na federação catalã ou licença de Andorra.",
+  "datas2027": "por publicar (2026: 2–4 Out, Fontanals)"
  }
 };
 
