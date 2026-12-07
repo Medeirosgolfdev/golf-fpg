@@ -192,6 +192,13 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
   Preço = `precoPorBuracos[9]` (13 €). SD com o CR/Slope de 9 buracos (`r9`). Na página, a
   pílula «9» ao lado dos metros e a nota da metade jogada. Sem fonte (07/12/2026): 6.º Norte
   (City Golfe — campo por confirmar) e a Final Nacional (local por anunciar).
+- **Pílula WAGR** (07/12/2026, ela, com o quadro do regulamento do Ranking Nacional 2027 —
+  «*Torneio Elegível para o WAGR»: «todos os que disser que contam para o wagr faz esse pill»):
+  `pillWAGR` usa a `p-rank` da app (em `PECAS`). «WAGR» (+ escalão, ex. «Sub 18», «15–23») quando
+  uma fonte de 2027 o diz — `wagr` + `wagrFonte` na prova ou no circuito (GJG e PJT: todas, 15–23;
+  RN: só Lisbon Cup, Yeatman e Mendes D'Almeida, com asterisco); «WAGR 2026» (`wagr2026`) quando
+  só a lista de torneios do WAGR (`wagr/wagr-events-list.json`) mostra que contou em 2026
+  (Absoluto, Clubes Solverde, Taça FPG, Nacional de Jovens, Miramar Junior Open). A análise diz a fonte.
 - **Ranking Nacional noutro campo**: sem edição no mesmo campo, `anterior` (regex do nome) vai à
   última edição noutro campo, e a página diz «Como na edição de {ano}, jogada noutro campo».
 - **Portugal Junior Tour**: o Morgado de Dez. 2026 tem as marcas lidas no draw da 1.ª volta do

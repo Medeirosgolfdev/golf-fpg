@@ -54,7 +54,20 @@ export function precoCurto(txt) {
 }
 /** O preço da linha e do cartão: o curto da prova, senão o tirado do texto. */
 function precoDe(p) { return p.precoCurto || precoCurto(p.preco); }
-function etiquetaWAGR(p) { return p.wagr ? '<span class="pv-local">WAGR' + (typeof p.wagr === "string" ? " " + esc(p.wagr) : "") + "</span>" : ""; }
+/** Pílula WAGR (a «p-rank» da app): «WAGR», «WAGR Sub 18», «WAGR 15–23» quando o regulamento
+ *  de 2027 o diz; «WAGR 2026» quando só a lista do WAGR mostra que contou em 2026. */
+export function pillWAGR(p) {
+  const pill = (txt, dica) => '<span class="p p-sm p-tourn p-rank" title="' + esc(dica) + '">' + esc(txt) + "</span>";
+  if (p.wagr) return pill("WAGR" + (typeof p.wagr === "string" ? " " + p.wagr : ""), p.wagrFonte || "Conta para o WAGR");
+  if (p.wagr2026) return pill("WAGR 2026", "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz");
+  return "";
+}
+/** A frase da análise: de onde vem o WAGR. */
+function notaWAGR(p) {
+  if (p.wagr) return (p.wagrFonte || "Conta para o WAGR") + ".";
+  if (p.wagr2026) return "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz.";
+  return "";
+}
 
 /** O que falta ao green em cada pancada, com a distância do drive e da 2.ª pancada. */
 export function faltaAoGreen(metros, par, drive, segunda) {
@@ -283,7 +296,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
         '<span class="pv-data"><b>' + d.getDate() + (p.fim !== p.ini ? "–" + f.getDate() : "") + "</b><span>" + MES_C[d.getMonth()] + (f.getMonth() !== d.getMonth() ? "–" + MES_C[f.getMonth()] : "") + "</span>" +
         '<span class="pv-dia' + (domingo ? " pv-dom" : "") + '"' + (domingo ? ' title="Prova de uma volta ao domingo"' : "") + ">" + diasDaSemana(p.ini, p.fim) + "</span></span>";
       h += '<span class="pv-meio"><span class="pv-nome">' + esc(p.nome) + "</span>" +
-        '<span class="pv-tags">' + pillCirc(p, circ) + etiquetaNivel(p) + etiquetaWAGR(p) + pillVoltas(p.semDatas ? p.voltas2026 : p.voltas) +
+        '<span class="pv-tags">' + pillCirc(p, circ) + etiquetaNivel(p) + pillWAGR(p) + pillVoltas(p.semDatas ? p.voltas2026 : p.voltas) +
         ' <span class="pv-local">' + esc(p.local) + (p.regiao ? " · " + esc(p.regiao) : "") + "</span></span>" +
         (precoDe(p) ? '<span class="pv-resumo">' + esc(precoDe(p)) + "</span>" : "") + "</span>";
       h += '<span class="pv-escs">' + escalaoMarcas(p) + "</span>";
@@ -338,6 +351,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     links.push('<button type="button" class="pv-copiar-prova" data-copiar>🔗 Copiar o link desta prova</button>');
     h += '<div class="pv-links">' + links.filter(Boolean).join('<span class="pv-sep">·</span>') + "</div>";
     if (p.aviso) h += '<div class="notice notice-warn">⚠️ ' + esc(p.aviso) + "</div>";
+    if (notaWAGR(p)) h += '<p class="pv-nota">' + pillWAGR(p) + " " + esc(notaWAGR(p)) + "</p>";
     if ((p.regulamento && p.regulamento.ano && p.regulamento.ano < 2027) || p.refRegulamento) h += '<p class="pv-nota">Os textos abaixo vêm dos Termos de Competição de 2026; os de 2027 ainda não foram publicados.</p>';
 
     const kpi = (lbl, val, sub) => '<div class="kpi"><div class="kpi-lbl">' + lbl + '</div><div class="kpi-val pv-kpi-val">' + val + "</div>" + (sub ? '<div class="kpi-sub">' + sub + "</div>" : "") + "</div>";

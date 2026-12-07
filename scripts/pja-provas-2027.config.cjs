@@ -149,6 +149,7 @@ const CIRCUITOS = {
   gjg: {
     nome: "Global Junior Golf",
     regulamento: null,
+    wagr: "15–23", wagrFonte: "Global Junior Golf: as classes 15–18 e 19–23 contam para o WAGR; a U14 só quando joga das mesmas marcas",
     quem: "Circuito internacional Global Junior Golf, pontuável para o WAGR. Escalões U14 (12 a 14 anos), 15–18 e 19–23. É preciso ser membro da GJG e de um clube registado.",
     formato: "54 buracos em stroke play (18 por dia), com volta de treino na véspera.",
     inscricao: "Na conta de jogador da GJG; confirmação até 3 dias antes. A taxa paga-se ao clube anfitrião.",
@@ -171,6 +172,7 @@ const CIRCUITOS = {
   pjt: {
     nome: "Portugal Junior Tour",
     regulamento: null,
+    wagr: "15–23", wagrFonte: "Portugal Junior Tour: a classificação geral (15 a 23 anos) conta para o WAGR; os Sub-14 só para o EGR",
     quem: "Circuito Portugal Junior Tour 2026/27. Classificação geral dos 15 aos 23 anos, que conta para o WAGR; os Sub-14 jogam uma competição à parte, que só conta para o EGR. Handicap máximo: 10,0 na geral e 18,0 no Sub-14. Prémios U23, U18, U16 e U14.",
     formato: "54 buracos em stroke play (18 por dia), com volta de treino oficial na véspera.",
     preco: "275 € por prova: volta de treino oficial, 3 voltas, course guide, 2 fichas de bolas por dia, trolley manual e fruta/água. Desistência até 2 semanas antes do treino: devolvem 50%.",
@@ -228,7 +230,7 @@ const PROVAS = [
     links: [{ url: UP + "2024/03/kendall.pdf", rotulo: "Regulamento da prova (sem ano; o último que a FPG tem, de Mar/2024)" }],
     formato: "3 dias, segundo a página da prova na FPG (alterada a 04/12/2026); formato de 2027 por publicar.",
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 23–25 de Abril (3 dias; antes dizia 23–24). O calendário geral da FPG (actualizado a 17/11/2026) indica 24–25 de Abril." },
-  { circ: "rn", nivel: "B", nome: "Lisbon Cup", wagr: true, ini: "2027-05-14", fim: "2027-05-16", campo: "lisbon-sports-club", local: "Lisbon Sports Club", link: FPG + "110o-lisbon-cup/", anterior: "lisbon cup",
+  { circ: "rn", nivel: "B", nome: "Lisbon Cup", wagr: true, wagrFonte: "Regulamento do Ranking Nacional BPI 2027: torneio elegível para o WAGR (assinalado com *)", ini: "2027-05-14", fim: "2027-05-16", campo: "lisbon-sports-club", local: "Lisbon Sports Club", link: FPG + "110o-lisbon-cup/", anterior: "lisbon cup",
     regulamento: { url: UP + "2025/09/TERMOSDECOMPETICAOLISBONCUP2026.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
     quem: "Em 2026: índice de handicap até 17,1 (homens) e 16,0 (senhoras); até 40 vagas para quem não é sócio do Lisbon Sports Club.",
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 14–16 de Maio (antes dizia 15–16), como o calendário geral da FPG.",
@@ -239,10 +241,10 @@ const PROVAS = [
     marcas: TODOS("Brancas", "Vermelhas"), marcasFonte: "Termos de Competição 2026", marcasFonteCurta: "Marcas do regulamento 2026" },
   { circ: "rn", nivel: "B", nome: "Aberto do Estoril", ini: "2027-05-29", fim: "2027-05-30", campo: "estoril", local: "Clube de Golf do Estoril", link: FPG + "torneio-aberto-do-estoril-2/", anterior: "estoril",
     links: [{ url: UP + "2024/03/2024_Torn.-Aberto-do-Estoril.pdf", rotulo: "Regulamento de 2024 (o último que a FPG tem)" }] },
-  { circ: "rn", nivel: "B", nome: "Taça RS Yeatman", wagr: true, ini: "2027-06-18", fim: "2027-06-20", campo: "miramar", local: "CG Miramar", link: FPG + "taca-rs-yeatman-miramar-3/", anterior: "yeatman",
+  { circ: "rn", nivel: "B", nome: "Taça RS Yeatman", wagr: true, wagrFonte: "Regulamento do Ranking Nacional BPI 2027: torneio elegível para o WAGR (assinalado com *)", ini: "2027-06-18", fim: "2027-06-20", campo: "miramar", local: "CG Miramar", link: FPG + "taca-rs-yeatman-miramar-3/", anterior: "yeatman",
     links: [{ url: UP + "2024/03/regtaca-r-s-yeatman2024_1204.pdf", rotulo: "Termos de Competição de 2024 (os últimos que a FPG tem)" }],
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 18–20 de Junho (antes dizia 19–20), como o calendário geral da FPG." },
-  { circ: "rn", nivel: "B", nome: "Taça Mendes D'Almeida", wagr: true, ini: "2027-08-13", fim: "2027-08-14", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "taca-mendes-dalmeida-3/", anterior: "mendes d",
+  { circ: "rn", nivel: "B", nome: "Taça Mendes D'Almeida", wagr: true, wagrFonte: "Regulamento do Ranking Nacional BPI 2027: torneio elegível para o WAGR (assinalado com *)", ini: "2027-08-13", fim: "2027-08-14", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "taca-mendes-dalmeida-3/", anterior: "mendes d",
     links: [{ url: UP + "2024/03/Regulamento-Mendes-D%C2%B4almeida.pdf", rotulo: "Regulamento da prova (sem ano; o último que a FPG tem, de Mar/2024)" }],
     formato: "2 dias, segundo a página da prova na FPG (alterada a 04/12/2026); formato de 2027 por publicar.",
     aviso: "Datas alteradas pela FPG a 04/12/2026: a página da prova passou a 13–14 de Agosto (2 dias; antes dizia 14–15). O calendário geral da FPG (actualizado a 17/11/2026) indica 13–15 de Agosto." },
@@ -287,19 +289,19 @@ const PROVAS = [
 
   // As outras provas do Ranking Nacional BPI 2027 com data no calendário da FPG (pedido dela a 04/12/2026:
   // «todas as provas do ranking deveriam aparecer lá, e com o nível»). Sem regulamento de 2027 ainda.
-  { circ: "rn", nivel: "A", nome: "Campeonato Nacional Absoluto", ini: "2027-06-10", fim: "2027-06-13", campo: "royal-obidos", local: "Royal Óbidos", anterior: "campeonato nacional absoluto", link: FPG + "campeonato-nacional-absoluto-royal-obidos/",
+  { circ: "rn", nivel: "A", nome: "Campeonato Nacional Absoluto", wagr2026: "Campeonato Nacional Absoluto KIA, 4–7 Jun 2026", ini: "2027-06-10", fim: "2027-06-13", campo: "royal-obidos", local: "Royal Óbidos", anterior: "campeonato nacional absoluto", link: FPG + "campeonato-nacional-absoluto-royal-obidos/",
     nivelNota: "Em 2027 com o patrocínio Lexus.",
     quem: "Escalão absoluto. Regulamento de 2027 por publicar." },
-  { circ: "rn", nivel: "C", nome: "Campeonato Nacional de Clubes – Solverde", ini: "2027-09-08", fim: "2027-09-11", campo: "oporto", local: "Oporto GC", anterior: "nacional de clubes solverde", link: FPG + "campeonato-nacional-de-clubes-solverde-oporto/",
+  { circ: "rn", nivel: "C", nome: "Campeonato Nacional de Clubes – Solverde", wagr2026: "Campeonato Nacional de Clubes Solverde, 28 Ago 2026", ini: "2027-09-08", fim: "2027-09-11", campo: "oporto", local: "Oporto GC", anterior: "nacional de clubes solverde", link: FPG + "campeonato-nacional-de-clubes-solverde-oporto/",
     nivelNota: "Conta só a fase de stroke play.",
     quem: "Equipas dos clubes. Regulamento de 2027 por publicar." },
-  { circ: "rn", nivel: "A", nome: "Taça da Federação Portuguesa de Golfe – BPI", ini: "2027-10-07", fim: "2027-10-10", campo: "santo-estevao-golf", local: "Santo Estêvão", anterior: "ta[cç]a da federa[cç][aã]o portuguesa", link: FPG + "taca-da-federacao-portuguesa-de-golfe-bpi-tba/",
+  { circ: "rn", nivel: "A", nome: "Taça da Federação Portuguesa de Golfe – BPI", wagr2026: "Portuguese Federation Cup – BPI, 3 Out 2026", ini: "2027-10-07", fim: "2027-10-10", campo: "santo-estevao-golf", local: "Santo Estêvão", anterior: "ta[cç]a da federa[cç][aã]o portuguesa", link: FPG + "taca-da-federacao-portuguesa-de-golfe-bpi-tba/",
     nivelNota: "A fase de stroke play conta também, à parte, no Nível C (125 pontos ao 1.º).",
     quem: "Escalão absoluto. Regulamento de 2027 por publicar.",
     formato: "4 dias, segundo o calendário da FPG; em 2026 foi stroke play e match play. Formato de 2027 por publicar." },
 
   // ── Nacionais de jovens ──
-  { circ: "nac", nome: "Campeonato Nacional de Clubes Sub 14 & Sub 18", wagr: "Sub 18", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-03-23", fim: "2027-03-25", campo: "montado", local: "Montado Golf Resort", link: FPG + "campeonato-nacional-de-clubes-sub14-sub-18-montado/",
+  { circ: "nac", nome: "Campeonato Nacional de Clubes Sub 14 & Sub 18", wagr: "Sub 18", wagrFonte: "Termos de Competição 2026: o Sub 18 conta para o WAGR", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-03-23", fim: "2027-03-25", campo: "montado", local: "Montado Golf Resort", link: FPG + "campeonato-nacional-de-clubes-sub14-sub-18-montado/",
     regulamento: { url: UP + "2025/09/Campeonato-Nacional-de-Clubes-Sub-14-Sub-18-2026.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
     quem: "Equipas de clube: 4 jogadores amadores e 1 suplente facultativo (podem ser mistas). No regulamento de 2026: Sub-14 — «jogadores nascidos até 2012»; Sub-18 — «jogadores nascidos até 2008». Até 2 equipas por clube e escalão; os jogadores têm de ter como clube de filiação o clube que representam.",
     formato: "54 buracos em stroke play (18 por dia); em cada dia contam os 3 melhores resultados da equipa. Máximo de 10 pancadas por buraco.",
@@ -320,7 +322,7 @@ const PROVAS = [
     inscricao: "Online, na página da FPG; em 2026 fechavam na segunda-feira da semana da prova, às 12:00.",
     regras: ["Até 108 jogadores (18 homens e 18 senhoras por categoria)."],
     marcas: TODOS("Amarelas", "Vermelhas"), marcasFonte: "Termos de Competição 2026", marcasFonteCurta: "Marcas do regulamento 2026" },
-  { circ: "nac", nome: "Campeonato Nacional de Jovens", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-04-30", fim: "2027-05-02", campo: "troia-golf", local: "Troia Golf", link: FPG + "campeonato-nacional-de-jovens-sub10-12-14-16-18-tbc/",
+  { circ: "nac", nome: "Campeonato Nacional de Jovens", wagr2026: "Campeonato Nacional de Jovens, 1 Mai 2026", voltas: 3, voltasFonte: "Termos 2026", ini: "2027-04-30", fim: "2027-05-02", campo: "troia-golf", local: "Troia Golf", link: FPG + "campeonato-nacional-de-jovens-sub10-12-14-16-18-tbc/",
     aviso: "O calendário da FPG põe o campeonato em Tróia; a página da prova ainda diz «TBA».",
     regulamento: { url: UP + "2025/09/Campeonato_Nacional_de_Jovens_Sub18-a-Sub-10.pdf", rotulo: "Termos de Competição 2026", ano: 2026 },
     quem: "Sub 18, Sub 16, Sub 14, Sub 12 e Sub 10, com índice de handicap máximo de 9,0 · 12,0 · 16,0 · 36,0 · 50,0. Os Sub 14, Sub 12 e Sub 10 têm de ter jogado e acabado pelo menos 3 torneios Drive Challenge ou Drive Tour nos últimos 12 meses (ou o Campeonato Nacional de Jovens).",
@@ -336,13 +338,13 @@ const PROVAS = [
   // O Miramar já tem data em 2027 (calendário FPG); os outros entram sem datas, um
   // de cada vez («quero uma entrada para cada um destes torneios»), com o campo de
   // 2026 e as marcas de cada escalão lidas nos cartões.
-  { circ: "pja", nome: "Miramar Junior Open", ini: "2027-08-25", fim: "2027-08-27", campo: "miramar", local: "CG Miramar", link: FPG + "miramar-junior-open-2/",
+  { circ: "pja", nome: "Miramar Junior Open", wagr2026: "Miramar Junior Open U25, 19 Ago 2026", ini: "2027-08-25", fim: "2027-08-27", campo: "miramar", local: "CG Miramar", link: FPG + "miramar-junior-open-2/",
     anteriorEscalao: "miramar intern", voltas: 3, formato: "Em 2026 (Miramar Internacional Open U25): 3 voltas de stroke play.",
     quem: "Torneio que contou para o ranking PJA em 2026 (como Miramar Internacional Open U25). Regulamento de 2027 por publicar." },
   // Datas do cartaz de 2027 (Instagram greatgolf_, mandado por ela a 30/11/2026): 29–31 Jul, Vilamoura, Sub 12 / Sub 14 e WAGR.
   { circ: "pja", nome: "Greatgolf Junior Open", substitui: "Greatgolf Junior Open", ini: "2027-07-29", fim: "2027-07-31", campo: "vilamoura-laguna", local: "Vilamoura",
     link: FPG + "great-golf-junior-open-2026-laguna-golf-vilamoura/", linkRotulo: "Página da edição de 2026 na FPG",
-    anteriorEscalao: "greatgolf", voltas: 3, voltasFonte: "como em 2026", wagr: true,
+    anteriorEscalao: "greatgolf", voltas: 3, voltasFonte: "como em 2026", wagr: true, wagrFonte: "Cartaz de 2027: uma classificação conta para o WAGR",
     quem: "Com a Fundação Luís Figo: classificações Sub 12, Sub 14 e uma classificação que conta para o WAGR (cartaz de 2027). Contou para o ranking PJA em 2026. Regulamento de 2027 por publicar.",
     formato: "Em 2026: 3 voltas de stroke play.",
     aviso: "O cartaz de 2027 diz só «Vilamoura»; em 2026 jogou-se no Laguna, que é o campo mostrado aqui até a organização confirmar." },

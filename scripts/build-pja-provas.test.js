@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
 import { EVENTS } from "../src/data/calendarEvents";
-import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves } from "../ranking-pja/provas.mjs";
+import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves, pillWAGR } from "../ranking-pja/provas.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-provas.js");
@@ -183,6 +183,35 @@ describe("pja-provas-2027.config — Drive Challenge com campo", () => {
   const SEM = ["Final Nacional Drive Challenge", "6.º Torneio Drive Challenge Norte"];
   it.each(PROVAS.filter((p) => p.circ === "dc" && !SEM.includes(p.nome)).map((p) => [p.nome, p]))("%s", (_, p) => {
     expect(p.dcCampo || p.campo).toBeTruthy();
+  });
+});
+
+describe("pja-provas-2027.config — WAGR", () => {
+  // Ela, 07/12/2026 (quadro do regulamento do Ranking Nacional 2027, «* Torneio Elegível para
+  // o WAGR»): «todos os que disser que contam para o wagr faz esse pill».
+  const conta = (p) => p.wagr || CIRCUITOS[p.circ].wagr;
+  it("as três do regulamento do Ranking Nacional 2027, com a fonte", () => {
+    const rn = PROVAS.filter((p) => p.circ === "rn" && p.wagr).map((p) => p.nome).sort();
+    expect(rn).toEqual(["Lisbon Cup", "Taça Mendes D'Almeida", "Taça RS Yeatman"]);
+    for (const p of PROVAS.filter((x) => x.circ === "rn" && x.wagr)) expect(p.wagrFonte).toMatch(/2027/);
+  });
+  it("Kendall e Estoril não (sem asterisco no regulamento)", () => {
+    for (const n of ["Taça Kendall", "Aberto do Estoril"]) expect(conta(PROVAS.find((p) => p.nome === n))).toBeFalsy();
+  });
+  it("todas as do GJG e do PJT (15–23), nenhuma do Drive", () => {
+    for (const p of PROVAS.filter((x) => x.circ === "gjg" || x.circ === "pjt")) expect(conta(p)).toBe("15–23");
+    for (const p of PROVAS.filter((x) => ["dt", "dc", "cpg"].includes(x.circ))) expect(conta(p) || p.wagr2026).toBeFalsy();
+  });
+  it("as que contaram em 2026 dizem-no à parte", () => {
+    for (const n of ["Campeonato Nacional Absoluto", "Campeonato Nacional de Jovens", "Miramar Junior Open"])
+      expect(PROVAS.find((p) => p.nome === n).wagr2026).toMatch(/2026/);
+  });
+  it("pílula da página", () => {
+    expect(pillWAGR({ wagr: true, wagrFonte: "Regulamento 2027" })).toContain(">WAGR<");
+    expect(pillWAGR({ wagr: "Sub 18" })).toContain(">WAGR Sub 18<");
+    expect(pillWAGR({ wagr2026: "Nacional, 2026" })).toContain(">WAGR 2026<");
+    expect(pillWAGR({ wagr: true })).toContain("p-rank");
+    expect(pillWAGR({})).toBe("");
   });
 });
 

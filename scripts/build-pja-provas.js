@@ -757,7 +757,11 @@ async function montar() {
       id: p.circ + "-" + p.ini + "-" + slug(p.nome),
       circ: p.circ,
       nome: p.nome,
-      wagr: p.wagr || false,
+      // WAGR: o que o regulamento/termos de 2027 dizem (prova ou circuito inteiro) e, à parte,
+      // as que contaram em 2026 na lista de torneios do próprio WAGR.
+      wagr: p.wagr || circ.wagr || false,
+      wagrFonte: p.wagrFonte || circ.wagrFonte || null,
+      wagr2026: p.wagr2026 || null,
       ini: p.ini, fim: p.fim, dias, voltas, voltasFonte,
       // Buracos por volta quando não são 18 (Drive Challenge: 9, pelos cartões da edição anterior).
       buracos,

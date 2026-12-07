@@ -29,7 +29,7 @@ const ESCOPO = "body"; // a página toda (ranking e provas) com o aspecto da app
 const PECAS = [
   // pílulas: base, torneio, voltas, buracos, escalões, marca
   "p", "p-sm", "p-tourn", "p-round", "p-round-2", "p-round-3", "p-round-4", "hb", "hb9", "hb18",
-  "p-sub10", "p-sub12", "p-sub14", "p-sub16", "p-sub18", "p-sub21", "p-senior", "p-tee", "p-tee-txt", "tee-bd-claro",
+  "p-sub10", "p-sub12", "p-sub14", "p-sub16", "p-sub18", "p-sub21", "p-senior", "p-tee", "p-tee-txt", "tee-bd-claro", "p-rank",
   // filtros (FilterPillRow / FilterPills) e separadores (TabRow)
   "tourn-tab", "tourn-tab-sm", "tourn-tab-muted", "filter-pill-row", "escalao-pills", "fp-pills",
   "segmented-toggle", "seg-btn", "seg-label", "seg-count", "seg-sm",
