@@ -10,7 +10,7 @@ export const ESCS = ["U14", "U16", "U18", "U21"];
 const EST = { sim: "Aberta", condicao: "Com limite", nao: "Fechada", selecao: "Só selecção", confirmar: "Por confirmar", varia: "Várias" };
 const MES_C = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 export const NIVEIS = [0, 3, 6, 9, 12, 15];
-const OMISSAO = { esc: "U14", niv: 12, hcp: null, acima: true, so: false };
+const OMISSAO = { esc: "U14", niv: 12, hcp: null, acima: false, so: false }; // por omissão só o escalão escolhido (ela, 07/12: «no U14 estás a mostrar provas U18»)
 
 /* ---------- utilitários (puros, testados) ---------- */
 export function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
@@ -99,7 +99,7 @@ export function melhores(D, st) {
   return out;
 }
 
-/** «#egr?esc=U16&niv=9&hcp=6.4&acima=0&so=1» → estado. */
+/** «#egr?esc=U16&niv=9&hcp=6.4&acima=1&so=1» → estado. */
 export function lerEndereco(h) {
   const st = { ...OMISSAO };
   const m = /^#egr\??(.*)$/.exec(h || "");
@@ -109,7 +109,7 @@ export function lerEndereco(h) {
     if (k === "esc" && ESCS.includes(v)) st.esc = v;
     if (k === "niv" && v !== "" && NIVEIS.includes(+v)) st.niv = +v;
     if (k === "hcp" && v !== "" && !isNaN(+v)) st.hcp = +v;
-    if (k === "acima") st.acima = v !== "0";
+    if (k === "acima") st.acima = v === "1";
     if (k === "so") st.so = v === "1";
   }
   return st;
@@ -119,7 +119,7 @@ export function escreverEndereco(st) {
   if (st.esc !== OMISSAO.esc) q.push("esc=" + st.esc);
   if (st.niv !== OMISSAO.niv) q.push("niv=" + st.niv);
   if (st.hcp != null) q.push("hcp=" + st.hcp);
-  if (!st.acima) q.push("acima=0");
+  if (st.acima) q.push("acima=1");
   if (st.so) q.push("so=1");
   return "#egr" + (q.length ? "?" + q.join("&") : "");
 }
@@ -180,7 +180,7 @@ export function iniciarEgr(raiz) {
     h += botoes("Escalão:", "data-esc", ESCS.map((e) => [e, e + ' <span class="muted">' + D.escaloes[e].idades + "</span>"]), st.esc);
     h += botoes("Nível:", "data-niv", D.niveis.map((n) => [n, "+" + n]), st.niv);
     h += '<div class="filter-pill-row"><span class="muted eg-rot">Handicap:</span><input type="text" inputmode="decimal" class="eg-hcp" id="eg-hcp" placeholder="= nível" value="' + (st.hcp == null ? "" : st.hcp) + '">' +
-      '<button type="button" class="tourn-tab tourn-tab-sm' + (st.acima ? " active" : "") + '" data-acima="1">Jogar acima do escalão</button>' +
+      '<button type="button" class="tourn-tab tourn-tab-sm' + (st.acima ? " active" : "") + '" data-acima="1">Incluir provas dos escalões acima</button>' +
       '<button type="button" class="tourn-tab tourn-tab-sm' + (st.so ? " active" : "") + '" data-so="1">Só onde pode entrar</button></div>';
 
     h += '<ul class="eg-regras muted">' +

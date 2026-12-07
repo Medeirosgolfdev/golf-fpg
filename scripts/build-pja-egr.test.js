@@ -128,10 +128,10 @@ describe("ranking-pja/egr.mjs", () => {
   });
 
   it("endereço: ler e escrever dão a volta; valores fora da lista ficam no de omissão", () => {
-    const st = { esc: "U16", niv: 9, hcp: 6.4, acima: false, so: true };
-    expect(escreverEndereco(st)).toBe("#egr?esc=U16&niv=9&hcp=6.4&acima=0&so=1");
+    const st = { esc: "U16", niv: 9, hcp: 6.4, acima: true, so: true };
+    expect(escreverEndereco(st)).toBe("#egr?esc=U16&niv=9&hcp=6.4&acima=1&so=1");
     expect(lerEndereco(escreverEndereco(st))).toEqual(st);
-    expect(lerEndereco("#egr")).toEqual({ esc: "U14", niv: 12, hcp: null, acima: true, so: false });
+    expect(lerEndereco("#egr")).toEqual({ esc: "U14", niv: 12, hcp: null, acima: false, so: false });
     expect(escreverEndereco(lerEndereco("#egr"))).toBe("#egr");
     expect(lerEndereco("#egr?esc=U99&niv=7")).toMatchObject({ esc: "U14", niv: 12 });
   });

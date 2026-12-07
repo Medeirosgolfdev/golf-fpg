@@ -248,7 +248,7 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
 ## Separador «🇪🇺 Fáceis de pontuar no European» (07/12/2026)
 
 Pedido dela, 07/12/2026: «um separador chamado provas "faceis de pontuar para o european"… para
-cada escalao (u14, u16 e u18 e u21)». Endereço `#egr?esc=U16&niv=9&hcp=6.4&acima=0&so=1`.
+cada escalao (u14, u16 e u18 e u21)». Endereço `#egr?esc=U16&niv=9&hcp=6.4&acima=1&so=1`. Por omissão mostra só as provas do escalão escolhido; «Incluir provas dos escalões acima» junta as dos mais velhos (ela, 07/12: «no U14 estás a mostrar provas U18»).
 **Público e genérico**: o jogador escolhe escalão, nível (pancadas por volta acima do CR) e handicap;
 nunca se nomeia ninguém.
 
