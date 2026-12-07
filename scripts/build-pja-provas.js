@@ -89,11 +89,14 @@ function campoDoMaster(c) {
     const r = (t.ratings && t.ratings.holes18) || {};
     const sx = t.sex === "F" ? "F" : "M";
     if (!f.sexos[sx]) {
+      const r9 = (x) => (x && x.courseRating != null && x.slopeRating > 0 ? { cr: x.courseRating, slope: x.slopeRating } : null);
       f.sexos[sx] = {
         par: holes.map((h) => h.par || null),
         si: holes.map((h) => h.si || null),
         cr: r.courseRating != null ? r.courseRating : null,
         slope: r.slopeRating != null ? r.slopeRating : null,
+        // CR/Slope de cada metade (os torneios de 9 buracos do Drive Challenge)
+        r9: { "1-9": r9(t.ratings && t.ratings.holes9Front), "10-18": r9(t.ratings && t.ratings.holes9Back) },
       };
       f.sexos[sx].sdPar = sdDoPar(soma(f.sexos[sx].par.filter(Boolean)), f.sexos[sx].cr, f.sexos[sx].slope);
     }
@@ -119,6 +122,94 @@ function marcaNoCampo(campo, nome, sexo) {
   const outro = t.sexos[sexo === "M" ? "F" : "M"];
   const par = s ? soma(s.par.filter(Boolean)) : outro ? soma(outro.par.filter(Boolean)) : null;
   return { nome: t.nome, cor: t.cor || null, metros: t.metros, par, cr: s ? s.cr : null, slope: s ? s.slope : null, semRating: !s };
+}
+
+/* ── Drive Challenge: torneios de 9 buracos, marcas adaptadas ao campo ──
+ * Os Termos de 2027 dizem «9 ou 18 buracos» e deixam o clube adaptar as marcas.
+ * Os cartões das edições anteriores no mesmo campo dizem tudo: a marca de cada
+ * escalão, quantos buracos e quais (1–9 ou 10–18). (Mariana, 07/12/2026: «porquê
+ * é que não está a dizer as distâncias daquelas marcas? Temos isso tudo.») */
+const NOVES = { "1-9": [0, 9], "10-18": [9, 18] };
+
+/** «2º Torn. Drive Challenge…» → "2"; finais → "final-regional" / "final-nacional". */
+function ordemDC(nome) {
+  const s = String(nome || "");
+  if (/final\s+nacional/i.test(s)) return "final-nacional";
+  if (/\bfinal\b/i.test(s)) return "final-regional"; // «Final Drive Challenge Norte-Oporto» (2026) também
+  const m = s.match(/(\d+)\s*[ºo°.]/);
+  return m ? m[1] : null;
+}
+
+/** Que metade do campo (1–9 ou 10–18) bate, buraco a buraco, com um cartão de 9. */
+function noveDoCartao(tee, meters, tol = TOL_M) {
+  if (!tee || !Array.isArray(meters) || meters.length !== 9) return null;
+  let melhor = null;
+  for (const [k, [a, b]] of Object.entries(NOVES)) {
+    const m = tee.m.slice(a, b);
+    if (m.length !== 9 || !m.every((x, i) => x > 0 && Math.abs(x - meters[i]) <= tol)) continue;
+    const dif = soma(m.map((x, i) => Math.abs(x - meters[i])));
+    if (!melhor || dif < melhor.dif) melhor = { k, dif }; // metades iguais (campos de 9, ex. Miramar): fica a 1–9
+  }
+  return melhor ? melhor.k : null;
+}
+
+/** Uma marca de 9 buracos do campo: metros, par e CR/Slope dessa metade. */
+function marcaNove(campo, nome, sexo, nove) {
+  const base = marcaNoCampo(campo, nome, sexo);
+  if (!base || base.falta || !NOVES[nove]) return base;
+  const alvo = normTee(nome);
+  const t = campo.tees.find((x) => normTee(x.nome) === alvo && x.sexos[sexo]) || campo.tees.find((x) => normTee(x.nome) === alvo);
+  const [a, b] = NOVES[nove];
+  const s = t.sexos[sexo] || t.sexos[sexo === "M" ? "F" : "M"];
+  const r = t.sexos[sexo] && t.sexos[sexo].r9 ? t.sexos[sexo].r9[nove] : null;
+  const m = t.m.slice(a, b);
+  return { nome: t.nome, cor: t.cor || null, metros: m.every((x) => x > 0) ? soma(m) : null, par: s ? soma(s.par.slice(a, b).filter(Boolean)) : null,
+    cr: r ? r.cr : null, slope: r ? r.slope : null, semRating: !r, buracos: 9, noves: nove };
+}
+
+/**
+ * A edição anterior de um torneio do Drive Challenge no mesmo campo e região: a
+ * mais recente com a mesma ordem no circuito (2.º, Final Regional…) nas duas
+ * últimas épocas; senão, a mais recente. Devolve as provas (uma por escalão) desse dia.
+ */
+function edicaoDriveChallenge(p, torneios) {
+  const re = new RegExp(p.dcCampo, "i");
+  const reg = p.regiao ? String(p.regiao).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase() : null;
+  const eds = torneios.filter((t) => (t.series === "challenge" || /drive challenge/i.test(String(t.name || ""))) &&
+    re.test(String(t.campo || "")) && (!reg || String(t.region || "").toLowerCase() === reg) &&
+    String(t.date || "") < p.ini && /^sub\s*\d+/i.test(String(t.escalao || "")));
+  if (!eds.length) return null;
+  const limite = String(Number(p.ini.slice(0, 4)) - 2) + p.ini.slice(4);
+  const ordem = ordemDC(p.nome);
+  const mesmas = eds.filter((t) => ordemDC(t.name) === ordem && String(t.date) >= limite);
+  const data = (mesmas.length ? mesmas : eds).map((t) => String(t.date)).sort().pop();
+  const ed = eds.filter((t) => String(t.date) === data);
+  return { data, nome: ed[0].name, campoTxt: ed[0].campo, provas: ed };
+}
+
+/**
+ * As marcas de cada escalão (rapazes e raparigas) numa edição do Drive Challenge:
+ * a marca mais jogada, com os buracos do cartão. Sub 16 = Sub 18 (em 2027 não há Sub 16).
+ */
+function marcasDaEdicaoDC(ed, sexoDe) {
+  const out = {};
+  for (const t of ed.provas) {
+    const e = "sub" + String(t.escalao).replace(/\D+/g, "");
+    if (!["sub12", "sub14", "sub16", "sub18"].includes(e)) continue;
+    for (const pl of t.players || []) {
+      const sx = pl.fedCode ? sexoDe(String(pl.fedCode)) : null;
+      const r = (pl.roundScores || [])[0];
+      if (!sx || !r || !Array.isArray(r.meters) || r.meters.some((x) => !(x > 0))) continue;
+      const tee = pl.teeName || r.teeName;
+      const k = normTee(tee) + "|" + soma(r.meters);
+      const o = ((out[e + sx.toLowerCase()] ||= {})[k] ||= { tee, r, n: 0 });
+      o.n++;
+    }
+  }
+  const res = {};
+  for (const [k, o] of Object.entries(out)) res[k] = Object.values(o).sort((a, b) => b.n - a.n)[0];
+  for (const sx of ["m", "f"]) if (res["sub18" + sx]) res["sub16" + sx] = res["sub18" + sx];
+  return res;
 }
 
 /** Índice das marcas dos campos que interessam, para casar voltas pelos metros. */
@@ -370,14 +461,32 @@ async function montar() {
   const nomes = {};
   for (const fed of membros) if (players[fed] && players[fed].name) nomes[fed] = players[fed].name;
 
+  // Drive Challenge: a edição anterior no mesmo campo (`dcCampo`) diz o campo, as marcas e os buracos.
+  const edDC = new Map();
+  for (const p of PROVAS) {
+    if (p.circ !== "dc" || !p.dcCampo) continue;
+    const ed = edicaoDriveChallenge(p, torneios);
+    if (!ed && !p.campo) throw new Error("Drive Challenge sem edição anterior nem campo: " + p.nome + " (" + p.dcCampo + ")");
+    edDC.set(p, ed);
+  }
+  const campoDaProva = (p) => {
+    if (p.campo) return p.campo;
+    const ed = edDC.get(p);
+    if (!ed) return null;
+    const k = slug(ed.campoTxt);
+    if (!porKey.has(k)) throw new Error("campo do Drive Challenge que não está no master-courses.json: «" + ed.campoTxt + "» (" + p.nome + ") — pôr `campo` na config");
+    return k;
+  };
+
   // Campos das provas
   const campos = {};
   const semCampo = [];
   for (const p of PROVAS) {
-    if (!p.campo || campos[p.campo]) continue;
-    const c = porKey.get(p.campo);
-    if (!c) { semCampo.push(p.campo); continue; }
-    campos[p.campo] = campoDoMaster(c);
+    const key = campoDaProva(p);
+    if (!key || campos[key]) continue;
+    const c = porKey.get(key);
+    if (!c) { semCampo.push(key); continue; }
+    campos[key] = campoDoMaster(c);
   }
   if (semCampo.length) throw new Error("campos da config que não estão no master-courses.json: " + semCampo.join(", "));
 
@@ -434,6 +543,35 @@ async function montar() {
   const idx = indiceDeMarcas(campos);
   const { dif, refs, obs } = juntarProvas(torneios, idx, sexoDe, anteriores);
 
+  // Circuitos cujas marcas se lêem nos cartões do ano anterior (`observadoCircuito`):
+  // por campo e, somando todos os torneios, por escalão.
+  const obsCircuito = {};
+  for (const [ck, c] of Object.entries(CIRCUITOS)) {
+    const oc = c.observadoCircuito;
+    if (!oc) continue;
+    const re = new RegExp(oc.re, "i");
+    const ts = torneios.slice();
+    const ja = new Set(ts.map((t) => (t.ccode || "?") + "/" + t.tcode + "/" + t.date));
+    for (const f of fs.readdirSync(DATA).filter((x) => new RegExp(oc.ficheiros).test(x)).sort()) {
+      const d = lerJson(path.join(DATA, f), ilegiveis);
+      for (const t of (d && d.tournaments) || []) {
+        const k = (t.ccode || "?") + "/" + t.tcode + "/" + t.date;
+        if (!ja.has(k)) { ja.add(k); ts.push(t); }
+      }
+    }
+    if (ilegiveis.length) throw new Error("ficheiros ilegíveis — nada gravado:\n  " + ilegiveis.join("\n  "));
+    const sel = ts.filter((t) => re.test(String(t.name || "")) && String(t.date || "").startsWith(String(oc.ano)));
+    const porCampo = marcasPorEscalao(sel, idxTodos, sexoDe, nascDe);
+    const todos = {};
+    for (const porAno of Object.values(porCampo)) {
+      for (const [e, o] of Object.entries((porAno[oc.ano] || { esc: {} }).esc)) {
+        for (const [tee, n] of Object.entries(o)) (todos[e] ||= {})[tee] = (todos[e][tee] || 0) + n;
+      }
+    }
+    if (!Object.keys(todos).length) throw new Error("sem voltas casadas do " + oc.nome + " " + oc.ano + " (" + sel.length + " provas)");
+    obsCircuito[ck] = { ano: oc.ano, porCampo, todos };
+  }
+
   // Dados por campo: dificuldade, referências, jogadores do PJA
   for (const [key, c] of Object.entries(campos)) {
     c.dificuldade = {};
@@ -455,7 +593,9 @@ async function montar() {
     const circ = CIRCUITOS[p.circ];
     if (p.tipo === "pja2026") return null; // expandida a seguir, um torneio de cada vez
     const dias = diasEntre(p.ini, p.fim);
-    const campo = p.campo ? campos[p.campo] : null;
+    const campoKey = campoDaProva(p);
+    const campo = campoKey ? campos[campoKey] : null;
+    const ed = edDC.get(p) || null;
     const ficha = p.ficha ? fichas.find((f) => f && f.nome === p.ficha) : null;
     if (p.ficha && !ficha) throw new Error("ficha GJG não encontrada: " + p.ficha);
 
@@ -477,7 +617,7 @@ async function montar() {
     let preco = "preco" in p ? p.preco : circ.preco || null;
     if (!preco && circ.precoPorDias) preco = circ.precoPorDias[Math.min(dias, 3)] || null;
     if (!preco && ficha && !("preco" in p)) preco = precoDaFicha(ficha);
-    const precoCurto = "precoCurto" in p ? p.precoCurto : circ.precoCurto || (circ.precoPorDias ? circ.precoPorDias[Math.min(dias, 3)] : null) || null;
+    let precoCurto = "precoCurto" in p ? p.precoCurto : circ.precoCurto || (circ.precoPorDias ? circ.precoPorDias[Math.min(dias, 3)] : null) || null;
     // Voltas: só quando um regulamento ou a edição anterior as diz (no Ranking Nacional só se sabem os dias).
     const voltas = p.voltas || circ.voltas || (p.circ === "dt" ? dias : null);
     const voltasFonte = p.voltasFonte || circ.voltasFonte || null;
@@ -486,8 +626,71 @@ async function montar() {
     let marcas = {}, marcasFonte = p.marcasFonte || circ.marcasFonte || null;
     let marcasFonteCurta = p.marcasFonteCurta || circ.marcasFonteCurta || null;
     const cfg = p.marcas || circ.marcas || null;
-    const anterior = p.anterior ? marcasObservadas(obs[anteriorIdx.get(p.anterior) + "|" + p.campo]) : null;
-    if (ficha) {
+    let anterior = p.anterior ? marcasObservadas(obs[anteriorIdx.get(p.anterior) + "|" + p.campo]) : null;
+    // Sem edição anterior no mesmo campo: a mais recente noutro campo (as marcas pelo nome, a confirmar).
+    let anteriorCampo = null;
+    if (p.anterior && !anterior) {
+      const pre = anteriorIdx.get(p.anterior) + "|";
+      for (const [k, porAno] of Object.entries(obs)) {
+        if (!k.startsWith(pre)) continue;
+        const a = marcasObservadas(porAno);
+        const voltas = (x) => (x.M ? x.M.n : 0) + (x.F ? x.F.n : 0);
+        if (a && (!anterior || a.ano > anterior.ano || (a.ano === anterior.ano && voltas(a) > voltas(anterior)))) { anterior = a; anteriorCampo = campos[k.slice(pre.length)].nome; }
+      }
+      if (anterior) anterior.campo = anteriorCampo;
+    }
+    let buracos = p.circ === "dc" && /final nacional/i.test(p.nome) ? 18 : null;
+    if (p.circ === "dc" && campo) {
+      // As marcas e os buracos da edição anterior no mesmo campo (cartões); o que lá
+      // faltar, a marca dos Termos na mesma metade do campo.
+      const obsDC = ed ? marcasDaEdicaoDC(ed, sexoDe) : {};
+      const nove0 = p.noves || null;
+      const novesVistas = new Set();
+      for (const k of KEYS) {
+        const sx = k.endsWith("f") ? "F" : "M";
+        const o = obsDC[k];
+        if (o) {
+          const n9 = o.r.meters.length === 9;
+          const tee = campo.tees.find((t) => normTee(t.nome) === normTee(o.tee) && Math.abs(t.metros - (n9 ? 0 : soma(o.r.meters))) <= (n9 ? Infinity : 90));
+          const nove = n9 ? (p.noves || noveDoCartao(tee, o.r.meters)) : null;
+          if (nove) {
+            novesVistas.add(nove);
+            marcas[k] = { ...marcaNove(campo, o.tee, sx, nove), n: o.n };
+          } else {
+            // O cartão da prova não bate buraco a buraco com o do campo (o clube mexeu nas
+            // marcas): ficam os números do cartão da prova; a metade, se bater de perto (30 m).
+            marcas[k] = { nome: nomeTee(o.tee), cor: tee ? tee.cor : null, metros: soma(o.r.meters), par: soma((o.r.pars || []).filter(Boolean)) || null,
+              cr: o.r.courseRating != null ? o.r.courseRating : null, slope: o.r.slope || null, buracos: o.r.meters.length,
+              noves: n9 ? noveDoCartao(tee, o.r.meters, 30) : null, cartao: true, n: o.n };
+          }
+        } else marcas[k] = null;
+      }
+      const nove = nove0 || (novesVistas.size === 1 ? [...novesVistas][0] : null);
+      for (const k of KEYS) {
+        if (marcas[k] || !cfg || !cfg[k]) continue;
+        const sx = k.endsWith("f") ? "F" : "M";
+        const m = nove ? marcaNove(campo, cfg[k], sx, nove) : marcaNoCampo(campo, cfg[k], sx);
+        // Sem edição anterior: 9 buracos, mas não se sabe quais — os metros das duas metades.
+        if (m && !m.falta && !nove) {
+          const t = campo.tees.find((x) => normTee(x.nome) === normTee(cfg[k]));
+          marcas[k] = { nome: m.nome, cor: m.cor, metros: null, buracos: 9, noves: null, metros9: [soma(t.m.slice(0, 9).filter(Boolean)), soma(t.m.slice(9).filter(Boolean))] };
+        } else marcas[k] = m ? { ...m, termos: true } : null;
+      }
+      buracos = 9;
+      // Drive Challenge: 13 € a 9 buracos, 26 € a 18 (Termos 2027).
+      if (circ.precoPorBuracos && !("precoCurto" in p)) precoCurto = circ.precoPorBuracos[buracos] || precoCurto;
+      const data = ed ? ed.data.slice(8, 10) + "/" + ed.data.slice(5, 7) + "/" + ed.data.slice(0, 4) : null;
+      if (ed) {
+        marcasFonte = "Marcas e buracos jogados por cada escalão no torneio de " + data + " neste campo (" + ed.nome.replace(/\s*[-–]\s*Sub\s*\d+\s*$/i, "") +
+          "), lidos nos cartões da FPG" + (nove0 ? "; a FPG anuncia os buracos " + nove0.replace("-", " a ") + ", com os metros do cartão do campo" : "") +
+          ". Os Termos de 2027 deixam o clube adaptar as marcas ao campo";
+        marcasFonteCurta = "Marcas jogadas a " + data;
+        if (!p.formato) formato = "Stroke play de 9 buracos (resultado máximo de 10 pancadas por buraco), como no torneio de " + data + " neste campo; os Termos de 2027 dizem 9 ou 18 buracos, sem dizer que escalão joga quantos.";
+      } else {
+        marcasFonte = "Termos de Competição 2027. Não há Drive Challenge anterior neste campo: os 9 buracos do torneio ainda não se sabem, ficam os metros das duas metades (1–9 / 10–18)";
+        marcasFonteCurta = "Marcas do regulamento 2027 · metros dos buracos 1–9 / 10–18";
+      }
+    } else if (ficha) {
       const fm = marcasDaFicha(ficha);
       // Os números da ficha são os da prova; os buracos vêm do cartão do campo.
       // Se o cartão do campo der outro total, diz-se (metrosCampo).
@@ -519,8 +722,31 @@ async function montar() {
         const o = anterior[k.endsWith("f") ? "F" : "M"];
         marcas[k] = o ? marcaNoCampo(campo, o.tee, k.endsWith("f") ? "F" : "M") : null;
       }
-      marcasFonte = `Como na edição de ${anterior.ano}, pelos cartões: os rapazes jogam com os homens (a confirmar no regulamento de 2027)`;
-      marcasFonteCurta = `Marcas da edição de ${anterior.ano}`;
+      if (anteriorCampo) {
+        marcasFonte = `Como na edição de ${anterior.ano}, jogada noutro campo (${anteriorCampo}): pelos cartões, os homens jogaram das ${anterior.M ? anterior.M.tee : "?"}` +
+          (anterior.F ? ` e as senhoras das ${anterior.F.tee}` : "") + `, e os rapazes jogam com os homens. Aqui, a marca com o mesmo nome (a confirmar no regulamento de 2027)`;
+        marcasFonteCurta = `Marcas da edição de ${anterior.ano} (${anteriorCampo})`;
+      } else {
+        marcasFonte = `Como na edição de ${anterior.ano}, pelos cartões: os rapazes jogam com os homens (a confirmar no regulamento de 2027)`;
+        marcasFonteCurta = `Marcas da edição de ${anterior.ano}`;
+      }
+    } else if (circ.observadoCircuito && campo) {
+      // As marcas que os rapazes de cada escalão jogaram no circuito no ano anterior (cartões): as
+      // deste campo, se lá se jogou; senão, as mais jogadas em todos os torneios do circuito.
+      const oc = obsCircuito[p.circ];
+      const doCampo = oc.porCampo[p.campo] && oc.porCampo[p.campo][oc.ano];
+      for (const k of KEYS) {
+        const e = k.slice(0, -1);
+        const o = k.endsWith("m") ? ((doCampo && doCampo.esc[e]) || oc.todos[e]) : null;
+        if (!o) { marcas[k] = null; continue; }
+        const [tee, n] = Object.entries(o).sort((x, y) => y[1] - x[1])[0];
+        marcas[k] = { ...marcaNoCampo(campo, tee, "M"), n };
+      }
+      const tees = [...new Set(Object.values(oc.todos).map((o) => Object.entries(o).sort((x, y) => y[1] - x[1])[0][0]))];
+      marcasFonte = `Marcas que os rapazes de cada escalão jogaram no ${circ.observadoCircuito.nome} ${oc.ano}, lidas nos cartões` +
+        (doCampo ? `, no torneio deste campo` : ` (neste campo não houve torneio do circuito em ${oc.ano}: as mais jogadas no circuito)`) +
+        (tees.length === 1 ? `; em ${oc.ano} os rapazes jogaram das ${tees[0]} em todos os torneios` : "") + `. A confirmar no regulamento de 2027`;
+      marcasFonteCurta = `Marcas jogadas em ${oc.ano}` + (doCampo ? "" : " no circuito");
     } else {
       for (const k of KEYS) marcas[k] = null;
     }
@@ -531,9 +757,15 @@ async function montar() {
       id: p.circ + "-" + p.ini + "-" + slug(p.nome),
       circ: p.circ,
       nome: p.nome,
-      wagr: p.wagr || false,
+      // WAGR: o que o regulamento/termos de 2027 dizem (prova ou circuito inteiro) e, à parte,
+      // as que contaram em 2026 na lista de torneios do próprio WAGR.
+      wagr: p.wagr || circ.wagr || false,
+      wagrFonte: p.wagrFonte || circ.wagrFonte || null,
+      wagr2026: p.wagr2026 || null,
       ini: p.ini, fim: p.fim, dias, voltas, voltasFonte,
-      campo: p.campo || null,
+      // Buracos por volta quando não são 18 (Drive Challenge: 9, pelos cartões da edição anterior).
+      buracos,
+      campo: campoKey || null,
       local: p.local || (campo && campo.nome) || "",
       regiao: p.regiao || null,
       link, linkRotulo,
@@ -603,4 +835,4 @@ async function main() {
 if (require.main === module) {
   main().catch((e) => { console.error("[pja-provas] " + e.message); process.exit(1); });
 }
-module.exports = { sdDoPar, escalaoNoAno, marcasPorEscalao, nomeProvaPJA, normTee, nomeTee, campoDoMaster, marcaNoCampo, indiceDeMarcas, casarVolta, cartaoCompleto, juntarProvas, marcasObservadas, pjaNoCampo, diasEntre, marcasDaFicha, precoDaFicha, condicoesPublicas, montar };
+module.exports = { ordemDC, noveDoCartao, marcaNove, edicaoDriveChallenge, marcasDaEdicaoDC, sdDoPar, escalaoNoAno, marcasPorEscalao, nomeProvaPJA, normTee, nomeTee, campoDoMaster, marcaNoCampo, indiceDeMarcas, casarVolta, cartaoCompleto, juntarProvas, marcasObservadas, pjaNoCampo, diasEntre, marcasDaFicha, precoDaFicha, condicoesPublicas, montar };

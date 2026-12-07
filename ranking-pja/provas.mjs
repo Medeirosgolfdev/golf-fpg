@@ -54,7 +54,20 @@ export function precoCurto(txt) {
 }
 /** O preço da linha e do cartão: o curto da prova, senão o tirado do texto. */
 function precoDe(p) { return p.precoCurto || precoCurto(p.preco); }
-function etiquetaWAGR(p) { return p.wagr ? '<span class="pv-local">WAGR' + (typeof p.wagr === "string" ? " " + esc(p.wagr) : "") + "</span>" : ""; }
+/** Pílula WAGR (a «p-rank» da app): «WAGR», «WAGR Sub 18», «WAGR 15–23» quando o regulamento
+ *  de 2027 o diz; «WAGR 2026» quando só a lista do WAGR mostra que contou em 2026. */
+export function pillWAGR(p) {
+  const pill = (txt, dica) => '<span class="p p-sm p-tourn p-rank" title="' + esc(dica) + '">' + esc(txt) + "</span>";
+  if (p.wagr) return pill("WAGR" + (typeof p.wagr === "string" ? " " + p.wagr : ""), p.wagrFonte || "Conta para o WAGR");
+  if (p.wagr2026) return pill("WAGR 2026", "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz");
+  return "";
+}
+/** A frase da análise: de onde vem o WAGR. */
+function notaWAGR(p) {
+  if (p.wagr) return (p.wagrFonte || "Conta para o WAGR") + ".";
+  if (p.wagr2026) return "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz.";
+  return "";
+}
 
 /** O que falta ao green em cada pancada, com a distância do drive e da 2.ª pancada. */
 export function faltaAoGreen(metros, par, drive, segunda) {
@@ -157,6 +170,24 @@ function pillMarca(nome, cor) {
 function pillMetros(nome, cor, metros) {
   const hx = cor || COR_MARCA[norm(nome)] || "#9CA3AF";
   return '<span class="p p-tee' + (claro(hx) ? " tee-bd-claro" : "") + '" style="background:' + esc(hx) + ";color:" + textoSobre(hx) + '" title="' + esc(nome) + '">' + metros + " m</span>";
+}
+/** Pílula «9» dos buracos (a `HoleBadge` da app) numa marca de 9 buracos (Drive Challenge). */
+function pillBuracos(mk) {
+  if (!mk || mk.buracos !== 9) return "";
+  return ' <span class="hb hb9" title="' + esc(mk.noves ? "9 buracos: do " + mk.noves.replace("-", " ao ") : "9 buracos (quais, por anunciar)") + '">9</span>';
+}
+/** «1–9» / «10–18» ao lado dos metros de uma marca de 9 buracos. */
+export function textoNoves(mk) {
+  if (!mk || mk.buracos !== 9) return "";
+  if (mk.noves) return "buracos " + mk.noves.replace("-", "–");
+  return mk.cartao ? "metros do cartão da prova" : "buracos por anunciar";
+}
+/** Os metros de uma marca; sem saber que 9 buracos se jogam, as duas metades («1877 / 1944»). */
+export function metrosDaMarca(mk) {
+  if (!mk) return "—";
+  if (mk.metros) return String(mk.metros);
+  if (Array.isArray(mk.metros9)) return mk.metros9.join(" / ");
+  return "—";
 }
 function pillVoltas(n) { return n >= 2 && n <= 4 ? '<span class="p p-sm p-tourn p-round p-round-' + n + '">' + n + "R</span>" : ""; }
 function pillCirc(p, nome) { const c = CIRC_COR[p.circ] || "#64748b"; return '<span class="pv-circ" style="color:' + c + '">' + esc(nome) + "</span>"; }
@@ -265,7 +296,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
         '<span class="pv-data"><b>' + d.getDate() + (p.fim !== p.ini ? "–" + f.getDate() : "") + "</b><span>" + MES_C[d.getMonth()] + (f.getMonth() !== d.getMonth() ? "–" + MES_C[f.getMonth()] : "") + "</span>" +
         '<span class="pv-dia' + (domingo ? " pv-dom" : "") + '"' + (domingo ? ' title="Prova de uma volta ao domingo"' : "") + ">" + diasDaSemana(p.ini, p.fim) + "</span></span>";
       h += '<span class="pv-meio"><span class="pv-nome">' + esc(p.nome) + "</span>" +
-        '<span class="pv-tags">' + pillCirc(p, circ) + etiquetaNivel(p) + etiquetaWAGR(p) + pillVoltas(p.semDatas ? p.voltas2026 : p.voltas) +
+        '<span class="pv-tags">' + pillCirc(p, circ) + etiquetaNivel(p) + pillWAGR(p) + pillVoltas(p.semDatas ? p.voltas2026 : p.voltas) +
         ' <span class="pv-local">' + esc(p.local) + (p.regiao ? " · " + esc(p.regiao) : "") + "</span></span>" +
         (precoDe(p) ? '<span class="pv-resumo">' + esc(precoDe(p)) + "</span>" : "") + "</span>";
       h += '<span class="pv-escs">' + escalaoMarcas(p) + "</span>";
@@ -277,7 +308,11 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
   }
 
   /** «SD do par 2.3» ao lado dos metros de uma marca (rating de homens). */
-  function sdCurto(x) { return x == null ? '<span class="pv-sd"></span>' : '<span class="pv-sd" title="SD de quem faz o par desta marca (rating de homens)">SD do par ' + fmtSD(x) + "</span>"; }
+  function sdCurto(x, nove) {
+    if (x == null) return '<span class="pv-sd"></span>';
+    return nove ? '<span class="pv-sd" title="SD de 9 buracos de quem faz o par desta marca (rating de homens dessa metade do campo)">SD do par (9b) ' + fmtSD(x) + "</span>"
+      : '<span class="pv-sd" title="SD de quem faz o par desta marca (rating de homens)">SD do par ' + fmtSD(x) + "</span>";
+  }
 
   /** Uma linha por escalão escolhido: pílula do escalão, pílula da marca e os metros.
    *  Sem nenhuma marca conhecida, uma só linha. */
@@ -297,9 +332,9 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       let dir;
       if (!mk) dir = '<span class="muted pv-span3">a confirmar</span>';
       else if (mk.falta) dir = pillMarca(mk.nome) + '<span class="pv-aviso pv-span2">o campo não tem</span>';
-      // Sem campo (ex.: Drive Challenge, 9 ou 18 buracos): só a marca, sem metros.
-      else if (mk.semCampo) dir = pillMarca(mk.nome) + '<span class="muted pv-span2"></span>';
-      else dir = pillMarca(mk.nome, mk.cor) + "<b>" + (mk.metros || "—") + " m</b>" + sdCurto(mk.sdPar);
+      // Sem campo (ex.: Final Nacional do Drive Challenge, local por anunciar): só a marca, sem metros.
+      else if (mk.semCampo) dir = pillMarca(mk.nome) + '<span class="muted pv-span2">campo por anunciar</span>';
+      else dir = pillMarca(mk.nome, mk.cor) + "<b>" + metrosDaMarca(mk) + " m" + pillBuracos(mk) + "</b>" + sdCurto(mk.sdPar, mk.buracos === 9);
       return '<span class="pv-esc">' + pillEsc(e) + dir + "</span>";
     }).join("") + fonte;
   }
@@ -316,6 +351,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     links.push('<button type="button" class="pv-copiar-prova" data-copiar>🔗 Copiar o link desta prova</button>');
     h += '<div class="pv-links">' + links.filter(Boolean).join('<span class="pv-sep">·</span>') + "</div>";
     if (p.aviso) h += '<div class="notice notice-warn">⚠️ ' + esc(p.aviso) + "</div>";
+    if (notaWAGR(p)) h += '<p class="pv-nota">' + pillWAGR(p) + " " + esc(notaWAGR(p)) + "</p>";
     if ((p.regulamento && p.regulamento.ano && p.regulamento.ano < 2027) || p.refRegulamento) h += '<p class="pv-nota">Os textos abaixo vêm dos Termos de Competição de 2026; os de 2027 ainda não foram publicados.</p>';
 
     const kpi = (lbl, val, sub) => '<div class="kpi"><div class="kpi-lbl">' + lbl + '</div><div class="kpi-val pv-kpi-val">' + val + "</div>" + (sub ? '<div class="kpi-sub">' + sub + "</div>" : "") + "</div>";
@@ -326,6 +362,8 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       (p.semDatas ? kpi("Datas", "Por anunciar", "em 2026: " + fmtDatas(p.data2026, p.data2026))
         : kpi("Datas", fmtDatas(p.ini, p.fim), diasDaSemana(p.ini, p.fim) + (umaVoltaAoDomingo(p) ? ' · <span class="pv-dom">uma volta ao domingo</span>' : ""))) +
       (nv ? kpi("Formato", (pillVoltas(nv) || "") + " " + voltas, (fonteV ? fonteV + " · " : "") + "18 buracos por volta")
+        : p.circ === "dc" && p.buracos === 9 ? kpi("Formato", '<span class="hb hb9">9</span> 9 buracos', "como no torneio anterior neste campo · ver abaixo")
+        : p.circ === "dc" && p.buracos === 18 ? kpi("Formato", '<span class="hb hb18">18</span> 18 buracos', "Termos 2027 (Sub 10: 9)")
         : p.circ === "dc" ? kpi("Formato", "9 ou 18 buracos", "Termos 2027 · ver abaixo")
         : kpi("Formato", p.dias + (p.dias === 1 ? " dia" : " dias"), "calendário geral da FPG · formato por publicar")) +
       kpi("Preço", esc(precoDe(p) || "Por publicar"), p.preco && precoDe(p) !== p.preco ? "ver abaixo" : "") +
@@ -366,10 +404,11 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       const on = st.escs.size && st.escs.has(e) ? ' class="pv-on"' : "";
       if (!mk) { h += "<tr" + on + "><td>" + pillEsc(e) + '</td><td colspan="6" class="muted">a confirmar</td></tr>'; continue; }
       if (mk.falta) { h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome) + '</td><td colspan="5" class="pv-aviso">o campo não tem esta marca</td></tr>'; continue; }
-      if (mk.semCampo) { h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome) + '</td><td colspan="5" class="muted">sem metros: o campo e os buracos (9 ou 18) não estão definidos</td></tr>'; continue; }
+      if (mk.semCampo) { h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome) + '</td><td colspan="5" class="muted">sem metros: campo por anunciar</td></tr>'; continue; }
       const extra = mk.metrosCampo ? ' <span class="muted" title="O cartão do campo dá ' + mk.metrosCampo + ' m">*</span>' : "";
-      h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome, mk.cor) + '</td><td class="r">' + (mk.metros || "—") + " m" + extra + '</td><td class="r">' + (mk.par || "") +
-        '</td><td class="r">' + (mk.cr != null ? fmtNum(mk.cr) : "") + '</td><td class="r">' + (mk.slope || "") + '</td><td class="r">' + fmtSD(mk.sdPar) + "</td></tr>";
+      const nove = textoNoves(mk) ? pillBuracos(mk) + ' <span class="muted">' + textoNoves(mk) + "</span>" : "";
+      h += "<tr" + on + "><td>" + pillEsc(e) + "</td><td>" + pillMarca(mk.nome, mk.cor) + '</td><td class="r">' + metrosDaMarca(mk) + " m" + extra + nove + '</td><td class="r">' + (mk.par || "") +
+        '</td><td class="r">' + (mk.cr != null ? fmtNum(mk.cr) : "") + '</td><td class="r">' + (mk.slope || "") + '</td><td class="r">' + fmtSD(mk.sdPar) + (mk.buracos === 9 && mk.sdPar != null ? ' <span class="muted">(9b)</span>' : "") + "</td></tr>";
     }
     h += "</tbody></table></div>";
     const notas = [];
@@ -388,6 +427,11 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     h += '<div class="filter-pill-row"><span class="muted pv-rot">Marca:</span>' + campo.tees.map((t) =>
       '<button type="button" class="tourn-tab tourn-tab-sm' + (tee && t.nome === tee.nome ? " active" : "") + '" data-marca="' + esc(p.id) + "|" + esc(t.nome) + '">' +
       '<span class="pv-dot" style="background:' + esc(t.cor || COR_MARCA[norm(t.nome)] || "#9CA3AF") + '"></span>' + esc(t.nome) + " · " + t.metros + " m</button>").join("") + "</div>";
+    // Drive Challenge: diz-se que metade do campo se joga (o quadro mostra os 18 buracos).
+    const noves = [...new Set(ESC.map((e) => marcaDe(p, e)).filter((mk) => mk && mk.buracos === 9).map((mk) => mk.noves || "?"))];
+    if (noves.length) h += '<p class="pv-nota"><span class="hb hb9">9</span> Este torneio joga 9 buracos — ' +
+      noves.map((n) => (n === "?" ? "quais, por anunciar" : "do " + n.replace("-", " ao "))).join(" ou ") +
+      (noves.length > 1 ? " (consoante o escalão: ver «Distância por escalão»)" : "") + ". O quadro abaixo mostra o campo inteiro.</p>";
     h += separadores([["buracos", "⛳ Buraco a buraco"], ["refs", "📋 Resultados de referência"], ["pja", "👥 Jogadores do PJA (" + (campo.pja || []).length + ")"]], aba, 'data-aba="' + esc(p.id) + '" data-aba-k', true);
     if (!tee) return h + '<p class="muted">Sem cartão do campo.</p>';
     if (aba === "buracos") h += buracos(campo, tee);
@@ -524,11 +568,13 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       const campo = p.campo ? D.campos[p.campo] : null;
       for (const e of escolhidos()) {
         const mk = marcaDe(p, e);
-        const k = (p.campo || p.local) + "|" + (mk ? norm(mk.nome) : "?");
+        // As marcas de 9 buracos (Drive Challenge) ficam numa linha à parte: os metros são de meio campo.
+        const k = (p.campo || p.local) + "|" + (mk ? norm(mk.nome) : "?") + (mk && mk.buracos === 9 ? "|9|" + (mk.noves || "") : "");
         let r = porLinha.get(k);
         if (!r) {
-          r = { campo: campo ? campo.nome : p.local, provas: new Set(), escs: new Set(), marca: mk ? mk.nome : null, cor: mk && mk.cor, falta: !!(mk && mk.falta), metros: mk && !mk.falta ? mk.metros : null, par: mk ? mk.par : null, cr: mk ? mk.cr : null, slope: mk ? mk.slope : null, sdPar: mk && !mk.falta ? (mk.sdPar != null ? mk.sdPar : null) : null };
-          const tee = campo && mk && !mk.falta ? teeDoCampo(campo, mk.nome) : null;
+          r = { campo: campo ? campo.nome : p.local, provas: new Set(), escs: new Set(), marca: mk ? mk.nome : null, cor: mk && mk.cor, falta: !!(mk && mk.falta), metros: mk && !mk.falta ? mk.metros : null, par: mk ? mk.par : null, cr: mk ? mk.cr : null, slope: mk ? mk.slope : null, sdPar: mk && !mk.falta ? (mk.sdPar != null ? mk.sdPar : null) : null, mk };
+          // O resumo dos buracos (par 3/4/5, mais comprido, média real) é do campo inteiro: não nas linhas de 9.
+          const tee = campo && mk && !mk.falta && mk.buracos !== 9 ? teeDoCampo(campo, mk.nome) : null;
           if (tee) {
             const s = tee.sexos.M || tee.sexos.F;
             const res = resumoDistancias(tee.m, s.par);
@@ -548,7 +594,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       th(id, "cr", "CR", st, "r") + th(id, "slope", "Slope", st, "r") + th(id, "sdPar", "SD do par", st, "r") + th(id, "par3", "Par 3 (média)", st, "r") + th(id, "par4", "Par 4", st, "r") + th(id, "par5", "Par 5", st, "r") + th(id, "longo", "Mais comprido", st, "r") + th(id, "media", "Média real", st, "r") + th(id, "nProvas", "Provas", st, "r") + "</tr></thead><tbody>";
     for (const r of rows) {
       h += "<tr><td><b>" + esc(r.campo) + "</b></td><td>" + ESC.filter((e) => r.escs.has(e)).map(pillEsc).join(" ") + "</td><td>" + (r.marca ? pillMarca(r.marca, r.cor) + (r.falta ? ' <span class="pv-aviso">o campo não tem</span>' : "") : '<span class="muted">a confirmar</span>') + "</td>" +
-        '<td class="r"><b>' + (r.metros || "") + '</b></td><td class="r">' + (r.par || "") + '</td><td class="r">' + (r.cr != null ? fmtNum(r.cr) : "") + '</td><td class="r">' + (r.slope || "") + '</td><td class="r">' + fmtSD(r.sdPar) + "</td>" +
+        '<td class="r"><b>' + (r.mk && !r.falta ? metrosDaMarca(r.mk).replace("—", "") : "") + pillBuracos(r.mk) + '</b></td><td class="r">' + (r.par || "") + '</td><td class="r">' + (r.cr != null ? fmtNum(r.cr) : "") + '</td><td class="r">' + (r.slope || "") + '</td><td class="r">' + fmtSD(r.sdPar) + "</td>" +
         '<td class="r">' + (r.par3 || "") + '</td><td class="r">' + (r.par4 || "") + '</td><td class="r">' + (r.par5 || "") + "</td>" +
         '<td class="r" title="' + esc(r.longoTxt || "") + '">' + (r.longo || "") + '</td><td class="r">' + (r.media != null ? fmtTP(r.media) + ' <span class="muted">(' + r.voltas + ")</span>" : "") + "</td>" +
         '<td class="r" title="' + esc([...r.provas].join(" · ")) + '">' + r.nProvas + "</td></tr>";

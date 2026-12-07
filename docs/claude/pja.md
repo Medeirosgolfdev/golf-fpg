@@ -174,10 +174,36 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
   Penina Resort Course) → «o campo não tem esta marca», nunca outra marca no lugar.
 - Ranking Nacional sem regulamento: marcas «como na edição anterior» (homens → rapazes,
   senhoras → raparigas), lidas nos cartões, e dito assim na página.
-- Circuito Portugal Golf 2027: marcas por escalão POR CONFIRMAR até sair o regulamento (o de
-  2026 não as dizia). ⛔ Nunca pôr as de outro circuito: pus as do Drive Tour e ela perguntou
-  «onde é que tiraste a info que vai ser das vermelhas e das amarelas» — tirado. Mostram-se
-  as distâncias de todas as marcas do campo.
+- Circuito Portugal Golf 2027: o regulamento não diz as marcas. ⛔ Nunca pôr as de outro
+  circuito: pus as do Drive Tour e ela perguntou «onde é que tiraste a info que vai ser das
+  vermelhas e das amarelas» — tirado. Desde 07/12/2026 (ela: «porquê é que há campos que estão
+  sem marcas? … Temos isso tudo») mostram-se as que os rapazes jogaram no PRÓPRIO circuito em
+  2026 (era o AQUAPOR), lidas nos cartões (`observadoCircuito` na config: as do mesmo campo,
+  senão as do circuito todo — em 2026 foram sempre as Brancas).
+- **Drive Challenge — 9 buracos, marcas e metros dos cartões** (07/12/2026, ela: «porquê é que
+  não está a dizer as distâncias… porquê é que não colocaste nos drives todos?»). Cada prova da
+  config tem `dcCampo` (regex do `campo` dos torneios em `drive-data-*.json`; `campo` quando o
+  nome não chega ao `master-courses.json`). `edicaoDriveChallenge` escolhe a edição anterior no
+  mesmo campo e região (a mesma ordem — 1.º, 2.º…, final — nos últimos 2 anos, senão a mais
+  recente); `marcasDaEdicaoDC` dá a marca mais jogada por escalão; `noveDoCartao` descobre se se
+  jogou o 1–9 ou o 10–18 pelos metros do cartão (`noves` na config fixa-o, ex. Montado). Cartão
+  que não bate com o campo da lista → metros do cartão (`cartao: true`, «metros do cartão da
+  prova»). Sem edição anterior: marcas do regulamento e os metros das duas metades («a / b»).
+  Preço = `precoPorBuracos[9]` (13 €). SD com o CR/Slope de 9 buracos (`r9`). Na página, a
+  pílula «9» ao lado dos metros e a nota da metade jogada. Sem fonte (07/12/2026): 6.º Norte
+  (City Golfe — campo por confirmar) e a Final Nacional (local por anunciar).
+- **Pílula WAGR** (07/12/2026, ela, com o quadro do regulamento do Ranking Nacional 2027 —
+  «*Torneio Elegível para o WAGR»: «todos os que disser que contam para o wagr faz esse pill»):
+  `pillWAGR` usa a `p-rank` da app (em `PECAS`). «WAGR» (+ escalão, ex. «Sub 18», «15–23») quando
+  uma fonte de 2027 o diz — `wagr` + `wagrFonte` na prova ou no circuito (GJG e PJT: todas, 15–23;
+  RN: só Lisbon Cup, Yeatman e Mendes D'Almeida, com asterisco); «WAGR 2026» (`wagr2026`) quando
+  só a lista de torneios do WAGR (`wagr/wagr-events-list.json`) mostra que contou em 2026
+  (Absoluto, Clubes Solverde, Taça FPG, Nacional de Jovens, Miramar Junior Open). A análise diz a fonte.
+- **Ranking Nacional noutro campo**: sem edição no mesmo campo, `anterior` (regex do nome) vai à
+  última edição noutro campo, e a página diz «Como na edição de {ano}, jogada noutro campo».
+- **Portugal Junior Tour**: o Morgado de Dez. 2026 tem as marcas lidas no draw da 1.ª volta do
+  GolfBox (`MARCAS_MORGADO_PJT`); o Classic II e III (o mesmo campo e circuito) usam-nas, ditas
+  assim. Palmares, Millennium, Laguna, Pinhal, Álamos II e Óbidos: sem fonte, ficam por confirmar.
 - Cada prova diz de onde vêm as marcas (`marcasFonte` longo na análise, `marcasFonteCurta` na lista).
 - **Torneios do PJA** (ela: «acrescenta o Miramar Junior Open e os outros torneios que fizeram parte
   do PJA este ano» e «quero uma entrada para cada um destes torneios»): o construtor lê as regras do
