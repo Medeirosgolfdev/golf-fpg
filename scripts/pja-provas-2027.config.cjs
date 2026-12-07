@@ -372,7 +372,9 @@ const PROVAS = [
     // Brancas, rapazes U14 e todas as raparigas das Azuis (Mariana, 03/12/2026).
     marcas: MARCAS_MORGADO_PJT,
     marcasFonte: "Draw da 1.ª volta no GolfBox (3 de Dezembro de 2026): rapazes U23 das Brancas, rapazes U14 e todas as raparigas das Azuis",
-    marcasFonteCurta: "Marcas do draw da 1.ª volta" },
+    marcasFonteCurta: "Marcas do draw da 1.ª volta",
+    // Resultados ao vivo/finais: as chaves do public/data/resultados-ao-vivo.json (rapazes, raparigas).
+    aoVivo: ["966-96601", "966-96602"] },
   { circ: "pjt", nome: "Millennium International Junior Classic", ini: "2027-01-04", fim: "2027-01-06", campo: "vilamoura-millennium", local: "Millennium Vilamoura", link: FPG + "millennium-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 15 de Dezembro de 2026, às 18:00." },
   { circ: "pjt", nome: "Laguna International Junior Classic", ini: "2027-01-09", fim: "2027-01-11", campo: "vilamoura-laguna", local: "Laguna Vilamoura", link: FPG + "laguna-international-junior-classic/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00." },
   { circ: "pjt", nome: "Vilamoura International Junior Championship", ini: "2027-01-14", fim: "2027-01-16", campo: "ncourse-008-1", local: "Pinhal Vilamoura", link: FPG + "vilamoura-international-junior-championship/", inscricao: "No site do circuito (portugaljuniortour.pt), até 1 de Dezembro de 2026, às 18:00.",

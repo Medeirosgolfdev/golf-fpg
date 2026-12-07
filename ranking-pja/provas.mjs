@@ -226,6 +226,58 @@ function separadores(itens, ativo, attr, sm) {
     '<button type="button" class="seg-btn' + (k === ativo ? " active" : "") + '" ' + attr + '="' + k + '"><span class="seg-label">' + txt + "</span></button>").join("") + "</div>";
 }
 
+/* ---------- resultados (os mesmos que a app publica ao vivo) ---------- */
+const PT = new Set(["PT", "PRT", "POR", "PORTUGAL"]);
+export function ehPortugues(pais) { return PT.has(norm(pais)); }
+function numEsc(e) { const m = String(e || "").match(/\d+/); return m ? Number(m[0]) : 0; }
+
+/** As classificações de uma prova a partir do ficheiro de resultados ao vivo da app:
+ *  um grupo por lista e escalão (Rapazes Sub 23, Raparigas Sub 14…), o lugar contado
+ *  dentro do grupo (empates «T»), as pancadas de cada volta e o total. */
+export function resultadosDaProva(av, chaves) {
+  const provas = (av && av.provas) || {};
+  const ps = (chaves || []).map((k) => [k, provas[k]]).filter(([, p]) => p && Array.isArray(p.jogadores) && p.jogadores.length);
+  if (!ps.length) return null;
+  const grupos = [];
+  let voltas = 0, aberta = null, lidoEm = null;
+  for (const [k, p] of ps) {
+    voltas = Math.max(voltas, p.voltas || 0);
+    // Volta «aberta» atrás da última jogada (marca que ficou da leitura anterior) não conta.
+    const jogadas = Math.max(0, ...p.jogadores.map((j) => (j.voltas || []).length));
+    if (p.voltaAberta && p.voltaAberta >= jogadas) aberta = Math.max(aberta || 0, p.voltaAberta);
+    if (p.lidoEm && (!lidoEm || p.lidoEm > lidoEm)) lidoEm = p.lidoEm;
+    const porEsc = new Map();
+    for (const j of p.jogadores) { const e = j.escalao || ""; if (!porEsc.has(e)) porEsc.set(e, []); porEsc.get(e).push(j); }
+    const escs = [...porEsc.keys()].sort((a, b) => numEsc(b) - numEsc(a));
+    for (const e of escs) {
+      const js = porEsc.get(e);
+      const sexo = js.some((j) => j.sexo === "F") && !js.some((j) => j.sexo === "M") ? "F" : "M";
+      const linhas = js.map((j) => {
+        const vs = {};
+        for (const v of j.voltas || []) if (v && v.gross) vs[v.volta] = v.gross;
+        const ultima = Math.max(0, ...(j.voltas || []).map((v) => v.volta || 0));
+        const emJogo = aberta && ultima === aberta && j.buracos != null && j.buracos < 18;
+        const total = Object.values(vs).length ? soma(Object.values(vs)) : null;
+        return { nome: j.nome, clube: j.clube || "", pais: j.country || "", pt: ehPortugues(j.country), manuel: String(j.fed || "") === "52884",
+          posFonte: typeof j.pos === "number" ? j.pos : null, toPar: typeof j.toPar === "number" ? j.toPar : null,
+          buracos: emJogo ? j.buracos : null, nVoltas: Object.keys(vs).length, vs, total };
+      });
+      // Lugar dentro do grupo: 1 + quantos têm lugar melhor na lista da fonte. Quem tem
+      // menos voltas do que os outros (desistiu, ficou de fora) fica sem lugar, no fim.
+      const maxV = Math.max(0, ...linhas.map((l) => l.nVoltas));
+      for (const l of linhas) if (l.nVoltas < maxV - (aberta ? 1 : 0)) l.posFonte = null;
+      for (const l of linhas) {
+        if (l.posFonte == null) { l.lugar = null; continue; }
+        l.lugar = 1 + linhas.filter((o) => o.posFonte != null && o.posFonte < l.posFonte).length;
+        l.empate = linhas.some((o) => o !== l && o.posFonte === l.posFonte);
+      }
+      for (let n = 1; n <= voltas; n++) for (const l of linhas) l["v" + n] = l.vs[n] != null ? l.vs[n] : null;
+      grupos.push({ chave: k, titulo: (sexo === "F" ? "Raparigas" : "Rapazes") + (e ? " " + e.replace(/^Sub\s*/i, "Sub-") : ""), url: p.url || null, linhas });
+    }
+  }
+  return { grupos, voltas, aberta, lidoEm };
+}
+
 /* ---------- o separador ---------- */
 export function iniciarProvas(raiz, { ano = 2027 } = {}) {
   const st = { escs: new Set(), circs: new Set(), wagr: false, vista: "lista", aberta: null, aba: {}, marca: {}, drive: "", segunda: "", sort: {} };
@@ -253,7 +305,12 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
   // Um link colado ou o «voltar» do browser: a vista segue o endereço.
   window.addEventListener("hashchange", () => { if (D && /^#provas/.test(location.hash)) { aplicarEndereco(lerEndereco(location.hash)); desenhar(); } });
 
-  let D = null;
+  let D = null, AV = null;
+  // Os resultados das provas a decorrer ou acabadas: o mesmo ficheiro que a app publica.
+  fetch("/data/resultados-ao-vivo.json?v=" + Date.now())
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null)
+    .then((d) => { if (d && d.provas) { AV = d; if (D) desenhar(); } });
   raiz.innerHTML = '<div class="pv-estado">A carregar as provas…</div>';
   fetch("/data/pja-provas-" + ano + ".json?v=" + Date.now())
     .then((r) => (r.ok ? r.json() : null))
@@ -303,12 +360,60 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       h += '<span class="pv-meio"><span class="pv-nome">' + esc(p.nome) + "</span>" +
         '<span class="pv-tags">' + pillCirc(p, circ) + etiquetaNivel(p) + pillWAGR(p) + pillVoltas(p.semDatas ? p.voltas2026 : p.voltas) +
         ' <span class="pv-local">' + esc(p.local) + (p.regiao ? " · " + esc(p.regiao) : "") + "</span></span>" +
-        (precoDe(p) ? '<span class="pv-resumo">' + esc(precoDe(p)) + "</span>" : "") + "</span>";
+        (precoDe(p) ? '<span class="pv-resumo">' + esc(precoDe(p)) + "</span>" : "") + resumoResultados(p) + "</span>";
       h += '<span class="pv-escs">' + escalaoMarcas(p) + "</span>";
       h += '<span class="pv-seta">' + (aberta ? "▾" : "▸") + "</span></button>";
       if (aberta) h += analise(p);
       h += "</div>";
     }
+    return h;
+  }
+
+  /* ----- resultados (ao vivo e finais) ----- */
+  const resDe = (p) => (AV && p.aoVivo ? resultadosDaProva(AV, p.aoVivo) : null);
+  function estadoRes(p, r) {
+    const hoje = dataISO(new Date());
+    const acabou = hoje > (p.fim || p.ini) || (!r.aberta && r.grupos.every((g) => g.linhas.every((l) => l.nVoltas >= r.voltas || l.lugar == null)));
+    const maxV = Math.max(0, ...r.grupos.flatMap((g) => g.linhas.map((l) => l.nVoltas)));
+    return acabou ? { final: true, txt: "Resultados finais" } : r.aberta ? { final: false, txt: "Ao vivo · " + r.aberta + ".ª volta" } : { final: false, txt: "Depois da " + maxV + ".ª volta" };
+  }
+  function nomeCurto(l) { return esc(l.nome); }
+  /** No cartão fechado: o estado e quem vai à frente (ou ganhou) em cada classificação. */
+  function resumoResultados(p) {
+    const r = resDe(p);
+    if (!r) return "";
+    const e = estadoRes(p, r);
+    const frente = r.grupos.map((g) => {
+      const lideres = g.linhas.filter((l) => l.lugar === 1);
+      if (!lideres.length) return "";
+      return '<span class="pv-res-l"><span class="muted">' + esc(g.titulo) + ":</span> " + lideres.map(nomeCurto).join(", ") + " " + fmtTP(lideres[0].toPar, 0) + "</span>";
+    }).filter(Boolean);
+    return '<span class="pv-res"><span class="pv-res-estado' + (e.final ? "" : " pv-res-vivo") + '">' + (e.final ? "🏆 " : "🔴 ") + e.txt + "</span>" + frente.join("") + "</span>";
+  }
+  function secaoResultados(p) {
+    const r = resDe(p);
+    if (!r) return "";
+    const e = estadoRes(p, r);
+    const lido = r.lidoEm ? new Date(r.lidoEm) : null;
+    const quando = lido ? "lido a " + lido.toLocaleDateString("pt-PT", { day: "numeric", month: "long" }) + " às " + lido.toLocaleTimeString("pt-PT", { hour: "2-digit", minute: "2-digit" }) : "";
+    let h = '<h4 class="h-sm section-title"><span class="section-title-icon">' + (e.final ? "🏆" : "🔴") + "</span>" + e.txt + '<span class="section-title-sub">' + quando + "</span></h4>";
+    for (const g of r.grupos) {
+      const id = "res-" + p.id + "-" + g.titulo, s = st.sort[id] || { k: "lugar", dir: "asc" };
+      const rows = ordenar(g.linhas, s.k, s.dir);
+      const links = [link(g.url, "Classificação na fonte"), link("https://golf-fpg.vercel.app/FPG/torneio/" + g.chave, "Cartões buraco a buraco")].filter(Boolean).join('<span class="pv-sep">·</span>');
+      h += '<div class="pv-res-grupo"><span class="pv-res-tit">' + esc(g.titulo) + '</span><span class="pv-links">' + links + "</span></div>";
+      h += '<div class="u-ox-auto"><table class="dtable dt-compact"><thead><tr>' + th(id, "lugar", "Lugar", st, "r") + th(id, "nome", "Jogador", st) + th(id, "clube", "Clube / país", st);
+      for (let n = 1; n <= r.voltas; n++) h += th(id, "v" + n, "V" + n, st, "r");
+      h += th(id, "total", "Total", st, "r") + th(id, "toPar", "±Par", st, "r") + "</tr></thead><tbody>";
+      for (const l of rows) {
+        h += "<tr" + (l.manuel ? ' class="row-manuel"' : l.pt ? ' class="row-portuguese"' : "") + '><td class="r">' + (l.lugar == null ? "—" : (l.empate ? "T" : "") + l.lugar) + "</td><td>" + nomeCurto(l) + "</td>" +
+          '<td class="muted">' + esc(l.clube || l.pais) + "</td>";
+        for (let n = 1; n <= r.voltas; n++) h += '<td class="r">' + (l["v" + n] != null ? l["v" + n] : "") + (l.buracos != null && n === r.aberta ? ' <span class="muted">(' + l.buracos + ")</span>" : "") + "</td>";
+        h += '<td class="r"><b>' + (l.total != null ? l.total : "") + '</b></td><td class="r">' + fmtTP(l.toPar, 0) + "</td></tr>";
+      }
+      h += "</tbody></table></div>";
+    }
+    if (!e.final && r.aberta) h += '<p class="pv-nota">Na volta a decorrer, entre parênteses, os buracos já jogados.</p>';
     return h;
   }
 
@@ -356,6 +461,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     links.push('<button type="button" class="pv-copiar-prova" data-copiar>🔗 Copiar o link desta prova</button>');
     h += '<div class="pv-links">' + links.filter(Boolean).join('<span class="pv-sep">·</span>') + "</div>";
     if (p.aviso) h += '<div class="notice notice-warn">⚠️ ' + esc(p.aviso) + "</div>";
+    h += secaoResultados(p);
     if (notaWAGR(p)) h += '<p class="pv-nota">' + pillWAGR(p) + " " + esc(notaWAGR(p)) + "</p>";
     if ((p.regulamento && p.regulamento.ano && p.regulamento.ano < 2027) || p.refRegulamento) h += '<p class="pv-nota">Os textos abaixo vêm dos Termos de Competição de 2026; os de 2027 ainda não foram publicados.</p>';
 
@@ -645,7 +751,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     if (b.dataset.sort) {
       const [id, k] = b.dataset.sort.split("|");
       const s = st.sort[id];
-      st.sort[id] = s && s.k === k ? { k, dir: s.dir === "asc" ? "desc" : "asc" } : { k, dir: ["nome", "prova", "campo", "marca", "tee", "escTxt", "proxima"].includes(k) ? "asc" : "desc" };
+      st.sort[id] = s && s.k === k ? { k, dir: s.dir === "asc" ? "desc" : "asc" } : { k, dir: (["nome", "prova", "campo", "marca", "tee", "escTxt", "proxima", "clube", "lugar", "total", "toPar"].includes(k) || /^v\d$/.test(k)) ? "asc" : "desc" };
       desenhar();
     }
   });

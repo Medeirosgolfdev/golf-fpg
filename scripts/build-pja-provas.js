@@ -788,6 +788,8 @@ async function montar() {
       aviso: [circ.aviso, p.aviso].filter(Boolean).join(" ") || null,
       marcas, marcasFonte, marcasFonteCurta,
       anterior,
+      // Chaves do resultados-ao-vivo.json: a página mostra os resultados da prova a decorrer ou acabada.
+      aoVivo: Array.isArray(p.aoVivo) && p.aoVivo.length ? p.aoVivo : null,
     };
   });
 

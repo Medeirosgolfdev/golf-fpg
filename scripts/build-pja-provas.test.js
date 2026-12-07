@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
 import { EVENTS } from "../src/data/calendarEvents";
-import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves, pillWAGR, contaWAGR } from "../ranking-pja/provas.mjs";
+import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves, pillWAGR, contaWAGR, resultadosDaProva, ehPortugues } from "../ranking-pja/provas.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-provas.js");
@@ -306,5 +306,35 @@ describe("ranking-pja/provas.mjs — contas da página", () => {
     expect(fmtSD(null)).toBe("");
     expect(fmtDatas("2027-03-30", "2027-04-01")).toBe("30 mar – 1 abr 2027");
     expect(fmtDatas("2027-01-17", "2027-01-17")).toBe("17 jan 2027");
+  });
+});
+
+describe("resultados na página das provas", () => {
+  const j = (nome, pos, toPar, grosses, extra = {}) => ({ nome, pos, toPar, sexo: "M", escalao: "Sub 23", country: "PT", buracos: 18,
+    voltas: grosses.map((g, i) => ({ volta: i + 1, gross: g })), ...extra });
+  const av = { provas: {
+    "966-96601": { voltas: 3, voltaAberta: 1, lidoEm: "2026-12-06T15:55:30Z", url: "u", jogadores: [
+      j("A", 1, -7, [73, 71, 68]), j("B", 1, -7, [70, 71, 71]), j("C", 3, -5, [72, 74, 68], { country: "Spain" }),
+      j("WD", 7, 2, [10], { buracos: 2 }), j("U14", 6, 1, [73, 73, 74], { escalao: "Sub 14" }),
+    ] },
+  } };
+  it("um grupo por escalão, o mais velho primeiro, lugar dentro do grupo com empates", () => {
+    const r = resultadosDaProva(av, ["966-96601", "nao-existe"]);
+    expect(r.grupos.map((g) => g.titulo)).toEqual(["Rapazes Sub-23", "Rapazes Sub-14"]);
+    const [g23, g14] = r.grupos;
+    expect(g23.linhas.map((l) => [l.nome, l.lugar, l.empate, l.total])).toEqual([["A", 1, true, 212], ["B", 1, true, 212], ["C", 3, false, 214], ["WD", null, undefined, 10]]);
+    expect(g14.linhas[0].lugar).toBe(1);
+    expect(g23.linhas[2].pt).toBe(false);
+  });
+  it("a volta «aberta» atrás da última jogada não conta como ao vivo", () => {
+    expect(resultadosDaProva(av, ["966-96601"]).aberta).toBeNull();
+  });
+  it("sem dados da prova não há resultados", () => {
+    expect(resultadosDaProva(av, ["x"])).toBeNull();
+    expect(resultadosDaProva(null, ["966-96601"])).toBeNull();
+  });
+  it("portugueses pelo país em qualquer grafia", () => {
+    expect(["PT", "PRT", "POR", "Portugal"].every(ehPortugues)).toBe(true);
+    expect(ehPortugues("France")).toBe(false);
   });
 });

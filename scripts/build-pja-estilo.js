@@ -38,6 +38,8 @@ const PECAS = [
   "kpi", "kpi-row", "kpi-lbl", "kpi-val", "kpi-sub", "kpi-xs",
   "h-xs", "h-sm", "h-md", "h-lg", "section-title", "section-title-icon", "section-title-sub",
   "notice", "notice-info", "notice-warn", "notice-row", "notice-icon", "muted", "score-delta", "u-ox-auto",
+  // destaque das linhas nas classificações (Manuel, portugueses)
+  "row-manuel", "row-portuguese",
 ];
 const RE_PECA = new RegExp("\\.(?:" + PECAS.map((c) => c.replace(/[-]/g, "\\-")).join("|") + ")(?![\\w-])");
 
