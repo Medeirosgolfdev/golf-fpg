@@ -95,6 +95,8 @@
   @media (max-width:640px){
     .vistas .segmented-toggle,#vista-provas .segmented-toggle{display:flex;width:100%;box-sizing:border-box;white-space:normal}
     .vistas .seg-btn,#vista-provas .seg-btn{flex:1 1 0;min-width:0;white-space:normal;text-align:center;padding:var(--space-6) var(--space-8)}
+    /* três vistas não cabem numa linha: o texto parte dentro do botão (o App.css põe nowrap com mais peso) */
+    .vistas .segmented-toggle .seg-btn,.vistas .seg-label{white-space:normal}
   }
   /* Separador «Provas Federação» (ranking-pja/provas.mjs). As peças e as cores
      vêm da app (/data/pja-estilo.css, gerado de src/tokens.css e src/App.css);
@@ -200,6 +202,30 @@
   @media (max-width:400px){
     #vista-provas .pv-escs{padding-left:0}
   }
+  /* Separador «Fáceis de pontuar no European» (ranking-pja/egr.mjs): as peças da app, como as Provas. */
+  #vista-egr th{text-transform:none;letter-spacing:0;user-select:auto}
+  #vista-egr td{white-space:nowrap}
+  #vista-egr tbody tr:nth-child(even){background:transparent}
+  #vista-egr th.eg-ord{cursor:pointer;user-select:none}
+  #vista-egr .pv-intro{color:var(--text-3);font-size:var(--fs-12);margin:0 0 var(--space-12)}
+  #vista-egr .pv-nota{font-size:var(--fs-12);color:var(--text-3);margin:var(--space-6) 0}
+  #vista-egr .pv-estado{color:var(--text-3);font-size:var(--fs-12);padding:var(--space-18) var(--space-4)}
+  #vista-egr .filter-pill-row{margin:0 0 var(--space-6)}
+  #vista-egr .eg-rot{margin-right:var(--space-4)}
+  #vista-egr .eg-hcp{width:90px;padding:var(--space-3) var(--space-6);border:1px solid var(--border);border-radius:var(--radius-sm);font:inherit}
+  #vista-egr .eg-regras{font-size:var(--fs-12);margin:var(--space-8) 0 var(--space-12);padding-left:var(--space-18)}
+  #vista-egr .eg-regras li{margin:var(--space-3) 0}
+  #vista-egr .kpi-row{margin:var(--space-8) 0 var(--space-12)}
+  #vista-egr .section-title{margin:var(--space-18) 0 var(--space-6)}
+  #vista-egr tr.eg-circ{cursor:pointer}
+  #vista-egr tr.eg-circ:hover td,#vista-egr tr.eg-on td{background:var(--accent-light)}
+  #vista-egr tr.eg-det>td{white-space:normal;background:var(--bg-card);padding:var(--space-8) var(--space-12) var(--space-12)}
+  #vista-egr .eg-tag{display:inline-block;font-size:var(--fs-11);font-weight:600;padding:1px var(--space-6);border-radius:var(--radius-pill);border:1px solid var(--border);white-space:nowrap}
+  #vista-egr .eg-sim{background:var(--accent);color:var(--text-on-color);border-color:var(--accent)}
+  #vista-egr .eg-condicao{background:var(--accent-light);color:var(--text);border-color:var(--accent)}
+  #vista-egr .eg-nao{color:var(--color-danger)}
+  #vista-egr .eg-selecao,#vista-egr .eg-confirmar,#vista-egr .eg-varia{color:var(--text-3)}
+  #vista-egr .u-ox-auto{padding-bottom:var(--space-8)}
 </style>
 </head>
 <body>
@@ -208,8 +234,10 @@
   <div class="vistas" id="vistas"><div class="segmented-toggle">
     <button type="button" class="seg-btn active" data-vista="ranking"><span class="seg-label">🏆 Ranking 2026</span></button>
     <button type="button" class="seg-btn" data-vista="provas"><span class="seg-label">⛳ Provas Federação 2027</span></button>
+    <button type="button" class="seg-btn" data-vista="egr"><span class="seg-label">🇪🇺 Fáceis de pontuar no European</span></button>
   </div></div>
   <div id="vista-provas" hidden></div>
+  <div id="vista-egr" hidden></div>
   <div id="vista-ranking">
   <p class="sub">Atualizado em tempo real a partir dos resultados oficiais. <span id="upd"></span></p>
   <div class="rules">
@@ -236,32 +264,38 @@
     <ul id="legend-list"></ul>
   </div>
   <footer id="rodape-ranking">Ranking não-oficial gerado automaticamente · clicar num torneio abre a classificação oficial na Federação Portuguesa de Golfe</footer>
+  <footer id="rodape-egr" hidden>Provas e pontos do European Golf Rankings (europeangolfrankings.com) · quem pode entrar: regulamentos e páginas das provas · os pontos são estimativas e não dispensam a consulta do regulamento de cada prova</footer>
   <footer id="rodape-provas" hidden>Informação recolhida dos regulamentos e das páginas das provas (FPG, Global Junior Golf, Portugal Junior Tour) e dos cartões oficiais das provas já jogadas · não dispensa a consulta do regulamento de cada prova</footer>
 </div>
 
 <script type="module">
-/* Vistas da página: o ranking e o separador «Provas 2027» (#provas no endereço). */
+/* Vistas da página: o ranking, o separador «Provas 2027» (#provas no endereço) e o
+   «Fáceis de pontuar no European» (#egr). */
 import { iniciarProvas } from "./provas.mjs";
-var provasIniciadas = false;
+import { iniciarEgr } from "./egr.mjs";
+var iniciadas = {};
 var RANKING = ["vista-ranking", "detail", "legend", "rodape-ranking"];
+function vistaDoEndereco() { var h = location.hash || ""; return /^#provas/.test(h) ? "provas" : /^#egr/.test(h) ? "egr" : "ranking"; }
 function mostrar(v) {
-  var provas = v === "provas";
-  RANKING.forEach(function (id) { var el = document.getElementById(id); if (el) el.hidden = provas; });
-  document.getElementById("vista-provas").hidden = !provas;
-  document.getElementById("rodape-provas").hidden = !provas;
+  RANKING.forEach(function (id) { var el = document.getElementById(id); if (el) el.hidden = v !== "ranking"; });
+  document.getElementById("vista-provas").hidden = v !== "provas";
+  document.getElementById("rodape-provas").hidden = v !== "provas";
+  document.getElementById("vista-egr").hidden = v !== "egr";
+  document.getElementById("rodape-egr").hidden = v !== "egr";
   Array.prototype.forEach.call(document.querySelectorAll("#vistas [data-vista]"), function (b) { b.classList.toggle("active", b.getAttribute("data-vista") === v); });
-  if (provas && !provasIniciadas) { provasIniciadas = true; iniciarProvas(document.getElementById("vista-provas")); }
+  if (v === "provas" && !iniciadas.provas) { iniciadas.provas = true; iniciarProvas(document.getElementById("vista-provas")); }
+  if (v === "egr" && !iniciadas.egr) { iniciadas.egr = true; iniciarEgr(document.getElementById("vista-egr")); }
 }
 document.getElementById("vistas").addEventListener("click", function (ev) {
   var b = ev.target.closest("[data-vista]"); if (!b) return;
   var v = b.getAttribute("data-vista");
-  if (v === "provas") { if (!/^#provas/.test(location.hash)) { try { history.replaceState(null, "", location.pathname + location.search + "#provas"); } catch (e) { /* ignora */ } } }
+  if (v === "provas" || v === "egr") { var re = v === "provas" ? /^#provas/ : /^#egr/; if (!re.test(location.hash)) { try { history.replaceState(null, "", location.pathname + location.search + "#" + v); } catch (e) { /* ignora */ } } }
   else if (window.__rankingEndereco) window.__rankingEndereco();
   else { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { /* ignora */ } }
   mostrar(v);
 });
-mostrar(/^#provas/.test(location.hash) ? "provas" : "ranking");
-window.addEventListener("hashchange", function () { mostrar(/^#provas/.test(location.hash) ? "provas" : "ranking"); });
+mostrar(vistaDoEndereco());
+window.addEventListener("hashchange", function () { mostrar(vistaDoEndereco()); });
 </script>
 
 <script type="module">
@@ -473,7 +507,7 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
   }
   /* O ranking no endereço, para partilhar: «#ranking?esc=Sub-14&detalhe=1». */
   function lerRanking(){var m=/^#ranking\?(.*)$/.exec(location.hash||"");var o={};if(m)new URLSearchParams(m[1]).forEach(function(v,k){o[k]=v;});return o;}
-  function escreverRanking(){if(/^#provas/.test(location.hash||""))return;var q=[];if(state.active&&state.active!=="Geral")q.push("esc="+encodeURIComponent(state.active));if(state.showDetail)q.push("detalhe=1");
+  function escreverRanking(){if(/^#(provas|egr)/.test(location.hash||""))return;var q=[];if(state.active&&state.active!=="Geral")q.push("esc="+encodeURIComponent(state.active));if(state.showDetail)q.push("detalhe=1");
     var novo=q.length?"#ranking?"+q.join("&"):"";if((location.hash||"")!==novo){try{history.replaceState(null,"",location.pathname+location.search+novo);}catch(e){}}}
   window.__rankingEndereco=function(){try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}escreverRanking();};
   window.addEventListener("hashchange",function(){if(/^#ranking/.test(location.hash||"")&&DATA.cols.length){var o=lerRanking();state.active=state.tabs.indexOf(o.esc)>=0?o.esc:"Geral";state.showDetail=o.detalhe==="1";renderAll();}});

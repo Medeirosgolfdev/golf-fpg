@@ -244,3 +244,21 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
 - **SD do par** (30/11/2026, pedido dela): em cada marca, o SD de quem faz o par = `calcSD(par, CR, Slope)` do whsCalc (`sdDoPar` no gerador), sempre com o rating de HOMENS (`sexos.M.sdPar` nos campos; nas marcas, só as chaves «m»). Sem rating de homens fica em branco — nunca o de senhoras.
 - Provas novas (Drive Tour Sul 1 e 4, Norte 1 e 4, Madeira, Terceira, Final; regulamentos de
   2027) entram na config — e no calendário da app, com a mesma data.
+
+## Separador «🇪🇺 Fáceis de pontuar no European» (07/12/2026)
+
+Pedido dela, 07/12/2026: «um separador chamado provas "faceis de pontuar para o european"… para
+cada escalao (u14, u16 e u18 e u21)». Endereço `#egr?esc=U16&niv=9&hcp=6.4&acima=0&so=1`.
+**Público e genérico**: o jogador escolhe escalão, nível (pancadas por volta acima do CR) e handicap;
+nunca se nomeia ninguém.
+
+| Ficheiro | O quê |
+|---|---|
+| `scripts/pja-egr.config.cjs` | Os circuitos (regex do nome da prova no EGR, escalão, `mesma` = o mesmo torneio noutro quadro) e quem pode entrar (`ELEGIBILIDADE`: `sim`/`condicao`+`hcp`/`nao`/`selecao`/`confirmar`/`varia`, `choca` = provas nos mesmos dias em 2027, texto público). Níveis, escalões (U15 do EGR junta-se ao U14; contam 8 no U14, 9 nos outros) e anos (2025–2026). |
+| `scripts/build-pja-egr.js` | Junta `egr/egr-events-index.json`, `egr/events/` e `egr/events-u21/` (resultados) e `egr-ranking.json` (pontos dos rapazes por escalão) → `public/data/pja-egr-provas.json` (gerado, fora do git; `predev`/`prebuild`). Estimativa: média sobre o CR de cada jogador; lugar e pontos = mediana dos 3 mais próximos; pior do que todos por mais de 0.5 → pontos do último que acabou. Provas de raparigas saem pelo nome (`FEM`). |
+| `ranking-pja/egr.mjs` | A vista: regras, KPIs, «as N provas que mais pontos dariam» (sem repetir a mesma prova noutro quadro nem as que chocam), tabela de circuitos ordenável com as edições e link para o EGR. |
+| `scripts/build-pja-egr.test.js` | Estimativa, escalões, coerência da config (`mesma`/`choca` apontam para chaves que existem, regex válidas), `podeEntrar`, `melhores`, endereço. |
+
+- Os dados dos resultados U21 (`public/data/egr/events-u21/`) foram lidos a 07/12/2026 com o parser do
+  `scrape-egr`; acrescentar provas = acrescentar ficheiros (dados EGR são aditivos).
+- Elegibilidade nova ou confirmada → só no `pja-egr.config.cjs` (texto formal, só o facto).
