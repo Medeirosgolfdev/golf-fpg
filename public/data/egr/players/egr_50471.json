@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Arcangues",
   "ageGroup": "U14",
-  "tournamentsPlayed": 4,
-  "egrRank": 5851,
+  "tournamentsPlayed": 5,
+  "egrRank": 5905,
   "egrPoints": 432.85,
-  "avgScore": 81.25,
-  "avgToCR": 81.85,
+  "avgScore": 82.5,
+  "avgToCR": 82.58,
   "events": [
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "40",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 84,
+      "r2": 92,
+      "r3": 89,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12239",
       "counting": true,
@@ -86,6 +100,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:39.039Z",
+  "scrapedAt": "2026-12-07T19:14:20.690Z",
   "url": "https://www.europeangolfrankings.com/players/50471"
 }

@@ -7,12 +7,40 @@
   "country": "England",
   "club": "T Golf",
   "ageGroup": "U16",
-  "tournamentsPlayed": 4,
-  "egrRank": 7948,
+  "tournamentsPlayed": 6,
+  "egrRank": 8032,
   "egrPoints": 160.68,
-  "avgScore": 83.67,
-  "avgToCR": 82.9,
+  "avgScore": 84.67,
+  "avgToCR": 84.03,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "27",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 83,
+      "r2": 86,
+      "r3": 95,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "13007",
+      "counting": true,
+      "pos": "24",
+      "event": "Canary Island U18 Championships (Mixed) 2026",
+      "venue": "Meloneras Golf",
+      "country": "Spain",
+      "startDateRaw": "23. Oct 26",
+      "r1": 87,
+      "r2": 86,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12888",
       "counting": true,
@@ -71,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:34:00.105Z",
+  "scrapedAt": "2026-12-07T19:16:13.003Z",
   "url": "https://www.europeangolfrankings.com/players/53709"
 }

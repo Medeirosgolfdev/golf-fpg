@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Toulouse",
   "ageGroup": "U18",
-  "tournamentsPlayed": 6,
-  "egrRank": 4488,
+  "tournamentsPlayed": 7,
+  "egrRank": 4539,
   "egrPoints": 788.61,
-  "avgScore": 79.53,
-  "avgToCR": 78.95,
+  "avgScore": 79.65,
+  "avgToCR": 79.42,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "46",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 76,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -99,6 +113,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:35.494Z",
+  "scrapedAt": "2026-12-07T19:08:53.984Z",
   "url": "https://www.europeangolfrankings.com/players/38908"
 }

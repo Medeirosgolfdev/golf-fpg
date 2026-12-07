@@ -5,15 +5,30 @@
   "lastName": "SCOTT",
   "firstName": "Calum D.",
   "country": "Scotland",
-  "club": "Nairn",
+  "club": "Professional",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 0,
+  "tournamentsPlayed": 1,
   "egrRank": null,
   "egrPoints": 0,
   "avgScore": 0,
   "avgToCR": 0,
-  "events": [],
+  "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "13",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 76,
+      "r2": 73,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 222.04
+    }
+  ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:19:04.801Z",
+  "scrapedAt": "2026-12-07T18:56:15.844Z",
   "url": "https://www.europeangolfrankings.com/players/9784"
 }

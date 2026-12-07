@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Rochester & Cobham",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 1220,
-  "egrPoints": 5463.1,
-  "avgScore": 74.77,
-  "avgToCR": 74.09,
+  "tournamentsPlayed": 7,
+  "egrRank": 1120,
+  "egrPoints": 6022.27,
+  "avgScore": 74.44,
+  "avgToCR": 73.38,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "11",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 73,
+      "r2": 71,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 559.17
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -99,6 +113,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:52.597Z",
+  "scrapedAt": "2026-12-07T19:14:40.021Z",
   "url": "https://www.europeangolfrankings.com/players/51148"
 }

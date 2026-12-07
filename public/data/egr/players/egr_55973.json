@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Aix Marseille",
   "ageGroup": "U14",
-  "tournamentsPlayed": 6,
-  "egrRank": 3112,
-  "egrPoints": 1535.42,
-  "avgScore": 77.31,
-  "avgToCR": 77.76,
+  "tournamentsPlayed": 8,
+  "egrRank": 2240,
+  "egrPoints": 2564.5,
+  "avgScore": 76.44,
+  "avgToCR": 76.24,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "32",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 79,
+      "r2": 72,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 818.15
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "16",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 78,
+      "r2": 76,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 210.93
+    },
     {
       "eventId": "12239",
       "counting": true,
@@ -114,6 +142,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:35:09.077Z",
+  "scrapedAt": "2026-12-07T19:17:48.168Z",
   "url": "https://www.europeangolfrankings.com/players/55973"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Fontainebleau",
   "ageGroup": "U18",
-  "tournamentsPlayed": 5,
-  "egrRank": 2307,
-  "egrPoints": 162.94,
-  "avgScore": 82.33,
-  "avgToCR": 80.5,
+  "tournamentsPlayed": 6,
+  "egrRank": 2062,
+  "egrPoints": 252.22,
+  "avgScore": 82.08,
+  "avgToCR": 79.76,
   "events": [
+    {
+      "eventId": "12245",
+      "counting": true,
+      "pos": "6",
+      "event": "Championnat U18 Filles 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 81,
+      "r2": 80,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 89.28
+    },
     {
       "eventId": "12959",
       "counting": true,
@@ -100,6 +114,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:40.030Z",
+  "scrapedAt": "2026-12-07T19:11:40.983Z",
   "url": "https://www.europeangolfrankings.com/players/45421"
 }

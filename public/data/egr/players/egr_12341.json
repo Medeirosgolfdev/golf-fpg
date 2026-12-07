@@ -7,12 +7,26 @@
   "country": "Czech",
   "club": "Professional",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 1,
+  "tournamentsPlayed": 2,
   "egrRank": null,
   "egrPoints": 1968,
   "avgScore": 70,
   "avgToCR": 67.5,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "4",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 72,
+      "r2": 73,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 526.88
+    },
     {
       "eventId": "11400",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:19:16.013Z",
+  "scrapedAt": "2026-12-07T18:56:28.984Z",
   "url": "https://www.europeangolfrankings.com/players/12341"
 }

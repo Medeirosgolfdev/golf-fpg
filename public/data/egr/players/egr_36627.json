@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Royal Jersey",
   "ageGroup": "U21",
-  "tournamentsPlayed": 4,
-  "egrRank": 599,
-  "egrPoints": 3092.1,
-  "avgScore": 77.78,
-  "avgToCR": 74.86,
+  "tournamentsPlayed": 5,
+  "egrRank": 546,
+  "egrPoints": 3508.49,
+  "avgScore": 76.45,
+  "avgToCR": 74.15,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "18",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 73,
+      "r2": 76,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 416.39
+    },
     {
       "eventId": "11768",
       "counting": true,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:27:32.796Z",
+  "scrapedAt": "2026-12-07T19:07:29.839Z",
   "url": "https://www.europeangolfrankings.com/players/36627"
 }

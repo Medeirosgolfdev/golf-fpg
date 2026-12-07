@@ -7,12 +7,26 @@
   "country": "Luxembourg",
   "club": "Grand-Ducal",
   "ageGroup": "U21",
-  "tournamentsPlayed": 8,
-  "egrRank": 773,
-  "egrPoints": 8419.06,
-  "avgScore": 74.81,
-  "avgToCR": 73.7,
+  "tournamentsPlayed": 9,
+  "egrRank": 633,
+  "egrPoints": 9603.46,
+  "avgScore": 74.5,
+  "avgToCR": 73.39,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "14",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 70,
+      "r2": 73,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 1184.39
+    },
     {
       "eventId": "12634",
       "counting": true,
@@ -157,6 +171,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:20:44.288Z",
+  "scrapedAt": "2026-12-07T18:58:24.691Z",
   "url": "https://www.europeangolfrankings.com/players/20598"
 }

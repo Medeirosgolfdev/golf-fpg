@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Dijon Bourgogne",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 3823,
+  "tournamentsPlayed": 4,
+  "egrRank": 3873,
   "egrPoints": 1068.12,
-  "avgScore": 78.88,
-  "avgToCR": 78.34,
+  "avgScore": 78.44,
+  "avgToCR": 78.58,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "43",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 77,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12202",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:35:07.674Z",
+  "scrapedAt": "2026-12-07T19:17:46.081Z",
   "url": "https://www.europeangolfrankings.com/players/55928"
 }

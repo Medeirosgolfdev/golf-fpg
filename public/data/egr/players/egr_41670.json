@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Parco Roma",
   "ageGroup": "U16",
-  "tournamentsPlayed": 20,
-  "egrRank": 1302,
-  "egrPoints": 5122.33,
-  "avgScore": 75.27,
-  "avgToCR": 73.91,
+  "tournamentsPlayed": 21,
+  "egrRank": 1430,
+  "egrPoints": 4685.94,
+  "avgScore": 75.64,
+  "avgToCR": 74.29,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "36",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 74,
+      "r2": 79,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 105.9
+    },
+    {
+      "eventId": "13004",
+      "counting": false,
+      "pos": "18",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 84,
+      "r2": 73,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 178.45
+    },
     {
       "eventId": "12023",
       "counting": false,
@@ -169,7 +197,7 @@
     },
     {
       "eventId": "11931",
-      "counting": false,
+      "counting": true,
       "pos": "52",
       "event": "LXX Gran Premio Cittá Di Milano Trofeo Gianni Albertini 2026",
       "venue": "Golf Club Milano",
@@ -291,7 +319,8 @@
       "r2": 76,
       "r3": 69,
       "r4": null,
-      "egrPoints": 818.34
+      "egrPoints": 818.34,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -325,6 +354,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:19.427Z",
+  "scrapedAt": "2026-12-07T19:09:54.188Z",
   "url": "https://www.europeangolfrankings.com/players/41670"
 }

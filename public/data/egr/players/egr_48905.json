@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Mionnay",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 647,
-  "egrPoints": 9438.24,
-  "avgScore": 72.55,
-  "avgToCR": 72.21,
+  "tournamentsPlayed": 13,
+  "egrRank": 622,
+  "egrPoints": 9724.67,
+  "avgScore": 72.35,
+  "avgToCR": 72.23,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "6",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 69,
+      "r2": 74,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 793.5
+    },
     {
       "eventId": "12215",
       "counting": true,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "11843",
-      "counting": true,
+      "counting": false,
       "pos": "105",
       "event": "French International U18 (Trophée Michel Carlhian) 2026",
       "venue": "Les Aisses Golf",
@@ -243,6 +257,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:52.413Z",
+  "scrapedAt": "2026-12-07T19:13:17.722Z",
   "url": "https://www.europeangolfrankings.com/players/48905"
 }

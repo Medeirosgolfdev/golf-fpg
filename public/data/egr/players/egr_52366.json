@@ -8,11 +8,25 @@
   "club": "Kibworth",
   "ageGroup": "U16",
   "tournamentsPlayed": 3,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 80.86,
-  "avgToCR": 79.39,
+  "egrRank": 7792,
+  "egrPoints": 181.93,
+  "avgScore": 80.14,
+  "avgToCR": 78.76,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "35",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 74,
+      "r2": 80,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 181.93
+    },
     {
       "eventId": "11802",
       "counting": true,
@@ -53,10 +67,11 @@
       "r2": 82,
       "r3": 76,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:21.122Z",
+  "scrapedAt": "2026-12-07T19:15:17.383Z",
   "url": "https://www.europeangolfrankings.com/players/52366"
 }

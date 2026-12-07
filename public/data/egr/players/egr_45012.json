@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Burhill",
   "ageGroup": "U18",
-  "tournamentsPlayed": 13,
-  "egrRank": 413,
-  "egrPoints": 12468.4,
-  "avgScore": 73.59,
-  "avgToCR": 72.18,
+  "tournamentsPlayed": 14,
+  "egrRank": 404,
+  "egrPoints": 12686.7,
+  "avgScore": 72.85,
+  "avgToCR": 71.46,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "2",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 69,
+      "r2": 74,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 649.2
+    },
     {
       "eventId": "12264",
       "counting": false,
@@ -169,7 +183,7 @@
     },
     {
       "eventId": "11843",
-      "counting": true,
+      "counting": false,
       "pos": "109",
       "event": "French International U18 (Trophée Michel Carlhian) 2026",
       "venue": "Les Aisses Golf",
@@ -212,6 +226,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:31.316Z",
+  "scrapedAt": "2026-12-07T19:11:29.565Z",
   "url": "https://www.europeangolfrankings.com/players/45012"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "St. Nom-La-Breteche",
   "ageGroup": "U16",
-  "tournamentsPlayed": 17,
-  "egrRank": 433,
-  "egrPoints": 12112.2,
-  "avgScore": 73.3,
-  "avgToCR": 71.78,
+  "tournamentsPlayed": 18,
+  "egrRank": 372,
+  "egrPoints": 13393.4,
+  "avgScore": 73.09,
+  "avgToCR": 71.5,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "5",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 73,
+      "r2": 69,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 2038.94
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "12194",
-      "counting": true,
+      "counting": false,
       "pos": "24",
       "event": "Grand Prix PGA France du Vaudreuil 2026",
       "venue": "Golf PGA France du Vaudreuil",
@@ -283,6 +297,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:16.500Z",
+  "scrapedAt": "2026-12-07T19:09:50.321Z",
   "url": "https://www.europeangolfrankings.com/players/41499"
 }

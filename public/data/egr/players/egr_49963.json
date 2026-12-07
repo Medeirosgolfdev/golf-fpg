@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Ca'Amata",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 3369,
-  "egrPoints": 1336.74,
-  "avgScore": 79.05,
-  "avgToCR": 78.6,
+  "tournamentsPlayed": 10,
+  "egrRank": 2500,
+  "egrPoints": 2225.94,
+  "avgScore": 78.64,
+  "avgToCR": 78.25,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "44",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 83,
+      "r2": 89,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "1",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 78,
+      "r2": 71,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 889.2
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -142,6 +170,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:25.793Z",
+  "scrapedAt": "2026-12-07T19:14:02.744Z",
   "url": "https://www.europeangolfrankings.com/players/49963"
 }

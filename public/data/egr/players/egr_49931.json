@@ -7,15 +7,29 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 2996,
-  "egrPoints": 1660.83,
-  "avgScore": 80.68,
-  "avgToCR": 79.93,
+  "tournamentsPlayed": 13,
+  "egrRank": 2946,
+  "egrPoints": 1736.84,
+  "avgScore": 79.95,
+  "avgToCR": 79.39,
   "events": [
     {
-      "eventId": "12010",
+      "eventId": "12971",
       "counting": true,
+      "pos": "26",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 77,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 95.09
+    },
+    {
+      "eventId": "12010",
+      "counting": false,
       "pos": "24",
       "event": "Memorial Luca Lazzeroni 2026",
       "venue": "Riva Toscana Golf Club",
@@ -213,6 +227,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:24.565Z",
+  "scrapedAt": "2026-12-07T19:14:01.014Z",
   "url": "https://www.europeangolfrankings.com/players/49931"
 }

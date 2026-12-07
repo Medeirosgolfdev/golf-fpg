@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Le Mans",
   "ageGroup": "U25",
-  "tournamentsPlayed": 17,
-  "egrRank": 188,
-  "egrPoints": 19478.3,
-  "avgScore": 71.74,
-  "avgToCR": 70.13,
+  "tournamentsPlayed": 18,
+  "egrRank": 178,
+  "egrPoints": 19831.5,
+  "avgScore": 71.44,
+  "avgToCR": 69.98,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 70,
+      "r2": 73,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 1344.16
+    },
     {
       "eventId": "12960",
       "counting": false,
@@ -101,8 +115,8 @@
       "eventId": "12153",
       "counting": true,
       "pos": "5",
-      "event": "Grand Prix de la Baule 2026",
-      "venue": "Golf International Barriere la Baule (Rouge)",
+      "event": "Grand Prix de La Baule 2026",
+      "venue": "Golf International Barriere La Baule (Rouge)",
       "country": "France",
       "startDateRaw": "24. Jul 26",
       "r1": 74,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "12108",
-      "counting": true,
+      "counting": false,
       "pos": "24",
       "event": "Coupe Didier Illouz Grand Prix du RCF La Boulie 2026",
       "venue": "Racing Club de France",
@@ -283,6 +297,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:27:19.956Z",
+  "scrapedAt": "2026-12-07T19:07:12.311Z",
   "url": "https://www.europeangolfrankings.com/players/36085"
 }

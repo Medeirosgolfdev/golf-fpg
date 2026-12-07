@@ -5,14 +5,28 @@
   "lastName": "JONES",
   "firstName": "William",
   "country": "England",
-  "club": "Formby Hall",
+  "club": "Hurlston Hall",
   "ageGroup": "U21",
-  "tournamentsPlayed": 0,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 0,
-  "avgToCR": 0,
+  "tournamentsPlayed": 1,
+  "egrRank": 7829,
+  "egrPoints": 179.15,
+  "avgScore": 78.67,
+  "avgToCR": 77.37,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "35",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 79,
+      "r2": 72,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 179.15
+    },
     {
       "eventId": "10952",
       "counting": true,
@@ -30,6 +44,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:28:45.911Z",
+  "scrapedAt": "2026-12-07T19:09:08.131Z",
   "url": "https://www.europeangolfrankings.com/players/39271"
 }

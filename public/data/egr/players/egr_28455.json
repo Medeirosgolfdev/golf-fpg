@@ -7,11 +7,11 @@
   "country": "Italy",
   "club": "Ambrosiano",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 380,
-  "egrPoints": 5275.68,
-  "avgScore": 75.67,
-  "avgToCR": 71.83,
+  "tournamentsPlayed": 9,
+  "egrRank": 387,
+  "egrPoints": 5240.42,
+  "avgScore": 75.63,
+  "avgToCR": 72.13,
   "events": [
     {
       "eventId": "12629",
@@ -127,7 +127,7 @@
     },
     {
       "eventId": "11896",
-      "counting": false,
+      "counting": true,
       "pos": "17",
       "event": "Coppa d'Oro Mario Camicia 2026",
       "venue": "San Domenico Golf",
@@ -151,7 +151,8 @@
       "r2": 84,
       "r3": 77,
       "r4": null,
-      "egrPoints": 101.01
+      "egrPoints": 101.01,
+      "_mantido": true
     },
     {
       "eventId": "10323",
@@ -200,6 +201,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:23:54.924Z",
+  "scrapedAt": "2026-12-07T19:02:35.187Z",
   "url": "https://www.europeangolfrankings.com/players/28455"
 }

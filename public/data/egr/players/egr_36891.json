@@ -7,12 +7,26 @@
   "country": "Sweden",
   "club": "Umea",
   "ageGroup": "U25",
-  "tournamentsPlayed": 9,
-  "egrRank": 1248,
-  "egrPoints": 5349.71,
-  "avgScore": 74.6,
-  "avgToCR": 73.97,
+  "tournamentsPlayed": 10,
+  "egrRank": 1235,
+  "egrPoints": 5474.29,
+  "avgScore": 73.96,
+  "avgToCR": 73.36,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "23",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 71,
+      "r2": 71,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 124.58
+    },
     {
       "eventId": "12405",
       "counting": true,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "11769",
-      "counting": true,
+      "counting": false,
       "pos": "49",
       "event": "R&A Student Tour Series (La Sella) 2026",
       "venue": "La Sella Golf Club",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:27:39.519Z",
+  "scrapedAt": "2026-12-07T19:07:38.631Z",
   "url": "https://www.europeangolfrankings.com/players/36891"
 }

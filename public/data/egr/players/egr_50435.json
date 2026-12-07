@@ -7,8 +7,8 @@
   "country": "France",
   "club": "Nimes Campagne",
   "ageGroup": "U14",
-  "tournamentsPlayed": 12,
-  "egrRank": 1920,
+  "tournamentsPlayed": 11,
+  "egrRank": 1940,
   "egrPoints": 3203.32,
   "avgScore": 75.61,
   "avgToCR": 76.12,
@@ -113,7 +113,7 @@
     },
     {
       "eventId": "12112",
-      "counting": false,
+      "counting": true,
       "pos": "25",
       "event": "Grand Prix Jeunes Majeur Garçons U14 2026",
       "venue": "Golf de Bondues (Hawtree)",
@@ -179,10 +179,11 @@
       "r2": 80,
       "r3": 75,
       "r4": null,
-      "egrPoints": 144.11
+      "egrPoints": 144.11,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:37.154Z",
+  "scrapedAt": "2026-12-07T19:14:18.148Z",
   "url": "https://www.europeangolfrankings.com/players/50435"
 }

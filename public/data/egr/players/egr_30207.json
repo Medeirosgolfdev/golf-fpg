@@ -7,8 +7,8 @@
   "country": "Spain",
   "club": "Cabopino",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 238,
+  "tournamentsPlayed": 11,
+  "egrRank": 239,
   "egrPoints": 17438.5,
   "avgScore": 72.6,
   "avgToCR": 70.42,
@@ -127,7 +127,7 @@
     },
     {
       "eventId": "11648",
-      "counting": false,
+      "counting": true,
       "pos": "20",
       "event": "Copa Murcia 2026",
       "venue": "Club de Golf Hacienda del Alamo",
@@ -179,10 +179,11 @@
       "r2": 71,
       "r3": 73,
       "r4": 74,
-      "egrPoints": 2438.38
+      "egrPoints": 2438.38,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:24:54.383Z",
+  "scrapedAt": "2026-12-07T19:03:55.076Z",
   "url": "https://www.europeangolfrankings.com/players/30207"
 }

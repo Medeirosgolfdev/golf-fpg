@@ -7,12 +7,26 @@
   "country": "Wales",
   "club": "Pennard",
   "ageGroup": "U16",
-  "tournamentsPlayed": 9,
-  "egrRank": 145,
-  "egrPoints": 11279.2,
-  "avgScore": 73.35,
-  "avgToCR": 71.31,
+  "tournamentsPlayed": 10,
+  "egrRank": 139,
+  "egrPoints": 11539,
+  "avgScore": 73.22,
+  "avgToCR": 71.44,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "10",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 73,
+      "r2": 70,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 529.95
+    },
     {
       "eventId": "12621",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "11801",
-      "counting": true,
+      "counting": false,
       "pos": "4",
       "event": "Sir Henry Cooper Junior Masters 2026",
       "venue": "King's Hill Golf Club",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:27:02.758Z",
+  "scrapedAt": "2026-12-07T19:06:49.043Z",
   "url": "https://www.europeangolfrankings.com/players/35534"
 }

@@ -1,18 +1,32 @@
 {
   "id": "44277",
-  "egrId": "MITA44277",
+  "egrId": "MXXX44277",
   "name": "Fabio Lazzari",
   "lastName": "LAZZARI",
   "firstName": "Fabio",
-  "country": "Italy",
+  "country": null,
   "club": "Ducato-La Rocca",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 2546,
-  "egrPoints": 2133.9,
-  "avgScore": 76.62,
-  "avgToCR": 76.2,
+  "tournamentsPlayed": 10,
+  "egrRank": 2222,
+  "egrPoints": 2593.47,
+  "avgScore": 76.83,
+  "avgToCR": 76.08,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "16",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 71,
+      "r2": 78,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 407.72
+    },
     {
       "eventId": "11998",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "11953",
-      "counting": true,
+      "counting": false,
       "pos": "3",
       "event": "Trofeo Giovanile Federale U16 2026",
       "venue": "Conero Golf Club",
@@ -112,6 +126,20 @@
       "egrPoints": 131.77
     },
     {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "22",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 87,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 129.6
+    },
+    {
       "eventId": "11911",
       "counting": true,
       "pos": "6",
@@ -142,6 +170,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:13.320Z",
+  "scrapedAt": "2026-12-07T19:11:05.200Z",
   "url": "https://www.europeangolfrankings.com/players/44277"
 }

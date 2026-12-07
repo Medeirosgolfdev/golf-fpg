@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Olgiata",
   "ageGroup": "U16",
-  "tournamentsPlayed": 23,
-  "egrRank": 386,
+  "tournamentsPlayed": 24,
+  "egrRank": 392,
   "egrPoints": 12988.7,
   "avgScore": 73.71,
   "avgToCR": 71.85,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "7",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 74,
+      "r2": 76,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 489.71
+    },
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "21",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 75,
+      "r2": 80,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 336.23
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -40,6 +68,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 1076.3
+    },
+    {
+      "eventId": "13006",
+      "counting": false,
+      "pos": "10",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 75,
+      "r2": 73,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 292.16
     },
     {
       "eventId": "12014",
@@ -319,7 +361,8 @@
       "r2": 76,
       "r3": 75,
       "r4": null,
-      "egrPoints": 187.9
+      "egrPoints": 187.9,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -333,7 +376,8 @@
       "r2": 76,
       "r3": 76,
       "r4": null,
-      "egrPoints": 417.47
+      "egrPoints": 417.47,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -382,6 +426,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:54.067Z",
+  "scrapedAt": "2026-12-07T19:13:20.049Z",
   "url": "https://www.europeangolfrankings.com/players/49055"
 }

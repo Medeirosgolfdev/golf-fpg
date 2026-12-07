@@ -8,11 +8,39 @@
   "club": "Firenze Ugolino",
   "ageGroup": "U21",
   "tournamentsPlayed": 14,
-  "egrRank": 1296,
-  "egrPoints": 5139.73,
-  "avgScore": 75.84,
-  "avgToCR": 73.93,
+  "egrRank": 1366,
+  "egrPoints": 4900.05,
+  "avgScore": 76.12,
+  "avgToCR": 74.36,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "28",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 85,
+      "r2": 80,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 176.13
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "45",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 88,
+      "r2": 85,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12014",
       "counting": true,
@@ -169,7 +197,7 @@
     },
     {
       "eventId": "11893",
-      "counting": false,
+      "counting": true,
       "pos": "14",
       "event": "Grand Premio Della Maremma 2026",
       "venue": "Golf Club Punta Ala",
@@ -193,7 +221,8 @@
       "r2": 77,
       "r3": 73,
       "r4": null,
-      "egrPoints": 196.94
+      "egrPoints": 196.94,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -207,7 +236,8 @@
       "r2": 70,
       "r3": 81,
       "r4": null,
-      "egrPoints": 439.88
+      "egrPoints": 439.88,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -241,6 +271,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:28:58.872Z",
+  "scrapedAt": "2026-12-07T19:09:25.297Z",
   "url": "https://www.europeangolfrankings.com/players/40076"
 }

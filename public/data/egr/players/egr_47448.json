@@ -7,11 +7,11 @@
   "country": "Germany",
   "club": "Berlin Wannsee",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 3918,
-  "egrPoints": 1028.72,
-  "avgScore": 77.3,
-  "avgToCR": 76.94,
+  "tournamentsPlayed": 11,
+  "egrRank": 3701,
+  "egrPoints": 1155.65,
+  "avgScore": 76.52,
+  "avgToCR": 76.33,
   "events": [
     {
       "eventId": "12954",
@@ -26,6 +26,20 @@
       "r3": 78,
       "r4": null,
       "egrPoints": 57.18
+    },
+    {
+      "eventId": "12983",
+      "counting": true,
+      "pos": "4",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 75,
+      "r2": 74,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 174.38
     },
     {
       "eventId": "12933",
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "12724",
-      "counting": true,
+      "counting": false,
       "pos": "10",
       "event": "PRO1PUTT Open Classic 2026",
       "venue": "WINSTONgolf",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:13.997Z",
+  "scrapedAt": "2026-12-07T19:12:26.189Z",
   "url": "https://www.europeangolfrankings.com/players/47448"
 }

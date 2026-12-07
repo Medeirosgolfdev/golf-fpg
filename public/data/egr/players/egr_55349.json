@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Molinetto",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 4601,
-  "egrPoints": 751.1,
-  "avgScore": 79.63,
-  "avgToCR": 79.84,
+  "tournamentsPlayed": 13,
+  "egrRank": 4315,
+  "egrPoints": 873.48,
+  "avgScore": 79.67,
+  "avgToCR": 79.61,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "30",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 80,
+      "r2": 86,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 153.16
+    },
+    {
+      "eventId": "12971",
+      "counting": false,
+      "pos": "43",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 82,
+      "r2": 87,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12008",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11961",
-      "counting": true,
+      "counting": false,
       "pos": "38",
       "event": "Trofeo Chiocciola D'Oro 2026",
       "venue": "Golf Club Cherasco",
@@ -199,6 +227,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:34:48.701Z",
+  "scrapedAt": "2026-12-07T19:17:19.175Z",
   "url": "https://www.europeangolfrankings.com/players/55349"
 }

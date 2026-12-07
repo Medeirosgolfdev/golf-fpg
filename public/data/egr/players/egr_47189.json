@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Paris CC",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 417,
-  "egrPoints": 12413.6,
-  "avgScore": 72.56,
-  "avgToCR": 71.9,
+  "tournamentsPlayed": 13,
+  "egrRank": 363,
+  "egrPoints": 13515.5,
+  "avgScore": 72.36,
+  "avgToCR": 71.49,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "1",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 69,
+      "r2": 72,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 1819.38
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -57,7 +71,7 @@
     },
     {
       "eventId": "12194",
-      "counting": true,
+      "counting": false,
       "pos": "28",
       "event": "Grand Prix PGA France du Vaudreuil 2026",
       "venue": "Golf PGA France du Vaudreuil",
@@ -183,6 +197,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:09.961Z",
+  "scrapedAt": "2026-12-07T19:12:21.318Z",
   "url": "https://www.europeangolfrankings.com/players/47189"
 }

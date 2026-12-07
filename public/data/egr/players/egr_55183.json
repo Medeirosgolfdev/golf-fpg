@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Gardagolf",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 2676,
+  "tournamentsPlayed": 10,
+  "egrRank": 2684,
   "egrPoints": 83.5,
   "avgScore": 92.18,
   "avgToCR": 90.75,
   "events": [
+    {
+      "eventId": "13005",
+      "counting": true,
+      "pos": "12",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 84,
+      "r2": 88,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "11918",
-      "counting": true,
+      "counting": false,
       "pos": "41",
       "event": "Memorial Giorgio Bordoni 2026",
       "venue": "Franciacorta Golf Club",
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:34:42.540Z",
+  "scrapedAt": "2026-12-07T19:17:10.660Z",
   "url": "https://www.europeangolfrankings.com/players/55183"
 }

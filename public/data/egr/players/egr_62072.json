@@ -6,13 +6,27 @@
   "firstName": "Max",
   "country": "England",
   "club": "Chorlton",
-  "ageGroup": "U14",
-  "tournamentsPlayed": 2,
-  "egrRank": 3092,
-  "egrPoints": 1515.23,
-  "avgScore": 72.33,
-  "avgToCR": 71.53,
+  "ageGroup": "U16",
+  "tournamentsPlayed": 3,
+  "egrRank": 3010,
+  "egrPoints": 1674.23,
+  "avgScore": 75.67,
+  "avgToCR": 74.62,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "36",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 81,
+      "r2": 81,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 159
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -42,7 +56,7 @@
       "egrPoints": 917.12
     }
   ],
-  "ageNum": 14,
-  "scrapedAt": "2026-09-18T21:56:06.888Z",
+  "ageNum": 16,
+  "scrapedAt": "2026-12-07T19:21:42.459Z",
   "url": "https://www.europeangolfrankings.com/players/62072"
 }

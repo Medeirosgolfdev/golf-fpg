@@ -1,18 +1,60 @@
 {
   "id": "38239",
-  "egrId": "MITA38239",
+  "egrId": "MXXX38239",
   "name": "Eric Grilli",
   "lastName": "GRILLI",
   "firstName": "Eric",
-  "country": "Italy",
+  "country": null,
   "club": "Terre di Canossa",
   "ageGroup": "U18",
-  "tournamentsPlayed": 16,
-  "egrRank": 910,
-  "egrPoints": 7149.53,
-  "avgScore": 74.48,
-  "avgToCR": 72.67,
+  "tournamentsPlayed": 19,
+  "egrRank": 614,
+  "egrPoints": 9810.55,
+  "avgScore": 73.39,
+  "avgToCR": 71.24,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "1",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 69,
+      "r2": 73,
+      "r3": 66,
+      "r4": null,
+      "egrPoints": 2050.34
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "15",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 81,
+      "r2": 76,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 330.53
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "2",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 72,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 1429.65
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -57,7 +99,7 @@
     },
     {
       "eventId": "12000",
-      "counting": true,
+      "counting": false,
       "pos": "9",
       "event": "Rovere D'Oro Memorial Renato Peragino 2026",
       "venue": "Royal Park Golf & CC",
@@ -168,8 +210,22 @@
       "egrPoints": 336.02
     },
     {
+      "eventId": "12998",
+      "counting": false,
+      "pos": "14",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 72,
+      "r2": 84,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 220.64
+    },
+    {
       "eventId": "11913",
-      "counting": true,
+      "counting": false,
       "pos": "25",
       "event": "Coppa D'Oro Citta Di Roma 2026",
       "venue": "Circolo del Golf Roma Acquasanta",
@@ -235,7 +291,8 @@
       "r2": 76,
       "r3": 76,
       "r4": null,
-      "egrPoints": 142.68
+      "egrPoints": 142.68,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -284,6 +341,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:13.740Z",
+  "scrapedAt": "2026-12-07T19:08:24.799Z",
   "url": "https://www.europeangolfrankings.com/players/38239"
 }

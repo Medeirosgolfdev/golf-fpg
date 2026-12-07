@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 940,
-  "egrPoints": 1638.92,
-  "avgScore": 78.44,
-  "avgToCR": 75.68,
+  "tournamentsPlayed": 10,
+  "egrRank": 905,
+  "egrPoints": 1769.39,
+  "avgScore": 77.6,
+  "avgToCR": 74.84,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": false,
+      "pos": "11",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 82,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 14.3
+    },
+    {
+      "eventId": "12030",
+      "counting": true,
+      "pos": "5",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 81,
+      "r2": 71,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 95.22
+    },
+    {
+      "eventId": "12972",
+      "counting": true,
+      "pos": "4",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 77,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 69
+    },
     {
       "eventId": "12003",
       "counting": true,
@@ -99,7 +141,7 @@
     },
     {
       "eventId": "11934",
-      "counting": true,
+      "counting": false,
       "pos": "8",
       "event": "Trofeo Giovanile #2 U18 2026",
       "venue": "Cus Ferrara Golf",
@@ -128,6 +170,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:48.574Z",
+  "scrapedAt": "2026-12-07T19:14:34.264Z",
   "url": "https://www.europeangolfrankings.com/players/50919"
 }

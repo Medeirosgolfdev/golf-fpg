@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Villa Condulmer",
   "ageGroup": "U16",
-  "tournamentsPlayed": 21,
-  "egrRank": 397,
+  "tournamentsPlayed": 23,
+  "egrRank": 403,
   "egrPoints": 4933.74,
   "avgScore": 74.13,
   "avgToCR": 70.87,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": false,
+      "pos": "8",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 75,
+      "r2": 81,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 50.05
+    },
     {
       "eventId": "12025",
       "counting": true,
@@ -169,7 +183,7 @@
     },
     {
       "eventId": "11966",
-      "counting": true,
+      "counting": false,
       "pos": "6",
       "event": "Gran Premio di Padova 2026",
       "venue": "Golf Club Padova",
@@ -236,6 +250,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 0
+    },
+    {
+      "eventId": "13003",
+      "counting": true,
+      "pos": "5",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 80,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 170.74
     },
     {
       "eventId": "11918",
@@ -369,6 +397,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:09.028Z",
+  "scrapedAt": "2026-12-07T19:12:20.110Z",
   "url": "https://www.europeangolfrankings.com/players/47174"
 }

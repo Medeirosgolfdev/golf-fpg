@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Saint Donat",
   "ageGroup": "U21",
-  "tournamentsPlayed": 10,
-  "egrRank": 809,
-  "egrPoints": 8035.57,
-  "avgScore": 74.5,
-  "avgToCR": 73.28,
+  "tournamentsPlayed": 12,
+  "egrRank": 557,
+  "egrPoints": 10442,
+  "avgScore": 73.54,
+  "avgToCR": 72.95,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "13",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 75,
+      "r2": 70,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 1222.94
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "3",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 71,
+      "r2": 69,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 1322.5
+    },
     {
       "eventId": "11671",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "12085",
-      "counting": true,
+      "counting": false,
       "pos": "43",
       "event": "Grand Prix de Saint Nom-la-Breteche 2026",
       "venue": "Golf de Saint-Nom-la-Bretèche",
@@ -127,7 +155,7 @@
     },
     {
       "eventId": "12073",
-      "counting": true,
+      "counting": false,
       "pos": "74",
       "event": "Coupe Frayssineau Mouchy 2026",
       "venue": "Golf de Fontainebleau",
@@ -200,6 +228,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:30:54.275Z",
+  "scrapedAt": "2026-12-07T19:12:00.286Z",
   "url": "https://www.europeangolfrankings.com/players/46031"
 }

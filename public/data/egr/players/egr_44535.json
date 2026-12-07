@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Croara",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 500,
+  "tournamentsPlayed": 15,
+  "egrRank": 503,
   "egrPoints": 3852.4,
   "avgScore": 77.61,
   "avgToCR": 74.74,
   "events": [
+    {
+      "eventId": "12030",
+      "counting": false,
+      "pos": "4",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 76,
+      "r2": 74,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 113.85
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -271,6 +285,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:20.648Z",
+  "scrapedAt": "2026-12-07T19:11:15.126Z",
   "url": "https://www.europeangolfrankings.com/players/44535"
 }

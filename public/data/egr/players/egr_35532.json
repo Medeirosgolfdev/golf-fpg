@@ -7,15 +7,43 @@
   "country": "Wales",
   "club": "Royal Lytham & St Annes",
   "ageGroup": "U16",
-  "tournamentsPlayed": 9,
-  "egrRank": 260,
-  "egrPoints": 7123.49,
-  "avgScore": 76.75,
-  "avgToCR": 75.12,
+  "tournamentsPlayed": 11,
+  "egrRank": 251,
+  "egrPoints": 7564.27,
+  "avgScore": 77.29,
+  "avgToCR": 75.4,
   "events": [
     {
-      "eventId": "12621",
+      "eventId": "13002",
       "counting": true,
+      "pos": "35",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 80,
+      "r2": 83,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 167.98
+    },
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "12",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 78,
+      "r2": 78,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 488.19
+    },
+    {
+      "eventId": "12621",
+      "counting": false,
       "pos": "23",
       "event": "Gareth Bale Championship (Mixed) Closed 2026",
       "venue": "Cetic Manor Resort",
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11808",
-      "counting": true,
+      "counting": false,
       "pos": "12",
       "event": "Fairhaven Trophies 2026",
       "venue": "Fairhaven Golf Club",
@@ -141,6 +169,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:27:02.591Z",
+  "scrapedAt": "2026-12-07T19:06:48.852Z",
   "url": "https://www.europeangolfrankings.com/players/35532"
 }

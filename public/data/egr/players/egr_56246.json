@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Exeter",
   "ageGroup": "U18",
-  "tournamentsPlayed": 1,
-  "egrRank": 5149,
-  "egrPoints": 588.12,
-  "avgScore": 75,
-  "avgToCR": 74.4,
+  "tournamentsPlayed": 2,
+  "egrRank": 4793,
+  "egrPoints": 700.61,
+  "avgScore": 81.33,
+  "avgToCR": 80.4,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "58",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 79,
+      "r2": 88,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 112.49
+    },
     {
       "eventId": "12282",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:35:18.184Z",
+  "scrapedAt": "2026-12-07T19:18:00.866Z",
   "url": "https://www.europeangolfrankings.com/players/56246"
 }

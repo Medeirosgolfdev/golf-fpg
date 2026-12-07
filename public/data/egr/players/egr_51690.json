@@ -7,15 +7,29 @@
   "country": "Germany",
   "club": "Bielefeld",
   "ageGroup": "U14",
-  "tournamentsPlayed": 8,
-  "egrRank": 9469,
+  "tournamentsPlayed": 9,
+  "egrRank": 9573,
   "egrPoints": 54.09,
-  "avgScore": 86.94,
-  "avgToCR": 86.87,
+  "avgScore": 87.83,
+  "avgToCR": 87.84,
   "events": [
     {
-      "eventId": "12898",
+      "eventId": "12983",
       "counting": true,
+      "pos": "27",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 99,
+      "r2": 81,
+      "r3": 97,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12898",
+      "counting": false,
       "pos": "29",
       "event": "Titleist Masters 2026",
       "venue": "Aachener Golf-Club 1927",
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:33:05.629Z",
+  "scrapedAt": "2026-12-07T19:14:57.161Z",
   "url": "https://www.europeangolfrankings.com/players/51690"
 }

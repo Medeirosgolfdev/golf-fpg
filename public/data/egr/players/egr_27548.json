@@ -5,14 +5,42 @@
   "lastName": "BENITEZ",
   "firstName": "Sofia",
   "country": "Wales",
-  "club": "St Pierre",
+  "club": "St. Pierre",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 1738,
-  "egrPoints": 420.84,
-  "avgScore": 80.79,
-  "avgToCR": 80.38,
+  "tournamentsPlayed": 10,
+  "egrRank": 1565,
+  "egrPoints": 567.53,
+  "avgScore": 80.77,
+  "avgToCR": 80.73,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "37",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 79,
+      "r2": 81,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 146.68
+    },
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "39",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 83,
+      "r2": 78,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12621",
       "counting": true,
@@ -29,7 +57,7 @@
     },
     {
       "eventId": "11810",
-      "counting": true,
+      "counting": false,
       "pos": "60",
       "event": "West of England U18 2026",
       "venue": "Burnham & Berrow Golf Club",
@@ -172,6 +200,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:23:23.844Z",
+  "scrapedAt": "2026-12-07T19:01:53.948Z",
   "url": "https://www.europeangolfrankings.com/players/27548"
 }

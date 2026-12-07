@@ -7,11 +7,11 @@
   "country": "Scotland",
   "club": "North Berwick",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 944,
-  "egrPoints": 6891.05,
-  "avgScore": 75.24,
-  "avgToCR": 73.92,
+  "tournamentsPlayed": 11,
+  "egrRank": 979,
+  "egrPoints": 6831.2,
+  "avgScore": 75.16,
+  "avgToCR": 73.58,
   "events": [
     {
       "eventId": "12955",
@@ -29,7 +29,7 @@
     },
     {
       "eventId": "12934",
-      "counting": false,
+      "counting": true,
       "pos": "8",
       "event": "Triple A European MASTERS 2026",
       "venue": "San Roque Golf Resort",
@@ -179,7 +179,8 @@
       "r2": 75,
       "r3": 72,
       "r4": null,
-      "egrPoints": 320.92
+      "egrPoints": 320.92,
+      "_mantido": true
     },
     {
       "eventId": "11391",
@@ -193,7 +194,8 @@
       "r2": 73,
       "r3": 85,
       "r4": null,
-      "egrPoints": 65.49
+      "egrPoints": 65.49,
+      "_mantido": true
     },
     {
       "eventId": "11387",
@@ -227,6 +229,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:43.239Z",
+  "scrapedAt": "2026-12-07T19:09:04.131Z",
   "url": "https://www.europeangolfrankings.com/players/39137"
 }

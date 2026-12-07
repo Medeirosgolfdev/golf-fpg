@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": null,
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 2938,
-  "egrPoints": 1717.08,
-  "avgScore": 76.75,
-  "avgToCR": 76.03,
+  "tournamentsPlayed": 6,
+  "egrRank": 2779,
+  "egrPoints": 1888.02,
+  "avgScore": 76.73,
+  "avgToCR": 75.99,
   "events": [
+    {
+      "eventId": "12984",
+      "counting": true,
+      "pos": "9",
+      "event": "European Winter Series #1 (Toro Tour) 2026",
+      "venue": "Azata Golf",
+      "country": "Spain",
+      "startDateRaw": "19. Nov 26",
+      "r1": 79,
+      "r2": 74,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 170.94
+    },
     {
       "eventId": "12650",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:32.312Z",
+  "scrapedAt": "2026-12-07T19:15:34.174Z",
   "url": "https://www.europeangolfrankings.com/players/52905"
 }

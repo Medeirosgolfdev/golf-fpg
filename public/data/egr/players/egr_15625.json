@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Villa d'Este",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 2937,
-  "egrPoints": 1717.11,
-  "avgScore": 79.11,
-  "avgToCR": 78.67,
+  "tournamentsPlayed": 11,
+  "egrRank": 2483,
+  "egrPoints": 2235.81,
+  "avgScore": 78.71,
+  "avgToCR": 78.35,
   "events": [
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "3",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 73,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 518.7
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "11986",
-      "counting": true,
+      "counting": false,
       "pos": "58",
       "event": "Mattone d'Oro 2026",
       "venue": "Golf Club Bergamo L'Albenza",
@@ -155,6 +169,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:19:34.267Z",
+  "scrapedAt": "2026-12-07T18:56:53.020Z",
   "url": "https://www.europeangolfrankings.com/players/15625"
 }

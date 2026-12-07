@@ -7,11 +7,11 @@
   "country": "Poland",
   "club": "Open Golf",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 2615,
-  "egrPoints": 2029.26,
-  "avgScore": 76.08,
-  "avgToCR": 76.31,
+  "tournamentsPlayed": 10,
+  "egrRank": 2847,
+  "egrPoints": 1828.69,
+  "avgScore": 76.19,
+  "avgToCR": 76.53,
   "events": [
     {
       "eventId": "12920",
@@ -113,7 +113,7 @@
     },
     {
       "eventId": "12221",
-      "counting": false,
+      "counting": true,
       "pos": "48",
       "event": "Triple A Series World Final 2026",
       "venue": "San Roque Golf Club (Old)",
@@ -165,7 +165,8 @@
       "r2": 76,
       "r3": 74,
       "r4": null,
-      "egrPoints": 200.57
+      "egrPoints": 200.57,
+      "_mantido": true
     },
     {
       "eventId": "11350",
@@ -199,6 +200,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:57.122Z",
+  "scrapedAt": "2026-12-07T19:13:24.081Z",
   "url": "https://www.europeangolfrankings.com/players/49144"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Lyon-Salvagny",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 5187,
+  "tournamentsPlayed": 4,
+  "egrRank": 5253,
   "egrPoints": 579.63,
-  "avgScore": 81,
-  "avgToCR": 80.62,
+  "avgScore": 80.29,
+  "avgToCR": 79.7,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "67",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12202",
       "counting": true,
@@ -72,6 +86,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:38.324Z",
+  "scrapedAt": "2026-12-07T19:14:19.778Z",
   "url": "https://www.europeangolfrankings.com/players/50457"
 }

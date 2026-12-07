@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Colline Gavi",
   "ageGroup": "U14",
-  "tournamentsPlayed": 8,
-  "egrRank": 5825,
-  "egrPoints": 437.74,
-  "avgScore": 80.29,
-  "avgToCR": 80.91,
+  "tournamentsPlayed": 9,
+  "egrRank": 5284,
+  "egrPoints": 571.46,
+  "avgScore": 80.11,
+  "avgToCR": 80.62,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "26",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 80,
+      "r2": 81,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 133.72
+    },
     {
       "eventId": "12004",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "12000",
-      "counting": true,
+      "counting": false,
       "pos": "80",
       "event": "Rovere D'Oro Memorial Renato Peragino 2026",
       "venue": "Royal Park Golf & CC",
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:36:17.589Z",
+  "scrapedAt": "2026-12-07T19:19:22.801Z",
   "url": "https://www.europeangolfrankings.com/players/58326"
 }

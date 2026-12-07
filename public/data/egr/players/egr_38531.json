@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Esery",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 1560,
-  "egrPoints": 4170.59,
-  "avgScore": 76.52,
-  "avgToCR": 75.95,
+  "tournamentsPlayed": 12,
+  "egrRank": 1381,
+  "egrPoints": 4835.33,
+  "avgScore": 76.17,
+  "avgToCR": 75.46,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "28",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 74,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 904.89
+    },
     {
       "eventId": "12208",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "12470",
-      "counting": true,
+      "counting": false,
       "pos": "53",
       "event": "Swiss Golf National Championship U18-U16 (Erlen) 2026",
       "venue": "Golf & Country Club Erlen",
@@ -169,6 +183,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:21.613Z",
+  "scrapedAt": "2026-12-07T19:08:35.441Z",
   "url": "https://www.europeangolfrankings.com/players/38531"
 }

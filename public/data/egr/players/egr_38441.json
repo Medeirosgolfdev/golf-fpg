@@ -8,11 +8,25 @@
   "club": "Modena",
   "ageGroup": "U18",
   "tournamentsPlayed": 18,
-  "egrRank": 515,
-  "egrPoints": 10837.8,
-  "avgScore": 72.38,
-  "avgToCR": 70.27,
+  "egrRank": 587,
+  "egrPoints": 10117.1,
+  "avgScore": 72.88,
+  "avgToCR": 70.89,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "19",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 75,
+      "r2": 74,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 368
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -197,7 +211,7 @@
     },
     {
       "eventId": "11903",
-      "counting": false,
+      "counting": true,
       "pos": "24",
       "event": "Gara Nazionale Modena 2026",
       "venue": "Modena Golf & CC",
@@ -263,7 +277,8 @@
       "r2": 69,
       "r3": 68,
       "r4": null,
-      "egrPoints": 1203.44
+      "egrPoints": 1203.44,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -312,6 +327,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:17.847Z",
+  "scrapedAt": "2026-12-07T19:08:30.300Z",
   "url": "https://www.europeangolfrankings.com/players/38441"
 }

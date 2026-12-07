@@ -1,18 +1,46 @@
 {
   "id": "49938",
-  "egrId": "MITA49938",
+  "egrId": "MXXX49938",
   "name": "Alessandro Gardini",
   "lastName": "GARDINI",
   "firstName": "Alessandro",
-  "country": "Italy",
+  "country": null,
   "club": "San Martino",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 3262,
-  "egrPoints": 1404.77,
-  "avgScore": 78.17,
-  "avgToCR": 77.69,
+  "tournamentsPlayed": 9,
+  "egrRank": 2509,
+  "egrPoints": 2207.99,
+  "avgScore": 79.38,
+  "avgToCR": 78.86,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "59",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 89,
+      "r2": 88,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12999",
+      "counting": true,
+      "pos": "1",
+      "event": "San Marino National Match Play Championship 2026",
+      "venue": "Rimini-Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "10. Sep 26",
+      "r1": 0,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 565.5
+    },
     {
       "eventId": "12002",
       "counting": true,
@@ -96,9 +124,23 @@
       "r3": null,
       "r4": null,
       "egrPoints": 187.06
+    },
+    {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "13",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 74,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 237.71
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:25.007Z",
+  "scrapedAt": "2026-12-07T19:14:01.519Z",
   "url": "https://www.europeangolfrankings.com/players/49938"
 }

@@ -7,12 +7,40 @@
   "country": "Scotland",
   "club": "Nairn Dunbar",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 3,
-  "egrRank": 1181,
-  "egrPoints": 1071.14,
-  "avgScore": 82.57,
-  "avgToCR": 79.27,
+  "tournamentsPlayed": 5,
+  "egrRank": 1070,
+  "egrPoints": 1323.23,
+  "avgScore": 80.17,
+  "avgToCR": 78.22,
   "events": [
+    {
+      "eventId": "12978",
+      "counting": true,
+      "pos": "8",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 84,
+      "r2": 84,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 13.7
+    },
+    {
+      "eventId": "12976",
+      "counting": true,
+      "pos": "12",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 79,
+      "r2": 71,
+      "r3": 81,
+      "r4": null,
+      "egrPoints": 238.39
+    },
     {
       "eventId": "12283",
       "counting": true,
@@ -72,6 +100,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:21:24.555Z",
+  "scrapedAt": "2026-12-07T18:59:16.974Z",
   "url": "https://www.europeangolfrankings.com/players/22622"
 }

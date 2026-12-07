@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Ambrosiano",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 1919,
-  "egrPoints": 3206.95,
-  "avgScore": 75.86,
-  "avgToCR": 75.26,
+  "tournamentsPlayed": 15,
+  "egrRank": 1898,
+  "egrPoints": 3292.41,
+  "avgScore": 76.04,
+  "avgToCR": 75.56,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "21",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 76,
+      "r2": 80,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 275.67
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "36",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 78,
+      "r2": 88,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "12",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 74,
+      "r2": 73,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 275.61
+    },
     {
       "eventId": "12024",
       "counting": false,
@@ -113,7 +155,7 @@
     },
     {
       "eventId": "11955",
-      "counting": true,
+      "counting": false,
       "pos": "77",
       "event": "Gran Premio Di Monticello 2026",
       "venue": "Golf Club Monticello",
@@ -193,7 +235,8 @@
       "r2": 79,
       "r3": 76,
       "r4": null,
-      "egrPoints": 70.34
+      "egrPoints": 70.34,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -207,7 +250,8 @@
       "r2": 75,
       "r3": 84,
       "r4": null,
-      "egrPoints": 335.3
+      "egrPoints": 335.3,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -256,6 +300,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:18.848Z",
+  "scrapedAt": "2026-12-07T19:08:31.849Z",
   "url": "https://www.europeangolfrankings.com/players/38463"
 }

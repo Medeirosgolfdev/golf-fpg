@@ -1,18 +1,32 @@
 {
   "id": "49058",
-  "egrId": "MITA49058",
+  "egrId": "MXXX49058",
   "name": "Samuele Pollastri",
   "lastName": "POLLASTRI",
   "firstName": "Samuele",
-  "country": "Italy",
+  "country": null,
   "club": "Modena",
   "ageGroup": "U14",
-  "tournamentsPlayed": 20,
-  "egrRank": 983,
+  "tournamentsPlayed": 22,
+  "egrRank": 1003,
   "egrPoints": 6672.7,
   "avgScore": 75,
   "avgToCR": 74.22,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "21",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 77,
+      "r2": 82,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 201.19
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -224,6 +238,20 @@
       "egrPoints": 268.59
     },
     {
+      "eventId": "12998",
+      "counting": false,
+      "pos": "6",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 73,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 311.68
+    },
+    {
       "eventId": "11917",
       "counting": false,
       "pos": "39",
@@ -310,6 +338,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:54.246Z",
+  "scrapedAt": "2026-12-07T19:13:20.230Z",
   "url": "https://www.europeangolfrankings.com/players/49058"
 }

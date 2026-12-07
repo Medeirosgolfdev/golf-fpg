@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Marcilly",
   "ageGroup": "U25",
-  "tournamentsPlayed": 15,
-  "egrRank": 1078,
+  "tournamentsPlayed": 16,
+  "egrRank": 1094,
   "egrPoints": 6179.49,
   "avgScore": 74.87,
   "avgToCR": 73.58,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "81",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 79,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12960",
       "counting": false,
@@ -270,6 +284,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:25:03.452Z",
+  "scrapedAt": "2026-12-07T19:04:07.089Z",
   "url": "https://www.europeangolfrankings.com/players/30496"
 }

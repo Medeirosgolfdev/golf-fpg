@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Wilmslow",
   "ageGroup": "U16",
-  "tournamentsPlayed": 2,
-  "egrRank": 10483,
+  "tournamentsPlayed": 3,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 82.5,
-  "avgToCR": 81.23,
+  "avgScore": 82.56,
+  "avgToCR": 81.38,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "24",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 83,
+      "r2": 81,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11831",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:00.508Z",
+  "scrapedAt": "2026-12-07T19:18:58.299Z",
   "url": "https://www.europeangolfrankings.com/players/57592"
 }

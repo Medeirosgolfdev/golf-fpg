@@ -8,11 +8,25 @@
   "club": "Aberdour",
   "ageGroup": "U18",
   "tournamentsPlayed": 20,
-  "egrRank": 1009,
-  "egrPoints": 6529.87,
-  "avgScore": 73.89,
-  "avgToCR": 72.67,
+  "egrRank": 955,
+  "egrPoints": 6953.6,
+  "avgScore": 73,
+  "avgToCR": 71.86,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": true,
+      "pos": "1",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 71,
+      "r2": 61,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 811.13
+    },
     {
       "eventId": "11492",
       "counting": true,
@@ -155,7 +169,7 @@
     },
     {
       "eventId": "11482",
-      "counting": true,
+      "counting": false,
       "pos": "18",
       "event": "Barrie Douglas Scottish Junior Masters 2026",
       "venue": "Strathmore GC",
@@ -291,7 +305,8 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10437",
@@ -325,6 +340,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:29:28.039Z",
+  "scrapedAt": "2026-12-07T19:10:06.199Z",
   "url": "https://www.europeangolfrankings.com/players/42058"
 }

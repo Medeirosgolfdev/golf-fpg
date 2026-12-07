@@ -7,12 +7,40 @@
   "country": "Netherlands",
   "club": "De Hoge Kleij",
   "ageGroup": "U14",
-  "tournamentsPlayed": 1,
-  "egrRank": 10264,
-  "egrPoints": 0,
-  "avgScore": 92,
-  "avgToCR": 91.2,
+  "tournamentsPlayed": 3,
+  "egrRank": 8649,
+  "egrPoints": 111.6,
+  "avgScore": 90.44,
+  "avgToCR": 90.68,
   "events": [
+    {
+      "eventId": "12963",
+      "counting": true,
+      "pos": "15",
+      "event": "3. Spanish Junior Golf Masters 2026",
+      "venue": "UGOLF d’Hacienda del Alamo",
+      "country": "Spain",
+      "startDateRaw": "20. Oct 26",
+      "r1": 93,
+      "r2": 93,
+      "r3": 93,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12540",
+      "counting": true,
+      "pos": "32",
+      "event": "Nationaal Strokeplay Kampioenschap Jongens U15 2026",
+      "venue": "Twentsche Golfclub",
+      "country": "Netherlands",
+      "startDateRaw": "19. Sep 26",
+      "r1": 85,
+      "r2": 90,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 111.6
+    },
     {
       "eventId": "12900",
       "counting": true,
@@ -29,6 +57,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-09-18T21:57:24.920Z",
+  "scrapedAt": "2026-12-07T19:21:49.276Z",
   "url": "https://www.europeangolfrankings.com/players/62258"
 }

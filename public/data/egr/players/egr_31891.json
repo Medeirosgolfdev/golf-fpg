@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "County Sligo",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 608,
+  "tournamentsPlayed": 10,
+  "egrRank": 613,
   "egrPoints": 3018.63,
-  "avgScore": 78.74,
-  "avgToCR": 76.96,
+  "avgScore": 79.05,
+  "avgToCR": 77.31,
   "events": [
+    {
+      "eventId": "12980",
+      "counting": true,
+      "pos": "21",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 91,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11887",
       "counting": true,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "11882",
-      "counting": true,
+      "counting": false,
       "pos": "49",
       "event": "North of Ireland Women's Amateur Open Championship 2026",
       "venue": "Lough Erne Resort",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:25:38.519Z",
+  "scrapedAt": "2026-12-07T19:04:54.403Z",
   "url": "https://www.europeangolfrankings.com/players/31891"
 }

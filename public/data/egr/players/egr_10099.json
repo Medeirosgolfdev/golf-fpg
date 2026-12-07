@@ -1,18 +1,32 @@
 {
   "id": "10099",
-  "egrId": "MCHE10099",
-  "name": "Henri (CH) Leclercq",
+  "egrId": "MFRA10099",
+  "name": "Henri Leclercq",
   "lastName": "LECLERCQ",
-  "firstName": "Henri (CH)",
-  "country": "Switzerland",
-  "club": "Crans-Sur-Sierre",
+  "firstName": "Henri",
+  "country": "France",
+  "club": "Massane",
   "ageGroup": "U18",
   "tournamentsPlayed": 2,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 88.5,
-  "avgToCR": 88.6,
+  "egrRank": 8044,
+  "egrPoints": 159.33,
+  "avgScore": 84.75,
+  "avgToCR": 83.65,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "21",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 83,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 159.33
+    },
     {
       "eventId": "12448",
       "counting": true,
@@ -39,10 +53,11 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:19:05.658Z",
+  "scrapedAt": "2026-12-07T18:56:16.676Z",
   "url": "https://www.europeangolfrankings.com/players/10099"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Saint Cloud",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 1625,
-  "egrPoints": 505.23,
-  "avgScore": 81.7,
-  "avgToCR": 79.54,
+  "tournamentsPlayed": 6,
+  "egrRank": 1619,
+  "egrPoints": 519.18,
+  "avgScore": 82.23,
+  "avgToCR": 79.69,
   "events": [
+    {
+      "eventId": "12245",
+      "counting": true,
+      "pos": "9",
+      "event": "Championnat U18 Filles 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 77,
+      "r2": 85,
+      "r3": 87,
+      "r4": null,
+      "egrPoints": 13.95
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:59.477Z",
+  "scrapedAt": "2026-12-07T19:16:12.066Z",
   "url": "https://www.europeangolfrankings.com/players/53673"
 }

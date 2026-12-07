@@ -5,14 +5,28 @@
   "lastName": "LOCKROSE",
   "firstName": "Robin",
   "country": "England",
-  "club": "Sunningdale",
+  "club": "Highgate",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 1499,
-  "egrPoints": 4386.17,
-  "avgScore": 76.24,
-  "avgToCR": 75.92,
+  "tournamentsPlayed": 7,
+  "egrRank": 1484,
+  "egrPoints": 4511.83,
+  "avgScore": 76.26,
+  "avgToCR": 76.16,
   "events": [
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "29",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 82,
+      "r2": 78,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 125.66
+    },
     {
       "eventId": "11776",
       "counting": true,
@@ -114,6 +128,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:52.302Z",
+  "scrapedAt": "2026-12-07T19:14:39.548Z",
   "url": "https://www.europeangolfrankings.com/players/51142"
 }

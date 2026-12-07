@@ -7,7 +7,7 @@
   "country": "France",
   "club": "St. Nom-La-Breteche",
   "ageGroup": "U16",
-  "tournamentsPlayed": 17,
+  "tournamentsPlayed": 16,
   "egrRank": 64,
   "egrPoints": 17845.3,
   "avgScore": 72.31,
@@ -225,7 +225,7 @@
     },
     {
       "eventId": "11647",
-      "counting": false,
+      "counting": true,
       "pos": "67",
       "event": "Portuguese International Ladies' Amateur 2026",
       "venue": "Penina Hotel & Golf Resort",
@@ -249,7 +249,8 @@
       "r2": 69,
       "r3": 72,
       "r4": null,
-      "egrPoints": 1429.05
+      "egrPoints": 1429.05,
+      "_mantido": true
     },
     {
       "eventId": "11448",
@@ -313,6 +314,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:32.099Z",
+  "scrapedAt": "2026-12-07T19:12:50.699Z",
   "url": "https://www.europeangolfrankings.com/players/48065"
 }

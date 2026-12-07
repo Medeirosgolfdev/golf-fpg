@@ -8,11 +8,25 @@
   "club": "ASGI",
   "ageGroup": "U16",
   "tournamentsPlayed": 8,
-  "egrRank": 1702,
-  "egrPoints": 3728.07,
-  "avgScore": 75.16,
+  "egrRank": 1586,
+  "egrPoints": 4153.97,
+  "avgScore": 75.38,
   "avgToCR": 75.11,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 78,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 425.9
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -123,7 +137,8 @@
       "r2": 69,
       "r3": 72,
       "r4": null,
-      "egrPoints": 637.78
+      "egrPoints": 637.78,
+      "_mantido": true
     },
     {
       "eventId": "10366",
@@ -142,6 +157,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:09.521Z",
+  "scrapedAt": "2026-12-07T19:12:20.622Z",
   "url": "https://www.europeangolfrankings.com/players/47182"
 }

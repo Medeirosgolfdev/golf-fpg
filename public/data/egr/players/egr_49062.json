@@ -1,17 +1,17 @@
 {
   "id": "49062",
-  "egrId": "MITA49062",
+  "egrId": "MXXX49062",
   "name": "Leonardo Lecchini",
   "lastName": "LECCHINI",
   "firstName": "Leonardo",
-  "country": "Italy",
+  "country": null,
   "club": "Ducato-La Rocca",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 9107,
+  "tournamentsPlayed": 6,
+  "egrRank": 9205,
   "egrPoints": 74.77,
-  "avgScore": 85.82,
-  "avgToCR": 85.45,
+  "avgScore": 86.15,
+  "avgToCR": 85.85,
   "events": [
     {
       "eventId": "12010",
@@ -70,6 +70,20 @@
       "egrPoints": 20.88
     },
     {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "34",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 85,
+      "r2": 91,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
       "eventId": "11903",
       "counting": true,
       "pos": "82",
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:54.442Z",
+  "scrapedAt": "2026-12-07T19:13:20.444Z",
   "url": "https://www.europeangolfrankings.com/players/49062"
 }

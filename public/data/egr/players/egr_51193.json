@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Parco Roma",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 1605,
-  "egrPoints": 516.91,
-  "avgScore": 84.52,
-  "avgToCR": 81.49,
+  "tournamentsPlayed": 14,
+  "egrRank": 1610,
+  "egrPoints": 524.01,
+  "avgScore": 84.65,
+  "avgToCR": 81.65,
   "events": [
+    {
+      "eventId": "12035",
+      "counting": true,
+      "pos": "6",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 95,
+      "r2": 81,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 18.73
+    },
     {
       "eventId": "12025",
       "counting": true,
@@ -57,7 +71,7 @@
     },
     {
       "eventId": "11981",
-      "counting": true,
+      "counting": false,
       "pos": "17",
       "event": "Trofeo Citta' Di Treviso 2026",
       "venue": "Golf Villa Condulmer",
@@ -197,6 +211,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:54.366Z",
+  "scrapedAt": "2026-12-07T19:14:42.064Z",
   "url": "https://www.europeangolfrankings.com/players/51193"
 }

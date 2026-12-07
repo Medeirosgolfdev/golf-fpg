@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Ralston",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 89.5,
-  "avgToCR": 89.5,
+  "tournamentsPlayed": 3,
+  "egrRank": 7198,
+  "egrPoints": 239.04,
+  "avgScore": 87.83,
+  "avgToCR": 87,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "47",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 87,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 239.04
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "102",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 92,
+      "r2": 86,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12228",
       "counting": true,
@@ -44,6 +72,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:25:24.228Z",
+  "scrapedAt": "2026-12-07T19:04:33.815Z",
   "url": "https://www.europeangolfrankings.com/players/31419"
 }

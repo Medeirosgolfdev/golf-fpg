@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Churston",
   "ageGroup": "U16",
-  "tournamentsPlayed": 2,
-  "egrRank": 1328,
-  "egrPoints": 819.42,
-  "avgScore": 77.2,
-  "avgToCR": 75.3,
+  "tournamentsPlayed": 3,
+  "egrRank": 1218,
+  "egrPoints": 1015.78,
+  "avgScore": 78.5,
+  "avgToCR": 76.79,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "33",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 77,
+      "r2": 83,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 196.37
+    },
     {
       "eventId": "11781",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:34:55.370Z",
+  "scrapedAt": "2026-12-07T19:17:29.388Z",
   "url": "https://www.europeangolfrankings.com/players/55619"
 }

@@ -7,15 +7,29 @@
   "country": "France",
   "club": "Pic Saint-Loup",
   "ageGroup": "U16",
-  "tournamentsPlayed": 9,
-  "egrRank": 1807,
-  "egrPoints": 3461.29,
-  "avgScore": 78.36,
-  "avgToCR": 77.64,
+  "tournamentsPlayed": 10,
+  "egrRank": 1748,
+  "egrPoints": 3681.83,
+  "avgScore": 77.92,
+  "avgToCR": 77.62,
   "events": [
     {
-      "eventId": "12243",
+      "eventId": "12232",
       "counting": true,
+      "pos": "24",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 79,
+      "r2": 73,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 350.46
+    },
+    {
+      "eventId": "12243",
+      "counting": false,
       "pos": "80",
       "event": "French National U16 Championships 2026",
       "venue": "Grand Saint-Emilion Golf Club",
@@ -171,6 +185,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:16.602Z",
+  "scrapedAt": "2026-12-07T19:09:50.536Z",
   "url": "https://www.europeangolfrankings.com/players/41500"
 }

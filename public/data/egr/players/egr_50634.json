@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Valescure",
   "ageGroup": "U14",
-  "tournamentsPlayed": 12,
-  "egrRank": 775,
+  "tournamentsPlayed": 13,
+  "egrRank": 780,
   "egrPoints": 2233.1,
   "avgScore": 76.79,
   "avgToCR": 76.18,
   "events": [
+    {
+      "eventId": "12233",
+      "counting": false,
+      "pos": "7",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 80,
+      "r2": 76,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 93.03
+    },
     {
       "eventId": "12216",
       "counting": true,
@@ -54,6 +68,20 @@
       "r3": 74,
       "r4": null,
       "egrPoints": 144.67
+    },
+    {
+      "eventId": "12996",
+      "counting": false,
+      "pos": "9",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 81,
+      "r2": 74,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 138.85
     },
     {
       "eventId": "11782",
@@ -179,7 +207,8 @@
       "r2": 80,
       "r3": 75,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10688",
@@ -198,6 +227,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:45.262Z",
+  "scrapedAt": "2026-12-07T19:14:28.353Z",
   "url": "https://www.europeangolfrankings.com/players/50634"
 }

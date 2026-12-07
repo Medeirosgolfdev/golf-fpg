@@ -7,12 +7,40 @@
   "country": "Wales",
   "club": "Langland Bay",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 7,
-  "egrRank": 381,
-  "egrPoints": 13118.3,
-  "avgScore": 72.78,
-  "avgToCR": 70.59,
+  "tournamentsPlayed": 9,
+  "egrRank": 295,
+  "egrPoints": 15309.5,
+  "avgScore": 72.75,
+  "avgToCR": 70.98,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "21",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 74,
+      "r2": 73,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 406.67
+    },
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "1",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 72,
+      "r2": 72,
+      "r3": 66,
+      "r4": null,
+      "egrPoints": 1784.53
+    },
     {
       "eventId": "11671",
       "counting": true,
@@ -128,6 +156,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:59.522Z",
+  "scrapedAt": "2026-12-07T18:58:44.914Z",
   "url": "https://www.europeangolfrankings.com/players/21640"
 }

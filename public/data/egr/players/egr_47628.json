@@ -6,13 +6,27 @@
   "firstName": "Jess",
   "country": "England",
   "club": "Wentworth",
-  "ageGroup": "U18",
-  "tournamentsPlayed": 6,
-  "egrRank": 841,
-  "egrPoints": 1948.87,
-  "avgScore": 78.2,
-  "avgToCR": 76.61,
+  "ageGroup": "U14",
+  "tournamentsPlayed": 7,
+  "egrRank": 823,
+  "egrPoints": 2024.58,
+  "avgScore": 79.28,
+  "avgToCR": 77.75,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "42",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 85,
+      "r2": 80,
+      "r3": 86,
+      "r4": null,
+      "egrPoints": 75.71
+    },
     {
       "eventId": "12647",
       "counting": true,
@@ -98,7 +112,7 @@
       "egrPoints": 65.98
     }
   ],
-  "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:18.122Z",
+  "ageNum": 14,
+  "scrapedAt": "2026-12-07T19:12:32.213Z",
   "url": "https://www.europeangolfrankings.com/players/47628"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Barcelonnette",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 8043,
+  "tournamentsPlayed": 4,
+  "egrRank": 8128,
   "egrPoints": 152.49,
-  "avgScore": 85.14,
-  "avgToCR": 85.07,
+  "avgScore": 84.44,
+  "avgToCR": 84.94,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "53",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 74,
+      "r2": 88,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12192",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:41.165Z",
+  "scrapedAt": "2026-12-07T19:14:23.311Z",
   "url": "https://www.europeangolfrankings.com/players/50505"
 }

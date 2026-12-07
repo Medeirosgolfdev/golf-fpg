@@ -5,14 +5,28 @@
   "lastName": "MCCORMICK",
   "firstName": "Eddie",
   "country": "England",
-  "club": "Darrington",
+  "club": "Moortown",
   "ageGroup": "U16",
-  "tournamentsPlayed": 2,
-  "egrRank": 10483,
+  "tournamentsPlayed": 3,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 88.2,
-  "avgToCR": 87.34,
+  "avgScore": 86,
+  "avgToCR": 84.98,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "51",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 83,
+      "r2": 79,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12735",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:35:23.214Z",
+  "scrapedAt": "2026-12-07T19:18:07.729Z",
   "url": "https://www.europeangolfrankings.com/players/56380"
 }

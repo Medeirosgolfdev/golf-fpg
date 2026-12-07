@@ -7,12 +7,40 @@
   "country": "France",
   "club": "La Pree La Rochelle",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 2452,
-  "egrPoints": 2241.79,
-  "avgScore": 77.4,
-  "avgToCR": 77.65,
+  "tournamentsPlayed": 9,
+  "egrRank": 2253,
+  "egrPoints": 2552.13,
+  "avgScore": 77.61,
+  "avgToCR": 77.23,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "19",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 81,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 223.68
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "25",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 76,
+      "r2": 82,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 86.67
+    },
     {
       "eventId": "11778",
       "counting": true,
@@ -71,7 +99,7 @@
     },
     {
       "eventId": "12112",
-      "counting": true,
+      "counting": false,
       "pos": "30",
       "event": "Grand Prix Jeunes Majeur Garçons U14 2026",
       "venue": "Golf de Bondues (Hawtree)",
@@ -128,6 +156,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:09.389Z",
+  "scrapedAt": "2026-12-07T19:12:20.617Z",
   "url": "https://www.europeangolfrankings.com/players/47180"
 }

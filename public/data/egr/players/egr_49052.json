@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Cosmopolitan",
   "ageGroup": "U14",
-  "tournamentsPlayed": 11,
-  "egrRank": 1021,
+  "tournamentsPlayed": 13,
+  "egrRank": 1026,
   "egrPoints": 1421.35,
   "avgScore": 80,
   "avgToCR": 76.96,
   "events": [
+    {
+      "eventId": "12974",
+      "counting": false,
+      "pos": "10",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 91,
+      "r2": 86,
+      "r3": 85,
+      "r4": null,
+      "egrPoints": 19.1
+    },
+    {
+      "eventId": "13005",
+      "counting": false,
+      "pos": "8",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 81,
+      "r2": 78,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 6.63
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -199,6 +227,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:53.926Z",
+  "scrapedAt": "2026-12-07T19:13:19.785Z",
   "url": "https://www.europeangolfrankings.com/players/49052"
 }

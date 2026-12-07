@@ -7,18 +7,32 @@
   "country": "France",
   "club": "Hossegor",
   "ageGroup": "U16",
-  "tournamentsPlayed": 4,
-  "egrRank": 3630,
-  "egrPoints": 1169.8,
-  "avgScore": 78.1,
-  "avgToCR": 77.72,
+  "tournamentsPlayed": 5,
+  "egrRank": 3145,
+  "egrPoints": 1531.25,
+  "avgScore": 77.62,
+  "avgToCR": 77.28,
   "events": [
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "21",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 82,
+      "r2": 76,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 361.45
+    },
     {
       "eventId": "12153",
       "counting": true,
       "pos": "53",
-      "event": "Grand Prix de la Baule 2026",
-      "venue": "Golf International Barriere la Baule (Rouge)",
+      "event": "Grand Prix de La Baule 2026",
+      "venue": "Golf International Barriere La Baule (Rouge)",
       "country": "France",
       "startDateRaw": "24. Jul 26",
       "r1": 76,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:34:16.505Z",
+  "scrapedAt": "2026-12-07T19:16:35.356Z",
   "url": "https://www.europeangolfrankings.com/players/54522"
 }

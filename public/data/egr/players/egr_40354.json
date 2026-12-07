@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Charmeil",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 2763,
+  "tournamentsPlayed": 7,
+  "egrRank": 2790,
   "egrPoints": 1876.62,
-  "avgScore": 78.33,
-  "avgToCR": 77.93,
+  "avgScore": 78.59,
+  "avgToCR": 78.11,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "76",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 80,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12202",
       "counting": true,
@@ -114,6 +128,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:04.322Z",
+  "scrapedAt": "2026-12-07T19:09:32.547Z",
   "url": "https://www.europeangolfrankings.com/players/40354"
 }

@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Chantilly",
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 3288,
-  "egrPoints": 9.14,
-  "avgScore": 83.67,
-  "avgToCR": 82.32,
+  "tournamentsPlayed": 4,
+  "egrRank": 2096,
+  "egrPoints": 236.58,
+  "avgScore": 85.45,
+  "avgToCR": 84.62,
   "events": [
+    {
+      "eventId": "12978",
+      "counting": true,
+      "pos": "9",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 92,
+      "r2": 89,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12976",
+      "counting": true,
+      "pos": "15",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 92,
+      "r2": 83,
+      "r3": 91,
+      "r4": null,
+      "egrPoints": 227.44
+    },
     {
       "eventId": "12058",
       "counting": true,
@@ -43,6 +71,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:22:19.665Z",
+  "scrapedAt": "2026-12-07T19:00:29.646Z",
   "url": "https://www.europeangolfrankings.com/players/25236"
 }

@@ -7,8 +7,8 @@
   "country": "Spain",
   "club": "Sotogrande",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 28,
+  "tournamentsPlayed": 13,
+  "egrRank": 27,
   "egrPoints": 38301.3,
   "avgScore": 71.23,
   "avgToCR": 67.84,
@@ -85,7 +85,7 @@
     },
     {
       "eventId": "12255",
-      "counting": false,
+      "counting": true,
       "pos": "2",
       "event": "Castilla La Mancha Championship 2026",
       "venue": "Campo De Layos",
@@ -207,10 +207,11 @@
       "r2": 70,
       "r3": 71,
       "r4": 70,
-      "egrPoints": 4452.25
+      "egrPoints": 4452.25,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:09.225Z",
+  "scrapedAt": "2026-12-07T19:06:57.855Z",
   "url": "https://www.europeangolfrankings.com/players/35759"
 }

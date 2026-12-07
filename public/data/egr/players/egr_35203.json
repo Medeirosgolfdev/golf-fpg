@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Harpenden Common",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 8,
-  "egrRank": 400,
-  "egrPoints": 12688.9,
-  "avgScore": 73.29,
-  "avgToCR": 71.18,
+  "tournamentsPlayed": 10,
+  "egrRank": 329,
+  "egrPoints": 14245.2,
+  "avgScore": 72.56,
+  "avgToCR": 70.57,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "3",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 67,
+      "r2": 68,
+      "r3": 66,
+      "r4": null,
+      "egrPoints": 1231.13
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "31",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 74,
+      "r2": 80,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 325.14
+    },
     {
       "eventId": "11783",
       "counting": true,
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "11793",
-      "counting": true,
+      "counting": false,
       "pos": "87",
       "event": "Berkhamsted Trophy 2026",
       "venue": "Berkhamsted Golf Club",
@@ -127,6 +155,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:26:56.962Z",
+  "scrapedAt": "2026-12-07T19:06:41.111Z",
   "url": "https://www.europeangolfrankings.com/players/35203"
 }

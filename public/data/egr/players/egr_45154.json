@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Cuddington",
   "ageGroup": "U21",
-  "tournamentsPlayed": 4,
-  "egrRank": 3733,
-  "egrPoints": 1108.53,
-  "avgScore": 77,
-  "avgToCR": 76.09,
+  "tournamentsPlayed": 5,
+  "egrRank": 3464,
+  "egrPoints": 1290.62,
+  "avgScore": 78.08,
+  "avgToCR": 77.14,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "52",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 86,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 182.09
+    },
     {
       "eventId": "11835",
       "counting": true,
@@ -86,6 +100,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:30:37.257Z",
+  "scrapedAt": "2026-12-07T19:11:37.139Z",
   "url": "https://www.europeangolfrankings.com/players/45154"
 }

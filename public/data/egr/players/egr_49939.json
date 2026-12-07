@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Roma Acquasanta",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 2095,
-  "egrPoints": 2810.8,
-  "avgScore": 76.7,
-  "avgToCR": 76.13,
+  "tournamentsPlayed": 11,
+  "egrRank": 2055,
+  "egrPoints": 2920.34,
+  "avgScore": 76.13,
+  "avgToCR": 75.66,
   "events": [
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "23",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 81,
+      "r2": 79,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 149.39
+    },
     {
       "eventId": "12012",
       "counting": false,
@@ -85,7 +99,7 @@
     },
     {
       "eventId": "11943",
-      "counting": true,
+      "counting": false,
       "pos": "38",
       "event": "Querica D'Oro 2026",
       "venue": "Golf Nazionale",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:25.073Z",
+  "scrapedAt": "2026-12-07T19:14:01.783Z",
   "url": "https://www.europeangolfrankings.com/players/49939"
 }

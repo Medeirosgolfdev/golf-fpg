@@ -5,14 +5,28 @@
   "lastName": "BALDERSON",
   "firstName": "Jack",
   "country": "England",
-  "club": "Surbiton",
+  "club": "Moortown",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 2682,
-  "egrPoints": 1953.76,
-  "avgScore": 78.7,
-  "avgToCR": 78,
+  "tournamentsPlayed": 6,
+  "egrRank": 2585,
+  "egrPoints": 2112.76,
+  "avgScore": 78.77,
+  "avgToCR": 77.93,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "36",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 82,
+      "r2": 76,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 159
+    },
     {
       "eventId": "11815",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:39.882Z",
+  "scrapedAt": "2026-12-07T19:15:44.320Z",
   "url": "https://www.europeangolfrankings.com/players/53101"
 }

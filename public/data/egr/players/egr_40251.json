@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Kempferhof",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 897,
-  "egrPoints": 1769.63,
-  "avgScore": 78.94,
-  "avgToCR": 77.98,
+  "tournamentsPlayed": 10,
+  "egrRank": 887,
+  "egrPoints": 1816.4,
+  "avgScore": 79.11,
+  "avgToCR": 77.68,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 87,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 64.15
+    },
     {
       "eventId": "12186",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "12115",
-      "counting": true,
+      "counting": false,
       "pos": "16",
       "event": "Grand Prix Jeunes Majeur Filles U14 2026",
       "venue": "Golf Club de Besançon",
@@ -171,6 +185,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:29:02.421Z",
+  "scrapedAt": "2026-12-07T19:09:29.932Z",
   "url": "https://www.europeangolfrankings.com/players/40251"
 }

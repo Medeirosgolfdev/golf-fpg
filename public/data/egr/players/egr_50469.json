@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Mimizan",
   "ageGroup": "U14",
-  "tournamentsPlayed": 4,
-  "egrRank": 7485,
+  "tournamentsPlayed": 5,
+  "egrRank": 7563,
   "egrPoints": 203.97,
-  "avgScore": 84.63,
-  "avgToCR": 85.23,
+  "avgScore": 82.7,
+  "avgToCR": 82.93,
   "events": [
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "48",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 81,
+      "r2": 85,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12239",
       "counting": true,
@@ -86,6 +100,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:39.011Z",
+  "scrapedAt": "2026-12-07T19:14:20.613Z",
   "url": "https://www.europeangolfrankings.com/players/50469"
 }

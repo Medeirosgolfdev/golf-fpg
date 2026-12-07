@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Cuddington",
   "ageGroup": "U18",
-  "tournamentsPlayed": 3,
-  "egrRank": 3951,
-  "egrPoints": 1006.73,
-  "avgScore": 78.44,
-  "avgToCR": 78.01,
+  "tournamentsPlayed": 4,
+  "egrRank": 3829,
+  "egrPoints": 1085.11,
+  "avgScore": 78.75,
+  "avgToCR": 78.1,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "42",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 80,
+      "r2": 76,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 78.38
+    },
     {
       "eventId": "11817",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:36:18.643Z",
+  "scrapedAt": "2026-12-07T19:19:25.260Z",
   "url": "https://www.europeangolfrankings.com/players/58385"
 }

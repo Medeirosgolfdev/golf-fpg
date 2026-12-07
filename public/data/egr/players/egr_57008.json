@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Seddiner See",
   "ageGroup": "U12",
-  "tournamentsPlayed": 2,
-  "egrRank": 9905,
+  "tournamentsPlayed": 3,
+  "egrRank": 10002,
   "egrPoints": 33.93,
   "avgScore": 90,
-  "avgToCR": 91.74,
+  "avgToCR": 91.46,
   "events": [
+    {
+      "eventId": "12983",
+      "counting": true,
+      "pos": "26",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 83,
+      "r2": 95,
+      "r3": 95,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12932",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 12,
-  "scrapedAt": "2026-11-02T15:35:43.446Z",
+  "scrapedAt": "2026-12-07T19:18:35.488Z",
   "url": "https://www.europeangolfrankings.com/players/57008"
 }

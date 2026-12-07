@@ -8,10 +8,10 @@
   "club": "Lyon",
   "ageGroup": "U14",
   "tournamentsPlayed": 12,
-  "egrRank": 532,
-  "egrPoints": 3539.13,
-  "avgScore": 76.28,
-  "avgToCR": 75.22,
+  "egrRank": 481,
+  "egrPoints": 4162.58,
+  "avgScore": 75.63,
+  "avgToCR": 73.71,
   "events": [
     {
       "eventId": "12216",
@@ -40,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 0
+    },
+    {
+      "eventId": "12996",
+      "counting": true,
+      "pos": "2",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 72,
+      "r2": 77,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 712.5
     },
     {
       "eventId": "11782",
@@ -85,7 +99,7 @@
     },
     {
       "eventId": "12115",
-      "counting": true,
+      "counting": false,
       "pos": "10",
       "event": "Grand Prix Jeunes Majeur Filles U14 2026",
       "venue": "Golf Club de Besançon",
@@ -179,7 +193,8 @@
       "r2": 89,
       "r3": 82,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "11386",
@@ -198,6 +213,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:45.778Z",
+  "scrapedAt": "2026-12-07T19:14:29.627Z",
   "url": "https://www.europeangolfrankings.com/players/50646"
 }

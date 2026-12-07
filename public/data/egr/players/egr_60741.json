@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U14",
-  "tournamentsPlayed": 1,
-  "egrRank": 3378,
+  "tournamentsPlayed": 2,
+  "egrRank": 3385,
   "egrPoints": 0,
-  "avgScore": 109,
-  "avgToCR": 109.2,
+  "avgScore": 99.33,
+  "avgToCR": 98.67,
   "events": [
+    {
+      "eventId": "12972",
+      "counting": true,
+      "pos": "16",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 95,
+      "r2": 94,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11976",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:37:19.978Z",
+  "scrapedAt": "2026-12-07T19:20:52.578Z",
   "url": "https://www.europeangolfrankings.com/players/60741"
 }

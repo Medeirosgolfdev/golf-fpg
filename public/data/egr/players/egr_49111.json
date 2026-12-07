@@ -1,18 +1,32 @@
 {
   "id": "49111",
   "egrId": "MFRA49111",
-  "name": "Côme Chaboud",
+  "name": "Come Chaboud",
   "lastName": "CHABOUD",
-  "firstName": "Côme",
+  "firstName": "Come",
   "country": "France",
   "club": "Paris CC",
   "ageGroup": "U14",
-  "tournamentsPlayed": 8,
-  "egrRank": 2738,
-  "egrPoints": 1897.32,
-  "avgScore": 77.12,
-  "avgToCR": 77.75,
+  "tournamentsPlayed": 9,
+  "egrRank": 2605,
+  "egrPoints": 2077.8,
+  "avgScore": 76.28,
+  "avgToCR": 76.37,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": true,
+      "pos": "12",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 76,
+      "r2": 77,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 93.8
+    },
     {
       "eventId": "12198",
       "counting": true,
@@ -26,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 181.76
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "25",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 77,
+      "r2": 77,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 86.67
     },
     {
       "eventId": "12239",
@@ -71,7 +99,7 @@
     },
     {
       "eventId": "12097",
-      "counting": true,
+      "counting": false,
       "pos": "74",
       "event": "Grand Prix de Bondues 2026",
       "venue": "Golf de Bondues",
@@ -123,10 +151,11 @@
       "r2": 81,
       "r3": 78,
       "r4": null,
-      "egrPoints": 79.72
+      "egrPoints": 79.72,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:56.762Z",
+  "scrapedAt": "2026-12-07T19:13:23.712Z",
   "url": "https://www.europeangolfrankings.com/players/49111"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Valdaine",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 2492,
-  "egrPoints": 2202.99,
-  "avgScore": 77.8,
-  "avgToCR": 78.11,
+  "tournamentsPlayed": 8,
+  "egrRank": 2391,
+  "egrPoints": 2358.69,
+  "avgScore": 77.78,
+  "avgToCR": 77.71,
   "events": [
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "19",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 79,
+      "r2": 75,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 155.7
+    },
     {
       "eventId": "11778",
       "counting": true,
@@ -128,6 +142,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:42.309Z",
+  "scrapedAt": "2026-12-07T19:13:04.455Z",
   "url": "https://www.europeangolfrankings.com/players/48378"
 }

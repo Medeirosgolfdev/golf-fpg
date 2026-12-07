@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Colombera",
   "ageGroup": "U21",
-  "tournamentsPlayed": 14,
-  "egrRank": 1015,
-  "egrPoints": 6484.13,
-  "avgScore": 74.92,
-  "avgToCR": 72.85,
+  "tournamentsPlayed": 15,
+  "egrRank": 1029,
+  "egrPoints": 6536.52,
+  "avgScore": 74.79,
+  "avgToCR": 72.74,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "11",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 81,
+      "r2": 76,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 428.8
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "12014",
-      "counting": true,
+      "counting": false,
       "pos": "56",
       "event": "Trofeo Glauco Lolli Ghetti 2026",
       "venue": "Margara Golf Club",
@@ -211,6 +225,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:30:44.316Z",
+  "scrapedAt": "2026-12-07T19:11:47.385Z",
   "url": "https://www.europeangolfrankings.com/players/45607"
 }

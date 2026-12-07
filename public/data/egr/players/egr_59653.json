@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Cottingham Parks",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 5178,
+  "tournamentsPlayed": 4,
+  "egrRank": 5244,
   "egrPoints": 583.71,
-  "avgScore": 82,
-  "avgToCR": 81.54,
+  "avgScore": 81.22,
+  "avgToCR": 80.66,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "50",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 83,
+      "r2": 80,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11778",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:36:47.352Z",
+  "scrapedAt": "2026-12-07T19:20:06.959Z",
   "url": "https://www.europeangolfrankings.com/players/59653"
 }

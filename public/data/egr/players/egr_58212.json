@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Pinetina",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 8524,
+  "tournamentsPlayed": 6,
+  "egrRank": 8610,
   "egrPoints": 114.42,
-  "avgScore": 88.6,
-  "avgToCR": 88.27,
+  "avgScore": 88.42,
+  "avgToCR": 88.19,
   "events": [
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "52",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 84,
+      "r2": 91,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11978",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:14.456Z",
+  "scrapedAt": "2026-12-07T19:19:18.352Z",
   "url": "https://www.europeangolfrankings.com/players/58212"
 }

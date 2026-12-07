@@ -8,11 +8,25 @@
   "club": "Palmola",
   "ageGroup": "U16",
   "tournamentsPlayed": 11,
-  "egrRank": 566,
+  "egrRank": 572,
   "egrPoints": 3353.73,
   "avgScore": 76.96,
   "avgToCR": 74.27,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": false,
+      "pos": "8",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 106.2
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -165,7 +179,8 @@
       "r2": 87,
       "r3": 81,
       "r4": null,
-      "egrPoints": 47.49
+      "egrPoints": 47.49,
+      "_mantido": true
     },
     {
       "eventId": "11369",
@@ -184,6 +199,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:04.891Z",
+  "scrapedAt": "2026-12-07T19:09:33.198Z",
   "url": "https://www.europeangolfrankings.com/players/40366"
 }

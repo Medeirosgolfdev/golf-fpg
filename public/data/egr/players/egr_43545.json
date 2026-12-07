@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Lundin",
   "ageGroup": "U21",
-  "tournamentsPlayed": 7,
-  "egrRank": 2310,
-  "egrPoints": 2424.69,
-  "avgScore": 74.31,
-  "avgToCR": 74.64,
+  "tournamentsPlayed": 8,
+  "egrRank": 2250,
+  "egrPoints": 2555.74,
+  "avgScore": 74.17,
+  "avgToCR": 74.4,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": true,
+      "pos": "9",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 77,
+      "r2": 70,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 131.05
+    },
     {
       "eventId": "12882",
       "counting": true,
@@ -128,6 +142,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:29:59.663Z",
+  "scrapedAt": "2026-12-07T19:10:47.187Z",
   "url": "https://www.europeangolfrankings.com/players/43545"
 }

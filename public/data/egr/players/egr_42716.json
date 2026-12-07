@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Toulouse",
   "ageGroup": "U16",
-  "tournamentsPlayed": 9,
-  "egrRank": 623,
-  "egrPoints": 2949.66,
-  "avgScore": 76.59,
-  "avgToCR": 73.82,
+  "tournamentsPlayed": 10,
+  "egrRank": 599,
+  "egrPoints": 3121.41,
+  "avgScore": 76.61,
+  "avgToCR": 74.19,
   "events": [
+    {
+      "eventId": "12233",
+      "counting": true,
+      "pos": "4",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 74,
+      "r2": 81,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 171.75
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "12049",
-      "counting": true,
+      "counting": false,
       "pos": "23",
       "event": "Grand Prix Elite de Landifornie 2026",
       "venue": "Golf de Moliets/Seignosse",
@@ -171,6 +185,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:42.824Z",
+  "scrapedAt": "2026-12-07T19:10:25.890Z",
   "url": "https://www.europeangolfrankings.com/players/42716"
 }

@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Frilford Heath",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 1459,
-  "egrPoints": 4515.07,
-  "avgScore": 75,
-  "avgToCR": 74.16,
+  "tournamentsPlayed": 7,
+  "egrRank": 1035,
+  "egrPoints": 6489.69,
+  "avgScore": 74,
+  "avgToCR": 73.24,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "10",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 68,
+      "r2": 71,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 668.87
+    },
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "2",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 73,
+      "r2": 78,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 1305.75
+    },
     {
       "eventId": "11810",
       "counting": true,
@@ -85,6 +113,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:31.160Z",
+  "scrapedAt": "2026-12-07T19:11:29.369Z",
   "url": "https://www.europeangolfrankings.com/players/45009"
 }

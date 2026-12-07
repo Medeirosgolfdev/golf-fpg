@@ -1,17 +1,17 @@
 {
   "id": "44287",
-  "egrId": "MITA44287",
+  "egrId": "MXXX44287",
   "name": "Massimo Zati",
   "lastName": "ZATI",
   "firstName": "Massimo",
-  "country": "Italy",
+  "country": null,
   "club": "Modena",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 5401,
-  "egrPoints": 527.74,
-  "avgScore": 81.16,
-  "avgToCR": 81.45,
+  "tournamentsPlayed": 11,
+  "egrRank": 4708,
+  "egrPoints": 731.31,
+  "avgScore": 80.84,
+  "avgToCR": 81.32,
   "events": [
     {
       "eventId": "11969",
@@ -98,6 +98,20 @@
       "egrPoints": 23.51
     },
     {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "16",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 81,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 203.57
+    },
+    {
       "eventId": "11917",
       "counting": true,
       "pos": "53",
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "11903",
-      "counting": true,
+      "counting": false,
       "pos": "57",
       "event": "Gara Nazionale Modena 2026",
       "venue": "Modena Golf & CC",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:14.048Z",
+  "scrapedAt": "2026-12-07T19:11:05.953Z",
   "url": "https://www.europeangolfrankings.com/players/44287"
 }

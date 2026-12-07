@@ -7,12 +7,26 @@
   "country": "Netherlands",
   "club": "Rosendaelsche",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 14,
-  "egrRank": 221,
+  "tournamentsPlayed": 13,
+  "egrRank": 220,
   "egrPoints": 18187,
   "avgScore": 72.07,
   "avgToCR": 70.44,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "5",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 69,
+      "r2": 74,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 528.76
+    },
     {
       "eventId": "12535",
       "counting": true,
@@ -169,7 +183,7 @@
     },
     {
       "eventId": "11394",
-      "counting": true,
+      "counting": false,
       "pos": "4",
       "event": "European Winter Series #4 (Toro Tour) 2025",
       "venue": "Villa Padierna Golf (Flamingos)",
@@ -193,7 +207,8 @@
       "r2": 76,
       "r3": 80,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "11391",
@@ -207,10 +222,11 @@
       "r2": 75,
       "r3": 74,
       "r4": null,
-      "egrPoints": 346.18
+      "egrPoints": 346.18,
+      "_mantido": true
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:21:07.134Z",
+  "scrapedAt": "2026-12-07T18:58:54.190Z",
   "url": "https://www.europeangolfrankings.com/players/21891"
 }

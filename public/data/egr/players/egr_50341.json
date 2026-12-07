@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Terre Blanche",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 2366,
-  "egrPoints": 2360.17,
-  "avgScore": 78.26,
-  "avgToCR": 77.81,
+  "tournamentsPlayed": 9,
+  "egrRank": 2248,
+  "egrPoints": 2557.21,
+  "avgScore": 78.19,
+  "avgToCR": 77.67,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "57",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 197.04
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -172,6 +186,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:32:34.785Z",
+  "scrapedAt": "2026-12-07T19:14:14.631Z",
   "url": "https://www.europeangolfrankings.com/players/50341"
 }

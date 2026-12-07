@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Cervino",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 4043,
-  "egrPoints": 968.61,
-  "avgScore": 79.86,
-  "avgToCR": 79.22,
+  "tournamentsPlayed": 13,
+  "egrRank": 4015,
+  "egrPoints": 999.34,
+  "avgScore": 79.65,
+  "avgToCR": 79.27,
   "events": [
+    {
+      "eventId": "13004",
+      "counting": true,
+      "pos": "34",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 83,
+      "r2": 80,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 30.73
+    },
     {
       "eventId": "12000",
       "counting": true,
@@ -85,7 +99,7 @@
     },
     {
       "eventId": "11949",
-      "counting": true,
+      "counting": false,
       "pos": "69",
       "event": "Trofeo Caffe Vergnano 1882 2026",
       "venue": "Circolo Golf Torino - La Mandria",
@@ -228,6 +242,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:19.339Z",
+  "scrapedAt": "2026-12-07T19:08:32.522Z",
   "url": "https://www.europeangolfrankings.com/players/38476"
 }

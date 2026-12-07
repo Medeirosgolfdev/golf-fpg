@@ -7,7 +7,7 @@
   "country": "Switzerland",
   "club": "Lugano",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
+  "tournamentsPlayed": 11,
   "egrRank": 230,
   "egrPoints": 17759.4,
   "avgScore": 72.22,
@@ -113,7 +113,7 @@
     },
     {
       "eventId": "12445",
-      "counting": false,
+      "counting": true,
       "pos": "5",
       "event": "Swiss Golf Junior Tour (Gams-Werdenberg) 2026",
       "venue": "Golf Gams Werdenberg",
@@ -179,7 +179,8 @@
       "r2": 77,
       "r3": 71,
       "r4": null,
-      "egrPoints": 548.86
+      "egrPoints": 548.86,
+      "_mantido": true
     },
     {
       "eventId": "10373",
@@ -213,6 +214,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:19.655Z",
+  "scrapedAt": "2026-12-07T19:08:32.990Z",
   "url": "https://www.europeangolfrankings.com/players/38495"
 }

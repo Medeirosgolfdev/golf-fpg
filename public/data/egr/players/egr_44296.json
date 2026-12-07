@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Monticello",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 2051,
-  "egrPoints": 2895.85,
-  "avgScore": 76.15,
-  "avgToCR": 75.74,
+  "tournamentsPlayed": 14,
+  "egrRank": 2023,
+  "egrPoints": 3004.07,
+  "avgScore": 76.38,
+  "avgToCR": 75.86,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": false,
+      "pos": "10",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 83,
+      "r2": 80,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 58.13
+    },
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "17",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 80,
+      "r2": 76,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 233.57
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -169,7 +197,7 @@
     },
     {
       "eventId": "11906",
-      "counting": true,
+      "counting": false,
       "pos": "5",
       "event": "Trofeo Vincenzo de Benedictis 2026",
       "venue": "Il Picciolo Golf Club",
@@ -243,6 +271,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:14.602Z",
+  "scrapedAt": "2026-12-07T19:11:06.698Z",
   "url": "https://www.europeangolfrankings.com/players/44296"
 }

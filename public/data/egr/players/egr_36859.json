@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Bergamo Albenza",
   "ageGroup": "U18",
-  "tournamentsPlayed": 5,
+  "tournamentsPlayed": 6,
   "egrRank": 1478,
-  "egrPoints": 641.11,
-  "avgScore": 80.71,
-  "avgToCR": 78.34,
+  "egrPoints": 651.46,
+  "avgScore": 80.76,
+  "avgToCR": 78.36,
   "events": [
+    {
+      "eventId": "12030",
+      "counting": true,
+      "pos": "10",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 76,
+      "r2": 81,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 10.35
+    },
     {
       "eventId": "11994",
       "counting": true,
@@ -115,6 +129,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:38.295Z",
+  "scrapedAt": "2026-12-07T19:07:37.075Z",
   "url": "https://www.europeangolfrankings.com/players/36859"
 }

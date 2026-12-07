@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Olgiata",
   "ageGroup": "U14",
-  "tournamentsPlayed": 17,
-  "egrRank": 1066,
+  "tournamentsPlayed": 18,
+  "egrRank": 1072,
   "egrPoints": 1321.75,
   "avgScore": 82.1,
   "avgToCR": 79.33,
   "events": [
+    {
+      "eventId": "12030",
+      "counting": false,
+      "pos": "10",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 83,
+      "r2": 77,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 10.35
+    },
+    {
+      "eventId": "13005",
+      "counting": true,
+      "pos": "2",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 73,
+      "r2": 79,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 212
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -197,7 +225,7 @@
     },
     {
       "eventId": "11914",
-      "counting": true,
+      "counting": false,
       "pos": "20",
       "event": "Coppa D'Oro Citta Di Roma 2026",
       "venue": "Circolo del Golf Roma Acquasanta",
@@ -249,7 +277,8 @@
       "r2": 86,
       "r3": 87,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10323",
@@ -283,6 +312,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:20.075Z",
+  "scrapedAt": "2026-12-07T19:12:34.339Z",
   "url": "https://www.europeangolfrankings.com/players/47702"
 }

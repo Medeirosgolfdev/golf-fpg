@@ -8,11 +8,25 @@
   "club": "Grande Bastide",
   "ageGroup": "U16",
   "tournamentsPlayed": 17,
-  "egrRank": 135,
-  "egrPoints": 11749.6,
-  "avgScore": 72.56,
-  "avgToCR": 70.27,
+  "egrRank": 130,
+  "egrPoints": 11966.6,
+  "avgScore": 72.2,
+  "avgToCR": 69.8,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "1",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 71,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 710.84
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "12134",
-      "counting": true,
+      "counting": false,
       "pos": "15",
       "event": "Grand Prix de Chiberta 2026",
       "venue": "Golf de Chiberta",
@@ -249,7 +263,8 @@
       "r2": 76,
       "r3": 71,
       "r4": null,
-      "egrPoints": 443.98
+      "egrPoints": 443.98,
+      "_mantido": true
     },
     {
       "eventId": "11369",
@@ -283,6 +298,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:39.201Z",
+  "scrapedAt": "2026-12-07T19:11:39.839Z",
   "url": "https://www.europeangolfrankings.com/players/45276"
 }

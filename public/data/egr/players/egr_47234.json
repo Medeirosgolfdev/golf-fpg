@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Moor Park",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1204,
+  "tournamentsPlayed": 11,
+  "egrRank": 1223,
   "egrPoints": 5526.68,
   "avgScore": 75.05,
   "avgToCR": 75.07,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": false,
+      "pos": "40",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 76,
+      "r2": 82,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 117.72
+    },
+    {
+      "eventId": "12651",
+      "counting": false,
+      "pos": "25",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 163.57
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -141,6 +169,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:10.800Z",
+  "scrapedAt": "2026-12-07T19:12:22.219Z",
   "url": "https://www.europeangolfrankings.com/players/47234"
 }

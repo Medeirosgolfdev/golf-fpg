@@ -8,11 +8,25 @@
   "club": "Esery",
   "ageGroup": "U16",
   "tournamentsPlayed": 21,
-  "egrRank": 49,
-  "egrPoints": 32294.9,
-  "avgScore": 71.09,
-  "avgToCR": 69.68,
+  "egrRank": 39,
+  "egrPoints": 34389.3,
+  "avgScore": 70.68,
+  "avgToCR": 69.12,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "2",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 67,
+      "r2": 69,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 3718.06
+    },
     {
       "eventId": "12960",
       "counting": true,
@@ -305,7 +319,8 @@
       "r2": 69,
       "r3": 71,
       "r4": null,
-      "egrPoints": 1962.4
+      "egrPoints": 1962.4,
+      "_mantido": true
     },
     {
       "eventId": "11368",
@@ -339,6 +354,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:20.354Z",
+  "scrapedAt": "2026-12-07T19:08:33.864Z",
   "url": "https://www.europeangolfrankings.com/players/38507"
 }

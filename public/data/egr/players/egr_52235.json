@@ -7,12 +7,26 @@
   "country": "Portugal",
   "club": "Oporto",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1191,
-  "egrPoints": 5572.08,
-  "avgScore": 74.95,
-  "avgToCR": 74.35,
+  "tournamentsPlayed": 8,
+  "egrRank": 1140,
+  "egrPoints": 5942.43,
+  "avgScore": 74.09,
+  "avgToCR": 73.3,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "16",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 73,
+      "r2": 71,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 502.99
+    },
     {
       "eventId": "12954",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "11585",
-      "counting": false,
+      "counting": true,
       "pos": "18",
       "event": "GJG Algarve Juniors International 2025",
       "venue": "Quinta do Vale Golf Resort",
@@ -123,7 +137,8 @@
       "r2": 73,
       "r3": 77,
       "r4": null,
-      "egrPoints": 309.69
+      "egrPoints": 309.69,
+      "_mantido": true
     },
     {
       "eventId": "10124",
@@ -137,10 +152,11 @@
       "r2": 79,
       "r3": 82,
       "r4": null,
-      "egrPoints": 132.64
+      "egrPoints": 132.64,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:33:17.231Z",
+  "scrapedAt": "2026-12-07T19:15:12.528Z",
   "url": "https://www.europeangolfrankings.com/players/52235"
 }

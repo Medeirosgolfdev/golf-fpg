@@ -7,12 +7,40 @@
   "country": "Sweden",
   "club": "Sundsvalls",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 2,
-  "egrRank": 2337,
-  "egrPoints": 152.73,
-  "avgScore": 81.2,
-  "avgToCR": 81,
+  "tournamentsPlayed": 4,
+  "egrRank": 1737,
+  "egrPoints": 430.2,
+  "avgScore": 77.2,
+  "avgToCR": 76.58,
   "events": [
+    {
+      "eventId": "12982",
+      "counting": true,
+      "pos": "9",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 74,
+      "r2": 69,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 217.86
+    },
+    {
+      "eventId": "12980",
+      "counting": true,
+      "pos": "13",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 84,
+      "r2": 76,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 59.61
+    },
     {
       "eventId": "11771",
       "counting": true,
@@ -43,6 +71,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:26:43.863Z",
+  "scrapedAt": "2026-12-07T19:06:23.961Z",
   "url": "https://www.europeangolfrankings.com/players/34234"
 }

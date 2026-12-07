@@ -7,8 +7,8 @@
   "country": "Estonia",
   "club": null,
   "ageGroup": "U14",
-  "tournamentsPlayed": 12,
-  "egrRank": 611,
+  "tournamentsPlayed": 9,
+  "egrRank": 619,
   "egrPoints": 9769.81,
   "avgScore": 71.76,
   "avgToCR": 71.77,
@@ -85,7 +85,7 @@
     },
     {
       "eventId": "12254",
-      "counting": false,
+      "counting": true,
       "pos": "52",
       "event": "Spanish National U16 Championships (Closed) 2026",
       "venue": "INFINITUM Golf (Lakes)",
@@ -151,7 +151,8 @@
       "r2": 72,
       "r3": 73,
       "r4": null,
-      "egrPoints": 548.86
+      "egrPoints": 548.86,
+      "_mantido": true
     },
     {
       "eventId": "10124",
@@ -165,7 +166,8 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10122",
@@ -179,10 +181,11 @@
       "r2": 78,
       "r3": 75,
       "r4": null,
-      "egrPoints": 241.31
+      "egrPoints": 241.31,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:30:30.665Z",
+  "scrapedAt": "2026-12-07T19:11:28.687Z",
   "url": "https://www.europeangolfrankings.com/players/44999"
 }

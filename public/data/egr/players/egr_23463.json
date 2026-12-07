@@ -7,12 +7,40 @@
   "country": "Wales",
   "club": "Royal St Davids",
   "ageGroup": "U25",
-  "tournamentsPlayed": 3,
-  "egrRank": 2415,
-  "egrPoints": 2289.76,
-  "avgScore": 78.57,
-  "avgToCR": 77.04,
+  "tournamentsPlayed": 5,
+  "egrRank": 1912,
+  "egrPoints": 3255.57,
+  "avgScore": 78.09,
+  "avgToCR": 76.74,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "25",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 80,
+      "r2": 77,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 604.64
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "46",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 74,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 361.17
+    },
     {
       "eventId": "12616",
       "counting": true,
@@ -87,6 +115,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:21:43.239Z",
+  "scrapedAt": "2026-12-07T18:59:40.867Z",
   "url": "https://www.europeangolfrankings.com/players/23463"
 }

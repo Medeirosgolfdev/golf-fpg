@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Biarritz",
   "ageGroup": "U14",
-  "tournamentsPlayed": 5,
-  "egrRank": 5984,
+  "tournamentsPlayed": 6,
+  "egrRank": 6042,
   "egrPoints": 410.06,
-  "avgScore": 81,
-  "avgToCR": 81.74,
+  "avgScore": 81.69,
+  "avgToCR": 81.8,
   "events": [
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "37",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 76,
+      "r2": 83,
+      "r3": 90,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12162",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:36:34.836Z",
+  "scrapedAt": "2026-12-07T19:19:49.439Z",
   "url": "https://www.europeangolfrankings.com/players/59093"
 }

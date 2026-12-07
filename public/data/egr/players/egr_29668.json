@@ -7,12 +7,40 @@
   "country": "Netherlands",
   "club": "Noordwijk",
   "ageGroup": "U21",
-  "tournamentsPlayed": 4,
-  "egrRank": 3589,
+  "tournamentsPlayed": 6,
+  "egrRank": 3632,
   "egrPoints": 1189.85,
-  "avgScore": 81.83,
-  "avgToCR": 81.6,
+  "avgScore": 82.38,
+  "avgToCR": 81.85,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "90",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": null,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "90",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 87,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12532",
       "counting": true,
@@ -71,6 +99,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:24:40.912Z",
+  "scrapedAt": "2026-12-07T19:03:37.918Z",
   "url": "https://www.europeangolfrankings.com/players/29668"
 }

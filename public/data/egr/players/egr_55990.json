@@ -5,14 +5,42 @@
   "lastName": "RAYNAUD GERARD",
   "firstName": "César",
   "country": "France",
-  "club": "Chiberta",
+  "club": "Biarritz",
   "ageGroup": "U14",
-  "tournamentsPlayed": 4,
-  "egrRank": 6175,
-  "egrPoints": 376.42,
-  "avgScore": 82.67,
-  "avgToCR": 83.01,
+  "tournamentsPlayed": 6,
+  "egrRank": 5449,
+  "egrPoints": 531.33,
+  "avgScore": 80.77,
+  "avgToCR": 80.61,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "30",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 80,
+      "r2": 85,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "36",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 75,
+      "r2": 81,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 154.91
+    },
     {
       "eventId": "12239",
       "counting": true,
@@ -71,6 +99,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:35:10.146Z",
+  "scrapedAt": "2026-12-07T19:17:49.335Z",
   "url": "https://www.europeangolfrankings.com/players/55990"
 }

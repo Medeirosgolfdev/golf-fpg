@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Copthorne",
   "ageGroup": "U25",
-  "tournamentsPlayed": 2,
-  "egrRank": 4622,
+  "tournamentsPlayed": 3,
+  "egrRank": 4674,
   "egrPoints": 741.9,
   "avgScore": 77.75,
   "avgToCR": 76.97,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "20",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 74,
+      "r2": 81,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12644",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:30:57.285Z",
+  "scrapedAt": "2026-12-07T19:12:04.307Z",
   "url": "https://www.europeangolfrankings.com/players/46155"
 }

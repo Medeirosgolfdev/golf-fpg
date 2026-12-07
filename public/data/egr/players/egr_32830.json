@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "San Domenico",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 1748,
+  "tournamentsPlayed": 13,
+  "egrRank": 1770,
   "egrPoints": 3626.28,
   "avgScore": 76.59,
   "avgToCR": 75.3,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": false,
+      "pos": "12",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 91,
+      "r2": 83,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 42.89
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -213,6 +227,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:04.764Z",
+  "scrapedAt": "2026-12-07T19:05:29.813Z",
   "url": "https://www.europeangolfrankings.com/players/32830"
 }

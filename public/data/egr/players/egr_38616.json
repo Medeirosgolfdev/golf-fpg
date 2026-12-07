@@ -7,12 +7,54 @@
   "country": "Scotland",
   "club": "Bruntsfield Links",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 1022,
-  "egrPoints": 6461.29,
-  "avgScore": 74.72,
-  "avgToCR": 74.24,
+  "tournamentsPlayed": 12,
+  "egrRank": 860,
+  "egrPoints": 7646.88,
+  "avgScore": 73.81,
+  "avgToCR": 73.25,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": false,
+      "pos": "31",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 74,
+      "r2": 71,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "27",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 78,
+      "r2": 73,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 385.27
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "13",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 70,
+      "r2": 69,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 1026.04
+    },
     {
       "eventId": "12882",
       "counting": true,
@@ -113,7 +155,7 @@
     },
     {
       "eventId": "11769",
-      "counting": true,
+      "counting": false,
       "pos": "41",
       "event": "R&A Student Tour Series (La Sella) 2026",
       "venue": "La Sella Golf Club",
@@ -127,7 +169,7 @@
     },
     {
       "eventId": "11770",
-      "counting": true,
+      "counting": false,
       "pos": "24",
       "event": "R&A Student Tour Series (Palmares) 2026",
       "venue": "Plamares Golf Resort",
@@ -156,6 +198,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:28:26.351Z",
+  "scrapedAt": "2026-12-07T19:08:41.878Z",
   "url": "https://www.europeangolfrankings.com/players/38616"
 }

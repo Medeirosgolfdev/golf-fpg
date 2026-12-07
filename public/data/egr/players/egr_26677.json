@@ -7,15 +7,29 @@
   "country": "England",
   "club": "Buckingham",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 12,
-  "egrRank": 241,
-  "egrPoints": 17330.5,
-  "avgScore": 72.26,
-  "avgToCR": 70.96,
+  "tournamentsPlayed": 13,
+  "egrRank": 234,
+  "egrPoints": 17554.8,
+  "avgScore": 72.46,
+  "avgToCR": 71.06,
   "events": [
     {
-      "eventId": "11829",
+      "eventId": "12975",
       "counting": true,
+      "pos": "16",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 76,
+      "r2": 67,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 1075.29
+    },
+    {
+      "eventId": "11829",
+      "counting": false,
       "pos": "8",
       "event": "BB&O Amateur Championship 2026",
       "venue": "Woburn Golf Club",
@@ -228,6 +242,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:22:57.412Z",
+  "scrapedAt": "2026-12-07T19:01:18.515Z",
   "url": "https://www.europeangolfrankings.com/players/26677"
 }

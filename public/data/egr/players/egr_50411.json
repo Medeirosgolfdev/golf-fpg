@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Toulouse",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
+  "tournamentsPlayed": 14,
   "egrRank": 152,
   "egrPoints": 21038.8,
   "avgScore": 70.32,
   "avgToCR": 69.71,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "32",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 74,
+      "r2": 78,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 818.15
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -242,6 +256,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:36.320Z",
+  "scrapedAt": "2026-12-07T19:14:16.872Z",
   "url": "https://www.europeangolfrankings.com/players/50411"
 }

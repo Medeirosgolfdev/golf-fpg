@@ -7,12 +7,40 @@
   "country": "Switzerland",
   "club": "Pont Royal",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 978,
-  "egrPoints": 6700.45,
-  "avgScore": 74.43,
-  "avgToCR": 73.58,
+  "tournamentsPlayed": 11,
+  "egrRank": 901,
+  "egrPoints": 7360.08,
+  "avgScore": 74.21,
+  "avgToCR": 73.51,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 77,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 425.9
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "15",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 71,
+      "r2": 76,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 548.84
+    },
     {
       "eventId": "12208",
       "counting": true,
@@ -29,7 +57,7 @@
     },
     {
       "eventId": "12202",
-      "counting": true,
+      "counting": false,
       "pos": "37",
       "event": "Grand Prix du Gouverneur 2026",
       "venue": "Golf Club du Gouverneur",
@@ -57,7 +85,7 @@
     },
     {
       "eventId": "12183",
-      "counting": true,
+      "counting": false,
       "pos": "53",
       "event": "Grand Prix de Saint Germain 2026",
       "venue": "Golf de St Germain",
@@ -156,6 +184,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:27:43.162Z",
+  "scrapedAt": "2026-12-07T19:07:43.563Z",
   "url": "https://www.europeangolfrankings.com/players/36991"
 }

@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Churston",
   "ageGroup": "U16",
-  "tournamentsPlayed": 3,
-  "egrRank": 6419,
+  "tournamentsPlayed": 4,
+  "egrRank": 6484,
   "egrPoints": 333.34,
-  "avgScore": 78.43,
-  "avgToCR": 76.59,
+  "avgScore": 79.56,
+  "avgToCR": 78.5,
   "events": [
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "53",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 92,
+      "r2": 86,
+      "r3": 81,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12645",
       "counting": true,
@@ -72,6 +86,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:35:12.417Z",
+  "scrapedAt": "2026-12-07T19:17:53.056Z",
   "url": "https://www.europeangolfrankings.com/players/56036"
 }

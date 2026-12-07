@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Churchill & Blakedown",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 1,
-  "egrRank": 2387,
-  "egrPoints": 142.46,
-  "avgScore": 77,
-  "avgToCR": 76.3,
+  "tournamentsPlayed": 2,
+  "egrRank": 2139,
+  "egrPoints": 217.81,
+  "avgScore": 77.6,
+  "avgToCR": 77.26,
   "events": [
+    {
+      "eventId": "12978",
+      "counting": true,
+      "pos": "6",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 78,
+      "r2": 82,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 75.35
+    },
     {
       "eventId": "12833",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:24:05.469Z",
+  "scrapedAt": "2026-12-07T19:02:49.103Z",
   "url": "https://www.europeangolfrankings.com/players/28765"
 }

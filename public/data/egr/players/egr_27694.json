@@ -5,14 +5,42 @@
   "lastName": "GALLACHER",
   "firstName": "Sean",
   "country": "Scotland",
-  "club": "Prestonfield",
+  "club": "Tantallon",
   "ageGroup": "U25",
-  "tournamentsPlayed": 1,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 0,
-  "avgToCR": 0,
+  "tournamentsPlayed": 3,
+  "egrRank": 3983,
+  "egrPoints": 1014.57,
+  "avgScore": 79,
+  "avgToCR": 77.72,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "41",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 84,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 308.65
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "31",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 70,
+      "r2": 75,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 705.92
+    },
     {
       "eventId": "12228",
       "counting": true,
@@ -59,6 +87,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:23:28.352Z",
+  "scrapedAt": "2026-12-07T19:01:59.957Z",
   "url": "https://www.europeangolfrankings.com/players/27694"
 }

@@ -7,7 +7,7 @@
   "country": "Spain",
   "club": "El Prat",
   "ageGroup": "U25",
-  "tournamentsPlayed": 10,
+  "tournamentsPlayed": 9,
   "egrRank": 185,
   "egrPoints": 19557.6,
   "avgScore": 73.04,
@@ -57,7 +57,7 @@
     },
     {
       "eventId": "12255",
-      "counting": false,
+      "counting": true,
       "pos": "6",
       "event": "Castilla La Mancha Championship 2026",
       "venue": "Campo De Layos",
@@ -151,10 +151,11 @@
       "r2": 80,
       "r3": 68,
       "r4": 72,
-      "egrPoints": 865.01
+      "egrPoints": 865.01,
+      "_mantido": true
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:23:05.661Z",
+  "scrapedAt": "2026-12-07T19:01:29.278Z",
   "url": "https://www.europeangolfrankings.com/players/26994"
 }

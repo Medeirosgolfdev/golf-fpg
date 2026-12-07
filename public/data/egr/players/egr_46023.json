@@ -5,9 +5,9 @@
   "lastName": "BIZET",
   "firstName": "Victoire",
   "country": "France",
-  "club": "Lyon",
+  "club": "Grande Bastide",
   "ageGroup": "U16",
-  "tournamentsPlayed": 15,
+  "tournamentsPlayed": 14,
   "egrRank": 84,
   "egrPoints": 15316.7,
   "avgScore": 73.52,
@@ -15,7 +15,7 @@
   "events": [
     {
       "eventId": "12265",
-      "counting": false,
+      "counting": true,
       "pos": "61",
       "event": "International Spanish Ladies' Championships 2026",
       "venue": "Isla Canela Golf Club",
@@ -221,7 +221,8 @@
       "r2": 71,
       "r3": 72,
       "r4": null,
-      "egrPoints": 680.5
+      "egrPoints": 680.5,
+      "_mantido": true
     },
     {
       "eventId": "10686",
@@ -255,6 +256,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:54.106Z",
+  "scrapedAt": "2026-12-07T19:12:00.014Z",
   "url": "https://www.europeangolfrankings.com/players/46023"
 }

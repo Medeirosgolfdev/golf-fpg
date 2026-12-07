@@ -7,12 +7,26 @@
   "country": "Austria",
   "club": null,
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 256,
-  "egrPoints": 7229.59,
-  "avgScore": 75.37,
-  "avgToCR": 72.39,
+  "tournamentsPlayed": 10,
+  "egrRank": 244,
+  "egrPoints": 7780.83,
+  "avgScore": 74.5,
+  "avgToCR": 71.92,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "8",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 70,
+      "r2": 73,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 551.25
+    },
     {
       "eventId": "11768",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "11842",
-      "counting": true,
+      "counting": false,
       "pos": "109",
       "event": "International French U21 2026",
       "venue": "Golf de Saint Cloud",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:27:22.050Z",
+  "scrapedAt": "2026-12-07T19:07:15.217Z",
   "url": "https://www.europeangolfrankings.com/players/36296"
 }

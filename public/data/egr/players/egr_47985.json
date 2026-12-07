@@ -1,18 +1,32 @@
 {
   "id": "47985",
-  "egrId": "MITA47985",
+  "egrId": "MXXX47985",
   "name": "Riccardo Sacchini",
   "lastName": "SACCHINI",
   "firstName": "Riccardo",
-  "country": "Italy",
+  "country": null,
   "club": "Conero",
   "ageGroup": "U21",
-  "tournamentsPlayed": 6,
-  "egrRank": 3829,
-  "egrPoints": 1063.98,
-  "avgScore": 79.8,
-  "avgToCR": 78.68,
+  "tournamentsPlayed": 8,
+  "egrRank": 3149,
+  "egrPoints": 1528.03,
+  "avgScore": 79,
+  "avgToCR": 77.79,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "32",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 78,
+      "r3": 81,
+      "r4": null,
+      "egrPoints": 169.44
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -68,6 +82,20 @@
       "r3": 76,
       "r4": null,
       "egrPoints": 129.25
+    },
+    {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "8",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 76,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 294.61
     },
     {
       "eventId": "11901",
@@ -129,6 +157,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:31:31.052Z",
+  "scrapedAt": "2026-12-07T19:12:49.175Z",
   "url": "https://www.europeangolfrankings.com/players/47985"
 }

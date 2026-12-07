@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Manville",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 1269,
-  "egrPoints": 5268.58,
-  "avgScore": 76.12,
-  "avgToCR": 75.39,
+  "tournamentsPlayed": 11,
+  "egrRank": 1047,
+  "egrPoints": 6438.57,
+  "avgScore": 74.85,
+  "avgToCR": 74.48,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "20",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 73,
+      "r2": 75,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 1078.37
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "10",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 72,
+      "r2": 73,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 608.35
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -127,7 +155,7 @@
     },
     {
       "eventId": "12056",
-      "counting": true,
+      "counting": false,
       "pos": "27",
       "event": "Grand Prix de Château L'Arc 2026",
       "venue": "Château l'Arc Golf Club",
@@ -151,7 +179,8 @@
       "r2": 90,
       "r3": 79,
       "r4": null,
-      "egrPoints": 210.83
+      "egrPoints": 210.83,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -185,6 +214,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:55.899Z",
+  "scrapedAt": "2026-12-07T19:10:42.309Z",
   "url": "https://www.europeangolfrankings.com/players/43438"
 }

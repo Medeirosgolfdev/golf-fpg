@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Pavoniere",
   "ageGroup": "U21",
-  "tournamentsPlayed": 5,
-  "egrRank": 7194,
-  "egrPoints": 231.59,
-  "avgScore": 83.33,
-  "avgToCR": 81.58,
+  "tournamentsPlayed": 7,
+  "egrRank": 6191,
+  "egrPoints": 383.68,
+  "avgScore": 82.65,
+  "avgToCR": 81.02,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "46",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 85,
+      "r2": 89,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "41",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 78,
+      "r2": 86,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 52.95
+    },
+    {
+      "eventId": "13004",
+      "counting": true,
+      "pos": "24",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 125.27
+    },
     {
       "eventId": "12010",
       "counting": true,
@@ -81,7 +123,8 @@
       "r2": 79,
       "r3": 81,
       "r4": null,
-      "egrPoints": 26.13
+      "egrPoints": 26.13,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -115,6 +158,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:04.940Z",
+  "scrapedAt": "2026-12-07T19:05:30.028Z",
   "url": "https://www.europeangolfrankings.com/players/32833"
 }

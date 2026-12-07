@@ -7,11 +7,11 @@
   "country": "Finland",
   "club": "Peuramaa Hjortlandet",
   "ageGroup": "U25",
-  "tournamentsPlayed": 10,
-  "egrRank": 4245,
+  "tournamentsPlayed": 9,
+  "egrRank": 4290,
   "egrPoints": 883.4,
-  "avgScore": 84.67,
-  "avgToCR": 82.86,
+  "avgScore": 85.06,
+  "avgToCR": 83.19,
   "events": [
     {
       "eventId": "12374",
@@ -57,7 +57,7 @@
     },
     {
       "eventId": "12353",
-      "counting": false,
+      "counting": true,
       "pos": "103",
       "event": "FootJoy Finnish Junior Tour 6 (U18 & U21) 2026",
       "venue": "Espoon Golf Seura (62)",
@@ -151,10 +151,11 @@
       "r2": 107,
       "r3": 85,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:33:51.717Z",
+  "scrapedAt": "2026-12-07T19:16:00.636Z",
   "url": "https://www.europeangolfrankings.com/players/53437"
 }

@@ -7,9 +7,9 @@
   "country": "Italy",
   "club": "San Marino",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 1808,
-  "egrPoints": 374.02,
+  "tournamentsPlayed": 8,
+  "egrRank": 1272,
+  "egrPoints": 921.52,
   "avgScore": 82.53,
   "avgToCR": 80.31,
   "events": [
@@ -26,6 +26,20 @@
       "r3": 85,
       "r4": null,
       "egrPoints": 18.04
+    },
+    {
+      "eventId": "13000",
+      "counting": true,
+      "pos": "1",
+      "event": "San Marino National Match Play Championship 2026",
+      "venue": "Rimini-Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "10. Sep 26",
+      "r1": null,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 547.5
     },
     {
       "eventId": "11999",
@@ -96,9 +110,23 @@
       "r3": 85,
       "r4": null,
       "egrPoints": 11.53
+    },
+    {
+      "eventId": "13003",
+      "counting": true,
+      "pos": "12",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 83,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 40.17
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:21.118Z",
+  "scrapedAt": "2026-12-07T19:11:15.656Z",
   "url": "https://www.europeangolfrankings.com/players/44543"
 }

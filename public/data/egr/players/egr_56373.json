@@ -5,14 +5,28 @@
   "lastName": "HORNE",
   "firstName": "Tom",
   "country": "England",
-  "club": "Berkhamsted",
+  "club": "Chartridge",
   "ageGroup": "U18",
-  "tournamentsPlayed": 3,
-  "egrRank": 10329,
+  "tournamentsPlayed": 4,
+  "egrRank": 10431,
   "egrPoints": 12.76,
-  "avgScore": 81.88,
-  "avgToCR": 81.44,
+  "avgScore": 81.1,
+  "avgToCR": 80.63,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "23",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 78,
+      "r2": 81,
+      "r3": 86,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12893",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:35:23.236Z",
+  "scrapedAt": "2026-12-07T19:18:07.727Z",
   "url": "https://www.europeangolfrankings.com/players/56373"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Des Iles Borromees",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
+  "tournamentsPlayed": 9,
   "egrRank": 1490,
-  "egrPoints": 630.2,
-  "avgScore": 83.5,
-  "avgToCR": 80.44,
+  "egrPoints": 640.54,
+  "avgScore": 83.74,
+  "avgToCR": 80.76,
   "events": [
+    {
+      "eventId": "12030",
+      "counting": true,
+      "pos": "15",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 81,
+      "r2": 78,
+      "r3": 91,
+      "r4": null,
+      "egrPoints": 10.35
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -157,6 +171,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:46.191Z",
+  "scrapedAt": "2026-12-07T19:11:49.337Z",
   "url": "https://www.europeangolfrankings.com/players/45644"
 }

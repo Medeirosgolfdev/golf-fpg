@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Hossegor",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 945,
-  "egrPoints": 6886,
-  "avgScore": 75.1,
-  "avgToCR": 74.19,
+  "tournamentsPlayed": 12,
+  "egrRank": 913,
+  "egrPoints": 7238.37,
+  "avgScore": 75.2,
+  "avgToCR": 74.38,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "12",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 352.37
+    },
     {
       "eventId": "12205",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "12073",
-      "counting": true,
+      "counting": false,
       "pos": "90",
       "event": "Coupe Frayssineau Mouchy 2026",
       "venue": "Golf de Fontainebleau",
@@ -199,6 +213,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:06.389Z",
+  "scrapedAt": "2026-12-07T19:06:53.764Z",
   "url": "https://www.europeangolfrankings.com/players/35627"
 }

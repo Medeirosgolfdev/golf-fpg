@@ -7,12 +7,26 @@
   "country": "Sweden",
   "club": "Djursholms",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 3,
-  "egrRank": 602,
-  "egrPoints": 3060.31,
-  "avgScore": 68.89,
-  "avgToCR": 67.36,
+  "tournamentsPlayed": 4,
+  "egrRank": 573,
+  "egrPoints": 3350.39,
+  "avgScore": 69.5,
+  "avgToCR": 68.25,
   "events": [
+    {
+      "eventId": "12976",
+      "counting": true,
+      "pos": "4",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 67,
+      "r2": 71,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 290.08
+    },
     {
       "eventId": "11666",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:21:27.343Z",
+  "scrapedAt": "2026-12-07T18:59:20.562Z",
   "url": "https://www.europeangolfrankings.com/players/22734"
 }

@@ -5,14 +5,28 @@
   "lastName": "DIXON",
   "firstName": "Heath",
   "country": "England",
-  "club": "Oakmere Park",
+  "club": "Sherwood Forest",
   "ageGroup": "U16",
-  "tournamentsPlayed": 4,
-  "egrRank": 6785,
-  "egrPoints": 277.81,
+  "tournamentsPlayed": 5,
+  "egrRank": 6120,
+  "egrPoints": 396.49,
   "avgScore": 79,
-  "avgToCR": 77.41,
+  "avgToCR": 77.57,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "38",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 118.69
+    },
     {
       "eventId": "12645",
       "counting": true,
@@ -86,6 +100,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:34:58.640Z",
+  "scrapedAt": "2026-12-07T19:17:33.934Z",
   "url": "https://www.europeangolfrankings.com/players/55676"
 }

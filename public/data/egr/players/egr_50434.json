@@ -7,11 +7,11 @@
   "country": "France",
   "club": "Kempferhof",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1966,
+  "tournamentsPlayed": 10,
+  "egrRank": 1986,
   "egrPoints": 3091.18,
-  "avgScore": 77.61,
-  "avgToCR": 77.5,
+  "avgScore": 77.44,
+  "avgToCR": 77.04,
   "events": [
     {
       "eventId": "12196",
@@ -26,6 +26,20 @@
       "r3": 75,
       "r4": null,
       "egrPoints": 405.13
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "34",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 79,
+      "r2": 84,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 0
     },
     {
       "eventId": "12285",
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "12112",
-      "counting": true,
+      "counting": false,
       "pos": "37",
       "event": "Grand Prix Jeunes Majeur Garçons U14 2026",
       "venue": "Golf de Bondues (Hawtree)",
@@ -171,6 +185,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:37.099Z",
+  "scrapedAt": "2026-12-07T19:14:17.982Z",
   "url": "https://www.europeangolfrankings.com/players/50434"
 }

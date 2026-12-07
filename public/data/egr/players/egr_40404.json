@@ -7,15 +7,43 @@
   "country": "France",
   "club": "Valcros",
   "ageGroup": "U21",
-  "tournamentsPlayed": 14,
-  "egrRank": 1101,
-  "egrPoints": 6040.59,
-  "avgScore": 75.88,
-  "avgToCR": 75.01,
+  "tournamentsPlayed": 15,
+  "egrRank": 1158,
+  "egrPoints": 5815.74,
+  "avgScore": 75.63,
+  "avgToCR": 74.99,
   "events": [
     {
-      "eventId": "12208",
+      "eventId": "12236",
       "counting": false,
+      "pos": "21",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 85,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 159.33
+    },
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "49",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 80,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 341.61
+    },
+    {
+      "eventId": "12208",
+      "counting": true,
       "pos": "26",
       "event": "Grand Prix MESSIEURS de Chamonix Trophée Maurice Herzog 2026",
       "venue": "Golf Club de Chamonix",
@@ -207,10 +235,11 @@
       "r2": 81,
       "r3": 80,
       "r4": null,
-      "egrPoints": 711.8
+      "egrPoints": 711.8,
+      "_mantido": true
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:29:05.879Z",
+  "scrapedAt": "2026-12-07T19:09:34.345Z",
   "url": "https://www.europeangolfrankings.com/players/40404"
 }

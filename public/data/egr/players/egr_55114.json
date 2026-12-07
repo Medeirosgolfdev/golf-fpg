@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Rapallo",
   "ageGroup": "U12",
-  "tournamentsPlayed": 4,
-  "egrRank": 9403,
+  "tournamentsPlayed": 5,
+  "egrRank": 9506,
   "egrPoints": 57.66,
-  "avgScore": 85.88,
-  "avgToCR": 88.53,
+  "avgScore": 86.56,
+  "avgToCR": 88.86,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "57",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 90,
+      "r2": 105,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12004",
       "counting": true,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 12,
-  "scrapedAt": "2026-11-02T15:34:38.775Z",
+  "scrapedAt": "2026-12-07T19:17:05.300Z",
   "url": "https://www.europeangolfrankings.com/players/55114"
 }

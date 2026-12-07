@@ -7,12 +7,40 @@
   "country": "Belgium",
   "club": "Royal Waterloo",
   "ageGroup": "U25",
-  "tournamentsPlayed": 4,
-  "egrRank": 974,
-  "egrPoints": 6731.2,
-  "avgScore": 73.79,
-  "avgToCR": 72.46,
+  "tournamentsPlayed": 6,
+  "egrRank": 898,
+  "egrPoints": 7397.07,
+  "avgScore": 75,
+  "avgToCR": 73.75,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "47",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 88,
+      "r2": 76,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 239.04
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "43",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 77,
+      "r2": 73,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 426.83
+    },
     {
       "eventId": "11747",
       "counting": true,
@@ -101,6 +129,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:23:47.031Z",
+  "scrapedAt": "2026-12-07T19:02:24.582Z",
   "url": "https://www.europeangolfrankings.com/players/28233"
 }

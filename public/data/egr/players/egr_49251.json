@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Thumeries",
   "ageGroup": "U16",
-  "tournamentsPlayed": 9,
-  "egrRank": 1472,
-  "egrPoints": 4472.6,
-  "avgScore": 75.07,
-  "avgToCR": 74.53,
+  "tournamentsPlayed": 10,
+  "egrRank": 1323,
+  "egrPoints": 5089.44,
+  "avgScore": 74.96,
+  "avgToCR": 74.62,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "8",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 69,
+      "r2": 80,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 819.95
+    },
     {
       "eventId": "12215",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "11729",
-      "counting": true,
+      "counting": false,
       "pos": "6",
       "event": "Junior Open Wallonie - Vlaandere 2026",
       "venue": "Royal Waterloo Golf Club",
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:01.725Z",
+  "scrapedAt": "2026-12-07T19:13:30.197Z",
   "url": "https://www.europeangolfrankings.com/players/49251"
 }

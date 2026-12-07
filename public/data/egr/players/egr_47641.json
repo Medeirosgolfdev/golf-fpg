@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Bramley",
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 5305,
-  "egrPoints": 551.76,
-  "avgScore": 78.25,
-  "avgToCR": 76.6,
+  "tournamentsPlayed": 4,
+  "egrRank": 3429,
+  "egrPoints": 1314.59,
+  "avgScore": 78.56,
+  "avgToCR": 77.14,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "13",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 76,
+      "r2": 79,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 762.83
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "67",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 79,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11796",
       "counting": true,
@@ -58,6 +86,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:31:18.782Z",
+  "scrapedAt": "2026-12-07T19:12:32.437Z",
   "url": "https://www.europeangolfrankings.com/players/47641"
 }

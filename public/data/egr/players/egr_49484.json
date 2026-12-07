@@ -8,11 +8,25 @@
   "club": "Montecchia",
   "ageGroup": "U16",
   "tournamentsPlayed": 12,
-  "egrRank": 6092,
+  "egrRank": 6151,
   "egrPoints": 391.39,
-  "avgScore": 84,
-  "avgToCR": 83.76,
+  "avgScore": 84.33,
+  "avgToCR": 84.02,
   "events": [
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "57",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 87,
+      "r2": 97,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12016",
       "counting": false,
@@ -179,7 +193,8 @@
       "r2": 82,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -198,6 +213,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:12.362Z",
+  "scrapedAt": "2026-12-07T19:13:44.714Z",
   "url": "https://www.europeangolfrankings.com/players/49484"
 }

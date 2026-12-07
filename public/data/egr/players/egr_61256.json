@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Valence St. Didier",
   "ageGroup": "U14",
-  "tournamentsPlayed": 2,
-  "egrRank": 2561,
-  "egrPoints": 102.86,
-  "avgScore": 85.25,
-  "avgToCR": 84,
+  "tournamentsPlayed": 3,
+  "egrRank": 2502,
+  "egrPoints": 117.17,
+  "avgScore": 84,
+  "avgToCR": 83.93,
   "events": [
+    {
+      "eventId": "12233",
+      "counting": true,
+      "pos": "12",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 81,
+      "r2": 84,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 14.31
+    },
     {
       "eventId": "12204",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:37:35.335Z",
+  "scrapedAt": "2026-12-07T19:21:14.136Z",
   "url": "https://www.europeangolfrankings.com/players/61256"
 }

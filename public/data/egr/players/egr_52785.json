@@ -7,11 +7,11 @@
   "country": "France",
   "club": "Roissy",
   "ageGroup": "U14",
-  "tournamentsPlayed": 11,
-  "egrRank": 600,
-  "egrPoints": 9895.26,
-  "avgScore": 72.29,
-  "avgToCR": 72.18,
+  "tournamentsPlayed": 12,
+  "egrRank": 517,
+  "egrPoints": 10891,
+  "avgScore": 71.71,
+  "avgToCR": 71.27,
   "events": [
     {
       "eventId": "12243",
@@ -54,6 +54,20 @@
       "r3": 73,
       "r4": null,
       "egrPoints": 884.81
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "1",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 71,
+      "r2": 71,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 1572.35
     },
     {
       "eventId": "11778",
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "11841",
-      "counting": true,
+      "counting": false,
       "pos": "14",
       "event": "International French U14 Boys (Challenge Alexis Godillot) 2026",
       "venue": "Golf de Chantilly",
@@ -169,6 +183,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:33:30.193Z",
+  "scrapedAt": "2026-12-07T19:15:30.193Z",
   "url": "https://www.europeangolfrankings.com/players/52785"
 }

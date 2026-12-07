@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Bergamo Albenza",
   "ageGroup": "U18",
-  "tournamentsPlayed": 21,
-  "egrRank": 1047,
-  "egrPoints": 6320.15,
-  "avgScore": 74,
-  "avgToCR": 73.51,
+  "tournamentsPlayed": 24,
+  "egrRank": 856,
+  "egrPoints": 7664.34,
+  "avgScore": 73.83,
+  "avgToCR": 72.87,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "5",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 75,
+      "r2": 76,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 520.67
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "31",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 84,
+      "r2": 82,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "1",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 70,
+      "r2": 69,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 1340.7
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -113,7 +155,7 @@
     },
     {
       "eventId": "11961",
-      "counting": true,
+      "counting": false,
       "pos": "11",
       "event": "Trofeo Chiocciola D'Oro 2026",
       "venue": "Golf Club Cherasco",
@@ -169,7 +211,7 @@
     },
     {
       "eventId": "11951",
-      "counting": true,
+      "counting": false,
       "pos": "12",
       "event": "28th Trofeo Boys Challenge Lucio Visona 2026",
       "venue": "Golf Club Folgaria",
@@ -309,6 +351,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:03.684Z",
+  "scrapedAt": "2026-12-07T19:05:28.516Z",
   "url": "https://www.europeangolfrankings.com/players/32812"
 }

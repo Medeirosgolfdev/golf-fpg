@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Monticello",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 8120,
+  "tournamentsPlayed": 9,
+  "egrRank": 8204,
   "egrPoints": 145.91,
-  "avgScore": 85.31,
-  "avgToCR": 85.58,
+  "avgScore": 84.77,
+  "avgToCR": 84.44,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "52",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": null,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "50",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 82,
+      "r2": 84,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11986",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11911",
-      "counting": true,
+      "counting": false,
       "pos": "82",
       "event": "Trofeo Angelo Corvini 2026",
       "venue": "Zoate Golf Club",
@@ -128,6 +156,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:30.283Z",
+  "scrapedAt": "2026-12-07T19:14:09.146Z",
   "url": "https://www.europeangolfrankings.com/players/50139"
 }

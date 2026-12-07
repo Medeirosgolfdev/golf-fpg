@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Montecchia",
   "ageGroup": "U16",
-  "tournamentsPlayed": 14,
-  "egrRank": 2617,
-  "egrPoints": 2026.04,
-  "avgScore": 79.35,
-  "avgToCR": 78.4,
+  "tournamentsPlayed": 15,
+  "egrRank": 2602,
+  "egrPoints": 2084.63,
+  "avgScore": 79.27,
+  "avgToCR": 78.12,
   "events": [
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "24",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 77,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 109.92
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "12793",
-      "counting": true,
+      "counting": false,
       "pos": "34",
       "event": "Trofeo Boys Challenge Lucio Visona 2026",
       "venue": "Golf Club Folgaria",
@@ -226,6 +240,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:24.177Z",
+  "scrapedAt": "2026-12-07T19:14:00.368Z",
   "url": "https://www.europeangolfrankings.com/players/49923"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Angers",
   "ageGroup": "U18",
-  "tournamentsPlayed": 9,
-  "egrRank": 846,
-  "egrPoints": 7731.65,
-  "avgScore": 74.6,
-  "avgToCR": 73.06,
+  "tournamentsPlayed": 10,
+  "egrRank": 802,
+  "egrPoints": 8204.41,
+  "avgScore": 74.14,
+  "avgToCR": 72.68,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "4",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 82,
+      "r2": 67,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 472.76
+    },
     {
       "eventId": "12960",
       "counting": true,
@@ -45,8 +59,8 @@
       "eventId": "12153",
       "counting": true,
       "pos": "12",
-      "event": "Grand Prix de la Baule 2026",
-      "venue": "Golf International Barriere la Baule (Rouge)",
+      "event": "Grand Prix de La Baule 2026",
+      "venue": "Golf International Barriere La Baule (Rouge)",
       "country": "France",
       "startDateRaw": "24. Jul 26",
       "r1": 72,
@@ -85,7 +99,7 @@
     },
     {
       "eventId": "12073",
-      "counting": true,
+      "counting": false,
       "pos": "105",
       "event": "Coupe Frayssineau Mouchy 2026",
       "venue": "Golf de Fontainebleau",
@@ -171,6 +185,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:29.403Z",
+  "scrapedAt": "2026-12-07T19:11:27.214Z",
   "url": "https://www.europeangolfrankings.com/players/44926"
 }

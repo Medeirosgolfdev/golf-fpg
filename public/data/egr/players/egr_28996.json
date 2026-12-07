@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Players",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 250,
-  "egrPoints": 16857.7,
-  "avgScore": 72.58,
-  "avgToCR": 69.9,
+  "tournamentsPlayed": 10,
+  "egrRank": 217,
+  "egrPoints": 18365.4,
+  "avgScore": 72.22,
+  "avgToCR": 69.64,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "2",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 68,
+      "r2": 72,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 1863.21
+    },
     {
       "eventId": "11839",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "11793",
-      "counting": true,
+      "counting": false,
       "pos": "51",
       "event": "Berkhamsted Trophy 2026",
       "venue": "Berkhamsted Golf Club",
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:24:15.380Z",
+  "scrapedAt": "2026-12-07T19:03:02.813Z",
   "url": "https://www.europeangolfrankings.com/players/28996"
 }

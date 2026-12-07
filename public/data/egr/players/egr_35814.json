@@ -7,8 +7,8 @@
   "country": "Spain",
   "club": "Guadalmina",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 78,
+  "tournamentsPlayed": 11,
+  "egrRank": 77,
   "egrPoints": 28046.7,
   "avgScore": 71.78,
   "avgToCR": 69.02,
@@ -141,7 +141,7 @@
     },
     {
       "eventId": "11648",
-      "counting": false,
+      "counting": true,
       "pos": "6",
       "event": "Copa Murcia 2026",
       "venue": "Club de Golf Hacienda del Alamo",
@@ -179,10 +179,11 @@
       "r2": 76,
       "r3": 69,
       "r4": 67,
-      "egrPoints": 2542
+      "egrPoints": 2542,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:10.919Z",
+  "scrapedAt": "2026-12-07T19:07:00.209Z",
   "url": "https://www.europeangolfrankings.com/players/35814"
 }

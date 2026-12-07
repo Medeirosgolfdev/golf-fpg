@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Monticello",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 2270,
-  "egrPoints": 2487.23,
-  "avgScore": 76,
-  "avgToCR": 75.66,
+  "tournamentsPlayed": 12,
+  "egrRank": 2156,
+  "egrPoints": 2716.86,
+  "avgScore": 76.04,
+  "avgToCR": 75.42,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "19",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 84,
+      "r2": 81,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 313.95
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "12793",
-      "counting": true,
+      "counting": false,
       "pos": "29",
       "event": "Trofeo Boys Challenge Lucio Visona 2026",
       "venue": "Golf Club Folgaria",
@@ -199,6 +213,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:12.789Z",
+  "scrapedAt": "2026-12-07T19:11:04.425Z",
   "url": "https://www.europeangolfrankings.com/players/44266"
 }

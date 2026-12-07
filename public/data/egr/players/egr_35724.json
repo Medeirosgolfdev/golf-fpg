@@ -7,12 +7,40 @@
   "country": "Ireland",
   "club": "Westport",
   "ageGroup": "U21",
-  "tournamentsPlayed": 13,
-  "egrRank": 170,
-  "egrPoints": 20065.9,
-  "avgScore": 72.32,
-  "avgToCR": 70.33,
+  "tournamentsPlayed": 15,
+  "egrRank": 164,
+  "egrPoints": 20224,
+  "avgScore": 71.91,
+  "avgToCR": 69.96,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": false,
+      "pos": "4",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 66,
+      "r2": 68,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 644.88
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "4",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 70,
+      "r2": 70,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 1015.5
+    },
     {
       "eventId": "11673",
       "counting": true,
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "11860",
-      "counting": true,
+      "counting": false,
       "pos": "20",
       "event": "Connacht Men's Open Stroke Play Championship 2026",
       "venue": "Galway Golf Club",
@@ -212,6 +240,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:27:08.757Z",
+  "scrapedAt": "2026-12-07T19:06:57.166Z",
   "url": "https://www.europeangolfrankings.com/players/35724"
 }

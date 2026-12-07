@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Delamere Forest",
   "ageGroup": "U25",
-  "tournamentsPlayed": 1,
-  "egrRank": 10483,
+  "tournamentsPlayed": 2,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 81,
-  "avgToCR": 81,
+  "avgScore": 84.5,
+  "avgToCR": 83.95,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "71",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 87,
+      "r2": 87,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12223",
       "counting": true,
@@ -44,6 +58,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:26:01.248Z",
+  "scrapedAt": "2026-12-07T19:05:25.459Z",
   "url": "https://www.europeangolfrankings.com/players/32768"
 }

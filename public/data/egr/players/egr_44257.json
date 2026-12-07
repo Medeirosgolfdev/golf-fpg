@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U16",
-  "tournamentsPlayed": 15,
-  "egrRank": 516,
+  "tournamentsPlayed": 16,
+  "egrRank": 524,
   "egrPoints": 10819.6,
   "avgScore": 72.71,
   "avgToCR": 71.05,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "6",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 75,
+      "r2": 74,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 519.55
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -270,6 +284,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:12.189Z",
+  "scrapedAt": "2026-12-07T19:11:03.709Z",
   "url": "https://www.europeangolfrankings.com/players/44257"
 }

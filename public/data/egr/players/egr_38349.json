@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U21",
-  "tournamentsPlayed": 10,
-  "egrRank": 1838,
-  "egrPoints": 357.14,
-  "avgScore": 82.88,
-  "avgToCR": 79.26,
+  "tournamentsPlayed": 12,
+  "egrRank": 1608,
+  "egrPoints": 525.74,
+  "avgScore": 82.16,
+  "avgToCR": 78.65,
   "events": [
+    {
+      "eventId": "12974",
+      "counting": true,
+      "pos": "8",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 88,
+      "r2": 80,
+      "r3": 85,
+      "r4": null,
+      "egrPoints": 32.58
+    },
+    {
+      "eventId": "12994",
+      "counting": true,
+      "pos": "4",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 79,
+      "r2": 76,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 160.88
+    },
     {
       "eventId": "12025",
       "counting": true,
@@ -43,7 +71,7 @@
     },
     {
       "eventId": "11999",
-      "counting": true,
+      "counting": false,
       "pos": "16",
       "event": "30th Gran Premio Citta Di Cervia 2026",
       "venue": "Adriatic Golf Club Cervia",
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "11926",
-      "counting": true,
+      "counting": false,
       "pos": "11",
       "event": "Coppa Del Castello 2026",
       "venue": "Parco Di Roma",
@@ -185,6 +213,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:28:14.400Z",
+  "scrapedAt": "2026-12-07T19:08:25.634Z",
   "url": "https://www.europeangolfrankings.com/players/38349"
 }

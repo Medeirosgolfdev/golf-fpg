@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Denham",
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 5866,
-  "egrPoints": 430.6,
-  "avgScore": 76.2,
-  "avgToCR": 75.88,
+  "tournamentsPlayed": 3,
+  "egrRank": 5444,
+  "egrPoints": 532.27,
+  "avgScore": 78.38,
+  "avgToCR": 77.16,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "41",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 81,
+      "r2": 77,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 101.67
+    },
     {
       "eventId": "12954",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:31:16.964Z",
+  "scrapedAt": "2026-12-07T19:12:30.049Z",
   "url": "https://www.europeangolfrankings.com/players/47527"
 }

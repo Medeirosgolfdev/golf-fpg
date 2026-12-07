@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Hossegor",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 1459,
-  "egrPoints": 666.95,
-  "avgScore": 77.95,
-  "avgToCR": 75.87,
+  "tournamentsPlayed": 10,
+  "egrRank": 1397,
+  "egrPoints": 755.45,
+  "avgScore": 78.27,
+  "avgToCR": 76.36,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "11",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 88,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "9",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 76,
+      "r2": 84,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 88.5
+    },
     {
       "eventId": "12186",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "12049",
-      "counting": true,
+      "counting": false,
       "pos": "23",
       "event": "Grand Prix Elite de Landifornie 2026",
       "venue": "Golf de Moliets/Seignosse",
@@ -142,6 +170,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:51.035Z",
+  "scrapedAt": "2026-12-07T19:06:33.576Z",
   "url": "https://www.europeangolfrankings.com/players/34794"
 }

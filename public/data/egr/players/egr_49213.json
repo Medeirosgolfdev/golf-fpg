@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Dun Laoghaire",
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 6496,
+  "tournamentsPlayed": 3,
+  "egrRank": 6562,
   "egrPoints": 318.03,
-  "avgScore": 77,
-  "avgToCR": 74.1,
+  "avgScore": 76.89,
+  "avgToCR": 74.59,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "34",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 81,
+      "r2": 68,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11685",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:31:59.631Z",
+  "scrapedAt": "2026-12-07T19:13:27.393Z",
   "url": "https://www.europeangolfrankings.com/players/49213"
 }

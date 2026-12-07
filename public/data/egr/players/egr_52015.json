@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Charmeil",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 1074,
-  "egrPoints": 6186.2,
+  "tournamentsPlayed": 15,
+  "egrRank": 1042,
+  "egrPoints": 6458.89,
   "avgScore": 74.92,
-  "avgToCR": 74.22,
+  "avgToCR": 74.5,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "49",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 341.61
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 70,
+      "r2": 76,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 773.66
+    },
     {
       "eventId": "12208",
       "counting": true,
@@ -43,7 +71,7 @@
     },
     {
       "eventId": "12181",
-      "counting": true,
+      "counting": false,
       "pos": "5",
       "event": "Grand Prix de la Loire Forez 2026",
       "venue": "Golf Club du Forez",
@@ -87,8 +115,8 @@
       "eventId": "12153",
       "counting": true,
       "pos": "34",
-      "event": "Grand Prix de la Baule 2026",
-      "venue": "Golf International Barriere la Baule (Rouge)",
+      "event": "Grand Prix de La Baule 2026",
+      "venue": "Golf International Barriere La Baule (Rouge)",
       "country": "France",
       "startDateRaw": "24. Jul 26",
       "r1": 76,
@@ -207,7 +235,8 @@
       "r2": 84,
       "r3": 72,
       "r4": null,
-      "egrPoints": 377.18
+      "egrPoints": 377.18,
+      "_mantido": true
     },
     {
       "eventId": "11368",
@@ -226,6 +255,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:33:13.152Z",
+  "scrapedAt": "2026-12-07T19:15:07.125Z",
   "url": "https://www.europeangolfrankings.com/players/52015"
 }

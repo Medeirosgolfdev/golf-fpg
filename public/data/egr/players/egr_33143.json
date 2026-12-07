@@ -7,8 +7,8 @@
   "country": "Denmark",
   "club": null,
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 1538,
+  "tournamentsPlayed": 12,
+  "egrRank": 1560,
   "egrPoints": 4236.67,
   "avgScore": 75.5,
   "avgToCR": 75.01,
@@ -169,7 +169,7 @@
     },
     {
       "eventId": "12411",
-      "counting": false,
+      "counting": true,
       "pos": "1",
       "event": "DJGA Spring Open (U16) 2026",
       "venue": "Royal Golf Club (54)",
@@ -193,7 +193,8 @@
       "r2": 78,
       "r3": 75,
       "r4": null,
-      "egrPoints": 401.68
+      "egrPoints": 401.68,
+      "_mantido": true
     },
     {
       "eventId": "10116",
@@ -212,6 +213,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:26:15.040Z",
+  "scrapedAt": "2026-12-07T19:05:43.841Z",
   "url": "https://www.europeangolfrankings.com/players/33143"
 }

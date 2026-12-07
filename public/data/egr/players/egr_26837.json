@@ -5,14 +5,28 @@
   "lastName": "NEWBOLD",
   "firstName": "Jorja",
   "country": "England",
-  "club": "Oakmere",
+  "club": "Oakmere Park Admirals",
   "ageGroup": "U25",
   "tournamentsPlayed": 9,
-  "egrRank": 391,
-  "egrPoints": 5047.92,
-  "avgScore": 75.73,
-  "avgToCR": 74.2,
+  "egrRank": 360,
+  "egrPoints": 5530.58,
+  "avgScore": 75.91,
+  "avgToCR": 74.65,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "8",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 79,
+      "r2": 74,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 535.22
+    },
     {
       "eventId": "12917",
       "counting": true,
@@ -137,7 +151,8 @@
       "r2": 74,
       "r3": 74,
       "r4": null,
-      "egrPoints": 52.56
+      "egrPoints": 52.56,
+      "_mantido": true
     },
     {
       "eventId": "10955",
@@ -156,6 +171,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:23:02.270Z",
+  "scrapedAt": "2026-12-07T19:01:24.912Z",
   "url": "https://www.europeangolfrankings.com/players/26837"
 }

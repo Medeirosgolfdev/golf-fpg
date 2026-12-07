@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Chart Hills",
   "ageGroup": "U18",
-  "tournamentsPlayed": 1,
-  "egrRank": 1575,
+  "tournamentsPlayed": 2,
+  "egrRank": 1585,
   "egrPoints": 544.63,
-  "avgScore": 84,
-  "avgToCR": 80.6,
+  "avgScore": 84.6,
+  "avgToCR": 82.46,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "47",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 84,
+      "r2": 88,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11780",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:35:03.054Z",
+  "scrapedAt": "2026-12-07T19:17:39.733Z",
   "url": "https://www.europeangolfrankings.com/players/55796"
 }

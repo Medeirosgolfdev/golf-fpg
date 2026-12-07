@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Douglas Park",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 288,
+  "tournamentsPlayed": 11,
+  "egrRank": 289,
   "egrPoints": 15402.8,
   "avgScore": 72.63,
   "avgToCR": 71.99,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": false,
+      "pos": "3",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 74,
+      "r2": 65,
+      "r3": 66,
+      "r4": null,
+      "egrPoints": 405.56
+    },
     {
       "eventId": "12002",
       "counting": true,
@@ -155,6 +169,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:27:05.031Z",
+  "scrapedAt": "2026-12-07T19:06:52.264Z",
   "url": "https://www.europeangolfrankings.com/players/35595"
 }

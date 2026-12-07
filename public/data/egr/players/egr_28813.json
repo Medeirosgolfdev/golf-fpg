@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Broomieknowe",
   "ageGroup": "U21",
-  "tournamentsPlayed": 11,
-  "egrRank": 214,
-  "egrPoints": 18535.1,
-  "avgScore": 73.63,
-  "avgToCR": 71.77,
+  "tournamentsPlayed": 12,
+  "egrRank": 213,
+  "egrPoints": 18625.5,
+  "avgScore": 72.48,
+  "avgToCR": 71.02,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": true,
+      "pos": "2",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 71,
+      "r2": 67,
+      "r3": 66,
+      "r4": null,
+      "egrPoints": 618
+    },
     {
       "eventId": "12882",
       "counting": false,
@@ -85,7 +99,7 @@
     },
     {
       "eventId": "11661",
-      "counting": true,
+      "counting": false,
       "pos": "137",
       "event": "English Amateur Stroke Play (Brabazon) 2026",
       "venue": "Moortown Golf Club",
@@ -184,6 +198,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:24:06.966Z",
+  "scrapedAt": "2026-12-07T19:02:51.417Z",
   "url": "https://www.europeangolfrankings.com/players/28813"
 }

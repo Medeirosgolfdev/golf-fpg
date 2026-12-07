@@ -7,8 +7,8 @@
   "country": "Latvia",
   "club": "Jurmala",
   "ageGroup": "U18",
-  "tournamentsPlayed": 15,
-  "egrRank": 254,
+  "tournamentsPlayed": 14,
+  "egrRank": 257,
   "egrPoints": 7269.97,
   "avgScore": 77.25,
   "avgToCR": 75.08,
@@ -155,7 +155,7 @@
     },
     {
       "eventId": "12222",
-      "counting": false,
+      "counting": true,
       "pos": "4",
       "event": "Triple A Series World Final 2026",
       "venue": "San Roque Golf Club (Old)",
@@ -221,7 +221,8 @@
       "r2": 75,
       "r3": 68,
       "r4": null,
-      "egrPoints": 229.21
+      "egrPoints": 229.21,
+      "_mantido": true
     },
     {
       "eventId": "11388",
@@ -255,6 +256,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:08.916Z",
+  "scrapedAt": "2026-12-07T19:06:57.574Z",
   "url": "https://www.europeangolfrankings.com/players/35732"
 }

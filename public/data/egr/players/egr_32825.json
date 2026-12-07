@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Arzaga",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 1535,
-  "egrPoints": 4250.23,
-  "avgScore": 76.5,
-  "avgToCR": 74.64,
+  "tournamentsPlayed": 13,
+  "egrRank": 1525,
+  "egrPoints": 4380.66,
+  "avgScore": 76.45,
+  "avgToCR": 74.4,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "13",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 80,
+      "r2": 80,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 370.32
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "12016",
-      "counting": true,
+      "counting": false,
       "pos": "40",
       "event": "Trofeo Città di Verona 2026",
       "venue": "Golf Club Verona",
@@ -228,6 +242,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:04.391Z",
+  "scrapedAt": "2026-12-07T19:05:29.561Z",
   "url": "https://www.europeangolfrankings.com/players/32825"
 }

@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Headfort",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 721,
-  "egrPoints": 8884.48,
-  "avgScore": 73.72,
-  "avgToCR": 71.65,
+  "tournamentsPlayed": 10,
+  "egrRank": 637,
+  "egrPoints": 9580.41,
+  "avgScore": 73.27,
+  "avgToCR": 71.26,
   "events": [
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "12",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 73,
+      "r2": 73,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 695.93
+    },
     {
       "eventId": "11685",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "11848",
-      "counting": true,
+      "counting": false,
       "pos": "113",
       "event": "North of Ireland Men's Amateur Open Championship 2026",
       "venue": "Royal Portrush Golf Club (Dunluce)",
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:22:45.077Z",
+  "scrapedAt": "2026-12-07T19:01:02.753Z",
   "url": "https://www.europeangolfrankings.com/players/26280"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Arachon",
   "ageGroup": "U18",
-  "tournamentsPlayed": 1,
-  "egrRank": 3225,
+  "tournamentsPlayed": 2,
+  "egrRank": 3233,
   "egrPoints": 14.45,
-  "avgScore": 81.67,
-  "avgToCR": 81.37,
+  "avgScore": 85.83,
+  "avgToCR": 83.78,
   "events": [
+    {
+      "eventId": "12245",
+      "counting": true,
+      "pos": "15",
+      "event": "Championnat U18 Filles 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 88,
+      "r2": 89,
+      "r3": 90,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12083",
       "counting": true,
@@ -44,6 +58,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:32:46.760Z",
+  "scrapedAt": "2026-12-07T19:14:31.888Z",
   "url": "https://www.europeangolfrankings.com/players/50716"
 }

@@ -7,15 +7,29 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1175,
-  "egrPoints": 1074.76,
-  "avgScore": 81.15,
-  "avgToCR": 78.61,
+  "tournamentsPlayed": 10,
+  "egrRank": 1174,
+  "egrPoints": 1086.91,
+  "avgScore": 80.84,
+  "avgToCR": 78.52,
   "events": [
     {
-      "eventId": "12017",
+      "eventId": "12972",
       "counting": true,
+      "pos": "9",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 84,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 30.19
+    },
+    {
+      "eventId": "12017",
+      "counting": false,
       "pos": "17",
       "event": "Trofeo Città di Verona 2026",
       "venue": "Golf Club Verona",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:33:59.491Z",
+  "scrapedAt": "2026-12-07T19:16:12.067Z",
   "url": "https://www.europeangolfrankings.com/players/53681"
 }

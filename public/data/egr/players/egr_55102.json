@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Pinetina",
   "ageGroup": "U14",
-  "tournamentsPlayed": 10,
-  "egrRank": 4540,
-  "egrPoints": 771.52,
-  "avgScore": 80.19,
-  "avgToCR": 80.91,
+  "tournamentsPlayed": 11,
+  "egrRank": 4525,
+  "egrPoints": 790.92,
+  "avgScore": 80.05,
+  "avgToCR": 80.48,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "41",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 86,
+      "r2": 77,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 52.95
+    },
     {
       "eventId": "12008",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "11927",
-      "counting": true,
+      "counting": false,
       "pos": "14",
       "event": "Menaggio Legacy 16 Trophy 2026",
       "venue": "Golf Club Menaggio & Cadenabbia",
@@ -155,6 +169,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:34:37.989Z",
+  "scrapedAt": "2026-12-07T19:17:04.379Z",
   "url": "https://www.europeangolfrankings.com/players/55102"
 }

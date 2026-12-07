@@ -8,10 +8,10 @@
   "club": "Lyon Salvagny",
   "ageGroup": "U14",
   "tournamentsPlayed": 15,
-  "egrRank": 715,
-  "egrPoints": 8937.63,
-  "avgScore": 72.37,
-  "avgToCR": 72.24,
+  "egrRank": 646,
+  "egrPoints": 9532.71,
+  "avgScore": 72,
+  "avgToCR": 71.51,
   "events": [
     {
       "eventId": "12210",
@@ -40,6 +40,20 @@
       "r3": 73,
       "r4": null,
       "egrPoints": 1140.59
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "2",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 69,
+      "r2": 75,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 1188.85
     },
     {
       "eventId": "11778",
@@ -221,7 +235,8 @@
       "r2": 71,
       "r3": 72,
       "r4": null,
-      "egrPoints": 604.05
+      "egrPoints": 604.05,
+      "_mantido": true
     },
     {
       "eventId": "10687",
@@ -255,6 +270,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:42.291Z",
+  "scrapedAt": "2026-12-07T19:13:04.215Z",
   "url": "https://www.europeangolfrankings.com/players/48377"
 }

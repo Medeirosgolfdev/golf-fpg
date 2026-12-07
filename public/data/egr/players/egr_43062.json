@@ -7,15 +7,29 @@
   "country": "Italy",
   "club": "Royal Park Roveri",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 1448,
-  "egrPoints": 4548.42,
-  "avgScore": 75.83,
-  "avgToCR": 74.15,
+  "tournamentsPlayed": 10,
+  "egrRank": 1386,
+  "egrPoints": 4819.25,
+  "avgScore": 75.68,
+  "avgToCR": 73.81,
   "events": [
     {
-      "eventId": "12024",
+      "eventId": "12995",
       "counting": true,
+      "pos": "17",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 80,
+      "r2": 78,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 270.83
+    },
+    {
+      "eventId": "12024",
+      "counting": false,
       "pos": "55",
       "event": "XIX Trofeo Castelconturbia 2026",
       "venue": "Golf Club Castelconturbia",
@@ -171,6 +185,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:29:49.996Z",
+  "scrapedAt": "2026-12-07T19:10:34.841Z",
   "url": "https://www.europeangolfrankings.com/players/43062"
 }

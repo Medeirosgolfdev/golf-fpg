@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Castres",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 4133,
-  "egrPoints": 926.02,
-  "avgScore": 80.83,
-  "avgToCR": 80.56,
+  "tournamentsPlayed": 9,
+  "egrRank": 3645,
+  "egrPoints": 1184.2,
+  "avgScore": 80.24,
+  "avgToCR": 79.97,
   "events": [
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "28",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 76,
+      "r2": 76,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 258.18
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:08.711Z",
+  "scrapedAt": "2026-12-07T19:12:19.713Z",
   "url": "https://www.europeangolfrankings.com/players/47143"
 }

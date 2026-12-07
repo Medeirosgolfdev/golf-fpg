@@ -7,8 +7,8 @@
   "country": "Spain",
   "club": "Vista Hermosa",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 1674,
+  "tournamentsPlayed": 10,
+  "egrRank": 1698,
   "egrPoints": 3799.49,
   "avgScore": 76.63,
   "avgToCR": 75.65,
@@ -141,7 +141,7 @@
     },
     {
       "eventId": "11378",
-      "counting": false,
+      "counting": true,
       "pos": "74",
       "event": "Copa Andalucía 2026",
       "venue": "Barceló Montecastillo Golf",
@@ -165,10 +165,11 @@
       "r2": 76,
       "r3": 76,
       "r4": 81,
-      "egrPoints": 243.07
+      "egrPoints": 243.07,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:03.398Z",
+  "scrapedAt": "2026-12-07T19:13:32.692Z",
   "url": "https://www.europeangolfrankings.com/players/49297"
 }

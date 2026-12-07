@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Crieff",
   "ageGroup": "U18",
-  "tournamentsPlayed": 9,
-  "egrRank": 1597,
-  "egrPoints": 4048.93,
-  "avgScore": 74.54,
-  "avgToCR": 73.71,
+  "tournamentsPlayed": 10,
+  "egrRank": 1516,
+  "egrPoints": 4401.7,
+  "avgScore": 74.79,
+  "avgToCR": 73.68,
   "events": [
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "40",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 76,
+      "r2": 73,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 476.08
+    },
     {
       "eventId": "11721",
       "counting": true,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "11719",
-      "counting": true,
+      "counting": false,
       "pos": "18",
       "event": "Junior Tour Kilspindie Boys 2026",
       "venue": "Kilspindie GC",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:32:49.287Z",
+  "scrapedAt": "2026-12-07T19:14:35.389Z",
   "url": "https://www.europeangolfrankings.com/players/50972"
 }

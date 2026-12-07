@@ -1,17 +1,17 @@
 {
   "id": "28493",
-  "egrId": "MITA28493",
+  "egrId": "MXXX28493",
   "name": "Luca Rimauro",
   "lastName": "RIMAURO",
   "firstName": "Luca",
-  "country": "Italy",
+  "country": null,
   "club": "Monticello",
   "ageGroup": "U21",
-  "tournamentsPlayed": 11,
-  "egrRank": 822,
-  "egrPoints": 7930.16,
-  "avgScore": 73.67,
-  "avgToCR": 72.04,
+  "tournamentsPlayed": 12,
+  "egrRank": 771,
+  "egrPoints": 8516.14,
+  "avgScore": 73.04,
+  "avgToCR": 71.63,
   "events": [
     {
       "eventId": "11986",
@@ -98,6 +98,20 @@
       "egrPoints": 95.28
     },
     {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "2",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 72,
+      "r2": 73,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 854.75
+    },
+    {
       "eventId": "11925",
       "counting": true,
       "pos": "5",
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "11901",
-      "counting": true,
+      "counting": false,
       "pos": "92",
       "event": "Italian National Closed Match Play Championships (Trofeo Giuseppe Silva) 2026",
       "venue": "Golf & CC Le Pavoniere",
@@ -169,6 +183,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:23:56.480Z",
+  "scrapedAt": "2026-12-07T19:02:37.152Z",
   "url": "https://www.europeangolfrankings.com/players/28493"
 }

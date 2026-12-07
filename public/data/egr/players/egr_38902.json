@@ -7,11 +7,11 @@
   "country": "England",
   "club": "Chelmsford",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 322,
+  "tournamentsPlayed": 9,
+  "egrRank": 323,
   "egrPoints": 6015.09,
-  "avgScore": 78.05,
-  "avgToCR": 75.55,
+  "avgScore": 78.62,
+  "avgToCR": 76.41,
   "events": [
     {
       "eventId": "12645",
@@ -127,7 +127,7 @@
     },
     {
       "eventId": "11822",
-      "counting": false,
+      "counting": true,
       "pos": "41",
       "event": "Comboy Scratch Trophy 2026",
       "venue": "Delamere Forest Golf Club",
@@ -151,10 +151,11 @@
       "r2": 78,
       "r3": 74,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:35.154Z",
+  "scrapedAt": "2026-12-07T19:08:53.550Z",
   "url": "https://www.europeangolfrankings.com/players/38902"
 }

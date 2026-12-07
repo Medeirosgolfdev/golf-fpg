@@ -7,11 +7,11 @@
   "country": "England",
   "club": "The Springs",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 266,
-  "egrPoints": 7001.97,
+  "tournamentsPlayed": 10,
+  "egrRank": 268,
+  "egrPoints": 6982.22,
   "avgScore": 75.6,
-  "avgToCR": 73.34,
+  "avgToCR": 72.91,
   "events": [
     {
       "eventId": "12265",
@@ -99,7 +99,7 @@
     },
     {
       "eventId": "12287",
-      "counting": false,
+      "counting": true,
       "pos": "8",
       "event": "Srixon Winter Open 2026",
       "venue": "Alhama Signature Golf Course",
@@ -165,10 +165,11 @@
       "r2": 81,
       "r3": 78,
       "r4": null,
-      "egrPoints": 159.44
+      "egrPoints": 159.44,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:18.387Z",
+  "scrapedAt": "2026-12-07T19:15:13.877Z",
   "url": "https://www.europeangolfrankings.com/players/52302"
 }

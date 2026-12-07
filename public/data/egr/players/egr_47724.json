@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Palmola",
   "ageGroup": "U16",
-  "tournamentsPlayed": 15,
-  "egrRank": 578,
-  "egrPoints": 10119.1,
-  "avgScore": 73.52,
-  "avgToCR": 72.26,
+  "tournamentsPlayed": 17,
+  "egrRank": 455,
+  "egrPoints": 11734.1,
+  "avgScore": 72.74,
+  "avgToCR": 71.66,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": false,
+      "pos": "7",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 78,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 425.9
+    },
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "1",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 72,
+      "r2": 66,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 2419.51
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -57,7 +85,7 @@
     },
     {
       "eventId": "11671",
-      "counting": true,
+      "counting": false,
       "pos": "113",
       "event": "French International Amateur (Coupe Gordon Bennett) 2026",
       "venue": "Golf de Saint-Cloud",
@@ -240,6 +268,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:20.441Z",
+  "scrapedAt": "2026-12-07T19:12:34.855Z",
   "url": "https://www.europeangolfrankings.com/players/47724"
 }

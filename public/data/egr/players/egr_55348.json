@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Pinetina",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 4014,
-  "egrPoints": 978.45,
-  "avgScore": 79.41,
-  "avgToCR": 79.12,
+  "tournamentsPlayed": 12,
+  "egrRank": 3991,
+  "egrPoints": 1011.15,
+  "avgScore": 79.74,
+  "avgToCR": 79.34,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "34",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 82,
+      "r2": 83,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 32.7
+    },
     {
       "eventId": "12008",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "11917",
-      "counting": true,
+      "counting": false,
       "pos": "58",
       "event": "Memorial Giorgio Bordoni 2026",
       "venue": "Franciacorta Golf Club",
@@ -169,6 +183,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:34:48.573Z",
+  "scrapedAt": "2026-12-07T19:17:19.174Z",
   "url": "https://www.europeangolfrankings.com/players/55348"
 }

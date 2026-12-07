@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 523,
-  "egrPoints": 3628.06,
-  "avgScore": 78,
-  "avgToCR": 74.74,
+  "tournamentsPlayed": 18,
+  "egrRank": 515,
+  "egrPoints": 3737.95,
+  "avgScore": 78.05,
+  "avgToCR": 74.62,
   "events": [
+    {
+      "eventId": "12974",
+      "counting": true,
+      "pos": "3",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 76,
+      "r2": 78,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 288.6
+    },
+    {
+      "eventId": "12994",
+      "counting": false,
+      "pos": "6",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 74,
+      "r2": 81,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 103.68
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11957",
-      "counting": true,
+      "counting": false,
       "pos": "39",
       "event": "Italian National Closed Stroke Play (Trofeo Isa Goldschmid) 2026",
       "venue": "Circolo del Golf Roma Acquasanta",
@@ -154,8 +182,22 @@
       "egrPoints": 0
     },
     {
-      "eventId": "11918",
+      "eventId": "13003",
       "counting": true,
+      "pos": "4",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 81,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 220.96
+    },
+    {
+      "eventId": "11918",
+      "counting": false,
       "pos": "11",
       "event": "Memorial Giorgio Bordoni 2026",
       "venue": "Franciacorta Golf Club",
@@ -235,7 +277,8 @@
       "r2": 83,
       "r3": 83,
       "r4": null,
-      "egrPoints": 38.74
+      "egrPoints": 38.74,
+      "_mantido": true
     },
     {
       "eventId": "10321",
@@ -314,6 +357,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:21.485Z",
+  "scrapedAt": "2026-12-07T19:11:16.175Z",
   "url": "https://www.europeangolfrankings.com/players/44551"
 }

@@ -7,12 +7,26 @@
   "country": "Denmark",
   "club": "Dragor",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 752,
-  "egrPoints": 2328.1,
-  "avgScore": 79.25,
-  "avgToCR": 76.83,
+  "tournamentsPlayed": 11,
+  "egrRank": 717,
+  "egrPoints": 2488.35,
+  "avgScore": 79.26,
+  "avgToCR": 76.97,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "27",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 78,
+      "r2": 78,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 274.44
+    },
     {
       "eventId": "12605",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "12561",
-      "counting": true,
+      "counting": false,
       "pos": "9",
       "event": "DM hulspil Damer 2026",
       "venue": "Holstebro Golfklub",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:42.287Z",
+  "scrapedAt": "2026-12-07T19:09:03.115Z",
   "url": "https://www.europeangolfrankings.com/players/39123"
 }

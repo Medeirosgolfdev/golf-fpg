@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Castelgandolfo",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 3273,
+  "tournamentsPlayed": 2,
+  "egrRank": 3282,
   "egrPoints": 10.55,
   "avgScore": 86.33,
   "avgToCR": 82.23,
   "events": [
+    {
+      "eventId": "13005",
+      "counting": true,
+      "pos": "10",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 80,
+      "r2": 80,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 6.63
+    },
     {
       "eventId": "12013",
       "counting": true,
@@ -44,6 +58,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:23:52.368Z",
+  "scrapedAt": "2026-12-07T19:02:31.851Z",
   "url": "https://www.europeangolfrankings.com/players/28416"
 }

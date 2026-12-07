@@ -8,7 +8,7 @@
   "club": "Lyon",
   "ageGroup": "U14",
   "tournamentsPlayed": 13,
-  "egrRank": 262,
+  "egrRank": 263,
   "egrPoints": 7072.1,
   "avgScore": 73.21,
   "avgToCR": 72.16,
@@ -40,6 +40,20 @@
       "r3": 79,
       "r4": null,
       "egrPoints": 676.7
+    },
+    {
+      "eventId": "12996",
+      "counting": false,
+      "pos": "4",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 70,
+      "r2": 77,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 261.25
     },
     {
       "eventId": "11782",
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "12237",
-      "counting": false,
+      "counting": true,
       "pos": "8",
       "event": "Internationaux de France Girls U14 2026",
       "venue": "Golf de Chantilly",
@@ -193,7 +207,8 @@
       "r2": 73,
       "r3": 74,
       "r4": null,
-      "egrPoints": 952.7
+      "egrPoints": 952.7,
+      "_mantido": true
     },
     {
       "eventId": "10686",
@@ -227,6 +242,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:10.176Z",
+  "scrapedAt": "2026-12-07T19:12:21.566Z",
   "url": "https://www.europeangolfrankings.com/players/47192"
 }

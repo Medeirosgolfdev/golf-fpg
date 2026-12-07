@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Saint Cloud",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 6,
-  "egrRank": 864,
-  "egrPoints": 7585.34,
-  "avgScore": 73.93,
-  "avgToCR": 72.13,
+  "tournamentsPlayed": 7,
+  "egrRank": 726,
+  "egrPoints": 8929.5,
+  "avgScore": 73.5,
+  "avgToCR": 71.81,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 71,
+      "r2": 72,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 1344.16
+    },
     {
       "eventId": "11671",
       "counting": true,
@@ -114,6 +128,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:12.174Z",
+  "scrapedAt": "2026-12-07T18:57:43.094Z",
   "url": "https://www.europeangolfrankings.com/players/18937"
 }

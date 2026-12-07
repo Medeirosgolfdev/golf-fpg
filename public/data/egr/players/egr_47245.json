@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Hardenberg",
   "ageGroup": "U16",
-  "tournamentsPlayed": 7,
-  "egrRank": 4733,
-  "egrPoints": 702.05,
-  "avgScore": 78.83,
-  "avgToCR": 78.34,
+  "tournamentsPlayed": 8,
+  "egrRank": 4602,
+  "egrPoints": 767.77,
+  "avgScore": 79,
+  "avgToCR": 78.72,
   "events": [
+    {
+      "eventId": "12983",
+      "counting": true,
+      "pos": "13",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 85,
+      "r2": 78,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 65.73
+    },
     {
       "eventId": "12878",
       "counting": true,
@@ -143,6 +157,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:10.997Z",
+  "scrapedAt": "2026-12-07T19:12:22.613Z",
   "url": "https://www.europeangolfrankings.com/players/47245"
 }

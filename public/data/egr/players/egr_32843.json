@@ -1,18 +1,74 @@
 {
   "id": "32843",
-  "egrId": "MITA32843",
+  "egrId": "MXXX32843",
   "name": "Mattia Maddalena",
   "lastName": "MADDALENA",
   "firstName": "Mattia",
-  "country": "Italy",
+  "country": null,
   "club": "Pinetina",
   "ageGroup": "U18",
-  "tournamentsPlayed": 24,
-  "egrRank": 571,
-  "egrPoints": 10226.5,
-  "avgScore": 73.12,
-  "avgToCR": 71.34,
+  "tournamentsPlayed": 27,
+  "egrRank": 498,
+  "egrPoints": 11203.7,
+  "avgScore": 72.83,
+  "avgToCR": 70.93,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "14",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 83,
+      "r2": 77,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 375.2
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "9",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 75,
+      "r2": 77,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 459.86
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "10",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 73,
+      "r2": 73,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 510.97
+    },
+    {
+      "eventId": "12031",
+      "counting": false,
+      "pos": "10",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 74,
+      "r2": 76,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 301.89
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -127,7 +183,7 @@
     },
     {
       "eventId": "11978",
-      "counting": true,
+      "counting": false,
       "pos": "15",
       "event": "Gran Premio Castello Tolcinasco 2026",
       "venue": "Castello Tolcinasco Golf Resort & SPA",
@@ -238,6 +294,20 @@
       "egrPoints": 703.5
     },
     {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "1",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 71,
+      "r2": 71,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 1347.88
+    },
+    {
       "eventId": "11917",
       "counting": false,
       "pos": "18",
@@ -309,7 +379,7 @@
     },
     {
       "eventId": "11888",
-      "counting": true,
+      "counting": false,
       "pos": "17",
       "event": "Gara Nazionale Garlenda 2026",
       "venue": "Golf Club Garlenda",
@@ -333,7 +403,8 @@
       "r2": 79,
       "r3": 71,
       "r4": null,
-      "egrPoints": 233.12
+      "egrPoints": 233.12,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -347,7 +418,8 @@
       "r2": 81,
       "r3": 79,
       "r4": null,
-      "egrPoints": 48.14
+      "egrPoints": 48.14,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -396,6 +468,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:05.538Z",
+  "scrapedAt": "2026-12-07T19:05:30.949Z",
   "url": "https://www.europeangolfrankings.com/players/32843"
 }

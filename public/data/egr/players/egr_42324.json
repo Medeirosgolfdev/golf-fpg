@@ -7,12 +7,68 @@
   "country": "Italy",
   "club": "Parco Roma",
   "ageGroup": "U14",
-  "tournamentsPlayed": 19,
-  "egrRank": 1326,
-  "egrPoints": 4985.33,
-  "avgScore": 74.1,
-  "avgToCR": 74.07,
+  "tournamentsPlayed": 22,
+  "egrRank": 1319,
+  "egrPoints": 5108.63,
+  "avgScore": 73.86,
+  "avgToCR": 73.63,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": false,
+      "pos": "5",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 74,
+      "r2": 81,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 114
+    },
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "23",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 77,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 312.4
+    },
+    {
+      "eventId": "13004",
+      "counting": false,
+      "pos": "13",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 75,
+      "r2": 75,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 247.58
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "5",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 74,
+      "r2": 71,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 363.55
+    },
     {
       "eventId": "12014",
       "counting": false,
@@ -43,7 +99,7 @@
     },
     {
       "eventId": "12006",
-      "counting": true,
+      "counting": false,
       "pos": "2",
       "event": "Junior Trophy 2026",
       "venue": "Golf Club Fioranello",
@@ -277,7 +333,8 @@
       "r2": 77,
       "r3": 77,
       "r4": null,
-      "egrPoints": 48.14
+      "egrPoints": 48.14,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -311,6 +368,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:29:33.253Z",
+  "scrapedAt": "2026-12-07T19:10:13.447Z",
   "url": "https://www.europeangolfrankings.com/players/42324"
 }

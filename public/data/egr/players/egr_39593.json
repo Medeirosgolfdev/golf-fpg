@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Ringway",
   "ageGroup": "U21",
-  "tournamentsPlayed": 4,
-  "egrRank": 5489,
-  "egrPoints": 511.14,
-  "avgScore": 79,
-  "avgToCR": 77.63,
+  "tournamentsPlayed": 5,
+  "egrRank": 3641,
+  "egrPoints": 1185.39,
+  "avgScore": 78.55,
+  "avgToCR": 77.34,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "20",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 81,
+      "r2": 79,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 674.25
+    },
     {
       "eventId": "12639",
       "counting": true,
@@ -86,6 +100,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:28:51.015Z",
+  "scrapedAt": "2026-12-07T19:09:14.923Z",
   "url": "https://www.europeangolfrankings.com/players/39593"
 }

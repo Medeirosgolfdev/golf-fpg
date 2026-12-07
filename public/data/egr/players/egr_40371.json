@@ -7,7 +7,7 @@
   "country": "France",
   "club": "Chantilly",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
+  "tournamentsPlayed": 10,
   "egrRank": 196,
   "egrPoints": 9459.42,
   "avgScore": 73.68,
@@ -85,7 +85,7 @@
     },
     {
       "eventId": "12076",
-      "counting": false,
+      "counting": true,
       "pos": "25",
       "event": "Grand Prix de Saint-Cloud 2026",
       "venue": "Golf de Saint-Cloud",
@@ -165,7 +165,8 @@
       "r2": 72,
       "r3": 71,
       "r4": null,
-      "egrPoints": 544.4
+      "egrPoints": 544.4,
+      "_mantido": true
     },
     {
       "eventId": "11448",
@@ -184,6 +185,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:05.189Z",
+  "scrapedAt": "2026-12-07T19:09:33.519Z",
   "url": "https://www.europeangolfrankings.com/players/40371"
 }

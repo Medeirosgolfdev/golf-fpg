@@ -5,14 +5,28 @@
   "lastName": "PEREZ-TASSO RODRIGUEZ",
   "firstName": "Javier",
   "country": "Spain",
-  "club": "La Canada",
+  "club": "La Reserva",
   "ageGroup": "U16",
   "tournamentsPlayed": 19,
-  "egrRank": 239,
+  "egrRank": 241,
   "egrPoints": 17411.5,
   "avgScore": 71.52,
   "avgToCR": 70.57,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": false,
+      "pos": "4",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 74,
+      "r2": 69,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 202.88
+    },
     {
       "eventId": "12955",
       "counting": true,
@@ -277,10 +291,11 @@
       "r2": 87,
       "r3": 79,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:05.541Z",
+  "scrapedAt": "2026-12-07T19:10:54.423Z",
   "url": "https://www.europeangolfrankings.com/players/43815"
 }

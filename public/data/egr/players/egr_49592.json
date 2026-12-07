@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Paris CC",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 518,
-  "egrPoints": 10786.4,
-  "avgScore": 73.8,
-  "avgToCR": 72.67,
+  "tournamentsPlayed": 17,
+  "egrRank": 491,
+  "egrPoints": 11287.5,
+  "avgScore": 73.44,
+  "avgToCR": 72.31,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "25",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 74,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 972.35
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "12159",
-      "counting": true,
+      "counting": false,
       "pos": "34",
       "event": "Grand Prix d'Apremont 2026",
       "venue": "Apremont Golf",
@@ -269,6 +283,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:13.799Z",
+  "scrapedAt": "2026-12-07T19:13:46.315Z",
   "url": "https://www.europeangolfrankings.com/players/49592"
 }

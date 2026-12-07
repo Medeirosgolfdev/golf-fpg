@@ -7,12 +7,26 @@
   "country": "Denmark",
   "club": "Give",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 622,
+  "tournamentsPlayed": 17,
+  "egrRank": 629,
   "egrPoints": 9624.42,
   "avgScore": 73.48,
   "avgToCR": 71.98,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": false,
+      "pos": "21",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 72,
+      "r2": 75,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 406.67
+    },
     {
       "eventId": "12610",
       "counting": true,
@@ -239,6 +253,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:24.609Z",
+  "scrapedAt": "2026-12-07T19:12:40.396Z",
   "url": "https://www.europeangolfrankings.com/players/47835"
 }

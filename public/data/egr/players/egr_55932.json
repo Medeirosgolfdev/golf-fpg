@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Murtoli",
   "ageGroup": "U16",
-  "tournamentsPlayed": 9,
-  "egrRank": 1261,
-  "egrPoints": 5297.13,
-  "avgScore": 75.91,
-  "avgToCR": 75.67,
+  "tournamentsPlayed": 10,
+  "egrRank": 1161,
+  "egrPoints": 5806.29,
+  "avgScore": 76.04,
+  "avgToCR": 76.13,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "71",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 84,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "16",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 73,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 509.16
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "12129",
-      "counting": true,
+      "counting": false,
       "pos": "94",
       "event": "Grand Prix du Stade Français 2026",
       "venue": "Golf du Stade Francais Courson",
@@ -137,10 +165,11 @@
       "r2": 82,
       "r3": 80,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:35:07.848Z",
+  "scrapedAt": "2026-12-07T19:17:46.399Z",
   "url": "https://www.europeangolfrankings.com/players/55932"
 }

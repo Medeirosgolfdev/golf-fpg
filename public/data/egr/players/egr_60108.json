@@ -7,12 +7,26 @@
   "country": "Czech",
   "club": "Trinec",
   "ageGroup": "U16",
-  "tournamentsPlayed": 3,
-  "egrRank": 4321,
-  "egrPoints": 856.14,
-  "avgScore": 80,
-  "avgToCR": 78.79,
+  "tournamentsPlayed": 4,
+  "egrRank": 3815,
+  "egrPoints": 1094.26,
+  "avgScore": 78.2,
+  "avgToCR": 76.53,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "32",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 78,
+      "r2": 77,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 238.12
+    },
     {
       "eventId": "12648",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:56.837Z",
+  "scrapedAt": "2026-12-07T19:20:20.230Z",
   "url": "https://www.europeangolfrankings.com/players/60108"
 }

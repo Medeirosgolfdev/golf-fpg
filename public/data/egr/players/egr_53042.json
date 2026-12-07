@@ -7,11 +7,11 @@
   "country": "Ireland",
   "club": "Elm Park",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 2306,
-  "egrPoints": 2427.71,
-  "avgScore": 77.58,
-  "avgToCR": 76.81,
+  "tournamentsPlayed": 11,
+  "egrRank": 2436,
+  "egrPoints": 2297.24,
+  "avgScore": 78.58,
+  "avgToCR": 77.81,
   "events": [
     {
       "eventId": "12955",
@@ -127,7 +127,7 @@
     },
     {
       "eventId": "12221",
-      "counting": false,
+      "counting": true,
       "pos": "22",
       "event": "Triple A Series World Final 2026",
       "venue": "San Roque Golf Club (Old)",
@@ -179,7 +179,8 @@
       "r2": 75,
       "r3": 73,
       "r4": null,
-      "egrPoints": 240.69
+      "egrPoints": 240.69,
+      "_mantido": true
     },
     {
       "eventId": "11387",
@@ -213,6 +214,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:35.794Z",
+  "scrapedAt": "2026-12-07T19:15:39.611Z",
   "url": "https://www.europeangolfrankings.com/players/53042"
 }

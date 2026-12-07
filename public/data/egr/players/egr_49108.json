@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Valescure",
   "ageGroup": "U14",
-  "tournamentsPlayed": 12,
-  "egrRank": 607,
-  "egrPoints": 9821.69,
-  "avgScore": 73.74,
-  "avgToCR": 73.75,
+  "tournamentsPlayed": 13,
+  "egrRank": 602,
+  "egrPoints": 9954.87,
+  "avgScore": 73.55,
+  "avgToCR": 73.08,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "67",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 81,
+      "r2": 76,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -54,6 +68,20 @@
       "r3": 75,
       "r4": null,
       "egrPoints": 928.95
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "3",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 74,
+      "r2": 73,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 545.08
     },
     {
       "eventId": "11778",
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "12116",
-      "counting": true,
+      "counting": false,
       "pos": "3",
       "event": "Grand Prix Jeunes Majeur Garçons U14 2026",
       "venue": "Golf Club de Besançon",
@@ -179,7 +207,8 @@
       "r2": 79,
       "r3": 75,
       "r4": null,
-      "egrPoints": 144.11
+      "egrPoints": 144.11,
+      "_mantido": true
     },
     {
       "eventId": "10687",
@@ -198,6 +227,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:56.642Z",
+  "scrapedAt": "2026-12-07T19:13:23.515Z",
   "url": "https://www.europeangolfrankings.com/players/49108"
 }

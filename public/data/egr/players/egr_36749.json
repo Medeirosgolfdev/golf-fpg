@@ -8,11 +8,39 @@
   "club": "The Oaks",
   "ageGroup": "Adult",
   "tournamentsPlayed": 10,
-  "egrRank": 2179,
-  "egrPoints": 2632.96,
-  "avgScore": 73.68,
-  "avgToCR": 73.28,
+  "egrRank": 2304,
+  "egrPoints": 2473.22,
+  "avgScore": 73.72,
+  "avgToCR": 73.3,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "14",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 70,
+      "r2": 75,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 171.23
+    },
+    {
+      "eventId": "12984",
+      "counting": true,
+      "pos": "6",
+      "event": "European Winter Series #1 (Toro Tour) 2026",
+      "venue": "Azata Golf",
+      "country": "Spain",
+      "startDateRaw": "19. Nov 26",
+      "r1": 77,
+      "r2": 71,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 273.5
+    },
     {
       "eventId": "12955",
       "counting": true,
@@ -137,7 +165,8 @@
       "r2": 72,
       "r3": 72,
       "r4": null,
-      "egrPoints": 361.25
+      "egrPoints": 361.25,
+      "_mantido": true
     },
     {
       "eventId": "11390",
@@ -151,10 +180,11 @@
       "r2": 74,
       "r3": 72,
       "r4": null,
-      "egrPoints": 433.24
+      "egrPoints": 433.24,
+      "_mantido": true
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:27:37.015Z",
+  "scrapedAt": "2026-12-07T19:07:35.459Z",
   "url": "https://www.europeangolfrankings.com/players/36749"
 }

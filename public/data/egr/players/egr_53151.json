@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Margherita",
   "ageGroup": "U18",
-  "tournamentsPlayed": 6,
-  "egrRank": 6696,
-  "egrPoints": 290.24,
-  "avgScore": 82.4,
-  "avgToCR": 82.05,
+  "tournamentsPlayed": 7,
+  "egrRank": 6538,
+  "egrPoints": 322.94,
+  "avgScore": 82.78,
+  "avgToCR": 82.4,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "42",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 80,
+      "r3": 90,
+      "r4": null,
+      "egrPoints": 32.7
+    },
     {
       "eventId": "12000",
       "counting": true,
@@ -99,6 +113,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:33:41.506Z",
+  "scrapedAt": "2026-12-07T19:15:46.445Z",
   "url": "https://www.europeangolfrankings.com/players/53151"
 }

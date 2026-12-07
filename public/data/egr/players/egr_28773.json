@@ -7,12 +7,40 @@
   "country": "Switzerland",
   "club": "Penati",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 1206,
-  "egrPoints": 5523.76,
-  "avgScore": 77.5,
-  "avgToCR": 75.93,
+  "tournamentsPlayed": 11,
+  "egrRank": 846,
+  "egrPoints": 7785.85,
+  "avgScore": 76.48,
+  "avgToCR": 75.06,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "4",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 80,
+      "r2": 73,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 1490.51
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "28",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 76,
+      "r2": 69,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 771.58
+    },
     {
       "eventId": "12874",
       "counting": true,
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "11847",
-      "counting": true,
+      "counting": false,
       "pos": "126",
       "event": "East of Ireland Men's Amateur Open Championship 2026",
       "venue": "County Louth Golf Club",
@@ -127,7 +155,7 @@
     },
     {
       "eventId": "11396",
-      "counting": true,
+      "counting": false,
       "pos": "18",
       "event": "European Winter Series #6 (Toro Tour) 2026",
       "venue": "San Roque Golf Resort",
@@ -171,6 +199,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:24:05.476Z",
+  "scrapedAt": "2026-12-07T19:02:49.250Z",
   "url": "https://www.europeangolfrankings.com/players/28773"
 }

@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Naas",
   "ageGroup": "U25",
-  "tournamentsPlayed": 13,
-  "egrRank": 892,
-  "egrPoints": 7317.75,
-  "avgScore": 74.21,
+  "tournamentsPlayed": 14,
+  "egrRank": 902,
+  "egrPoints": 7352.37,
+  "avgScore": 74.2,
   "avgToCR": 72.37,
   "events": [
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "34",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 76,
+      "r2": 73,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 265.01
+    },
     {
       "eventId": "11673",
       "counting": true,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "11847",
-      "counting": true,
+      "counting": false,
       "pos": "97",
       "event": "East of Ireland Men's Amateur Open Championship 2026",
       "venue": "County Louth Golf Club",
@@ -212,6 +226,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:22:43.196Z",
+  "scrapedAt": "2026-12-07T19:01:00.334Z",
   "url": "https://www.europeangolfrankings.com/players/26243"
 }

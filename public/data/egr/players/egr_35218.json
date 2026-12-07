@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Royal Wimbledon",
   "ageGroup": "U25",
-  "tournamentsPlayed": 2,
-  "egrRank": 4813,
-  "egrPoints": 676.07,
-  "avgScore": 77.83,
-  "avgToCR": 77.35,
+  "tournamentsPlayed": 3,
+  "egrRank": 4529,
+  "egrPoints": 790.76,
+  "avgScore": 77.78,
+  "avgToCR": 76.76,
   "events": [
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "41",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 74,
+      "r2": 80,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 114.69
+    },
     {
       "eventId": "11791",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:26:57.280Z",
+  "scrapedAt": "2026-12-07T19:06:41.446Z",
   "url": "https://www.europeangolfrankings.com/players/35218"
 }

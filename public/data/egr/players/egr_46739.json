@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Biarritz",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 595,
-  "egrPoints": 9952.43,
-  "avgScore": 72.92,
-  "avgToCR": 72.17,
+  "tournamentsPlayed": 15,
+  "egrRank": 567,
+  "egrPoints": 10352.1,
+  "avgScore": 73.04,
+  "avgToCR": 72.16,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "28",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 79,
+      "r2": 72,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 904.89
+    },
     {
       "eventId": "12205",
       "counting": true,
@@ -183,7 +197,7 @@
     },
     {
       "eventId": "12053",
-      "counting": true,
+      "counting": false,
       "pos": "8",
       "event": "Championnat U18 Garcon #1 2026",
       "venue": "UGolf Albi - Château de Lasbordes",
@@ -226,6 +240,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:07.271Z",
+  "scrapedAt": "2026-12-07T19:12:17.392Z",
   "url": "https://www.europeangolfrankings.com/players/46739"
 }

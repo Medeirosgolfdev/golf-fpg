@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Royal Park Roveri",
   "ageGroup": "U14",
-  "tournamentsPlayed": 15,
-  "egrRank": 2068,
+  "tournamentsPlayed": 16,
+  "egrRank": 2082,
   "egrPoints": 2869.99,
   "avgScore": 75.05,
   "avgToCR": 74.79,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "46",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 90,
+      "r2": 84,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -225,6 +239,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:24.561Z",
+  "scrapedAt": "2026-12-07T19:14:00.817Z",
   "url": "https://www.europeangolfrankings.com/players/49929"
 }

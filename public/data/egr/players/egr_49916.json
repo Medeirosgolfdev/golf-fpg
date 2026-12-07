@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Bergamo Albenza",
   "ageGroup": "U14",
-  "tournamentsPlayed": 22,
-  "egrRank": 948,
+  "tournamentsPlayed": 23,
+  "egrRank": 967,
   "egrPoints": 6880.8,
   "avgScore": 73.74,
   "avgToCR": 73.23,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "14",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 75,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 447.43
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -338,6 +352,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:23.657Z",
+  "scrapedAt": "2026-12-07T19:13:59.900Z",
   "url": "https://www.europeangolfrankings.com/players/49916"
 }

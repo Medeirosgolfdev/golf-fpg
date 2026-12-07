@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Saint Donat",
   "ageGroup": "U16",
-  "tournamentsPlayed": 15,
-  "egrRank": 964,
-  "egrPoints": 6783.93,
-  "avgScore": 75.42,
-  "avgToCR": 74.6,
+  "tournamentsPlayed": 16,
+  "egrRank": 877,
+  "egrPoints": 7550.63,
+  "avgScore": 74.48,
+  "avgToCR": 73.84,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "5",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 79,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 481.06
+    },
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "22",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 74,
+      "r2": 76,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 1030.18
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "12137",
-      "counting": true,
+      "counting": false,
       "pos": "32",
       "event": "Grand Prix de Massane 2026",
       "venue": "Golf de Montpellier Massane",
@@ -221,7 +249,8 @@
       "r2": 74,
       "r3": 76,
       "r4": null,
-      "egrPoints": 401.68
+      "egrPoints": 401.68,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -255,6 +284,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:29.535Z",
+  "scrapedAt": "2026-12-07T19:15:29.312Z",
   "url": "https://www.europeangolfrankings.com/players/52713"
 }

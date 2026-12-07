@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 1542,
-  "egrPoints": 4225.38,
-  "avgScore": 77.63,
-  "avgToCR": 76.62,
+  "tournamentsPlayed": 13,
+  "egrRank": 1503,
+  "egrPoints": 4445.97,
+  "avgScore": 77.04,
+  "avgToCR": 75.5,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "32",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 79,
+      "r2": 79,
+      "r3": 86,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "7",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 75,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 221.06
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "12793",
-      "counting": true,
+      "counting": false,
       "pos": "41",
       "event": "Trofeo Boys Challenge Lucio Visona 2026",
       "venue": "Golf Club Folgaria",
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11951",
-      "counting": true,
+      "counting": false,
       "pos": "41",
       "event": "28th Trofeo Boys Challenge Lucio Visona 2026",
       "venue": "Golf Club Folgaria",
@@ -199,6 +227,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:13.863Z",
+  "scrapedAt": "2026-12-07T19:11:05.687Z",
   "url": "https://www.europeangolfrankings.com/players/44283"
 }

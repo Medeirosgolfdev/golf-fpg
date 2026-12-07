@@ -5,14 +5,28 @@
   "lastName": "SALAS",
   "firstName": "Nadia",
   "country": "Spain",
-  "club": "Chantaco",
+  "club": "San Sebastian",
   "ageGroup": "U16",
-  "tournamentsPlayed": 7,
-  "egrRank": 748,
-  "egrPoints": 2340.61,
-  "avgScore": 78.2,
-  "avgToCR": 75.77,
+  "tournamentsPlayed": 8,
+  "egrRank": 700,
+  "egrPoints": 2570.71,
+  "avgScore": 77.65,
+  "avgToCR": 75.43,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "3",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 76,
+      "r2": 74,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 230.1
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -128,6 +142,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:31.214Z",
+  "scrapedAt": "2026-12-07T19:12:49.444Z",
   "url": "https://www.europeangolfrankings.com/players/48003"
 }

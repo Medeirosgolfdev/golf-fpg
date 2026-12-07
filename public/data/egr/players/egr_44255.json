@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Sicilia's Picciolo",
   "ageGroup": "U18",
-  "tournamentsPlayed": 5,
-  "egrRank": 4468,
-  "egrPoints": 798.42,
-  "avgScore": 78.82,
-  "avgToCR": 77.75,
+  "tournamentsPlayed": 7,
+  "egrRank": 3553,
+  "egrPoints": 1238.23,
+  "avgScore": 78.35,
+  "avgToCR": 77.57,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": true,
+      "pos": "2",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 76,
+      "r2": 76,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 349.91
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -26,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 211.71
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "28",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 86,
+      "r2": 78,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 89.9
     },
     {
       "eventId": "12012",
@@ -100,6 +128,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:12.174Z",
+  "scrapedAt": "2026-12-07T19:11:03.698Z",
   "url": "https://www.europeangolfrankings.com/players/44255"
 }

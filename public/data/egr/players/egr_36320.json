@@ -7,12 +7,26 @@
   "country": "Switzerland",
   "club": "Waldkirch",
   "ageGroup": "U18",
-  "tournamentsPlayed": 16,
-  "egrRank": 553,
-  "egrPoints": 3414.18,
-  "avgScore": 75.62,
-  "avgToCR": 73.17,
+  "tournamentsPlayed": 17,
+  "egrRank": 506,
+  "egrPoints": 3817.41,
+  "avgScore": 74.85,
+  "avgToCR": 72.63,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "7",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 69,
+      "r2": 70,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 572.54
+    },
     {
       "eventId": "12492",
       "counting": true,
@@ -183,7 +197,7 @@
     },
     {
       "eventId": "12454",
-      "counting": true,
+      "counting": false,
       "pos": "7",
       "event": "Championnat du Léman 2026",
       "venue": "Montreux/Lausanne/Genève",
@@ -269,6 +283,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:23.274Z",
+  "scrapedAt": "2026-12-07T19:07:16.672Z",
   "url": "https://www.europeangolfrankings.com/players/36320"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Strasbourg",
   "ageGroup": "U21",
-  "tournamentsPlayed": 10,
-  "egrRank": 585,
-  "egrPoints": 10042.3,
-  "avgScore": 73.88,
-  "avgToCR": 72.46,
+  "tournamentsPlayed": 11,
+  "egrRank": 523,
+  "egrPoints": 10840.1,
+  "avgScore": 73.72,
+  "avgToCR": 72.54,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "18",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 66,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 1236.86
+    },
     {
       "eventId": "12208",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "12896",
-      "counting": true,
+      "counting": false,
       "pos": "10",
       "event": "Grand Prix de la Grange aux Ormes 2026",
       "venue": "Golf de la Grange aux Ormes",
@@ -185,6 +199,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:25:05.352Z",
+  "scrapedAt": "2026-12-07T19:04:09.224Z",
   "url": "https://www.europeangolfrankings.com/players/30559"
 }

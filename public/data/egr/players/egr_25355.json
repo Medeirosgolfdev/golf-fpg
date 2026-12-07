@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Basingstoke",
   "ageGroup": "U25",
-  "tournamentsPlayed": 8,
-  "egrRank": 477,
-  "egrPoints": 4174.83,
-  "avgScore": 74.36,
-  "avgToCR": 73.07,
+  "tournamentsPlayed": 10,
+  "egrRank": 395,
+  "egrPoints": 5097.52,
+  "avgScore": 73.92,
+  "avgToCR": 72.61,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "3",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 69,
+      "r2": 70,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 922.69
+    },
+    {
+      "eventId": "12980",
+      "counting": false,
+      "pos": "20",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 78,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12833",
       "counting": true,
@@ -142,6 +170,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:22:24.628Z",
+  "scrapedAt": "2026-12-07T19:00:36.047Z",
   "url": "https://www.europeangolfrankings.com/players/25355"
 }

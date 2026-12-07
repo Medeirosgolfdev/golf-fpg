@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Arzaga",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 140,
-  "egrPoints": 22074.3,
+  "tournamentsPlayed": 17,
+  "egrRank": 134,
+  "egrPoints": 22514.9,
   "avgScore": 72.04,
-  "avgToCR": 69.59,
+  "avgToCR": 69.51,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "1",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 72,
+      "r2": 73,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 2135.7
+    },
     {
       "eventId": "12023",
       "counting": false,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "12876",
-      "counting": true,
+      "counting": false,
       "pos": "85",
       "event": "R&A Boys Amateur 2026",
       "venue": "Glasgow Gailes Links",
@@ -299,6 +313,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:18.357Z",
+  "scrapedAt": "2026-12-07T19:08:30.963Z",
   "url": "https://www.europeangolfrankings.com/players/38452"
 }

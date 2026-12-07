@@ -8,11 +8,25 @@
   "club": "Delamere Forest",
   "ageGroup": "U14",
   "tournamentsPlayed": 9,
-  "egrRank": 1107,
-  "egrPoints": 6010.6,
-  "avgScore": 76.5,
-  "avgToCR": 75.92,
+  "egrRank": 1108,
+  "egrPoints": 6097.64,
+  "avgScore": 75.72,
+  "avgToCR": 74.78,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "24",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 70,
+      "r2": 81,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 366.54
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "12649",
-      "counting": true,
+      "counting": false,
       "pos": "1",
       "event": "Faldo Junior Tour U14 (England-Dunstanburgh Castle) 2026",
       "venue": "Dunstanburgh Castle",
@@ -137,7 +151,8 @@
       "r2": 78,
       "r3": 76,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10952",
@@ -156,6 +171,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:56.830Z",
+  "scrapedAt": "2026-12-07T19:14:45.544Z",
   "url": "https://www.europeangolfrankings.com/players/51263"
 }

@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Nairn",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 4,
-  "egrRank": 10483,
+  "tournamentsPlayed": 5,
+  "egrRank": 10590,
   "egrPoints": 0,
   "avgScore": 80.8,
   "avgToCR": 78.95,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "36",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 80,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12882",
       "counting": true,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:23:28.665Z",
+  "scrapedAt": "2026-12-07T19:02:00.196Z",
   "url": "https://www.europeangolfrankings.com/players/27697"
 }

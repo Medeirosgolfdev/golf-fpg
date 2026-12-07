@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Royal Park Roveri",
   "ageGroup": "U18",
-  "tournamentsPlayed": 18,
-  "egrRank": 2734,
-  "egrPoints": 1898.16,
-  "avgScore": 77.4,
-  "avgToCR": 76.8,
+  "tournamentsPlayed": 20,
+  "egrRank": 2725,
+  "egrPoints": 1933.68,
+  "avgScore": 77.24,
+  "avgToCR": 76.78,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": false,
+      "pos": "37",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 87,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 32.7
+    },
     {
       "eventId": "12024",
       "counting": false,
@@ -26,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 0
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "25",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 82,
+      "r2": 82,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 125.59
     },
     {
       "eventId": "12014",
@@ -141,7 +169,7 @@
     },
     {
       "eventId": "11936",
-      "counting": true,
+      "counting": false,
       "pos": "23",
       "event": "Memorial Lillo Angelini 2026",
       "venue": "Golf Dei Laghi",
@@ -327,6 +355,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:29:01.429Z",
+  "scrapedAt": "2026-12-07T19:09:28.599Z",
   "url": "https://www.europeangolfrankings.com/players/40205"
 }

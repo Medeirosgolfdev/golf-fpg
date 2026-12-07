@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U16",
-  "tournamentsPlayed": 18,
-  "egrRank": 537,
+  "tournamentsPlayed": 19,
+  "egrRank": 543,
   "egrPoints": 3514.04,
   "avgScore": 77.22,
   "avgToCR": 74.1,
   "events": [
+    {
+      "eventId": "13005",
+      "counting": true,
+      "pos": "1",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 76,
+      "r2": 76,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 284.88
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "11957",
-      "counting": true,
+      "counting": false,
       "pos": "43",
       "event": "Italian National Closed Stroke Play (Trofeo Isa Goldschmid) 2026",
       "venue": "Circolo del Golf Roma Acquasanta",
@@ -297,6 +311,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:21.262Z",
+  "scrapedAt": "2026-12-07T19:11:15.871Z",
   "url": "https://www.europeangolfrankings.com/players/44546"
 }

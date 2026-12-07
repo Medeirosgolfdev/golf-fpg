@@ -7,12 +7,40 @@
   "country": "Cyprus",
   "club": "San Roque",
   "ageGroup": "U18",
-  "tournamentsPlayed": 4,
-  "egrRank": 5770,
-  "egrPoints": 448.11,
-  "avgScore": 78.8,
-  "avgToCR": 77.55,
+  "tournamentsPlayed": 5,
+  "egrRank": 5656,
+  "egrPoints": 482.3,
+  "avgScore": 77.9,
+  "avgToCR": 76.99,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "16",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 71,
+      "r2": 86,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 103.49
+    },
+    {
+      "eventId": "12984",
+      "counting": true,
+      "pos": "13",
+      "event": "European Winter Series #1 (Toro Tour) 2026",
+      "venue": "Azata Golf",
+      "country": "Spain",
+      "startDateRaw": "19. Nov 26",
+      "r1": 86,
+      "r2": 70,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 34.19
+    },
     {
       "eventId": "11826",
       "counting": true,
@@ -67,10 +95,11 @@
       "r2": 77,
       "r3": 89,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:29:08.555Z",
+  "scrapedAt": "2026-12-07T19:09:37.884Z",
   "url": "https://www.europeangolfrankings.com/players/40651"
 }

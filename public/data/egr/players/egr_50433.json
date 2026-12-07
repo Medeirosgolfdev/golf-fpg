@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Fontcaude",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1130,
-  "egrPoints": 5890.57,
-  "avgScore": 74.63,
-  "avgToCR": 74.61,
+  "tournamentsPlayed": 11,
+  "egrRank": 809,
+  "egrPoints": 8139.14,
+  "avgScore": 73.6,
+  "avgToCR": 72.91,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "1",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 78,
+      "r2": 72,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 2010.03
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -26,6 +40,20 @@
       "r3": 76,
       "r4": 67,
       "egrPoints": 1275.43
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "14",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 74,
+      "r2": 80,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 238.54
     },
     {
       "eventId": "11778",
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "12112",
-      "counting": true,
+      "counting": false,
       "pos": "35",
       "event": "Grand Prix Jeunes Majeur Garçons U14 2026",
       "venue": "Golf de Bondues (Hawtree)",
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "12054",
-      "counting": true,
+      "counting": false,
       "pos": "33",
       "event": "Grand Prix Jeunes Majeur #1 U14 2026",
       "venue": "Golf de Chiberta",
@@ -156,6 +184,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:36.998Z",
+  "scrapedAt": "2026-12-07T19:14:17.955Z",
   "url": "https://www.europeangolfrankings.com/players/50433"
 }

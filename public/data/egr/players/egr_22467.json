@@ -7,11 +7,11 @@
   "country": "Finland",
   "club": "Tawast",
   "ageGroup": "U21",
-  "tournamentsPlayed": 10,
-  "egrRank": 1023,
-  "egrPoints": 6461.27,
-  "avgScore": 75.27,
-  "avgToCR": 73.71,
+  "tournamentsPlayed": 9,
+  "egrRank": 1057,
+  "egrPoints": 6356.97,
+  "avgScore": 75.38,
+  "avgToCR": 73.66,
   "events": [
     {
       "eventId": "11670",
@@ -127,7 +127,7 @@
     },
     {
       "eventId": "11644",
-      "counting": false,
+      "counting": true,
       "pos": "42",
       "event": "Lauro Finnish Open 2026",
       "venue": "Lauro Golf Resort",
@@ -151,7 +151,8 @@
       "r2": 77,
       "r3": 78,
       "r4": null,
-      "egrPoints": 104.3
+      "egrPoints": 104.3,
+      "_mantido": true
     },
     {
       "eventId": "11387",
@@ -185,6 +186,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:21:20.213Z",
+  "scrapedAt": "2026-12-07T18:59:11.608Z",
   "url": "https://www.europeangolfrankings.com/players/22467"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Mionnay",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 1108,
-  "egrPoints": 1216.19,
-  "avgScore": 79.13,
-  "avgToCR": 76.65,
+  "tournamentsPlayed": 6,
+  "egrRank": 1095,
+  "egrPoints": 1267.81,
+  "avgScore": 79.56,
+  "avgToCR": 76.86,
   "events": [
+    {
+      "eventId": "12245",
+      "counting": true,
+      "pos": "7",
+      "event": "Championnat U18 Filles 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 78,
+      "r2": 85,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 51.62
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -115,6 +129,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:06.585Z",
+  "scrapedAt": "2026-12-07T19:12:16.692Z",
   "url": "https://www.europeangolfrankings.com/players/46666"
 }

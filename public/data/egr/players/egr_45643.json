@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Royal Liverpool",
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 5916,
-  "egrPoints": 421.08,
-  "avgScore": 77.2,
-  "avgToCR": 77.32,
+  "tournamentsPlayed": 3,
+  "egrRank": 3676,
+  "egrPoints": 1169.85,
+  "avgScore": 77.88,
+  "avgToCR": 77.54,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "20",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 89,
+      "r2": 70,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 748.77
+    },
     {
       "eventId": "12226",
       "counting": true,
@@ -58,6 +72,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:30:46.160Z",
+  "scrapedAt": "2026-12-07T19:11:49.220Z",
   "url": "https://www.europeangolfrankings.com/players/45643"
 }

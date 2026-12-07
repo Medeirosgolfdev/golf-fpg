@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Continental Verbana",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1618,
-  "egrPoints": 509.23,
-  "avgScore": 84.27,
-  "avgToCR": 82.1,
+  "tournamentsPlayed": 11,
+  "egrRank": 1574,
+  "egrPoints": 559.82,
+  "avgScore": 83.45,
+  "avgToCR": 81.35,
   "events": [
+    {
+      "eventId": "12035",
+      "counting": true,
+      "pos": "4",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 83,
+      "r2": 81,
+      "r3": 81,
+      "r4": null,
+      "egrPoints": 58.85
+    },
+    {
+      "eventId": "12030",
+      "counting": false,
+      "pos": "13",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 80,
+      "r2": 78,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 10.35
+    },
     {
       "eventId": "12001",
       "counting": true,
@@ -127,7 +155,7 @@
     },
     {
       "eventId": "11889",
-      "counting": true,
+      "counting": false,
       "pos": "14",
       "event": "Gara Nazionale Garlenda 2026",
       "venue": "Golf Club Garlenda",
@@ -141,6 +169,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:36:04.745Z",
+  "scrapedAt": "2026-12-07T19:19:04.165Z",
   "url": "https://www.europeangolfrankings.com/players/57842"
 }

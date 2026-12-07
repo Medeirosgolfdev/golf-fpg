@@ -7,12 +7,26 @@
   "country": "Denmark",
   "club": "Smorum",
   "ageGroup": "U18",
-  "tournamentsPlayed": 15,
-  "egrRank": 55,
-  "egrPoints": 30707.8,
-  "avgScore": 71.67,
-  "avgToCR": 68.94,
+  "tournamentsPlayed": 16,
+  "egrRank": 50,
+  "egrPoints": 32108.2,
+  "avgScore": 71.33,
+  "avgToCR": 68.66,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "1",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 68,
+      "r2": 71,
+      "r3": 65,
+      "r4": null,
+      "egrPoints": 2852.06
+    },
     {
       "eventId": "12634",
       "counting": true,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "12610",
-      "counting": true,
+      "counting": false,
       "pos": "3",
       "event": "Lyngbygaard Junior/Ynglinge Open 2026",
       "venue": "Lyngbygaard Golf Klub",
@@ -255,6 +269,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:24:44.850Z",
+  "scrapedAt": "2026-12-07T19:03:42.893Z",
   "url": "https://www.europeangolfrankings.com/players/29779"
 }

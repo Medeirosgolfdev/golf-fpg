@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Biarritz",
   "ageGroup": "U14",
-  "tournamentsPlayed": 11,
-  "egrRank": 1351,
-  "egrPoints": 4870.36,
-  "avgScore": 74.33,
-  "avgToCR": 74.67,
+  "tournamentsPlayed": 13,
+  "egrRank": 1274,
+  "egrPoints": 5293.83,
+  "avgScore": 74.06,
+  "avgToCR": 74.07,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "19",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 81,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 223.68
+    },
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "9",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 71,
+      "r2": 70,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 560.62
+    },
     {
       "eventId": "12960",
       "counting": true,
@@ -26,6 +54,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 596.16
+    },
+    {
+      "eventId": "12997",
+      "counting": false,
+      "pos": "19",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 78,
+      "r2": 77,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 155.7
     },
     {
       "eventId": "11778",
@@ -141,7 +183,7 @@
     },
     {
       "eventId": "12054",
-      "counting": true,
+      "counting": false,
       "pos": "11",
       "event": "Grand Prix Jeunes Majeur #1 U14 2026",
       "venue": "Golf de Chiberta",
@@ -165,10 +207,11 @@
       "r2": 74,
       "r3": 74,
       "r4": null,
-      "egrPoints": 190.11
+      "egrPoints": 190.11,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:39.718Z",
+  "scrapedAt": "2026-12-07T19:14:21.510Z",
   "url": "https://www.europeangolfrankings.com/players/50483"
 }

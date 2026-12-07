@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": null,
   "ageGroup": "U16",
-  "tournamentsPlayed": 3,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 89.86,
-  "avgToCR": 88.27,
+  "tournamentsPlayed": 4,
+  "egrRank": 10327,
+  "egrPoints": 19.31,
+  "avgScore": 85.56,
+  "avgToCR": 84.5,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": true,
+      "pos": "18",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 84,
+      "r2": 72,
+      "r3": 81,
+      "r4": null,
+      "egrPoints": 19.31
+    },
     {
       "eventId": "12902",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:39.206Z",
+  "scrapedAt": "2026-12-07T19:19:55.488Z",
   "url": "https://www.europeangolfrankings.com/players/59293"
 }

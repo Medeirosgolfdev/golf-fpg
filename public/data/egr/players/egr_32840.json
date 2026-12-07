@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Arzaga",
   "ageGroup": "U16",
-  "tournamentsPlayed": 20,
-  "egrRank": 300,
+  "tournamentsPlayed": 21,
+  "egrRank": 302,
   "egrPoints": 15015.8,
   "avgScore": 72.7,
   "avgToCR": 70.98,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "5",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 69,
+      "r2": 76,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 688.35
+    },
     {
       "eventId": "12023",
       "counting": false,
@@ -340,6 +354,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:26:05.334Z",
+  "scrapedAt": "2026-12-07T19:05:30.701Z",
   "url": "https://www.europeangolfrankings.com/players/32840"
 }

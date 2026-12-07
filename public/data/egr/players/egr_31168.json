@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Club Zur Vahr",
   "ageGroup": "U21",
-  "tournamentsPlayed": 4,
-  "egrRank": 1722,
-  "egrPoints": 3678.82,
-  "avgScore": 72.4,
-  "avgToCR": 71.7,
+  "tournamentsPlayed": 5,
+  "egrRank": 1680,
+  "egrPoints": 3841.12,
+  "avgScore": 72.69,
+  "avgToCR": 72.24,
   "events": [
+    {
+      "eventId": "12983",
+      "counting": true,
+      "pos": "5",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 82,
+      "r2": 71,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 162.3
+    },
     {
       "eventId": "11672",
       "counting": true,
@@ -101,6 +115,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:25:17.028Z",
+  "scrapedAt": "2026-12-07T19:04:24.135Z",
   "url": "https://www.europeangolfrankings.com/players/31168"
 }

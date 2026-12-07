@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Sicilia's Picciolo",
   "ageGroup": "U14",
-  "tournamentsPlayed": 18,
-  "egrRank": 1400,
-  "egrPoints": 4710.6,
-  "avgScore": 75.89,
-  "avgToCR": 75.94,
+  "tournamentsPlayed": 19,
+  "egrRank": 1382,
+  "egrPoints": 4834.02,
+  "avgScore": 75.35,
+  "avgToCR": 75.07,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": false,
+      "pos": "3",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 82,
+      "r2": 73,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 237.04
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "14",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 74,
+      "r2": 74,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 447.43
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -263,7 +291,8 @@
       "r2": 74,
       "r3": 76,
       "r4": null,
-      "egrPoints": 475.27
+      "egrPoints": 475.27,
+      "_mantido": true
     },
     {
       "eventId": "10315",
@@ -282,6 +311,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:10.992Z",
+  "scrapedAt": "2026-12-07T19:12:22.431Z",
   "url": "https://www.europeangolfrankings.com/players/47237"
 }

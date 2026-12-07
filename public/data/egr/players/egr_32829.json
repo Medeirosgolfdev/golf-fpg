@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Franciacorta",
   "ageGroup": "U21",
-  "tournamentsPlayed": 15,
-  "egrRank": 817,
+  "tournamentsPlayed": 16,
+  "egrRank": 826,
   "egrPoints": 7959.46,
   "avgScore": 74.48,
   "avgToCR": 72.1,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "54",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": null,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -270,6 +284,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:04.767Z",
+  "scrapedAt": "2026-12-07T19:05:29.761Z",
   "url": "https://www.europeangolfrankings.com/players/32829"
 }

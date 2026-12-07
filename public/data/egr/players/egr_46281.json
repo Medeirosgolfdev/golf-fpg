@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Vaudreuil",
   "ageGroup": "U21",
-  "tournamentsPlayed": 16,
-  "egrRank": 765,
+  "tournamentsPlayed": 17,
+  "egrRank": 773,
   "egrPoints": 8469.1,
   "avgScore": 73.48,
   "avgToCR": 72.99,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "64",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 79,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 119.94
+    },
     {
       "eventId": "12210",
       "counting": false,
@@ -284,6 +298,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:30:59.141Z",
+  "scrapedAt": "2026-12-07T19:12:06.743Z",
   "url": "https://www.europeangolfrankings.com/players/46281"
 }

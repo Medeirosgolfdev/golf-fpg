@@ -8,11 +8,25 @@
   "club": "Parco Roma",
   "ageGroup": "U18",
   "tournamentsPlayed": 10,
-  "egrRank": 2210,
-  "egrPoints": 2578.06,
-  "avgScore": 78.33,
-  "avgToCR": 77.41,
+  "egrRank": 2169,
+  "egrPoints": 2695.41,
+  "avgScore": 77.7,
+  "avgToCR": 77.16,
   "events": [
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "16",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 76,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 165.49
+    },
     {
       "eventId": "11987",
       "counting": false,
@@ -151,7 +165,8 @@
       "r2": 81,
       "r3": 85,
       "r4": null,
-      "egrPoints": 48.14
+      "egrPoints": 48.14,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -185,6 +200,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:18.504Z",
+  "scrapedAt": "2026-12-07T19:08:31.185Z",
   "url": "https://www.europeangolfrankings.com/players/38455"
 }

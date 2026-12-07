@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Ducato-La Rocca",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 2459,
-  "egrPoints": 123.92,
-  "avgScore": 87.73,
-  "avgToCR": 86.1,
+  "tournamentsPlayed": 6,
+  "egrRank": 2426,
+  "egrPoints": 138.22,
+  "avgScore": 86.14,
+  "avgToCR": 84.03,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": true,
+      "pos": "11",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 83,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 14.3
+    },
     {
       "eventId": "11994",
       "counting": true,
@@ -100,6 +114,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:22.967Z",
+  "scrapedAt": "2026-12-07T19:13:58.996Z",
   "url": "https://www.europeangolfrankings.com/players/49903"
 }

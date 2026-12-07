@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Porters Park",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 1324,
-  "egrPoints": 4992.25,
-  "avgScore": 75.21,
-  "avgToCR": 73.47,
+  "tournamentsPlayed": 11,
+  "egrRank": 1278,
+  "egrPoints": 5275.86,
+  "avgScore": 74.96,
+  "avgToCR": 73.45,
   "events": [
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "17",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 71,
+      "r2": 77,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 283.62
+    },
     {
       "eventId": "11818",
       "counting": true,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "12638",
-      "counting": true,
+      "counting": false,
       "pos": "107",
       "event": "Faldo Series Masters (Brocket Hall) 2026",
       "venue": "Brocket Hall",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:44.776Z",
+  "scrapedAt": "2026-12-07T19:09:06.490Z",
   "url": "https://www.europeangolfrankings.com/players/39201"
 }

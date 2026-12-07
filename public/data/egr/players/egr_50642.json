@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Haute Auvergne",
   "ageGroup": "U14",
-  "tournamentsPlayed": 8,
-  "egrRank": 1623,
+  "tournamentsPlayed": 9,
+  "egrRank": 1637,
   "egrPoints": 507.72,
-  "avgScore": 83.06,
-  "avgToCR": 80.76,
+  "avgScore": 82.72,
+  "avgToCR": 80.34,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "13",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 91,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12003",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "12084",
-      "counting": true,
+      "counting": false,
       "pos": "29",
       "event": "Grand Prix de Saint Nom 2026",
       "venue": "Golf de Saint-Nom-la-Bretèche",
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:45.557Z",
+  "scrapedAt": "2026-12-07T19:14:29.168Z",
   "url": "https://www.europeangolfrankings.com/players/50642"
 }

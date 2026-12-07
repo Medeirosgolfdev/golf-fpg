@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Marcilly",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 930,
-  "egrPoints": 1661.48,
-  "avgScore": 78.8,
-  "avgToCR": 76.21,
+  "tournamentsPlayed": 6,
+  "egrRank": 906,
+  "egrPoints": 1767.7,
+  "avgScore": 78.38,
+  "avgToCR": 76.39,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": true,
+      "pos": "11",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 76,
+      "r2": 77,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 106.22
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -100,6 +114,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:05.366Z",
+  "scrapedAt": "2026-12-07T19:09:33.673Z",
   "url": "https://www.europeangolfrankings.com/players/40372"
 }

@@ -8,11 +8,25 @@
   "club": "Le Fregate Provence",
   "ageGroup": "U18",
   "tournamentsPlayed": 13,
-  "egrRank": 767,
-  "egrPoints": 8451.25,
-  "avgScore": 75.73,
-  "avgToCR": 74.45,
+  "egrRank": 784,
+  "egrPoints": 8328.45,
+  "avgScore": 75.05,
+  "avgToCR": 73.8,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "20",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 71,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 1078.37
+    },
     {
       "eventId": "12215",
       "counting": true,
@@ -193,7 +207,8 @@
       "r2": 80,
       "r3": 76,
       "r4": null,
-      "egrPoints": 1201.17
+      "egrPoints": 1201.17,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -227,6 +242,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:16.020Z",
+  "scrapedAt": "2026-12-07T19:07:07.424Z",
   "url": "https://www.europeangolfrankings.com/players/35980"
 }

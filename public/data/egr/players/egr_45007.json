@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Woodbury",
   "ageGroup": "U18",
-  "tournamentsPlayed": 2,
-  "egrRank": 4799,
-  "egrPoints": 680.44,
-  "avgScore": 75.71,
-  "avgToCR": 75.46,
+  "tournamentsPlayed": 3,
+  "egrRank": 4453,
+  "egrPoints": 822.24,
+  "avgScore": 76.11,
+  "avgToCR": 74.88,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "38",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 75,
+      "r2": 77,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 141.8
+    },
     {
       "eventId": "12645",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:31.025Z",
+  "scrapedAt": "2026-12-07T19:11:29.171Z",
   "url": "https://www.europeangolfrankings.com/players/45007"
 }

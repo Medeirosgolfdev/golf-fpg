@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Whittington Heath",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 79.5,
-  "avgToCR": 79.8,
+  "tournamentsPlayed": 2,
+  "egrRank": 4500,
+  "egrPoints": 804.42,
+  "avgScore": 77.4,
+  "avgToCR": 76.68,
   "events": [
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "27",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 78,
+      "r2": 70,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 804.42
+    },
     {
       "eventId": "12226",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:33:16.774Z",
+  "scrapedAt": "2026-12-07T19:15:11.658Z",
   "url": "https://www.europeangolfrankings.com/players/52195"
 }

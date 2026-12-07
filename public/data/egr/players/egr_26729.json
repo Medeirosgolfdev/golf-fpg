@@ -7,12 +7,68 @@
   "country": "Scotland",
   "club": "Lochmaben",
   "ageGroup": "U25",
-  "tournamentsPlayed": 5,
-  "egrRank": 1992,
-  "egrPoints": 3029.94,
-  "avgScore": 72.69,
-  "avgToCR": 71.94,
+  "tournamentsPlayed": 8,
+  "egrRank": 1330,
+  "egrPoints": 5060.68,
+  "avgScore": 74.71,
+  "avgToCR": 73.77,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "28",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 75,
+      "r2": 77,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 310.36
+    },
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "6",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 79,
+      "r2": 76,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 1192.41
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "47",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 79,
+      "r2": 77,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "28",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 76,
+      "r2": 71,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 771.58
+    },
     {
       "eventId": "12647",
       "counting": true,
@@ -81,10 +137,11 @@
       "r2": 69,
       "r3": 71,
       "r4": null,
-      "egrPoints": 243.61
+      "egrPoints": 243.61,
+      "_mantido": true
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:22:59.099Z",
+  "scrapedAt": "2026-12-07T19:01:20.969Z",
   "url": "https://www.europeangolfrankings.com/players/26729"
 }

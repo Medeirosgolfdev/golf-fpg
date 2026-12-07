@@ -1,21 +1,21 @@
 {
   "id": "49060",
-  "egrId": "MITA49060",
+  "egrId": "MXXX49060",
   "name": "Andrea Arrichiello",
   "lastName": "ARRICHIELLO",
   "firstName": "Andrea",
-  "country": "Italy",
+  "country": null,
   "club": "Conero",
   "ageGroup": "U16",
   "tournamentsPlayed": 12,
-  "egrRank": 2195,
-  "egrPoints": 2609.21,
-  "avgScore": 75.52,
-  "avgToCR": 75.91,
+  "egrRank": 2157,
+  "egrPoints": 2716.63,
+  "avgScore": 75.27,
+  "avgToCR": 75.63,
   "events": [
     {
       "eventId": "11993",
-      "counting": true,
+      "counting": false,
       "pos": "20",
       "event": "Trofeo Giovanile Federale U18 2026",
       "venue": "Golf Club Bologna",
@@ -140,6 +140,20 @@
       "egrPoints": 205.31
     },
     {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "12",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 78,
+      "r2": 76,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 249.09
+    },
+    {
       "eventId": "11917",
       "counting": true,
       "pos": "21",
@@ -179,10 +193,11 @@
       "r2": 80,
       "r3": 76,
       "r4": null,
-      "egrPoints": 106.51
+      "egrPoints": 106.51,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:54.410Z",
+  "scrapedAt": "2026-12-07T19:13:20.423Z",
   "url": "https://www.europeangolfrankings.com/players/49060"
 }

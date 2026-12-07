@@ -7,12 +7,40 @@
   "country": "Sweden",
   "club": "Abbekas",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 3,
-  "egrRank": 1000,
-  "egrPoints": 1473.63,
-  "avgScore": 77.5,
-  "avgToCR": 75.91,
+  "tournamentsPlayed": 5,
+  "egrRank": 848,
+  "egrPoints": 1938.44,
+  "avgScore": 75.31,
+  "avgToCR": 73.74,
   "events": [
+    {
+      "eventId": "12982",
+      "counting": true,
+      "pos": "7",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 70,
+      "r2": 72,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 235.77
+    },
+    {
+      "eventId": "12980",
+      "counting": true,
+      "pos": "7",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 74,
+      "r2": 75,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 229.04
+    },
     {
       "eventId": "11771",
       "counting": true,
@@ -72,6 +100,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:25:37.995Z",
+  "scrapedAt": "2026-12-07T19:04:53.712Z",
   "url": "https://www.europeangolfrankings.com/players/31880"
 }

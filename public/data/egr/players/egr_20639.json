@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Brocket Hall",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 6,
-  "egrRank": 926,
-  "egrPoints": 7029.54,
-  "avgScore": 74.86,
-  "avgToCR": 72.06,
+  "tournamentsPlayed": 8,
+  "egrRank": 821,
+  "egrPoints": 8022.96,
+  "avgScore": 73.68,
+  "avgToCR": 71.23,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "10",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 73,
+      "r2": 66,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 443.35
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "22",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 83,
+      "r2": 71,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 550.07
+    },
     {
       "eventId": "11839",
       "counting": true,
@@ -114,6 +142,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:45.947Z",
+  "scrapedAt": "2026-12-07T18:58:26.813Z",
   "url": "https://www.europeangolfrankings.com/players/20639"
 }

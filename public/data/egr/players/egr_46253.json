@@ -7,11 +7,11 @@
   "country": "Austria",
   "club": "San Roque",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 816,
-  "egrPoints": 7966.52,
-  "avgScore": 73.67,
-  "avgToCR": 71.97,
+  "tournamentsPlayed": 11,
+  "egrRank": 828,
+  "egrPoints": 7948.03,
+  "avgScore": 73.88,
+  "avgToCR": 72.12,
   "events": [
     {
       "eventId": "12955",
@@ -127,7 +127,7 @@
     },
     {
       "eventId": "12220",
-      "counting": false,
+      "counting": true,
       "pos": "4",
       "event": "Triple A European Open 2026",
       "venue": "San Roque Golf Resort (Old)",
@@ -179,7 +179,8 @@
       "r2": 74,
       "r3": 74,
       "r4": null,
-      "egrPoints": 369.05
+      "egrPoints": 369.05,
+      "_mantido": true
     },
     {
       "eventId": "11391",
@@ -193,7 +194,8 @@
       "r2": 81,
       "r3": 73,
       "r4": null,
-      "egrPoints": 37.42
+      "egrPoints": 37.42,
+      "_mantido": true
     },
     {
       "eventId": "11387",
@@ -227,6 +229,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:58.830Z",
+  "scrapedAt": "2026-12-07T19:12:06.215Z",
   "url": "https://www.europeangolfrankings.com/players/46253"
 }

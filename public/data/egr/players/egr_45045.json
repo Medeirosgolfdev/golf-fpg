@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Bromsgrove",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 2784,
-  "egrPoints": 1858.1,
-  "avgScore": 78.14,
-  "avgToCR": 77.78,
+  "tournamentsPlayed": 11,
+  "egrRank": 2618,
+  "egrPoints": 2057.41,
+  "avgScore": 78,
+  "avgToCR": 77.45,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "33",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 76,
+      "r2": 76,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 199.31
+    },
     {
       "eventId": "11818",
       "counting": false,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "11800",
-      "counting": true,
+      "counting": false,
       "pos": "28",
       "event": "European Winter Series #7 (Toro Tour) 2026",
       "venue": "Los Arqueros Golf Club",
@@ -155,6 +169,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:33.081Z",
+  "scrapedAt": "2026-12-07T19:11:31.845Z",
   "url": "https://www.europeangolfrankings.com/players/45045"
 }

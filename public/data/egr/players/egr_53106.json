@@ -5,14 +5,28 @@
   "lastName": "TEMPLE",
   "firstName": "Billyjoe",
   "country": "England",
-  "club": "Beaconsfield",
+  "club": "The Buckinghamshire",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 1708,
-  "egrPoints": 3710.44,
-  "avgScore": 77.13,
-  "avgToCR": 76.33,
+  "tournamentsPlayed": 9,
+  "egrRank": 1622,
+  "egrPoints": 4038.28,
+  "avgScore": 76.78,
+  "avgToCR": 76.39,
   "events": [
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "11",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 78,
+      "r2": 73,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 327.84
+    },
     {
       "eventId": "11829",
       "counting": true,
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:40.224Z",
+  "scrapedAt": "2026-12-07T19:15:44.801Z",
   "url": "https://www.europeangolfrankings.com/players/53106"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Hossegor",
   "ageGroup": "U14",
-  "tournamentsPlayed": 13,
-  "egrRank": 1580,
-  "egrPoints": 4096.92,
-  "avgScore": 74.75,
-  "avgToCR": 74.92,
+  "tournamentsPlayed": 14,
+  "egrRank": 1325,
+  "egrPoints": 5070.63,
+  "avgScore": 74.45,
+  "avgToCR": 74.44,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "2",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 77,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 1274.65
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -26,6 +40,20 @@
       "r3": 76,
       "r4": null,
       "egrPoints": 712.69
+    },
+    {
+      "eventId": "12997",
+      "counting": false,
+      "pos": "14",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 79,
+      "r2": 73,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 238.54
     },
     {
       "eventId": "11778",
@@ -193,10 +221,11 @@
       "r2": 83,
       "r3": 69,
       "r4": null,
-      "egrPoints": 309.69
+      "egrPoints": 309.69,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:37.247Z",
+  "scrapedAt": "2026-12-07T19:14:18.183Z",
   "url": "https://www.europeangolfrankings.com/players/50437"
 }

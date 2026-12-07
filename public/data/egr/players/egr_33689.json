@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Hillside",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 1100,
-  "egrPoints": 1227.79,
-  "avgScore": 79.5,
-  "avgToCR": 75.9,
+  "tournamentsPlayed": 3,
+  "egrRank": 952,
+  "egrPoints": 1616.2,
+  "avgScore": 75.75,
+  "avgToCR": 73.99,
   "events": [
+    {
+      "eventId": "12982",
+      "counting": true,
+      "pos": "8",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 72,
+      "r2": 72,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 226.82
+    },
+    {
+      "eventId": "12980",
+      "counting": true,
+      "pos": "10",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 78,
+      "r2": 80,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 161.59
+    },
     {
       "eventId": "11763",
       "counting": true,
@@ -29,6 +57,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:28.533Z",
+  "scrapedAt": "2026-12-07T19:06:02.833Z",
   "url": "https://www.europeangolfrankings.com/players/33689"
 }

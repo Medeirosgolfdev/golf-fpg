@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Torino",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 348,
-  "egrPoints": 5646.06,
-  "avgScore": 75.43,
-  "avgToCR": 71.7,
+  "tournamentsPlayed": 17,
+  "egrRank": 324,
+  "egrPoints": 6005.81,
+  "avgScore": 75.26,
+  "avgToCR": 71.33,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": true,
+      "pos": "1",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 614.9
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -183,7 +197,7 @@
     },
     {
       "eventId": "11916",
-      "counting": true,
+      "counting": false,
       "pos": "3",
       "event": "Trofeo Gianluca 2026",
       "venue": "Circolo Golf Torino La Mandria",
@@ -269,6 +283,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:26:03.503Z",
+  "scrapedAt": "2026-12-07T19:05:28.273Z",
   "url": "https://www.europeangolfrankings.com/players/32808"
 }

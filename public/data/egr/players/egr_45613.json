@@ -8,11 +8,25 @@
   "club": "Verona",
   "ageGroup": "U16",
   "tournamentsPlayed": 17,
-  "egrRank": 303,
-  "egrPoints": 6308.42,
-  "avgScore": 76.05,
-  "avgToCR": 72.56,
+  "egrRank": 304,
+  "egrPoints": 6305.94,
+  "avgScore": 75.59,
+  "avgToCR": 72.75,
   "events": [
+    {
+      "eventId": "12972",
+      "counting": false,
+      "pos": "5",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 84,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 61.24
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -183,7 +197,7 @@
     },
     {
       "eventId": "11918",
-      "counting": false,
+      "counting": true,
       "pos": "8",
       "event": "Memorial Giorgio Bordoni 2026",
       "venue": "Franciacorta Golf Club",
@@ -249,7 +263,8 @@
       "r2": 80,
       "r3": 79,
       "r4": null,
-      "egrPoints": 207.56
+      "egrPoints": 207.56,
+      "_mantido": true
     },
     {
       "eventId": "10323",
@@ -283,6 +298,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:44.470Z",
+  "scrapedAt": "2026-12-07T19:11:47.533Z",
   "url": "https://www.europeangolfrankings.com/players/45613"
 }

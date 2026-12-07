@@ -1,18 +1,32 @@
 {
   "id": "44256",
-  "egrId": "MITA44256",
+  "egrId": "MXXX44256",
   "name": "Leon Castelletti",
   "lastName": "CASTELLETTI",
   "firstName": "Leon",
-  "country": "Italy",
+  "country": null,
   "club": "Modena",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 1147,
+  "tournamentsPlayed": 16,
+  "egrRank": 1170,
   "egrPoints": 5775.78,
   "avgScore": 74.13,
   "avgToCR": 72.62,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "15",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 83,
+      "r2": 73,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 330.53
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -182,6 +196,20 @@
       "egrPoints": 668
     },
     {
+      "eventId": "12998",
+      "counting": false,
+      "pos": "9",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 78,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 271.85
+    },
+    {
       "eventId": "11915",
       "counting": false,
       "pos": "58",
@@ -226,6 +254,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:12.195Z",
+  "scrapedAt": "2026-12-07T19:11:03.703Z",
   "url": "https://www.europeangolfrankings.com/players/44256"
 }

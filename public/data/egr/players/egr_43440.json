@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Paris CC",
   "ageGroup": "U14",
-  "tournamentsPlayed": 16,
-  "egrRank": 372,
+  "tournamentsPlayed": 17,
+  "egrRank": 380,
   "egrPoints": 13273.8,
   "avgScore": 71.55,
   "avgToCR": 70.57,
   "events": [
+    {
+      "eventId": "12230",
+      "counting": false,
+      "pos": "74",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 71,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -54,6 +68,20 @@
       "r3": 71,
       "r4": null,
       "egrPoints": 1688.7
+    },
+    {
+      "eventId": "12997",
+      "counting": false,
+      "pos": "6",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 73,
+      "r2": 72,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 348.99
     },
     {
       "eventId": "11778",
@@ -235,7 +263,8 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "11449",
@@ -254,6 +283,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:29:56.001Z",
+  "scrapedAt": "2026-12-07T19:10:42.477Z",
   "url": "https://www.europeangolfrankings.com/players/43440"
 }

@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": null,
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 995,
-  "egrPoints": 6588.61,
-  "avgScore": 74.39,
-  "avgToCR": 72.98,
+  "tournamentsPlayed": 11,
+  "egrRank": 1002,
+  "egrPoints": 6674.17,
+  "avgScore": 73.78,
+  "avgToCR": 72.93,
   "events": [
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "7",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 73,
+      "r2": 73,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 397.34
+    },
     {
       "eventId": "12908",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "12789",
-      "counting": true,
+      "counting": false,
       "pos": "104",
       "event": "German International Amateur Championship Boys 2026",
       "venue": "GC Bad Saarow (Faldo)",
@@ -155,6 +169,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:24:11.587Z",
+  "scrapedAt": "2026-12-07T19:02:57.765Z",
   "url": "https://www.europeangolfrankings.com/players/28910"
 }

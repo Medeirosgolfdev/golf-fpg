@@ -7,12 +7,26 @@
   "country": "Sweden",
   "club": null,
   "ageGroup": "U25",
-  "tournamentsPlayed": 9,
-  "egrRank": 766,
-  "egrPoints": 8452.02,
-  "avgScore": 73.38,
-  "avgToCR": 72.55,
+  "tournamentsPlayed": 10,
+  "egrRank": 748,
+  "egrPoints": 8697.51,
+  "avgScore": 73.08,
+  "avgToCR": 72.25,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "19",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 72,
+      "r2": 71,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 245.49
+    },
     {
       "eventId": "12396",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "12387",
-      "counting": true,
+      "counting": false,
       "pos": "39",
       "event": "Swedish Junior Tour Elite #3 (JSM Match) 2026",
       "venue": "Kalmar Golf Klub",
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:24:37.566Z",
+  "scrapedAt": "2026-12-07T19:03:33.316Z",
   "url": "https://www.europeangolfrankings.com/players/29605"
 }

@@ -7,12 +7,40 @@
   "country": "Netherlands",
   "club": "Emmeloord",
   "ageGroup": "U18",
-  "tournamentsPlayed": 13,
-  "egrRank": 457,
-  "egrPoints": 4308.48,
-  "avgScore": 77.61,
-  "avgToCR": 74.95,
+  "tournamentsPlayed": 14,
+  "egrRank": 419,
+  "egrPoints": 4713.18,
+  "avgScore": 76.92,
+  "avgToCR": 75.03,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "16",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 77,
+      "r2": 67,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 444.78
+    },
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "11",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 74,
+      "r2": 71,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 371.37
+    },
     {
       "eventId": "11633",
       "counting": false,
@@ -141,7 +169,7 @@
     },
     {
       "eventId": "12526",
-      "counting": true,
+      "counting": false,
       "pos": "17",
       "event": "Nationaal Strokeplay Kampioenschap U21 2026",
       "venue": "Noord-Nederlandse",
@@ -193,7 +221,8 @@
       "r2": 70,
       "r3": 70,
       "r4": null,
-      "egrPoints": 205.15
+      "egrPoints": 205.15,
+      "_mantido": true
     },
     {
       "eventId": "10121",
@@ -212,6 +241,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:51.701Z",
+  "scrapedAt": "2026-12-07T19:06:34.421Z",
   "url": "https://www.europeangolfrankings.com/players/34812"
 }

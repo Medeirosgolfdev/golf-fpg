@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Ambrosiano",
   "ageGroup": "U14",
-  "tournamentsPlayed": 16,
+  "tournamentsPlayed": 17,
   "egrRank": 118,
   "egrPoints": 12451.6,
   "avgScore": 72.96,
   "avgToCR": 68.84,
   "events": [
+    {
+      "eventId": "12974",
+      "counting": false,
+      "pos": "2",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 78,
+      "r2": 75,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 442.45
+    },
     {
       "eventId": "12022",
       "counting": false,
@@ -254,6 +268,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:30:46.168Z",
+  "scrapedAt": "2026-12-07T19:11:49.339Z",
   "url": "https://www.europeangolfrankings.com/players/45645"
 }

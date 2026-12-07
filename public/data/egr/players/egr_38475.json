@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Montecchia",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 784,
+  "tournamentsPlayed": 15,
+  "egrRank": 792,
   "egrPoints": 8291.17,
   "avgScore": 74,
   "avgToCR": 71.75,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "7",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 76,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 558.62
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -256,6 +270,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:19.341Z",
+  "scrapedAt": "2026-12-07T19:08:32.517Z",
   "url": "https://www.europeangolfrankings.com/players/38475"
 }

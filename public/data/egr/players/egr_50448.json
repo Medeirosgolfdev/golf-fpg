@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Lyon-Salvagny",
   "ageGroup": "U14",
-  "tournamentsPlayed": 6,
-  "egrRank": 3885,
+  "tournamentsPlayed": 8,
+  "egrRank": 3931,
   "egrPoints": 1041.84,
-  "avgScore": 78.17,
-  "avgToCR": 78.45,
+  "avgScore": 79.24,
+  "avgToCR": 78.85,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "30",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 80,
+      "r2": 85,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12202",
       "counting": true,
@@ -26,6 +40,20 @@
       "r3": 90,
       "r4": null,
       "egrPoints": 438.57
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "33",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 91,
+      "r2": 77,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 0
     },
     {
       "eventId": "12239",
@@ -114,6 +142,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:37.812Z",
+  "scrapedAt": "2026-12-07T19:14:19.141Z",
   "url": "https://www.europeangolfrankings.com/players/50448"
 }

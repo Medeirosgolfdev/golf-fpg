@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Margara",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 4495,
-  "egrPoints": 785.36,
-  "avgScore": 82.11,
-  "avgToCR": 82.37,
+  "tournamentsPlayed": 10,
+  "egrRank": 4337,
+  "egrPoints": 866.53,
+  "avgScore": 81.44,
+  "avgToCR": 81.7,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "31",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 77,
+      "r2": 81,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 81.17
+    },
     {
       "eventId": "12014",
       "counting": false,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "11915",
-      "counting": true,
+      "counting": false,
       "pos": "76",
       "event": "Trofeo Gianluca 2026",
       "venue": "Circolo Golf Torino La Mandria",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:34:39.849Z",
+  "scrapedAt": "2026-12-07T19:17:06.811Z",
   "url": "https://www.europeangolfrankings.com/players/55132"
 }

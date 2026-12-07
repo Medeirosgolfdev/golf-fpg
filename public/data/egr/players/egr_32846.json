@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Bergamo Albenza",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 3075,
-  "egrPoints": 1570.24,
-  "avgScore": 78.55,
-  "avgToCR": 77.87,
+  "tournamentsPlayed": 11,
+  "egrRank": 2670,
+  "egrPoints": 1990.31,
+  "avgScore": 77.78,
+  "avgToCR": 76.86,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "10",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 74,
+      "r2": 80,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 420.07
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "11945",
-      "counting": true,
+      "counting": false,
       "pos": "59",
       "event": "Targa D'Oro Villa D'Este 2026",
       "venue": "Golf Club Villa d'Este",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:05.706Z",
+  "scrapedAt": "2026-12-07T19:05:31.189Z",
   "url": "https://www.europeangolfrankings.com/players/32846"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Toulouse",
   "ageGroup": "U21",
-  "tournamentsPlayed": 8,
-  "egrRank": 1539,
+  "tournamentsPlayed": 9,
+  "egrRank": 1544,
   "egrPoints": 588.68,
-  "avgScore": 78.16,
-  "avgToCR": 76.27,
+  "avgScore": 78.71,
+  "avgToCR": 76.64,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "10",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 84,
+      "r2": 85,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12161",
       "counting": true,
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:27:04.207Z",
+  "scrapedAt": "2026-12-07T19:06:51.089Z",
   "url": "https://www.europeangolfrankings.com/players/35578"
 }

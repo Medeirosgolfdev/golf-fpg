@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Hawick",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 4851,
-  "egrPoints": 664.13,
-  "avgScore": 77.25,
-  "avgToCR": 77.25,
+  "tournamentsPlayed": 2,
+  "egrRank": 3565,
+  "egrPoints": 1230.8,
+  "avgScore": 78.43,
+  "avgToCR": 77.96,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "28",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 80,
+      "r2": 79,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 566.67
+    },
     {
       "eventId": "12228",
       "counting": true,
@@ -59,6 +73,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:31:12.691Z",
+  "scrapedAt": "2026-12-07T19:12:24.549Z",
   "url": "https://www.europeangolfrankings.com/players/47398"
 }

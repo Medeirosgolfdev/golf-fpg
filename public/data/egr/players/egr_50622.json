@@ -7,12 +7,54 @@
   "country": "France",
   "club": "Toulouse",
   "ageGroup": "U14",
-  "tournamentsPlayed": 10,
-  "egrRank": 706,
-  "egrPoints": 2518.7,
-  "avgScore": 76.22,
-  "avgToCR": 75.78,
+  "tournamentsPlayed": 11,
+  "egrRank": 680,
+  "egrPoints": 2647.41,
+  "avgScore": 75.63,
+  "avgToCR": 75.26,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "4",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 78,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 157.77
+    },
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "3",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 72,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 230.1
+    },
+    {
+      "eventId": "12996",
+      "counting": false,
+      "pos": "17",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 79,
+      "r2": 82,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 23.75
+    },
     {
       "eventId": "12242",
       "counting": true,
@@ -113,7 +155,7 @@
     },
     {
       "eventId": "12055",
-      "counting": true,
+      "counting": false,
       "pos": "6",
       "event": "Grand Prix Jeunes Majeur #1 U14 2026",
       "venue": "Golf de Chiberta",
@@ -137,7 +179,8 @@
       "r2": 82,
       "r3": 77,
       "r4": null,
-      "egrPoints": 272.2
+      "egrPoints": 272.2,
+      "_mantido": true
     },
     {
       "eventId": "11380",
@@ -151,10 +194,11 @@
       "r2": 87,
       "r3": 77,
       "r4": null,
-      "egrPoints": 10.32
+      "egrPoints": 10.32,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:44.223Z",
+  "scrapedAt": "2026-12-07T19:14:27.427Z",
   "url": "https://www.europeangolfrankings.com/players/50622"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Modena",
   "ageGroup": "U12",
-  "tournamentsPlayed": 6,
-  "egrRank": 6475,
-  "egrPoints": 321.63,
-  "avgScore": 83.23,
-  "avgToCR": 84.88,
+  "tournamentsPlayed": 7,
+  "egrRank": 6382,
+  "egrPoints": 352.36,
+  "avgScore": 83.13,
+  "avgToCR": 84.66,
   "events": [
+    {
+      "eventId": "13004",
+      "counting": true,
+      "pos": "36",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 89,
+      "r2": 79,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 30.73
+    },
     {
       "eventId": "12008",
       "counting": true,
@@ -99,6 +113,6 @@
     }
   ],
   "ageNum": 12,
-  "scrapedAt": "2026-11-02T15:34:17.026Z",
+  "scrapedAt": "2026-12-07T19:16:36.180Z",
   "url": "https://www.europeangolfrankings.com/players/54536"
 }

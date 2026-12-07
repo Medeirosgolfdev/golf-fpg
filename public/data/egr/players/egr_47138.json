@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Bordeaux Lac",
   "ageGroup": "U18",
-  "tournamentsPlayed": 3,
-  "egrRank": 2346,
+  "tournamentsPlayed": 4,
+  "egrRank": 2359,
   "egrPoints": 151.24,
-  "avgScore": 80.75,
-  "avgToCR": 78.7,
+  "avgScore": 81,
+  "avgToCR": 79.2,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "16",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 82,
+      "r2": 82,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12176",
       "counting": true,
@@ -72,6 +86,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:08.650Z",
+  "scrapedAt": "2026-12-07T19:12:19.477Z",
   "url": "https://www.europeangolfrankings.com/players/47138"
 }

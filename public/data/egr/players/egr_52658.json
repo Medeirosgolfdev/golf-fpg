@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Tirrenia",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 2462,
-  "egrPoints": 123.25,
-  "avgScore": 84.71,
-  "avgToCR": 82.38,
+  "tournamentsPlayed": 6,
+  "egrRank": 2401,
+  "egrPoints": 142.35,
+  "avgScore": 85.18,
+  "avgToCR": 82.92,
   "events": [
+    {
+      "eventId": "12974",
+      "counting": true,
+      "pos": "10",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 86,
+      "r2": 88,
+      "r3": 88,
+      "r4": null,
+      "egrPoints": 19.1
+    },
     {
       "eventId": "12011",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:27.624Z",
+  "scrapedAt": "2026-12-07T19:15:26.842Z",
   "url": "https://www.europeangolfrankings.com/players/52658"
 }

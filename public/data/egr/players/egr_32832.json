@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Monticello",
   "ageGroup": "U18",
-  "tournamentsPlayed": 19,
-  "egrRank": 1178,
-  "egrPoints": 5619.53,
-  "avgScore": 74.68,
-  "avgToCR": 73.2,
+  "tournamentsPlayed": 20,
+  "egrRank": 1123,
+  "egrPoints": 5994.85,
+  "avgScore": 74.76,
+  "avgToCR": 73.38,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "3",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 80,
+      "r2": 75,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 889.89
+    },
+    {
+      "eventId": "12031",
+      "counting": false,
+      "pos": "59",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": null,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12023",
       "counting": false,
@@ -277,7 +305,8 @@
       "r2": 74,
       "r3": 69,
       "r4": null,
-      "egrPoints": 514.57
+      "egrPoints": 514.57,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -371,6 +400,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:04.952Z",
+  "scrapedAt": "2026-12-07T19:05:29.999Z",
   "url": "https://www.europeangolfrankings.com/players/32832"
 }

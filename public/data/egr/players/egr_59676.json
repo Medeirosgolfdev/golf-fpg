@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Thorpe Hall",
   "ageGroup": "U16",
-  "tournamentsPlayed": 2,
-  "egrRank": 5880,
+  "tournamentsPlayed": 3,
+  "egrRank": 5938,
   "egrPoints": 426.93,
-  "avgScore": 74.83,
-  "avgToCR": 73.78,
+  "avgScore": 76,
+  "avgToCR": 74.91,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "57",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 82,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11698",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:47.717Z",
+  "scrapedAt": "2026-12-07T19:20:07.666Z",
   "url": "https://www.europeangolfrankings.com/players/59676"
 }

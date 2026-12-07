@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Gardagolf",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 7440,
+  "tournamentsPlayed": 10,
+  "egrRank": 7515,
   "egrPoints": 207.53,
-  "avgScore": 83.65,
-  "avgToCR": 83.4,
+  "avgScore": 84.45,
+  "avgToCR": 83.91,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "47",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 88,
+      "r2": 91,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "45",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 88,
+      "r2": 84,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11917",
-      "counting": true,
+      "counting": false,
       "pos": "66",
       "event": "Memorial Giorgio Bordoni 2026",
       "venue": "Franciacorta Golf Club",
@@ -127,6 +155,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:32:30.781Z",
+  "scrapedAt": "2026-12-07T19:14:09.846Z",
   "url": "https://www.europeangolfrankings.com/players/50145"
 }

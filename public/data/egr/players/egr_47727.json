@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Toulouse",
   "ageGroup": "U18",
-  "tournamentsPlayed": 9,
-  "egrRank": 2186,
-  "egrPoints": 2624.11,
-  "avgScore": 78.59,
-  "avgToCR": 77.95,
+  "tournamentsPlayed": 11,
+  "egrRank": 2138,
+  "egrPoints": 2766.28,
+  "avgScore": 78.43,
+  "avgToCR": 77.93,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "30",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 83,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "35",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 71,
+      "r3": 90,
+      "r4": null,
+      "egrPoints": 142.17
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -43,7 +71,7 @@
     },
     {
       "eventId": "12094",
-      "counting": true,
+      "counting": false,
       "pos": "65",
       "event": "Grand Prix de Mont de Marsan Trophée Philippe Revel-Mouroz 2026",
       "venue": "Golf de Mont de Marsan",
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "12065",
-      "counting": true,
+      "counting": false,
       "pos": "62",
       "event": "Masters de La Nivelle 2026",
       "venue": "Golf de la Nivelle",
@@ -141,6 +169,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:20.599Z",
+  "scrapedAt": "2026-12-07T19:12:35.043Z",
   "url": "https://www.europeangolfrankings.com/players/47727"
 }

@@ -7,12 +7,40 @@
   "country": "England",
   "club": "New Forest",
   "ageGroup": "U25",
-  "tournamentsPlayed": 0,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 0,
-  "avgToCR": 0,
+  "tournamentsPlayed": 2,
+  "egrRank": 8241,
+  "egrPoints": 144.13,
+  "avgScore": 82.25,
+  "avgToCR": 81,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "56",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 84,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 144.13
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "72",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 76,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11375",
       "counting": true,
@@ -30,6 +58,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:31:43.101Z",
+  "scrapedAt": "2026-12-07T19:13:05.341Z",
   "url": "https://www.europeangolfrankings.com/players/48391"
 }

@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Palmola",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 541,
+  "tournamentsPlayed": 14,
+  "egrRank": 546,
   "egrPoints": 10526.4,
   "avgScore": 73.87,
   "avgToCR": 72.53,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "57",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 197.04
+    },
+    {
+      "eventId": "12230",
+      "counting": false,
+      "pos": "7",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 70,
+      "r2": 74,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 582.75
+    },
     {
       "eventId": "12185",
       "counting": false,
@@ -198,6 +226,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:29:06.539Z",
+  "scrapedAt": "2026-12-07T19:09:35.366Z",
   "url": "https://www.europeangolfrankings.com/players/40460"
 }

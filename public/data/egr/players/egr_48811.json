@@ -7,15 +7,29 @@
   "country": "England",
   "club": "Pannal",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 507,
-  "egrPoints": 3759.65,
-  "avgScore": 78.68,
-  "avgToCR": 76.28,
+  "tournamentsPlayed": 13,
+  "egrRank": 494,
+  "egrPoints": 3999.27,
+  "avgScore": 78.83,
+  "avgToCR": 76.5,
   "events": [
     {
-      "eventId": "12907",
+      "eventId": "12652",
       "counting": true,
+      "pos": "30",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 79,
+      "r2": 78,
+      "r3": 85,
+      "r4": null,
+      "egrPoints": 239.62
+    },
+    {
+      "eventId": "12907",
+      "counting": false,
       "pos": "28",
       "event": "North of England U16 2026",
       "venue": "Heswall Golf Club",
@@ -183,6 +197,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:51.439Z",
+  "scrapedAt": "2026-12-07T19:13:16.130Z",
   "url": "https://www.europeangolfrankings.com/players/48811"
 }

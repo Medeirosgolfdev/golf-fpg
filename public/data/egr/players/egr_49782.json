@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Marco Simone",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 5327,
-  "egrPoints": 546.21,
-  "avgScore": 82.21,
-  "avgToCR": 81.33,
+  "tournamentsPlayed": 9,
+  "egrRank": 4167,
+  "egrPoints": 931.98,
+  "avgScore": 81.17,
+  "avgToCR": 80.27,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "43",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 87,
+      "r2": 85,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 93.61
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "10",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 77,
+      "r2": 70,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 292.16
+    },
     {
       "eventId": "12012",
       "counting": true,
@@ -123,7 +151,8 @@
       "r2": 85,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10319",
@@ -142,6 +171,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:32:19.640Z",
+  "scrapedAt": "2026-12-07T19:13:54.437Z",
   "url": "https://www.europeangolfrankings.com/players/49782"
 }

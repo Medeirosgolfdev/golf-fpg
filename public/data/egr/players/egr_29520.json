@@ -5,14 +5,28 @@
   "lastName": "MEIKLE",
   "firstName": "Luka",
   "country": "Ireland",
-  "club": "Hilton Templepatrick",
+  "club": "Ballyclare",
   "ageGroup": "U21",
-  "tournamentsPlayed": 0,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 0,
-  "avgToCR": 0,
+  "tournamentsPlayed": 1,
+  "egrRank": 8604,
+  "egrPoints": 114.92,
+  "avgScore": 79,
+  "avgToCR": 77.6,
   "events": [
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "62",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 79,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 114.92
+    },
     {
       "eventId": "11358",
       "counting": true,
@@ -30,6 +44,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:24:35.206Z",
+  "scrapedAt": "2026-12-07T19:03:30.100Z",
   "url": "https://www.europeangolfrankings.com/players/29520"
 }

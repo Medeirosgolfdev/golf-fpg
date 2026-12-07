@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Royal Birkdale",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 2494,
-  "egrPoints": 2200.77,
-  "avgScore": 76.64,
-  "avgToCR": 75.25,
+  "tournamentsPlayed": 6,
+  "egrRank": 2225,
+  "egrPoints": 2588.19,
+  "avgScore": 76.5,
+  "avgToCR": 75.14,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "16",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 387.42
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -100,6 +114,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:35:59.384Z",
+  "scrapedAt": "2026-12-07T19:18:56.654Z",
   "url": "https://www.europeangolfrankings.com/players/57559"
 }

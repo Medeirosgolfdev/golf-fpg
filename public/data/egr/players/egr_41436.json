@@ -8,11 +8,39 @@
   "club": "Marco Simone",
   "ageGroup": "U18",
   "tournamentsPlayed": 15,
-  "egrRank": 1932,
-  "egrPoints": 3175.56,
-  "avgScore": 77.38,
-  "avgToCR": 75.96,
+  "egrRank": 1946,
+  "egrPoints": 3191.37,
+  "avgScore": 76.58,
+  "avgToCR": 75.6,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": false,
+      "pos": "8",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 82,
+      "r2": 75,
+      "r3": 88,
+      "r4": null,
+      "egrPoints": 78.45
+    },
+    {
+      "eventId": "13004",
+      "counting": true,
+      "pos": "18",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 78,
+      "r2": 78,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 178.45
+    },
     {
       "eventId": "12014",
       "counting": false,
@@ -155,7 +183,7 @@
     },
     {
       "eventId": "11909",
-      "counting": true,
+      "counting": false,
       "pos": "51",
       "event": "Stella D'Oro 2026",
       "venue": "Olgiata Golf Club",
@@ -207,7 +235,8 @@
       "r2": 77,
       "r3": 76,
       "r4": null,
-      "egrPoints": 26.13
+      "egrPoints": 26.13,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -221,7 +250,8 @@
       "r2": 84,
       "r3": 80,
       "r4": null,
-      "egrPoints": 48.14
+      "egrPoints": 48.14,
+      "_mantido": true
     },
     {
       "eventId": "10319",
@@ -270,6 +300,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:29:16.249Z",
+  "scrapedAt": "2026-12-07T19:09:50.019Z",
   "url": "https://www.europeangolfrankings.com/players/41436"
 }

@@ -7,12 +7,26 @@
   "country": "Denmark",
   "club": "Sollerod",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 237,
-  "egrPoints": 7947.28,
-  "avgScore": 77.63,
-  "avgToCR": 73.43,
+  "tournamentsPlayed": 11,
+  "egrRank": 224,
+  "egrPoints": 8243.21,
+  "avgScore": 77,
+  "avgToCR": 73.08,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "17",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 73,
+      "r2": 72,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 430.59
+    },
     {
       "eventId": "12607",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "12570",
-      "counting": true,
+      "counting": false,
       "pos": "17",
       "event": "Dormy Elite Tour II Damer/Piger 2026",
       "venue": "Ribe Golf Club (52)",
@@ -155,6 +169,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:42.145Z",
+  "scrapedAt": "2026-12-07T19:09:03.472Z",
   "url": "https://www.europeangolfrankings.com/players/39122"
 }

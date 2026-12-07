@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Chantaco",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 990,
-  "egrPoints": 1493,
-  "avgScore": 76.53,
-  "avgToCR": 74.48,
+  "tournamentsPlayed": 9,
+  "egrRank": 949,
+  "egrPoints": 1634.6,
+  "avgScore": 76.5,
+  "avgToCR": 74.63,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 71,
+      "r2": 85,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 141.6
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:17.525Z",
+  "scrapedAt": "2026-12-07T19:12:31.251Z",
   "url": "https://www.europeangolfrankings.com/players/47597"
 }

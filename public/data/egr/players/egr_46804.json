@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U18",
-  "tournamentsPlayed": 15,
-  "egrRank": 632,
+  "tournamentsPlayed": 17,
+  "egrRank": 637,
   "egrPoints": 2861.93,
   "avgScore": 77.67,
   "avgToCR": 74.04,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": false,
+      "pos": "8",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 79,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 50.05
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -154,6 +168,20 @@
       "egrPoints": 0
     },
     {
+      "eventId": "13003",
+      "counting": true,
+      "pos": "9",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 82,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 100.44
+    },
+    {
       "eventId": "11918",
       "counting": false,
       "pos": "19",
@@ -183,7 +211,7 @@
     },
     {
       "eventId": "11900",
-      "counting": true,
+      "counting": false,
       "pos": "13",
       "event": "LXVIII Leone Di San Marco 2026",
       "venue": "Circolo Golf Venezia",
@@ -270,6 +298,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:07.945Z",
+  "scrapedAt": "2026-12-07T19:12:18.542Z",
   "url": "https://www.europeangolfrankings.com/players/46804"
 }

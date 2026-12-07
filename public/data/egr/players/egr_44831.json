@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Knowle",
   "ageGroup": "U21",
-  "tournamentsPlayed": 7,
-  "egrRank": 401,
-  "egrPoints": 4912.74,
-  "avgScore": 78.13,
-  "avgToCR": 76.39,
+  "tournamentsPlayed": 8,
+  "egrRank": 400,
+  "egrPoints": 4991.12,
+  "avgScore": 78.56,
+  "avgToCR": 76.87,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "42",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 86,
+      "r2": 81,
+      "r3": 81,
+      "r4": null,
+      "egrPoints": 78.38
+    },
     {
       "eventId": "12644",
       "counting": true,
@@ -113,6 +127,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:30:27.082Z",
+  "scrapedAt": "2026-12-07T19:11:24.139Z",
   "url": "https://www.europeangolfrankings.com/players/44831"
 }

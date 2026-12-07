@@ -8,11 +8,25 @@
   "club": "Firenze Ugolino",
   "ageGroup": "U14",
   "tournamentsPlayed": 11,
-  "egrRank": 4256,
-  "egrPoints": 880.05,
-  "avgScore": 78.05,
-  "avgToCR": 78.7,
+  "egrRank": 4379,
+  "egrPoints": 852.8,
+  "avgScore": 78.52,
+  "avgToCR": 79.19,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "50",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 90,
+      "r2": 89,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12010",
       "counting": false,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "11993",
-      "counting": false,
+      "counting": true,
       "pos": "39",
       "event": "Trofeo Giovanile Federale U18 2026",
       "venue": "Golf Club Bologna",
@@ -165,7 +179,8 @@
       "r2": 78,
       "r3": 75,
       "r4": null,
-      "egrPoints": 52.25
+      "egrPoints": 52.25,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -184,6 +199,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:33:32.169Z",
+  "scrapedAt": "2026-12-07T19:15:34.075Z",
   "url": "https://www.europeangolfrankings.com/players/52899"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Saluzzo",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 5,
-  "egrRank": 5287,
-  "egrPoints": 555.7,
-  "avgScore": 81,
-  "avgToCR": 79.68,
+  "tournamentsPlayed": 6,
+  "egrRank": 5071,
+  "egrPoints": 621.1,
+  "avgScore": 81.13,
+  "avgToCR": 80.06,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "33",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 79,
+      "r2": 87,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 65.4
+    },
     {
       "eventId": "11995",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:36:40.819Z",
+  "scrapedAt": "2026-12-07T19:19:58.173Z",
   "url": "https://www.europeangolfrankings.com/players/59441"
 }

@@ -5,14 +5,28 @@
   "lastName": "BOND",
   "firstName": "Sorcha",
   "country": "England",
-  "club": "Eaglescliffe",
+  "club": "Ramside",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 1416,
+  "tournamentsPlayed": 9,
+  "egrRank": 1424,
   "egrPoints": 725.04,
-  "avgScore": 85.82,
-  "avgToCR": 84.75,
+  "avgScore": 85.47,
+  "avgToCR": 84.45,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "54",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 83,
+      "r2": 86,
+      "r3": 90,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11493",
       "counting": true,
@@ -157,6 +171,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:35:33.411Z",
+  "scrapedAt": "2026-12-07T19:18:21.849Z",
   "url": "https://www.europeangolfrankings.com/players/56684"
 }

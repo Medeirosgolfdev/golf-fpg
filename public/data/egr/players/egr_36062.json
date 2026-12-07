@@ -7,11 +7,11 @@
   "country": "Switzerland",
   "club": "Evian Resort",
   "ageGroup": "U18",
-  "tournamentsPlayed": 15,
-  "egrRank": 397,
-  "egrPoints": 12703,
+  "tournamentsPlayed": 13,
+  "egrRank": 417,
+  "egrPoints": 12449.5,
   "avgScore": 73.15,
-  "avgToCR": 71.8,
+  "avgToCR": 71.71,
   "events": [
     {
       "eventId": "12196",
@@ -169,7 +169,7 @@
     },
     {
       "eventId": "12439",
-      "counting": false,
+      "counting": true,
       "pos": "26",
       "event": "Ticino Championship 2026",
       "venue": "Golf Ascona",
@@ -207,7 +207,8 @@
       "r2": 76,
       "r3": 75,
       "r4": null,
-      "egrPoints": 314.89
+      "egrPoints": 314.89,
+      "_mantido": true
     },
     {
       "eventId": "10122",
@@ -221,7 +222,8 @@
       "r2": 75,
       "r3": 76,
       "r4": null,
-      "egrPoints": 971.7
+      "egrPoints": 971.7,
+      "_mantido": true
     },
     {
       "eventId": "11148",
@@ -270,6 +272,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:18.951Z",
+  "scrapedAt": "2026-12-07T19:07:10.943Z",
   "url": "https://www.europeangolfrankings.com/players/36062"
 }

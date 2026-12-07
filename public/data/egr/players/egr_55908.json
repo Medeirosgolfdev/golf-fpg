@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Aix Marseille",
   "ageGroup": "U12",
-  "tournamentsPlayed": 1,
-  "egrRank": 2702,
+  "tournamentsPlayed": 2,
+  "egrRank": 2710,
   "egrPoints": 79.32,
-  "avgScore": 83.5,
-  "avgToCR": 84.2,
+  "avgScore": 90.25,
+  "avgToCR": 91.35,
   "events": [
+    {
+      "eventId": "12233",
+      "counting": true,
+      "pos": "18",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 97,
+      "r2": 95,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12241",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 12,
-  "scrapedAt": "2026-11-02T15:35:06.460Z",
+  "scrapedAt": "2026-12-07T19:17:44.615Z",
   "url": "https://www.europeangolfrankings.com/players/55908"
 }

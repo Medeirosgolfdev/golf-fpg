@@ -8,11 +8,25 @@
   "club": "Nimes Campagne",
   "ageGroup": "U18",
   "tournamentsPlayed": 9,
-  "egrRank": 918,
-  "egrPoints": 7107.11,
-  "avgScore": 74.9,
-  "avgToCR": 73.76,
+  "egrRank": 894,
+  "egrPoints": 7448.72,
+  "avgScore": 75.09,
+  "avgToCR": 73.95,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "49",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 78,
+      "r2": 76,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 341.61
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -137,7 +151,8 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -171,6 +186,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:13.864Z",
+  "scrapedAt": "2026-12-07T19:05:42.301Z",
   "url": "https://www.europeangolfrankings.com/players/33111"
 }

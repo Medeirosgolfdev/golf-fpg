@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Ca'Amata",
   "ageGroup": "U21",
-  "tournamentsPlayed": 8,
-  "egrRank": 4551,
-  "egrPoints": 767,
-  "avgScore": 80.56,
-  "avgToCR": 79.11,
+  "tournamentsPlayed": 10,
+  "egrRank": 4323,
+  "egrPoints": 870.8,
+  "avgScore": 80.05,
+  "avgToCR": 78.27,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "32",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 81,
+      "r2": 82,
+      "r3": 81,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "38",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 80,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 52.95
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "11903",
-      "counting": true,
+      "counting": false,
       "pos": "75",
       "event": "Gara Nazionale Modena 2026",
       "venue": "Modena Golf & CC",
@@ -142,6 +170,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:31:54.090Z",
+  "scrapedAt": "2026-12-07T19:13:19.917Z",
   "url": "https://www.europeangolfrankings.com/players/49054"
 }

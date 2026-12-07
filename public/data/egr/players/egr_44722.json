@@ -7,12 +7,26 @@
   "country": "USA",
   "club": "Saint Germain",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 647,
-  "egrPoints": 2771.47,
-  "avgScore": 75.68,
-  "avgToCR": 74.3,
+  "tournamentsPlayed": 13,
+  "egrRank": 634,
+  "egrPoints": 2891.01,
+  "avgScore": 75.18,
+  "avgToCR": 73.78,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "3",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 72,
+      "r2": 73,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 230.1
+    },
     {
       "eventId": "12265",
       "counting": true,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "12092",
-      "counting": true,
+      "counting": false,
       "pos": "6",
       "event": "Grand Prix de Caen la Mer 2026",
       "venue": "Golf de Caen La Mer",
@@ -198,6 +212,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:24.132Z",
+  "scrapedAt": "2026-12-07T19:11:19.741Z",
   "url": "https://www.europeangolfrankings.com/players/44722"
 }

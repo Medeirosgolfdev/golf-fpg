@@ -7,15 +7,43 @@
   "country": "Scotland",
   "club": "Gullane",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 844,
-  "egrPoints": 1934.1,
-  "avgScore": 78.46,
-  "avgToCR": 77.63,
+  "tournamentsPlayed": 12,
+  "egrRank": 801,
+  "egrPoints": 2147.77,
+  "avgScore": 78.68,
+  "avgToCR": 77.8,
   "events": [
     {
-      "eventId": "11720",
+      "eventId": "12978",
+      "counting": false,
+      "pos": "12",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 97,
+      "r2": 90,
+      "r3": 90,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12976",
       "counting": true,
+      "pos": "16",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 88,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 223.8
+    },
+    {
+      "eventId": "11720",
+      "counting": false,
       "pos": "12",
       "event": "Junior Tour Kilspindie Girls 2026",
       "venue": "Kilspindie GC",
@@ -170,6 +198,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:25:37.291Z",
+  "scrapedAt": "2026-12-07T19:04:52.794Z",
   "url": "https://www.europeangolfrankings.com/players/31861"
 }

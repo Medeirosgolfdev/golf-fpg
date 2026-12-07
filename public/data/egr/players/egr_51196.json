@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Olgiata",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 7074,
-  "egrPoints": 245.4,
-  "avgScore": 84.44,
-  "avgToCR": 84.25,
+  "tournamentsPlayed": 12,
+  "egrRank": 5863,
+  "egrPoints": 440.04,
+  "avgScore": 82.83,
+  "avgToCR": 82.38,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "52",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 85,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "16",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 220.77
+    },
     {
       "eventId": "12006",
       "counting": true,
@@ -57,7 +85,7 @@
     },
     {
       "eventId": "11983",
-      "counting": true,
+      "counting": false,
       "pos": "65",
       "event": "PGAI Junior Trophy 2026",
       "venue": "Margara Golf & Country Club",
@@ -165,7 +193,8 @@
       "r2": 84,
       "r3": 91,
       "r4": null,
-      "egrPoints": 26.13
+      "egrPoints": 26.13,
+      "_mantido": true
     },
     {
       "eventId": "10319",
@@ -184,6 +213,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:54.514Z",
+  "scrapedAt": "2026-12-07T19:14:42.311Z",
   "url": "https://www.europeangolfrankings.com/players/51196"
 }

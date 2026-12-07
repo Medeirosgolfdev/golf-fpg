@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Bogogno",
   "ageGroup": "U14",
-  "tournamentsPlayed": 19,
-  "egrRank": 1268,
+  "tournamentsPlayed": 20,
+  "egrRank": 1283,
   "egrPoints": 5270.01,
   "avgScore": 73.3,
   "avgToCR": 73.85,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "17",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 76,
+      "r2": 76,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 270.83
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -296,6 +310,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:24.846Z",
+  "scrapedAt": "2026-12-07T19:14:01.271Z",
   "url": "https://www.europeangolfrankings.com/players/49935"
 }

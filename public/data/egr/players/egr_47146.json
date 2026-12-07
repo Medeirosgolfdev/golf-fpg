@@ -8,11 +8,25 @@
   "club": "Massane",
   "ageGroup": "U21",
   "tournamentsPlayed": 10,
-  "egrRank": 615,
-  "egrPoints": 9698.21,
-  "avgScore": 73.96,
-  "avgToCR": 72.6,
+  "egrRank": 601,
+  "egrPoints": 9964.34,
+  "avgScore": 74.04,
+  "avgToCR": 72.98,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "10",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 75,
+      "r2": 72,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 608.35
+    },
     {
       "eventId": "12157",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "12039",
-      "counting": true,
+      "counting": false,
       "pos": "26",
       "event": "Grand Prix Saint Donat 2026",
       "venue": "Golf de Saint Donat",
@@ -151,7 +165,8 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -185,6 +200,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:31:08.823Z",
+  "scrapedAt": "2026-12-07T19:12:19.673Z",
   "url": "https://www.europeangolfrankings.com/players/47146"
 }

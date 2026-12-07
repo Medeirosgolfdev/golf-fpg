@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Carhaix",
   "ageGroup": "U14",
-  "tournamentsPlayed": 12,
-  "egrRank": 922,
-  "egrPoints": 7050.86,
-  "avgScore": 73.05,
-  "avgToCR": 73.22,
+  "tournamentsPlayed": 13,
+  "egrRank": 920,
+  "egrPoints": 7208.63,
+  "avgScore": 72.4,
+  "avgToCR": 71.72,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "4",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 75,
+      "r2": 74,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 428.39
+    },
     {
       "eventId": "12960",
       "counting": false,
@@ -40,6 +54,20 @@
       "r3": 74,
       "r4": null,
       "egrPoints": 523.44
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "6",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 75,
+      "r2": 69,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 387.34
     },
     {
       "eventId": "12165",
@@ -141,7 +169,7 @@
     },
     {
       "eventId": "11841",
-      "counting": true,
+      "counting": false,
       "pos": "34",
       "event": "International French U14 Boys (Challenge Alexis Godillot) 2026",
       "venue": "Golf de Chantilly",
@@ -179,7 +207,8 @@
       "r2": 74,
       "r3": 75,
       "r4": null,
-      "egrPoints": 309.69
+      "egrPoints": 309.69,
+      "_mantido": true
     },
     {
       "eventId": "11449",
@@ -213,6 +242,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:56.613Z",
+  "scrapedAt": "2026-12-07T19:13:23.466Z",
   "url": "https://www.europeangolfrankings.com/players/49107"
 }

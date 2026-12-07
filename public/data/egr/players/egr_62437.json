@@ -7,12 +7,26 @@
   "country": "Slovakia",
   "club": "Pegasus",
   "ageGroup": "U14",
-  "tournamentsPlayed": 1,
-  "egrRank": 6936,
-  "egrPoints": 244.09,
-  "avgScore": 79,
-  "avgToCR": 78.4,
+  "tournamentsPlayed": 2,
+  "egrRank": 5162,
+  "egrPoints": 597.76,
+  "avgScore": 78.5,
+  "avgToCR": 77.5,
   "events": [
+    {
+      "eventId": "12121",
+      "counting": true,
+      "pos": "29",
+      "event": "The Amundi Evian Juniors Cup 2026",
+      "venue": "Evian Resort Golf",
+      "country": "France",
+      "startDateRaw": "22. Sep 26",
+      "r1": 77,
+      "r2": 80,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 353.66
+    },
     {
       "eventId": "12648",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-09-18T21:56:26.763Z",
+  "scrapedAt": "2026-12-07T19:21:55.429Z",
   "url": "https://www.europeangolfrankings.com/players/62437"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Modena",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 3251,
+  "tournamentsPlayed": 2,
+  "egrRank": 3258,
   "egrPoints": 11.96,
   "avgScore": 88,
   "avgToCR": 84.9,
   "events": [
+    {
+      "eventId": "13003",
+      "counting": true,
+      "pos": "10",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 83,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 80.35
+    },
     {
       "eventId": "11904",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:25:21.923Z",
+  "scrapedAt": "2026-12-07T19:04:30.909Z",
   "url": "https://www.europeangolfrankings.com/players/31317"
 }

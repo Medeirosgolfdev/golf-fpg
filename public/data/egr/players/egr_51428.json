@@ -7,12 +7,26 @@
   "country": "Wales",
   "club": "Conwy",
   "ageGroup": "U18",
-  "tournamentsPlayed": 7,
-  "egrRank": 652,
-  "egrPoints": 2750.6,
+  "tournamentsPlayed": 8,
+  "egrRank": 604,
+  "egrPoints": 3088.92,
   "avgScore": 76.56,
-  "avgToCR": 75.97,
+  "avgToCR": 75.76,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "23",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 79,
+      "r2": 77,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 338.32
+    },
     {
       "eventId": "12621",
       "counting": true,
@@ -128,6 +142,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:33:01.690Z",
+  "scrapedAt": "2026-12-07T19:14:52.464Z",
   "url": "https://www.europeangolfrankings.com/players/51428"
 }

@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Sandiway",
   "ageGroup": "U18",
-  "tournamentsPlayed": 5,
-  "egrRank": 1017,
-  "egrPoints": 6479.55,
-  "avgScore": 75.36,
-  "avgToCR": 72.73,
+  "tournamentsPlayed": 6,
+  "egrRank": 915,
+  "egrPoints": 7212.63,
+  "avgScore": 74.64,
+  "avgToCR": 71.99,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "5",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 72,
+      "r2": 67,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 733.08
+    },
     {
       "eventId": "11670",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:56.173Z",
+  "scrapedAt": "2026-12-07T19:09:21.779Z",
   "url": "https://www.europeangolfrankings.com/players/39982"
 }

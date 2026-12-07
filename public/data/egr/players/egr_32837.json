@@ -8,7 +8,7 @@
   "club": "Olgiata",
   "ageGroup": "U16",
   "tournamentsPlayed": 20,
-  "egrRank": 735,
+  "egrRank": 743,
   "egrPoints": 8786.23,
   "avgScore": 74.35,
   "avgToCR": 72.34,
@@ -26,6 +26,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 578.12
+    },
+    {
+      "eventId": "13006",
+      "counting": false,
+      "pos": "9",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 71,
+      "r2": 81,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 315.96
     },
     {
       "eventId": "12014",
@@ -291,7 +305,8 @@
       "r2": 73,
       "r3": 75,
       "r4": null,
-      "egrPoints": 417.47
+      "egrPoints": 417.47,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -310,6 +325,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:26:05.137Z",
+  "scrapedAt": "2026-12-07T19:05:30.465Z",
   "url": "https://www.europeangolfrankings.com/players/32837"
 }

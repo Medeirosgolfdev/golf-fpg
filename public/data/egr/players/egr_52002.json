@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 4874,
-  "egrPoints": 657.49,
-  "avgScore": 79.94,
-  "avgToCR": 79.19,
+  "tournamentsPlayed": 8,
+  "egrRank": 4653,
+  "egrPoints": 751.1,
+  "avgScore": 80.75,
+  "avgToCR": 79.91,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "41",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 86,
+      "r2": 81,
+      "r3": 88,
+      "r4": null,
+      "egrPoints": 93.61
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "45",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 84,
+      "r2": 88,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -129,6 +157,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:12.972Z",
+  "scrapedAt": "2026-12-07T19:15:06.885Z",
   "url": "https://www.europeangolfrankings.com/players/52002"
 }

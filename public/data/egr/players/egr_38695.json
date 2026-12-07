@@ -7,12 +7,40 @@
   "country": "Scotland",
   "club": "Royal Burgess",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 4383,
-  "egrPoints": 830.38,
-  "avgScore": 79.65,
-  "avgToCR": 78.42,
+  "tournamentsPlayed": 10,
+  "egrRank": 2828,
+  "egrPoints": 1844.95,
+  "avgScore": 79,
+  "avgToCR": 77.87,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "41",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 80,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 308.65
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "31",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 76,
+      "r2": 72,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 705.92
+    },
     {
       "eventId": "12282",
       "counting": true,
@@ -29,7 +57,7 @@
     },
     {
       "eventId": "12882",
-      "counting": true,
+      "counting": false,
       "pos": "182",
       "event": "Scottish Men's Amateur Championship (Closed) 2026",
       "venue": "Royal Aberdeen Golf Club",
@@ -142,6 +170,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:29.290Z",
+  "scrapedAt": "2026-12-07T19:08:45.879Z",
   "url": "https://www.europeangolfrankings.com/players/38695"
 }

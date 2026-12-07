@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Copthorne",
   "ageGroup": "U18",
-  "tournamentsPlayed": 7,
-  "egrRank": 1505,
-  "egrPoints": 4361.25,
-  "avgScore": 76.89,
-  "avgToCR": 75.53,
+  "tournamentsPlayed": 9,
+  "egrRank": 1317,
+  "egrPoints": 5115.21,
+  "avgScore": 76.67,
+  "avgToCR": 75.15,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "24",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 78,
+      "r2": 75,
+      "r3": 69,
+      "r4": null,
+      "egrPoints": 366.54
+    },
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "16",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 73,
+      "r2": 77,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 387.42
+    },
     {
       "eventId": "11810",
       "counting": true,
@@ -113,6 +141,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:35:38.072Z",
+  "scrapedAt": "2026-12-07T19:18:28.055Z",
   "url": "https://www.europeangolfrankings.com/players/56820"
 }

@@ -1,18 +1,32 @@
 {
   "id": "38118",
-  "egrId": "MITA38118",
+  "egrId": "MXXX38118",
   "name": "Daniel Corapi",
   "lastName": "CORAPI",
   "firstName": "Daniel",
-  "country": "Italy",
+  "country": null,
   "club": "Firenze Ugolino",
   "ageGroup": "U18",
   "tournamentsPlayed": 7,
-  "egrRank": 4732,
-  "egrPoints": 702.27,
-  "avgScore": 79.44,
-  "avgToCR": 78.94,
+  "egrRank": 4060,
+  "egrPoints": 980.44,
+  "avgScore": 79.06,
+  "avgToCR": 78.41,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "28",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 83,
+      "r2": 77,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 176.13
+    },
     {
       "eventId": "12010",
       "counting": true,
@@ -40,6 +54,20 @@
       "r3": 77,
       "r4": null,
       "egrPoints": 118.86
+    },
+    {
+      "eventId": "12998",
+      "counting": true,
+      "pos": "9",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 75,
+      "r2": 77,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 271.85
     },
     {
       "eventId": "11911",
@@ -95,7 +123,8 @@
       "r2": 76,
       "r3": 79,
       "r4": null,
-      "egrPoints": 169.81
+      "egrPoints": 169.81,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -109,10 +138,11 @@
       "r2": 85,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:08.378Z",
+  "scrapedAt": "2026-12-07T19:08:18.274Z",
   "url": "https://www.europeangolfrankings.com/players/38118"
 }

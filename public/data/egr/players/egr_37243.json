@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Mandria",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 1617,
-  "egrPoints": 3968.22,
-  "avgScore": 75.67,
-  "avgToCR": 74.32,
+  "tournamentsPlayed": 10,
+  "egrRank": 1579,
+  "egrPoints": 4175.52,
+  "avgScore": 75.52,
+  "avgToCR": 74.21,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "19",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 72,
+      "r2": 84,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 207.3
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "11895",
-      "counting": true,
+      "counting": false,
       "pos": "69",
       "event": "Coppa d'Oro Mario Camicia 2026",
       "venue": "San Domenico Golf",
@@ -201,6 +215,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:27:47.150Z",
+  "scrapedAt": "2026-12-07T19:07:49.132Z",
   "url": "https://www.europeangolfrankings.com/players/37243"
 }

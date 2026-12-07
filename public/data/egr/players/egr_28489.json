@@ -8,11 +8,25 @@
   "club": "Royal Park Roveri",
   "ageGroup": "U18",
   "tournamentsPlayed": 20,
-  "egrRank": 108,
-  "egrPoints": 25169.9,
-  "avgScore": 70.67,
-  "avgToCR": 67.99,
+  "egrRank": 107,
+  "egrPoints": 25264.7,
+  "avgScore": 70.2,
+  "avgToCR": 67.8,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": false,
+      "pos": "3",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 68,
+      "r2": 73,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 752.1
+    },
     {
       "eventId": "12023",
       "counting": false,
@@ -26,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 1122.94
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "1",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 70,
+      "r2": 67,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 1454.2
     },
     {
       "eventId": "12014",
@@ -225,7 +253,7 @@
     },
     {
       "eventId": "11901",
-      "counting": true,
+      "counting": false,
       "pos": "19",
       "event": "Italian National Closed Match Play Championships (Trofeo Giuseppe Silva) 2026",
       "venue": "Golf & CC Le Pavoniere",
@@ -277,7 +305,8 @@
       "r2": 71,
       "r3": 72,
       "r4": null,
-      "egrPoints": 548.63
+      "egrPoints": 548.63,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -291,7 +320,8 @@
       "r2": 85,
       "r3": 76,
       "r4": null,
-      "egrPoints": 297.95
+      "egrPoints": 297.95,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -340,6 +370,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:23:56.129Z",
+  "scrapedAt": "2026-12-07T19:02:36.930Z",
   "url": "https://www.europeangolfrankings.com/players/28489"
 }

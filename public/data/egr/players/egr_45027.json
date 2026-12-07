@@ -7,12 +7,54 @@
   "country": "England",
   "club": "Erewash Valley",
   "ageGroup": "U16",
-  "tournamentsPlayed": 4,
-  "egrRank": 3144,
-  "egrPoints": 1501.33,
-  "avgScore": 79.86,
-  "avgToCR": 79.4,
+  "tournamentsPlayed": 7,
+  "egrRank": 2964,
+  "egrPoints": 1722.58,
+  "avgScore": 78.83,
+  "avgToCR": 78.14,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "12",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 77,
+      "r2": 72,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 255.91
+    },
+    {
+      "eventId": "12984",
+      "counting": true,
+      "pos": "11",
+      "event": "European Winter Series #1 (Toro Tour) 2026",
+      "venue": "Azata Golf",
+      "country": "Spain",
+      "startDateRaw": "19. Nov 26",
+      "r1": 75,
+      "r2": 78,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 102.56
+    },
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "38",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 80,
+      "r2": 77,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 118.69
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -71,6 +113,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:32.038Z",
+  "scrapedAt": "2026-12-07T19:11:30.562Z",
   "url": "https://www.europeangolfrankings.com/players/45027"
 }

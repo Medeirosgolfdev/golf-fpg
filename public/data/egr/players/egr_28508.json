@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Monticello",
   "ageGroup": "U21",
-  "tournamentsPlayed": 16,
-  "egrRank": 1073,
+  "tournamentsPlayed": 17,
+  "egrRank": 1090,
   "egrPoints": 6189.48,
   "avgScore": 75.92,
   "avgToCR": 74.01,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "42",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 80,
+      "r2": 86,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 50.85
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -299,6 +313,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:23:57.394Z",
+  "scrapedAt": "2026-12-07T19:02:38.283Z",
   "url": "https://www.europeangolfrankings.com/players/28508"
 }

@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Saint Donal",
   "ageGroup": "U21",
-  "tournamentsPlayed": 3,
-  "egrRank": 2152,
-  "egrPoints": 2685.7,
-  "avgScore": 74.56,
-  "avgToCR": 74.56,
+  "tournamentsPlayed": 5,
+  "egrRank": 1535,
+  "egrPoints": 4325.91,
+  "avgScore": 74.07,
+  "avgToCR": 74.33,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "25",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 75,
+      "r2": 75,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 972.35
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "9",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 73,
+      "r2": 73,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 667.86
+    },
     {
       "eventId": "12208",
       "counting": true,
@@ -57,6 +85,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:25:06.199Z",
+  "scrapedAt": "2026-12-07T19:04:10.148Z",
   "url": "https://www.europeangolfrankings.com/players/30573"
 }

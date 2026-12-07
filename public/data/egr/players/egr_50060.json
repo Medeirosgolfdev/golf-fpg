@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Burhill",
   "ageGroup": "U18",
-  "tournamentsPlayed": 9,
-  "egrRank": 790,
+  "tournamentsPlayed": 10,
+  "egrRank": 798,
   "egrPoints": 8247.86,
   "avgScore": 74.91,
   "avgToCR": 73.92,
   "events": [
+    {
+      "eventId": "12904",
+      "counting": false,
+      "pos": "10",
+      "event": "Loretto Junior Golf Tour Masters Open 2026",
+      "venue": "Gullane No.2/3",
+      "country": "Scotland",
+      "startDateRaw": "27. Oct 26",
+      "r1": 79,
+      "r2": 71,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 118.63
+    },
     {
       "eventId": "12647",
       "counting": true,
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:32:28.347Z",
+  "scrapedAt": "2026-12-07T19:14:06.377Z",
   "url": "https://www.europeangolfrankings.com/players/50060"
 }

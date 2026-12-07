@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Nairn",
   "ageGroup": "U14",
-  "tournamentsPlayed": 8,
-  "egrRank": 5100,
+  "tournamentsPlayed": 9,
+  "egrRank": 5274,
   "egrPoints": 573.66,
-  "avgScore": 85.35,
-  "avgToCR": 85.18,
+  "avgScore": 84.15,
+  "avgToCR": 84.02,
   "events": [
+    {
+      "eventId": "11723",
+      "counting": true,
+      "pos": "27",
+      "event": "Junior Tour Baberton Boys 2026",
+      "venue": "Baberton GC",
+      "country": "Scotland",
+      "startDateRaw": "19. Sep 26",
+      "r1": 79,
+      "r2": 86,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11721",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "11717",
-      "counting": true,
+      "counting": false,
       "pos": "54",
       "event": "Junior Tour Hilton Park Boys 2026",
       "venue": "Hilton Park GC",
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-09-18T21:56:14.275Z",
+  "scrapedAt": "2026-12-07T19:19:57.558Z",
   "url": "https://www.europeangolfrankings.com/players/59411"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Fronde",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 547,
+  "tournamentsPlayed": 17,
+  "egrRank": 554,
   "egrPoints": 3450.63,
   "avgScore": 77.45,
   "avgToCR": 74.36,
   "events": [
+    {
+      "eventId": "12030",
+      "counting": false,
+      "pos": "8",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 80,
+      "r2": 76,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 30.02
+    },
     {
       "eventId": "12025",
       "counting": true,
@@ -269,6 +283,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:50.204Z",
+  "scrapedAt": "2026-12-07T19:10:35.267Z",
   "url": "https://www.europeangolfrankings.com/players/43071"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Valescure",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 8,
-  "egrRank": 722,
-  "egrPoints": 8879.33,
-  "avgScore": 73.72,
-  "avgToCR": 73.18,
+  "tournamentsPlayed": 9,
+  "egrRank": 470,
+  "egrPoints": 11518,
+  "avgScore": 73.24,
+  "avgToCR": 72.62,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "4",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 66,
+      "r2": 75,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 2638.63
+    },
     {
       "eventId": "12215",
       "counting": true,
@@ -157,6 +171,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:59.085Z",
+  "scrapedAt": "2026-12-07T18:58:44.262Z",
   "url": "https://www.europeangolfrankings.com/players/21633"
 }

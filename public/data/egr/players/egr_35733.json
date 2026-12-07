@@ -8,11 +8,25 @@
   "club": "Jumeirah",
   "ageGroup": "U16",
   "tournamentsPlayed": 4,
-  "egrRank": 1055,
-  "egrPoints": 6271.74,
-  "avgScore": 73.73,
-  "avgToCR": 71.7,
+  "egrRank": 993,
+  "egrPoints": 6733.4,
+  "avgScore": 73.27,
+  "avgToCR": 71.3,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "8",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 71,
+      "r2": 70,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 623.39
+    },
     {
       "eventId": "12282",
       "counting": true,
@@ -67,10 +81,11 @@
       "r2": 73,
       "r3": 71,
       "r4": null,
-      "egrPoints": 161.73
+      "egrPoints": 161.73,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:27:09.044Z",
+  "scrapedAt": "2026-12-07T19:06:57.601Z",
   "url": "https://www.europeangolfrankings.com/players/35733"
 }

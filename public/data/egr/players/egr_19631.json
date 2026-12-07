@@ -7,12 +7,40 @@
   "country": "Ireland",
   "club": "Kinsale",
   "ageGroup": "U25",
-  "tournamentsPlayed": 14,
+  "tournamentsPlayed": 16,
   "egrRank": 204,
   "egrPoints": 18841.1,
   "avgScore": 73,
   "avgToCR": 70.68,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": false,
+      "pos": "19",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 75,
+      "r2": 70,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 245.49
+    },
+    {
+      "eventId": "12979",
+      "counting": false,
+      "pos": "14",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 71,
+      "r2": 74,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 635.8
+    },
     {
       "eventId": "11673",
       "counting": true,
@@ -226,6 +254,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:20:24.249Z",
+  "scrapedAt": "2026-12-07T18:57:59.018Z",
   "url": "https://www.europeangolfrankings.com/players/19631"
 }

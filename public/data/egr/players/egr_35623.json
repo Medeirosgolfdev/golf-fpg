@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Lyon",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 7208,
+  "tournamentsPlayed": 9,
+  "egrRank": 7276,
   "egrPoints": 230.56,
-  "avgScore": 86.73,
-  "avgToCR": 85.83,
+  "avgScore": 86,
+  "avgToCR": 85.21,
   "events": [
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "56",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 82,
+      "r2": 82,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12181",
       "counting": true,
@@ -142,6 +156,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:06.061Z",
+  "scrapedAt": "2026-12-07T19:06:53.519Z",
   "url": "https://www.europeangolfrankings.com/players/35623"
 }

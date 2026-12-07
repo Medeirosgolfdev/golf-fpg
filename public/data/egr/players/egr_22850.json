@@ -7,12 +7,40 @@
   "country": "Ireland",
   "club": "Edmondstown",
   "ageGroup": "U25",
-  "tournamentsPlayed": 15,
-  "egrRank": 113,
-  "egrPoints": 24701.7,
-  "avgScore": 72.26,
-  "avgToCR": 69.41,
+  "tournamentsPlayed": 17,
+  "egrRank": 89,
+  "egrPoints": 27408.8,
+  "avgScore": 71.27,
+  "avgToCR": 68.59,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "2",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 67,
+      "r2": 66,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 1758.75
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "1",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 68,
+      "r2": 70,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 3554.25
+    },
     {
       "eventId": "11673",
       "counting": true,
@@ -43,7 +71,7 @@
     },
     {
       "eventId": "11846",
-      "counting": true,
+      "counting": false,
       "pos": "92",
       "event": "South of Ireland Amateur Open Championship 2026",
       "venue": "Lahinch Golf Club",
@@ -155,7 +183,7 @@
     },
     {
       "eventId": "11849",
-      "counting": true,
+      "counting": false,
       "pos": "39",
       "event": "West of Ireland Men's Amateur Open Championship 2026",
       "venue": "County Sligo (Rosses Point)",
@@ -240,6 +268,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:21:28.694Z",
+  "scrapedAt": "2026-12-07T18:59:22.296Z",
   "url": "https://www.europeangolfrankings.com/players/22850"
 }

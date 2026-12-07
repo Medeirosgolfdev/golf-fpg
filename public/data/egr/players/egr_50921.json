@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1163,
-  "egrPoints": 1097.96,
-  "avgScore": 81.15,
-  "avgToCR": 78.25,
+  "tournamentsPlayed": 11,
+  "egrRank": 1057,
+  "egrPoints": 1344.68,
+  "avgScore": 80.65,
+  "avgToCR": 77.87,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": true,
+      "pos": "3",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 74,
+      "r2": 80,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 300.3
+    },
+    {
+      "eventId": "12972",
+      "counting": false,
+      "pos": "10",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 83,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 22.43
+    },
     {
       "eventId": "12017",
       "counting": true,
@@ -43,7 +71,7 @@
     },
     {
       "eventId": "11991",
-      "counting": true,
+      "counting": false,
       "pos": "12",
       "event": "24th Trofeo Citta Di Lignano Sabbiadoro 2026",
       "venue": "Golf Club Lignano",
@@ -156,6 +184,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:48.760Z",
+  "scrapedAt": "2026-12-07T19:14:34.511Z",
   "url": "https://www.europeangolfrankings.com/players/50921"
 }

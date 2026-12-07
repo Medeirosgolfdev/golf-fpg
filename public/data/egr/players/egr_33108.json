@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Palmola",
   "ageGroup": "U21",
-  "tournamentsPlayed": 11,
-  "egrRank": 712,
-  "egrPoints": 8999.13,
-  "avgScore": 74.19,
-  "avgToCR": 73.33,
+  "tournamentsPlayed": 12,
+  "egrRank": 580,
+  "egrPoints": 10230.7,
+  "avgScore": 72.54,
+  "avgToCR": 71.9,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 69,
+      "r2": 73,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 1344.16
+    },
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 75,
+      "r2": 70,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 582.75
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -127,7 +155,7 @@
     },
     {
       "eventId": "12042",
-      "counting": true,
+      "counting": false,
       "pos": "38",
       "event": "41ème Grand Prix de Campagne 2026",
       "venue": "Golf de Nîmes Campagne",
@@ -165,7 +193,8 @@
       "r2": 85,
       "r3": 74,
       "r4": null,
-      "egrPoints": 376.21
+      "egrPoints": 376.21,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -184,6 +213,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:13.680Z",
+  "scrapedAt": "2026-12-07T19:05:42.073Z",
   "url": "https://www.europeangolfrankings.com/players/33108"
 }

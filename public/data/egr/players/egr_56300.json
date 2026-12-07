@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Bury St Edmunds",
   "ageGroup": "U16",
-  "tournamentsPlayed": 1,
-  "egrRank": 8494,
+  "tournamentsPlayed": 2,
+  "egrRank": 8578,
   "egrPoints": 117.67,
-  "avgScore": 77.33,
-  "avgToCR": 77.43,
+  "avgScore": 79.17,
+  "avgToCR": 78.57,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "47",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 84,
+      "r2": 79,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11702",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:35:20.845Z",
+  "scrapedAt": "2026-12-07T19:18:04.327Z",
   "url": "https://www.europeangolfrankings.com/players/56300"
 }

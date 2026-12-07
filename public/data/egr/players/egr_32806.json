@@ -7,11 +7,11 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 1026,
-  "egrPoints": 1404.96,
-  "avgScore": 81.68,
-  "avgToCR": 78.17,
+  "tournamentsPlayed": 10,
+  "egrRank": 1060,
+  "egrPoints": 1341.31,
+  "avgScore": 82.1,
+  "avgToCR": 78.9,
   "events": [
     {
       "eventId": "12025",
@@ -57,7 +57,7 @@
     },
     {
       "eventId": "11981",
-      "counting": false,
+      "counting": true,
       "pos": "21",
       "event": "Trofeo Citta' Di Treviso 2026",
       "venue": "Golf Villa Condulmer",
@@ -165,7 +165,8 @@
       "r2": 81,
       "r3": 79,
       "r4": null,
-      "egrPoints": 63.65
+      "egrPoints": 63.65,
+      "_mantido": true
     },
     {
       "eventId": "10228",
@@ -184,6 +185,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:03.319Z",
+  "scrapedAt": "2026-12-07T19:05:28.165Z",
   "url": "https://www.europeangolfrankings.com/players/32806"
 }

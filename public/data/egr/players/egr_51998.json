@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Royal Park Roveri",
   "ageGroup": "U16",
-  "tournamentsPlayed": 9,
-  "egrRank": 4297,
-  "egrPoints": 863.7,
-  "avgScore": 80.45,
-  "avgToCR": 80.33,
+  "tournamentsPlayed": 11,
+  "egrRank": 3753,
+  "egrPoints": 1125.86,
+  "avgScore": 79.62,
+  "avgToCR": 79.56,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "26",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 81,
+      "r2": 81,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 133.72
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "21",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 80,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 128.44
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "11937",
-      "counting": true,
+      "counting": false,
       "pos": "56",
       "event": "Cittá Di Carmagnola 2026",
       "venue": "Golf Club \"La Margherita\"",
@@ -127,7 +155,7 @@
     },
     {
       "eventId": "11915",
-      "counting": true,
+      "counting": false,
       "pos": "74",
       "event": "Trofeo Gianluca 2026",
       "venue": "Circolo Golf Torino La Mandria",
@@ -141,6 +169,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:12.673Z",
+  "scrapedAt": "2026-12-07T19:15:06.515Z",
   "url": "https://www.europeangolfrankings.com/players/51998"
 }

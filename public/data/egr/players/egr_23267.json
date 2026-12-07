@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Wentworth",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 6,
-  "egrRank": 4263,
-  "egrPoints": 878.21,
-  "avgScore": 78.46,
-  "avgToCR": 75.85,
+  "tournamentsPlayed": 7,
+  "egrRank": 2970,
+  "egrPoints": 1715.46,
+  "avgScore": 77.94,
+  "avgToCR": 75.56,
   "events": [
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "24",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 75,
+      "r2": 72,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 837.25
+    },
     {
       "eventId": "11814",
       "counting": true,
@@ -114,6 +128,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:21:39.106Z",
+  "scrapedAt": "2026-12-07T18:59:35.434Z",
   "url": "https://www.europeangolfrankings.com/players/23267"
 }

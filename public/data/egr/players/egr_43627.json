@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U21",
-  "tournamentsPlayed": 6,
-  "egrRank": 3012,
-  "egrPoints": 1644.86,
-  "avgScore": 77.88,
-  "avgToCR": 75.98,
+  "tournamentsPlayed": 8,
+  "egrRank": 2871,
+  "egrPoints": 1801.61,
+  "avgScore": 78.45,
+  "avgToCR": 76.3,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "39",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 85,
+      "r2": 79,
+      "r3": 87,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "36",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 84,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 105.9
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -114,6 +142,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:30:00.612Z",
+  "scrapedAt": "2026-12-07T19:10:48.237Z",
   "url": "https://www.europeangolfrankings.com/players/43627"
 }

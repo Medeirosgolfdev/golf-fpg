@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Bastide Salette",
   "ageGroup": "U14",
-  "tournamentsPlayed": 5,
-  "egrRank": 1537,
-  "egrPoints": 591.34,
-  "avgScore": 81.08,
-  "avgToCR": 79.27,
+  "tournamentsPlayed": 6,
+  "egrRank": 1436,
+  "egrPoints": 705.84,
+  "avgScore": 80.93,
+  "avgToCR": 79.78,
   "events": [
+    {
+      "eventId": "12233",
+      "counting": true,
+      "pos": "6",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 80,
+      "r2": 78,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 114.5
+    },
     {
       "eventId": "12216",
       "counting": true,
@@ -100,6 +114,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:44.938Z",
+  "scrapedAt": "2026-12-07T19:14:28.146Z",
   "url": "https://www.europeangolfrankings.com/players/50632"
 }

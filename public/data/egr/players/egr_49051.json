@@ -7,8 +7,8 @@
   "country": "Italy",
   "club": "Villa Condulmer",
   "ageGroup": "U14",
-  "tournamentsPlayed": 18,
-  "egrRank": 792,
+  "tournamentsPlayed": 19,
+  "egrRank": 798,
   "egrPoints": 2152.59,
   "avgScore": 78.19,
   "avgToCR": 75.71,
@@ -196,6 +196,20 @@
       "egrPoints": 0
     },
     {
+      "eventId": "13003",
+      "counting": true,
+      "pos": "3",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 75,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 401.75
+    },
+    {
       "eventId": "11918",
       "counting": false,
       "pos": "31",
@@ -211,7 +225,7 @@
     },
     {
       "eventId": "11916",
-      "counting": true,
+      "counting": false,
       "pos": "9",
       "event": "Trofeo Gianluca 2026",
       "venue": "Circolo Golf Torino La Mandria",
@@ -312,6 +326,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:53.731Z",
+  "scrapedAt": "2026-12-07T19:13:19.692Z",
   "url": "https://www.europeangolfrankings.com/players/49051"
 }

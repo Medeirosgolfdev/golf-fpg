@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Professional",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 2,
+  "tournamentsPlayed": 4,
   "egrRank": null,
   "egrPoints": 0,
-  "avgScore": 84,
-  "avgToCR": 82.18,
+  "avgScore": 83.88,
+  "avgToCR": 82.44,
   "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "27",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 83,
+      "r2": 76,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12984",
+      "counting": true,
+      "pos": "22",
+      "event": "European Winter Series #1 (Toro Tour) 2026",
+      "venue": "Azata Golf",
+      "country": "Spain",
+      "startDateRaw": "19. Nov 26",
+      "r1": 84,
+      "r2": 86,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11400",
       "counting": true,
@@ -43,6 +71,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:19:14.601Z",
+  "scrapedAt": "2026-12-07T18:56:27.034Z",
   "url": "https://www.europeangolfrankings.com/players/12136"
 }

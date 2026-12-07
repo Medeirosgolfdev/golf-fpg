@@ -8,11 +8,25 @@
   "club": "Toulouse",
   "ageGroup": "U16",
   "tournamentsPlayed": 17,
-  "egrRank": 390,
+  "egrRank": 395,
   "egrPoints": 12892.7,
   "avgScore": 72.41,
   "avgToCR": 72.24,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "67",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 81,
+      "r2": 76,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "11797",
-      "counting": false,
+      "counting": true,
       "pos": "77",
       "event": "Fairhaven Trophies 2026",
       "venue": "Fairhaven Golf Club",
@@ -249,7 +263,8 @@
       "r2": 69,
       "r3": 69,
       "r4": null,
-      "egrPoints": 2514.32
+      "egrPoints": 2514.32,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -283,6 +298,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:04.257Z",
+  "scrapedAt": "2026-12-07T19:09:32.349Z",
   "url": "https://www.europeangolfrankings.com/players/40352"
 }

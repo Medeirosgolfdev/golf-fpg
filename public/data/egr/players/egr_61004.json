@@ -6,13 +6,27 @@
   "firstName": "Arthur",
   "country": "Romania",
   "club": "RGF",
-  "ageGroup": "Adult",
-  "tournamentsPlayed": 1,
-  "egrRank": 5820,
-  "egrPoints": 438.48,
-  "avgScore": 80.33,
-  "avgToCR": 79.03,
+  "ageGroup": "U16",
+  "tournamentsPlayed": 2,
+  "egrRank": 4111,
+  "egrPoints": 957.52,
+  "avgScore": 77,
+  "avgToCR": 75,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "15",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 76,
+      "r2": 72,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 519.04
+    },
     {
       "eventId": "12119",
       "counting": true,
@@ -28,7 +42,7 @@
       "egrPoints": 438.48
     }
   ],
-  "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:37:27.734Z",
+  "ageNum": 16,
+  "scrapedAt": "2026-12-07T19:21:03.742Z",
   "url": "https://www.europeangolfrankings.com/players/61004"
 }

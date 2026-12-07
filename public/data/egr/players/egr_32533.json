@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Molinetto",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 1727,
-  "egrPoints": 3670.51,
-  "avgScore": 75.32,
-  "avgToCR": 74.22,
+  "tournamentsPlayed": 12,
+  "egrRank": 1721,
+  "egrPoints": 3742.71,
+  "avgScore": 75.18,
+  "avgToCR": 74.39,
   "events": [
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "7",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 75,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 221.06
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "11931",
-      "counting": true,
+      "counting": false,
       "pos": "60",
       "event": "LXX Gran Premio Cittá Di Milano Trofeo Gianni Albertini 2026",
       "venue": "Golf Club Milano",
@@ -214,6 +228,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:25:56.092Z",
+  "scrapedAt": "2026-12-07T19:05:18.676Z",
   "url": "https://www.europeangolfrankings.com/players/32533"
 }

@@ -7,12 +7,26 @@
   "country": "France",
   "club": "La Pree La Rochelle",
   "ageGroup": "U18",
-  "tournamentsPlayed": 5,
-  "egrRank": 2499,
-  "egrPoints": 2195.7,
-  "avgScore": 75.69,
-  "avgToCR": 75.38,
+  "tournamentsPlayed": 6,
+  "egrRank": 2168,
+  "egrPoints": 2697.31,
+  "avgScore": 75.5,
+  "avgToCR": 75.21,
   "events": [
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "16",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 69,
+      "r2": 81,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 501.61
+    },
     {
       "eventId": "12175",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:07.235Z",
+  "scrapedAt": "2026-12-07T19:12:17.655Z",
   "url": "https://www.europeangolfrankings.com/players/46740"
 }

@@ -7,12 +7,26 @@
   "country": "England",
   "club": "The Oaks",
   "ageGroup": "U14",
-  "tournamentsPlayed": 2,
-  "egrRank": 3945,
-  "egrPoints": 1010.12,
-  "avgScore": 79,
-  "avgToCR": 77.45,
+  "tournamentsPlayed": 3,
+  "egrRank": 3605,
+  "egrPoints": 1209.43,
+  "avgScore": 78.71,
+  "avgToCR": 77.27,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "33",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 80,
+      "r2": 76,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 199.31
+    },
     {
       "eventId": "11778",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:35:20.499Z",
+  "scrapedAt": "2026-12-07T19:18:03.853Z",
   "url": "https://www.europeangolfrankings.com/players/56294"
 }

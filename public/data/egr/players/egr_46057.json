@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Colombera",
   "ageGroup": "U18",
-  "tournamentsPlayed": 20,
-  "egrRank": 1357,
-  "egrPoints": 4850.56,
-  "avgScore": 75.65,
-  "avgToCR": 74.31,
+  "tournamentsPlayed": 22,
+  "egrRank": 1369,
+  "egrPoints": 4876.97,
+  "avgScore": 76.04,
+  "avgToCR": 74.61,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "11",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 79,
+      "r2": 77,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 428.8
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "21",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 201.19
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11986",
-      "counting": true,
+      "counting": false,
       "pos": "11",
       "event": "Mattone d'Oro 2026",
       "venue": "Golf Club Bergamo L'Albenza",
@@ -370,6 +398,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:54.419Z",
+  "scrapedAt": "2026-12-07T19:12:00.556Z",
   "url": "https://www.europeangolfrankings.com/players/46057"
 }

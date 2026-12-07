@@ -56,6 +56,20 @@
       "egrPoints": 2955.23
     },
     {
+      "eventId": "12997",
+      "counting": false,
+      "pos": "3",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 70,
+      "r2": 71,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 506.73
+    },
+    {
       "eventId": "11778",
       "counting": true,
       "pos": "2",
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "12129",
-      "counting": false,
+      "counting": true,
       "pos": "7",
       "event": "Grand Prix du Stade Français 2026",
       "venue": "Golf du Stade Francais Courson",
@@ -249,7 +263,8 @@
       "r2": 71,
       "r3": 71,
       "r4": null,
-      "egrPoints": 1103.85
+      "egrPoints": 1103.85,
+      "_mantido": true
     },
     {
       "eventId": "11449",
@@ -283,6 +298,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:56.745Z",
+  "scrapedAt": "2026-12-07T19:13:23.671Z",
   "url": "https://www.europeangolfrankings.com/players/49110"
 }

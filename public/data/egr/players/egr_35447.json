@@ -7,11 +7,11 @@
   "country": "Sweden",
   "club": null,
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
+  "tournamentsPlayed": 13,
   "egrRank": 112,
-  "egrPoints": 24770,
-  "avgScore": 70.7,
-  "avgToCR": 69.3,
+  "egrPoints": 24721,
+  "avgScore": 71.09,
+  "avgToCR": 69.78,
   "events": [
     {
       "eventId": "11673",
@@ -85,7 +85,7 @@
     },
     {
       "eventId": "12630",
-      "counting": false,
+      "counting": true,
       "pos": "53",
       "event": "European Boys' Team Championship (Jean-Louis Dupont Trophy) 2026",
       "venue": "Barceló Montecastillo Golf",
@@ -207,7 +207,8 @@
       "r2": 69,
       "r3": 64,
       "r4": null,
-      "egrPoints": 1576.88
+      "egrPoints": 1576.88,
+      "_mantido": true
     },
     {
       "eventId": "10820",
@@ -226,6 +227,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:01.265Z",
+  "scrapedAt": "2026-12-07T19:06:47.220Z",
   "url": "https://www.europeangolfrankings.com/players/35447"
 }

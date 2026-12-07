@@ -5,14 +5,28 @@
   "lastName": "SCHWARZ",
   "firstName": "Julian",
   "country": "Germany",
-  "club": "Berlin-Wannsee",
+  "club": "Berlin Wannsee",
   "ageGroup": "U21",
-  "tournamentsPlayed": 8,
-  "egrRank": 1158,
-  "egrPoints": 5697.4,
-  "avgScore": 72.25,
-  "avgToCR": 71.05,
+  "tournamentsPlayed": 9,
+  "egrRank": 1081,
+  "egrPoints": 6237.96,
+  "avgScore": 72,
+  "avgToCR": 71.08,
   "events": [
+    {
+      "eventId": "12983",
+      "counting": true,
+      "pos": "2",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 69,
+      "r2": 70,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 540.56
+    },
     {
       "eventId": "12936",
       "counting": true,
@@ -157,6 +171,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:22:28.530Z",
+  "scrapedAt": "2026-12-07T19:00:41.031Z",
   "url": "https://www.europeangolfrankings.com/players/25464"
 }

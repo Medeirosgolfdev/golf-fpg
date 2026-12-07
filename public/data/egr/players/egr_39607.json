@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Dinard",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 584,
-  "egrPoints": 10068,
-  "avgScore": 74.29,
+  "tournamentsPlayed": 12,
+  "egrRank": 554,
+  "egrPoints": 10467.2,
+  "avgScore": 74.21,
   "avgToCR": 72.82,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "22",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 75,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 1030.18
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -73,8 +87,8 @@
       "eventId": "12153",
       "counting": true,
       "pos": "18",
-      "event": "Grand Prix de la Baule 2026",
-      "venue": "Golf International Barriere la Baule (Rouge)",
+      "event": "Grand Prix de La Baule 2026",
+      "venue": "Golf International Barriere La Baule (Rouge)",
       "country": "France",
       "startDateRaw": "24. Jul 26",
       "r1": 76,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "12101",
-      "counting": true,
+      "counting": false,
       "pos": "25",
       "event": "Grand Prix de Rennes 2026",
       "venue": "Golf Bluegreen Rennes/Saint-Jacques",
@@ -199,6 +213,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:51.534Z",
+  "scrapedAt": "2026-12-07T19:09:15.619Z",
   "url": "https://www.europeangolfrankings.com/players/39607"
 }

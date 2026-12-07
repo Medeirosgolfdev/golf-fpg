@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Carton House",
   "ageGroup": "U21",
-  "tournamentsPlayed": 3,
-  "egrRank": 5532,
+  "tournamentsPlayed": 4,
+  "egrRank": 5583,
   "egrPoints": 501.79,
-  "avgScore": 78.29,
-  "avgToCR": 75.91,
+  "avgScore": 77.78,
+  "avgToCR": 75.37,
   "events": [
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "49",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 79,
+      "r2": 77,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11859",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:25:42.369Z",
+  "scrapedAt": "2026-12-07T19:04:59.681Z",
   "url": "https://www.europeangolfrankings.com/players/32049"
 }

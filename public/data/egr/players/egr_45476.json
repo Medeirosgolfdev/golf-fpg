@@ -1,18 +1,32 @@
 {
   "id": "45476",
   "egrId": "MWAL45476",
-  "name": "Dan (Wales) Rowley",
+  "name": "Dan (WALES) Rowley",
   "lastName": "ROWLEY",
-  "firstName": "Dan (Wales)",
+  "firstName": "Dan (WALES)",
   "country": "Wales",
   "club": "Creigiau",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 1492,
-  "egrPoints": 4406.72,
-  "avgScore": 76.79,
-  "avgToCR": 76.24,
+  "tournamentsPlayed": 12,
+  "egrRank": 1415,
+  "egrPoints": 4727.64,
+  "avgScore": 76.75,
+  "avgToCR": 76.1,
   "events": [
+    {
+      "eventId": "12652",
+      "counting": true,
+      "pos": "13",
+      "event": "Faldo Junior Tour (England-Moortown) 2026",
+      "venue": "Moortown Golf Club",
+      "country": "England",
+      "startDateRaw": "27. Oct 26",
+      "r1": 78,
+      "r2": 74,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 461.32
+    },
     {
       "eventId": "12621",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "11587",
-      "counting": true,
+      "counting": false,
       "pos": "5",
       "event": "SGF Central Masters 2026",
       "venue": "Tulliallan GC",
@@ -184,6 +198,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:41.231Z",
+  "scrapedAt": "2026-12-07T19:11:42.765Z",
   "url": "https://www.europeangolfrankings.com/players/45476"
 }

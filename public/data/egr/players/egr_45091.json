@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Droitwich",
   "ageGroup": "U18",
-  "tournamentsPlayed": 1,
-  "egrRank": 10483,
+  "tournamentsPlayed": 2,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 84,
-  "avgToCR": 82.1,
+  "avgScore": 84.17,
+  "avgToCR": 82.72,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "25",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 87,
+      "r2": 86,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12639",
       "counting": true,
@@ -44,6 +58,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:34.768Z",
+  "scrapedAt": "2026-12-07T19:11:33.849Z",
   "url": "https://www.europeangolfrankings.com/players/45091"
 }

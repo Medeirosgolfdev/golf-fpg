@@ -7,8 +7,8 @@
   "country": "Spain",
   "club": "Castiello",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 855,
+  "tournamentsPlayed": 9,
+  "egrRank": 862,
   "egrPoints": 7643.48,
   "avgScore": 74.68,
   "avgToCR": 72.48,
@@ -85,7 +85,7 @@
     },
     {
       "eventId": "12251",
-      "counting": false,
+      "counting": true,
       "pos": "73",
       "event": "Spanish National U18 Championship (Closed) 2026",
       "venue": "Golf Los Lagos",
@@ -151,10 +151,11 @@
       "r2": 77,
       "r3": 76,
       "r4": 71,
-      "egrPoints": 542.93
+      "egrPoints": 542.93,
+      "_mantido": true
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:59.425Z",
+  "scrapedAt": "2026-12-07T19:08:05.334Z",
   "url": "https://www.europeangolfrankings.com/players/37830"
 }

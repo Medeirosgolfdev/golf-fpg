@@ -7,11 +7,11 @@
   "country": "Germany",
   "club": "Frankfurt",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 1612,
-  "egrPoints": 3978.4,
-  "avgScore": 75.28,
-  "avgToCR": 75.28,
+  "tournamentsPlayed": 9,
+  "egrRank": 1705,
+  "egrPoints": 3777.83,
+  "avgScore": 76.32,
+  "avgToCR": 76.32,
   "events": [
     {
       "eventId": "12938",
@@ -113,7 +113,7 @@
     },
     {
       "eventId": "12220",
-      "counting": false,
+      "counting": true,
       "pos": "33",
       "event": "Triple A European Open 2026",
       "venue": "San Roque Golf Resort (Old)",
@@ -151,7 +151,8 @@
       "r2": 77,
       "r3": 73,
       "r4": null,
-      "egrPoints": 200.57
+      "egrPoints": 200.57,
+      "_mantido": true
     },
     {
       "eventId": "11387",
@@ -185,6 +186,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:52.617Z",
+  "scrapedAt": "2026-12-07T19:13:18.138Z",
   "url": "https://www.europeangolfrankings.com/players/48982"
 }

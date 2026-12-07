@@ -8,11 +8,25 @@
   "club": "Esery",
   "ageGroup": "U16",
   "tournamentsPlayed": 12,
-  "egrRank": 678,
-  "egrPoints": 2640.74,
-  "avgScore": 78.08,
-  "avgToCR": 76.16,
+  "egrRank": 619,
+  "egrPoints": 2977.45,
+  "avgScore": 77.67,
+  "avgToCR": 75.68,
   "events": [
+    {
+      "eventId": "12245",
+      "counting": true,
+      "pos": "2",
+      "event": "Championnat U18 Filles 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 72,
+      "r2": 80,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 432.45
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -179,10 +193,11 @@
       "r2": 73,
       "r3": 79,
       "r4": null,
-      "egrPoints": 212.66
+      "egrPoints": 212.66,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:37.903Z",
+  "scrapedAt": "2026-12-07T19:11:38.023Z",
   "url": "https://www.europeangolfrankings.com/players/45173"
 }

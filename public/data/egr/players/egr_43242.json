@@ -8,11 +8,25 @@
   "club": "West Links Junior",
   "ageGroup": "U21",
   "tournamentsPlayed": 1,
-  "egrRank": 10483,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 88,
-  "avgToCR": 87.4,
+  "avgScore": 87,
+  "avgToCR": 85.9,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "69",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 80,
+      "r2": 92,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11390",
       "counting": true,
@@ -25,10 +39,11 @@
       "r2": 88,
       "r3": 91,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:29:51.413Z",
+  "scrapedAt": "2026-12-07T19:10:37.373Z",
   "url": "https://www.europeangolfrankings.com/players/43242"
 }

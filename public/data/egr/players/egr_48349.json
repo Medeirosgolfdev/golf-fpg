@@ -7,11 +7,11 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 331,
-  "egrPoints": 5813.71,
-  "avgScore": 75.45,
-  "avgToCR": 71.67,
+  "tournamentsPlayed": 12,
+  "egrRank": 339,
+  "egrPoints": 5740.51,
+  "avgScore": 75.36,
+  "avgToCR": 71.85,
   "events": [
     {
       "eventId": "12022",
@@ -141,7 +141,7 @@
     },
     {
       "eventId": "11900",
-      "counting": false,
+      "counting": true,
       "pos": "8",
       "event": "LXVIII Leone Di San Marco 2026",
       "venue": "Circolo Golf Venezia",
@@ -193,7 +193,8 @@
       "r2": 77,
       "r3": 81,
       "r4": null,
-      "egrPoints": 207.56
+      "egrPoints": 207.56,
+      "_mantido": true
     },
     {
       "eventId": "10321",
@@ -242,6 +243,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:41.471Z",
+  "scrapedAt": "2026-12-07T19:13:03.146Z",
   "url": "https://www.europeangolfrankings.com/players/48349"
 }

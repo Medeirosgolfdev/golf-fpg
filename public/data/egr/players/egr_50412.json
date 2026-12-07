@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Lanniron Quimper",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 3423,
+  "tournamentsPlayed": 9,
+  "egrRank": 3458,
   "egrPoints": 1294.35,
-  "avgScore": 80.65,
-  "avgToCR": 79.27,
+  "avgScore": 80.5,
+  "avgToCR": 79.12,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "78",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 85,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -157,6 +171,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:36.454Z",
+  "scrapedAt": "2026-12-07T19:14:16.943Z",
   "url": "https://www.europeangolfrankings.com/players/50412"
 }

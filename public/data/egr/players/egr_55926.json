@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Guerande",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 5200,
-  "egrPoints": 575.47,
-  "avgScore": 80.71,
-  "avgToCR": 80.23,
+  "tournamentsPlayed": 4,
+  "egrRank": 4502,
+  "egrPoints": 804.17,
+  "avgScore": 79.33,
+  "avgToCR": 78.33,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "17",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 228.7
+    },
     {
       "eventId": "12960",
       "counting": true,
@@ -45,8 +59,8 @@
       "eventId": "12153",
       "counting": true,
       "pos": "38",
-      "event": "Grand Prix de la Baule 2026",
-      "venue": "Golf International Barriere la Baule (Rouge)",
+      "event": "Grand Prix de La Baule 2026",
+      "venue": "Golf International Barriere La Baule (Rouge)",
       "country": "France",
       "startDateRaw": "24. Jul 26",
       "r1": 77,
@@ -72,6 +86,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:35:07.481Z",
+  "scrapedAt": "2026-12-07T19:17:45.948Z",
   "url": "https://www.europeangolfrankings.com/players/55926"
 }

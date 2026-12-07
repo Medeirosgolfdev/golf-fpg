@@ -7,12 +7,40 @@
   "country": "Ireland",
   "club": "Tramore",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 13,
-  "egrRank": 155,
-  "egrPoints": 10878.9,
-  "avgScore": 73.46,
-  "avgToCR": 70.55,
+  "tournamentsPlayed": 15,
+  "egrRank": 146,
+  "egrPoints": 11263.1,
+  "avgScore": 72.96,
+  "avgToCR": 70.05,
   "events": [
+    {
+      "eventId": "12982",
+      "counting": true,
+      "pos": "2",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 66,
+      "r2": 68,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 764
+    },
+    {
+      "eventId": "12980",
+      "counting": false,
+      "pos": "6",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 78,
+      "r2": 73,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 257.27
+    },
     {
       "eventId": "11768",
       "counting": false,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11877",
-      "counting": true,
+      "counting": false,
       "pos": "14",
       "event": "South of Ireland Women's Amateur Open Championship 2026",
       "venue": "Lahinch Golf Club",
@@ -212,6 +240,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:12.065Z",
+  "scrapedAt": "2026-12-07T18:57:42.966Z",
   "url": "https://www.europeangolfrankings.com/players/18930"
 }

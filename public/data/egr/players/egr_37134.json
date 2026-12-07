@@ -1,19 +1,34 @@
 {
   "id": "37134",
-  "egrId": "MSWE37134",
+  "egrId": "PSWE37134",
   "name": "Walter Waineby",
   "lastName": "WAINEBY",
   "firstName": "Walter",
   "country": "Sweden",
-  "club": null,
+  "club": "Professional",
   "ageGroup": "U25",
-  "tournamentsPlayed": 0,
-  "egrRank": 10483,
+  "tournamentsPlayed": 1,
+  "egrRank": null,
   "egrPoints": 0,
   "avgScore": 0,
   "avgToCR": 0,
-  "events": [],
+  "events": [
+    {
+      "eventId": "12985",
+      "counting": true,
+      "pos": "18",
+      "event": "European Winter Series #2 (Toro Tour) 2026",
+      "venue": "Valle Romano Golf",
+      "country": "Spain",
+      "startDateRaw": "01. Dec 26",
+      "r1": 78,
+      "r2": 74,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 52.69
+    }
+  ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:27:45.349Z",
+  "scrapedAt": "2026-12-07T19:07:46.437Z",
   "url": "https://www.europeangolfrankings.com/players/37134"
 }

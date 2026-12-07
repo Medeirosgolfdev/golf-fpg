@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Asiago",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 9,
-  "egrRank": 395,
-  "egrPoints": 12706.5,
-  "avgScore": 72.46,
-  "avgToCR": 70.63,
+  "tournamentsPlayed": 11,
+  "egrRank": 362,
+  "egrPoints": 13537.6,
+  "avgScore": 71.48,
+  "avgToCR": 69.53,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "7",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 70,
+      "r2": 68,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 509.3
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "14",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 70,
+      "r2": 77,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 635.8
+    },
     {
       "eventId": "11673",
       "counting": true,
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11771",
-      "counting": true,
+      "counting": false,
       "pos": "27",
       "event": "R&A Student Series (St Andrews) 2026",
       "venue": "St Andrews (Old & Jubilee)",
@@ -127,7 +155,7 @@
     },
     {
       "eventId": "11770",
-      "counting": true,
+      "counting": false,
       "pos": "24",
       "event": "R&A Student Tour Series (Palmares) 2026",
       "venue": "Plamares Golf Resort",
@@ -156,6 +184,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:23:59.326Z",
+  "scrapedAt": "2026-12-07T19:02:41.103Z",
   "url": "https://www.europeangolfrankings.com/players/28544"
 }

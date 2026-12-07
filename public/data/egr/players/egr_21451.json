@@ -7,12 +7,26 @@
   "country": "Wales",
   "club": "Southerndown",
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 1028,
-  "egrPoints": 6419.7,
-  "avgScore": 71.8,
-  "avgToCR": 70.86,
+  "tournamentsPlayed": 3,
+  "egrRank": 879,
+  "egrPoints": 7532.7,
+  "avgScore": 71.75,
+  "avgToCR": 70.15,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "3",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 68,
+      "r2": 69,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 1113
+    },
     {
       "eventId": "11828",
       "counting": true,
@@ -43,6 +57,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:20:55.676Z",
+  "scrapedAt": "2026-12-07T18:58:39.594Z",
   "url": "https://www.europeangolfrankings.com/players/21451"
 }

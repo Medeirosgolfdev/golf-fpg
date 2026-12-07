@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Hazel Grove",
   "ageGroup": "U16",
-  "tournamentsPlayed": 4,
-  "egrRank": 2279,
-  "egrPoints": 2472.3,
-  "avgScore": 77.67,
-  "avgToCR": 77.39,
+  "tournamentsPlayed": 5,
+  "egrRank": 2245,
+  "egrPoints": 2559.54,
+  "avgScore": 76.91,
+  "avgToCR": 76.62,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "13",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 84,
+      "r2": 78,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 87.24
+    },
     {
       "eventId": "11831",
       "counting": true,
@@ -86,6 +100,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:54.943Z",
+  "scrapedAt": "2026-12-07T19:12:01.261Z",
   "url": "https://www.europeangolfrankings.com/players/46076"
 }

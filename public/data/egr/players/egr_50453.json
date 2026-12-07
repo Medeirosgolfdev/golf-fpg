@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Nimes Vacquerolles",
   "ageGroup": "U14",
-  "tournamentsPlayed": 5,
-  "egrRank": 4086,
-  "egrPoints": 945.57,
-  "avgScore": 78.4,
-  "avgToCR": 79,
+  "tournamentsPlayed": 6,
+  "egrRank": 3999,
+  "egrPoints": 1004.63,
+  "avgScore": 78.54,
+  "avgToCR": 78.54,
   "events": [
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "27",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 59.06
+    },
     {
       "eventId": "12239",
       "counting": true,
@@ -100,6 +114,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:38.058Z",
+  "scrapedAt": "2026-12-07T19:14:19.383Z",
   "url": "https://www.europeangolfrankings.com/players/50453"
 }

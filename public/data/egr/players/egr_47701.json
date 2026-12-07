@@ -8,11 +8,25 @@
   "club": "Parco Roma",
   "ageGroup": "U14",
   "tournamentsPlayed": 17,
-  "egrRank": 1259,
+  "egrRank": 1264,
   "egrPoints": 931.99,
   "avgScore": 81.75,
   "avgToCR": 79.44,
   "events": [
+    {
+      "eventId": "13005",
+      "counting": true,
+      "pos": "4",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 79,
+      "r2": 80,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 72.88
+    },
     {
       "eventId": "12013",
       "counting": false,
@@ -225,7 +239,7 @@
     },
     {
       "eventId": "11892",
-      "counting": true,
+      "counting": false,
       "pos": "5",
       "event": "Trofeo Rocco Forte 2026",
       "venue": "Verdura Golf Club",
@@ -249,7 +263,8 @@
       "r2": 89,
       "r3": 90,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10320",
@@ -268,6 +283,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:20.067Z",
+  "scrapedAt": "2026-12-07T19:12:34.350Z",
   "url": "https://www.europeangolfrankings.com/players/47701"
 }

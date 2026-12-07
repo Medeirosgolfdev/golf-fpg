@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Thurlestone",
   "ageGroup": "U18",
-  "tournamentsPlayed": 4,
-  "egrRank": 1667,
-  "egrPoints": 3816.68,
-  "avgScore": 74.62,
-  "avgToCR": 72.98,
+  "tournamentsPlayed": 5,
+  "egrRank": 1605,
+  "egrPoints": 4094.93,
+  "avgScore": 75.13,
+  "avgToCR": 73.29,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "29",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 76,
+      "r2": 78,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 278.25
+    },
     {
       "eventId": "11810",
       "counting": true,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:38.226Z",
+  "scrapedAt": "2026-12-07T19:08:57.803Z",
   "url": "https://www.europeangolfrankings.com/players/39015"
 }

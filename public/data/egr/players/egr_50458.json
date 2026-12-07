@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Biarritz",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 1749,
-  "egrPoints": 3623.01,
-  "avgScore": 74.94,
-  "avgToCR": 75.24,
+  "tournamentsPlayed": 11,
+  "egrRank": 1728,
+  "egrPoints": 3725.98,
+  "avgScore": 75,
+  "avgToCR": 75.16,
   "events": [
+    {
+      "eventId": "12230",
+      "counting": true,
+      "pos": "28",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 75,
+      "r2": 81,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 258.18
+    },
+    {
+      "eventId": "12997",
+      "counting": false,
+      "pos": "24",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 81,
+      "r2": 78,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 107.38
+    },
     {
       "eventId": "11778",
       "counting": true,
@@ -57,7 +85,7 @@
     },
     {
       "eventId": "12116",
-      "counting": true,
+      "counting": false,
       "pos": "16",
       "event": "Grand Prix Jeunes Majeur Garçons U14 2026",
       "venue": "Golf Club de Besançon",
@@ -141,6 +169,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:38.334Z",
+  "scrapedAt": "2026-12-07T19:14:19.816Z",
   "url": "https://www.europeangolfrankings.com/players/50458"
 }

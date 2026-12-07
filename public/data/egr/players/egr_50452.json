@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Guerande",
   "ageGroup": "U12",
-  "tournamentsPlayed": 5,
-  "egrRank": 3727,
-  "egrPoints": 1112.7,
-  "avgScore": 74.89,
-  "avgToCR": 75.88,
+  "tournamentsPlayed": 6,
+  "egrRank": 3532,
+  "egrPoints": 1249.24,
+  "avgScore": 76,
+  "avgToCR": 76.27,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "23",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 83,
+      "r2": 75,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 136.54
+    },
     {
       "eventId": "12238",
       "counting": true,
@@ -100,6 +114,6 @@
     }
   ],
   "ageNum": 12,
-  "scrapedAt": "2026-11-02T15:32:37.986Z",
+  "scrapedAt": "2026-12-07T19:14:19.377Z",
   "url": "https://www.europeangolfrankings.com/players/50452"
 }

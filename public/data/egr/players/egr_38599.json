@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Asolo",
   "ageGroup": "U16",
-  "tournamentsPlayed": 17,
-  "egrRank": 720,
+  "tournamentsPlayed": 20,
+  "egrRank": 724,
   "egrPoints": 2438.53,
   "avgScore": 76.83,
   "avgToCR": 73.94,
   "events": [
+    {
+      "eventId": "12035",
+      "counting": false,
+      "pos": "3",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 82,
+      "r2": 76,
+      "r3": 82,
+      "r4": null,
+      "egrPoints": 112.35
+    },
+    {
+      "eventId": "12030",
+      "counting": false,
+      "pos": "6",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 75,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 67.28
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -182,6 +210,20 @@
       "egrPoints": 53.86
     },
     {
+      "eventId": "13003",
+      "counting": true,
+      "pos": "1",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 74,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 823.59
+    },
+    {
       "eventId": "11926",
       "counting": true,
       "pos": "2",
@@ -225,7 +267,7 @@
     },
     {
       "eventId": "11904",
-      "counting": true,
+      "counting": false,
       "pos": "4",
       "event": "Trofeo Citta' Di Modena 2026",
       "venue": "Modena Golf & CC",
@@ -298,6 +340,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:25.676Z",
+  "scrapedAt": "2026-12-07T19:08:41.104Z",
   "url": "https://www.europeangolfrankings.com/players/38599"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Tolcinasco",
   "ageGroup": "U18",
-  "tournamentsPlayed": 13,
-  "egrRank": 2273,
-  "egrPoints": 2482.1,
-  "avgScore": 76.67,
-  "avgToCR": 76.18,
+  "tournamentsPlayed": 14,
+  "egrRank": 2178,
+  "egrPoints": 2678.56,
+  "avgScore": 75.88,
+  "avgToCR": 75.53,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "12",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 81,
+      "r2": 72,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 275.61
+    },
     {
       "eventId": "12023",
       "counting": false,
@@ -26,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 165.07
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "7",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 77,
+      "r2": 75,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 333.81
     },
     {
       "eventId": "12000",
@@ -71,7 +99,7 @@
     },
     {
       "eventId": "11978",
-      "counting": true,
+      "counting": false,
       "pos": "40",
       "event": "Gran Premio Castello Tolcinasco 2026",
       "venue": "Castello Tolcinasco Golf Resort & SPA",
@@ -155,7 +183,7 @@
     },
     {
       "eventId": "11899",
-      "counting": true,
+      "counting": false,
       "pos": "26",
       "event": "LXVIII Leone Di San Marco 2026",
       "venue": "Circolo Golf Venezia",
@@ -193,7 +221,8 @@
       "r2": 76,
       "r3": 84,
       "r4": null,
-      "egrPoints": 48.14
+      "egrPoints": 48.14,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -242,6 +271,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:03.857Z",
+  "scrapedAt": "2026-12-07T19:05:28.599Z",
   "url": "https://www.europeangolfrankings.com/players/32814"
 }

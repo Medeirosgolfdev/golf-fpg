@@ -7,12 +7,26 @@
   "country": "France",
   "club": "St. Nom-La-Breteche",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 828,
-  "egrPoints": 1983.21,
-  "avgScore": 76.63,
-  "avgToCR": 76.48,
+  "tournamentsPlayed": 8,
+  "egrRank": 822,
+  "egrPoints": 2056.28,
+  "avgScore": 76.61,
+  "avgToCR": 75.75,
   "events": [
+    {
+      "eventId": "12996",
+      "counting": true,
+      "pos": "14",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 77,
+      "r2": 79,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 73.08
+    },
     {
       "eventId": "11782",
       "counting": true,
@@ -128,6 +142,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:44.414Z",
+  "scrapedAt": "2026-12-07T19:14:27.649Z",
   "url": "https://www.europeangolfrankings.com/players/50626"
 }

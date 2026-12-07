@@ -1,18 +1,32 @@
 {
   "id": "54537",
-  "egrId": "MITA54537",
+  "egrId": "MXXX54537",
   "name": "Enrico Sandrolini",
   "lastName": "SANDROLINI",
   "firstName": "Enrico",
-  "country": "Italy",
+  "country": null,
   "club": "Bologna",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 5802,
-  "egrPoints": 441.45,
-  "avgScore": 80.35,
-  "avgToCR": 80.91,
+  "tournamentsPlayed": 9,
+  "egrRank": 5100,
+  "egrPoints": 610.88,
+  "avgScore": 80.28,
+  "avgToCR": 80.61,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "50",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 80,
+      "r2": 86,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12000",
       "counting": true,
@@ -98,8 +112,22 @@
       "egrPoints": 20.88
     },
     {
-      "eventId": "11915",
+      "eventId": "12998",
       "counting": true,
+      "pos": "19",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 81,
+      "r2": 81,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 169.43
+    },
+    {
+      "eventId": "11915",
+      "counting": false,
       "pos": "67",
       "event": "Trofeo Gianluca 2026",
       "venue": "Circolo Golf Torino La Mandria",
@@ -113,6 +141,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:34:17.034Z",
+  "scrapedAt": "2026-12-07T19:16:36.191Z",
   "url": "https://www.europeangolfrankings.com/players/54537"
 }

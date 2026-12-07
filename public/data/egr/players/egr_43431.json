@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Stuttgart",
   "ageGroup": "U18",
-  "tournamentsPlayed": 8,
-  "egrRank": 569,
-  "egrPoints": 3327.65,
-  "avgScore": 78.33,
-  "avgToCR": 77.34,
+  "tournamentsPlayed": 9,
+  "egrRank": 536,
+  "egrPoints": 3566.6,
+  "avgScore": 78.57,
+  "avgToCR": 77.52,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "30",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 84,
+      "r2": 78,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 238.95
+    },
     {
       "eventId": "12621",
       "counting": true,
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:29:55.452Z",
+  "scrapedAt": "2026-12-07T19:10:41.835Z",
   "url": "https://www.europeangolfrankings.com/players/43431"
 }

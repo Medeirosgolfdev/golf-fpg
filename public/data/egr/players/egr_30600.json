@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Ile d'Or",
   "ageGroup": "U25",
-  "tournamentsPlayed": 5,
-  "egrRank": 403,
-  "egrPoints": 4905.88,
-  "avgScore": 73.58,
-  "avgToCR": 71.04,
+  "tournamentsPlayed": 6,
+  "egrRank": 386,
+  "egrPoints": 5252.62,
+  "avgScore": 74.14,
+  "avgToCR": 71.35,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "3",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 81,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 346.75
+    },
     {
       "eventId": "12959",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:25:07.053Z",
+  "scrapedAt": "2026-12-07T19:04:11.252Z",
   "url": "https://www.europeangolfrankings.com/players/30600"
 }

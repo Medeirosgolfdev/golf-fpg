@@ -7,15 +7,29 @@
   "country": "Germany",
   "club": null,
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 1318,
-  "egrPoints": 5037.24,
-  "avgScore": 73.68,
-  "avgToCR": 73.48,
+  "tournamentsPlayed": 11,
+  "egrRank": 1183,
+  "egrPoints": 5709.74,
+  "avgScore": 73.32,
+  "avgToCR": 72.88,
   "events": [
     {
-      "eventId": "12963",
+      "eventId": "12970",
       "counting": true,
+      "pos": "1",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 70,
+      "r2": 71,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 811.5
+    },
+    {
+      "eventId": "12963",
+      "counting": false,
       "pos": "3",
       "event": "3. Spanish Junior Golf Masters 2026",
       "venue": "UGOLF d’Hacienda del Alamo",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:27.274Z",
+  "scrapedAt": "2026-12-07T19:08:43.100Z",
   "url": "https://www.europeangolfrankings.com/players/38643"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Sicilia's Picciolo",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 9589,
-  "egrPoints": 49.29,
-  "avgScore": 79.67,
-  "avgToCR": 78.37,
+  "tournamentsPlayed": 2,
+  "egrRank": 8112,
+  "egrPoints": 153.14,
+  "avgScore": 79,
+  "avgToCR": 78.1,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": true,
+      "pos": "6",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 80,
+      "r2": 75,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 103.85
+    },
     {
       "eventId": "11891",
       "counting": true,
@@ -44,6 +58,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:20:13.657Z",
+  "scrapedAt": "2026-12-07T18:57:45.230Z",
   "url": "https://www.europeangolfrankings.com/players/18980"
 }

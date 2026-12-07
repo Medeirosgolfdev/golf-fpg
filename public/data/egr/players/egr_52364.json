@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Belton Woods",
   "ageGroup": "U18",
-  "tournamentsPlayed": 4,
-  "egrRank": 2328,
-  "egrPoints": 2403.48,
-  "avgScore": 76.09,
-  "avgToCR": 75.03,
+  "tournamentsPlayed": 5,
+  "egrRank": 2092,
+  "egrPoints": 2842.25,
+  "avgScore": 75.86,
+  "avgToCR": 74.44,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "20",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 72,
+      "r2": 72,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 438.78
+    },
     {
       "eventId": "11813",
       "counting": true,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:33:21.120Z",
+  "scrapedAt": "2026-12-07T19:15:17.384Z",
   "url": "https://www.europeangolfrankings.com/players/52364"
 }

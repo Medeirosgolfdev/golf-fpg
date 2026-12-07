@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Royal Norwich",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 5610,
-  "egrPoints": 452.02,
-  "avgScore": 78.88,
-  "avgToCR": 78.08,
+  "tournamentsPlayed": 4,
+  "egrRank": 4950,
+  "egrPoints": 653.26,
+  "avgScore": 77.2,
+  "avgToCR": 76.59,
   "events": [
+    {
+      "eventId": "12955",
+      "counting": true,
+      "pos": "17",
+      "event": "Triple A European Championship 2026",
+      "venue": "San Roque Club",
+      "country": "Spain",
+      "startDateRaw": "21. Oct 26",
+      "r1": 78,
+      "r2": 75,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 136.72
+    },
+    {
+      "eventId": "12934",
+      "counting": true,
+      "pos": "30",
+      "event": "Triple A European MASTERS 2026",
+      "venue": "San Roque Golf Resort",
+      "country": "Spain",
+      "startDateRaw": "16. Sep 26",
+      "r1": 84,
+      "r2": 78,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 64.52
+    },
     {
       "eventId": "12646",
       "counting": true,
@@ -53,10 +81,11 @@
       "r2": 81,
       "r3": 76,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-09-18T21:56:17.504Z",
+  "scrapedAt": "2026-12-07T19:19:01.074Z",
   "url": "https://www.europeangolfrankings.com/players/57655"
 }

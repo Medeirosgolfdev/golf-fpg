@@ -8,11 +8,25 @@
   "club": "Grande Bastide",
   "ageGroup": "U18",
   "tournamentsPlayed": 11,
-  "egrRank": 590,
-  "egrPoints": 9997.37,
-  "avgScore": 73.24,
-  "avgToCR": 73.11,
+  "egrRank": 578,
+  "egrPoints": 10254.7,
+  "avgScore": 72.92,
+  "avgToCR": 72.7,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "4",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 79,
+      "r2": 73,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 686.35
+    },
     {
       "eventId": "12215",
       "counting": true,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "12063",
-      "counting": true,
+      "counting": false,
       "pos": "24",
       "event": "Grand Prix de Haute Savoie 2026",
       "venue": "Golf & CC de Bossey",
@@ -165,7 +179,8 @@
       "r2": 84,
       "r3": 73,
       "r4": null,
-      "egrPoints": 376.21
+      "egrPoints": 376.21,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -214,6 +229,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:20.854Z",
+  "scrapedAt": "2026-12-07T19:08:34.518Z",
   "url": "https://www.europeangolfrankings.com/players/38516"
 }

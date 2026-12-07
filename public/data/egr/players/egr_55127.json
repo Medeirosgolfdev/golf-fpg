@@ -7,15 +7,43 @@
   "country": "Italy",
   "club": "Royal Park Roveri",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 6411,
-  "egrPoints": 334.58,
-  "avgScore": 84.53,
-  "avgToCR": 85.51,
+  "tournamentsPlayed": 11,
+  "egrRank": 5213,
+  "egrPoints": 588.19,
+  "avgScore": 82.28,
+  "avgToCR": 82.73,
   "events": [
     {
-      "eventId": "12000",
+      "eventId": "12973",
       "counting": true,
+      "pos": "36",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 83,
+      "r2": 80,
+      "r3": 88,
+      "r4": null,
+      "egrPoints": 93.61
+    },
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "23",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 81,
+      "r2": 76,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 160
+    },
+    {
+      "eventId": "12000",
+      "counting": false,
       "pos": "64",
       "event": "Rovere D'Oro Memorial Renato Peragino 2026",
       "venue": "Royal Park Golf & CC",
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "11951",
-      "counting": true,
+      "counting": false,
       "pos": "60",
       "event": "28th Trofeo Boys Challenge Lucio Visona 2026",
       "venue": "Golf Club Folgaria",
@@ -141,6 +169,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:34:39.494Z",
+  "scrapedAt": "2026-12-07T19:17:06.474Z",
   "url": "https://www.europeangolfrankings.com/players/55127"
 }

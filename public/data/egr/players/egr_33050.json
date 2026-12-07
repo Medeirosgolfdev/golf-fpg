@@ -7,12 +7,54 @@
   "country": "Luxembourg",
   "club": "Belenhaff",
   "ageGroup": "U21",
-  "tournamentsPlayed": 1,
-  "egrRank": 1726,
-  "egrPoints": 427.6,
-  "avgScore": 78.5,
-  "avgToCR": 73.4,
+  "tournamentsPlayed": 4,
+  "egrRank": 1345,
+  "egrPoints": 805.94,
+  "avgScore": 76.8,
+  "avgToCR": 75.25,
   "events": [
+    {
+      "eventId": "12978",
+      "counting": true,
+      "pos": "5",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 78,
+      "r2": 76,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 119.88
+    },
+    {
+      "eventId": "12980",
+      "counting": true,
+      "pos": "17",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 80,
+      "r2": 82,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12976",
+      "counting": true,
+      "pos": "6",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 70,
+      "r2": 74,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 258.46
+    },
     {
       "eventId": "12629",
       "counting": true,
@@ -59,6 +101,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:11.812Z",
+  "scrapedAt": "2026-12-07T19:05:39.582Z",
   "url": "https://www.europeangolfrankings.com/players/33050"
 }

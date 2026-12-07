@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Marco Simone",
   "ageGroup": "U18",
-  "tournamentsPlayed": 3,
-  "egrRank": 10189,
-  "egrPoints": 21.05,
-  "avgScore": 89.71,
-  "avgToCR": 89.46,
+  "tournamentsPlayed": 5,
+  "egrRank": 9038,
+  "egrPoints": 84.83,
+  "avgScore": 86.92,
+  "avgToCR": 86.95,
   "events": [
+    {
+      "eventId": "13004",
+      "counting": true,
+      "pos": "40",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 86,
+      "r2": 87,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 30.73
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "39",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 94,
+      "r2": 79,
+      "r3": 85,
+      "r4": null,
+      "egrPoints": 33.05
+    },
     {
       "eventId": "12012",
       "counting": true,
@@ -57,6 +85,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:36:31.984Z",
+  "scrapedAt": "2026-12-07T19:19:44.665Z",
   "url": "https://www.europeangolfrankings.com/players/58920"
 }

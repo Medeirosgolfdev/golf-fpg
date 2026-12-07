@@ -7,12 +7,26 @@
   "country": "Austria",
   "club": "Wien",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 441,
-  "egrPoints": 4411.79,
-  "avgScore": 77.79,
-  "avgToCR": 75.08,
+  "tournamentsPlayed": 12,
+  "egrRank": 424,
+  "egrPoints": 4635.41,
+  "avgScore": 77.67,
+  "avgToCR": 74.95,
   "events": [
+    {
+      "eventId": "13002",
+      "counting": true,
+      "pos": "25",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 79,
+      "r2": 76,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 317.03
+    },
     {
       "eventId": "12516",
       "counting": false,
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "12500",
-      "counting": true,
+      "counting": false,
       "pos": "7",
       "event": "3. AJGT presented by Bernd Wiesberger U14-U18 2026",
       "venue": "Golfanlage Millstätter See",
@@ -169,6 +183,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:23:45.451Z",
+  "scrapedAt": "2026-12-07T19:02:22.507Z",
   "url": "https://www.europeangolfrankings.com/players/28201"
 }

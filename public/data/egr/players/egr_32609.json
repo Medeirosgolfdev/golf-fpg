@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Lahinch",
   "ageGroup": "U18",
-  "tournamentsPlayed": 6,
-  "egrRank": 1394,
+  "tournamentsPlayed": 7,
+  "egrRank": 1414,
   "egrPoints": 4731.54,
-  "avgScore": 75.38,
-  "avgToCR": 74.02,
+  "avgScore": 75.67,
+  "avgToCR": 74.2,
   "events": [
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "52",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 75,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11846",
       "counting": true,
@@ -99,6 +113,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:25:58.005Z",
+  "scrapedAt": "2026-12-07T19:05:21.106Z",
   "url": "https://www.europeangolfrankings.com/players/32609"
 }

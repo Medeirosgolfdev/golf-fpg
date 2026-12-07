@@ -6,13 +6,27 @@
   "firstName": "Oliver",
   "country": "England",
   "club": "Guadet Luce",
-  "ageGroup": "U18",
-  "tournamentsPlayed": 4,
-  "egrRank": 5229,
-  "egrPoints": 568.74,
-  "avgScore": 80.7,
-  "avgToCR": 79.84,
+  "ageGroup": "U16",
+  "tournamentsPlayed": 5,
+  "egrRank": 4676,
+  "egrPoints": 741.18,
+  "avgScore": 79.08,
+  "avgToCR": 78.18,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "6",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 74,
+      "r2": 75,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 172.44
+    },
     {
       "eventId": "12644",
       "counting": true,
@@ -85,7 +99,7 @@
       "_mantido": true
     }
   ],
-  "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:33:28.197Z",
+  "ageNum": 16,
+  "scrapedAt": "2026-12-07T19:15:27.731Z",
   "url": "https://www.europeangolfrankings.com/players/52684"
 }

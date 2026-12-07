@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Monticello",
   "ageGroup": "U12",
-  "tournamentsPlayed": 9,
-  "egrRank": 3277,
-  "egrPoints": 1398.35,
-  "avgScore": 77.7,
-  "avgToCR": 78.42,
+  "tournamentsPlayed": 11,
+  "egrRank": 2316,
+  "egrPoints": 2447.24,
+  "avgScore": 76.5,
+  "avgToCR": 76.9,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "16",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 76,
+      "r2": 75,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 244.08
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "1",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 78,
+      "r2": 71,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 889.2
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -29,7 +57,7 @@
     },
     {
       "eventId": "12008",
-      "counting": true,
+      "counting": false,
       "pos": "36",
       "event": "Trofeo Citta' Di Piacenza 2026",
       "venue": "Croara Country Club",
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "11927",
-      "counting": true,
+      "counting": false,
       "pos": "9",
       "event": "Menaggio Legacy 16 Trophy 2026",
       "venue": "Golf Club Menaggio & Cadenabbia",
@@ -156,6 +184,6 @@
     }
   ],
   "ageNum": 12,
-  "scrapedAt": "2026-11-02T15:32:18.323Z",
+  "scrapedAt": "2026-12-07T19:13:52.374Z",
   "url": "https://www.europeangolfrankings.com/players/49713"
 }

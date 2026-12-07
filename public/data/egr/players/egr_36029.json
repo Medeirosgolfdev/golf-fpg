@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Saint Cloud",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 581,
-  "egrPoints": 3229.32,
-  "avgScore": 76.08,
-  "avgToCR": 74.13,
+  "tournamentsPlayed": 12,
+  "egrRank": 526,
+  "egrPoints": 3641.87,
+  "avgScore": 75.76,
+  "avgToCR": 74.02,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "2",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 74,
+      "r2": 76,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 548.7
+    },
     {
       "eventId": "12214",
       "counting": true,
@@ -57,7 +71,7 @@
     },
     {
       "eventId": "12136",
-      "counting": true,
+      "counting": false,
       "pos": "10",
       "event": "Classic du Prieuré 2026",
       "venue": "Golf du Prieure (Ouest)",
@@ -199,6 +213,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:17.531Z",
+  "scrapedAt": "2026-12-07T19:07:09.619Z",
   "url": "https://www.europeangolfrankings.com/players/36029"
 }

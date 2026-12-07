@@ -7,12 +7,26 @@
   "country": "France",
   "club": "RCF La Boulie",
   "ageGroup": "U14",
-  "tournamentsPlayed": 2,
-  "egrRank": 6432,
+  "tournamentsPlayed": 3,
+  "egrRank": 6498,
   "egrPoints": 331.03,
-  "avgScore": 81.25,
-  "avgToCR": 81.5,
+  "avgScore": 82.43,
+  "avgToCR": 81.71,
   "events": [
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "37",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 89,
+      "r2": 81,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12239",
       "counting": true,
@@ -58,6 +72,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:40.582Z",
+  "scrapedAt": "2026-12-07T19:14:23.079Z",
   "url": "https://www.europeangolfrankings.com/players/50497"
 }

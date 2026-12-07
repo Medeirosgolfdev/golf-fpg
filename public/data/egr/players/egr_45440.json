@@ -8,11 +8,25 @@
   "club": "La Pree La Rochelle",
   "ageGroup": "U16",
   "tournamentsPlayed": 12,
-  "egrRank": 383,
-  "egrPoints": 5206.22,
-  "avgScore": 75.5,
-  "avgToCR": 73.24,
+  "egrRank": 357,
+  "egrPoints": 5537.18,
+  "avgScore": 75,
+  "avgToCR": 72.63,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "2",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 80,
+      "r2": 72,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 537.46
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -179,10 +193,11 @@
       "r2": 90,
       "r3": 74,
       "r4": null,
-      "egrPoints": 206.5
+      "egrPoints": 206.5,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:40.873Z",
+  "scrapedAt": "2026-12-07T19:11:42.141Z",
   "url": "https://www.europeangolfrankings.com/players/45440"
 }

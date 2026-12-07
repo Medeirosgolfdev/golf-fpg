@@ -8,11 +8,25 @@
   "club": "Arzaga",
   "ageGroup": "U18",
   "tournamentsPlayed": 16,
-  "egrRank": 665,
-  "egrPoints": 9323.37,
-  "avgScore": 73.46,
-  "avgToCR": 71.43,
+  "egrRank": 664,
+  "egrPoints": 9375.93,
+  "avgScore": 73.79,
+  "avgToCR": 71.52,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "5",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 75,
+      "r2": 73,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 539.45
+    },
     {
       "eventId": "12024",
       "counting": false,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "11987",
-      "counting": true,
+      "counting": false,
       "pos": "11",
       "event": "Trofeo Umberto Cristani 2026",
       "venue": "Golf Club Arzaga",
@@ -235,7 +249,8 @@
       "r2": 72,
       "r3": 80,
       "r4": null,
-      "egrPoints": 335.3
+      "egrPoints": 335.3,
+      "_mantido": true
     },
     {
       "eventId": "10230",
@@ -314,6 +329,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:23:55.561Z",
+  "scrapedAt": "2026-12-07T19:02:36.102Z",
   "url": "https://www.europeangolfrankings.com/players/28478"
 }

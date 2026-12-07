@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Huddersfield",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 2301,
-  "egrPoints": 2437.78,
-  "avgScore": 80.29,
-  "avgToCR": 79.64,
+  "tournamentsPlayed": 8,
+  "egrRank": 2309,
+  "egrPoints": 2461.84,
+  "avgScore": 79.94,
+  "avgToCR": 79.58,
   "events": [
+    {
+      "eventId": "12969",
+      "counting": true,
+      "pos": "6",
+      "event": "Robert Rock U14 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 82,
+      "r2": 77,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 24.06
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -128,6 +142,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:35:33.538Z",
+  "scrapedAt": "2026-12-07T19:18:22.051Z",
   "url": "https://www.europeangolfrankings.com/players/56687"
 }

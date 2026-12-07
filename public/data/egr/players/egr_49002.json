@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Castello Tolcinasco",
   "ageGroup": "U16",
-  "tournamentsPlayed": 15,
-  "egrRank": 1896,
+  "tournamentsPlayed": 16,
+  "egrRank": 1908,
   "egrPoints": 325.11,
   "avgScore": 85.79,
   "avgToCR": 83.41,
   "events": [
+    {
+      "eventId": "12030",
+      "counting": false,
+      "pos": "16",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 88,
+      "r2": 92,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12001",
       "counting": false,
@@ -240,6 +254,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:53.530Z",
+  "scrapedAt": "2026-12-07T19:13:19.347Z",
   "url": "https://www.europeangolfrankings.com/players/49002"
 }

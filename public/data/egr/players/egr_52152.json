@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Perigueux",
   "ageGroup": "U16",
-  "tournamentsPlayed": 14,
-  "egrRank": 778,
+  "tournamentsPlayed": 15,
+  "egrRank": 784,
   "egrPoints": 2216.71,
   "avgScore": 77.26,
   "avgToCR": 75.25,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": false,
+      "pos": "12",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 85,
+      "r2": 78,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 35.4
+    },
     {
       "eventId": "12959",
       "counting": true,
@@ -226,6 +240,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:15.063Z",
+  "scrapedAt": "2026-12-07T19:15:09.562Z",
   "url": "https://www.europeangolfrankings.com/players/52152"
 }

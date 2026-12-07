@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Massane",
   "ageGroup": "U21",
-  "tournamentsPlayed": 11,
-  "egrRank": 739,
-  "egrPoints": 8706.32,
-  "avgScore": 74.42,
-  "avgToCR": 73.05,
+  "tournamentsPlayed": 12,
+  "egrRank": 644,
+  "egrPoints": 9549.21,
+  "avgScore": 73.54,
+  "avgToCR": 72.71,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": false,
+      "pos": "16",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 78,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 269.64
+    },
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "3",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 71,
+      "r2": 71,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 1256.38
+    },
     {
       "eventId": "12215",
       "counting": false,
@@ -141,7 +169,7 @@
     },
     {
       "eventId": "12042",
-      "counting": true,
+      "counting": false,
       "pos": "33",
       "event": "41ème Grand Prix de Campagne 2026",
       "venue": "Golf de Nîmes Campagne",
@@ -165,7 +193,8 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -184,6 +213,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:27:58.453Z",
+  "scrapedAt": "2026-12-07T19:08:04.108Z",
   "url": "https://www.europeangolfrankings.com/players/37783"
 }

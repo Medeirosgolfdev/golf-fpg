@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Ca'Amata",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 4653,
-  "egrPoints": 733.42,
-  "avgScore": 81.81,
-  "avgToCR": 81.39,
+  "tournamentsPlayed": 12,
+  "egrRank": 4479,
+  "egrPoints": 812.68,
+  "avgScore": 81.91,
+  "avgToCR": 81.46,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "41",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 84,
+      "r2": 85,
+      "r3": 93,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "35",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 78,
+      "r2": 87,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 28.41
+    },
     {
       "eventId": "12016",
       "counting": false,
@@ -29,7 +57,7 @@
     },
     {
       "eventId": "11992",
-      "counting": true,
+      "counting": false,
       "pos": "41",
       "event": "24th Trofeo Citta Di Lignano Sabbiadoro 2026",
       "venue": "Golf Club Lignano",
@@ -57,7 +85,7 @@
     },
     {
       "eventId": "11982",
-      "counting": true,
+      "counting": false,
       "pos": "46",
       "event": "Trofeo Citta' Di Treviso 2026",
       "venue": "Golf Villa Condulmer",
@@ -170,6 +198,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:25.655Z",
+  "scrapedAt": "2026-12-07T19:14:02.550Z",
   "url": "https://www.europeangolfrankings.com/players/49961"
 }

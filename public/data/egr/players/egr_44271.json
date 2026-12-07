@@ -1,18 +1,60 @@
 {
   "id": "44271",
-  "egrId": "MITA44271",
+  "egrId": "MXXX44271",
   "name": "Luigi Gherardi",
   "lastName": "GHERARDI",
   "firstName": "Luigi",
-  "country": "Italy",
+  "country": null,
   "club": "Asolo",
   "ageGroup": "U16",
-  "tournamentsPlayed": 21,
-  "egrRank": 422,
+  "tournamentsPlayed": 23,
+  "egrRank": 425,
   "egrPoints": 12296.4,
   "avgScore": 72.86,
   "avgToCR": 71.46,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "5",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 75,
+      "r2": 75,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 520.67
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "7",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 76,
+      "r2": 76,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 489.71
+    },
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "28",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 82,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 232.98
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -196,6 +238,20 @@
       "egrPoints": 489.14
     },
     {
+      "eventId": "12998",
+      "counting": false,
+      "pos": "5",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 73,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 328.75
+    },
+    {
       "eventId": "11917",
       "counting": true,
       "pos": "4",
@@ -291,7 +347,8 @@
       "r2": 70,
       "r3": 73,
       "r4": null,
-      "egrPoints": 286.37
+      "egrPoints": 286.37,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -305,7 +362,8 @@
       "r2": 77,
       "r3": 83,
       "r4": null,
-      "egrPoints": 133.62
+      "egrPoints": 133.62,
+      "_mantido": true
     },
     {
       "eventId": "10322",
@@ -354,6 +412,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:12.982Z",
+  "scrapedAt": "2026-12-07T19:11:04.681Z",
   "url": "https://www.europeangolfrankings.com/players/44271"
 }

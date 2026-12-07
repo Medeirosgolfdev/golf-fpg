@@ -7,12 +7,26 @@
   "country": "Sweden",
   "club": "Djursholms",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 213,
-  "egrPoints": 8517.66,
-  "avgScore": 73.7,
-  "avgToCR": 71.03,
+  "tournamentsPlayed": 10,
+  "egrRank": 211,
+  "egrPoints": 8572.7,
+  "avgScore": 73.04,
+  "avgToCR": 70.81,
   "events": [
+    {
+      "eventId": "12982",
+      "counting": true,
+      "pos": "6",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 69,
+      "r2": 76,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 244.72
+    },
     {
       "eventId": "11768",
       "counting": true,
@@ -71,7 +85,7 @@
     },
     {
       "eventId": "12548",
-      "counting": true,
+      "counting": false,
       "pos": "6",
       "event": "Lübker Championship by Titleist 2026",
       "venue": "Lübker Golf & Spa Resort",
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:44.221Z",
+  "scrapedAt": "2026-12-07T19:06:24.381Z",
   "url": "https://www.europeangolfrankings.com/players/34242"
 }

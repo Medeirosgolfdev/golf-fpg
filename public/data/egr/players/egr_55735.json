@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Galway",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 2189,
-  "egrPoints": 2615.89,
-  "avgScore": 75.63,
-  "avgToCR": 74.93,
+  "tournamentsPlayed": 4,
+  "egrRank": 2067,
+  "egrPoints": 2894.14,
+  "avgScore": 75.8,
+  "avgToCR": 74.54,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "29",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 278.25
+    },
     {
       "eventId": "12285",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:35:00.796Z",
+  "scrapedAt": "2026-12-07T19:17:37.118Z",
   "url": "https://www.europeangolfrankings.com/players/55735"
 }

@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Rapallo",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 1085,
-  "egrPoints": 1273.72,
-  "avgScore": 81.14,
-  "avgToCR": 78.26,
+  "tournamentsPlayed": 18,
+  "egrRank": 1081,
+  "egrPoints": 1299.57,
+  "avgScore": 80.68,
+  "avgToCR": 77.83,
   "events": [
+    {
+      "eventId": "12974",
+      "counting": false,
+      "pos": "9",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 89,
+      "r2": 80,
+      "r3": 87,
+      "r4": null,
+      "egrPoints": 19.1
+    },
+    {
+      "eventId": "12994",
+      "counting": false,
+      "pos": "8",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 75,
+      "r2": 84,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 50.05
+    },
+    {
+      "eventId": "12030",
+      "counting": true,
+      "pos": "6",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 70,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 77.63
+    },
     {
       "eventId": "12025",
       "counting": false,
@@ -99,7 +141,7 @@
     },
     {
       "eventId": "11981",
-      "counting": true,
+      "counting": false,
       "pos": "12",
       "event": "Trofeo Citta' Di Treviso 2026",
       "venue": "Golf Villa Condulmer",
@@ -235,10 +277,11 @@
       "r2": 86,
       "r3": 85,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:15.813Z",
+  "scrapedAt": "2026-12-07T19:09:49.469Z",
   "url": "https://www.europeangolfrankings.com/players/41423"
 }

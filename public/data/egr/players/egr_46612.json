@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Kings Norton",
   "ageGroup": "U16",
-  "tournamentsPlayed": 0,
-  "egrRank": 10483,
-  "egrPoints": 0,
-  "avgScore": 0,
-  "avgToCR": 0,
+  "tournamentsPlayed": 1,
+  "egrRank": 9297,
+  "egrPoints": 68.98,
+  "avgScore": 79.33,
+  "avgToCR": 78.33,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "15",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 77,
+      "r2": 77,
+      "r3": 84,
+      "r4": null,
+      "egrPoints": 68.98
+    },
     {
       "eventId": "11405",
       "counting": true,
@@ -30,6 +44,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:06.074Z",
+  "scrapedAt": "2026-12-07T19:12:16.071Z",
   "url": "https://www.europeangolfrankings.com/players/46612"
 }

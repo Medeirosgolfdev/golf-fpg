@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Olgiata",
   "ageGroup": "U16",
-  "tournamentsPlayed": 21,
-  "egrRank": 705,
+  "tournamentsPlayed": 24,
+  "egrRank": 714,
   "egrPoints": 9054.83,
   "avgScore": 73.48,
   "avgToCR": 71.65,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "8",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 79,
+      "r2": 75,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 490.05
+    },
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "29",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 78,
+      "r2": 84,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "33",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 81,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 137.67
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -26,6 +68,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 578.12
+    },
+    {
+      "eventId": "13006",
+      "counting": false,
+      "pos": "4",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 73,
+      "r2": 71,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 495.75
     },
     {
       "eventId": "12014",
@@ -305,7 +361,8 @@
       "r2": 79,
       "r3": 78,
       "r4": null,
-      "egrPoints": 253.14
+      "egrPoints": 253.14,
+      "_mantido": true
     },
     {
       "eventId": "10319",
@@ -324,6 +381,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:13.161Z",
+  "scrapedAt": "2026-12-07T19:11:04.914Z",
   "url": "https://www.europeangolfrankings.com/players/44274"
 }

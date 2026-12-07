@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Molinetto",
   "ageGroup": "U16",
-  "tournamentsPlayed": 22,
-  "egrRank": 1120,
+  "tournamentsPlayed": 23,
+  "egrRank": 1136,
   "egrPoints": 5954.99,
   "avgScore": 74.45,
   "avgToCR": 72.55,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "13",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 79,
+      "r2": 76,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 370.32
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -383,6 +397,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:07.954Z",
+  "scrapedAt": "2026-12-07T19:12:18.356Z",
   "url": "https://www.europeangolfrankings.com/players/46803"
 }

@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Hamburg",
   "ageGroup": "U18",
-  "tournamentsPlayed": 6,
-  "egrRank": 2614,
-  "egrPoints": 2029.72,
-  "avgScore": 76.13,
-  "avgToCR": 75.98,
+  "tournamentsPlayed": 7,
+  "egrRank": 2570,
+  "egrPoints": 2131.66,
+  "avgScore": 76.39,
+  "avgToCR": 76.43,
   "events": [
+    {
+      "eventId": "12983",
+      "counting": true,
+      "pos": "10",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 76,
+      "r2": 81,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 101.94
+    },
     {
       "eventId": "12858",
       "counting": true,
@@ -114,6 +128,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:24.727Z",
+  "scrapedAt": "2026-12-07T19:07:18.989Z",
   "url": "https://www.europeangolfrankings.com/players/36365"
 }

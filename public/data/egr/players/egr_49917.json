@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Lecco",
   "ageGroup": "U14",
-  "tournamentsPlayed": 19,
-  "egrRank": 1289,
+  "tournamentsPlayed": 20,
+  "egrRank": 1301,
   "egrPoints": 5175.17,
   "avgScore": 75.05,
   "avgToCR": 74.67,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "17",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 80,
+      "r2": 80,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 270.83
+    },
     {
       "eventId": "12024",
       "counting": true,
@@ -296,6 +310,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:23.817Z",
+  "scrapedAt": "2026-12-07T19:13:59.899Z",
   "url": "https://www.europeangolfrankings.com/players/49917"
 }

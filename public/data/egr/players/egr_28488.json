@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Fonti",
   "ageGroup": "U21",
-  "tournamentsPlayed": 5,
-  "egrRank": 2192,
-  "egrPoints": 2614.08,
-  "avgScore": 77.14,
-  "avgToCR": 74.96,
+  "tournamentsPlayed": 6,
+  "egrRank": 1952,
+  "egrPoints": 3172.7,
+  "avgScore": 76.59,
+  "avgToCR": 74.37,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "7",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 71,
+      "r2": 71,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 558.62
+    },
     {
       "eventId": "12014",
       "counting": true,
@@ -130,6 +144,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:23:56.107Z",
+  "scrapedAt": "2026-12-07T19:02:36.792Z",
   "url": "https://www.europeangolfrankings.com/players/28488"
 }

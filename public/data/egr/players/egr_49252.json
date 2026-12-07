@@ -7,12 +7,26 @@
   "country": "Belgium",
   "club": "Royal Keerbergen",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 1062,
+  "tournamentsPlayed": 13,
+  "egrRank": 1079,
   "egrPoints": 6248.24,
   "avgScore": 74.17,
   "avgToCR": 73.95,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": false,
+      "pos": "26",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 76,
+      "r2": 75,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 334.44
+    },
     {
       "eventId": "11758",
       "counting": true,
@@ -183,6 +197,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:01.748Z",
+  "scrapedAt": "2026-12-07T19:13:30.212Z",
   "url": "https://www.europeangolfrankings.com/players/49252"
 }

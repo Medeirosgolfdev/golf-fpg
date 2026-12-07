@@ -7,11 +7,11 @@
   "country": "France",
   "club": "Aix Les Bains",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 811,
-  "egrPoints": 2086.22,
-  "avgScore": 79.47,
-  "avgToCR": 78.72,
+  "tournamentsPlayed": 10,
+  "egrRank": 782,
+  "egrPoints": 2225.06,
+  "avgScore": 78.67,
+  "avgToCR": 76.89,
   "events": [
     {
       "eventId": "12204",
@@ -40,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 0
+    },
+    {
+      "eventId": "12996",
+      "counting": true,
+      "pos": "9",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 78,
+      "r2": 76,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 138.85
     },
     {
       "eventId": "12242",
@@ -99,7 +113,7 @@
     },
     {
       "eventId": "12111",
-      "counting": true,
+      "counting": false,
       "pos": "20",
       "event": "Grand Prix Jeunes Majeur Filles U14 2026",
       "venue": "Golf de Bondues (Hawtree)",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:45.127Z",
+  "scrapedAt": "2026-12-07T19:14:28.487Z",
   "url": "https://www.europeangolfrankings.com/players/50636"
 }

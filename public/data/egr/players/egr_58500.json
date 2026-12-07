@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Studley Woods",
   "ageGroup": "U16",
-  "tournamentsPlayed": 3,
-  "egrRank": 10483,
+  "tournamentsPlayed": 4,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 88,
-  "avgToCR": 86.98,
+  "avgScore": 86.1,
+  "avgToCR": 85.16,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "26",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 84,
+      "r2": 82,
+      "r3": 90,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11855",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:21.276Z",
+  "scrapedAt": "2026-12-07T19:19:29.676Z",
   "url": "https://www.europeangolfrankings.com/players/58500"
 }

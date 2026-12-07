@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Firenze Ugolino",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 1141,
-  "egrPoints": 1149.57,
-  "avgScore": 80.23,
-  "avgToCR": 77.67,
+  "tournamentsPlayed": 9,
+  "egrRank": 1083,
+  "egrPoints": 1296.15,
+  "avgScore": 80.08,
+  "avgToCR": 77.36,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": true,
+      "pos": "4",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 73,
+      "r2": 86,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 146.58
+    },
     {
       "eventId": "12017",
       "counting": true,
@@ -142,6 +156,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:07.443Z",
+  "scrapedAt": "2026-12-07T19:12:17.866Z",
   "url": "https://www.europeangolfrankings.com/players/46751"
 }

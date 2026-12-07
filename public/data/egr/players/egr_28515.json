@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Ca'Amata",
   "ageGroup": "U21",
-  "tournamentsPlayed": 9,
-  "egrRank": 1619,
-  "egrPoints": 3961.4,
-  "avgScore": 75.62,
-  "avgToCR": 73.58,
+  "tournamentsPlayed": 12,
+  "egrRank": 949,
+  "egrPoints": 6975.28,
+  "avgScore": 74.8,
+  "avgToCR": 72.67,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "25",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 84,
+      "r2": 78,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 222.07
+    },
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "2",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 74,
+      "r2": 69,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 1627.2
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "2",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 69,
+      "r3": 67,
+      "r4": null,
+      "egrPoints": 1535.55
+    },
     {
       "eventId": "12014",
       "counting": true,
@@ -71,7 +113,7 @@
     },
     {
       "eventId": "11982",
-      "counting": true,
+      "counting": false,
       "pos": "50",
       "event": "Trofeo Citta' Di Treviso 2026",
       "venue": "Golf Villa Condulmer",
@@ -85,7 +127,7 @@
     },
     {
       "eventId": "11931",
-      "counting": true,
+      "counting": false,
       "pos": "60",
       "event": "LXX Gran Premio Cittá Di Milano Trofeo Gianni Albertini 2026",
       "venue": "Golf Club Milano",
@@ -156,6 +198,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:23:57.727Z",
+  "scrapedAt": "2026-12-07T19:02:38.765Z",
   "url": "https://www.europeangolfrankings.com/players/28515"
 }

@@ -7,12 +7,40 @@
   "country": "Scotland",
   "club": "Edzell",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 5,
-  "egrRank": 404,
-  "egrPoints": 4888.23,
-  "avgScore": 73.73,
-  "avgToCR": 71.33,
+  "tournamentsPlayed": 7,
+  "egrRank": 373,
+  "egrPoints": 5374.64,
+  "avgScore": 74.65,
+  "avgToCR": 72.74,
   "events": [
+    {
+      "eventId": "12978",
+      "counting": true,
+      "pos": "2",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 82,
+      "r2": 76,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 356.2
+    },
+    {
+      "eventId": "12980",
+      "counting": true,
+      "pos": "10",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 75,
+      "r2": 76,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 130.21
+    },
     {
       "eventId": "11763",
       "counting": true,
@@ -115,6 +143,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:44.523Z",
+  "scrapedAt": "2026-12-07T18:58:25.195Z",
   "url": "https://www.europeangolfrankings.com/players/20613"
 }

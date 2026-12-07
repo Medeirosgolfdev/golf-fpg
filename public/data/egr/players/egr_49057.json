@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Torrenova",
   "ageGroup": "U18",
-  "tournamentsPlayed": 17,
-  "egrRank": 1256,
-  "egrPoints": 5309.31,
-  "avgScore": 75.26,
-  "avgToCR": 73.48,
+  "tournamentsPlayed": 20,
+  "egrRank": 1133,
+  "egrPoints": 5964.67,
+  "avgScore": 74.7,
+  "avgToCR": 73.08,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "3",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 889.89
+    },
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "24",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 288.58
+    },
+    {
+      "eventId": "13004",
+      "counting": true,
+      "pos": "8",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 71,
+      "r2": 76,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 300.76
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -26,6 +68,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 1009.68
+    },
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "10",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 79,
+      "r2": 76,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 292.16
     },
     {
       "eventId": "11995",
@@ -183,7 +239,7 @@
     },
     {
       "eventId": "11905",
-      "counting": true,
+      "counting": false,
       "pos": "23",
       "event": "Trofeo Fondazione Sergio E Stella Montelatci 2026",
       "venue": "Pelagone Golf Club Toscana",
@@ -197,7 +253,7 @@
     },
     {
       "eventId": "11893",
-      "counting": true,
+      "counting": false,
       "pos": "8",
       "event": "Grand Premio Della Maremma 2026",
       "venue": "Golf Club Punta Ala",
@@ -249,7 +305,8 @@
       "r2": 80,
       "r3": 69,
       "r4": null,
-      "egrPoints": 278.33
+      "egrPoints": 278.33,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -283,6 +340,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:31:54.268Z",
+  "scrapedAt": "2026-12-07T19:13:20.177Z",
   "url": "https://www.europeangolfrankings.com/players/49057"
 }

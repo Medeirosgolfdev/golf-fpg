@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Royal Park Roveri",
   "ageGroup": "U18",
-  "tournamentsPlayed": 3,
-  "egrRank": 1985,
-  "egrPoints": 3044.55,
-  "avgScore": 72.75,
-  "avgToCR": 71.43,
+  "tournamentsPlayed": 4,
+  "egrRank": 1963,
+  "egrPoints": 3152.29,
+  "avgScore": 73.2,
+  "avgToCR": 72,
   "events": [
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "26",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 75,
+      "r2": 89,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 107.74
+    },
     {
       "eventId": "11960",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:05.708Z",
+  "scrapedAt": "2026-12-07T19:05:30.946Z",
   "url": "https://www.europeangolfrankings.com/players/32845"
 }

@@ -7,12 +7,54 @@
   "country": "France",
   "club": "Bastide Salette",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 1691,
-  "egrPoints": 3753.04,
-  "avgScore": 78.39,
-  "avgToCR": 77.27,
+  "tournamentsPlayed": 14,
+  "egrRank": 1644,
+  "egrPoints": 3968.1,
+  "avgScore": 78.22,
+  "avgToCR": 77.14,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": false,
+      "pos": "40",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 89,
+      "r2": 79,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "49",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 341.61
+    },
+    {
+      "eventId": "12232",
+      "counting": false,
+      "pos": "56",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 82,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -113,7 +155,7 @@
     },
     {
       "eventId": "12077",
-      "counting": true,
+      "counting": false,
       "pos": "62",
       "event": "Grand Prix de Saint-Cloud 2026",
       "venue": "Golf de Saint-Cloud",
@@ -179,7 +221,8 @@
       "r2": null,
       "r3": null,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "10670",
@@ -213,6 +256,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:03.933Z",
+  "scrapedAt": "2026-12-07T19:09:31.888Z",
   "url": "https://www.europeangolfrankings.com/players/40345"
 }

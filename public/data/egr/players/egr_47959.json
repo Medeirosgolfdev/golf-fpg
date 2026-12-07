@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Tietlingen",
   "ageGroup": "U16",
-  "tournamentsPlayed": 3,
-  "egrRank": 6459,
+  "tournamentsPlayed": 4,
+  "egrRank": 6525,
   "egrPoints": 326,
-  "avgScore": 80.75,
-  "avgToCR": 81.03,
+  "avgScore": 81.3,
+  "avgToCR": 81.72,
   "events": [
+    {
+      "eventId": "12983",
+      "counting": true,
+      "pos": "21",
+      "event": "Pro1Putt Finals 2026",
+      "venue": "Green Eagle (North)",
+      "country": "Germany",
+      "startDateRaw": "02. Oct 26",
+      "r1": 84,
+      "r2": 93,
+      "r3": 85,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12836",
       "counting": true,
@@ -72,6 +86,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:29.690Z",
+  "scrapedAt": "2026-12-07T19:12:47.893Z",
   "url": "https://www.europeangolfrankings.com/players/47959"
 }

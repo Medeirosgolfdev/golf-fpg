@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Ambrosiano",
   "ageGroup": "U12",
-  "tournamentsPlayed": 4,
-  "egrRank": 2745,
-  "egrPoints": 72.45,
-  "avgScore": 94,
-  "avgToCR": 94.38,
+  "tournamentsPlayed": 5,
+  "egrRank": 2643,
+  "egrPoints": 91.18,
+  "avgScore": 89.9,
+  "avgToCR": 89.73,
   "events": [
+    {
+      "eventId": "12035",
+      "counting": true,
+      "pos": "6",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 86,
+      "r2": 85,
+      "r3": 85,
+      "r4": null,
+      "egrPoints": 18.73
+    },
     {
       "eventId": "11972",
       "counting": true,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 12,
-  "scrapedAt": "2026-11-02T15:35:03.882Z",
+  "scrapedAt": "2026-12-07T19:17:41.107Z",
   "url": "https://www.europeangolfrankings.com/players/55817"
 }

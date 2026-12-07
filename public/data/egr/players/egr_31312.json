@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Franciacorta",
   "ageGroup": "U18",
-  "tournamentsPlayed": 17,
-  "egrRank": 105,
+  "tournamentsPlayed": 18,
+  "egrRank": 107,
   "egrPoints": 13751.7,
   "avgScore": 74.55,
   "avgToCR": 70.61,
   "events": [
+    {
+      "eventId": "12974",
+      "counting": false,
+      "pos": "1",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 74,
+      "r2": 77,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 596.3
+    },
+    {
+      "eventId": "12994",
+      "counting": false,
+      "pos": "2",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 72,
+      "r2": 76,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 471.9
+    },
     {
       "eventId": "12025",
       "counting": false,
@@ -249,7 +277,8 @@
       "r2": 72,
       "r3": 74,
       "r4": null,
-      "egrPoints": 442.8
+      "egrPoints": 442.8,
+      "_mantido": true
     },
     {
       "eventId": "10157",
@@ -298,6 +327,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:25:21.750Z",
+  "scrapedAt": "2026-12-07T19:04:30.436Z",
   "url": "https://www.europeangolfrankings.com/players/31312"
 }

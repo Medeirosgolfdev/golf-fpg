@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Moor Park",
   "ageGroup": "U18",
-  "tournamentsPlayed": 12,
-  "egrRank": 497,
-  "egrPoints": 11061.7,
-  "avgScore": 73.58,
-  "avgToCR": 71.74,
+  "tournamentsPlayed": 14,
+  "egrRank": 505,
+  "egrPoints": 11144.2,
+  "avgScore": 73.42,
+  "avgToCR": 72.03,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": false,
+      "pos": "8",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 74,
+      "r2": 69,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 623.39
+    },
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "3",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 72,
+      "r2": 73,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 783.45
+    },
     {
       "eventId": "11818",
       "counting": false,
@@ -43,7 +71,7 @@
     },
     {
       "eventId": "11810",
-      "counting": true,
+      "counting": false,
       "pos": "11",
       "event": "West of England U18 2026",
       "venue": "Burnham & Berrow Golf Club",
@@ -183,6 +211,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:35:38.892Z",
+  "scrapedAt": "2026-12-07T19:18:29.232Z",
   "url": "https://www.europeangolfrankings.com/players/56857"
 }

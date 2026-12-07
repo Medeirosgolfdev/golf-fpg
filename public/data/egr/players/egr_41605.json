@@ -5,17 +5,31 @@
   "lastName": "DONZEL",
   "firstName": "Edmond",
   "country": "France",
-  "club": "Pont Royal",
+  "club": "Aix Marseille",
   "ageGroup": "U18",
-  "tournamentsPlayed": 15,
-  "egrRank": 376,
-  "egrPoints": 13186.9,
-  "avgScore": 71.92,
-  "avgToCR": 70.8,
+  "tournamentsPlayed": 16,
+  "egrRank": 340,
+  "egrPoints": 13928.4,
+  "avgScore": 71.42,
+  "avgToCR": 70.37,
   "events": [
     {
-      "eventId": "12210",
+      "eventId": "12234",
       "counting": true,
+      "pos": "7",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 74,
+      "r2": 70,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 1344.16
+    },
+    {
+      "eventId": "12210",
+      "counting": false,
       "pos": "15",
       "event": "Grand Prix de la Côte d'Opale 2026",
       "venue": "Le Touquet Golf Resort",
@@ -255,6 +269,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:29:18.017Z",
+  "scrapedAt": "2026-12-07T19:09:52.613Z",
   "url": "https://www.europeangolfrankings.com/players/41605"
 }

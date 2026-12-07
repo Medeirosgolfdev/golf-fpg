@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Ile D'Or",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 1312,
-  "egrPoints": 5063.55,
-  "avgScore": 75.64,
-  "avgToCR": 74.76,
+  "tournamentsPlayed": 11,
+  "egrRank": 1277,
+  "egrPoints": 5277.65,
+  "avgScore": 75.52,
+  "avgToCR": 74.47,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "8",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 77,
+      "r2": 74,
+      "r3": 76,
+      "r4": null,
+      "egrPoints": 366.95
+    },
     {
       "eventId": "12960",
       "counting": true,
@@ -57,7 +71,7 @@
     },
     {
       "eventId": "12165",
-      "counting": true,
+      "counting": false,
       "pos": "41",
       "event": "Grand Prix de Bretagne 2026",
       "venue": "Golf de Dinard",
@@ -73,8 +87,8 @@
       "eventId": "12153",
       "counting": true,
       "pos": "15",
-      "event": "Grand Prix de la Baule 2026",
-      "venue": "Golf International Barriere la Baule (Rouge)",
+      "event": "Grand Prix de La Baule 2026",
+      "venue": "Golf International Barriere La Baule (Rouge)",
       "country": "France",
       "startDateRaw": "24. Jul 26",
       "r1": 75,
@@ -185,6 +199,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:09.949Z",
+  "scrapedAt": "2026-12-07T19:12:21.110Z",
   "url": "https://www.europeangolfrankings.com/players/47187"
 }

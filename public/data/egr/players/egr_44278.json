@@ -7,12 +7,54 @@
   "country": "Italy",
   "club": "Milano",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 771,
-  "egrPoints": 8419.92,
-  "avgScore": 74,
-  "avgToCR": 72.73,
+  "tournamentsPlayed": 15,
+  "egrRank": 774,
+  "egrPoints": 8455.92,
+  "avgScore": 73.88,
+  "avgToCR": 72.61,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "21",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 80,
+      "r2": 80,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 201.19
+    },
+    {
+      "eventId": "12036",
+      "counting": true,
+      "pos": "12",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 70,
+      "r2": 75,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 479.2
+    },
+    {
+      "eventId": "12971",
+      "counting": false,
+      "pos": "19",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 79,
+      "r2": 78,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 146.97
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -71,7 +113,7 @@
     },
     {
       "eventId": "11931",
-      "counting": true,
+      "counting": false,
       "pos": "48",
       "event": "LXX Gran Premio Cittá Di Milano Trofeo Gianni Albertini 2026",
       "venue": "Golf Club Milano",
@@ -193,7 +235,8 @@
       "r2": 72,
       "r3": 76,
       "r4": null,
-      "egrPoints": 251.2
+      "egrPoints": 251.2,
+      "_mantido": true
     },
     {
       "eventId": "10230",
@@ -227,6 +270,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:13.447Z",
+  "scrapedAt": "2026-12-07T19:11:05.259Z",
   "url": "https://www.europeangolfrankings.com/players/44278"
 }

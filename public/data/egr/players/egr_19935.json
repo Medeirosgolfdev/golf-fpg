@@ -7,12 +7,26 @@
   "country": "Netherlands",
   "club": "Noordwijk",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 8,
-  "egrRank": 1057,
-  "egrPoints": 6261.23,
-  "avgScore": 75.55,
-  "avgToCR": 74.47,
+  "tournamentsPlayed": 9,
+  "egrRank": 1006,
+  "egrPoints": 6641.18,
+  "avgScore": 75.77,
+  "avgToCR": 74.58,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "11",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 81,
+      "r2": 75,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 379.94
+    },
     {
       "eventId": "12210",
       "counting": true,
@@ -142,6 +156,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:29.730Z",
+  "scrapedAt": "2026-12-07T18:58:06.464Z",
   "url": "https://www.europeangolfrankings.com/players/19935"
 }

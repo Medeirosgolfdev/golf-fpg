@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Ca'Amata",
   "ageGroup": "U18",
-  "tournamentsPlayed": 6,
-  "egrRank": 2167,
+  "tournamentsPlayed": 7,
+  "egrRank": 2182,
   "egrPoints": 203.28,
-  "avgScore": 95.36,
-  "avgToCR": 91.95,
+  "avgScore": 95.31,
+  "avgToCR": 92.25,
   "events": [
+    {
+      "eventId": "12972",
+      "counting": true,
+      "pos": "17",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 101,
+      "r2": 89,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12017",
       "counting": true,
@@ -114,6 +128,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:21.421Z",
+  "scrapedAt": "2026-12-07T19:11:16.113Z",
   "url": "https://www.europeangolfrankings.com/players/44549"
 }

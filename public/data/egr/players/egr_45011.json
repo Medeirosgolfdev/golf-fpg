@@ -7,15 +7,43 @@
   "country": "England",
   "club": "Romford",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 2618,
-  "egrPoints": 2025.79,
-  "avgScore": 78.44,
-  "avgToCR": 77.77,
+  "tournamentsPlayed": 12,
+  "egrRank": 2325,
+  "egrPoints": 2432.05,
+  "avgScore": 77.25,
+  "avgToCR": 77.07,
   "events": [
     {
-      "eventId": "11810",
+      "eventId": "12984",
       "counting": true,
+      "pos": "13",
+      "event": "European Winter Series #1 (Toro Tour) 2026",
+      "venue": "Azata Golf",
+      "country": "Spain",
+      "startDateRaw": "19. Nov 26",
+      "r1": 73,
+      "r2": 84,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 34.19
+    },
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "10",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 75,
+      "r2": 74,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 372.07
+    },
+    {
+      "eventId": "11810",
+      "counting": false,
       "pos": "65",
       "event": "West of England U18 2026",
       "venue": "Burnham & Berrow Golf Club",
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "11795",
-      "counting": true,
+      "counting": false,
       "pos": "59",
       "event": "Peter McEvoy Trophy 2026",
       "venue": "Copt Heath",
@@ -170,6 +198,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:31.254Z",
+  "scrapedAt": "2026-12-07T19:11:29.502Z",
   "url": "https://www.europeangolfrankings.com/players/45011"
 }

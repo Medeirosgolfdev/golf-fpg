@@ -7,12 +7,26 @@
   "country": "Switzerland",
   "club": "Lausanne",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 1146,
-  "egrPoints": 1127.18,
-  "avgScore": 78.79,
-  "avgToCR": 77.29,
+  "tournamentsPlayed": 11,
+  "egrRank": 1134,
+  "egrPoints": 1177.27,
+  "avgScore": 78.88,
+  "avgToCR": 77.68,
   "events": [
+    {
+      "eventId": "12233",
+      "counting": true,
+      "pos": "8",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 83,
+      "r2": 81,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 50.09
+    },
     {
       "eventId": "12473",
       "counting": true,
@@ -141,7 +155,7 @@
     },
     {
       "eventId": "11853",
-      "counting": true,
+      "counting": false,
       "pos": "12",
       "event": "World WAGR Series #1 (Robert Rock) 2026",
       "venue": "La Manga Golf Club",
@@ -185,6 +199,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:24.047Z",
+  "scrapedAt": "2026-12-07T19:08:38.906Z",
   "url": "https://www.europeangolfrankings.com/players/38565"
 }

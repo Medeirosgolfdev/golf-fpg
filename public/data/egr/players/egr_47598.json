@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Chiberta",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 244,
+  "tournamentsPlayed": 14,
+  "egrRank": 246,
   "egrPoints": 17044.4,
   "avgScore": 72.11,
   "avgToCR": 70.43,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": false,
+      "pos": "26",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 78,
+      "r2": 79,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 98.14
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -212,6 +226,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:17.691Z",
+  "scrapedAt": "2026-12-07T19:12:31.235Z",
   "url": "https://www.europeangolfrankings.com/players/47598"
 }

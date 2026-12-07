@@ -7,8 +7,8 @@
   "country": "France",
   "club": "Bondues",
   "ageGroup": "U14",
-  "tournamentsPlayed": 15,
-  "egrRank": 1757,
+  "tournamentsPlayed": 14,
+  "egrRank": 1779,
   "egrPoints": 3589.76,
   "avgScore": 73.95,
   "avgToCR": 73.8,
@@ -155,7 +155,7 @@
     },
     {
       "eventId": "11729",
-      "counting": false,
+      "counting": true,
       "pos": "4",
       "event": "Junior Open Wallonie - Vlaandere 2026",
       "venue": "Royal Waterloo Golf Club",
@@ -221,7 +221,8 @@
       "r2": 73,
       "r3": 69,
       "r4": null,
-      "egrPoints": 604.05
+      "egrPoints": 604.05,
+      "_mantido": true
     },
     {
       "eventId": "11385",
@@ -240,6 +241,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:56.309Z",
+  "scrapedAt": "2026-12-07T19:13:23.096Z",
   "url": "https://www.europeangolfrankings.com/players/49103"
 }

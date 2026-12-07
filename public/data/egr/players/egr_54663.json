@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Windlesham",
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 6142,
+  "tournamentsPlayed": 3,
+  "egrRank": 6202,
   "egrPoints": 381.47,
-  "avgScore": 76,
-  "avgToCR": 75.28,
+  "avgScore": 79.67,
+  "avgToCR": 78.82,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "69",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 82,
+      "r2": 90,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11783",
       "counting": true,
@@ -58,6 +72,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:34:21.001Z",
+  "scrapedAt": "2026-12-07T19:16:41.376Z",
   "url": "https://www.europeangolfrankings.com/players/54663"
 }

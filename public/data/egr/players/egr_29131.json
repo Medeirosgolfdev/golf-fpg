@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Sunningdale",
   "ageGroup": "U25",
-  "tournamentsPlayed": 9,
-  "egrRank": 634,
-  "egrPoints": 9558.53,
-  "avgScore": 74.42,
-  "avgToCR": 71.86,
+  "tournamentsPlayed": 10,
+  "egrRank": 617,
+  "egrPoints": 9783.45,
+  "avgScore": 74.56,
+  "avgToCR": 72,
   "events": [
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "35",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 79,
+      "r2": 76,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 224.92
+    },
     {
       "eventId": "11839",
       "counting": true,
@@ -43,7 +57,7 @@
     },
     {
       "eventId": "11783",
-      "counting": true,
+      "counting": false,
       "pos": "161",
       "event": "English Men's Amateur Championship (Closed) 2026",
       "venue": "Beau Desert/Sutton Coldfield GC",
@@ -156,6 +170,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:24:19.530Z",
+  "scrapedAt": "2026-12-07T19:03:08.445Z",
   "url": "https://www.europeangolfrankings.com/players/29131"
 }

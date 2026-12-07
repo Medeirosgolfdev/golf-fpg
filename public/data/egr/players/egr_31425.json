@@ -7,15 +7,29 @@
   "country": "Lithuania",
   "club": "European Centre",
   "ageGroup": "U18",
-  "tournamentsPlayed": 9,
-  "egrRank": 680,
-  "egrPoints": 9233.33,
-  "avgScore": 71.59,
-  "avgToCR": 70.41,
+  "tournamentsPlayed": 10,
+  "egrRank": 672,
+  "egrPoints": 9343.25,
+  "avgScore": 72.35,
+  "avgToCR": 71.08,
   "events": [
     {
-      "eventId": "12888",
+      "eventId": "13001",
       "counting": true,
+      "pos": "19",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 71,
+      "r2": 75,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 454.83
+    },
+    {
+      "eventId": "12888",
+      "counting": false,
       "pos": "1",
       "event": "Faldo Junior Tour (Lithuania) 2026",
       "venue": "European Centre Golf Club",
@@ -171,6 +185,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:25:24.484Z",
+  "scrapedAt": "2026-12-07T19:04:34.009Z",
   "url": "https://www.europeangolfrankings.com/players/31425"
 }

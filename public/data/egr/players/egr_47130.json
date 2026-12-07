@@ -7,8 +7,8 @@
   "country": "Switzerland",
   "club": "Gerre Losone",
   "ageGroup": "U16",
-  "tournamentsPlayed": 17,
-  "egrRank": 226,
+  "tournamentsPlayed": 16,
+  "egrRank": 227,
   "egrPoints": 8202.41,
   "avgScore": 74.32,
   "avgToCR": 71.92,
@@ -99,7 +99,7 @@
     },
     {
       "eventId": "12471",
-      "counting": false,
+      "counting": true,
       "pos": "7",
       "event": "Swiss Golf National Championship U18-U16 (Erlen) 2026",
       "venue": "Golf & Country Club Erlen",
@@ -249,7 +249,8 @@
       "r2": 73,
       "r3": 74,
       "r4": null,
-      "egrPoints": 408.3
+      "egrPoints": 408.3,
+      "_mantido": true
     },
     {
       "eventId": "10369",
@@ -283,6 +284,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:08.428Z",
+  "scrapedAt": "2026-12-07T19:12:19.250Z",
   "url": "https://www.europeangolfrankings.com/players/47130"
 }

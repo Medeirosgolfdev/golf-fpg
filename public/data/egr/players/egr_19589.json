@@ -7,12 +7,26 @@
   "country": "Ireland",
   "club": "Kinsale",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 9,
-  "egrRank": 779,
+  "tournamentsPlayed": 10,
+  "egrRank": 786,
   "egrPoints": 8328.18,
   "avgScore": 74.46,
   "avgToCR": 72.7,
   "events": [
+    {
+      "eventId": "12979",
+      "counting": false,
+      "pos": "41",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 80,
+      "r2": 76,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 114.69
+    },
     {
       "eventId": "11850",
       "counting": true,
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:23.119Z",
+  "scrapedAt": "2026-12-07T18:57:57.585Z",
   "url": "https://www.europeangolfrankings.com/players/19589"
 }

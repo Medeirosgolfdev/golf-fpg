@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Romford",
   "ageGroup": "U21",
-  "tournamentsPlayed": 11,
-  "egrRank": 1625,
-  "egrPoints": 3921.63,
-  "avgScore": 76.41,
-  "avgToCR": 75.43,
+  "tournamentsPlayed": 12,
+  "egrRank": 1583,
+  "egrPoints": 4160.94,
+  "avgScore": 75.29,
+  "avgToCR": 74.64,
   "events": [
+    {
+      "eventId": "12984",
+      "counting": true,
+      "pos": "7",
+      "event": "European Winter Series #1 (Toro Tour) 2026",
+      "venue": "Azata Golf",
+      "country": "Spain",
+      "startDateRaw": "19. Nov 26",
+      "r1": 71,
+      "r2": 77,
+      "r3": 71,
+      "r4": null,
+      "egrPoints": 239.31
+    },
     {
       "eventId": "11702",
       "counting": true,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "11836",
-      "counting": true,
+      "counting": false,
       "pos": "54",
       "event": "North West of England Links Championship 2026",
       "venue": "Hillside & Royal Birkdale",
@@ -169,6 +183,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:36.016Z",
+  "scrapedAt": "2026-12-07T19:06:12.893Z",
   "url": "https://www.europeangolfrankings.com/players/33936"
 }

@@ -7,12 +7,26 @@
   "country": "Spain",
   "club": "Santa Marina",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 1781,
-  "egrPoints": 395.25,
-  "avgScore": 81.75,
-  "avgToCR": 80.47,
+  "tournamentsPlayed": 4,
+  "egrRank": 1592,
+  "egrPoints": 536.85,
+  "avgScore": 79.3,
+  "avgToCR": 78.31,
   "events": [
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "6",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 74,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 141.6
+    },
     {
       "eventId": "12262",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:34:34.621Z",
+  "scrapedAt": "2026-12-07T19:17:00.186Z",
   "url": "https://www.europeangolfrankings.com/players/55033"
 }

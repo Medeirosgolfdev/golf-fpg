@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Padova",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 1927,
-  "egrPoints": 3187.1,
-  "avgScore": 75.78,
-  "avgToCR": 75.08,
+  "tournamentsPlayed": 13,
+  "egrRank": 1921,
+  "egrPoints": 3245.48,
+  "avgScore": 75.73,
+  "avgToCR": 74.83,
   "events": [
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "44",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 84,
+      "r2": 80,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 52.95
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "7",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 221.06
+    },
     {
       "eventId": "12016",
       "counting": true,
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "12793",
-      "counting": true,
+      "counting": false,
       "pos": "20",
       "event": "Trofeo Boys Challenge Lucio Visona 2026",
       "venue": "Golf Club Folgaria",
@@ -169,6 +197,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:00.606Z",
+  "scrapedAt": "2026-12-07T19:10:48.238Z",
   "url": "https://www.europeangolfrankings.com/players/43626"
 }

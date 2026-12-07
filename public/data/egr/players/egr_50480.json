@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Isle Adam",
   "ageGroup": "U14",
-  "tournamentsPlayed": 3,
-  "egrRank": 9165,
+  "tournamentsPlayed": 4,
+  "egrRank": 9261,
   "egrPoints": 70.78,
-  "avgScore": 81.33,
-  "avgToCR": 80.9,
+  "avgScore": 82.11,
+  "avgToCR": 81.19,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "36",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 84,
+      "r2": 81,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12198",
       "counting": true,
@@ -57,6 +71,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:39.516Z",
+  "scrapedAt": "2026-12-07T19:14:21.312Z",
   "url": "https://www.europeangolfrankings.com/players/50480"
 }

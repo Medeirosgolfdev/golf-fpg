@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Villa D'Este",
   "ageGroup": "U16",
-  "tournamentsPlayed": 4,
-  "egrRank": 6595,
-  "egrPoints": 305.05,
-  "avgScore": 82.22,
-  "avgToCR": 81.92,
+  "tournamentsPlayed": 6,
+  "egrRank": 6201,
+  "egrPoints": 381.62,
+  "avgScore": 82.92,
+  "avgToCR": 82.68,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "51",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 86,
+      "r2": 95,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "28",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 79,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 76.57
+    },
     {
       "eventId": "12008",
       "counting": true,
@@ -71,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:26.396Z",
+  "scrapedAt": "2026-12-07T19:19:37.376Z",
   "url": "https://www.europeangolfrankings.com/players/58771"
 }

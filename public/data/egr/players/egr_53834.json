@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Palmola",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 1505,
-  "egrPoints": 619.6,
+  "tournamentsPlayed": 7,
+  "egrRank": 1374,
+  "egrPoints": 777.37,
   "avgScore": 79.47,
-  "avgToCR": 77.16,
+  "avgToCR": 76.93,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "4",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 85,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 157.77
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -99,6 +113,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:34:02.045Z",
+  "scrapedAt": "2026-12-07T19:16:15.875Z",
   "url": "https://www.europeangolfrankings.com/players/53834"
 }

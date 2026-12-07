@@ -7,11 +7,11 @@
   "country": "France",
   "club": "Terre Blanche",
   "ageGroup": "U14",
-  "tournamentsPlayed": 9,
-  "egrRank": 614,
-  "egrPoints": 2969.1,
-  "avgScore": 77.76,
-  "avgToCR": 76.13,
+  "tournamentsPlayed": 10,
+  "egrRank": 606,
+  "egrPoints": 3075.14,
+  "avgScore": 76.9,
+  "avgToCR": 74.82,
   "events": [
     {
       "eventId": "12244",
@@ -43,7 +43,7 @@
     },
     {
       "eventId": "12188",
-      "counting": true,
+      "counting": false,
       "pos": "11",
       "event": "Grand Prix de Valcros 2026",
       "venue": "Golf de Valcros Hyères",
@@ -54,6 +54,20 @@
       "r3": 82,
       "r4": null,
       "egrPoints": 73.91
+    },
+    {
+      "eventId": "12996",
+      "counting": true,
+      "pos": "7",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 77,
+      "r2": 73,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 179.95
     },
     {
       "eventId": "11782",
@@ -141,6 +155,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:31:20.398Z",
+  "scrapedAt": "2026-12-07T19:12:34.793Z",
   "url": "https://www.europeangolfrankings.com/players/47722"
 }

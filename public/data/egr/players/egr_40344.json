@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Toulouse",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 1470,
+  "tournamentsPlayed": 14,
+  "egrRank": 1493,
   "egrPoints": 4481.08,
   "avgScore": 76.08,
   "avgToCR": 75.67,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": false,
+      "pos": "42",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 87,
+      "r2": 83,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12234",
+      "counting": false,
+      "pos": "81",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 83,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -155,7 +183,7 @@
     },
     {
       "eventId": "12048",
-      "counting": false,
+      "counting": true,
       "pos": "78",
       "event": "Grand Prix Elite de Landiforne 2026",
       "venue": "Golf de Moliets/Seignosse",
@@ -193,7 +221,8 @@
       "r2": 80,
       "r3": 67,
       "r4": null,
-      "egrPoints": 463
+      "egrPoints": 463,
+      "_mantido": true
     },
     {
       "eventId": "11409",
@@ -212,6 +241,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:03.836Z",
+  "scrapedAt": "2026-12-07T19:09:31.901Z",
   "url": "https://www.europeangolfrankings.com/players/40344"
 }

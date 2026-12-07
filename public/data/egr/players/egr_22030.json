@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Augsburg",
   "ageGroup": "U18",
-  "tournamentsPlayed": 14,
-  "egrRank": 439,
-  "egrPoints": 11989.4,
-  "avgScore": 73.29,
-  "avgToCR": 71.65,
+  "tournamentsPlayed": 15,
+  "egrRank": 430,
+  "egrPoints": 12214.8,
+  "avgScore": 73,
+  "avgToCR": 71.01,
   "events": [
+    {
+      "eventId": "13001",
+      "counting": true,
+      "pos": "3",
+      "event": "Faldo Grand Final 2026",
+      "venue": "Al Ain Equestrian Shooting & Golf Club",
+      "country": "United Arab Emirates",
+      "startDateRaw": "17. Nov 26",
+      "r1": 73,
+      "r2": 68,
+      "r3": 68,
+      "r4": null,
+      "egrPoints": 1043.44
+    },
     {
       "eventId": "12676",
       "counting": false,
@@ -85,7 +99,7 @@
     },
     {
       "eventId": "12837",
-      "counting": true,
+      "counting": false,
       "pos": "17",
       "event": "DM-Vorausscheid Jungen AK18 2026",
       "venue": "Golf Club Pottenstein-Weidenloh",
@@ -226,6 +240,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:21:10.565Z",
+  "scrapedAt": "2026-12-07T18:58:58.792Z",
   "url": "https://www.europeangolfrankings.com/players/22030"
 }

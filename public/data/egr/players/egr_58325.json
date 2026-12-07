@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Royal Park Roveri",
   "ageGroup": "U16",
-  "tournamentsPlayed": 5,
-  "egrRank": 8940,
+  "tournamentsPlayed": 6,
+  "egrRank": 9029,
   "egrPoints": 85.11,
-  "avgScore": 82.1,
-  "avgToCR": 82.38,
+  "avgScore": 83.17,
+  "avgToCR": 83.32,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "51",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 85,
+      "r2": 88,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12000",
       "counting": true,
@@ -85,6 +99,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:36:17.522Z",
+  "scrapedAt": "2026-12-07T19:19:22.776Z",
   "url": "https://www.europeangolfrankings.com/players/58325"
 }

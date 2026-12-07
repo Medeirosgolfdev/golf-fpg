@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Strasbourg",
   "ageGroup": "U14",
-  "tournamentsPlayed": 8,
-  "egrRank": 2907,
-  "egrPoints": 1747.05,
-  "avgScore": 79.83,
-  "avgToCR": 79.77,
+  "tournamentsPlayed": 9,
+  "egrRank": 2994,
+  "egrPoints": 1690.67,
+  "avgScore": 79.5,
+  "avgToCR": 79.07,
   "events": [
+    {
+      "eventId": "12236",
+      "counting": true,
+      "pos": "27",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 82,
+      "r2": 82,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 67.41
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -26,6 +40,20 @@
       "r3": 73,
       "r4": null,
       "egrPoints": 644.73
+    },
+    {
+      "eventId": "12997",
+      "counting": true,
+      "pos": "39",
+      "event": "Grand Prix Jeunes Majeur d'Evian 2026",
+      "venue": "Evian Resort",
+      "country": "France",
+      "startDateRaw": "24. Aug 26",
+      "r1": 85,
+      "r2": 89,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 0
     },
     {
       "eventId": "11778",
@@ -99,7 +127,7 @@
     },
     {
       "eventId": "12054",
-      "counting": true,
+      "counting": false,
       "pos": "42",
       "event": "Grand Prix Jeunes Majeur #1 U14 2026",
       "venue": "Golf de Chiberta",
@@ -123,7 +151,8 @@
       "r2": 88,
       "r3": 82,
       "r4": null,
-      "egrPoints": 123.79
+      "egrPoints": 123.79,
+      "_mantido": true
     },
     {
       "eventId": "10110",
@@ -142,6 +171,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:37.985Z",
+  "scrapedAt": "2026-12-07T19:14:19.344Z",
   "url": "https://www.europeangolfrankings.com/players/50451"
 }

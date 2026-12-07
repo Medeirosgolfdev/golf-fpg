@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Bergamo Albenza",
   "ageGroup": "U14",
-  "tournamentsPlayed": 4,
-  "egrRank": 7783,
-  "egrPoints": 176.01,
-  "avgScore": 84.11,
-  "avgToCR": 85.5,
+  "tournamentsPlayed": 6,
+  "egrRank": 6886,
+  "egrPoints": 272.94,
+  "avgScore": 83.31,
+  "avgToCR": 84.18,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "30",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 79,
+      "r2": 82,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 96.93
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "44",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 91,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11975",
       "counting": true,
@@ -71,6 +99,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:34:38.940Z",
+  "scrapedAt": "2026-12-07T19:17:05.563Z",
   "url": "https://www.europeangolfrankings.com/players/55117"
 }

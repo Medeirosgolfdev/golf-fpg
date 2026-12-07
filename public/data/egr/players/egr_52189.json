@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Bentley",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 1633,
-  "egrPoints": 3911.82,
-  "avgScore": 75.43,
+  "tournamentsPlayed": 11,
+  "egrRank": 1559,
+  "egrPoints": 4239.66,
+  "avgScore": 75.04,
   "avgToCR": 74.16,
   "events": [
+    {
+      "eventId": "12651",
+      "counting": true,
+      "pos": "11",
+      "event": "Faldo Junior Tour (England-Inspiration) 2026",
+      "venue": "The Inspiration Golf Club",
+      "country": "England",
+      "startDateRaw": "26. Oct 26",
+      "r1": 75,
+      "r2": 78,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 327.84
+    },
     {
       "eventId": "11810",
       "counting": true,
@@ -85,7 +99,7 @@
     },
     {
       "eventId": "11802",
-      "counting": true,
+      "counting": false,
       "pos": "92",
       "event": "Midland Youths Open Amateur Championship 2026",
       "venue": "Stoke Rochford Golf Club",
@@ -170,6 +184,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:33:16.438Z",
+  "scrapedAt": "2026-12-07T19:15:11.121Z",
   "url": "https://www.europeangolfrankings.com/players/52189"
 }

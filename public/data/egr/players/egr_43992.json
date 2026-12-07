@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Nimes Campagne",
   "ageGroup": "U16",
-  "tournamentsPlayed": 4,
-  "egrRank": 4153,
+  "tournamentsPlayed": 5,
+  "egrRank": 4203,
   "egrPoints": 918.13,
-  "avgScore": 79.4,
-  "avgToCR": 78.54,
+  "avgScore": 80.15,
+  "avgToCR": 79.05,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "35",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 86,
+      "r2": 81,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12185",
       "counting": true,
@@ -86,6 +100,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:10.129Z",
+  "scrapedAt": "2026-12-07T19:11:00.954Z",
   "url": "https://www.europeangolfrankings.com/players/43992"
 }

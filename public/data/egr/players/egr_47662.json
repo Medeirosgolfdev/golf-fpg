@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Asolo",
   "ageGroup": "U16",
-  "tournamentsPlayed": 15,
+  "tournamentsPlayed": 16,
   "egrRank": 292,
   "egrPoints": 15369,
   "avgScore": 73,
   "avgToCR": 70.83,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": false,
+      "pos": "24",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 83,
+      "r2": 78,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 151.45
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -255,6 +269,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:18.964Z",
+  "scrapedAt": "2026-12-07T19:12:33.230Z",
   "url": "https://www.europeangolfrankings.com/players/47662"
 }

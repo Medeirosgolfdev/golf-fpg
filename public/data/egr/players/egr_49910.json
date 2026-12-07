@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Ambrosiano",
   "ageGroup": "U14",
-  "tournamentsPlayed": 13,
-  "egrRank": 1577,
-  "egrPoints": 542.42,
-  "avgScore": 81.8,
-  "avgToCR": 79.97,
+  "tournamentsPlayed": 15,
+  "egrRank": 1586,
+  "egrPoints": 543.66,
+  "avgScore": 81.2,
+  "avgToCR": 79.39,
   "events": [
+    {
+      "eventId": "12030",
+      "counting": false,
+      "pos": "8",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 78,
+      "r2": 80,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 30.02
+    },
+    {
+      "eventId": "13005",
+      "counting": true,
+      "pos": "5",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 80,
+      "r2": 79,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 53
+    },
     {
       "eventId": "12022",
       "counting": true,
@@ -71,7 +99,7 @@
     },
     {
       "eventId": "11962",
-      "counting": true,
+      "counting": false,
       "pos": "16",
       "event": "Trofeo Chiocciola D'Oro 2026",
       "venue": "Golf Club Cherasco",
@@ -212,6 +240,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:23.326Z",
+  "scrapedAt": "2026-12-07T19:13:59.447Z",
   "url": "https://www.europeangolfrankings.com/players/49910"
 }

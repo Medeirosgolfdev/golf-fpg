@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Monticello",
   "ageGroup": "U14",
-  "tournamentsPlayed": 4,
-  "egrRank": 8926,
+  "tournamentsPlayed": 5,
+  "egrRank": 9015,
   "egrPoints": 86.31,
-  "avgScore": 88,
-  "avgToCR": 88.5,
+  "avgScore": 87.56,
+  "avgToCR": 87.94,
   "events": [
+    {
+      "eventId": "12031",
+      "counting": true,
+      "pos": "52",
+      "event": "Trofeo Del Tigullio 2026",
+      "venue": "Circolo Golf e Tennis Rapallo",
+      "country": "Italy",
+      "startDateRaw": "30. Oct 26",
+      "r1": 82,
+      "r2": 92,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11975",
       "counting": true,
@@ -71,6 +85,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:36:14.376Z",
+  "scrapedAt": "2026-12-07T19:19:18.329Z",
   "url": "https://www.europeangolfrankings.com/players/58210"
 }

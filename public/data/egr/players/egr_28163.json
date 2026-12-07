@@ -7,12 +7,26 @@
   "country": "Germany",
   "club": "Hubbelrath",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 479,
-  "egrPoints": 11337.8,
-  "avgScore": 72.48,
-  "avgToCR": 70.87,
+  "tournamentsPlayed": 12,
+  "egrRank": 474,
+  "egrPoints": 11463.3,
+  "avgScore": 72.22,
+  "avgToCR": 70.66,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "3",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 72,
+      "r2": 67,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 426.04
+    },
     {
       "eventId": "12963",
       "counting": false,
@@ -29,7 +43,7 @@
     },
     {
       "eventId": "12926",
-      "counting": true,
+      "counting": false,
       "pos": "6",
       "event": "WAGR Panoramica 2026",
       "venue": "Panoramica Golf, Sports & Resorts",
@@ -169,6 +183,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:23:43.316Z",
+  "scrapedAt": "2026-12-07T19:02:19.701Z",
   "url": "https://www.europeangolfrankings.com/players/28163"
 }

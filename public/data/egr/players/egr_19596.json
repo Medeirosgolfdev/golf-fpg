@@ -7,12 +7,40 @@
   "country": "Ireland",
   "club": "County Sligo",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 5,
-  "egrRank": 1322,
-  "egrPoints": 5009.5,
-  "avgScore": 76.3,
-  "avgToCR": 74.45,
+  "tournamentsPlayed": 7,
+  "egrRank": 1177,
+  "egrPoints": 5728.2,
+  "avgScore": 75.06,
+  "avgToCR": 73.31,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "15",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 71,
+      "r2": 67,
+      "r3": 72,
+      "r4": null,
+      "egrPoints": 333.43
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "27",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 72,
+      "r2": 75,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 385.27
+    },
     {
       "eventId": "11859",
       "counting": true,
@@ -100,6 +128,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:20:23.472Z",
+  "scrapedAt": "2026-12-07T18:57:57.899Z",
   "url": "https://www.europeangolfrankings.com/players/19596"
 }

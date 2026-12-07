@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Marco Simone",
   "ageGroup": "U18",
-  "tournamentsPlayed": 13,
-  "egrRank": 1469,
-  "egrPoints": 4489.26,
-  "avgScore": 76.64,
-  "avgToCR": 74.92,
+  "tournamentsPlayed": 12,
+  "egrRank": 1480,
+  "egrPoints": 4525.81,
+  "avgScore": 76.52,
+  "avgToCR": 74.76,
   "events": [
+    {
+      "eventId": "13006",
+      "counting": true,
+      "pos": "16",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 77,
+      "r2": 76,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 220.77
+    },
     {
       "eventId": "12014",
       "counting": true,
@@ -113,7 +127,7 @@
     },
     {
       "eventId": "11929",
-      "counting": true,
+      "counting": false,
       "pos": "24",
       "event": "Trofeo Giovanile U18 2026",
       "venue": "Parco di Roma Golf & CC",
@@ -179,7 +193,8 @@
       "r2": 80,
       "r3": 80,
       "r4": null,
-      "egrPoints": 26.13
+      "egrPoints": 26.13,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -193,7 +208,8 @@
       "r2": 81,
       "r3": 80,
       "r4": null,
-      "egrPoints": 48.14
+      "egrPoints": 48.14,
+      "_mantido": true
     },
     {
       "eventId": "10319",
@@ -212,6 +228,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:30:13.280Z",
+  "scrapedAt": "2026-12-07T19:11:05.058Z",
   "url": "https://www.europeangolfrankings.com/players/44275"
 }

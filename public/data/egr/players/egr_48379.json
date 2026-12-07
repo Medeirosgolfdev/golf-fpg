@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Paris CC",
   "ageGroup": "U16",
-  "tournamentsPlayed": 12,
-  "egrRank": 891,
+  "tournamentsPlayed": 13,
+  "egrRank": 905,
   "egrPoints": 7334.05,
   "avgScore": 73.57,
   "avgToCR": 72.85,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": false,
+      "pos": "65",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": null,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -198,6 +212,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:42.461Z",
+  "scrapedAt": "2026-12-07T19:13:04.416Z",
   "url": "https://www.europeangolfrankings.com/players/48379"
 }

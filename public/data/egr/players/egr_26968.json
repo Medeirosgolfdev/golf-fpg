@@ -7,12 +7,40 @@
   "country": "England",
   "club": "Hexham",
   "ageGroup": "U25",
-  "tournamentsPlayed": 5,
-  "egrRank": 2055,
-  "egrPoints": 2887.11,
-  "avgScore": 74.71,
-  "avgToCR": 74.03,
+  "tournamentsPlayed": 7,
+  "egrRank": 1646,
+  "egrPoints": 3956.55,
+  "avgScore": 75.17,
+  "avgToCR": 74.36,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "22",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 84,
+      "r2": 73,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 642.61
+    },
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "43",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 76,
+      "r2": 74,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 426.83
+    },
     {
       "eventId": "11783",
       "counting": true,
@@ -115,6 +143,6 @@
     }
   ],
   "ageNum": 25,
-  "scrapedAt": "2026-11-02T15:23:04.304Z",
+  "scrapedAt": "2026-12-07T19:01:27.613Z",
   "url": "https://www.europeangolfrankings.com/players/26968"
 }

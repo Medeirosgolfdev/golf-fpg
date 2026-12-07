@@ -7,12 +7,40 @@
   "country": "France",
   "club": "Palmola",
   "ageGroup": "U16",
-  "tournamentsPlayed": 13,
-  "egrRank": 953,
-  "egrPoints": 1575.01,
-  "avgScore": 77.46,
-  "avgToCR": 75.97,
+  "tournamentsPlayed": 14,
+  "egrRank": 775,
+  "egrPoints": 2243.01,
+  "avgScore": 76.39,
+  "avgToCR": 74.81,
   "events": [
+    {
+      "eventId": "12235",
+      "counting": true,
+      "pos": "6",
+      "event": "Grand Prix du Cap d'Agde 2026",
+      "venue": "Golf du Cap d'Agde",
+      "country": "France",
+      "startDateRaw": "20. Nov 26",
+      "r1": 82,
+      "r2": 80,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 110.96
+    },
+    {
+      "eventId": "12231",
+      "counting": true,
+      "pos": "1",
+      "event": "Grand Prix d'Albret Trophée Bernard Betuing 2026",
+      "venue": "Albret Golf Expérience",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 77,
+      "r2": 70,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 725.7
+    },
     {
       "eventId": "12244",
       "counting": true,
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "12093",
-      "counting": true,
+      "counting": false,
       "pos": "12",
       "event": "Grand Prix de Mont de Marsan Trophée Philippe Revel-Mouroz 2026",
       "venue": "Golf de Mont de Marsan",
@@ -193,10 +221,11 @@
       "r2": 86,
       "r3": 75,
       "r4": null,
-      "egrPoints": 84.67
+      "egrPoints": 84.67,
+      "_mantido": true
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:33:20.952Z",
+  "scrapedAt": "2026-12-07T19:15:17.117Z",
   "url": "https://www.europeangolfrankings.com/players/52357"
 }

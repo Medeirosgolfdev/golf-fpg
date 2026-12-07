@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Biarritz",
   "ageGroup": "U18",
-  "tournamentsPlayed": 16,
-  "egrRank": 378,
+  "tournamentsPlayed": 17,
+  "egrRank": 385,
   "egrPoints": 13161.8,
   "avgScore": 72.61,
   "avgToCR": 71.39,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": false,
+      "pos": "20",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 72,
+      "r2": 79,
+      "r3": 83,
+      "r4": null,
+      "egrPoints": 182.62
+    },
     {
       "eventId": "12205",
       "counting": true,
@@ -254,6 +268,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:26:51.358Z",
+  "scrapedAt": "2026-12-07T19:06:34.081Z",
   "url": "https://www.europeangolfrankings.com/players/34805"
 }

@@ -7,12 +7,26 @@
   "country": "Spain",
   "club": "Las Palmas",
   "ageGroup": "U16",
-  "tournamentsPlayed": 1,
-  "egrRank": 10483,
+  "tournamentsPlayed": 2,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 89,
-  "avgToCR": 87.9,
+  "avgScore": 86,
+  "avgToCR": 85.44,
   "events": [
+    {
+      "eventId": "13007",
+      "counting": true,
+      "pos": "21",
+      "event": "Canary Island U18 Championships (Mixed) 2026",
+      "venue": "Meloneras Golf",
+      "country": "Spain",
+      "startDateRaw": "23. Oct 26",
+      "r1": 83,
+      "r2": 75,
+      "r3": 91,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12252",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:27:31.725Z",
+  "scrapedAt": "2026-12-07T19:07:28.223Z",
   "url": "https://www.europeangolfrankings.com/players/36607"
 }

@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Firenze Ugolino",
   "ageGroup": "U18",
-  "tournamentsPlayed": 11,
-  "egrRank": 831,
-  "egrPoints": 7823.02,
-  "avgScore": 74.52,
-  "avgToCR": 72.71,
+  "tournamentsPlayed": 10,
+  "egrRank": 899,
+  "egrPoints": 7388.34,
+  "avgScore": 75.22,
+  "avgToCR": 73.22,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": true,
+      "pos": "14",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 80,
+      "r2": 74,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 375.2
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -151,7 +165,8 @@
       "r2": 72,
       "r3": 70,
       "r4": null,
-      "egrPoints": 809.88
+      "egrPoints": 809.88,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -165,7 +180,8 @@
       "r2": 74,
       "r3": 79,
       "r4": null,
-      "egrPoints": 163.5
+      "egrPoints": 163.5,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -199,6 +215,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:23:57.746Z",
+  "scrapedAt": "2026-12-07T19:02:38.751Z",
   "url": "https://www.europeangolfrankings.com/players/28514"
 }

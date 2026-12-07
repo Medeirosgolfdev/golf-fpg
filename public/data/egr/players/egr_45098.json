@@ -7,12 +7,26 @@
   "country": "England",
   "club": "Disley",
   "ageGroup": "U16",
-  "tournamentsPlayed": 8,
-  "egrRank": 1405,
-  "egrPoints": 4702.4,
-  "avgScore": 77.11,
-  "avgToCR": 76.25,
+  "tournamentsPlayed": 9,
+  "egrRank": 1407,
+  "egrPoints": 4753.11,
+  "avgScore": 77.2,
+  "avgToCR": 76.33,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "16",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 77,
+      "r2": 84,
+      "r3": 79,
+      "r4": null,
+      "egrPoints": 50.72
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -142,6 +156,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:35.112Z",
+  "scrapedAt": "2026-12-07T19:11:34.294Z",
   "url": "https://www.europeangolfrankings.com/players/45098"
 }

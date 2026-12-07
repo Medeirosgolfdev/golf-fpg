@@ -7,11 +7,11 @@
   "country": "Austria",
   "club": "Klagenfurt-Seltenheim",
   "ageGroup": "U16",
-  "tournamentsPlayed": 10,
-  "egrRank": 1725,
-  "egrPoints": 3674.83,
-  "avgScore": 75.5,
-  "avgToCR": 74.48,
+  "tournamentsPlayed": 9,
+  "egrRank": 1771,
+  "egrPoints": 3614.19,
+  "avgScore": 75.3,
+  "avgToCR": 74.24,
   "events": [
     {
       "eventId": "12517",
@@ -127,7 +127,7 @@
     },
     {
       "eventId": "12494",
-      "counting": false,
+      "counting": true,
       "pos": "31",
       "event": "1. AJGT U16-U18 presented by Bernd Wiesberger 2026",
       "venue": "Golfclub Frühling",
@@ -151,7 +151,8 @@
       "r2": 80,
       "r3": 82,
       "r4": null,
-      "egrPoints": 87.08
+      "egrPoints": 87.08,
+      "_mantido": true
     },
     {
       "eventId": "11355",
@@ -170,6 +171,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:14.657Z",
+  "scrapedAt": "2026-12-07T19:12:27.076Z",
   "url": "https://www.europeangolfrankings.com/players/47478"
 }

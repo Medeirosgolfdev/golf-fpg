@@ -5,14 +5,42 @@
   "lastName": "REGOLI",
   "firstName": "Tommaso",
   "country": "Italy",
-  "club": "Parco Roma",
+  "club": "Parco di Roma",
   "ageGroup": "U16",
   "tournamentsPlayed": 25,
-  "egrRank": 269,
+  "egrRank": 270,
   "egrPoints": 16149.4,
   "avgScore": 72.81,
   "avgToCR": 71.63,
   "events": [
+    {
+      "eventId": "12034",
+      "counting": false,
+      "pos": "1",
+      "event": "2nd Sicilian International Open 2026",
+      "venue": "Il Picciolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "20. Nov 26",
+      "r1": 72,
+      "r2": 72,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 496.65
+    },
+    {
+      "eventId": "12036",
+      "counting": false,
+      "pos": "10",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 78,
+      "r2": 70,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 510.97
+    },
     {
       "eventId": "12023",
       "counting": false,
@@ -347,7 +375,8 @@
       "r2": 71,
       "r3": 67,
       "r4": null,
-      "egrPoints": 1097.25
+      "egrPoints": 1097.25,
+      "_mantido": true
     },
     {
       "eventId": "10234",
@@ -361,7 +390,8 @@
       "r2": 79,
       "r3": 73,
       "r4": null,
-      "egrPoints": 380.12
+      "egrPoints": 380.12,
+      "_mantido": true
     },
     {
       "eventId": "10325",
@@ -410,6 +440,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:28:17.996Z",
+  "scrapedAt": "2026-12-07T19:08:30.685Z",
   "url": "https://www.europeangolfrankings.com/players/38446"
 }

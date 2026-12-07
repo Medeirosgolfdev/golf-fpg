@@ -7,12 +7,26 @@
   "country": "Belgium",
   "club": "Sart",
   "ageGroup": "Adult",
-  "tournamentsPlayed": 8,
-  "egrRank": 1079,
-  "egrPoints": 6176.42,
-  "avgScore": 74.14,
-  "avgToCR": 73.13,
+  "tournamentsPlayed": 9,
+  "egrRank": 921,
+  "egrPoints": 7206.6,
+  "avgScore": 74.13,
+  "avgToCR": 73.1,
   "events": [
+    {
+      "eventId": "12234",
+      "counting": true,
+      "pos": "22",
+      "event": "Grand Prix Messieurs de la Ligue PACA 2026",
+      "venue": "Aix Marseille Golf Club",
+      "country": "France",
+      "startDateRaw": "06. Nov 26",
+      "r1": 76,
+      "r2": 72,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 1030.18
+    },
     {
       "eventId": "12208",
       "counting": true,
@@ -127,6 +141,6 @@
     }
   ],
   "ageNum": 99,
-  "scrapedAt": "2026-11-02T15:24:00.963Z",
+  "scrapedAt": "2026-12-07T19:02:43.245Z",
   "url": "https://www.europeangolfrankings.com/players/28616"
 }

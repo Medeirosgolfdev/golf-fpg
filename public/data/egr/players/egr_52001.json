@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Madonna Campiglio",
   "ageGroup": "U14",
-  "tournamentsPlayed": 8,
-  "egrRank": 2252,
-  "egrPoints": 2514.79,
-  "avgScore": 79.22,
-  "avgToCR": 78.23,
+  "tournamentsPlayed": 10,
+  "egrRank": 2110,
+  "egrPoints": 2811.41,
+  "avgScore": 77.39,
+  "avgToCR": 76.25,
   "events": [
+    {
+      "eventId": "12995",
+      "counting": true,
+      "pos": "29",
+      "event": "Gara Nazionale 54 2026",
+      "venue": "Garda Golf CC",
+      "country": "Italy",
+      "startDateRaw": "13. Nov 26",
+      "r1": 82,
+      "r2": 78,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 50.85
+    },
+    {
+      "eventId": "12971",
+      "counting": true,
+      "pos": "7",
+      "event": "Trofeo Rocca D'Asolo 2026",
+      "venue": "Asolo Golf Club",
+      "country": "Italy",
+      "startDateRaw": "24. Oct 26",
+      "r1": 82,
+      "r2": 71,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 245.77
+    },
     {
       "eventId": "12010",
       "counting": true,
@@ -85,7 +113,7 @@
     },
     {
       "eventId": "11913",
-      "counting": true,
+      "counting": false,
       "pos": "70",
       "event": "Coppa D'Oro Citta Di Roma 2026",
       "venue": "Circolo del Golf Roma Acquasanta",
@@ -113,7 +141,7 @@
     },
     {
       "eventId": "11903",
-      "counting": true,
+      "counting": false,
       "pos": "77",
       "event": "Gara Nazionale Modena 2026",
       "venue": "Modena Golf & CC",
@@ -142,6 +170,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:33:12.822Z",
+  "scrapedAt": "2026-12-07T19:15:06.743Z",
   "url": "https://www.europeangolfrankings.com/players/52001"
 }

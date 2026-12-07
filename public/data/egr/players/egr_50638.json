@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Terre Blanche",
   "ageGroup": "U14",
-  "tournamentsPlayed": 7,
-  "egrRank": 919,
-  "egrPoints": 1690.28,
-  "avgScore": 81,
-  "avgToCR": 80.05,
+  "tournamentsPlayed": 8,
+  "egrRank": 917,
+  "egrPoints": 1740.37,
+  "avgScore": 81.06,
+  "avgToCR": 80.52,
   "events": [
+    {
+      "eventId": "12233",
+      "counting": true,
+      "pos": "8",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 79,
+      "r2": 82,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 50.09
+    },
     {
       "eventId": "12204",
       "counting": true,
@@ -113,6 +127,6 @@
     }
   ],
   "ageNum": 14,
-  "scrapedAt": "2026-11-02T15:32:45.294Z",
+  "scrapedAt": "2026-12-07T19:14:28.700Z",
   "url": "https://www.europeangolfrankings.com/players/50638"
 }

@@ -8,11 +8,25 @@
   "club": "Molinetto",
   "ageGroup": "U21",
   "tournamentsPlayed": 17,
-  "egrRank": 1427,
+  "egrRank": 1448,
   "egrPoints": 4616.31,
   "avgScore": 75.74,
   "avgToCR": 74.06,
   "events": [
+    {
+      "eventId": "12973",
+      "counting": false,
+      "pos": "25",
+      "event": "Open Classic 2026",
+      "venue": "Punta Ala Golf & Wellness Resort",
+      "country": "Italy",
+      "startDateRaw": "18. Nov 26",
+      "r1": 82,
+      "r2": 78,
+      "r3": 80,
+      "r4": null,
+      "egrPoints": 222.07
+    },
     {
       "eventId": "12024",
       "counting": false,
@@ -249,7 +263,8 @@
       "r2": 76,
       "r3": 72,
       "r4": null,
-      "egrPoints": 297.95
+      "egrPoints": 297.95,
+      "_mantido": true
     },
     {
       "eventId": "10230",
@@ -328,6 +343,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:26:06.257Z",
+  "scrapedAt": "2026-12-07T19:05:31.952Z",
   "url": "https://www.europeangolfrankings.com/players/32856"
 }

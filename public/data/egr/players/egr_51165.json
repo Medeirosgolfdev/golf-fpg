@@ -7,12 +7,40 @@
   "country": "Italy",
   "club": "Village",
   "ageGroup": "U16",
-  "tournamentsPlayed": 3,
-  "egrRank": 2798,
+  "tournamentsPlayed": 6,
+  "egrRank": 2805,
   "egrPoints": 66.14,
-  "avgScore": 84,
-  "avgToCR": 83.1,
+  "avgScore": 85.56,
+  "avgToCR": 83.99,
   "events": [
+    {
+      "eventId": "12994",
+      "counting": true,
+      "pos": "16",
+      "event": "Gara Nazionale Conca D'Oro 2026",
+      "venue": "Riviera Golf",
+      "country": "Italy",
+      "startDateRaw": "06. Nov 26",
+      "r1": 86,
+      "r2": 92,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "13005",
+      "counting": true,
+      "pos": "11",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 81,
+      "r2": 86,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11994",
       "counting": true,
@@ -56,6 +84,20 @@
       "egrPoints": 5.76
     },
     {
+      "eventId": "13003",
+      "counting": true,
+      "pos": "14",
+      "event": "Passepartout - San Marino Open 2026",
+      "venue": "Rimini Verucchio Golf Club",
+      "country": "Italy",
+      "startDateRaw": "25. Apr 26",
+      "r1": 83,
+      "r2": 88,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
       "eventId": "10320",
       "counting": true,
       "pos": "21",
@@ -72,6 +114,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:32:53.630Z",
+  "scrapedAt": "2026-12-07T19:14:41.130Z",
   "url": "https://www.europeangolfrankings.com/players/51165"
 }

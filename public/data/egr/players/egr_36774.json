@@ -7,11 +7,11 @@
   "country": "Italy",
   "club": "Fronde",
   "ageGroup": "U18",
-  "tournamentsPlayed": 17,
-  "egrRank": 327,
-  "egrPoints": 5913.73,
-  "avgScore": 75.48,
-  "avgToCR": 71.28,
+  "tournamentsPlayed": 15,
+  "egrRank": 342,
+  "egrPoints": 5728.97,
+  "avgScore": 75.52,
+  "avgToCR": 71.47,
   "events": [
     {
       "eventId": "12025",
@@ -113,7 +113,7 @@
     },
     {
       "eventId": "11950",
-      "counting": false,
+      "counting": true,
       "pos": "2",
       "event": "Trofeo Caffe Vergnano 1882 2026",
       "venue": "Circolo Golf Torino - La Mandria",
@@ -235,7 +235,8 @@
       "r2": 70,
       "r3": 71,
       "r4": null,
-      "egrPoints": 293.66
+      "egrPoints": 293.66,
+      "_mantido": true
     },
     {
       "eventId": "10232",
@@ -249,7 +250,8 @@
       "r2": 67,
       "r3": 74,
       "r4": null,
-      "egrPoints": 581.17
+      "egrPoints": 581.17,
+      "_mantido": true
     },
     {
       "eventId": "10231",
@@ -328,6 +330,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:37.187Z",
+  "scrapedAt": "2026-12-07T19:07:35.508Z",
   "url": "https://www.europeangolfrankings.com/players/36774"
 }

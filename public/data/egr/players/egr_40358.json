@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Bondues",
   "ageGroup": "U16",
-  "tournamentsPlayed": 7,
-  "egrRank": 1532,
-  "egrPoints": 4252.06,
-  "avgScore": 74.95,
-  "avgToCR": 74.42,
+  "tournamentsPlayed": 8,
+  "egrRank": 1469,
+  "egrPoints": 4549.89,
+  "avgScore": 75.3,
+  "avgToCR": 74.59,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "13",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 76,
+      "r2": 76,
+      "r3": 78,
+      "r4": null,
+      "egrPoints": 297.82
+    },
     {
       "eventId": "12243",
       "counting": true,
@@ -128,6 +142,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:29:04.518Z",
+  "scrapedAt": "2026-12-07T19:09:32.782Z",
   "url": "https://www.europeangolfrankings.com/players/40358"
 }

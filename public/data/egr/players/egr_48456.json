@@ -7,12 +7,26 @@
   "country": "Italy",
   "club": "Parco Roma",
   "ageGroup": "U16",
-  "tournamentsPlayed": 16,
-  "egrRank": 1263,
+  "tournamentsPlayed": 17,
+  "egrRank": 1276,
   "egrPoints": 5278.93,
   "avgScore": 75.86,
   "avgToCR": 74.09,
   "events": [
+    {
+      "eventId": "13004",
+      "counting": false,
+      "pos": "27",
+      "event": "Trofeo Citta Di Perugia 2026",
+      "venue": "Golf Club Perugia",
+      "country": "Italy",
+      "startDateRaw": "23. Oct 26",
+      "r1": 81,
+      "r2": 79,
+      "r3": 75,
+      "r4": null,
+      "egrPoints": 93.36
+    },
     {
       "eventId": "12023",
       "counting": true,
@@ -26,6 +40,20 @@
       "r3": null,
       "r4": null,
       "egrPoints": 391.58
+    },
+    {
+      "eventId": "13006",
+      "counting": false,
+      "pos": "16",
+      "event": "The 6th Iservice Open Championship 2026",
+      "venue": "Olgiata Golf Club",
+      "country": "Italy",
+      "startDateRaw": "08. Oct 26",
+      "r1": 74,
+      "r2": 81,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 220.77
     },
     {
       "eventId": "12012",
@@ -235,7 +263,8 @@
       "r2": 79,
       "r3": 80,
       "r4": null,
-      "egrPoints": 208.32
+      "egrPoints": 208.32,
+      "_mantido": true
     },
     {
       "eventId": "10230",
@@ -254,6 +283,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:31:43.298Z",
+  "scrapedAt": "2026-12-07T19:13:05.781Z",
   "url": "https://www.europeangolfrankings.com/players/48456"
 }

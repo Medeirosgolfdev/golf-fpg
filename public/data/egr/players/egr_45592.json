@@ -7,11 +7,11 @@
   "country": "England",
   "club": "Delamere Forest",
   "ageGroup": "U16",
-  "tournamentsPlayed": 11,
-  "egrRank": 2094,
+  "tournamentsPlayed": 10,
+  "egrRank": 2109,
   "egrPoints": 2812.51,
-  "avgScore": 76.43,
-  "avgToCR": 75.65,
+  "avgScore": 76.74,
+  "avgToCR": 75.75,
   "events": [
     {
       "eventId": "12955",
@@ -71,7 +71,7 @@
     },
     {
       "eventId": "12645",
-      "counting": false,
+      "counting": true,
       "pos": "34",
       "event": "Faldo Junior Tour (Wales) 2026",
       "venue": "Conwy Golf Club",
@@ -165,7 +165,8 @@
       "r2": 75,
       "r3": 82,
       "r4": null,
-      "egrPoints": 0
+      "egrPoints": 0,
+      "_mantido": true
     },
     {
       "eventId": "11387",
@@ -199,6 +200,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:30:43.235Z",
+  "scrapedAt": "2026-12-07T19:11:46.066Z",
   "url": "https://www.europeangolfrankings.com/players/45592"
 }

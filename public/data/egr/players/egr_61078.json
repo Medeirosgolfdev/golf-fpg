@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Blairgowrie",
   "ageGroup": "U18",
-  "tournamentsPlayed": 1,
-  "egrRank": 8322,
+  "tournamentsPlayed": 2,
+  "egrRank": 8409,
   "egrPoints": 131.39,
-  "avgScore": 84.5,
-  "avgToCR": 82.8,
+  "avgScore": 86.25,
+  "avgToCR": 84.85,
   "events": [
+    {
+      "eventId": "12977",
+      "counting": true,
+      "pos": "71",
+      "event": "Stirling International (BUCS) 2026",
+      "venue": "Montrose Golf Links",
+      "country": "Scotland",
+      "startDateRaw": "20. Oct 26",
+      "r1": 90,
+      "r2": 84,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "12281",
       "counting": true,
@@ -29,6 +43,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:37:30.067Z",
+  "scrapedAt": "2026-12-07T19:21:07.022Z",
   "url": "https://www.europeangolfrankings.com/players/61078"
 }

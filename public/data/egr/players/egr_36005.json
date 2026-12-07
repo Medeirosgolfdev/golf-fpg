@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Mionnay",
   "ageGroup": "U18",
-  "tournamentsPlayed": 9,
-  "egrRank": 342,
-  "egrPoints": 13835.6,
-  "avgScore": 73.86,
-  "avgToCR": 72.14,
+  "tournamentsPlayed": 10,
+  "egrRank": 276,
+  "egrPoints": 15885.5,
+  "avgScore": 73.45,
+  "avgToCR": 72.18,
   "events": [
+    {
+      "eventId": "12232",
+      "counting": true,
+      "pos": "2",
+      "event": "Grand Prix du Domaine de Manville 2026",
+      "venue": "Golf du Domaine de Manville",
+      "country": "France",
+      "startDateRaw": "30. Oct 26",
+      "r1": 71,
+      "r2": 70,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 2049.88
+    },
     {
       "eventId": "12215",
       "counting": true,
@@ -57,7 +71,7 @@
     },
     {
       "eventId": "12157",
-      "counting": true,
+      "counting": false,
       "pos": "53",
       "event": "Grand Prix de la Biarritz Cup 2026",
       "venue": "Golf de Biarritz-Le Phare",
@@ -186,6 +200,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:27:16.363Z",
+  "scrapedAt": "2026-12-07T19:07:07.813Z",
   "url": "https://www.europeangolfrankings.com/players/36005"
 }

@@ -7,12 +7,26 @@
   "country": "Scotland",
   "club": "Bathgate",
   "ageGroup": "U18",
-  "tournamentsPlayed": 1,
-  "egrRank": 10483,
+  "tournamentsPlayed": 2,
+  "egrRank": 10590,
   "egrPoints": 0,
-  "avgScore": 86,
-  "avgToCR": 85.3,
+  "avgScore": 86.25,
+  "avgToCR": 85.2,
   "events": [
+    {
+      "eventId": "12975",
+      "counting": true,
+      "pos": "97",
+      "event": "Autumn Trophy (BUCS) 2026",
+      "venue": "Alyth Golf Club",
+      "country": "Scotland",
+      "startDateRaw": "21. Sep 26",
+      "r1": 80,
+      "r2": 89,
+      "r3": null,
+      "r4": null,
+      "egrPoints": 0
+    },
     {
       "eventId": "11587",
       "counting": true,
@@ -44,6 +58,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:32:10.845Z",
+  "scrapedAt": "2026-12-07T19:13:42.693Z",
   "url": "https://www.europeangolfrankings.com/players/49443"
 }

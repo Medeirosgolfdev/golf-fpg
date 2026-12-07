@@ -5,14 +5,28 @@
   "lastName": "KIM",
   "firstName": "Brian",
   "country": "England",
-  "club": "Royal Mid Surrey",
+  "club": "Wimbledon Common",
   "ageGroup": "U16",
-  "tournamentsPlayed": 6,
-  "egrRank": 2479,
-  "egrPoints": 2222.73,
-  "avgScore": 78.13,
-  "avgToCR": 77.51,
+  "tournamentsPlayed": 7,
+  "egrRank": 2392,
+  "egrPoints": 2358.66,
+  "avgScore": 77.61,
+  "avgToCR": 76.93,
   "events": [
+    {
+      "eventId": "12970",
+      "counting": true,
+      "pos": "9",
+      "event": "Robert Rock U21 #3 2026",
+      "venue": "Santa Elena Golf Club",
+      "country": "Spain",
+      "startDateRaw": "03. Nov 26",
+      "r1": 72,
+      "r2": 76,
+      "r3": 77,
+      "r4": null,
+      "egrPoints": 135.93
+    },
     {
       "eventId": "11812",
       "counting": true,
@@ -114,6 +128,6 @@
     }
   ],
   "ageNum": 16,
-  "scrapedAt": "2026-11-02T15:35:21.481Z",
+  "scrapedAt": "2026-12-07T19:18:05.194Z",
   "url": "https://www.europeangolfrankings.com/players/56312"
 }

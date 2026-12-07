@@ -7,12 +7,40 @@
   "country": "Ireland",
   "club": null,
   "ageGroup": "U21",
-  "tournamentsPlayed": 2,
-  "egrRank": 2232,
-  "egrPoints": 2536.21,
-  "avgScore": 76,
-  "avgToCR": 72.8,
+  "tournamentsPlayed": 4,
+  "egrRank": 2159,
+  "egrPoints": 2711.03,
+  "avgScore": 75.36,
+  "avgToCR": 72.94,
   "events": [
+    {
+      "eventId": "12981",
+      "counting": true,
+      "pos": "30",
+      "event": "R&A Student Tour Series (Meloneras) 2026",
+      "venue": "Meloneras Golf Club",
+      "country": "Spain",
+      "startDateRaw": "27. Oct 26",
+      "r1": 78,
+      "r2": 72,
+      "r3": 70,
+      "r4": null,
+      "egrPoints": 0
+    },
+    {
+      "eventId": "12979",
+      "counting": true,
+      "pos": "38",
+      "event": "R&A Student Tour Series (Killeen Castle) 2026",
+      "venue": "Kileen Castle Golf Club",
+      "country": "Ireland",
+      "startDateRaw": "06. Oct 26",
+      "r1": 77,
+      "r2": 81,
+      "r3": 73,
+      "r4": null,
+      "egrPoints": 174.82
+    },
     {
       "eventId": "11859",
       "counting": true,
@@ -43,6 +71,6 @@
     }
   ],
   "ageNum": 21,
-  "scrapedAt": "2026-11-02T15:32:18.909Z",
+  "scrapedAt": "2026-12-07T19:13:53.319Z",
   "url": "https://www.europeangolfrankings.com/players/49743"
 }

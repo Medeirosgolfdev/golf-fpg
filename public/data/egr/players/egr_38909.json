@@ -7,12 +7,26 @@
   "country": "France",
   "club": "Palmola",
   "ageGroup": "U18",
-  "tournamentsPlayed": 10,
-  "egrRank": 840,
-  "egrPoints": 7784.87,
-  "avgScore": 74.05,
-  "avgToCR": 73.25,
+  "tournamentsPlayed": 11,
+  "egrRank": 708,
+  "egrPoints": 9116.12,
+  "avgScore": 73.73,
+  "avgToCR": 72.82,
   "events": [
+    {
+      "eventId": "12246",
+      "counting": true,
+      "pos": "2",
+      "event": "Championnat U18 Garçons 2 2026",
+      "venue": "Golf De Cholet",
+      "country": "France",
+      "startDateRaw": "29. Oct 26",
+      "r1": 74,
+      "r2": 71,
+      "r3": 74,
+      "r4": null,
+      "egrPoints": 1331.25
+    },
     {
       "eventId": "12960",
       "counting": true,
@@ -127,7 +141,7 @@
     },
     {
       "eventId": "12048",
-      "counting": true,
+      "counting": false,
       "pos": "100",
       "event": "Grand Prix Elite de Landiforne 2026",
       "venue": "Golf de Moliets/Seignosse",
@@ -185,6 +199,6 @@
     }
   ],
   "ageNum": 18,
-  "scrapedAt": "2026-11-02T15:28:35.517Z",
+  "scrapedAt": "2026-12-07T19:08:54.008Z",
   "url": "https://www.europeangolfrankings.com/players/38909"
 }
