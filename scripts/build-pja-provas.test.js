@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "module";
 import { EVENTS } from "../src/data/calendarEvents";
-import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves, pillWAGR } from "../ranking-pja/provas.mjs";
+import { faltaAoGreen, atacarDefender, resumoDistancias, ordenar, fmtTP, fmtSD, fmtDatas, diasDaSemana, umaVoltaAoDomingo, precoCurto, textoSobre, marcasProvaveis, lerEndereco, escreverEndereco, metrosDaMarca, textoNoves, pillWAGR, contaWAGR } from "../ranking-pja/provas.mjs";
 
 const require = createRequire(import.meta.url);
 const b = require("./build-pja-provas.js");
@@ -207,10 +207,12 @@ describe("pja-provas-2027.config — WAGR", () => {
       expect(PROVAS.find((p) => p.nome === n).wagr2026).toMatch(/2026/);
   });
   it("pílula da página", () => {
-    expect(pillWAGR({ wagr: true, wagrFonte: "Regulamento 2027" })).toContain(">WAGR<");
-    expect(pillWAGR({ wagr: "Sub 18" })).toContain(">WAGR Sub 18<");
-    expect(pillWAGR({ wagr2026: "Nacional, 2026" })).toContain(">WAGR 2026<");
-    expect(pillWAGR({ wagr: true })).toContain("p-rank");
+    expect(pillWAGR({ wagr: true, wagrFonte: "Regulamento 2027" })).toContain(">🌍 WAGR<");
+    expect(pillWAGR({ wagr: "Sub 18" })).toContain(">🌍 WAGR Sub 18<");
+    expect(pillWAGR({ wagr2026: "Nacional, 2026" })).toContain(">🌍 WAGR 2026<");
+    expect(pillWAGR({ wagr: true })).toContain("pv-wagr");
+    expect(contaWAGR({ wagr2026: "x" })).toBe(true);
+    expect(contaWAGR({ wagr: false })).toBe(false);
     expect(pillWAGR({})).toBe("");
   });
 });
@@ -288,6 +290,9 @@ describe("ranking-pja/provas.mjs — contas da página", () => {
     expect(lerEndereco(h)).toEqual({ esc: "sub12,sub14", circ: "dt,cpg", prova: e.prova, aba: "refs", marca: "Amarelas" });
     expect(escreverEndereco({ vista: "frequencia", esc: [], circ: [] })).toBe("#provas?vista=frequencia");
     expect(escreverEndereco({ vista: "lista", esc: [], circ: [] })).toBe("#provas");
+    // Filtro «Só as que contam para o WAGR» (ela, 07/12/2026).
+    expect(escreverEndereco({ vista: "lista", esc: [], circ: ["rn"], wagr: true })).toBe("#provas?circ=rn&wagr=1");
+    expect(lerEndereco("#provas?wagr=1")).toEqual({ wagr: "1" });
     expect(lerEndereco("#provas=nac-2027-04-30-campeonato-nacional-de-jovens")).toEqual({ prova: "nac-2027-04-30-campeonato-nacional-de-jovens" });
     expect(lerEndereco("#ranking")).toEqual({});
   });

@@ -57,11 +57,13 @@ function precoDe(p) { return p.precoCurto || precoCurto(p.preco); }
 /** Pílula WAGR (a «p-rank» da app): «WAGR», «WAGR Sub 18», «WAGR 15–23» quando o regulamento
  *  de 2027 o diz; «WAGR 2026» quando só a lista do WAGR mostra que contou em 2026. */
 export function pillWAGR(p) {
-  const pill = (txt, dica) => '<span class="p p-sm p-tourn p-rank" title="' + esc(dica) + '">' + esc(txt) + "</span>";
+  const pill = (txt, dica) => '<span class="p p-sm p-tourn pv-wagr" title="' + esc(dica) + '">🌍 ' + esc(txt) + "</span>";
   if (p.wagr) return pill("WAGR" + (typeof p.wagr === "string" ? " " + p.wagr : ""), p.wagrFonte || "Conta para o WAGR");
   if (p.wagr2026) return pill("WAGR 2026", "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz");
   return "";
 }
+/** Conta para o WAGR: o regulamento de 2027 diz que sim, ou contou em 2026 (lista do WAGR). */
+export function contaWAGR(p) { return Boolean(p.wagr || p.wagr2026); }
 /** A frase da análise: de onde vem o WAGR. */
 function notaWAGR(p) {
   if (p.wagr) return (p.wagrFonte || "Conta para o WAGR") + ".";
@@ -152,6 +154,7 @@ export function escreverEndereco(e) {
   if (e.vista && e.vista !== "lista") q.push("vista=" + e.vista);
   if (e.esc && e.esc.length) q.push("esc=" + e.esc.join(","));
   if (e.circ && e.circ.length) q.push("circ=" + e.circ.join(","));
+  if (e.wagr) q.push("wagr=1");
   if (e.prova) {
     q.push("prova=" + encodeURIComponent(e.prova));
     if (e.aba && e.aba !== "buracos") q.push("aba=" + e.aba);
@@ -225,7 +228,7 @@ function separadores(itens, ativo, attr, sm) {
 
 /* ---------- o separador ---------- */
 export function iniciarProvas(raiz, { ano = 2027 } = {}) {
-  const st = { escs: new Set(), circs: new Set(), vista: "lista", aberta: null, aba: {}, marca: {}, drive: "", segunda: "", sort: {} };
+  const st = { escs: new Set(), circs: new Set(), wagr: false, vista: "lista", aberta: null, aba: {}, marca: {}, drive: "", segunda: "", sort: {} };
   try {
     const g = JSON.parse(localStorage.getItem(GUARDA) || "{}");
     if (Array.isArray(g.escs)) st.escs = new Set(g.escs.filter((e) => ESC.includes(e)));
@@ -237,12 +240,13 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
     st.aberta = e.prova || null;
     if (e.esc !== undefined) st.escs = new Set(String(e.esc).split(",").filter((x) => ESC.includes(x)));
     st.circs = new Set(e.circ ? String(e.circ).split(",").filter(Boolean) : []);
+    st.wagr = e.wagr === "1";
     if (st.aberta && e.aba) st.aba[st.aberta] = e.aba;
     if (st.aberta && e.marca) st.marca[st.aberta] = e.marca;
   }
   aplicarEndereco(lerEndereco(location.hash));
   function guardarEndereco() {
-    const novo = escreverEndereco({ vista: st.vista, esc: ESC.filter((e) => st.escs.has(e)), circ: [...st.circs], prova: st.vista === "lista" ? st.aberta : null,
+    const novo = escreverEndereco({ vista: st.vista, esc: ESC.filter((e) => st.escs.has(e)), circ: [...st.circs], wagr: st.wagr, prova: st.vista === "lista" ? st.aberta : null,
       aba: st.aberta ? st.aba[st.aberta] : null, marca: st.aberta ? st.marca[st.aberta] : null });
     if (location.hash !== novo) { try { history.replaceState(null, "", location.pathname + location.search + novo); } catch (e) { /* ignora */ } }
   }
@@ -262,7 +266,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
 
   const escolhidos = () => (st.escs.size ? ESC.filter((e) => st.escs.has(e)) : ESC);
   const marcaDe = (p, e) => (p.marcas || {})[e + "m"] || null;
-  const filtradas = () => D.provas.filter((p) => !st.circs.size || st.circs.has(p.circ)).slice().sort((a, b) => (a.ini || "9999-" + (a.data2026 || "")).localeCompare(b.ini || "9999-" + (b.data2026 || "")) || a.nome.localeCompare(b.nome, "pt"));
+  const filtradas = () => D.provas.filter((p) => (!st.circs.size || st.circs.has(p.circ)) && (!st.wagr || contaWAGR(p))).slice().sort((a, b) => (a.ini || "9999-" + (a.data2026 || "")).localeCompare(b.ini || "9999-" + (b.data2026 || "")) || a.nome.localeCompare(b.nome, "pt"));
   const teeDoCampo = (campo, nome) => campo.tees.find((t) => norm(t.nome) === norm(nome)) || null;
 
   function desenhar() {
@@ -272,6 +276,7 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
       "Em cada prova: datas, formato, preço, quem pode jogar, a marca e a distância de cada escalão e a análise do campo. Onde o regulamento de " + ano + " ainda não saiu, indica-se de que ano é a informação.</p>";
     h += filtro("Escalão:", "escs", ESC.map((e) => [e, ESC_NOME[e]]), st.escs, "Todos");
     h += filtro("Provas:", "circs", cs.map(([k, c]) => [k, esc(c.nome)]), st.circs, "Todas");
+    h += '<div class="filter-pill-row"><span class="muted pv-rot">WAGR:</span><button type="button" class="tourn-tab tourn-tab-sm' + (st.wagr ? " active" : "") + '" data-wagr>🌍 Só as que contam para o WAGR (' + D.provas.filter(contaWAGR).length + ")</button></div>";
     h += '<div class="pv-barra-vista">' + separadores([["lista", "📅 Calendário e análise"], ["comparar", "📏 Comparar campos"], ["frequencia", "📊 Frequência do campo"]], st.vista, "data-vista-pv") + '<button type="button" class="tourn-tab tourn-tab-sm pv-copiar" data-copiar>🔗 Copiar link</button></div>';
     raiz.innerHTML = h + '<div id="pv-corpo">' + (st.vista === "comparar" ? comparar() : st.vista === "frequencia" ? frequencia() : lista()) + "</div>";
     guardarEndereco();
@@ -604,8 +609,9 @@ export function iniciarProvas(raiz, { ano = 2027 } = {}) {
 
   /* ----- interacção ----- */
   raiz.addEventListener("click", (ev) => {
-    const b = ev.target.closest("[data-tog],[data-limpar],[data-vista-pv],[data-abrir],[data-aba-k],[data-marca],[data-sort],[data-ir],[data-copiar]");
+    const b = ev.target.closest("[data-tog],[data-limpar],[data-vista-pv],[data-abrir],[data-aba-k],[data-marca],[data-sort],[data-ir],[data-copiar],[data-wagr]");
     if (!b || !D) return;
+    if (b.hasAttribute("data-wagr")) { st.wagr = !st.wagr; desenhar(); return; }
     if (b.hasAttribute("data-copiar")) {
       guardarEndereco();
       const url = location.href, txt = b.textContent;

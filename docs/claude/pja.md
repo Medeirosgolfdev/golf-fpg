@@ -194,11 +194,14 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
   (City Golfe — campo por confirmar) e a Final Nacional (local por anunciar).
 - **Pílula WAGR** (07/12/2026, ela, com o quadro do regulamento do Ranking Nacional 2027 —
   «*Torneio Elegível para o WAGR»: «todos os que disser que contam para o wagr faz esse pill»):
-  `pillWAGR` usa a `p-rank` da app (em `PECAS`). «WAGR» (+ escalão, ex. «Sub 18», «15–23») quando
+  `pillWAGR` é CHEIA, âmbar (`.pv-wagr` no `index.html`, «🌍 WAGR»; ela: «tens que por a pill colorida
+  para ter muito destaque» — a `p-rank`, clara, não se via). «WAGR» (+ escalão, ex. «Sub 18», «15–23») quando
   uma fonte de 2027 o diz — `wagr` + `wagrFonte` na prova ou no circuito (GJG e PJT: todas, 15–23;
   RN: só Lisbon Cup, Yeatman e Mendes D'Almeida, com asterisco); «WAGR 2026» (`wagr2026`) quando
   só a lista de torneios do WAGR (`wagr/wagr-events-list.json`) mostra que contou em 2026
   (Absoluto, Clubes Solverde, Taça FPG, Nacional de Jovens, Miramar Junior Open). A análise diz a fonte.
+  Filtro «🌍 Só as que contam para o WAGR (N)» (ela: «podes por um filtro para escolher apenas os que
+  são wagr»): `contaWAGR` (as duas), junta-se aos outros filtros e vai no endereço (`wagr=1`).
 - **Ranking Nacional noutro campo**: sem edição no mesmo campo, `anterior` (regex do nome) vai à
   última edição noutro campo, e a página diz «Como na edição de {ano}, jogada noutro campo».
 - **Portugal Junior Tour**: o Morgado de Dez. 2026 tem as marcas lidas no draw da 1.ª volta do
