@@ -882,6 +882,7 @@ const ELEGIBILIDADE = {
  "reid": {
   "estado": "condicao",
   "texto": "Aberta a todas as nacionalidades; menos de 14 anos a 1 de Janeiro. HCP máx. 8,0. Até 144 jogadores, por sorteio/HCP; corte aos 36 buracos. £80.",
+  "preco": "£80",
   "datas2027": "3–5 Ago",
   "hcp": 8.0,
   "choca": [
@@ -892,6 +893,7 @@ const ELEGIBILIDADE = {
  "north_eng": {
   "estado": "sim",
   "texto": "Aberta a todas as nacionalidades; menos de 14 anos a 1 de Janeiro. HCP rapazes ≤ 15. 3 voltas. £45; inscrição por email, fecha 19 Jul.",
+  "preco": "£45",
   "datas2027": "28–30 Jul, Chester-le-Street GC (inscrições abertas desde 1 Nov 2026)",
   "hcp": 15
  },
@@ -909,6 +911,7 @@ const ELEGIBILIDADE = {
  "faldo14": {
   "estado": "sim",
   "texto": "Faldo Junior Tour 14 & Under: 10–14 anos, HCP ≤ 14, 36 buracos, £70; inscrição no GolfGenius da Faldo Series.",
+  "preco": "£70",
   "datas2027": "Ago (Inglaterra), por publicar",
   "hcp": 14
  },
@@ -1012,6 +1015,7 @@ const ELEGIBILIDADE = {
  "falk": {
   "estado": "sim",
   "texto": "Aberta a estrangeiros (clube filiado na sua federação). HCPI rapazes ≤ 18,4; 54 buracos; máx. 100 jogadores; 219 €.",
+  "preco": "219 €",
   "datas2027": "Ago, por publicar",
   "hcp": 18.4
  },
@@ -1028,6 +1032,7 @@ const ELEGIBILIDADE = {
  "at_champ": {
   "estado": "sim",
   "texto": "Austrian Girls & Boys (ÖGV): aceita sócios de clubes estrangeiros (até 96 estrangeiros, 30% das vagas); estrangeiros jogam a classificação internacional (o título é só para austríacos). U14 em 2026 = nascidos 2012–2013 (em 2027 deve ser 2013–2014); HCP 26,4; 40 vagas; 3 voltas com corte; 130 €; perfil MyGolf no golf.at.",
+  "preco": "130 €",
   "datas2027": "por publicar (2026: 17–19 Jul, Zell am See; ficha 2027 diz 23–25 Jul)",
   "hcp": 26.4
  },
@@ -1044,6 +1049,7 @@ const ELEGIBILIDADE = {
  "fin_int": {
   "estado": "sim",
   "texto": "Aberta a amadores de qualquer país; HCP ≤ 14; até 60 estrangeiros por ordem de inscrição (abriu 1 Abr em 2026). 54 buracos sem corte. 120 €.",
+  "preco": "120 €",
   "datas2027": "última semana de Jun, por publicar",
   "hcp": 14,
   "choca": [
@@ -1059,6 +1065,7 @@ const ELEGIBILIDADE = {
  "dk": {
   "estado": "sim",
   "texto": "Danish Juniors International (GJG, Esbjerg): membro GJG; HCP U14 rapazes ≤ 19; 54 buracos; ≈ 220 €.",
+  "preco": "≈ 220 €",
   "datas2027": "25–28 Mar"
  },
  "nl": {
@@ -1079,6 +1086,7 @@ const ELEGIBILIDADE = {
  "est": {
   "estado": "sim",
   "texto": "Aberta a estrangeiros; 54 buracos; 159 €.",
+  "preco": "159 €",
   "datas2027": "3–5 Ago",
   "choca": [
    "reid"
@@ -1096,6 +1104,7 @@ const ELEGIBILIDADE = {
  "it_int16": {
   "estado": "condicao",
   "texto": "Até 16 anos; HCP ≤ 4,4; 76 lugares para estrangeiros em 144; 60 € em 2024. Em 2026 todo o campo levou pontos (o último 226).",
+  "preco": "60 € (2024)",
   "datas2027": "1–3 Set",
   "hcp": 4.4,
   "choca": [
@@ -1110,6 +1119,7 @@ const ELEGIBILIDADE = {
  "scot16": {
   "estado": "sim",
   "texto": "HCP máx. 9,4 (regulamento de 2026 e calendário EGA 2027). Menos de 16 a 1 de Janeiro. 144 lugares; se houver mais, saem os HCP mais altos (lista de reserva). 54 buracos, corte aos 36. £55 (2026; fecho um mês antes).",
+  "preco": "£55 (2026)",
   "datas2027": "6–8 Jul, Deeside",
   "hcp": 9.4
  },
@@ -1135,6 +1145,7 @@ const ELEGIBILIDADE = {
  "est16": {
   "estado": "sim",
   "texto": "Mesma prova do quadro U14 (Estonian Junior Open): aberta a estrangeiros; 54 buracos; 159 €. Choca com o Reid Trophy.",
+  "preco": "159 €",
   "datas2027": "3–5 Ago",
   "choca": [
    "reid"
@@ -1208,6 +1219,7 @@ const ELEGIBILIDADE = {
  "cz18": {
   "estado": "condicao",
   "texto": "Quadro único de rapazes (nascidos 2008 ou depois). HCP ≤ 6,0; acima de 156 inscritos saem os HCP mais altos. 54 buracos, corte aos 36; 90 €.",
+  "preco": "90 €",
   "datas2027": "15–17 Jul",
   "hcp": 6.0,
   "choca": [
@@ -1227,18 +1239,21 @@ const ELEGIBILIDADE = {
  "rna": {
   "estado": "condicao",
   "texto": "Aberta a estrangeiros (sócio de clube de federação com WHS). HCP máx. 1,4 ou estar entre os 2000 primeiros do WAGR; 144 lugares (isentos, depois WAGR, depois HCP). £85 (2026). Em 2026 todo o campo levou pontos.",
+  "preco": "£85 (2026)",
   "datas2027": "9–14 Ago, Prince's",
   "hcp": 1.4
  },
  "carris": {
   "estado": "condicao",
   "texto": "«Open», menos de 18 anos a 1 de Janeiro. HCP máx. 2,0; 144 lugares. £85 (2026). Em 2026 todo o campo levou pontos.",
+  "preco": "£85 (2026)",
   "datas2027": "20–23 Jul, Moor Park",
   "hcp": 2.0
  },
  "scot_open18": {
   "estado": "condicao",
   "texto": "Aberta; menos de 18 a 1 de Janeiro. HCP máx. 4,4; 144 lugares, saem os HCP mais altos; há isentos escoceses. £65 (2026).",
+  "preco": "£65 (2026)",
   "datas2027": "7–9 Abr, Elie",
   "hcp": 4.4
  },
@@ -1257,18 +1272,21 @@ const ELEGIBILIDADE = {
  "fr_int18": {
   "estado": "condicao",
   "texto": "Estrangeiros licenciados numa federação reconhecida. HCP máx. 1,4 ou top 2500 WAGR (mantém-se em 2027, EGA); 120 lugares (107 por WAGR e índice, 13 wild cards). 120 €.",
+  "preco": "120 €",
   "datas2027": "26–29 Mar, Fontainebleau",
   "hcp": 1.4
  },
  "de_int18": {
   "estado": "condicao",
   "texto": "Sócios de clube de uma federação nacional; U18. HCP máx. 0,0 (EGA 2026 e 2027); ~65 rapazes por isenções e pelo EGR U18. 130 € (2024).",
+  "preco": "130 € (2024)",
   "datas2027": "26–28 Mai, Bad Saarow",
   "hcp": 0.0
  },
  "es_int18": {
   "estado": "condicao",
   "texto": "Aberta a estrangeiros (7 portugueses em 2026). U18; HCP máx. 4,4 (EGA 2026 e 2027); ~120 pelo handicap. 75 € (2022). Em 2026 só os primeiros levaram pontos.",
+  "preco": "75 € (2022)",
   "datas2027": "1–4 Set, campo por confirmar",
   "hcp": 4.4,
   "choca": [
@@ -1278,6 +1296,7 @@ const ELEGIBILIDADE = {
  "pl18": {
   "estado": "condicao",
   "texto": "PZG: aberta a estrangeiros com HCP confirmado pela federação; HCP máx. 25,0; 66 rapazes por HCP + 6 wild cards; 330 zł. Categorias por ano de nascimento (2026: Junior 16–18, Junior Młodszy 13–15; os mais novos, «Youngster», não entravam).",
+  "preco": "330 zł (≈ 78 €)",
   "datas2027": "29–31 Jul",
   "hcp": 25.0,
   "choca": [
@@ -1287,6 +1306,7 @@ const ELEGIBILIDADE = {
  "lt16": {
   "estado": "sim",
   "texto": "Aberta a estrangeiros; basta handicap activo (EGA: 54). Pelo regulamento joga U14 pela idade, mas pode pedir o U16 (o que conta para o WAGR). Máx. 112 jogadores; inscrição confirmada com o pagamento; 120 €.",
+  "preco": "120 €",
   "datas2027": "28–30 Jun, The Capitals GC, Vilnius",
   "hcp": 54.0,
   "choca": [
@@ -1296,6 +1316,7 @@ const ELEGIBILIDADE = {
  "gjgt": {
   "estado": "sim",
   "texto": "German Junior Golf Tour: aberta a sócios de qualquer clube nacional ou internacional; nascidos depois de 1/1/2009; sem HCP máximo indicado; por ordem de inscrição; 54 buracos, WAGR. ~129 €.",
+  "preco": "≈ 129 €",
   "datas2027": "por publicar (2026: Lutzhorn II 16–18 Out)"
  },
  "ajgt18": {
@@ -1306,6 +1327,7 @@ const ELEGIBILIDADE = {
  "fjt18": {
   "estado": "confirmar",
   "texto": "FootJoy Finnish Junior Tour: aberto a amadores 8–21 anos de qualquer nacionalidade, mas os estrangeiros entram pelas 24 wild cards (federação e internacionais), depois WAGR, ranking finlandês e HCP. A Finaali U18 é só para os 36 primeiros do ranking finlandês da época. 80–120 € por prova.",
+  "preco": "80–120 € por prova",
   "datas2027": "por publicar"
  },
  "fjt16": {
@@ -1333,11 +1355,13 @@ const ELEGIBILIDADE = {
  },
  "bjgt18": {
   "estado": "sim",
-  "texto": "British Junior Golf Tour: aberto por inscrição (pago; ex. European Open Italy £395). No U18 quase só pontuam os primeiros."
+  "texto": "British Junior Golf Tour: aberto por inscrição (pago; ex. European Open Italy £395). No U18 quase só pontuam os primeiros.",
+  "preco": "varia por prova (European Open Italy £395)"
  },
  "faldo21": {
   "estado": "condicao",
   "texto": "Faldo Junior Tour (13–16 e 17–21): o regulamento 2026/27 não restringe a nacionalidade. HCP máx. 8,0; inscrição no GolfGenius; £130 (54 buracos). A Grand Final é só por convite (vencedores das provas do tour e de eventos parceiros); a de 2027 é no Elea GC, Chipre.",
+  "preco": "£130",
   "datas2027": "por publicar (a época abre em Fev)",
   "hcp": 8.0
  },
@@ -1373,6 +1397,7 @@ const ELEGIBILIDADE = {
  "jmi": {
   "estado": "varia",
   "texto": "Junior Masters Invitational (Suécia), 13–21 anos. Torneios de qualificação: abertos a jogadores de outras federações europeias; havendo sorteio, o estrangeiro entra se o HCP for melhor do que o do último sueco admitido (90% dos lugares pelo ranking sueco). A Final é só por convite (vencedores dos qualificativos e convidados) e é gratuita.",
+  "preco": "qualificativos: preço do clube · Final gratuita",
   "datas2027": "por publicar (Final de 2026: 18–20 Set, Örebro)"
  },
  "dk21": {
@@ -1382,16 +1407,19 @@ const ELEGIBILIDADE = {
  },
  "fjt21": {
   "estado": "confirmar",
-  "texto": "FootJoy Finnish Junior Tour: aberto a amadores 8–21 anos de qualquer nacionalidade; os estrangeiros entram pelas 24 wild cards (federação e internacionais), depois WAGR e HCP. 80–120 € por prova."
+  "texto": "FootJoy Finnish Junior Tour: aberto a amadores 8–21 anos de qualquer nacionalidade; os estrangeiros entram pelas 24 wild cards (federação e internacionais), depois WAGR e HCP. 80–120 € por prova.",
+  "preco": "80–120 € por prova"
  },
  "sco_jt": {
   "estado": "sim",
   "texto": "Junior Tour Scotland (independente da Scottish Golf): o regulamento 2027 não exige nacionalidade nem clube escocês, só Handicap Index WHS com histórico. 66 a 87 lugares, sorteio por HCP e idade — os do U21 (nascidos 2006–2008) são os primeiros a sair quando há excesso. £45; inscrição na app da Scottish Golf.",
+  "preco": "£45",
   "datas2027": "3–4 Abr Tain/Royal Dornoch · 1–2 Mai Portpatrick · 15–16 Mai Inverness · 29–30 Mai Edzell · 26–27 Jun Forrester Park · 10–11 Jul Boat of Garten · 22–23 Jul Southerness · 31 Jul–1 Ago Arbroath · 5–6 Ago Murcar · 14–15 Ago Stirling · 4–5 Set Milngavie"
  },
  "triple_a": {
   "estado": "condicao",
   "texto": "Triple A Series (Jason Floyd Golf Academy, Sotogrande): aberta com licença da federação do país. HCP máx. 20; entra-se por HCP (lista de espera com prioridade ao WAGR). A World Final é só para o top 60 da Order of Merit.",
+  "preco": "€250–€600 por prova",
   "datas2027": "27–29 Jan European Invitational (Sotogrande, €600) · 17–19 Fev European Open (San Roque, €250) · 10–12 Mar World Final (€550, só qualificados)",
   "hcp": 20.0
  },
@@ -1403,17 +1431,20 @@ const ELEGIBILIDADE = {
  "snowy": {
   "estado": "sim",
   "texto": "Snowy Golf Spanish Series: aberta a juniores de toda a Europa; sem limite de HCP na ficha GolfBox. €329.",
+  "preco": "€329",
   "datas2027": "24–26 Mar La Cañada Challenge (inscrições 16 Jan–23 Mar)"
  },
  "jgm": {
   "estado": "condicao",
   "texto": "Junior Golf Masters: sócios de clube DGV ou de clube estrangeiro filiado na sua federação; até 23 anos; HCP máx. 36,0; máx. 140 por ordem de inscrição; €195.",
+  "preco": "€195",
   "datas2027": "23–25 Mar Kiffe Youth Open · 31 Mar–2 Abr Titleist Youth Trophy · 7–9 Mai Framas",
   "hcp": 36.0
  },
  "baltic21": {
   "estado": "sim",
   "texto": "Estonian Junior Open: aberta a estrangeiros; HCP máx. 36,0; 144 lugares, prioridade ao WAGR e depois ao HCP; €159 (2026). Lithuanian Junior Open: aberta a estrangeiros; HCP do U21 não publicado.",
+  "preco": "€159 (Estónia 2026)",
   "datas2027": "28–30 Jun Lituânia (The Capitals GC, Vilnius) · 3–5 Ago Estónia"
  },
  "prodream": {
@@ -1427,6 +1458,7 @@ const ELEGIBILIDADE = {
  "hanse": {
   "estado": "condicao",
   "texto": "Hanseatic International Youth Open: sócios de clube DGV ou de clube estrangeiro filiado; HCP máx. 10,0; 60 rapazes, saem os HCP mais altos; €219 (2026).",
+  "preco": "€219 (2026)",
   "datas2027": "3–6 Ago, Gut Kaden",
   "hcp": 10.0
  },
@@ -1438,6 +1470,7 @@ const ELEGIBILIDADE = {
  "albatross": {
   "estado": "condicao",
   "texto": "Amundi Albatross International Trophy (Chéquia): aberta a estrangeiros (formulário próprio). HCP máx. 4,0; 45 rapazes, saem os HCP mais altos; até 10 convites; €180 (2026).",
+  "preco": "€180 (2026)",
   "datas2027": "por publicar (2026: 20–22 Ago)",
   "hcp": 4.0
  },
@@ -1517,12 +1550,14 @@ const ELEGIBILIDADE = {
  "dk18": {
   "estado": "condicao",
   "texto": "Danish Junior International (Global Junior Golf): aberta a amadores sócios de um clube, com a assinatura GJG Core; 12–18 anos; HCP máx. rapazes 10; 84 lugares por ordem de chegada; DKK 1.645.",
+  "preco": "DKK 1.645 (≈ 220 €)",
   "datas2027": "25–28 Mar, Esbjerg (fecha 25 Fev)",
   "hcp": 10.0
  },
  "de_inv": {
   "estado": "sim",
   "texto": "German Junior Golf Tour: amadores nascidos depois de 1/1/2007, sócios de um clube reconhecido no país ou no estrangeiro; por ordem de chegada; HCP máx. não indicado. 239 €.",
+  "preco": "239 €",
   "datas2027": "31 Mar–3 Abr, Berliner GC Stolper Heide"
  },
  "planet": {
@@ -1533,6 +1568,7 @@ const ELEGIBILIDADE = {
  "sco_masters": {
   "estado": "sim",
   "texto": "Paul Lawrie Foundation: aceita estrangeiros (em 2026 jogaram alemães, um belga, um espanhol e um irlandês). HCP máx. de 2026 não publicado (2021: entre 6,4 e 9,4); havendo sorteio ficam os HCP mais baixos; até 18 wild cards; £60.",
+  "preco": "£60 (2021)",
   "datas2027": "por publicar (2026: 5–7 Jun, Strathmore)"
  },
  "fr_u18": {

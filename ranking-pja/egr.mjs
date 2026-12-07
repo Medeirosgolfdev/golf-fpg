@@ -126,6 +126,8 @@ export function escreverEndereco(st) {
 
 /* ---------- desenho ---------- */
 function link(id, txt) { return '<a href="https://www.europeangolfrankings.com/events/' + esc(id) + '" target="_blank" rel="noopener">' + esc(txt) + " ↗</a>"; }
+/** A entrada (pílula) e, por baixo, o preço de inscrição quando se sabe. */
+function entrada(c, hcp) { return pill(c, hcp) + (c.eleg.preco ? '<div class="eg-preco muted">' + esc(c.eleg.preco) + "</div>" : ""); }
 function pill(c, hcp) {
   const e = c.eleg || {};
   if ((e.estado === "sim" || e.estado === "condicao") && e.hcp != null && hcp != null && hcp > e.hcp) return '<span class="eg-tag eg-nao">Pede HCP ≤ ' + fmtHcpMax(e.hcp) + "</span>";
@@ -147,7 +149,7 @@ function linhaCirculo(c, st) {
 }
 
 const COLS = [
-  ["nome", "Circuito"], ["pais", "País"], ["entra", "Entrada"], ["datas", "2027"], ["provas", "Provas", "r"], ["N", "Jogadores", "r"],
+  ["nome", "Circuito"], ["pais", "País"], ["entra", "Entrada e preço"], ["datas", "2027"], ["provas", "Provas", "r"], ["N", "Jogadores", "r"],
   ["pool", "Pontos em jogo", "r"], ["corte", "Pontua até", "r"], ["lugar", "Lugar", "r"], ["pts", "Pontos", "r"], ["soma", "Por ano", "r"],
 ];
 
@@ -207,8 +209,8 @@ export function iniciarEgr(raiz) {
         : "") + "</div>";
     }
     else {
-      h += '<div class="eg-tabw"><table class="dtable eg-tab-m"><thead><tr><th>#</th><th>Prova (edição de ' + ultimo + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
-      m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + x.c.esc + "</td><td>" + esc(x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(data2027(x.c.eleg.datas2027, x.e.nome)) + "</td><td>" + pill(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
+      h += '<div class="eg-tabw"><table class="dtable eg-tab-m"><thead><tr><th>#</th><th>Prova (edição de ' + ultimo + ')</th><th>Escalão</th><th>País</th><th>Data</th><th>2027</th><th>Entrada e preço</th><th class="r">Lugar</th><th class="r">Pontos</th></tr></thead><tbody>';
+      m.forEach((x, i) => { h += "<tr><td>" + (i + 1) + "</td><td>" + link(x.e.id, x.e.nome) + "</td><td>" + x.c.esc + "</td><td>" + esc(x.c.pais) + "</td><td>" + fmtData(x.e.ini) + "</td><td>" + esc(data2027(x.c.eleg.datas2027, x.e.nome)) + "</td><td>" + entrada(x.c, hcpUsado(st)) + '</td><td class="r">' + lugar(x.e, st.niv) + '.º</td><td class="r"><b>' + fmtInt(pontos(x.e, st.niv)) + "</b></td></tr>"; });
       h += '<tr class="eg-tot"><td></td><td colspan="7"><b>Quem jogasse estas ' + m.length + " provas a +" + st.niv + " somava " + fmtInt(tot) + " pontos e ficava hoje em " + lugarPorTotal(rk, tot) + ".º no ranking " + st.esc + " do EGR</b></td><td class=\"r\"><b>" + fmtInt(tot) + "</b></td></tr></tbody></table></div>";
       h += '<p class="pv-nota">Quando a mesma prova tem dois quadros nos mesmos dias, ou duas provas calham nos mesmos dias em 2027, conta só a que dá mais.' + (st.acima ? " Inclui as provas dos escalões acima." : "") + "</p>";
     }
@@ -225,10 +227,10 @@ export function iniciarEgr(raiz) {
     h += '<div class="eg-tabw"><table class="dtable eg-tab-c"><thead><tr>' + COLS.map(([k, t, cl]) => '<th class="eg-ord ' + (cl || "") + '" data-ord="' + k + '">' + t + (ord.k === k ? (ord.dir === "asc" ? " ▲" : " ▼") : "") + "</th>").join("") + "</tr></thead><tbody>";
     for (const r of L) {
       const ab = abertos.has(r.c.chave);
-      h += '<tr class="eg-circ' + (ab ? " eg-on" : "") + '" data-c="' + r.c.chave + '"><td><b>' + (ab ? "▾ " : "▸ ") + esc(r.nome) + "</b></td><td>" + esc(r.pais) + "</td><td>" + pill(r.c, hcpUsado(st)) + "</td><td>" + esc(r.datas) +
+      h += '<tr class="eg-circ' + (ab ? " eg-on" : "") + '" data-c="' + r.c.chave + '"><td><b>' + (ab ? "▾ " : "▸ ") + esc(r.nome) + "</b></td><td>" + esc(r.pais) + "</td><td>" + entrada(r.c, hcpUsado(st)) + "</td><td>" + esc(r.datas) +
         '</td><td class="r">' + r.provas + (r.ano ? ' <span class="muted">(' + r.ano + ")</span>" : "") + '</td><td class="r">' + fmtInt(r.N) + '</td><td class="r">' + fmtInt(r.pool) +
         '</td><td class="r">' + fmtSobreCR(r.corte) + '</td><td class="r">' + (r.lugar ? r.lugar + ".º" : "—") + '</td><td class="r' + (r.pts ? "" : " muted") + '"><b>' + fmtInt(r.pts) + '</b></td><td class="r' + (r.soma ? "" : " muted") + '">' + fmtInt(r.soma) + "</td></tr>";
-      if (ab) h += '<tr class="eg-det"><td colspan="' + COLS.length + '"><p><b>Quem pode entrar:</b> ' + esc(r.c.eleg.texto) + (r.c.eleg.datas2027 ? " <b>2027:</b> " + esc(r.c.eleg.datas2027) + "." : "") + "</p>" + edicoes(r.c, st) + "</td></tr>";
+      if (ab) h += '<tr class="eg-det"><td colspan="' + COLS.length + '"><p><b>Quem pode entrar:</b> ' + esc(r.c.eleg.texto) + (r.c.eleg.datas2027 ? " <b>2027:</b> " + esc(r.c.eleg.datas2027) + "." : "") + (r.c.eleg.preco ? " <b>Preço:</b> " + esc(r.c.eleg.preco) + "." : "") + "</p>" + edicoes(r.c, st) + "</td></tr>";
     }
     h += "</tbody></table></div>";
     h += '<p class="pv-nota">Ranking do EGR lido a ' + fmtData((D.rankingEm || "").slice(0, 10)) + " · provas e resultados de europeangolfrankings.com · quem pode entrar: regulamentos 2026, calendário EGA 2027 e páginas das provas. Os pontos são estimativas e não dispensam a consulta do regulamento de cada prova.</p>";

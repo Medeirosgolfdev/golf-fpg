@@ -57,6 +57,14 @@ describe("build-pja-egr — escalões e circuitos", () => {
     }
   });
 
+  it("cada entrada de elegibilidade tem estado conhecido e, se tiver preço, é texto", () => {
+    const EST = ["sim", "condicao", "nao", "selecao", "confirmar", "varia"];
+    for (const [k, e] of Object.entries(ELEGIBILIDADE)) {
+      expect(EST, k).toContain(e.estado);
+      if (e.preco != null) expect(typeof e.preco, k).toBe("string");
+    }
+  });
+
   it("«mesma» e «choca» apontam para circuitos que existem", () => {
     const chaves = new Set(CIRCUITOS.map((c) => c.chave));
     for (const c of CIRCUITOS) if (c.mesma) expect(chaves.has(c.mesma)).toBe(true);

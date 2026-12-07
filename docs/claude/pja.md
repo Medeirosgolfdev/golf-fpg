@@ -264,3 +264,5 @@ nunca se nomeia ninguém.
 - Os dados dos resultados U21 (`public/data/egr/events-u21/`) foram lidos a 07/12/2026 com o parser do
   `scrape-egr`; acrescentar provas = acrescentar ficheiros (dados EGR são aditivos).
 - Elegibilidade nova ou confirmada → só no `pja-egr.config.cjs` (texto formal, só o facto).
+- **Preço** (`preco` na `ELEGIBILIDADE`, texto com moeda e ano quando não é de 2027): aparece por baixo da pílula da entrada e no detalhe do circuito. Pedido dela, 07/12/2026.
+- **Sem scroll horizontal** (ela, 07/12/2026): tabelas a 100%, texto parte nas células, colunas secundárias escondidas em ecrãs estreitos (`eg-tab-m`/`eg-tab-c`/`eg-tab-e` no `index.html`).
