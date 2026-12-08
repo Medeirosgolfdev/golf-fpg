@@ -31,6 +31,7 @@
 | `/titulos/nacional` | TitulosPage (tab Nacional) | fpg-nacionais-historico.json (Campeões Nacionais Sub-10→18, 2005-2026; reusa JovensAnaliseView) |
 | `/ffg` (+ `/info/:key` — `joueurs` = lista de jogadores FR estilo /rfeg/info/jugadores, `categorias`) | FFGPage | ffgolf-catalog.json + ffgolf/{year}_{slug}.json (torneios juvenis franceses); france-players.json (roster c/ contagens, `src/pages/ffg/PlayersView.tsx`) |
 | `/rfeg` (+ `/:compId`, `/:source/:id`) | RFEGPage | rfegolf-* + livegolfscoring + nextcaddy + fcg (torneios juvenis espanhóis) |
+| `/provas` | ProvasPage (+ `pages/provas/`) | pja-provas-2027.json (as provas de Portugal, as mesmas do separador Provas do ranking PJA) + provas-intl-2027.json (os internacionais, de `docs/torneios-intl-2027`) + resultados-ao-vivo.json. Calendário e análise, Comparar campos, Frequência do campo; estado no endereço (`?vista=&esc=&circ=&wagr=1&passadas=1&prova=&aba=&marca=`). Contas em `data/provas/provasModel.ts` |
 | `/fig` (+ `/:id`) | FedergolfPage | federgolf-index.json + federgolf/{id}.json (provas juvenis da Federgolf, Itália: todas desde 2022, 2018–2021 só com portugueses) — ver [italia.md](italia.md) |
 | `/england` (+ `/:source/:key`) | — | **arquivada 2026-10-13** → `/major/reidtrophy/<ano>` (dados england_* continuam no kids2; ver `scripts/_archive/england/LEIA-ME.md`) |
 | `/global-junior` (+ `/:slug`) | GlobalJuniorPage | gjgl-catalog.json + gjgl/gjgl_{slug}.json (Global Junior Golf Live) |

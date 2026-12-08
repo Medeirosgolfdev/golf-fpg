@@ -9,7 +9,7 @@ import KpiCard from "../../ui/KpiCard";
 import SectionTitle from "../../ui/SectionTitle";
 import TabRow from "../../ui/TabRow";
 import { HoleBadge } from "../../ui/tableCells";
-import { fmtDateSpan, fmtDateTime, fmtSD } from "../../utils/format";
+import { fmtDateSpan, fmtDateTime, fmtMonthYear, fmtSD } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
   ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
@@ -19,6 +19,7 @@ import {
 } from "../../data/provas/provasModel";
 import { EscP, Links, Lnk, MarcaP, NoveP, TabelaOrd, VoltasPill, WagrProva } from "./pecas";
 import CopiarLink from "./CopiarLink";
+import { ForaAnalise } from "./ProvaFora";
 
 export interface CalcDrive { drive: string; segunda: string; setDrive: (v: string) => void; setSegunda: (v: string) => void }
 
@@ -39,7 +40,10 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
     : p.circ === "dc" && p.buracos === 9 ? <KpiCard size="sm" label="Formato" value={<span className="pv-kpi-val"><HoleBadge hc={9} /> 9 buracos</span>} sub="como no torneio anterior neste campo · ver abaixo" />
     : p.circ === "dc" && p.buracos === 18 ? <KpiCard size="sm" label="Formato" value={<span className="pv-kpi-val"><HoleBadge hc={18} /> 18 buracos</span>} sub="Termos 2027 (Sub 10: 9)" />
     : p.circ === "dc" ? <KpiCard size="sm" label="Formato" value="9 ou 18 buracos" sub="Termos 2027 · ver abaixo" />
+    : p.fora ? <KpiCard size="sm" label="Formato" value={p.dias ? p.dias + (p.dias === 1 ? " dia" : " dias") : "Por publicar"} sub="ver a ficha abaixo" />
     : <KpiCard size="sm" label="Formato" value={p.dias + (p.dias === 1 ? " dia" : " dias")} sub="calendário geral da FPG · formato por publicar" />;
+  // Internacional sem campo nem marcas: as distâncias e o resto vêm da ficha da pesquisa.
+  const soFicha = !!p.fora && !campo && ESC.every((e) => !marcaDe(p, e));
   const info = ([["Formato", p.formato], ["Preço", p.preco], ["Quem pode jogar", p.quem], ["Classificações", p.classificacoes], ["Inscrição", p.inscricao]] as const).filter(([, v]) => v);
 
   return (
@@ -48,10 +52,12 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
       {p.aviso && <div className="notice notice-warn">⚠️ {p.aviso}</div>}
       {res && <Resultados p={p} r={res} hoje={hoje} />}
       {notaWAGR(p) && <p className="pv-nota"><WagrProva p={p} /> {notaWAGR(p)}</p>}
+      {p.fora && <ForaAnalise f={p.fora} comDatas={!!(p.semDatas || p.datasVarias || p.fora.datasTexto)} />}
       {((p.regulamento?.ano && p.regulamento.ano < 2027) || p.refRegulamento) && <p className="pv-nota">Os textos abaixo vêm dos Termos de Competição de 2026; os de 2027 ainda não foram publicados.</p>}
       <div className="kpi-row pv-kpis">
         {p.semDatas || !p.ini
-          ? <KpiCard size="sm" label="Datas" value="Por anunciar" sub={p.data2026 ? "em 2026: " + fmtDateSpan(p.data2026, p.data2026) : undefined} />
+          ? <KpiCard size="sm" label="Datas" value={p.dataAprox ? "Por confirmar" : "Por anunciar"} sub={p.dataAprox ? "provável: " + fmtMonthYear(p.dataAprox) : p.data2026 ? "em 2026: " + fmtDateSpan(p.data2026, p.data2026) : undefined} />
+          : p.datasVarias ? <KpiCard size="sm" label="Datas" value={"Desde " + fmtDateSpan(p.ini, p.ini)} sub="várias fases ou etapas · ver abaixo" />
           : <KpiCard size="sm" label="Datas" value={fmtDateSpan(p.ini, p.fim)} sub={<>{diasDaSemana(p.ini, p.fim)}{umaVoltaAoDomingo(p) && <> · <span className="pv-dom">uma volta ao domingo</span></>}</>} />}
         {formato}
         <KpiCard size="sm" label="Preço" value={precoDe(p) || "Por publicar"} sub={p.preco && precoDe(p) !== p.preco ? "ver abaixo" : undefined} />
@@ -60,8 +66,8 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
       {info.length > 0 && <dl className="pv-info">{info.map(([k, v]) => <div key={k} className="u-d-contents"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
       {!!p.regras?.length && <ul className="pv-regras">{p.regras.map((r, i) => <li key={i}>{r}</li>)}</ul>}
       {p.condicoesFicha && <details className="pv-det"><summary>Condições da ficha da prova</summary><p>{p.condicoesFicha}</p></details>}
-      <Distancias p={p} campo={campo} escs={escs} />
-      {campo
+      {!soFicha && <Distancias p={p} campo={campo} escs={escs} />}
+      {soFicha ? null : campo
         ? <SecaoCampo p={p} campo={campo} escs={escs} aba={aba} setAba={setAba} marca={marca} setMarca={setMarca} calc={calc} />
         : <p className="muted pv-pad">Campo por confirmar — sem análise buraco a buraco.</p>}
     </div>

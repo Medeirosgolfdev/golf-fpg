@@ -13,6 +13,7 @@ import {
 } from "../../data/provas/provasModel";
 import { CircChip, CircNome, EscP, MarcaP, NivelRN, NoveP, QuadroRN, TabelaOrd, VoltasPill, WagrProva } from "./pecas";
 import ProvaAnalise, { type CalcDrive } from "./ProvaAnalise";
+import { ForaResumo } from "./ProvaFora";
 
 export interface ListaProps {
   D: ProvasData; ps: Prova[]; av: AoVivo | null; hoje: string; ano: number; escs: EscId[]; comRN: boolean;
@@ -29,7 +30,8 @@ export function Lista(props: ListaProps) {
     <>
       {comRN && <QuadroRN rn={D.rankingNacional} />}
       {ps.map((p) => {
-        const mes = p.semDatas || !p.ini ? "Datas de " + props.ano + " por anunciar" : mesTitulo(p.ini);
+        const quando = p.ini || p.dataAprox;
+        const mes = quando ? mesTitulo(quando) : "Datas de " + props.ano + " por anunciar";
         const titulo = mes !== mesAtual ? <h3 className="h-xs pv-mes">{mes}</h3> : null;
         mesAtual = mes;
         return <Fragment key={p.id}>{titulo}<CartaoProva {...props} p={p} /></Fragment>;
@@ -51,8 +53,12 @@ function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, 
   return (
     <div ref={ref} id={"prova-" + p.id} className={"pv-prova" + (eAberta ? " aberta" : "") + (passada ? " passada" : "")}>
       <button type="button" className="pv-linha" onClick={() => abrir(eAberta ? null : p.id)}>
-        {semData || !d || !f
+        {semData && p.dataAprox
+          ? <span className="pv-data" title={p.fora?.datasTexto || "Datas por confirmar"}><b>≈ {MES_C[dia(p.dataAprox).getMonth()]}</b><span>por confirmar</span></span>
+          : semData || !d || !f
           ? <span className="pv-data"><b>{ano}</b><span>por anunciar</span></span>
+          : p.datasVarias
+          ? <span className="pv-data" title={p.fora?.datasTexto || undefined}><b>{d.getDate()}</b><span>{MES_C[d.getMonth()]}</span><span className="pv-dia">várias datas</span></span>
           : <span className="pv-data"><b>{d.getDate()}{p.fim !== p.ini ? "–" + f.getDate() : ""}</b>
               <span>{MES_C[d.getMonth()]}{f.getMonth() !== d.getMonth() ? "–" + MES_C[f.getMonth()] : ""}</span>
               <span className={"pv-dia" + (domingo ? " pv-dom" : "")} title={domingo ? "Prova de uma volta ao domingo" : undefined}>{diasDaSemana(p.ini!, p.fim)}</span></span>}
@@ -66,7 +72,7 @@ function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, 
           {precoDe(p) && <span className="pv-resumo">{precoDe(p)}</span>}
           {res && <ResumoRes p={p} r={res} hoje={hoje} />}
         </span>
-        <span className="pv-escs"><EscalaoMarcas D={D} p={p} escs={escs} /></span>
+        <span className="pv-escs">{p.fora && !p.campo && ESC.every((e) => !marcaDe(p, e)) ? <ForaResumo f={p.fora} /> : <EscalaoMarcas D={D} p={p} escs={escs} />}</span>
         <span className="pv-seta">{eAberta ? "▾" : "▸"}</span>
       </button>
       {eAberta && <ProvaAnalise p={p} campo={campo} ano={ano} escs={escs} res={res} hoje={hoje} aba={aba} setAba={setAba} marca={marca} setMarca={setMarca} calc={calc} />}

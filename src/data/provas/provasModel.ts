@@ -40,6 +40,35 @@ export interface Prova {
   marcas: Record<string, Marca | null> | null; marcasFonte: string | null; marcasFonteCurta: string | null;
   anterior: { ano: number; M?: { tee: string; n: number }; F?: { tee: string; n: number }; campo?: string } | null;
   aoVivo: string[] | null; semDatas?: boolean; data2026?: string | null; voltas2026?: number | null;
+  /** Internacionais (fase 2): data provável para pôr a prova no mês (datas de 2027 por confirmar). */
+  dataAprox?: string | null;
+  /** Datas confirmadas mas em várias fases/etapas: só o 1.º dia; o resto no texto da ficha. */
+  datasVarias?: boolean;
+  /** O que a pesquisa dos internacionais diz da prova (docs/torneios-intl-2027). */
+  fora?: Fora | null;
+}
+export interface DistanciaFora { ano: number; campo: string; escalao: string; tee: string | null; metros: number | null; jardas?: number | null; par: number | null; cr: number | null; slope: number | null; fonte: string }
+export interface HistoricoFora { ano: number; campo: string; escalao: string; vencedor: string; pais: string; score: number | string | null; toPar?: number | null; voltas: string | null; corte?: string | number | null; notas?: string | null; fonte: string }
+export interface PortuguesFora { ano: number; nome: string; posicao: string | number | null; score: number | string | null; escalao?: string; notas?: string }
+export interface Fora {
+  grupo: string; pais: string; nomeCompleto: string; datasTexto: string | null; campoTexto: string;
+  esc: string; escNota: string | null;
+  ref: { metros: number; ano: number; escalao: string; par: number | null; doEscalao: boolean } | null;
+  distancias: DistanciaFora[]; historico: HistoricoFora[]; portugueses: (PortuguesFora | string)[]; notas: string | null;
+  wagr: { id: string; nome: string; ano: number; data: string; power: number; jogadores: number; nota?: string } | null;
+}
+export interface ProvasIntl { circuitos: Record<string, { nome: string }>; provas: Prova[]; juntar: { id: string; fora: Fora }[] }
+
+/** As provas de Portugal com os internacionais: os circuitos novos, as provas novas e, nas que já
+ *  existem (GJG em Portugal), a ficha da pesquisa. Sem internacionais, fica como estava. */
+export function juntarInternacionais(D: ProvasData, I: ProvasIntl | null): ProvasData {
+  if (!I) return D;
+  const fichas = new Map(I.juntar.map((j) => [j.id, j.fora]));
+  return {
+    ...D,
+    circuitos: { ...D.circuitos, ...I.circuitos },
+    provas: [...D.provas.map((p) => (fichas.has(p.id) ? { ...p, fora: fichas.get(p.id) } : p)), ...I.provas],
+  };
 }
 export interface SexoTee { par: number[]; si: number[]; cr: number | null; slope: number | null; sdPar?: number | null }
 export interface TeeCampo { nome: string; cor?: string | null; metros: number; m: number[]; sexos: { M?: SexoTee; F?: SexoTee } }
@@ -88,16 +117,20 @@ export function precoCurto(txt: string | null | undefined): string | null {
 }
 export const precoDe = (p: Prova) => p.precoCurto || precoCurto(p.preco);
 /** Conta para o WAGR: o regulamento de 2027 diz que sim, ou contou em 2026 (lista do WAGR). */
-export const contaWAGR = (p: Prova) => Boolean(p.wagr || p.wagr2026);
+export const contaWAGR = (p: Prova) => Boolean(p.wagr || p.wagr2026 || p.fora?.wagr);
+/** «BJGT European Open, 2026-07-28, força 22.4 — nota». */
+export const textoWagrFora = (w: NonNullable<Fora["wagr"]>) => w.nome + ", " + w.data + ", força " + w.power.toFixed(1) + (w.nota ? " — " + w.nota : "");
 /** Texto e dica da pílula WAGR: «WAGR», «WAGR 15–23», «WAGR 2026». */
 export function wagrPill(p: Prova): { txt: string; dica: string } | null {
   if (p.wagr) return { txt: "WAGR" + (typeof p.wagr === "string" ? " " + p.wagr : ""), dica: p.wagrFonte || "Conta para o WAGR" };
   if (p.wagr2026) return { txt: "WAGR 2026", dica: "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz" };
+  if (p.fora?.wagr) return { txt: "WAGR " + p.fora.wagr.ano, dica: "Contou para o WAGR em " + p.fora.wagr.ano + ": " + textoWagrFora(p.fora.wagr) };
   return null;
 }
 export function notaWAGR(p: Prova): string {
   if (p.wagr) return (p.wagrFonte || "Conta para o WAGR") + ".";
   if (p.wagr2026) return "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz.";
+  if (p.fora?.wagr) return "Contou para o WAGR em " + p.fora.wagr.ano + " (" + textoWagrFora(p.fora.wagr) + "; " + p.fora.wagr.jogadores + " jogadores do ranking).";
   return "";
 }
 /** «1–9» / «10–18» de uma marca de 9 buracos. */
@@ -182,8 +215,10 @@ export function filtrarProvas(provas: Prova[], f: Filtro, hoje: string): Prova[]
   return provas
     .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
     .slice()
-    .sort((a, b) => (a.ini || "9999-" + (a.data2026 || "")).localeCompare(b.ini || "9999-" + (b.data2026 || "")) || a.nome.localeCompare(b.nome, "pt"));
+    .sort((a, b) => chaveData(a).localeCompare(chaveData(b)) || a.nome.localeCompare(b.nome, "pt"));
 }
+/** Data para ordenar: o início; sem ele, a provável (internacionais); sem nenhuma, no fim (pela de 2026). */
+export const chaveData = (p: Prova) => p.ini || p.dataAprox || "9999-" + (p.data2026 || "");
 export const escolhidos = (escs: EscId[]): EscId[] => (escs.length ? ESC.filter((e) => escs.includes(e)) : ESC);
 
 /* ---------- o endereço ---------- */

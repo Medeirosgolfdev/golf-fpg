@@ -1,0 +1,109 @@
+#!/usr/bin/env node
+/**
+ * build-provas-intl.js — escreve `public/data/provas-intl-2027.json`: os internacionais júnior de
+ * 2027 (as 88 fichas de `docs/torneios-intl-2027/fichas.json` + `scripts/lib/intl-2027.cjs`) no
+ * formato das provas da /provas (`src/data/provas/provasModel.ts`), para entrarem no mesmo
+ * calendário e na mesma análise que as provas de Portugal (`pja-provas-2027.json`).
+ *
+ * - Datas: só as confirmadas para 2027 (`conf`) dão `ini`/`fim`; o fim lê-se no texto da ficha
+ *   quando ele começa por «3–5 Ago 2027»/«31 Jan–3 Fev 2027», senão fica só o dia de início e
+ *   `datasVarias` (várias fases/etapas). As outras ficam `semDatas`, com `dataAprox` (a data de
+ *   referência da META, para as pôr no mês provável) e o texto da ficha.
+ * - Uma ficha que é a MESMA prova que uma de `pja-provas-2027.json` (GJG em Portugal) não entra
+ *   como prova nova: vai em `juntar` e a página junta a ficha à prova que já lá está.
+ *
+ * À mão: node scripts/build-provas-intl.js
+ */
+const path = require("path");
+const fs = require("fs");
+const { fichasComMeta } = require("./lib/intl-2027.cjs");
+const { writeJsonGuarded } = require("./lib/shrink-guard.js");
+
+const DATA = path.join(__dirname, "..", "public", "data");
+const OUT_FILE = path.join(DATA, "provas-intl-2027.json");
+
+const MESES = { jan: 1, fev: 2, mar: 3, abr: 4, mai: 5, jun: 6, jul: 7, ago: 8, set: 9, out: 10, nov: 11, dez: 12 };
+const GRUPOS = {
+  eu14: "Sub-14 na Europa",
+  u16: "Sub-16/18 na Europa",
+  usk: "US Kids",
+  usa: "Nos EUA",
+  pt: "Internacionais em Portugal",
+  gjg: "Global Junior Golf", // o mesmo circuito «gjg» das provas de Portugal
+};
+const circDe = (g) => (g === "gjg" ? "gjg" : "f-" + g);
+
+const iso = (y, m, d) => `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+/** «3–5 Ago 2027…», «31 Jan–3 Fev 2027…», «30 Abr – 2 Mai 2027…», «1–3 Set 2027» → {ini, fim}; senão null. */
+function lerDatas(txt) {
+  const m = /^(\d{1,2})(?:\s+([A-Za-zçÇ]{3}))?\s*[–-]\s*(\d{1,2})\s+([A-Za-zçÇ]{3})\s+(\d{4})/.exec(String(txt || "").trim());
+  if (!m) return null;
+  const m2 = MESES[m[4].toLowerCase()], m1 = m[2] ? MESES[m[2].toLowerCase()] : m2, y = Number(m[5]);
+  if (!m1 || !m2) return null;
+  return { ini: iso(m1 > m2 ? y - 1 : y, m1, Number(m[1])), fim: iso(y, m2, Number(m[3])) };
+}
+const dias = (a, b) => Math.round((Date.parse(b + "T12:00:00Z") - Date.parse(a + "T12:00:00Z")) / 864e5) + 1;
+const slug = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const chaveNome = (s) => slug(String(s).replace(/\(.*?\)/g, "").replace(/\b(2027|gjg)\b/gi, ""));
+
+/** «Quem pode jogar» da ficha: texto, ou um objecto {idade, hcp, voltas, corte, entrada, preco, …}
+ *  que se espalha pelas linhas da análise (as mesmas das provas de Portugal). */
+const ROTULO = { hcp: "Handicap", premios: "Prémios", grandFinal: "Grande final" };
+function elegibilidade(e) {
+  if (!e) return {};
+  if (typeof e === "string") return { quem: e };
+  const formato = [e.voltas, e.corte].filter(Boolean).join(" ");
+  const regras = Object.entries(e).filter(([k, v]) => v && !["idade", "idades", "voltas", "corte", "entrada", "preco"].includes(k))
+    .map(([k, v]) => (ROTULO[k] || k) + ": " + v);
+  return { quem: e.idade || e.idades || null, formato: formato || null, inscricao: e.entrada || null, preco: e.preco || null, regras: regras.length ? regras : null };
+}
+
+function main() {
+  const fichas = fichasComMeta();
+  const pja = JSON.parse(fs.readFileSync(path.join(DATA, "pja-provas-2027.json"), "utf8"));
+  const provas = [], juntar = [];
+  for (const t of fichas) {
+    const ds = t.conf ? lerDatas(t.datas2027) : null;
+    const ini = t.conf ? (ds ? ds.ini : t.data) : null;
+    const fim = t.conf ? (ds ? ds.fim : t.data) : null;
+    const wagr = t.wagr || null;
+    const fora = {
+      grupo: t.grupo, pais: t.pais, nomeCompleto: t.nome, datasTexto: t.datas2027 || null, campoTexto: t.campo,
+      esc: t.esc, escNota: t.escNota, ref: t.ref, distancias: t.distancias || [], historico: t.historico || [],
+      portugueses: t.portugueses || [], notas: t.notas || null, wagr,
+    };
+    // A mesma prova que uma de Portugal (GJG): junta-se à que já existe (mesmo nome, ±3 dias).
+    const igual = (t.grupo === "gjg" || t.grupo === "pt") && pja.provas.find((p) => p.ini && ini &&
+      chaveNome(p.nome) === chaveNome(t.curto) && Math.abs(dias(p.ini, ini) - 1) <= 3);
+    if (igual) { juntar.push({ id: igual.id, fora }); continue; }
+    const [l0, ...ls] = t.links || [];
+    const el = elegibilidade(t.elegibilidade);
+    provas.push({
+      id: "intl-" + slug(t.curto), circ: circDe(t.grupo), nome: t.curto,
+      wagr: false, wagrFonte: null,
+      wagr2026: null, // o WAGR destas está em fora.wagr (ano, força, nota)
+      ini, fim, dias: ini ? dias(ini, fim) : null, voltas: null, voltasFonte: null, buracos: null,
+      campo: null, local: t.campo, regiao: t.pais,
+      link: l0 ? l0.url : null, linkRotulo: l0 ? l0.rotulo : null, regulamento: null, refRegulamento: null,
+      links: ls.map((l) => ({ url: l.url, rotulo: l.rotulo })),
+      quem: el.quem || null, nivel: null, nivelNota: null, classificacoes: null, formato: el.formato || null,
+      preco: el.preco || null, precoCurto: null, inscricao: el.inscricao || null, regras: el.regras || null, condicoesFicha: null, aviso: t.aviso,
+      marcas: null, marcasFonte: null, marcasFonteCurta: null, anterior: null, aoVivo: null,
+      semDatas: !ini, dataAprox: ini ? null : t.data, datasVarias: !!(ini && !ds),
+      fora,
+    });
+  }
+  const out = {
+    _gerado: "scripts/build-provas-intl.js",
+    _fonte: "docs/torneios-intl-2027/fichas.json + scripts/lib/intl-2027.cjs",
+    circuitos: Object.fromEntries(Object.entries(GRUPOS).filter(([g]) => g !== "gjg").map(([g, nome]) => [circDe(g), { nome }])),
+    provas, juntar,
+  };
+  writeJsonGuarded(OUT_FILE, out);
+  console.log(`[provas-intl] ${provas.length} provas novas · ${juntar.length} juntas às de Portugal (${juntar.map((j) => j.id).join(", ")})`);
+}
+
+if (require.main === module) {
+  try { main(); } catch (e) { console.error("[provas-intl] " + e.message); process.exit(1); }
+}
+module.exports = { lerDatas, chaveNome };

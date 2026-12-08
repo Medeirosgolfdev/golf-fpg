@@ -19,7 +19,7 @@ import ErrorState from "../ui/ErrorState";
 import { todayIso } from "../utils/format";
 import {
   ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco,
-  type AbaCampo, type AoVivo, type EscId, type Endereco, type ProvasData, type Vista,
+  juntarInternacionais, type AbaCampo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
 } from "../data/provas/provasModel";
 import { Comparar, Frequencia, Lista } from "./provas/ProvasVistas";
 import CopiarLink from "./provas/CopiarLink";
@@ -32,7 +32,10 @@ function lerGuardado(): Guardado {
 }
 
 export default function ProvasPage() {
-  const { data: D, loading, error } = useJson<ProvasData>(`/data/pja-provas-${ANO}.json`);
+  const { data: P, loading, error } = useJson<ProvasData>(`/data/pja-provas-${ANO}.json`);
+  // Os internacionais (fase 2): se faltarem, a página fica só com as de Portugal.
+  const { data: I, loading: loadingI } = useJson<ProvasIntl>(`/data/provas-intl-${ANO}.json`);
+  const D = useMemo(() => (P ? juntarInternacionais(P, I) : null), [P, I]);
   const { data: av } = useJson<AoVivo>("/data/resultados-ao-vivo.json");
   const [q, setQ] = useSearchParams();
   const [guard, setGuard] = useState<Guardado>(lerGuardado);
@@ -54,7 +57,7 @@ export default function ProvasPage() {
   const hoje = todayIso();
   const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ, wagr: e.wagr, passadas: e.passadas, aberta: e.prova }, hoje) : []), [D, e, hoje]);
 
-  if (loading && !D) return <div className="pv-pagina"><LoadingState message="A carregar as provas…" /></div>;
+  if ((loading || loadingI) && !D) return <div className="pv-pagina"><LoadingState message="A carregar as provas…" /></div>;
   if (error || !D) return <div className="pv-pagina"><ErrorState message="Não foi possível carregar as provas." detail={error} /></div>;
 
   // O PJA primeiro, depois os outros circuitos pela ordem do ficheiro.
@@ -70,9 +73,11 @@ export default function ProvasPage() {
 
   return (
     <div className="pv-pagina">
-      <p className="pv-intro">Provas de {ANO} em Portugal para jovens: Drive Tour, Drive Challenge, circuitos e campeonatos da Federação, os torneios do PJA,
-        Global Junior Golf e Portugal Junior Tour. Em cada prova: datas, formato, preço, quem pode jogar, a marca e a distância de cada escalão e a análise do
-        campo. Onde o regulamento de {ANO} ainda não saiu, indica-se de que ano é a informação.</p>
+      <p className="pv-intro">Provas de {ANO} para jovens: em Portugal (Drive Tour, Drive Challenge, circuitos e campeonatos da Federação, os torneios do PJA,
+        Global Junior Golf e Portugal Junior Tour) e os internacionais júnior (Sub-14 e Sub-16/18 na Europa, US Kids, EUA, Global Junior Golf).
+        Em cada prova: datas, formato, preço, quem pode jogar, a marca e a distância de cada escalão e a análise do campo; nos internacionais, o escalão do
+        Manuel em {ANO}, as distâncias e o histórico das edições anteriores e os portugueses que lá jogaram. Onde o regulamento de {ANO} ainda não saiu,
+        indica-se de que ano é a informação; as datas por confirmar aparecem no mês provável, com «≈».</p>
       <FilterPillRow<EscId> label="Escalão:" items={ESC.map((k) => ({ key: k, label: ESC_NOME[k] }))} active={e.esc} onChange={setEscs} />
       <FilterPillRow<string> label="Provas:" allLabel="Todas" items={circs.map(([k, c]) => ({ key: k, label: c.nome }))} active={e.circ} onChange={(circ) => mudar({ circ })} />
       <div className="filter-pill-row">

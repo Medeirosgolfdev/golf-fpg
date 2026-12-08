@@ -21,3 +21,16 @@ Notas que mudam os planos:
 - Nas datas "por publicar" a página usa a data de 2026 como aproximação.
 - As distâncias aqui estão certas; na app, vários ficheiros GolfGenius/BlueGolf
   têm jardas gravadas como metros — ver `docs/claude/convencoes-e-armadilhas.md`.
+
+## Na app: /provas (08/12/2026)
+
+As fichas entram também na página `/provas` do golf-fpg, no mesmo calendário e na mesma análise que as provas de Portugal.
+O que se junta à mão a cada ficha (grupo, data, datas confirmadas, nome curto, escalão do Manuel, aviso) vive em
+`scripts/lib/intl-2027.cjs`, usado por este `build.cjs` e por `scripts/build-provas-intl.js`, que escreve
+`public/data/provas-intl-2027.json`. **Depois de mexer nas fichas, correr os dois:**
+
+```bash
+node docs/torneios-intl-2027/build.cjs && node scripts/build-provas-intl.js
+```
+
+O teste `scripts/build-provas-intl.test.js` falha se o JSON ficar atrás das fichas.
