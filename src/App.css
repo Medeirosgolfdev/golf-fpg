@@ -5521,3 +5521,95 @@ table th.lb-sortable.is-sorted { color: var(--accent); font-weight: 700; }
 .tourn-tab.tourn-tab-sm.tt-manuel.active { background: var(--bg-success-subtle); border-color: var(--color-good); color: var(--color-good-dark); }
 /* Algarismos de largura fixa (números alinhados em coluna sem letra de máquina) — letra única das tabelas, 30/11/2026. */
 .u-tnum { font-variant-numeric: tabular-nums; }
+
+/* ══ /provas — as provas do ano (a versão do separador «Provas» do PJA, 08/12/2026) ══ */
+.pv-pagina { height: 100%; overflow-y: auto; padding: var(--space-14) var(--space-18) var(--space-40); max-width: 1280px; margin: 0 auto; }
+.pv-pagina .filter-pill-row { margin-bottom: var(--space-4); }
+.pv-intro { color: var(--text-3); font-size: var(--fs-12); margin: 0 0 var(--space-12); }
+.pv-barra-vista { display: flex; flex-wrap: wrap; gap: var(--space-8); align-items: center; margin: var(--space-4) 0 var(--space-8); }
+.pv-mes { margin: var(--space-18) 0 var(--space-6); font-weight: 600; text-transform: capitalize; }
+.pv-prova { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-lg); margin: 0 0 var(--space-6); overflow: hidden; scroll-margin-top: var(--space-8); }
+.pv-prova.aberta { border-color: var(--accent); box-shadow: var(--shadow-sm); }
+.pv-prova.passada { opacity: .55; }
+.pv-linha { display: flex; gap: var(--space-12); align-items: center; width: 100%; background: none; border: 0; padding: var(--space-8) var(--space-12); text-align: left; cursor: pointer; font: inherit; color: inherit; }
+.pv-linha:hover { background: var(--bg-hover); }
+.pv-data { flex: 0 0 72px; display: flex; flex-direction: column; align-items: center; gap: var(--space-2); font-size: var(--fs-11); color: var(--text-3); line-height: 1.2; }
+.pv-data b { font-size: var(--fs-16); font-weight: 500; color: var(--text); }
+.pv-dia { text-transform: uppercase; letter-spacing: .04em; font-size: var(--fs-10); }
+.pv-dom { background: var(--accent); color: var(--text-on-color); border-radius: var(--radius-pill); padding: var(--space-1) var(--space-6); font-weight: 700; }
+.pv-meio { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+.pv-nome { font-weight: 600; font-size: var(--fs-14); color: var(--text); }
+.pv-tags { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; font-size: var(--fs-12); }
+.pv-circ { font-weight: 500; }
+.pv-circ-dt { --pv-c: var(--circ-dt); } .pv-circ-dc { --pv-c: var(--circ-dc); } .pv-circ-cpg { --pv-c: var(--circ-cpg); }
+.pv-circ-rn { --pv-c: var(--circ-rn); } .pv-circ-nac { --pv-c: var(--circ-nac); } .pv-circ-pja { --pv-c: var(--circ-pja); }
+.pv-circ-gjg { --pv-c: var(--circ-gjg); } .pv-circ-pjt { --pv-c: var(--circ-pjt); } .pv-circ-intl { --pv-c: var(--circ-intl); }
+.pv-circ-x { --pv-c: var(--text-3); }
+.pv-circ, .pv-chip { color: var(--pv-c); }
+.pv-chip { display: inline-block; border: 1px solid var(--pv-c); border-radius: var(--radius-pill); padding: 0 var(--space-6); margin: 0 var(--space-4) var(--space-3) 0; font-size: var(--fs-11); white-space: nowrap; }
+.pv-local { color: var(--text-3); }
+.pv-nivel { border: 1px solid var(--border); border-radius: var(--radius-pill); padding: 0 var(--space-6); color: var(--text-2); }
+/* Pílula WAGR cheia, para dar nas vistas (pedido dela, 07/12/2026). */
+.pv-wagr { background: var(--color-warn-vivid); color: var(--text-on-color); border: 1px solid var(--color-warn-dark); font-weight: 700; white-space: nowrap; }
+.pv-rn { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: var(--space-8) var(--space-12) var(--space-12); margin: 0 0 var(--space-12); font-size: var(--fs-12); overflow-x: auto; }
+.pv-rn-tit { margin: 0 0 var(--space-6); }
+.pv-rn p { margin: var(--space-6) 0 0; color: var(--text-2); }
+.pv-quebra { white-space: normal; }
+.pv-resumo { font-size: var(--fs-12); color: var(--text-3); }
+.pv-res { display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--fs-12); margin-top: var(--space-4); }
+.pv-res-estado { font-weight: 600; color: var(--accent); }
+.pv-res-vivo { color: var(--color-danger); }
+.pv-res-grupo { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-8); margin: var(--space-12) 0 var(--space-4); }
+.pv-res-tit { font-weight: 600; }
+.pv-res-grupo .pv-links { margin: 0; }
+.pv-escs { flex: 0 0 auto; display: grid; grid-template-columns: auto auto auto auto; gap: var(--space-3) var(--space-6); align-items: center; font-size: var(--fs-12); color: var(--text-2); }
+.pv-esc { display: contents; }
+.pv-esc b { font-weight: 400; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pv-span2 { grid-column: span 2; }
+.pv-span3 { grid-column: span 3; }
+.pv-sd { font-size: var(--fs-11); color: var(--text-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pv-rotulo { font-size: var(--fs-11); color: var(--text-3); text-align: right; }
+.pv-todas { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; justify-content: flex-end; max-width: 330px; }
+.pv-fonte { grid-column: 1 / -1; text-align: right; font-size: var(--fs-10); color: var(--text-3); }
+.pv-seta { flex: 0 0 14px; color: var(--text-3); }
+.pv-aviso { color: var(--color-warn-dark); font-size: var(--fs-11); }
+.pv-pills { display: inline-flex; flex-wrap: wrap; gap: var(--space-3); }
+.pv-analise { border-top: 1px solid var(--border-light); padding: var(--space-10) var(--space-14) var(--space-14); background: var(--bg-detail); }
+.pv-analise .notice { margin: var(--space-8) 0; }
+.pv-analise .section-title { margin-top: var(--space-18); }
+.pv-links { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; font-size: var(--fs-12); margin: 0 0 var(--space-8); }
+.pv-sep { color: var(--text-3); }
+.pv-analise a { color: var(--link-color); text-decoration: none; }
+.pv-analise a:hover { text-decoration: underline; }
+.pv-kpis .kpi { flex: 1 1 150px; }
+.pv-kpi-val { display: inline-flex; align-items: center; gap: var(--space-6); flex-wrap: wrap; }
+.pv-info { display: grid; grid-template-columns: 150px 1fr; gap: var(--space-4) var(--space-12); margin: var(--space-8) 0; font-size: var(--fs-12); }
+.pv-info dt { color: var(--text-3); }
+.pv-info dd { margin: 0; }
+.pv-regras { margin: var(--space-4) 0 var(--space-10); padding-left: var(--space-18); font-size: var(--fs-12); color: var(--text-2); }
+.pv-det { font-size: var(--fs-12); margin: 0 0 var(--space-10); }
+.pv-det summary { cursor: pointer; color: var(--link-color); }
+.pv-det p { color: var(--text-2); margin: var(--space-6) 0 0; }
+.pv-nota { font-size: var(--fs-12); color: var(--text-3); margin: var(--space-6) 0; }
+.pv-pad { padding: var(--space-6) 0; }
+.pv-pagina .dtable tr.pv-on td { background: var(--accent-light); }
+.pv-bom { color: var(--color-good); font-weight: 600; }
+.pv-mau { color: var(--color-danger); font-weight: 600; }
+.pv-longo { color: var(--color-warn-dark); font-weight: 600; }
+.pv-calc { display: flex; flex-wrap: wrap; gap: var(--space-12); align-items: center; font-size: var(--fs-12); margin: var(--space-8) 0; }
+.pv-calc-in { width: 70px; padding: var(--space-3) var(--space-6); border: 1px solid var(--border); border-radius: var(--radius-sm); font: inherit; }
+.pv-cartao .row-label { text-align: left; padding-left: var(--space-8); white-space: nowrap; }
+.pv-freq td { vertical-align: top; }
+.pv-c-provas { white-space: normal; min-width: 280px; }
+.pv-ir { display: block; background: none; border: 0; padding: var(--space-1) 0; text-align: left; cursor: pointer; color: var(--link-color); font-size: var(--fs-12); }
+.pv-ir:hover, .pv-copiar-prova:hover { text-decoration: underline; }
+.pv-copiar-prova { background: none; border: 0; padding: 0; cursor: pointer; color: var(--link-color); font-size: var(--fs-12); }
+@media (max-width: 640px) {
+  .pv-pagina { padding: var(--space-10) var(--space-10) var(--space-32); }
+  .pv-linha { flex-wrap: wrap; position: relative; padding-right: var(--space-24); }
+  .pv-seta { position: absolute; right: var(--space-10); top: var(--space-12); }
+  .pv-escs { flex-basis: 100%; padding-left: 84px; }
+  .pv-todas, .pv-fonte { justify-content: flex-start; text-align: left; max-width: none; }
+  .pv-info { grid-template-columns: 1fr; }
+  .pv-info dt { font-weight: 600; color: var(--text); margin-top: var(--space-4); }
+}

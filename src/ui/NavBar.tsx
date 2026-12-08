@@ -15,7 +15,7 @@ import golfBallSvg from "../assets/golf-ball.svg";
 // ── Tipos ──────────────────────────────────────────────────────────
 
 type Tab =
-  | "campos" | "jogadores" | "comparar" | "simulador" | "calendario"
+  | "campos" | "jogadores" | "comparar" | "simulador" | "calendario" | "provas"
   | "drive" | "bjgt" | "kids" | "uskids" | "diversos" | "doral" | "ffg" | "england" | "rfeg" | "faldo" | "nacionais" | "global-junior" | "major" | "egr" | "wagr" | "galeria" | "draws" | "fig";
 
 // ── Lista de itens de navegação — editar aqui para adicionar/reordenar ──
@@ -25,6 +25,7 @@ const NAV_ITEMS: { tab: Tab; label: string; path: string; external?: boolean; ti
   { tab: "jogadores",  label: "Jogadores",    path: "/jogadores"  },
   { tab: "campos",     label: "Campos",       path: "/campos", title: "Campos · Scorecard, Como jogou e Simulador" },
   { tab: "calendario", label: "Calendário",   path: "/calendario" },
+  { tab: "provas",     label: "Provas 2027",  path: "/provas", title: "Provas de 2027 em Portugal — calendário, campos e análise" },
   { tab: "drive",      label: "🇵🇹 DRIVE",   path: "/drive"      },
   { tab: "nacionais",  label: "🏆",           path: "/titulos", title: "Títulos" },
   { tab: "diversos",   label: "🇵🇹 FPG",     path: "/FPG"        },
@@ -48,6 +49,7 @@ function tabFromPath(pathname: string): Tab {
     simulador: "simulador",
     comparar: "comparar",
     calendario: "calendario",
+    provas: "provas",
     drive: "drive",
     bjgt: "major",
     major: "major",
@@ -79,6 +81,7 @@ const TAB_TITLES: Record<Tab, string> = {
   jogadores:  "Golf Junior – Jogadores",
   simulador:  "Golf Junior – Simulador",
   calendario: "Golf Junior – Calendário",
+  provas:     "Golf Junior – Provas 2027",
   drive:      "Golf Junior – DRIVE",
   uskids:     "Golf Junior – USKids",
   kids:     "Golf Junior – Kids Internacionais",

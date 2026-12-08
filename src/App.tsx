@@ -38,6 +38,7 @@ const CamposPage = lazy(() => import("./pages/CamposPage"));
 const JogadoresPage = lazy(() => import("./pages/JogadoresPage"));
 const SimuladorPage = lazy(() => import("./pages/SimuladorPage"));
 const CalendarioPage = lazy(() => import("./pages/CalendarioPage"));
+const ProvasPage = lazy(() => import("./pages/ProvasPage"));
 const BJGTAnalysisPage = lazy(() => import("./pages/BJGTAnalysisPage"));
 const KIDS2Page = lazy(() => import("./pages/KIDS2Page"));
 const KIDS2NextTournaments = lazy(() => import("./pages/kids2/NextTournaments"));
@@ -178,6 +179,7 @@ export default function App() {
                 <Route path="/simulador" element={<CoursesGate><SimuladorPage /></CoursesGate>} />
                 <Route path="/comparar" element={<Navigate to="/campos?view=comparar" replace />} />
                 <Route path="/calendario" element={<CalendarioPage />} />
+                <Route path="/provas" element={<ProvasPage />} />
                 <Route path="/drive" element={<DrivePage />} />
                 {/* Deep-link canónico de torneio Drive: /drive/torneio/{ccode}-{tcode} */}
                 <Route path="/drive/torneio/:tkey" element={<DrivePage />} />

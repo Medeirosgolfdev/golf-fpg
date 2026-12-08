@@ -121,6 +121,16 @@
   --color-info-dark:     #0369a1;  /* azul escuro de informação (era também --color-info-alt) */
 
   /* ── Cores de circuito ───────────────────────────────────── */
+  /* /provas — cor de cada circuito (as do separador Provas do PJA) */
+  --circ-dt:   #16a34a;
+  --circ-dc:   #9333ea;
+  --circ-cpg:  #7c3aed;
+  --circ-rn:   #2563eb;
+  --circ-nac:  #b45309;
+  --circ-pja:  #0f766e;
+  --circ-gjg:  #0891b2;
+  --circ-pjt:  #db2777;
+  --circ-intl: #dc2626;
   --color-doral-dark:    #1a5276;   /* Doral/FTM Miami sidebar header */
   --color-doral-mid:     #2980b9;   /* Doral border accent */
   --color-doral-text:    #d6eaf8;   /* Doral text (claro sobre azul escuro) */
