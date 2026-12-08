@@ -199,8 +199,9 @@ describe("catálogo: cada fonte tem quem a carregue, ids iguais aos do build-maj
     const semLoader = [...new Set(cat.entries.map((e) => e.source))]
       .filter((s) => !isBlueGolfSource(s) && s !== "doral" && !MAJOR_JOB_SOURCES[s]);
     expect(semLoader).toEqual([]);
-    // As fontes JobFile com etapa no id são as que lêem vários ficheiros por ano.
+    // As fontes com etapa no id são as que lêem vários ficheiros por ano
+    // (JobFile + o BJGT Classic da BlueGolf, um ficheiro por evento).
     const comEtapa = [...new Set(cat.entries.filter((e) => e.id.split(":").length === 3).map((e) => e.source))].sort();
-    expect(comEtapa).toEqual(["ejt", "faldo", "optimist", "rockleague"]);
+    expect(comEtapa).toEqual(["bjgtcl", "ejt", "faldo", "optimist", "rockleague"]);
   });
 });

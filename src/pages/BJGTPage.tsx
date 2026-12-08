@@ -17,6 +17,7 @@ import { evoDaDivisao } from "../ui/evo";
 import type { CircuitDivision } from "../ui/circuit/types";
 import { intlScorecardOptions } from "../data/intlScorecard";
 import { blueGolfToTournament, type TDef } from "../data/major/bluegolf";
+import type { FpgAdmissions } from "../data/nacional2026Loader";
 
 /** Coluna ANO (class year) — só JWGC/FCG a expõem. */
 function bjgtScorecardOptions(showClass = false): ScorecardOptions {
@@ -53,17 +54,19 @@ export function bjgtEvoFor(cur: TDef, all: TDef[]): { evo?: Map<string, EvoEntry
   return { evo: raw.evoMap, evoYear: raw.evoYear };
 }
 
-/** CircuitDivision de um torneio BJGT/EOWAGR (results + evolução ano-a-ano). */
-export function bjgtMajorDivision(def: TDef, evo: Map<string, EvoEntry> | undefined, evoYear: string | undefined, sourceUrl?: string): CircuitDivision {
+/** CircuitDivision de um torneio BJGT/EOWAGR (results + evolução ano-a-ano).
+ *  `admissions`: a lista de inscritos publicada antes da prova (aba «Inscrições»). */
+export function bjgtMajorDivision(def: TDef, evo: Map<string, EvoEntry> | undefined, evoYear: string | undefined, sourceUrl?: string, admissions?: FpgAdmissions): CircuitDivision {
   const data = def.data;
   const results = blueGolfToTournament(data, def);
   return {
     key: def.id,
     escalao: def.category,
     tabLabel: def.category,
-    hasManuel: data.players.some((p) => isM(p.name)),
+    hasManuel: data.players.some((p) => isM(p.name)) || !!admissions?.players?.some((p) => isM(p.nome)),
     links: sourceUrl ? [{ label: "BlueGolf", url: sourceUrl, icon: "🔗" }] : undefined,
     results,
+    ...(admissions ? { admissions } : {}),
     scOptions: bjgtScorecardOptions(results.players.some((p) => (p as unknown as { _classYear?: number | null })._classYear != null)),
     roundLabels: def.roundDates?.map((d, i) => `R${i + 1} · ${d}`),
     ...evoDaDivisao(results, evo, evoYear),

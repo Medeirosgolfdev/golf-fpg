@@ -72,6 +72,7 @@ import { SoQuemJogaCtx, naoVaiJogar } from "./soQuemJoga";
 import { passaFiltroAno } from "./filtroAno";
 import { toggleSet, soma, somaDe } from "../../utils/mathUtils";
 import { Tint } from "../DataStyle";
+import WagrPill from "../WagrPill";
 import type { EdicoesDaProva } from "./repetentes";
 
 // ── Helpers ─────────────────────────────────────────────────────────── //
@@ -1061,6 +1062,7 @@ function CircuitSidebarItem({ e, config, active, onSelect }: { e: CircuitEntry; 
       course={e.course && (e.course.length > 50 ? e.course.slice(0, 50) + "…" : e.course)}
       pills={<>
         {e.tcode && <span className="p p-sm p-muted">{e.tcode}</span>}
+        {e.wagr && <WagrPill power={e.wagr.power} />}
         {/* Escalão/sexo só fazem sentido quando há UM escalão; com vários
             mostrar apenas "N esc." (senão parece que só tem o 1º). */}
         {nDiv <= 1 && esc && <EscPill esc={esc} />}

@@ -95,14 +95,31 @@ const META = [
   [/^Czech International Boys/, "u16", "2027-07-15", true, "Czech International Boys & Girls", "U18 (sem U14; HCP ≤ 6,0)", "O regulamento confirma que não há quadro U14."],
 ];
 
+// Distância de referência para o Manuel (rapaz, 13 anos em 2027): o tee do escalão dele na edição mais
+// recente; sem esse escalão, o quadro geral de rapazes. Nunca raparigas nem escalões mais novos.
+const NAO = /girl|rapariga|U ?1[0-2]\b|sub-?1[0-2]\b|10-11|Boys 12\b(?!-)|Refer/i;
+const ESC = /12-13|Boys 13|13-14|U ?14|Sub-?14|AK ?14/i;
+function distRef(ds) {
+  const ok = (ds || []).filter((d) => d.metros && d.ano && !NAO.test(d.escalao || ""));
+  const prefer = ok.filter((d) => ESC.test(d.escalao || ""));
+  const pool = prefer.length ? prefer : ok;
+  if (!pool.length) return null;
+  const ano = Math.max(...pool.map((d) => d.ano));
+  const doAno = pool.filter((x) => x.ano === ano).sort((a, b) => a.metros - b.metros);
+  const d = doAno[(doAno.length - 1) >> 1]; // várias etapas/tees no mesmo ano → a mediana
+  return { metros: d.metros, ano: d.ano, escalao: d.escalao || "", par: d.par ?? null, doEscalao: prefer.length > 0 };
+}
+
 const out = all.map((t) => {
   const m = META.find(([re]) => re.test(t.nome));
   if (!m) throw new Error("sem META: " + t.nome);
   const [, grupo, data, conf, curto, esc, aviso] = m;
-  return { ...t, grupo, data, conf, curto, esc: t.escalaoJogador ? esc : esc, aviso: aviso || null, escNota: t.escalaoJogador || null };
+  return { ...t, grupo, data, conf, curto, esc: t.escalaoJogador ? esc : esc, aviso: aviso || null, escNota: t.escalaoJogador || null, ref: distRef(t.distancias) };
 }).sort((a, b) => a.data.localeCompare(b.data));
 
 const tpl = fs.readFileSync(path.join(DIR, "page.tpl.html"), "utf8");
 const json = JSON.stringify(out).replace(/</g, "\\u003c");
 fs.writeFileSync(path.join(DIR, "torneios-2027.html"), tpl.replace("/*__DATA__*/[]", json));
 console.log(out.length, "torneios");
+if (process.env.LISTAR_WAGR) out.filter((t) => t.wagr).sort((a, b) => (a.ref?.metros ?? 9e9) - (b.ref?.metros ?? 9e9))
+  .forEach((t) => console.log((t.ref ? `${t.ref.metros} ${t.ref.ano} ${t.ref.escalao.slice(0, 32)}${t.ref.doEscalao ? "" : " [geral]"}` : "—").padEnd(52), "|", t.curto.slice(0, 38).padEnd(38), t.wagr.power.toFixed(1)));

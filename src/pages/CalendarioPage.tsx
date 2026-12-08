@@ -23,7 +23,8 @@ import PasswordGate from "../ui/PasswordGate";
 import { clickableA11y } from "../utils/a11y";
 import { norm, todayIso } from "../utils/format";
 import { schoolDay, isFreeDay, freeDayReason } from "../data/schoolCalendar";
-import { CAL_DEFS, EVENTS, DOB_OVERRIDES, ANO_BASE, ANO_FIM } from "../data/calendarEvents";
+import { CAL_DEFS, EVENTS, DOB_OVERRIDES, ANO_BASE, ANO_FIM, contaWagr } from "../data/calendarEvents";
+import WagrPill from "../ui/WagrPill";
 import type { CalEvent, CalGroup, CalDef } from "../data/calendarEvents";
 import { MONTHS_PT as MONTHS_SHORT, MONTHS_PT_LONG, fmtDayMonthYear, fmtDateSpan } from "../utils/format";
 import { isoDeData } from "../utils/dias";
@@ -339,7 +340,7 @@ function EventPopup({ event, onClose }: { event: CalEvent; onClose: () => void }
           <CloseButton onClick={onClose} onColor={hl ? "light" : true} color={hl?.text} />
         </Tint>
         <div className="cal-sidebar">
-          <SectionTitle as="div" size="lg">{event.title}</SectionTitle>
+          <SectionTitle as="div" size="lg">{event.title}{contaWagr(event) && <> <WagrPill /></>}</SectionTitle>
           <div className="d-flex flex-col gap-8">
             <InfoRow icon="📅" label={fmtRange(event)} />
             {event.modalidade && <InfoRow icon="🏌️" label={event.modalidade} />}
@@ -414,7 +415,7 @@ function ListView({ events, onSelect, scrollSignal = 0 }: { events: CalEvent[]; 
                   <Tint as="div" bg={hl ? hl.bg : c} className="cal-bar" />
                   <div className="flex-1 u-minw-0">
                     <div className="text-ellipsis fs-13 fw-600 u-c-text">
-                      {hl ? `${hl.icon} ` : ""}{omNivel(e) ? <span className="p p-sm u-mr-4px u-fw-800 u-fs-fs-9" title={`Ordem de Mérito CGSS — Nível ${omNivel(e)}`}>{omNivel(e)}</span> : null}{e.title}
+                      {hl ? `${hl.icon} ` : ""}{omNivel(e) ? <span className="p p-sm u-mr-4px u-fw-800 u-fs-fs-9" title={`Ordem de Mérito CGSS — Nível ${omNivel(e)}`}>{omNivel(e)}</span> : null}{e.title}{contaWagr(e) && <> <WagrPill /></>}
                     </div>
                     <div className="fs-11 c-text-3 mt-4" >
                       {e.modalidade}{e.modalidade && " · "}{e.campo}
@@ -835,7 +836,7 @@ function DayEventsPopup({ date, events, onSelect, onClose }: {
             <button key={e.id} onClick={() => onSelect(e)} className="cal-row-btn u-d-flex u-ai-center u-gap-10px u-p-8px-10px u-w-100pc u-bd-none u-cur-pointer u-ff-inherit u-ta-left u-bg-transparent u-br-radius u-transition-background-0_15s">
               <Tint bg={calColor(e)} className="cal-bar" />
               <span className="flex-1 u-minw-0">
-                <span className="text-ellipsis fs-13 fw-600 u-c-text u-d-block">{e.title}</span>
+                <span className="text-ellipsis fs-13 fw-600 u-c-text u-d-block">{e.title}{contaWagr(e) && <> <WagrPill /></>}</span>
                 {(e.modalidade || e.campo) && (
                   <span className="fs-11 c-text-3 u-d-block">
                     {e.modalidade}{e.modalidade && e.campo && " · "}{e.campo}

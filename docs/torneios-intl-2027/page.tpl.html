@@ -8,7 +8,7 @@
 :root {
   --bg: #f6f7f4; --surface: #ffffff; --ink: #18211b; --muted: #5d6a61; --line: #dde3dc;
   --accent: #1d5b3a; --accent-soft: #e3efe6; --flag: #b4501f; --flag-soft: #f8e9df;
-  --manuel: #fff4c2; --manuel-ink: #6b5200;
+  --manuel: #fff4c2; --manuel-ink: #6b5200; --wagr: #1e4fa3; --wagr-soft: #e4ebf8;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --body: "IBM Plex Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -16,11 +16,11 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #121814; --surface: #19211c; --ink: #e5ebe6; --muted: #98a59c; --line: #2b362f;
   --accent: #7cc79a; --accent-soft: #1f3327; --flag: #f0a070; --flag-soft: #3a2619;
-  --manuel: #3d3410; --manuel-ink: #f3d77a; color-scheme: dark } }
+  --manuel: #3d3410; --manuel-ink: #f3d77a; --wagr: #9db8f0; --wagr-soft: #1c2740; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #121814; --surface: #19211c; --ink: #e5ebe6; --muted: #98a59c; --line: #2b362f;
   --accent: #7cc79a; --accent-soft: #1f3327; --flag: #f0a070; --flag-soft: #3a2619;
-  --manuel: #3d3410; --manuel-ink: #f3d77a; color-scheme: dark }
+  --manuel: #3d3410; --manuel-ink: #f3d77a; --wagr: #9db8f0; --wagr-soft: #1c2740; color-scheme: dark }
 body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--body); }
 .wrap { max-width: 1080px; margin: 0 auto; padding-block: 28px 64px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
@@ -38,6 +38,13 @@ h2 { font-size: 1.6rem; margin-top: 36px; margin-bottom: 10px; }
   padding: 2px 7px; border-radius: 4px; white-space: nowrap; }
 .tag.ok { background: var(--accent-soft); color: var(--accent); }
 .tag.tbc { background: var(--flag-soft); color: var(--flag); }
+.tag.wagr { background: var(--wagr-soft); color: var(--wagr); text-decoration: none; }
+th.sort { cursor: pointer; user-select: none; }
+th.sort:hover { color: var(--ink); }
+th.sort[aria-sort="ascending"]::after { content: " ▲"; }
+th.sort[aria-sort="descending"]::after { content: " ▼"; }
+td.fraco { color: var(--muted); }
+.lede.small { font-size: 13.5px; }
 .scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
 table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
 th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -78,12 +85,17 @@ tr.m td { background: var(--manuel); color: var(--manuel-ink); font-weight: 600;
   <div class="legend">
     <span><span class="tag ok">2027</span> data de 2027 publicada</span>
     <span><span class="tag tbc">Por publicar</span> data aproximada, pela edição de 2026</span>
+    <span><span class="tag wagr">WAGR</span> conta para o ranking mundial amador (edição de 2026)</span>
   </div>
 
   <div class="chips" role="group" aria-label="Filtrar por grupo" id="chips"></div>
 
   <h2>Calendário 2027</h2>
   <div class="scroll"><table class="cal"><thead><tr><th>Quando</th><th>Torneio</th><th>Onde</th><th>Escalão do Manuel</th><th>Grupo</th></tr></thead><tbody id="cal"></tbody></table></div>
+
+  <h2>Provas curtas com bom WAGR</h2>
+  <p class="lede small">Só as provas que contam para o WAGR. <b>Metros</b>: o tee do escalão do Manuel na edição mais recente; «geral» quer dizer que não há tee próprio e ele jogaria o dos mais velhos. <b>Força WAGR</b>: o «event power» da edição de 2026 no WAGR — quanto mais alto, mais pontos dá um bom resultado. Clicar num cabeçalho para ordenar.</p>
+  <div class="scroll"><table id="wagrTab"><thead><tr id="wagrHead"></tr></thead><tbody id="wagrBody"></tbody></table></div>
 
   <h2>Fichas</h2>
   <div class="cards" id="cards"></div>
@@ -107,6 +119,45 @@ function quando(t) {
   return "≈ " + d + " " + MES[m - 1];
 }
 function tag(t) { return t.conf ? '<span class="tag ok">2027</span>' : '<span class="tag tbc">Por publicar</span>'; }
+function wagrTag(t) {
+  if (!t.wagr) return "";
+  return ' <a class="tag wagr" href="https://www.wagr.com/events/x-' + esc(t.wagr.id) + '" target="_blank" rel="noopener" title="' +
+    esc(t.wagr.nome + " (" + t.wagr.data + ") — força " + t.wagr.power.toFixed(1) + (t.wagr.nota ? "; " + t.wagr.nota : "")) + '">WAGR</a>';
+}
+const WCOLS = [
+  ["curto", "Torneio", (t) => t.curto],
+  ["quando", "Quando", (t) => t.data],
+  ["pais", "País", (t) => t.pais || ""],
+  ["metros", "Metros", (t) => t.ref ? t.ref.metros : null, 1],
+  ["par", "Par", (t) => t.ref ? t.ref.par : null, 1],
+  ["tee", "Tee de referência", (t) => t.ref ? t.ref.ano + " · " + t.ref.escalao : null],
+  ["power", "Força WAGR", (t) => t.wagr.power, 1],
+  ["n", "Jogadores", (t) => t.wagr.jogadores, 1],
+  ["nota", "Atenção", (t) => t.wagr.nota || ""],
+];
+let wSort = "metros", wDir = 1;
+try { const s = JSON.parse(localStorage.getItem("intl27-wsort") || "null"); if (s && WCOLS.some((c) => c[0] === s[0])) [wSort, wDir] = s; } catch (e) {}
+function renderWagr(list) {
+  const col = WCOLS.find((c) => c[0] === wSort);
+  const rows = list.filter(([t]) => t.wagr).sort(([a], [b]) => {
+    const x = col[2](a), y = col[2](b);
+    const vx = x == null || x === "", vy = y == null || y === "";
+    if (vx || vy) return vx === vy ? 0 : vx ? 1 : -1; // vazios sempre no fim
+    return (typeof x === "number" ? x - y : String(x).localeCompare(String(y), "pt")) * wDir;
+  });
+  document.getElementById("wagrHead").innerHTML = WCOLS.map(([k, h]) =>
+    '<th class="sort" data-ws="' + k + '"' + (k === wSort ? ' aria-sort="' + (wDir > 0 ? "ascending" : "descending") + '"' : "") + ">" + h + "</th>").join("");
+  document.getElementById("wagrBody").innerHTML = rows.map(([t, i]) => "<tr>" +
+    '<td><a href="#' + idOf(t, i) + '" data-open="' + idOf(t, i) + '">' + esc(t.curto) + "</a></td>" +
+    '<td><span class="when">' + esc(quando(t)) + "</span></td>" +
+    "<td>" + esc(t.pais || "") + "</td>" +
+    '<td class="num">' + (t.ref ? t.ref.metros + (t.ref.doEscalao ? "" : " <small>geral</small>") : "—") + "</td>" +
+    '<td class="num">' + esc(t.ref && t.ref.par != null ? t.ref.par : "—") + "</td>" +
+    '<td class="fraco">' + esc(t.ref ? t.ref.ano + " · " + t.ref.escalao : "sem distâncias") + "</td>" +
+    '<td class="num">' + t.wagr.power.toFixed(1) + "</td>" +
+    '<td class="num">' + esc(t.wagr.jogadores ?? "") + "</td>" +
+    '<td class="fraco">' + esc(t.wagr.nota || "") + "</td></tr>").join("");
+}
 function idOf(t, i) { return "t" + i; }
 
 function table(rows, cols) {
@@ -136,10 +187,11 @@ function render() {
     '<button class="chip" type="button" data-g="' + k + '" aria-pressed="' + (k === grupo) + '">' + v + "</button>").join("");
   document.getElementById("cal").innerHTML = list.map(([t, i]) =>
     '<tr><td><span class="when">' + esc(quando(t)) + "</span><br>" + tag(t) + '</td><td><a href="#' + idOf(t, i) + '" data-open="' + idOf(t, i) + '">' + esc(t.curto) +
-    "</a></td><td>" + esc(String(t.campo || "").split(/ — |\(20|;/)[0]) + "</td><td>" + esc(t.esc) + '</td><td class="grp">' + GRUPOS[t.grupo] + "</td></tr>").join("");
+    "</a>" + wagrTag(t) + "</td><td>" + esc(String(t.campo || "").split(/ — |\(20|;/)[0]) + "</td><td>" + esc(t.esc) + '</td><td class="grp">' + GRUPOS[t.grupo] + "</td></tr>").join("");
+  renderWagr(list);
   document.getElementById("cards").innerHTML = list.map(([t, i]) => {
     const pt = t.portugueses || [];
-    return '<details class="card" id="' + idOf(t, i) + '"><summary><h3>' + esc(t.curto) + '</h3><div class="right"><span class="when">' + esc(quando(t)) + "</span> " + tag(t) +
+    return '<details class="card" id="' + idOf(t, i) + '"><summary><h3>' + esc(t.curto) + '</h3><div class="right"><span class="when">' + esc(quando(t)) + "</span> " + tag(t) + wagrTag(t) +
       '</div><div class="sub">' + esc(t.nome) + " · " + esc(t.campo || "") + (t.pais ? " · " + esc(t.pais) : "") + '</div></summary><div class="body">' +
       (t.aviso ? '<div class="aviso">' + esc(t.aviso) + "</div>" : "") +
       '<div><h4>Escalão do Manuel em 2027</h4><p style="margin:0;font-size:13.5px">' + esc(t.escNota || t.esc) + "</p></div>" +
@@ -148,6 +200,7 @@ function render() {
       ((t.distancias || []).length ? "<div><h4>Distâncias</h4>" + table(t.distancias, [["ano", "Ano", 1], ["campo", "Campo"], ["escalao", "Escalão"], ["tee", "Tee"], ["metros", "Metros", 1], ["par", "Par", 1], ["cr", "CR", 1], ["slope", "Slope", 1], ["fonte", "Fonte"]]) + "</div>" : "") +
       ((t.historico || []).length ? "<div><h4>Histórico</h4>" + table(t.historico, [["ano", "Ano", 1], ["escalao", "Escalão"], ["vencedor", "Vencedor"], ["pais", "País"], ["score", "Score", 1], ["toPar", "±Par", 1], ["voltas", "Voltas", 1], ["corte", "Corte"], ["campo", "Campo"], ["notas", "Notas"]]) + "</div>" : "") +
       (pt.length ? "<div><h4>Portugueses</h4>" + table(pt, [["ano", "Ano", 1], ["nome", "Jogador"], ["escalao", "Escalão"], ["posicao", "Posição", 1], ["score", "Score", 1], ["notas", "Notas"]]) + "</div>" : "") +
+      (t.wagr ? '<div><h4>WAGR</h4><p style="margin:0;font-size:13.5px">Edição de ' + esc(t.wagr.data) + ' no WAGR: <a href="https://www.wagr.com/events/x-' + esc(t.wagr.id) + '" target="_blank" rel="noopener">' + esc(t.wagr.nome) + "</a> — força " + t.wagr.power.toFixed(1) + ", " + esc(t.wagr.jogadores) + " jogadores com pontos" + (t.wagr.nota ? " (" + esc(t.wagr.nota) + ")" : "") + ".</p></div>" : "") +
       ((t.links || []).length ? '<div><h4>Links</h4><ul class="links">' + t.links.map((l) =>
         '<li><a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.rotulo || l.url) + "</a></li>").join("") + "</ul></div>" : "") +
       (t.notas ? "<div><h4>Notas</h4>" + notas(t.notas) + "</div>" : "") +
@@ -157,6 +210,9 @@ function render() {
 document.addEventListener("click", (e) => {
   const c = e.target.closest(".chip");
   if (c) { grupo = c.dataset.g; try { localStorage.setItem("intl27-grupo", grupo); } catch (err) {} render(); return; }
+  const h = e.target.closest("[data-ws]");
+  if (h) { const k = h.dataset.ws; if (k === wSort) wDir = -wDir; else { wSort = k; wDir = ["power", "n"].includes(k) ? -1 : 1; }
+    try { localStorage.setItem("intl27-wsort", JSON.stringify([wSort, wDir])); } catch (err) {} render(); return; }
   const a = e.target.closest("[data-open]");
   if (a) { const d = document.getElementById(a.dataset.open); if (d) d.open = true; }
 });

@@ -592,6 +592,7 @@ a.seg-btn, a.tab-under { text-decoration: none; }
 .p-omcat-outra { background: var(--om-cat-outra); color: var(--text-on-color); border-color: transparent; }
 .p-intl { background: var(--pill-intl-bg); color: var(--pill-regional-bg); }
 .p-pja { background: var(--pill-pja-bg); color: var(--text-on-color); }
+.p-wagr { background: var(--color-navy); color: var(--text-on-color); border-color: transparent; font-weight: 700; } /* conta para o WAGR */
 /* Circuito de origem (CircuitPill — Draws) */
 .p-circ { font-weight: 700; border-color: transparent; }
 .p-circ-fpg { background: var(--accent-light); color: var(--accent); }

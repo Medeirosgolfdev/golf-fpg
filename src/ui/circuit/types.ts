@@ -253,6 +253,8 @@ export interface CircuitEntry {
   ligas?: string[];
   /** Marca torneio internacional (FFG: Internationaux) — alimenta o filtro INTL. */
   intl?: boolean;
+  /** Conta para o WAGR — pill «WAGR» na carta (ids dos eventos e força do mais forte). */
+  wagr?: { ids: string[]; power: number };
   /** Campo. */
   course?: string;
   dateStart?: string;

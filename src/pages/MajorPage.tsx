@@ -28,11 +28,12 @@ import { evoDaDivisao } from "../ui/evo";
 import { doralEvoFor, doralMajorDivision } from "./DORALPage";
 import MajorVeteransView from "./major/MajorVeteransView";
 import { C } from "../utils/colors";
-import type { TDef } from "../data/major/bluegolf";
+import type { BlueGolfInscritosFile, TDef } from "../data/major/bluegolf";
+import { aceitesParaInscricoes } from "../data/major/aceites";
 import type { DoralEntry } from "../data/major/doral";
 import { JOB_DIV_LABELS, JOB_DRAW_HIDE_COLS, jobFileDivisions, jobScorecardOptions } from "../data/major/jobFile";
 import {
-  BLUEGOLF_SOURCE_URL, isBlueGolfSource, loadBlueGolfDefs, loadDoralEntries, loadMajorJobData,
+  BLUEGOLF_SOURCE_URL, isBlueGolfSource, loadBlueGolfDefs, loadBlueGolfInscritos, loadDoralEntries, loadMajorJobData,
   type MajorCatalog, type MajorCatalogEntry, type MajorJobData,
 } from "../data/major/majorLoader";
 
@@ -61,14 +62,26 @@ function majorDivCompare(a: CircuitDivision, b: CircuitDivision): number {
 
 /** BJGT / EOWAGR / FCG / JWGC: os escalões do ano (os do ano-irmão só entram
  *  na evolução ano-a-ano). */
-function blueGolfDivisions(year: number, defs: TDef[]): CircuitDivision[] {
-  return defs
-    .filter((d) => d.year === year)
-    .map((d) => {
-      const { evo, evoYear } = bjgtEvoFor(d, defs);
-      return bjgtMajorDivision(d, evo, evoYear, BLUEGOLF_SOURCE_URL.get(d.id));
-    })
-    .sort(majorDivCompare);
+function blueGolfDivisions(year: number, defs: TDef[], inscritos?: BlueGolfInscritosFile | null): CircuitDivision[] {
+  const ano = defs.filter((d) => d.year === year);
+  const inscricoes = (cat: string) => {
+    const dv = inscritos?.divisions.find((x) => x.category === cat);
+    return dv ? aceitesParaInscricoes(cat, dv.accepted, inscritos?.acceptedList?.published, "Inscritos") : undefined;
+  };
+  const comResultados = ano.map((d) => {
+    const { evo, evoYear } = bjgtEvoFor(d, defs);
+    return bjgtMajorDivision(d, evo, evoYear, BLUEGOLF_SOURCE_URL.get(d.id), inscricoes(d.category));
+  });
+  // Edição por jogar: um escalão por divisão da lista de inscritos, sem resultados
+  // (nem par — sem par oficial fica sem par).
+  const soInscritos = (inscritos?.divisions ?? [])
+    .filter((dv) => !ano.some((d) => d.category === dv.category))
+    .map((dv) => bjgtMajorDivision({
+      id: `${inscritos!.series}${year}_${dv.category}`, label: `${year} // ${dv.category}`, shortLabel: `${year} ${dv.category}`,
+      manuelName: "", year, category: dv.category, series: inscritos!.series as TDef["series"],
+      data: { tournament: inscritos!.tournament, course: inscritos!.course, par: [], parF9: 0, parB9: 0, parTotal: 0, players: [] },
+    }, undefined, undefined, inscritos!.acceptedList?.url, inscricoes(dv.category)));
+  return [...comResultados, ...soInscritos].sort(majorDivCompare);
 }
 
 /** Doral: os escalões do ano, com a evolução sobre todos os anos anteriores. */
@@ -144,7 +157,7 @@ function ggJobDivisions({ def, file: f, files, matchplay }: MajorJobData): Circu
 }
 
 /** Fontes com várias etapas/fases por ano (id `{src}:ano:n`). */
-const MULTI_ETAPA = new Set(["ejt", "optimist", "faldo", "rockleague"]);
+const MULTI_ETAPA = new Set(["ejt", "optimist", "faldo", "rockleague", "bjgtcl"]);
 
 const MAJOR_CONFIG: CircuitConfig = {
   routeBase: "/major",
@@ -153,7 +166,7 @@ const MAJOR_CONFIG: CircuitConfig = {
   textColor: C.white,
   grouping: "year",
   sourceColors: C.majorSrc,
-  sourceLabels: { doral: "DORAL", bjgt: "BJGT", eowagr: "EU", job: "JOB", fm: "FM", fsga: "FSGA", uajt: "UA", mexnacional: "MÉX", icopa: "Bobby Díaz", interzonas: "Interzonas", avtrophy: "BEL U14", ebtc2: "ETC Boys", egtc: "ETC Girls", elg: "ETC Ladies", eatc: "ETC Men", eatc2: "ETC Men 2", eym: "Young Masters", ejo: "EST Jr Open", ejt: "EST Jr Tour", fcg: "FCG", jwgc: "JWGC", coc: "CoC", uaworlds: "UA Worlds", reidtrophy: "Reid Trophy", optimist: "Optimist", evianjc: "Evian JC", faldomadeira: "Faldo Madeira", faldo: "Faldo Europa", rockleague: "Rock League" },
+  sourceLabels: { doral: "DORAL", bjgt: "BJGT", bjgtcl: "BJGT Classic",eowagr: "EU", job: "JOB", fm: "FM", fsga: "FSGA", uajt: "UA", mexnacional: "MÉX", icopa: "Bobby Díaz", interzonas: "Interzonas", avtrophy: "BEL U14", ebtc2: "ETC Boys", egtc: "ETC Girls", elg: "ETC Ladies", eatc: "ETC Men", eatc2: "ETC Men 2", eym: "Young Masters", ejo: "EST Jr Open", ejt: "EST Jr Tour", fcg: "FCG", fcgint: "FCG Intl", jwgc: "JWGC", coc: "CoC", uaworlds: "UA Worlds", reidtrophy: "Reid Trophy", optimist: "Optimist", evianjc: "Evian JC", faldomadeira: "Faldo Madeira", faldo: "Faldo Europa", rockleague: "Rock League" },
   filters: { search: true, year: true, source: true, toggles: ["manuel", "pt", "top10", "veteranos", "regressados", "subiram"] },
   // Identidade de torneio entre anos = a FONTE (coc, fsga, uajt, bjgt, doral…).
   // O shell constrói a tab "Edições anteriores" das entradas irmãs e entrega-a
@@ -184,7 +197,13 @@ const MAJOR_CONFIG: CircuitConfig = {
 /** Devolve o `loadDivisions` adequado à fonte do torneio do catálogo. */
 function loadDivisionsFor(cat: MajorCatalogEntry): () => Promise<CircuitDivision[]> {
   const load = async (): Promise<CircuitDivision[]> => {
-    if (isBlueGolfSource(cat.source)) return blueGolfDivisions(cat.year, await loadBlueGolfDefs(cat.source, cat.year));
+    if (isBlueGolfSource(cat.source)) {
+      const [defs, inscritos] = await Promise.all([
+        loadBlueGolfDefs(cat.source, cat.year, cat.id.split(":")[2]),
+        loadBlueGolfInscritos(cat.source, cat.year),
+      ]);
+      return blueGolfDivisions(cat.year, defs, inscritos);
+    }
     if (cat.source === "doral") return doralDivisions(cat.year, await loadDoralEntries(cat.year));
     const data = await loadMajorJobData(cat);
     if (!data) return [];
@@ -212,6 +231,7 @@ function catalogToEntry(cat: MajorCatalogEntry): CircuitEntry {
     divisionCount: cat.divisionCount,
     hasManuel: cat.hasManuel,
     hasPt: cat.hasPt,
+    wagr: cat.wagr,
     loadDivisions: loadDivisionsFor(cat),
   };
 }

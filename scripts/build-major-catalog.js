@@ -85,6 +85,7 @@ const ROUND_DATES = {
   "bjgt:2024": ["20 Fev", "21 Fev", "22 Fev"],
   "bjgt:2026": ["25 Fev", "26 Fev", "27 Fev"],
   "eowagr:2025": ["11 Ago", "12 Ago", "13 Ago"],
+  "eowagr:2026": ["28 Jul", "29 Jul", "30 Jul"],
   "fcg:2025": ["14 Jul", "15 Jul", "16 Jul"],
   "fcg:2026": ["13 Jul", "14 Jul", "15 Jul"],
   // bjgt:2025 não tem datas de ronda (roundDates undefined nas URLS).
@@ -94,7 +95,8 @@ const ROUND_DATES = {
    contagem de rondas ainda não está fechada. Só alimenta dateStart/dateEnd —
    NÃO afecta roundsCount (esse vem do nº real de rondas nos dados). ── */
 const BLUEGOLF_DATE_RANGE = {
-  "jwgc:2026": { start: "6 Jul", end: "9 Jul" }, // Torrey Pines - South, La Jolla CA (parcial: só Boys 13-14/15-18)
+  "jwgc:2026": { start: "6 Jul", end: "9 Jul" }, // Torrey Pines - South, La Jolla CA
+  "fcgint:2026": { start: "29 Jun", end: "3 Jul" }, // 19th FCG International — Pala Mesa Resort, Fallbrook CA
 };
 
 /* ── Fallback de datas ISO para torneios sem datas nos dados nem em round.date
@@ -196,9 +198,13 @@ const maxRounds = (players) =>
 function buildBluegolf() {
   const files = [
     ...listFiles(/^brjgt.*\.json$/).map((f) => ({ file: f, series: "bjgt" })),
-    ...listFiles(/^eowagr25_contest\d+\.json$/).map((f) => ({ file: f, series: "eowagr" })),
+    ...listFiles(/^eowagr\d+_contest\d+\.json$/).map((f) => ({ file: f, series: "eowagr" })),
     ...listFiles(/^fcg\d+_.*\.json$/).map((f) => ({ file: f, series: "fcg" })),
     ...listFiles(/^jwgc\d+_.*\.json$/).map((f) => ({ file: f, series: "jwgc" })),
+    // FCG International (Pala Mesa) — prova FCG diferente do Callaway World: série própria.
+    ...listFiles(/^fcgint\d+_.*\.json$/).map((f) => ({ file: f, series: "fcgint" })),
+    // BJGT Classics (provas de um dia): cada evento é um torneio → id `bjgtcl:ano:evento`.
+    ...listFiles(/^bjgtcl\d+_.*\.json$/).map((f) => ({ file: f, series: "bjgtcl" })),
   ];
   const byKey = new Map(); // `${series}:${year}` -> { series, year, datas[] }
   for (const { file, series } of files) {
@@ -206,7 +212,8 @@ function buildBluegolf() {
     if (!d || !Array.isArray(d.players)) continue;
     const year = Number(d.year);
     if (!year) continue;
-    const key = `${series}:${year}`;
+    if (series === "bjgtcl" && !d.event) throw new Error(`${file}: ficheiro bjgtcl sem «event»`);
+    const key = series === "bjgtcl" ? `${series}:${year}:${d.event}` : `${series}:${year}`;
     if (!byKey.has(key)) byKey.set(key, { series, year, divs: [] });
     byKey.get(key).divs.push(d);
   }
@@ -215,10 +222,12 @@ function buildBluegolf() {
     const validOf = (d) => d.players.filter((p) => p.total != null && Array.isArray(p.rounds) && p.rounds.length > 0);
     const allValid = divs.flatMap(validOf);
     const allPlayers = divs.flatMap((d) => d.players);
-    const rawName = (divs.find((d) => d.tournament)?.tournament || "").replace(/\s*[-–]\s*(boys|girls|u\d|sub).*$/i, "").trim();
-    const seriesLabel = series === "eowagr" ? "EU" : series === "fcg" ? "FCG" : series === "jwgc" ? "JWGC" : "BJGT";
+    const rawName = (divs.find((d) => d.tournament)?.tournament || "").replace(/\s*[-–]\s*(boys|girls|u\d|sub|\d+-\d+\b|\d+\/under).*$/i, "").trim();
+    const seriesLabel = series === "eowagr" ? "EU" : series === "fcg" ? "FCG" : series === "fcgint" ? "FCG International" : series === "jwgc" ? "JWGC" : series === "bjgtcl" ? "BJGT Classic" : "BJGT";
     const rd = ROUND_DATES[key];
-    const dr = BLUEGOLF_DATE_RANGE[key];
+    // BJGT Classics: a data (um dia) vem no próprio ficheiro (`date`, ISO).
+    const dia = series === "bjgtcl" ? divs.find((d) => d.date)?.date : undefined;
+    const dr = dia ? null : BLUEGOLF_DATE_RANGE[key];
     const rawCourse = divs.find((d) => d.course)?.course || "";
     entries.push({
       id: key,
@@ -228,9 +237,9 @@ function buildBluegolf() {
       name: rawName || `${seriesLabel} ${year}`,
       // Campo do ficheiro quando o há (Villa Padierna…); o país só como
       // recurso — o cabeçalho dizia «📍 Espanha» (14/10/2026).
-      course: rawCourse || (series === "eowagr" ? "França" : series === "jwgc" || series === "fcg" ? "USA" : "Espanha"),
-      dateStart: dr ? ptDateToIso(dr.start, year) : rd ? ptDateToIso(rd[0], year) : undefined,
-      dateEnd: dr ? ptDateToIso(dr.end, year) : rd && rd.length > 1 ? ptDateToIso(rd[rd.length - 1], year) : undefined,
+      course: rawCourse || (series === "eowagr" ? "França" : series === "jwgc" || series === "fcg" || series === "fcgint" ? "USA" : series === "bjgtcl" ? "Inglaterra" : "Espanha"),
+      dateStart: dia || (dr ? ptDateToIso(dr.start, year) : rd ? ptDateToIso(rd[0], year) : undefined),
+      dateEnd: dia || (dr ? ptDateToIso(dr.end, year) : rd && rd.length > 1 ? ptDateToIso(rd[rd.length - 1], year) : undefined),
       roundsCount: (rd && rd.length) || maxRounds(allValid) || undefined,
       playerCount: allValid.length,
       divisionCount: divs.length,
@@ -238,6 +247,31 @@ function buildBluegolf() {
       hasPt: allPlayers.some((p) => isPtCountry(p.country) || isManuelByName(p.name)),
     });
     addVet(key, series, year, allValid);
+  }
+  // Edições por jogar com a lista de inscritos da BlueGolf (bjgtinscritos_<ano>.json,
+  // ver BLUEGOLF_INSCRITOS em src/data/major/bluegolf.ts): entram como o Doral com
+  // aceites — sem resultados, com os inscritos como field.
+  for (const file of listFiles(/^bjgtinscritos_\d{4}\.json$/)) {
+    const d = readJson(file);
+    if (!d || !Array.isArray(d.divisions)) throw new Error(`${file}: ilegível ou sem divisions`);
+    const year = Number(d.year);
+    const key = `${d.series}:${year}`;
+    if (byKey.has(key)) continue; // já há resultados: a entrada é a dos resultados
+    const aceites = d.divisions.flatMap((dv) => dv.accepted || []);
+    entries.push({
+      id: key,
+      source: d.series,
+      series: "BJGT",
+      year,
+      name: d.tournament,
+      course: d.course || "Espanha",
+      dateStart: d.startDate,
+      dateEnd: d.endDate,
+      playerCount: aceites.length,
+      divisionCount: d.divisions.length,
+      hasManuel: aceites.some((p) => isManuelByName(p.name)),
+      hasPt: aceites.some((p) => isPtCountry(p.country) || isManuelByName(p.name)),
+    });
   }
 }
 
@@ -411,6 +445,52 @@ const HIDE_IDS = new Set(["egtc:2026", "eatc:2026"]);
   const before = entries.length;
   for (let i = entries.length - 1; i >= 0; i--) if (HIDE_IDS.has(entries[i].id)) entries.splice(i, 1);
   if (entries.length !== before) console.log(`  (ocultados ${before - entries.length} torneio(s): ${[...HIDE_IDS].join(", ")})`);
+}
+
+// ── WAGR: que provas do catálogo contam para o ranking mundial (pill «WAGR» nas cartas) ──
+// Ligação feita À MÃO a 08/12/2026 (data + nome no public/data/wagr/wagr-events-list.json):
+// a correspondência automática por palavras enganava-se (ex.: o JWGC casava com o UA Worlds).
+// Vários ids = a prova tem mais de um evento WAGR (ex.: geral + U16). Prova nova → acrescentar aqui.
+const WAGR_DO_CATALOGO = {
+  "coc:2026": ["271053"], "optimist:2026:3": ["271153"], "uaworlds:2026": ["266898"], "uajt:2026": ["275894"],
+  "mexnacional:2026": ["267823"], "interzonas:2026": ["268939"], "bjgt:2026": ["268531"],
+  "ejo:2026": ["271334", "271335"], "ejt:2026:6": ["271737"], "eatc2:2026": ["270660"], "ebtc2:2026": ["270662"],
+  "eowagr:2026": ["271261"], "eym:2026": ["271002"], "faldo:2026:12": ["265836"], "faldo:2026:4": ["271259"],
+  "faldo:2026:10": ["273450"], "faldo:2026:8": ["270587"], "faldo:2026:3": ["273444"], "faldo:2026:6": ["271285"],
+  "faldo:2026:1": ["274649"], "faldo:2026:7": ["273454"], "faldomadeira:2026": ["275971"], "faldo:2026:2": ["269078"],
+  "fcg:2026": ["270869"], "fm:2026": ["270320"], "job:2026": ["268254"], "rockleague:2026:1": ["274497"],
+  "rockleague:2026:3": ["274506"], "jwgc:2026": ["270704"], "fcgint:2026": ["270515"],
+  "coc:2025": ["259266"], "bjgt:2025": ["255922"], "doral:2025": ["262770"], "ejt:2025:7": ["260189", "260190"],
+  "eowagr:2025": ["259521"], "eym:2025": ["259211"], "fcg:2025": ["259046"], "fm:2025": ["258381"],
+  "icopa:2025": ["265257"], "job:2025": ["255516"], "optimist:2025:3": ["259398"], "rockleague:2025:1": ["255849"],
+  "rockleague:2025:2": ["261882"], "rockleague:2025:3": ["264165"],
+  "coc:2024": ["234848"], "doral:2024": ["231013"], "bjgt:2024": ["231718"], "ejo:2024": ["235144", "235145"],
+  "ejt:2024:6": ["252248", "252249"], "eym:2024": ["234764"], "fm:2024": ["233863"], "job:2024": ["231367"],
+  "optimist:2024:3": ["234837"], "rockleague:2024:1": ["231703"],
+  "coc:2023": ["224997"], "doral:2023": ["221460"], "ejo:2023": ["224574", "224575"], "eym:2023": ["224769"],
+  "fm:2023": ["223998"], "job:2023": ["221808"], "optimist:2023:3": ["224969"],
+  "doral:2022": ["159460"], "ejo:2022": ["75399", "75400"], "eym:2022": ["75585"], "fm:2022": ["74895"],
+};
+{
+  const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "wagr", "wagr-events-list.json"), "utf8"));
+  const lista = Array.isArray(raw) ? raw : (raw.events || Object.values(raw).find(Array.isArray) || []);
+  const porId = new Map(lista.map((w) => [String(w.id), w]));
+  const semEvento = [];
+  for (const e of entries) {
+    const ids = WAGR_DO_CATALOGO[e.id];
+    if (!ids) continue;
+    const evs = ids.map((id) => porId.get(id)).filter(Boolean);
+    if (evs.length !== ids.length) semEvento.push(e.id);
+    if (!evs.length) continue;
+    // A força que se mostra é a do evento mais forte (o geral, quando há também um U16).
+    const forte = evs.reduce((a, b) => ((b.power || 0) > (a.power || 0) ? b : a));
+    e.wagr = { ids, power: Math.round((forte.power || 0) * 10) / 10 };
+  }
+  const orfaos = Object.keys(WAGR_DO_CATALOGO).filter((id) => !entries.some((e) => e.id === id));
+  if (semEvento.length || orfaos.length) {
+    console.error(`WAGR: ids sem evento na lista (${semEvento.join(", ") || "—"}) ou provas que já não estão no catálogo (${orfaos.join(", ") || "—"})`);
+    process.exitCode = 1;
+  }
 }
 
 // Ordenar por ano desc, depois nome — só por estética do ficheiro (o shell reordena).

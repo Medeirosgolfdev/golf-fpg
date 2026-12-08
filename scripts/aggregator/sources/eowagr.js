@@ -17,7 +17,10 @@ const SOURCE_LABEL = "European Open WAGR";
 
 /** Data e campo por ano — os ficheiros BlueGolf não os trazem («LTQ» = Le Touquet).
  *  2025: Le Touquet, La Forêt, 11–13/08 (voltas WHS do Manuel, melhorias.json). */
-const EDICAO = { 2025: { date: "2025-08-11", course: "Golf du Touquet - La Forêt" } };
+const EDICAO = {
+  2025: { date: "2025-08-11", course: "Golf du Touquet - La Forêt" },
+  2026: { date: "2026-07-28", course: "Bogogno Golf Bonora" }, // brjgt268, 28–30/07, Itália
+};
 
 function load(opts) {
   const files = listFiles(DATA_DIR, DATA.eowagrPattern);
@@ -92,7 +95,7 @@ function normalize(data, fileName, playerMap) {
   return {
     sourceKey,
     name,
-    date: EDICAO[year]?.date || (year ? `${year}-07-01` : null),
+    date: data.date || EDICAO[year]?.date || (year ? `${year}-07-01` : null),
     seriesId: "eowagr",
     seriesLabel: "European Open WAGR",
     course: data.course || EDICAO[year]?.course || null,

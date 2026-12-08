@@ -9,6 +9,28 @@
 > automáticos desde 30/11/2026.
 > São lidos pela `/major` e pelo agregador.
 
+**Recolha pelo Chrome dela (Dez/2026, `395e153f`)** — com o 403, as páginas lêem-se por um
+`fetch` na própria aba do BlueGolf (cada subdomínio — `brjgt.`, `fcg.`, `jwgc.` — precisa da sua
+aba e pede a verificação de robô, que é ela quem resolve). O HTML fica em
+`data-archive/bluegolf-html/<AAAA-MM_prova>/cN/` (+ `mapa-enderecos.json`) e extrai-se offline
+pelo `scrape-bluegolf.js` contra um servidor local. Séries que entraram assim:
+- `eowagr26_contest{1,5,9,13,17,21}.json` — European Open 2026 (Bogogno, 28–30/07; o contest 27
+  «WAGR Series» repete os cartões dos 14-15 e 16-18 e fica de fora). Datas no `EDICAO` do
+  `scripts/aggregator/sources/eowagr.js`.
+- `bjgtcl2627_farleigh_*` — qualifier FCG/JWC 2027 em Farleigh (27/10/2026), série `bjgtcl`.
+- **`fcgint261_{boys|girls}_{idade}.json` — série nova `fcgint`** (FCG International 2026, Pala
+  Mesa, 29/06–03/07), separada da `fcg` (Callaway World). No BlueGolf o campo «país» traz «ano de
+  fim de secundário, terra»: grava-se `country: ""`, `hometown` e `gradYear` (nunca como país).
+- **Posições empatadas (08/12/2026):** o `scrape-bluegolf.js` (e os `scrape-eowagr25*.js`) lia a
+  posição com `parseInt` e «T4» ficava vazio. Corrigido; os `jwgc261_boys_*` de 2026 foram
+  gravados antes e ainda têm o defeito.
+
+**Pill «WAGR» (08/12/2026, `395e153f`)** — `WAGR_DO_CATALOGO` no `build-major-catalog.js` liga
+À MÃO cada prova do catálogo aos eventos do `public/data/wagr/wagr-events-list.json` (a ligação
+automática por palavras enganava-se); grava `wagr: { ids, power }` e o CircuitShell mostra a
+`ui/WagrPill` na carta. O calendário usa a mesma pill quando a modalidade diz «WAGR»
+(`contaWagr`). Id sem evento na lista, ou prova que saiu do catálogo → o construtor acaba com erro.
+
 Se um ficheiro destes for acrescentado à mão: copiar o JSON para `public/data/` e garantir que o adapter do agregador (`scripts/aggregator/sources/wjgc.js`) o lê → `node scripts/aggregator/index.js` (o `KIDSdataLoader` já não tem lista de ficheiros; lê o canónico).
 
 **scrape-golfgenius.js** — Doral (First Tee Miami). v2: fix coluna "total", B8-9 suporta 9H back-9.

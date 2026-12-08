@@ -29,13 +29,17 @@ function load(opts) {
   // FCG Callaway World + Uswing Mojing JWGC — mesmo formato bluegolf.
   const fcgWorldFiles = listFiles(DATA_DIR, DATA.fcgWorldPattern);
   const jwgcFiles = listFiles(DATA_DIR, DATA.jwgcPattern);
+  // BJGT Classics — provas de um dia em Inglaterra (recolha à mão, 08/12/2026).
+  const bjgtclFiles = listFiles(DATA_DIR, DATA.bjgtclPattern);
+  // FCG International — Pala Mesa, CA (recolha à mão, 08/12/2026).
+  const fcgintFiles = listFiles(DATA_DIR, DATA.fcgintPattern);
 
   const players = [];
   const tournaments = [];
   // Players nesta fonte: cada jogador único por (nome+país). sourceKey gerado.
   const playerMap = new Map();
 
-  for (const file of [...brjgtFiles, ...bjgtFiles, ...fcgWorldFiles, ...jwgcFiles]) {
+  for (const file of [...brjgtFiles, ...bjgtFiles, ...fcgWorldFiles, ...jwgcFiles, ...bjgtclFiles, ...fcgintFiles]) {
     const data = readJsonSafe(file, null);
     if (!data) continue;
     const tt = normalize(data, path.basename(file), playerMap);
@@ -62,8 +66,8 @@ function normalize(data, fileName, playerMap) {
   const parTotal = typeof data.parTotal === "number" ? data.parTotal : (par ? par.reduce((a, b) => a + (b || 0), 0) : null);
   const year = data.year || null;
 
-  const series = wjgcSeries(name);
   const sourceKey = fileName.replace(/\.json$/, "");
+  const series = wjgcSeries(name, sourceKey);
 
   const flightPlayers = Array.isArray(data.players) ? data.players : [];
   const results = [];
@@ -177,14 +181,15 @@ const EVENT_DATES = {
   fcg268: { start: "2026-07-13", end: "2026-07-15" }, // Desert Willow - Mt. View
   // Uswing Mojing Junior World — Torrey Pines South, La Jolla CA
   jwgc261: { start: "2026-07-06", end: "2026-07-09" },
+  // 19th FCG International — Pala Mesa Resort, Fallbrook CA
+  fcgint261: { start: "2026-06-29", end: "2026-07-03" },
   // Daily Mail WJGC — Villa Padierna, Espanha
   brjgt243: { start: "2024-02-20", end: "2024-02-22" },
   brjgt2431: { start: "2024-02-20", end: "2024-02-22" },
   brjgt251: { start: "2025-02-25", end: "2025-02-27" }, // voltas WHS do Manuel (D2 26/02, D3 27/02)
   brjgt2537: { start: "2026-02-25", end: "2026-02-27" },
   // European Open WAGR — Le Touquet (La Forêt), França
-  eowagr25: { start: "2025-08-11", end: "2025-08-13" },
-};
+  eowagr25: { start: "2025-08-11", end: "2025-08-13" },};
 
 /** Fallback URL para JSONs WJGC scrapados antes do source ser gravado.
  *  Mapping baseado no `RE-SCRAPE-WJGC.md` — contest IDs conhecidos. */
@@ -247,7 +252,10 @@ function inferDateFromName(name, year) {
   return `${year}-01-01`;
 }
 
-function wjgcSeries(name) {
+function wjgcSeries(name, sourceKey = "") {
+  // Antes das outras: o qualifier de St Ives chama-se «… FCG JWC Qualifier» mas é BJGT.
+  if (/^bjgtcl/.test(sourceKey)) return { id: "bjgtcl", label: "BJGT Classic" };
+  if (/^fcgint/.test(sourceKey)) return { id: "fcgint", label: "FCG International" };
   if (/FCG|Callaway/i.test(name)) return { id: "fcgworld", label: "FCG Callaway World" };
   if (/Uswing|Mojing|JWGC/i.test(name)) return { id: "jwgc", label: "Uswing Mojing JWGC" };
   if (/EOWAGR|European Open WAGR/i.test(name)) return { id: "eowagr", label: "European Open WAGR" };

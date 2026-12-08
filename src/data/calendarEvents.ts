@@ -28,6 +28,9 @@ export interface CalEvent {
   note?: string;   // alerta destacado no popup do evento (ex: data corrigida)
 }
 
+/** A prova conta para o WAGR — está escrito na modalidade («Strokeplay · WAGR»). */
+export const contaWagr = (e: CalEvent): boolean => /\bWAGR\b/.test(e.modalidade);
+
 
 export type CalDef = { id: string; name: string; group: CalGroup; color?: string };
 export const CAL_DEFS: CalDef[] = [
@@ -386,11 +389,15 @@ export const EVENTS: CalEvent[] = [
   /* ══════════════════════════════════════
      DESTAQUE — Internacionais (vermelho)
      ══════════════════════════════════════ */
-  ev("dest_intl", "Faldo Series Madeira",                              new Date(2026,9,16),  "Santo da Serra",              "Strokeplay", new Date(2026,9,18)),
+  ev("dest_intl", "Faldo Series Madeira",                              new Date(2026,9,16),  "Santo da Serra",              "Strokeplay · WAGR", new Date(2026,9,18)),
   ev("dest_intl", "2nd Castro Marim Portuguese International U14",     new Date(2026,11,3), "Championship Quinta do Vale", "Strokeplay", new Date(2026,11,6)),
   ev("dest_intl", "3rd Portuguese International U14 Championship",     new Date(2027,11,3), "TBA",                         "Strokeplay", new Date(2027,11,5)),
   ev("dest_intl", "Greatgolf Junior Open — Luis Figo Foundation",      new Date(2026,1,15), "Vilamoura",                   "Strokeplay", new Date(2026,1,17)),
   ev("dest_intl", "World Kids Golf 2026 by Amendoeira",                new Date(2026,6,29), "Amendoeira",                  "3R Strokeplay (jantar de encerramento)", new Date(2026,6,31)),
+  // Junior World (San Diego, 12–15/07/2027): Portugal não tem qualifier na lista
+  // do JWGC → candidatura directa online nesta janela (juniorworldgolf.com, lido a 08/12/2026).
+  { ...ev("dest_intl", "Inscrições Junior World 2027 (San Diego)",      new Date(2027,1,10), "Online — juniorworldgolf.com", "Candidatura", new Date(2027,2,15)),
+    note: "Portugal não tem qualifier: candidatura directa online até 15/03/2027" },
 
   /* ══════════════════════════════════════
      Global Junior Golf Tour — provas em Portugal, 2027 (cor própria).

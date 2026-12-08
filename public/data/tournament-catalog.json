@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:34:23.228Z",
+  "generatedAt": "2026-12-08T13:56:23.493Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -7468,6 +7468,33 @@
       "editionsCount": 17
     },
     {
+      "id": "eowagr",
+      "label": "European Open WAGR",
+      "sourceId": "eowagr",
+      "tournamentIds": [
+        "eowagr-eowagr25_contest109",
+        "eowagr-eowagr25_contest121",
+        "eowagr-eowagr25_contest13",
+        "eowagr-eowagr25_contest132",
+        "eowagr-eowagr25_contest151",
+        "eowagr-eowagr25_contest155",
+        "eowagr-eowagr25_contest17",
+        "eowagr-eowagr25_contest21",
+        "eowagr-eowagr25_contest5",
+        "eowagr-eowagr25_contest73",
+        "eowagr-eowagr25_contest77",
+        "eowagr-eowagr26_contest1",
+        "eowagr-eowagr26_contest13",
+        "eowagr-eowagr26_contest17",
+        "eowagr-eowagr26_contest21",
+        "eowagr-eowagr26_contest5",
+        "eowagr-eowagr26_contest9"
+      ],
+      "firstDate": "2025-08-11",
+      "lastDate": "2026-07-28",
+      "editionsCount": 17
+    },
+    {
       "id": "gd-aragonesa",
       "label": "Federación Aragonesa de Golf",
       "sourceId": "fcg",
@@ -13289,27 +13316,6 @@
       "editionsCount": 11
     },
     {
-      "id": "eowagr",
-      "label": "European Open WAGR",
-      "sourceId": "eowagr",
-      "tournamentIds": [
-        "eowagr-eowagr25_contest109",
-        "eowagr-eowagr25_contest121",
-        "eowagr-eowagr25_contest13",
-        "eowagr-eowagr25_contest132",
-        "eowagr-eowagr25_contest151",
-        "eowagr-eowagr25_contest155",
-        "eowagr-eowagr25_contest17",
-        "eowagr-eowagr25_contest21",
-        "eowagr-eowagr25_contest5",
-        "eowagr-eowagr25_contest73",
-        "eowagr-eowagr25_contest77"
-      ],
-      "firstDate": "2025-08-11",
-      "lastDate": "2025-08-11",
-      "editionsCount": 11
-    },
-    {
       "id": "ggc-bbo",
       "label": "BB&O (Berks, Bucks & Oxon)",
       "sourceId": "ggcondados",
@@ -14928,6 +14934,46 @@
       ],
       "firstDate": "2022-08-31",
       "lastDate": "2026-09-03",
+      "editionsCount": 10
+    },
+    {
+      "id": "bjgtcl",
+      "label": "BJGT Classic",
+      "sourceId": "wjgc",
+      "tournamentIds": [
+        "wjgc-bjgtcl2617_royston_12-13",
+        "wjgc-bjgtcl261_st-ives_boys_11-12",
+        "wjgc-bjgtcl2622_verulam_12-13",
+        "wjgc-bjgtcl2627_farleigh_boys_11-12",
+        "wjgc-bjgtcl2627_farleigh_boys_13-14",
+        "wjgc-bjgtcl2627_farleigh_boys_15-18",
+        "wjgc-bjgtcl2627_farleigh_girls_11-12",
+        "wjgc-bjgtcl2627_farleigh_girls_13-14",
+        "wjgc-bjgtcl263_ashford-manor_12-13",
+        "wjgc-bjgtcl264_ely-city_12-13"
+      ],
+      "firstDate": "2026-03-29",
+      "lastDate": "2026-10-27",
+      "editionsCount": 10
+    },
+    {
+      "id": "fcgint",
+      "label": "FCG International",
+      "sourceId": "wjgc",
+      "tournamentIds": [
+        "wjgc-fcgint261_boys_11-12",
+        "wjgc-fcgint261_boys_13-14",
+        "wjgc-fcgint261_boys_15-18",
+        "wjgc-fcgint261_boys_7-8",
+        "wjgc-fcgint261_boys_9-10",
+        "wjgc-fcgint261_girls_11-12",
+        "wjgc-fcgint261_girls_13-14",
+        "wjgc-fcgint261_girls_15-18",
+        "wjgc-fcgint261_girls_7-8",
+        "wjgc-fcgint261_girls_9-10"
+      ],
+      "firstDate": "2026-06-29",
+      "lastDate": "2026-06-29",
       "editionsCount": 10
     },
     {
@@ -22392,8 +22438,8 @@
         "fm-ftm_fm_2025",
         "fm-ftm_fm_2026"
       ],
-      "firstDate": "2019-06-23",
-      "lastDate": "2026-06-21",
+      "firstDate": "2019-06-22",
+      "lastDate": "2026-06-20",
       "editionsCount": 7
     },
     {
@@ -30098,21 +30144,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-fcg-international-junior-championship",
-      "label": "FCG International Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270515",
-        "wagr-258618",
-        "wagr-75174",
-        "wagr-234182",
-        "wagr-224243"
-      ],
-      "firstDate": "2022-07-01",
-      "lastDate": "2026-07-01",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-eastern-india-junior-boys-championship",
       "label": "Eastern India Junior Boys Championship",
       "sourceId": "wagr",
@@ -30494,8 +30525,8 @@
       "tournamentIds": [
         "wagr-260403",
         "wagr-271900",
-        "wagr-235865",
         "wagr-225888",
+        "wagr-235865",
         "wagr-219502"
       ],
       "firstDate": "2022-09-17",
@@ -30530,6 +30561,21 @@
       ],
       "firstDate": "2022-08-02",
       "lastDate": "2026-08-04",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-georgia-junior-championship",
+      "label": "Georgia Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270174",
+        "wagr-258188",
+        "wagr-233854",
+        "wagr-223986",
+        "wagr-74879"
+      ],
+      "firstDate": "2022-06-20",
+      "lastDate": "2026-07-06",
       "editionsCount": 5
     },
     {
@@ -37492,6 +37538,20 @@
       "editionsCount": 4
     },
     {
+      "id": "wagr-fcg-international-junior-championship",
+      "label": "FCG International Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258618",
+        "wagr-75174",
+        "wagr-234182",
+        "wagr-224243"
+      ],
+      "firstDate": "2022-07-01",
+      "lastDate": "2025-06-29",
+      "editionsCount": 4
+    },
+    {
       "id": "wagr-future-challenge-4",
       "label": "Future Challenge #4",
       "sourceId": "wagr",
@@ -37713,20 +37773,6 @@
       ],
       "firstDate": "2022-06-06",
       "lastDate": "2026-08-04",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-georgia-junior-championship",
-      "label": "Georgia Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270174",
-        "wagr-258188",
-        "wagr-233854",
-        "wagr-223986"
-      ],
-      "firstDate": "2023-06-19",
-      "lastDate": "2026-07-06",
       "editionsCount": 4
     },
     {
@@ -38217,20 +38263,6 @@
       ],
       "firstDate": "2022-06-06",
       "lastDate": "2026-06-01",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-cga-dogwood-state-junior-boys-championship",
-      "label": "CGA Dogwood State Junior Boys Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271132",
-        "wagr-259377",
-        "wagr-234649",
-        "wagr-224807"
-      ],
-      "firstDate": "2023-07-18",
-      "lastDate": "2026-07-27",
       "editionsCount": 4
     },
     {
@@ -48228,19 +48260,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-visit-owensboro-junior-championship",
-      "label": "Visit Owensboro Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269461",
-        "wagr-257236",
-        "wagr-251444"
-      ],
-      "firstDate": "2024-05-03",
-      "lastDate": "2026-04-30",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-sacramento-junior-championship-presented-by-morton-golf-foundation",
       "label": "Sacramento Junior Championship presented by Morton Golf Foundation",
       "sourceId": "wagr",
@@ -48943,16 +48962,16 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-north-carolina-junior-boys-championship",
-      "label": "North Carolina Junior Boys Championship",
+      "id": "wagr-cga-dogwood-state-junior-boys-championship",
+      "label": "CGA Dogwood State Junior Boys Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-258192",
-        "wagr-233861",
-        "wagr-270178"
+        "wagr-271132",
+        "wagr-234649",
+        "wagr-224807"
       ],
-      "firstDate": "2024-06-19",
-      "lastDate": "2026-06-23",
+      "firstDate": "2023-07-18",
+      "lastDate": "2026-07-27",
       "editionsCount": 3
     },
     {
@@ -49450,6 +49469,19 @@
       "editionsCount": 3
     },
     {
+      "id": "wagr-north-island-u19",
+      "label": "North Island U19",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268297",
+        "wagr-255573",
+        "wagr-221859"
+      ],
+      "firstDate": "2023-01-11",
+      "lastDate": "2026-01-13",
+      "editionsCount": 3
+    },
+    {
       "id": "wagr-dresden-juniors-international",
       "label": "Dresden Juniors International",
       "sourceId": "wagr",
@@ -49814,19 +49846,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-ochsner-health-ajga-new-orleans-classic",
-      "label": "Ochsner Health / AJGA New Orleans Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269997",
-        "wagr-257942",
-        "wagr-251448"
-      ],
-      "firstDate": "2024-06-04",
-      "lastDate": "2026-05-26",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-italian-u18-team-championship-qualifying",
       "label": "Italian U18 Team Championship Qualifying",
       "sourceId": "wagr",
@@ -50009,6 +50028,19 @@
       "editionsCount": 3
     },
     {
+      "id": "wagr-sir-henry-cooper-championships",
+      "label": "Sir Henry Cooper Championships",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270246",
+        "wagr-258273",
+        "wagr-237070"
+      ],
+      "firstDate": "2024-06-21",
+      "lastDate": "2026-06-19",
+      "editionsCount": 3
+    },
+    {
       "id": "wagr-colorado-state-junior-championship",
       "label": "Colorado State Junior Championship",
       "sourceId": "wagr",
@@ -50074,16 +50106,16 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-sir-henry-cooper-championships",
-      "label": "Sir Henry Cooper Championships",
+      "id": "wagr-ochsner-health-ajga-new-orleans-classic",
+      "label": "Ochsner Health / AJGA New Orleans Classic",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-270246",
-        "wagr-258273",
-        "wagr-237070"
+        "wagr-269997",
+        "wagr-257942",
+        "wagr-251448"
       ],
-      "firstDate": "2024-06-21",
-      "lastDate": "2026-06-19",
+      "firstDate": "2024-06-04",
+      "lastDate": "2026-05-26",
       "editionsCount": 3
     },
     {
@@ -68234,6 +68266,18 @@
       "editionsCount": 2
     },
     {
+      "id": "wagr-vaughn-taylor-championship",
+      "label": "Vaughn Taylor Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270071",
+        "wagr-77024"
+      ],
+      "firstDate": "2022-06-14",
+      "lastDate": "2026-06-15",
+      "editionsCount": 2
+    },
+    {
       "id": "wagr-cjga-mizuno-national-junior-championship",
       "label": "CJGA Mizuno National Junior Championship",
       "sourceId": "wagr",
@@ -68399,6 +68443,18 @@
       ],
       "firstDate": "2024-11-08",
       "lastDate": "2026-11-13",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-fcg-tournament-of-champions",
+      "label": "FCG Tournament of Champions",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270127",
+        "wagr-258119"
+      ],
+      "firstDate": "2025-06-18",
+      "lastDate": "2026-06-17",
       "editionsCount": 2
     },
     {
@@ -68594,15 +68650,15 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-jimmy-anderson-junior-boys",
-      "label": "Jimmy Anderson Junior Boys",
+      "id": "wagr-north-carolina-junior-boys-championship",
+      "label": "North Carolina Junior Boys Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-261130",
-        "wagr-236605"
+        "wagr-258192",
+        "wagr-270178"
       ],
-      "firstDate": "2024-10-19",
-      "lastDate": "2025-10-25",
+      "firstDate": "2025-06-17",
+      "lastDate": "2026-06-23",
       "editionsCount": 2
     },
     {
@@ -68879,6 +68935,18 @@
       ],
       "firstDate": "2024-04-19",
       "lastDate": "2025-07-04",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-pondok-indah-junior-golf-championship",
+      "label": "Pondok Indah Junior Golf Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-255099",
+        "wagr-230994"
+      ],
+      "firstDate": "2024-12-17",
+      "lastDate": "2025-12-16",
       "editionsCount": 2
     },
     {
@@ -69275,18 +69343,6 @@
       ],
       "firstDate": "2024-06-26",
       "lastDate": "2025-06-19",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-pondok-indah-junior-golf-championship",
-      "label": "Pondok Indah Junior Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-230994",
-        "wagr-255099"
-      ],
-      "firstDate": "2024-12-17",
-      "lastDate": "2025-12-16",
       "editionsCount": 2
     },
     {
@@ -69935,18 +69991,6 @@
       ],
       "firstDate": "2023-08-14",
       "lastDate": "2024-08-20",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-fcg-tournament-of-champions",
-      "label": "FCG Tournament of Champions",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270127",
-        "wagr-258119"
-      ],
-      "firstDate": "2025-06-18",
-      "lastDate": "2026-06-17",
       "editionsCount": 2
     },
     {
@@ -71090,18 +71134,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-north-island-u19",
-      "label": "North Island U19",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255573",
-        "wagr-221859"
-      ],
-      "firstDate": "2023-01-11",
-      "lastDate": "2025-01-14",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-srixon-tour-3",
       "label": "Srixon Tour 3",
       "sourceId": "wagr",
@@ -71243,6 +71275,18 @@
       ],
       "firstDate": "2022-07-13",
       "lastDate": "2023-07-11",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-tennessee-junior-amateur",
+      "label": "Tennessee Junior Amateur",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234076",
+        "wagr-224241"
+      ],
+      "firstDate": "2023-06-27",
+      "lastDate": "2024-06-24",
       "editionsCount": 2
     },
     {
@@ -108483,6 +108527,17 @@
       "editionsCount": 1
     },
     {
+      "id": "wagr-visit-owensboro-junior-championship",
+      "label": "Visit Owensboro Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269461"
+      ],
+      "firstDate": "2026-04-30",
+      "lastDate": "2026-04-30",
+      "editionsCount": 1
+    },
+    {
       "id": "wagr-ajga-stan-utley-and-mid-america-youth-golf-foundation-junior-championship",
       "label": "AJGA Stan Utley and Mid-America Youth Golf Foundation Junior Championship",
       "sourceId": "wagr",
@@ -109682,17 +109737,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-vaughn-taylor-championship",
-      "label": "Vaughn Taylor Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270071"
-      ],
-      "firstDate": "2026-06-15",
-      "lastDate": "2026-06-15",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-ajga-junior-at-the-mission-club",
       "label": "AJGA Junior at The Mission Club",
       "sourceId": "wagr",
@@ -110823,6 +110867,17 @@
       ],
       "firstDate": "2026-03-19",
       "lastDate": "2026-03-19",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-jimmy-anderson-junior-boys",
+      "label": "Jimmy Anderson Junior Boys",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-261130"
+      ],
+      "firstDate": "2025-10-25",
+      "lastDate": "2025-10-25",
       "editionsCount": 1
     },
     {
@@ -113048,17 +113103,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-bjgt-european-open",
-      "label": "BJGT European Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271261"
-      ],
-      "firstDate": "2026-07-28",
-      "lastDate": "2026-07-28",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-svenska-juniortouren-div-2-3-ostergotland",
       "label": "Svenska Juniortouren Div 2 #3 Ostergotland",
       "sourceId": "wagr",
@@ -113100,6 +113144,17 @@
       ],
       "firstDate": "2026-06-25",
       "lastDate": "2026-06-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-babygrande-california-classic",
+      "label": "Babygrande California Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273481"
+      ],
+      "firstDate": "2026-07-20",
+      "lastDate": "2026-07-20",
       "editionsCount": 1
     },
     {
@@ -113738,17 +113793,6 @@
       ],
       "firstDate": "2024-12-06",
       "lastDate": "2024-12-06",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-babygrande-california-classic",
-      "label": "Babygrande California Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273481"
-      ],
-      "firstDate": "2026-07-20",
-      "lastDate": "2026-07-20",
       "editionsCount": 1
     },
     {
@@ -114563,17 +114607,6 @@
       ],
       "firstDate": "2024-08-30",
       "lastDate": "2024-08-30",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-haskins-junior-invitational",
-      "label": "Haskins Junior Invitational",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259106"
-      ],
-      "firstDate": "2025-07-15",
-      "lastDate": "2025-07-15",
       "editionsCount": 1
     },
     {
@@ -115501,6 +115534,28 @@
       "editionsCount": 1
     },
     {
+      "id": "wagr-the-peter-mcevoy-trophy",
+      "label": "The Peter McEvoy Trophy",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269109"
+      ],
+      "firstDate": "2026-04-15",
+      "lastDate": "2026-04-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-faldo-series-masters-brocket-hall",
+      "label": "Faldo Series Masters - Brocket Hall",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269078"
+      ],
+      "firstDate": "2026-04-06",
+      "lastDate": "2026-04-06",
+      "editionsCount": 1
+    },
+    {
       "id": "wagr-wsga-junior-amateur",
       "label": "WSGA Junior Amateur",
       "sourceId": "wagr",
@@ -115773,17 +115828,6 @@
       ],
       "firstDate": "2025-05-08",
       "lastDate": "2025-05-08",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-the-peter-mcevoy-trophy",
-      "label": "The Peter McEvoy Trophy",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269109"
-      ],
-      "firstDate": "2026-04-15",
-      "lastDate": "2026-04-15",
       "editionsCount": 1
     },
     {
@@ -119865,17 +119909,6 @@
       ],
       "firstDate": "2022-05-14",
       "lastDate": "2022-05-14",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-tennessee-junior-amateur",
-      "label": "Tennessee Junior Amateur",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-234076"
-      ],
-      "firstDate": "2024-06-24",
-      "lastDate": "2024-06-24",
       "editionsCount": 1
     },
     {

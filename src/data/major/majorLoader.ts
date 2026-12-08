@@ -15,7 +15,7 @@
 import { cachedFetchJson } from "../fetchCache";
 import { loadFpgFilesIndex, existingDataUrls } from "../fpgFilesIndex";
 import type { MatchplayFile } from "../../ui/circuit/matchplayTypes";
-import { BLUEGOLF_FILES, normalizeBlueGolf, type TDef } from "./bluegolf";
+import { BLUEGOLF_FILES, BLUEGOLF_INSCRITOS, normalizeBlueGolf, type BlueGolfInscritosFile, type TDef } from "./bluegolf";
 import { DORAL_FILES, normalizeDoralFile, type DoralEntry } from "./doral";
 import { jobEntryId, type JobFile } from "./jobFile";
 
@@ -24,6 +24,8 @@ export interface MajorCatalogEntry {
   course?: string; dateStart?: string; dateEnd?: string; sourceUrl?: string;
   escalao?: string; playerCount?: number; roundsCount?: number; divisionCount?: number;
   hasManuel?: boolean; hasPt?: boolean;
+  /** Conta para o WAGR: ids dos eventos e a força do mais forte (build-major-catalog.js). */
+  wagr?: { ids: string[]; power: number };
 }
 export interface MajorCatalog {
   generatedAt: string; total: number;
@@ -35,14 +37,17 @@ export interface MajorCatalog {
 
 export type BlueGolfSource = TDef["series"];
 export const isBlueGolfSource = (s: string): s is BlueGolfSource =>
-  s === "bjgt" || s === "eowagr" || s === "fcg" || s === "jwgc";
+  s === "bjgt" || s === "eowagr" || s === "fcg" || s === "jwgc" || s === "bjgtcl" || s === "fcgint";
 
 /** Escalões de uma série BlueGolf num ano. Traz também o ano-irmão (2025↔2026)
- *  para a evolução ano-a-ano do `bjgtEvoFor` (só compara esses dois anos). */
-export async function loadBlueGolfDefs(source: BlueGolfSource, year: number): Promise<TDef[]> {
-  const sibling = year === 2025 ? 2026 : year === 2026 ? 2025 : 0;
+ *  para a evolução ano-a-ano do `bjgtEvoFor` (só compara esses dois anos).
+ *  `event` (BJGT Classics): cada prova de um dia é um torneio à parte — só os
+ *  escalões desse evento, sem ano-irmão (o id do catálogo é `bjgtcl:ano:evento`). */
+export async function loadBlueGolfDefs(source: BlueGolfSource, year: number, event?: string): Promise<TDef[]> {
+  const sibling = event ? 0 : year === 2025 ? 2026 : year === 2026 ? 2025 : 0;
   const wantYears = new Set([year, sibling].filter(Boolean));
-  const urls = BLUEGOLF_FILES.filter((m) => m.series === source && wantYears.has(m.year));
+  const urls = BLUEGOLF_FILES.filter((m) => m.series === source && wantYears.has(m.year)
+    && (!event || ("event" in m && m.event === event)));
   return (await Promise.all(urls.map(async (m): Promise<TDef | null> => {
     try {
       const raw = await cachedFetchJson<unknown>(m.url);
@@ -54,6 +59,12 @@ export async function loadBlueGolfDefs(source: BlueGolfSource, year: number): Pr
       } as TDef;
     } catch { return null; }
   }))).filter((d): d is TDef => d != null);
+}
+
+/** Lista de inscritos de uma edição BlueGolf ainda por jogar (null se não há). */
+export async function loadBlueGolfInscritos(source: BlueGolfSource, year: number): Promise<BlueGolfInscritosFile | null> {
+  const url = BLUEGOLF_INSCRITOS[`${source}:${year}`];
+  return url ? cachedFetchJson<BlueGolfInscritosFile>(url) : null;
 }
 
 /** URL de origem (BlueGolf) de cada escalão, para os links do header. */

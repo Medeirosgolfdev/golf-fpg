@@ -13,9 +13,8 @@
 import { holesByMajority, intlCountryCell, isNoCardGross } from "../intlCommon";
 import type { Tournament as FPGTournament } from "../fpgTypes";
 import { buildFPGTournament, type IntlPlayerIn } from "../intlTournament";
-import type { FpgAdmissions, FpgAdmissionPlayer } from "../nacional2026Loader";
-import { isPtCountry } from "../../utils/flagUtils";
-import { sexoDaProva } from "../../utils/tournamentSex";
+import type { FpgAdmissions } from "../nacional2026Loader";
+import { aceitesParaInscricoes } from "./aceites";
 
 /* ── Types ─────────────────────────────────────────────────── */
 export interface DoralRound {
@@ -305,19 +304,5 @@ export function doralEntryToTournament(entry: DoralEntry): FPGTournament {
  *  «Inscrições» do TournamentDetail e o Scout (field = inscrições enquanto não
  *  há draw nem resultados). Sem lista → undefined (a aba não aparece). */
 export function doralAdmissions(entry: DoralEntry): FpgAdmissions | undefined {
-  if (!entry.accepted?.length) return undefined;
-  const sex = sexoDaProva(entry.category);
-  const players = entry.accepted.map((a, i): FpgAdmissionPlayer => ({
-    pos: i + 1, fed: null, nome: a.name, clube: null, hcp: null, vac: null, dataInscricao: null,
-    status: "confirmed", country: a.country || null, escalao: entry.category,
-    ...(sex ? { sex } : {}),
-    ...(isPtCountry(a.country) ? { isPortuguese: true } : {}),
-  }));
-  return {
-    name: `Aceites — ${entry.category}`,
-    ...(entry.acceptedPublished ? { date: entry.acceptedPublished } : {}),
-    totalInscritos: players.length,
-    reservas: 0,
-    players,
-  };
+  return aceitesParaInscricoes(entry.category, entry.accepted, entry.acceptedPublished);
 }

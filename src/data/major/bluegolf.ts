@@ -21,7 +21,7 @@ export interface TData { tournament: string; par: number[]; si?: number[]; yards
   /** CR/Slope (o BlueGolf não os publica) e PCC por dia — tirados dos SD oficiais
    *  dos portugueses na FPG; `ratingNota` diz de quem, o SD sai marcado como estimado. */
   courseRating?: number; slope?: number; pcc?: (number | null)[]; ratingNota?: string }
-export interface TDef { id: string; label: string; shortLabel: string; data: TData; manuelName: string; year: number; category: string; roundDates?: string[]; series: "bjgt" | "eowagr" | "fcg" | "jwgc" }
+export interface TDef { id: string; label: string; shortLabel: string; data: TData; manuelName: string; year: number; category: string; roundDates?: string[]; series: "bjgt" | "eowagr" | "fcg" | "jwgc" | "bjgtcl" | "fcgint" }
 
 
 /* ── Data URLs ── */
@@ -94,6 +94,14 @@ export const BLUEGOLF_FILES = [
   { id: "eo25_6u",     url: "/data/eowagr25_contest17.json",  label: "2025 // 6/Under",     shortLabel: "2025 6/Under",     manuelName: "",                year: 2025, category: "6/Under",     roundDates: ["11 Ago", "12 Ago", "13 Ago"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolfw/brjgt25/event/brjgt2512/contest/17/leaderboard.htm" },
   { id: "eo25_bwagr",  url: "/data/eowagr25_contest162.json", label: "2025 // Boys WAGR",   shortLabel: "2025 Boys WAGR",   manuelName: "",                year: 2025, category: "Boys WAGR",   roundDates: ["11 Ago", "12 Ago", "13 Ago"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolfw/brjgt25/event/brjgt2512/contest/162/leaderboard.htm" },
   { id: "eo25_gwagr",  url: "/data/eowagr25_contest159.json", label: "2025 // Girls WAGR",  shortLabel: "2025 Girls WAGR",  manuelName: "",                year: 2025, category: "Girls WAGR",  roundDates: ["11 Ago", "12 Ago", "13 Ago"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolfw/brjgt25/event/brjgt2512/contest/159/leaderboard.htm" },
+  // European Open 2026 — Bogogno (Itália), 28–30/07; escalões mistos (rapazes e raparigas juntos).
+  // O contest 27 («WAGR Series») junta os 14-15 e 16-18 com os mesmos cartões: fica só no arquivo.
+  { id: "eo26_7u", url: "/data/eowagr26_contest13.json", label: "2026 // 7/Under", shortLabel: "2026 7/Under", manuelName: "", year: 2026, category: "7/Under", roundDates: ["28 Jul", "29 Jul", "30 Jul"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt268/contest/13/leaderboard.htm" },
+  { id: "eo26_89", url: "/data/eowagr26_contest21.json", label: "2026 // 8-9", shortLabel: "2026 8-9", manuelName: "", year: 2026, category: "8-9", roundDates: ["28 Jul", "29 Jul", "30 Jul"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt268/contest/21/leaderboard.htm" },
+  { id: "eo26_1011", url: "/data/eowagr26_contest1.json", label: "2026 // 10-11", shortLabel: "2026 10-11", manuelName: "", year: 2026, category: "10-11", roundDates: ["28 Jul", "29 Jul", "30 Jul"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt268/contest/1/leaderboard.htm" },
+  { id: "eo26_1213", url: "/data/eowagr26_contest17.json", label: "2026 // 12-13", shortLabel: "2026 12-13", manuelName: "", year: 2026, category: "12-13", roundDates: ["28 Jul", "29 Jul", "30 Jul"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt268/contest/17/leaderboard.htm" },
+  { id: "eo26_1415", url: "/data/eowagr26_contest5.json", label: "2026 // 14-15", shortLabel: "2026 14-15", manuelName: "", year: 2026, category: "14-15", roundDates: ["28 Jul", "29 Jul", "30 Jul"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt268/contest/5/leaderboard.htm" },
+  { id: "eo26_1618", url: "/data/eowagr26_contest9.json", label: "2026 // 16-18", shortLabel: "2026 16-18", manuelName: "", year: 2026, category: "16-18", roundDates: ["28 Jul", "29 Jul", "30 Jul"] as string[], series: "eowagr" as const, sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt268/contest/9/leaderboard.htm" },
 
   /* ── FCG Callaway World Championship 2025 (Westin Mission Hills, 14-16 Jul; multi-campo Desert Falls / Desert Willow) ── */
   { id: "fcg25_b1518", url: "/data/fcg251_boys_15-18.json",  label: "2025 // Boys 15-18",  shortLabel: "2025 Boys 15-18",  manuelName: "", year: 2025, category: "Boys 15-18",  roundDates: ["14 Jul", "15 Jul", "16 Jul"] as string[], series: "fcg" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg25/event/fcg251/contest/1/leaderboard.htm" },
@@ -128,7 +136,49 @@ export const BLUEGOLF_FILES = [
   { id: "jwgc26_b1314", url: "/data/jwgc261_boys_13-14.json", label: "2026 // Boys 13-14", shortLabel: "2026 Boys 13-14", manuelName: "", year: 2026, category: "Boys 13-14", series: "jwgc" as const, sourceUrl: "https://jwgc.bluegolf.com/bluegolf/jwgc26/event/jwgc261/contest/35/leaderboard.htm" },
   { id: "jwgc26_b1112", url: "/data/jwgc261_boys_11-12.json", label: "2026 // Boys 11-12", shortLabel: "2026 Boys 11-12", manuelName: "", year: 2026, category: "Boys 11-12", series: "jwgc" as const, sourceUrl: "https://jwgc.bluegolf.com/bluegolf/jwgc26/event/jwgc261/contest/31/leaderboard.htm" },
   { id: "jwgc26_b910",  url: "/data/jwgc261_boys_9-10.json",  label: "2026 // Boys 9-10",  shortLabel: "2026 Boys 9-10",  manuelName: "", year: 2026, category: "Boys 9-10",  series: "jwgc" as const, sourceUrl: "https://jwgc.bluegolf.com/bluegolf/jwgc26/event/jwgc261/contest/43/leaderboard.htm" },
+  /* FCG International 2026 (19th Annual, Pala Mesa Resort, Fallbrook CA, 29/06–03/07) — série fcgint. */
+  { id: "fcgi26_b1518", url: "/data/fcgint261_boys_15-18.json", label: "2026 // Boys 15-18", shortLabel: "2026 Boys 15-18", manuelName: "", year: 2026, category: "Boys 15-18", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/33/leaderboard.htm" },
+  { id: "fcgi26_b1314", url: "/data/fcgint261_boys_13-14.json", label: "2026 // Boys 13-14", shortLabel: "2026 Boys 13-14", manuelName: "", year: 2026, category: "Boys 13-14", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/5/leaderboard.htm" },
+  { id: "fcgi26_b1112", url: "/data/fcgint261_boys_11-12.json", label: "2026 // Boys 11-12", shortLabel: "2026 Boys 11-12", manuelName: "", year: 2026, category: "Boys 11-12", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/21/leaderboard.htm" },
+  { id: "fcgi26_b910", url: "/data/fcgint261_boys_9-10.json", label: "2026 // Boys 9-10", shortLabel: "2026 Boys 9-10", manuelName: "", year: 2026, category: "Boys 9-10", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/29/leaderboard.htm" },
+  { id: "fcgi26_b78", url: "/data/fcgint261_boys_7-8.json", label: "2026 // Boys 7-8", shortLabel: "2026 Boys 7-8", manuelName: "", year: 2026, category: "Boys 7-8", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/1/leaderboard.htm" },
+  { id: "fcgi26_g1518", url: "/data/fcgint261_girls_15-18.json", label: "2026 // Girls 15-18", shortLabel: "2026 Girls 15-18", manuelName: "", year: 2026, category: "Girls 15-18", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/25/leaderboard.htm" },
+  { id: "fcgi26_g1314", url: "/data/fcgint261_girls_13-14.json", label: "2026 // Girls 13-14", shortLabel: "2026 Girls 13-14", manuelName: "", year: 2026, category: "Girls 13-14", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/17/leaderboard.htm" },
+  { id: "fcgi26_g1112", url: "/data/fcgint261_girls_11-12.json", label: "2026 // Girls 11-12", shortLabel: "2026 Girls 11-12", manuelName: "", year: 2026, category: "Girls 11-12", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/37/leaderboard.htm" },
+  { id: "fcgi26_g910", url: "/data/fcgint261_girls_9-10.json", label: "2026 // Girls 9-10", shortLabel: "2026 Girls 9-10", manuelName: "", year: 2026, category: "Girls 9-10", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/13/leaderboard.htm" },
+  { id: "fcgi26_g78", url: "/data/fcgint261_girls_7-8.json", label: "2026 // Girls 7-8", shortLabel: "2026 Girls 7-8", manuelName: "", year: 2026, category: "Girls 7-8", series: "fcgint" as const, sourceUrl: "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg261/contest/9/leaderboard.htm" },
+
+  /* ── BJGT Classics 2026 (provas de um dia em Inglaterra; cada uma é uma prova à
+     parte — `event` = código BlueGolf, que o catálogo põe no id `bjgtcl:ano:evento`).
+     Recolhidas à mão a 08/12/2026 pelo Chrome dela (o site dá 403 a pedidos
+     automáticos); só o escalão do Emile Cuanalo. O 12-13 da BJGT é MISTO
+     (rapazes e raparigas); em St Ives (qualificação FCG/Uswing) é Boys 11-12.
+     Páginas originais em data-archive/bluegolf-html/. ── */
+  { id: "bjgtcl26_stives_b1112",  url: "/data/bjgtcl261_st-ives_boys_11-12.json",    label: "St Ives 2026 // Boys 11-12",  shortLabel: "St Ives Boys 11-12",  manuelName: "", year: 2026, category: "Boys 11-12", roundDates: ["29 Mar"] as string[], series: "bjgtcl" as const, event: "brjgt261",  sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt261/contest/5/leaderboard.htm" },
+  { id: "bjgtcl26_ashford_1213",  url: "/data/bjgtcl263_ashford-manor_12-13.json",   label: "Ashford Manor 2026 // 12-13", shortLabel: "Ashford Manor 12-13", manuelName: "", year: 2026, category: "12-13",      roundDates: ["31 Mar"] as string[], series: "bjgtcl" as const, event: "brjgt263",  sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt263/contest/7/leaderboard.htm" },
+  { id: "bjgtcl26_verulam_1213",  url: "/data/bjgtcl2622_verulam_12-13.json",        label: "Verulam 2026 // 12-13",       shortLabel: "Verulam 12-13",       manuelName: "", year: 2026, category: "12-13",      roundDates: ["2 Abr"] as string[],  series: "bjgtcl" as const, event: "brjgt2622", sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt2622/contest/13/leaderboard.htm" },
+  { id: "bjgtcl26_ely_1213",      url: "/data/bjgtcl264_ely-city_12-13.json",        label: "Ely City 2026 // 12-13",      shortLabel: "Ely City 12-13",      manuelName: "", year: 2026, category: "12-13",      roundDates: ["3 Mai"] as string[],  series: "bjgtcl" as const, event: "brjgt264",  sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt264/contest/7/leaderboard.htm" },
+  { id: "bjgtcl26_royston_1213",  url: "/data/bjgtcl2617_royston_12-13.json",        label: "Royston 2026 // 12-13",       shortLabel: "Royston 12-13",       manuelName: "", year: 2026, category: "12-13",      roundDates: ["27 Set"] as string[], series: "bjgtcl" as const, event: "brjgt2617", sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt2617/contest/13/leaderboard.htm" },
+  // FCG Callaway & Uswing JWC 2027 Qualifier — Farleigh GC (Orange), 27/10/2026 (15-18 Girls e 9-10 Boys sem inscritos).
+  { id: "bjgtcl26_farleigh_b1112", url: "/data/bjgtcl2627_farleigh_boys_11-12.json",  label: "Farleigh 2026 // Boys 11-12",  shortLabel: "Farleigh Boys 11-12",  manuelName: "", year: 2026, category: "Boys 11-12",  roundDates: ["27 Out"] as string[], series: "bjgtcl" as const, event: "brjgt2627", sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt2627/contest/9/leaderboard.htm" },
+  { id: "bjgtcl26_farleigh_g1112", url: "/data/bjgtcl2627_farleigh_girls_11-12.json", label: "Farleigh 2026 // Girls 11-12", shortLabel: "Farleigh Girls 11-12", manuelName: "", year: 2026, category: "Girls 11-12", roundDates: ["27 Out"] as string[], series: "bjgtcl" as const, event: "brjgt2627", sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt2627/contest/21/leaderboard.htm" },
+  { id: "bjgtcl26_farleigh_b1314", url: "/data/bjgtcl2627_farleigh_boys_13-14.json",  label: "Farleigh 2026 // Boys 13-14",  shortLabel: "Farleigh Boys 13-14",  manuelName: "", year: 2026, category: "Boys 13-14",  roundDates: ["27 Out"] as string[], series: "bjgtcl" as const, event: "brjgt2627", sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt2627/contest/17/leaderboard.htm" },
+  { id: "bjgtcl26_farleigh_g1314", url: "/data/bjgtcl2627_farleigh_girls_13-14.json", label: "Farleigh 2026 // Girls 13-14", shortLabel: "Farleigh Girls 13-14", manuelName: "", year: 2026, category: "Girls 13-14", roundDates: ["27 Out"] as string[], series: "bjgtcl" as const, event: "brjgt2627", sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt2627/contest/29/leaderboard.htm" },
+  { id: "bjgtcl26_farleigh_b1518", url: "/data/bjgtcl2627_farleigh_boys_15-18.json",  label: "Farleigh 2026 // Boys 15-18",  shortLabel: "Farleigh Boys 15-18",  manuelName: "", year: 2026, category: "Boys 15-18",  roundDates: ["27 Out"] as string[], series: "bjgtcl" as const, event: "brjgt2627", sourceUrl: "https://brjgt.bluegolf.com/bluegolf/brjgt26/event/brjgt2627/contest/1/leaderboard.htm" },
 ];
+
+/* ── Inscritos antes da prova (lista «Approved Players» da BlueGolf) ──
+   Um ficheiro por edição ainda por jogar, chave `{série}:{ano}` (a do catálogo).
+   Lido à mão pelo Chrome dela (o site dá 403 a pedidos automáticos). */
+export const BLUEGOLF_INSCRITOS: Record<string, string> = {
+  "bjgt:2027": "/data/bjgtinscritos_2027.json", // Daily Mail WJGC 2027 — Villa Padierna, 23–26/02/2027
+};
+export interface BlueGolfInscritosFile {
+  tournament: string; year: number; series: string; event: string; course?: string;
+  startDate?: string; endDate?: string; source: string;
+  acceptedList?: { url: string; published: string | null; total: number };
+  divisions: { category: string; accepted: { name: string; country: string; hometown?: string }[] }[];
+}
 
 /* ── Flags ── */
 

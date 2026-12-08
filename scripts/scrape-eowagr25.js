@@ -100,7 +100,7 @@ async function extractScorecard(page) {
       if (tds.length < 2) continue;
       const label = tds[0].textContent.trim().toLowerCase();
       const val = tds[1].textContent.trim();
-      if (label.includes("posi")) result.pos = parseInt(val, 10) || null;
+      if (label.includes("posi")) result.pos = parseInt(val.replace(/^T/i, ""), 10) || null; // «T4» (empate) → 4
       if (label.includes("resultado") || label.includes("result"))
         result.result = val;
       if (label.includes("tacada") || label.includes("stroke") || label.includes("total"))
