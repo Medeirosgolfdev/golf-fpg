@@ -46,7 +46,26 @@ export interface Prova {
   datasVarias?: boolean;
   /** O que a pesquisa dos internacionais diz da prova (docs/torneios-intl-2027). */
   fora?: Fora | null;
+  /** Sexos em que a prova se joga (só se sabe nas do EGR); sem isto, conta para os dois. */
+  sexos?: Sexo[] | null;
+  /** O que o EGR registou da edição de 2026 (provas do EGR que devem voltar em 2027). */
+  egr?: EgrProva | null;
+  /** Inscritos que o site já tem (lidos da FPG ou das Entry Lists): um quadro por código de torneio. */
+  inscritos?: Inscritos | null;
 }
+export interface Inscritos { total: number; quadros: { nome: string; tkey: string; data: string; n: number }[] }
+/** O quadro de uma inscrição pelo fim do nome: «… 2026 - U14» → «U14», «… — Raparigas» → «Raparigas»; sem nada, «Geral». */
+export function quadroDeInscricao(nome: string): string {
+  const m = /\s[-–—]\s*([^-–—]+)$/.exec(nome);
+  return m ? m[1].trim() : "Geral";
+}
+export type Sexo = "M" | "F";
+export interface EgrQuadro {
+  id: string; nome: string; idade: string | null; sexo: Sexo | null; cr: number | null; par: number | null; voltas: number | null;
+  jogadores: number | null; paises: number | null; pontos: number | null; pt: boolean; manuel: boolean; url: string | null;
+}
+export interface EgrProva { ano: number; ini: string; fim: string | null; campo: string | null; pais: string | null; quadros: EgrQuadro[] }
+export interface ProvasEgr { circuitos: Record<string, { nome: string }>; provas: Prova[]; juntar: { id: string; egr: EgrProva; sexos?: Sexo[] | null }[] }
 export interface DistanciaFora { ano: number; campo: string; escalao: string; tee: string | null; metros: number | null; jardas?: number | null; par: number | null; cr: number | null; slope: number | null; fonte: string }
 export interface HistoricoFora { ano: number; campo: string; escalao: string; vencedor: string; pais: string; score: number | string | null; toPar?: number | null; voltas: string | null; corte?: string | number | null; notas?: string | null; fonte: string }
 export interface PortuguesFora { ano: number; nome: string; posicao: string | number | null; score: number | string | null; escalao?: string; notas?: string }
@@ -57,7 +76,7 @@ export interface Fora {
   distancias: DistanciaFora[]; historico: HistoricoFora[]; portugueses: (PortuguesFora | string)[]; notas: string | null;
   wagr: { id: string; nome: string; ano: number; data: string; power: number; jogadores: number; nota?: string } | null;
 }
-export interface ProvasIntl { circuitos: Record<string, { nome: string }>; provas: Prova[]; juntar: { id: string; fora: Fora }[] }
+export interface ProvasIntl { circuitos: Record<string, { nome: string }>; provas: Prova[]; juntar: { id: string; fora: Fora }[]; inscritosPt?: Record<string, Inscritos> }
 
 /** As provas de Portugal com os internacionais: os circuitos novos, as provas novas e, nas que já
  *  existem (GJG em Portugal), a ficha da pesquisa. Sem internacionais, fica como estava. */
@@ -67,7 +86,21 @@ export function juntarInternacionais(D: ProvasData, I: ProvasIntl | null): Prova
   return {
     ...D,
     circuitos: { ...D.circuitos, ...I.circuitos },
-    provas: [...D.provas.map((p) => (fichas.has(p.id) ? { ...p, fora: fichas.get(p.id) } : p)), ...I.provas],
+    provas: [...D.provas.map((p) => {
+      const insc = I.inscritosPt?.[p.id];
+      return fichas.has(p.id) || insc ? { ...p, ...(fichas.has(p.id) ? { fora: fichas.get(p.id) } : {}), ...(insc ? { inscritos: insc } : {}) } : p;
+    }), ...I.provas],
+  };
+}
+/** As provas do EGR de 2026 (prováveis em 2027): as novas no circuito «egr»; nas que já existem
+ *  (as mesmas, noutra fonte), a edição de 2026 do EGR. Sem o ficheiro, fica como estava. */
+export function juntarEgr(D: ProvasData, E: ProvasEgr | null): ProvasData {
+  if (!E) return D;
+  const j = new Map(E.juntar.map((x) => [x.id, x]));
+  return {
+    ...D,
+    circuitos: { ...D.circuitos, ...E.circuitos },
+    provas: [...D.provas.map((p) => { const x = j.get(p.id); return x ? { ...p, egr: x.egr, sexos: p.sexos || x.sexos || null } : p; }), ...E.provas],
   };
 }
 export interface SexoTee { par: number[]; si: number[]; cr: number | null; slope: number | null; sdPar?: number | null }
@@ -209,11 +242,13 @@ export function ordenar<T>(rows: T[], key: keyof T | string, dir: "asc" | "desc"
 }
 
 /* ---------- filtro e ordem ---------- */
-export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null }
+export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null; sexo?: Sexo | null }
+/** A prova joga-se neste sexo (sem sexos conhecidos, joga-se nos dois). */
+export const jogaSexo = (p: Prova, sx: Sexo | null | undefined) => !sx || !p.sexos?.length || p.sexos.includes(sx);
 /** As provas do filtro, por data (as sem datas de 2027 no fim, pela data de 2026). A aberta por link fica sempre. */
 export function filtrarProvas(provas: Prova[], f: Filtro, hoje: string): Prova[] {
   return provas
-    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
+    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
     .slice()
     .sort((a, b) => chaveData(a).localeCompare(chaveData(b)) || a.nome.localeCompare(b.nome, "pt"));
 }
@@ -222,8 +257,8 @@ export const chaveData = (p: Prova) => p.ini || p.dataAprox || "9999-" + (p.data
 export const escolhidos = (escs: EscId[]): EscId[] => (escs.length ? ESC.filter((e) => escs.includes(e)) : ESC);
 
 /* ---------- o endereço ---------- */
-export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null }
-/** `?vista=&esc=&circ=&wagr=1&passadas=1&prova=&aba=&marca=` → estado (os mesmos nomes do PJA). */
+export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null }
+/** `?vista=&esc=&circ=&sexo=M|F&wagr=1&passadas=1&prova=&aba=&marca=` → estado (os mesmos nomes do PJA). */
 export function lerEndereco(q: URLSearchParams): Endereco {
   const v = q.get("vista");
   const aba = q.get("aba");
@@ -231,6 +266,7 @@ export function lerEndereco(q: URLSearchParams): Endereco {
     vista: v === "comparar" || v === "frequencia" ? v : "lista",
     esc: (q.get("esc") || "").split(",").filter((x): x is EscId => (ESC as string[]).includes(x)),
     circ: (q.get("circ") || "").split(",").filter(Boolean),
+    sexo: q.get("sexo") === "M" || q.get("sexo") === "F" ? (q.get("sexo") as Sexo) : null,
     wagr: q.get("wagr") === "1",
     passadas: q.get("passadas") === "1",
     prova: q.get("prova") || null,
@@ -244,6 +280,7 @@ export function escreverEndereco(e: Endereco): URLSearchParams {
   if (e.vista !== "lista") q.set("vista", e.vista);
   if (e.esc.length) q.set("esc", ESC.filter((x) => e.esc.includes(x)).join(","));
   if (e.circ.length) q.set("circ", e.circ.join(","));
+  if (e.sexo) q.set("sexo", e.sexo);
   if (e.wagr) q.set("wagr", "1");
   if (e.passadas) q.set("passadas", "1");
   if (e.prova && e.vista === "lista") {

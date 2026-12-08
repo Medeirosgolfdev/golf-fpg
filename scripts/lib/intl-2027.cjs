@@ -65,7 +65,7 @@ const META = [
   [/^Grand Prix Jeunes Majeur U14/, "eu14", "2027-03-20", false, "FFG Grand Prix Jeunes Majeur U14 (4/ano)", "U14", "Aberto a estrangeiros no papel (índice ≤ 10,4), mas a lista faz-se pelo Mérite Jeunes francês: sem lugar no Mérite fica-se no fim da lista de espera. Datas de 2027 por publicar (visto a 11/11/2026)."],
   [/^JGT — Junior Golf Tour/, "eu14", "2027-01-02", true, "JGT — Junior Golf Tour (Tunísia e Europa)", "U14 (campo fraco)"],
   [/^Austrian Girls & Boys/, "eu14", "2027-07-23", true, "Austrian Girls & Boys U10–U21", "U14"],
-  [/^Quinta do Lago Junior Open/, "pt", "2026-12-27", false, "Quinta do Lago Junior Open", "U14", "Datas por confirmar. 11 rivais estrangeiros do Manuel jogaram-no em 2025–26."],
+  [/^Quinta do Lago Junior Open/, "pt", "2026-12-27", true, "Quinta do Lago Junior Open", "U14", "11 rivais estrangeiros do Manuel jogaram-no em 2025–26."],
   [/^BJGT European Open Italy/, "eu14", "2027-07-27", true, "BJGT European Open Italy", "Boys 12-13 (idade a 24/06)"],
   [/^Srixon Winter Open/, "eu14", "2027-03-15", false, "Srixon Winter Open (Múrcia)", "Sem U14 (quadro único)", "Quadro único para nascidos 2007–13 com HCP ≤ 3,0 — não tem U14; confirmar se 2014 entra em 2027."],
   [/^Latvian Junior Open/, "eu14", "2027-06-28", true, "Latvian / Lithuanian Junior Open", "U16 (sem quadro U14)", "Não há quadro U14: o Manuel jogaria U16."],

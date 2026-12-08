@@ -12,6 +12,11 @@
  * - Uma ficha que é a MESMA prova que uma de `pja-provas-2027.json` (GJG em Portugal) não entra
  *   como prova nova: vai em `juntar` e a página junta a ficha à prova que já lá está.
  *
+ * - Inscrições: se o site já tem os inscritos da prova (`fpg-admissions-draws.json`: lidos da FPG ou
+ *   copiados à mão das Entry Lists), a prova está CONFIRMADA — as datas são as da inscrição (nunca
+ *   «por confirmar») e o cartão liga à página de cada quadro (/FPG/torneio/ccode-tcode) com o nº de
+ *   inscritos (`inscritos`). Casa-se pelo nome (sem ano nem escalão) e a data a ±60 dias da META.
+ *
  * À mão: node scripts/build-provas-intl.js
  */
 const path = require("path");
@@ -58,14 +63,38 @@ function elegibilidade(e) {
   return { quem: e.idade || e.idades || null, formato: formato || null, inscricao: e.entrada || null, preco: e.preco || null, regras: regras.length ? regras : null };
 }
 
+/** «Quinta do Lago Junior Open 2026 - U12» → a chave do nome da prova (sem ano nem quadro). */
+const chaveProva = (s) => chaveNome(String(s).replace(/\bInt\./g, "International").replace(/\s+[-–—]\s+[^-–—]*$/, "").replace(/\b20\d\d\b/g, ""));
+/** Os quadros com inscritos no site desta prova (mesmo nome, data a ±60 dias da referência). */
+function inscritosDe(t, adm, folga = 60) {
+  const k = chaveProva(t.curto);
+  const qs = adm.filter((a) => a.date && a.admissions && (a.admissions.players || []).length
+    && Math.abs(dias(a.date, t.data) - 1) <= folga && chaveProva(a.name) === k);
+  if (!qs.length) return null;
+  // O mesmo quadro em dois códigos (o provisório com a Entry List e o da FPG com parte dela): fica o maior.
+  const porNome = new Map();
+  for (const a of qs) {
+    const q = { nome: a.name, tkey: a.ccode + "-" + a.tcode, data: a.date, n: (a.admissions.players || []).filter((p) => p.status !== "desistente").length };
+    const k = a.name.trim().toLowerCase();
+    if (!porNome.has(k) || porNome.get(k).n < q.n) porNome.set(k, q);
+  }
+  const quadros = [...porNome.values()].sort((a, b) => a.nome.localeCompare(b.nome));
+  return { total: quadros.reduce((s, q) => s + q.n, 0), quadros, ini: quadros.map((q) => q.data).sort()[0] };
+}
+
 function main() {
   const fichas = fichasComMeta();
+  const admJ = JSON.parse(fs.readFileSync(path.join(DATA, "fpg-admissions-draws.json"), "utf8"));
+  const adm = Array.isArray(admJ) ? admJ : Object.values(admJ.tournaments || admJ);
   const pja = JSON.parse(fs.readFileSync(path.join(DATA, "pja-provas-2027.json"), "utf8"));
   const provas = [], juntar = [];
   for (const t of fichas) {
-    const ds = t.conf ? lerDatas(t.datas2027) : null;
-    const ini = t.conf ? (ds ? ds.ini : t.data) : null;
-    const fim = t.conf ? (ds ? ds.fim : t.data) : null;
+    const insc = inscritosDe(t, adm);
+    const conf = t.conf || !!insc;
+    let ds = conf ? lerDatas(t.datas2027) : null;
+    if (insc && ds && ds.ini !== insc.ini) ds = null; // o texto é de outra edição: manda a inscrição
+    const ini = insc ? insc.ini : conf ? (ds ? ds.ini : t.data) : null;
+    const fim = ds ? ds.fim : ini;
     const wagr = t.wagr || null;
     const fora = {
       grupo: t.grupo, pais: t.pais, nomeCompleto: t.nome, datasTexto: t.datas2027 || null, campoTexto: t.campo,
@@ -89,18 +118,29 @@ function main() {
       quem: el.quem || null, nivel: null, nivelNota: null, classificacoes: null, formato: el.formato || null,
       preco: el.preco || null, precoCurto: null, inscricao: el.inscricao || null, regras: el.regras || null, condicoesFicha: null, aviso: t.aviso,
       marcas: null, marcasFonte: null, marcasFonteCurta: null, anterior: null, aoVivo: null,
-      semDatas: !ini, dataAprox: ini ? null : t.data, datasVarias: !!(ini && !ds),
+      semDatas: !ini, dataAprox: ini ? null : t.data, datasVarias: !!(ini && !ds && !insc),
+      inscritos: insc ? { total: insc.total, quadros: insc.quadros } : null,
       fora,
     });
+  }
+  // As provas de Portugal (PJT, Castro Marim…) com inscritos no site: a página liga-lhes a lista.
+  const inscritosPt = {};
+  for (const p of pja.provas) {
+    const i = p.ini && inscritosDe({ curto: p.nome, data: p.ini }, adm, 3);
+    if (i) inscritosPt[p.id] = { total: i.total, quadros: i.quadros };
+  }
+  for (const p of provas) if (!p.inscritos && p.ini) {
+    const i = inscritosDe({ curto: p.nome, data: p.ini }, adm, 3);
+    if (i) p.inscritos = { total: i.total, quadros: i.quadros };
   }
   const out = {
     _gerado: "scripts/build-provas-intl.js",
     _fonte: "docs/torneios-intl-2027/fichas.json + scripts/lib/intl-2027.cjs",
     circuitos: Object.fromEntries(Object.entries(GRUPOS).filter(([g]) => g !== "gjg").map(([g, nome]) => [circDe(g), { nome }])),
-    provas, juntar,
+    provas, juntar, inscritosPt,
   };
   writeJsonGuarded(OUT_FILE, out);
-  console.log(`[provas-intl] ${provas.length} provas novas · ${juntar.length} juntas às de Portugal (${juntar.map((j) => j.id).join(", ")})`);
+  console.log(`[provas-intl] ${provas.length} provas novas · ${juntar.length} juntas às de Portugal · inscritos no site: ${[...provas.filter((p) => p.inscritos).map((p) => p.id), ...Object.keys(inscritosPt)].join(", ")}`);
 }
 
 if (require.main === module) {

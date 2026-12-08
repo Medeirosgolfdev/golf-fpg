@@ -34,3 +34,13 @@ node docs/torneios-intl-2027/build.cjs && node scripts/build-provas-intl.js
 ```
 
 O teste `scripts/build-provas-intl.test.js` falha se o JSON ficar atrás das fichas.
+
+**Prova com inscritos no site nunca fica «por confirmar»** (Mariana, 08/12/2026, sobre o Quinta do Lago Junior Open
+— 86 inscritos e o calendário dizia «datas por confirmar»): o `build-provas-intl.js` lê o `fpg-admissions-draws.json`
+e, quando a prova lá está (nome sem ano nem quadro, data a ±60 dias), as datas são as da inscrição e o cartão liga a
+cada quadro (`/FPG/torneio/ccode-tcode`) com o nº de inscritos. Faz o mesmo às provas de Portugal (`inscritosPt`:
+PJT, Castro Marim). Depois de copiar uma Entry List nova, voltar a correr os dois scripts.
+
+Depois destes, `node scripts/build-provas-egr.js` acrescenta as provas júnior do EGR jogadas em 2026 (circuito «EGR
+(provável em 2027)», mês provável com «≈»); as que são a mesma prova de uma ficha (nome + data ±10 dias, nunca com
+escalões diferentes no nome) não se repetem — a ficha ganha os quadros do EGR.

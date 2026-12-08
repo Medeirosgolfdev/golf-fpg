@@ -13,13 +13,14 @@ import { fmtDateSpan, fmtDateTime, fmtMonthYear, fmtSD } from "../../utils/forma
 import { soma } from "../../utils/mathUtils";
 import {
   ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
-  marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
+  marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, quadroDeInscricao, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
   type AbaCampo, type Campo, type EscId, type JogadorPja, type LinhaRes, type Prova, type Referencia,
   type ResultadosProva, type TeeCampo,
 } from "../../data/provas/provasModel";
 import { EscP, Links, Lnk, MarcaP, NoveP, TabelaOrd, VoltasPill, WagrProva } from "./pecas";
 import CopiarLink from "./CopiarLink";
 import { ForaAnalise } from "./ProvaFora";
+import { EgrAnalise } from "./ProvaEgr";
 
 export interface CalcDrive { drive: string; segunda: string; setDrive: (v: string) => void; setSegunda: (v: string) => void }
 
@@ -30,6 +31,7 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
   const links = [<Lnk key="p" url={p.link}>{p.linkRotulo || "Página da prova"}</Lnk>];
   if (p.regulamento) links.push(<Lnk key="r" url={p.regulamento.url}>{p.regulamento.rotulo || "Regulamento"}</Lnk>);
   else links.push(<span key="r"><span className="muted">Regulamento de {ano} por publicar</span>{p.refRegulamento && <> <Lnk url={p.refRegulamento.url}>{p.refRegulamento.rotulo}</Lnk></>}</span>);
+  for (const q of p.inscritos?.quadros || []) links.push(<Link key={q.tkey} to={"/FPG/torneio/" + q.tkey}>📝 {p.inscritos!.quadros.length > 1 ? quadroDeInscricao(q.nome) + ": " : ""}{q.n} inscritos</Link>);
   for (const l of p.links || []) links.push(<Lnk key={l.url} url={l.url}>{l.rotulo}</Lnk>);
   links.push(<CopiarLink key="c" texto="🔗 Copiar o link desta prova" className="pv-copiar-prova" />);
 
@@ -40,10 +42,10 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
     : p.circ === "dc" && p.buracos === 9 ? <KpiCard size="sm" label="Formato" value={<span className="pv-kpi-val"><HoleBadge hc={9} /> 9 buracos</span>} sub="como no torneio anterior neste campo · ver abaixo" />
     : p.circ === "dc" && p.buracos === 18 ? <KpiCard size="sm" label="Formato" value={<span className="pv-kpi-val"><HoleBadge hc={18} /> 18 buracos</span>} sub="Termos 2027 (Sub 10: 9)" />
     : p.circ === "dc" ? <KpiCard size="sm" label="Formato" value="9 ou 18 buracos" sub="Termos 2027 · ver abaixo" />
-    : p.fora ? <KpiCard size="sm" label="Formato" value={p.dias ? p.dias + (p.dias === 1 ? " dia" : " dias") : "Por publicar"} sub="ver a ficha abaixo" />
+    : p.fora || p.egr ? <KpiCard size="sm" label="Formato" value={p.dias ? p.dias + (p.dias === 1 ? " dia" : " dias") : "Por publicar"} sub="ver a ficha abaixo" />
     : <KpiCard size="sm" label="Formato" value={p.dias + (p.dias === 1 ? " dia" : " dias")} sub="calendário geral da FPG · formato por publicar" />;
   // Internacional sem campo nem marcas: as distâncias e o resto vêm da ficha da pesquisa.
-  const soFicha = !!p.fora && !campo && ESC.every((e) => !marcaDe(p, e));
+  const soFicha = !!(p.fora || p.egr) && !campo && ESC.every((e) => !marcaDe(p, e));
   const info = ([["Formato", p.formato], ["Preço", p.preco], ["Quem pode jogar", p.quem], ["Classificações", p.classificacoes], ["Inscrição", p.inscricao]] as const).filter(([, v]) => v);
 
   return (
@@ -53,6 +55,7 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
       {res && <Resultados p={p} r={res} hoje={hoje} />}
       {notaWAGR(p) && <p className="pv-nota"><WagrProva p={p} /> {notaWAGR(p)}</p>}
       {p.fora && <ForaAnalise f={p.fora} comDatas={!!(p.semDatas || p.datasVarias || p.fora.datasTexto)} />}
+      {p.egr && <EgrAnalise e={p.egr} />}
       {((p.regulamento?.ano && p.regulamento.ano < 2027) || p.refRegulamento) && <p className="pv-nota">Os textos abaixo vêm dos Termos de Competição de 2026; os de 2027 ainda não foram publicados.</p>}
       <div className="kpi-row pv-kpis">
         {p.semDatas || !p.ini

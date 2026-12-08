@@ -16,6 +16,19 @@ describe("build-provas-intl", () => {
   it("o nome para juntar ignora o ano, o «GJG» e os parênteses", () => {
     expect(chaveNome("GJG Madeira Juniors International 2027")).toBe(chaveNome("GJG Madeira Juniors International"));
   });
+  it("prova com inscritos no site nunca fica «por confirmar» (Quinta do Lago Junior Open 2026: 27–29 Dez)", () => {
+    const out = JSON.parse(lerDadoPublico("provas-intl-2027.json"));
+    const adm = JSON.parse(lerDadoPublico("fpg-admissions-draws.json"));
+    const qdl = out.provas.find((p) => p.id === "intl-quinta-do-lago-junior-open");
+    expect(qdl).toMatchObject({ ini: "2026-12-27", fim: "2026-12-29", semDatas: false });
+    expect(qdl.aviso || "").not.toMatch(/por confirmar/i);
+    const tk = new Set((Array.isArray(adm) ? adm : Object.values(adm.tournaments || adm)).map((a) => a.ccode + "-" + a.tcode));
+    for (const p of [...out.provas.filter((x) => x.inscritos), ...Object.values(out.inscritosPt || {}).map((inscritos) => ({ inscritos }))]) {
+      expect(p.inscritos.total).toBeGreaterThan(0);
+      for (const q of p.inscritos.quadros) expect(tk.has(q.tkey), q.tkey).toBe(true);
+    }
+    expect(Object.keys(out.inscritosPt)).toContain("pjt-2026-12-04-morgado-international-junior-classic");
+  });
   it("o ficheiro gerado está em dia com as fichas: cada ficha é uma prova ou junta-se a uma de Portugal", () => {
     const out = JSON.parse(lerDadoPublico("provas-intl-2027.json"));
     const pja = JSON.parse(lerDadoPublico("pja-provas-2027.json"));

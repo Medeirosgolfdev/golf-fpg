@@ -14,6 +14,7 @@ import {
 import { CircChip, CircNome, EscP, MarcaP, NivelRN, NoveP, QuadroRN, TabelaOrd, VoltasPill, WagrProva } from "./pecas";
 import ProvaAnalise, { type CalcDrive } from "./ProvaAnalise";
 import { ForaResumo } from "./ProvaFora";
+import { EgrResumo } from "./ProvaEgr";
 
 export interface ListaProps {
   D: ProvasData; ps: Prova[]; av: AoVivo | null; hoje: string; ano: number; escs: EscId[]; comRN: boolean;
@@ -69,10 +70,12 @@ function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, 
             <VoltasPill n={p.semDatas ? p.voltas2026 : p.voltas} />
             <span className="pv-local">{p.local}{p.regiao ? " · " + p.regiao : ""}</span>
           </span>
-          {precoDe(p) && <span className="pv-resumo">{precoDe(p)}</span>}
+          {(precoDe(p) || p.inscritos) && <span className="pv-resumo">{[precoDe(p), p.inscritos && "📝 " + p.inscritos.total + " inscritos"].filter(Boolean).join(" · ")}</span>}
           {res && <ResumoRes p={p} r={res} hoje={hoje} />}
         </span>
-        <span className="pv-escs">{p.fora && !p.campo && ESC.every((e) => !marcaDe(p, e)) ? <ForaResumo f={p.fora} /> : <EscalaoMarcas D={D} p={p} escs={escs} />}</span>
+        <span className="pv-escs">{p.fora && !p.campo && ESC.every((e) => !marcaDe(p, e)) ? <ForaResumo f={p.fora} />
+          : p.egr && !p.campo && ESC.every((e) => !marcaDe(p, e)) ? <EgrResumo e={p.egr} />
+          : <EscalaoMarcas D={D} p={p} escs={escs} />}</span>
         <span className="pv-seta">{eAberta ? "▾" : "▸"}</span>
       </button>
       {eAberta && <ProvaAnalise p={p} campo={campo} ano={ano} escs={escs} res={res} hoje={hoje} aba={aba} setAba={setAba} marca={marca} setMarca={setMarca} calc={calc} />}

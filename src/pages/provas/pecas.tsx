@@ -14,7 +14,7 @@ import {
   type EscId, type Marca, type Prova, type RankingNacional,
 } from "../../data/provas/provasModel";
 
-const CIRC_CONHECIDOS = new Set(["dt", "dc", "cpg", "rn", "nac", "pja", "gjg", "pjt", "intl", "f-eu14", "f-u16", "f-usk", "f-usa", "f-pt"]);
+const CIRC_CONHECIDOS = new Set(["dt", "dc", "cpg", "rn", "nac", "pja", "gjg", "pjt", "intl", "f-eu14", "f-u16", "f-usk", "f-usa", "f-pt", "egr"]);
 /** Nome do circuito na cor dele (.pv-circ-dt…). */
 export function CircNome({ circ, nome }: { circ: string; nome: string }) {
   return <span className={"pv-circ pv-circ-" + (CIRC_CONHECIDOS.has(circ) ? circ : "x")}>{nome}</span>;

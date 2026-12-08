@@ -2,8 +2,7 @@ import { describe, expect, it } from "vitest";
 import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import {
   atacarDefender, escreverEndereco, faltaAoGreen, filtrarProvas, fmtTP, lerEndereco, metrosDaMarca, precoCurto,
-  resultadosDaProva, resumoDistancias, wagrPill, type AoVivo, type Prova, type ProvasData,
-} from "../provasModel";
+  resultadosDaProva, resumoDistancias, wagrPill, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
 
 describe("provasModel — contas", () => {
   it("precoCurto", () => {
@@ -34,6 +33,12 @@ describe("provasModel — contas", () => {
     expect(escreverEndereco(e).toString()).toBe("esc=sub12%2Csub14&circ=dt&wagr=1&prova=abc&aba=refs&marca=Brancas");
     // A prova só fica no endereço na vista do calendário.
     expect(escreverEndereco({ ...e, vista: "comparar" }).has("prova")).toBe(false);
+    expect(lerEndereco(new URLSearchParams("sexo=F")).sexo).toBe("F");
+    expect(quadroDeInscricao("Quinta do Lago Junior Open 2026 - U14")).toBe("U14");
+    expect(quadroDeInscricao("2nd Castro Marim Portuguese Int. U14 Championship — Raparigas")).toBe("Raparigas");
+    expect(quadroDeInscricao("2nd Castro Marim Portuguese Int. U14 Championship")).toBe("Geral");
+    expect(lerEndereco(new URLSearchParams("sexo=x")).sexo).toBeNull();
+    expect(escreverEndereco({ ...e, sexo: "M" }).get("sexo")).toBe("M");
   });
 });
 
