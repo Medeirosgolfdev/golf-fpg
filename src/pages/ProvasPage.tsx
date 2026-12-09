@@ -18,7 +18,7 @@ import LoadingState from "../ui/LoadingState";
 import ErrorState from "../ui/ErrorState";
 import { todayIso } from "../utils/format";
 import {
-  ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco,
+  ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco, semData2027,
   juntarInternacionais, juntarEgr, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
 } from "../data/provas/provasModel";
 import { Comparar, Frequencia, Lista } from "./provas/ProvasVistas";
@@ -57,7 +57,7 @@ export default function ProvasPage() {
   const setEscs = (escs: EscId[]) => { setGuard((g) => ({ ...g, escs })); mudar({ esc: escs, marca: null }); };
 
   const hoje = todayIso();
-  const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ, wagr: e.wagr, passadas: e.passadas, aberta: e.prova, sexo: e.sexo }, hoje) : []), [D, e, hoje]);
+  const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ, wagr: e.wagr, passadas: e.passadas, aberta: e.prova, sexo: e.sexo, semData: e.semData }, hoje) : []), [D, e, hoje]);
 
   if ((loading || loadingI || loadingE) && !D) return <div className="pv-pagina"><LoadingState message="A carregar as provas…" /></div>;
   if (error || !D) return <div className="pv-pagina"><ErrorState message="Não foi possível carregar as provas." detail={error} /></div>;
@@ -76,10 +76,11 @@ export default function ProvasPage() {
   return (
     <div className="pv-pagina">
       <p className="pv-intro">Provas de {ANO} para jovens: em Portugal (Drive Tour, Drive Challenge, circuitos e campeonatos da Federação, os torneios do PJA,
-        Global Junior Golf e Portugal Junior Tour) e os internacionais júnior (Sub-14 e Sub-16/18 na Europa, US Kids, EUA, Global Junior Golf) e as provas júnior do European Golf Rankings de 2026, que devem voltar em 2027.
+        Global Junior Golf e Portugal Junior Tour) e os internacionais júnior (Sub-14 e Sub-16/18 na Europa, US Kids, EUA, Global Junior Golf) e as provas júnior do European Golf Rankings.
         Em cada prova: datas, formato, preço, quem pode jogar, a marca e a distância de cada escalão e a análise do campo; nos internacionais, o escalão do
         Manuel em {ANO} (nas do EGR, os quadros de 2026), as distâncias e o histórico das edições anteriores e os portugueses que lá jogaram. Onde o regulamento de {ANO} ainda não saiu,
-        indica-se de que ano é a informação; as datas por confirmar aparecem no mês provável, com «≈».</p>
+        indica-se de que ano é a informação. O calendário só mostra provas com a data de {ANO} publicada pelo organizador (a fonte está em cada prova);
+        as que ainda não a têm ficam numa lista à parte, com a data de 2026 dita como tal.</p>
       <FilterPillRow<EscId> label="Escalão:" items={ESC.map((k) => ({ key: k, label: ESC_NOME[k] }))} active={e.esc} onChange={setEscs} />
       <FilterPillRow<string> label="Provas:" allLabel="Todas" items={circs.map(([k, c]) => ({ key: k, label: c.nome }))} active={e.circ} onChange={(circ) => mudar({ circ })} />
       <FilterPillRow<Sexo> label="Sexo:" allLabel="Os dois" single items={[{ key: "M", label: "Rapazes" }, { key: "F", label: "Raparigas" }]}
@@ -87,6 +88,7 @@ export default function ProvasPage() {
       <div className="filter-pill-row">
         <span className="fs-11 muted shrink-0">Mostrar:</span>
         <ToggleChip checked={e.wagr} onChange={(wagr) => mudar({ wagr })} label={`🌍 Só as que contam para o WAGR (${D.provas.filter(contaWAGR).length})`} />
+        <ToggleChip checked={!!e.semData} onChange={(semData) => mudar({ semData })} label={`❔ Mostrar as sem data de ${ANO} (${D.provas.filter(semData2027).length})`} />
         <ToggleChip checked={!e.passadas} onChange={(v) => mudar({ passadas: !v })} label={`🗓️ Ocultar as já decorridas (${D.provas.filter((p) => jaDecorreu(p, hoje)).length})`} />
       </div>
       <div className="pv-barra-vista">

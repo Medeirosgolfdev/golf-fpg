@@ -12,7 +12,8 @@ const D = juntarEgr(
   JSON.parse(lerDadoPublico("provas-egr-2027.json")) as ProvasEgr);
 const av = JSON.parse(lerDadoPublico("resultados-ao-vivo.json")) as AoVivo;
 const hoje = "2026-12-08";
-const ps = filtrarProvas(D.provas, { escs: [], circs: [], wagr: false, passadas: true, aberta: null }, hoje);
+// Com as «sem data de 2027» (o filtro da página esconde-as por omissão).
+const ps = filtrarProvas(D.provas, { escs: [], circs: [], wagr: false, passadas: true, aberta: null, semData: true }, hoje);
 const calc = { drive: "200", segunda: "150", setDrive: () => {}, setSegunda: () => {} };
 const desenhar = (el: React.ReactElement) => renderToStaticMarkup(<MemoryRouter>{el}</MemoryRouter>);
 
@@ -41,7 +42,7 @@ describe("/provas — desenho com os dados reais", () => {
     const h = desenhar(<Lista D={D} ps={intl} av={av} hoje={hoje} ano={2027} escs={[]} comRN={false} aberta={null} abrir={() => {}}
       aba="buracos" setAba={() => {}} marca={null} setMarca={() => {}} calc={calc} />);
     expect(h).toContain("Manuel em 2027");
-    expect(h).toContain("por confirmar");
+    expect(h).toContain("por publicar");
   });
   it("as do EGR entram no calendário, com os quadros de 2026", () => {
     const egr = ps.filter((p) => p.circ === "egr");
@@ -51,7 +52,7 @@ describe("/provas — desenho com os dados reais", () => {
     expect(h).toContain("EGR 2026");
     expect(h).toContain("pv-circ-egr");
     // Só rapazes: sai quem só tem quadros de raparigas, fica quem não diz o sexo.
-    const so = filtrarProvas(D.provas, { escs: [], circs: [], wagr: false, passadas: true, aberta: null, sexo: "M" }, hoje);
+    const so = filtrarProvas(D.provas, { escs: [], circs: [], wagr: false, passadas: true, aberta: null, sexo: "M", semData: true }, hoje);
     expect(so.length).toBeLessThan(ps.length);
     expect(so.every((p) => !p.sexos?.length || p.sexos.includes("M"))).toBe(true);
     expect(so.filter((p) => !p.sexos?.length).length).toBe(ps.filter((p) => !p.sexos?.length).length);

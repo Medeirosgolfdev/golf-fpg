@@ -6,8 +6,10 @@
  *
  * - O EGR tem um evento por quadro (U14 rapazes, U16 raparigas…): os quadros com o mesmo campo e
  *   o mesmo dia de início são UMA prova.
- * - Datas de 2027: não se sabem. A prova vai para o mês provável, com `dataAprox` = o mesmo dia da
- *   semana 52 semanas depois da edição de 2026, e fica `semDatas`. Nunca se inventa data certa.
+ * - Datas de 2027: só as lidas numa página do organizador ou da federação
+ *   (`scripts/provas-pesquisa-2027.json`, aplicadas por `lib/provas-pesquisa.cjs`). Sem ela a prova
+ *   fica `semDatas` e a página mostra-a numa lista à parte, com a data de 2026 dita como tal
+ *   (`dataAprox` só serve para a casar com as que já existem). Nunca se inventa data.
  * - Uma prova que já está na /provas (ficha dos internacionais ou prova de Portugal) não entra
  *   outra vez: vai em `juntar` com o id dela, e a página junta-lhe os quadros do EGR.
  *   Casa-se por nome (palavras significativas em comum) e data (a edição de 2026 a ±10 dias do
@@ -18,6 +20,7 @@
 const path = require("path");
 const fs = require("fs");
 const { writeJsonGuarded } = require("./lib/shrink-guard.js");
+const { aplicarPesquisa } = require("./lib/provas-pesquisa.cjs");
 
 const DATA = path.join(__dirname, "..", "public", "data");
 const OUT_FILE = path.join(DATA, "provas-egr-2027.json");
@@ -111,11 +114,20 @@ function main() {
       egr,
     });
   }
+  const idsVistos = new Set();
   const out = {
     _gerado: "scripts/build-provas-egr.js",
     _fonte: "public/data/egr/egr-events-list.json (edições de " + ANO + ")",
-    circuitos: { egr: { nome: "EGR (provável em 2027)" } },
-    provas: provas.sort((a, b) => a.dataAprox.localeCompare(b.dataAprox)),
+    circuitos: { egr: { nome: "EGR" } },
+    // A pesquisa de datas e links (scripts/provas-pesquisa-2027.json): com a data de 2027 lida numa
+    // página, a prova entra no calendário; sem ela fica «sem data de 2027» (lista à parte).
+    provas: provas.sort((a, b) => a.dataAprox.localeCompare(b.dataAprox)).map((p) => {
+      // A mesma prova no mesmo dia em dois campos (rapazes num, raparigas noutro): o id tem de ser único.
+      const base = p.id;
+      if (idsVistos.has(base)) p = { ...p, id: base + "-" + slug(p.local) };
+      idsVistos.add(p.id);
+      return aplicarPesquisa(p, undefined, base);
+    }).filter(Boolean),
     juntar,
   };
   writeJsonGuarded(OUT_FILE, out);

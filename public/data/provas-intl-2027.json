@@ -26,9 +26,9 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2026-10-01",
-      "fim": "2026-10-01",
-      "dias": 1,
+      "ini": null,
+      "fim": null,
+      "dias": null,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
@@ -69,9 +69,9 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": false,
+      "semDatas": true,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "gjg",
@@ -87,6 +87,12 @@
         "portugueses": [],
         "notas": "WAGR/JGR: os resultados seguem para o WAGR, Junior Golf Scoreboard (JGS, só até 18 anos) e Junior Golf Hub (JGR) um dia após a última volta; a GJG não garante que um ranking se aplique (cada ranking tem mínimos de campo). Regra U14: os 14 \"jogam de tees diferentes e não são elegíveis para o WAGR\", salvo se a comissão os puser nos mesmos tees do quadro geral; só recebem pontos GJG OoM quando jogam dos tees do escalão geral. Em provas co-sancionadas (23golfleague) não há rankings separados por escalão. Nas provas PT 2027 os U14 rapazes jogam os MESMOS tees (brancas) do quadro geral → elegíveis para WAGR/OoM; na Season Kickoff (Flamingos) os U14 rapazes jogam amarelas e ficam fora do WAGR/OoM. O GJG publica par mas não distâncias nos resultados; os metros abaixo vêm das fichas de prova e dos scorecards dos campos.",
         "wagr": null
+      },
+      "data2026": "2026-10-01",
+      "verificado": {
+        "url": "https://globaljuniorgolflive.com/tour-calendar/list/",
+        "em": "2026-12-08",
+        "nota": "É um circuito de várias provas, não uma prova com uma data: as datas de cada etapa estão no calendário do circuito."
       }
     },
     {
@@ -96,31 +102,27 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2026-12-05",
-      "fim": "2026-12-05",
-      "dias": 1,
+      "ini": "2027-03-24",
+      "fim": "2027-03-26",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Santa Clara Golf Club (Marbella) · La Cala Resort — Campo Asia (Mijas) · La Cañada Golf Club (Sotogrande/San Roque)",
+      "local": "La Cañada Golf Club, Sotogrande (La Cañada Challenge 2027)",
       "regiao": "Espanha",
-      "link": "https://www.snowygolf.com/calendar",
-      "linkRotulo": "Snowy Golf — calendário",
+      "link": "https://snowygolf.com/la-canada-challenge-2027",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
         {
+          "url": "https://www.snowygolf.com/calendar",
+          "rotulo": "Snowy Golf — calendário"
+        },
+        {
           "url": "https://snowygolf.com/santa-clara-masters-2026",
           "rotulo": "Santa Clara Masters 2026 (inscrição)"
-        },
-        {
-          "url": "https://snowygolf.com/la-cala-resort-campo-asia-2027",
-          "rotulo": "La Cala Resort, Campo Asia 2027 (inscrição)"
-        },
-        {
-          "url": "https://snowygolf.com/la-canada-challenge-2027",
-          "rotulo": "La Cañada Challenge 2027 (inscrição)"
         },
         {
           "url": "https://snowygolf.com/la-canada-challenge-2026",
@@ -133,10 +135,6 @@
         {
           "url": "https://snowygolf.com/elite-junior-golf-tournaments",
           "rotulo": "Regras gerais dos torneios elite (WAGR/EGR)"
-        },
-        {
-          "url": "https://snowygolf.com/santa-clara-golf-club#/competition/4716310/leaderboard",
-          "rotulo": "2024 — Santa Clara, resultados (GolfBox 4716310, via snowygolf.com)"
         },
         {
           "url": "https://www.europeangolfrankings.com/events/12590",
@@ -175,7 +173,7 @@
       "aoVivo": null,
       "semDatas": false,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "eu14",
@@ -294,6 +292,12 @@
           "jogadores": 5,
           "nota": "La Cañada; Santa Clara 2025 tinha 15.9"
         }
+      },
+      "datasFonte": {
+        "url": "https://snowygolf.com/la-canada-challenge-2027",
+        "citacao": "La Cañada Challenge — 24, 25, & 26 March, 2027 — La Cañada Golf Club, Sotogrande",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -312,7 +316,7 @@
       "campo": null,
       "local": "Quinta do Lago — Laranjal",
       "regiao": "Portugal",
-      "link": "https://shop.quintadolago.com",
+      "link": "https://shop.quintadolago.com/collections/events/products/quinta-do-lago-junior-open-2026",
       "linkRotulo": "Inscrições (loja Quinta do Lago)",
       "regulamento": null,
       "refRegulamento": null,
@@ -637,6 +641,12 @@
           "power": 37.3656,
           "jogadores": 8
         }
+      },
+      "datasFonte": {
+        "url": "https://shop.quintadolago.com/collections/events/products/quinta-do-lago-junior-open-2026",
+        "citacao": "The Junior Open 2026 — 27th to 29th December 2026 — Laranjal Golf Course",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -646,20 +656,24 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-01-03",
+      "fim": "2027-01-06",
+      "dias": 4,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
       "local": "Biltmore Golf Course, Coral Gables (Florida)",
       "regiao": "EUA",
-      "link": "https://www.amateurgolf.com/amateur-golf-tournaments/4160/junior-orange-bowl-international-golf-championship",
-      "linkRotulo": "AmateurGolf — ficha do torneio (formato, elegibilidade, vencedores)",
+      "link": "https://juniororangebowl.org/golf",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://www.amateurgolf.com/amateur-golf-tournaments/4160/junior-orange-bowl-international-golf-championship",
+          "rotulo": "AmateurGolf — ficha do torneio (formato, elegibilidade, vencedores)"
+        },
         {
           "url": "https://www.thechildrenstrust.org/events/international-golf-championship/",
           "rotulo": "The Children's Trust — página do evento (contacto organização)"
@@ -703,8 +717,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-01-02",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -847,6 +861,12 @@
           "power": 178.0841,
           "jogadores": 35
         }
+      },
+      "datasFonte": {
+        "url": "https://juniororangebowl.org/golf",
+        "citacao": "International Golf Tournament — January 3 - 6, 2027 — Biltmore Golf Course",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -863,7 +883,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Villa Padierna — Flamingos Golf Course (Marbella)",
+      "local": "Villa Padierna Golf Club — Flamingos Golf Course (Benahavís, Málaga)",
       "regiao": "Espanha",
       "link": "https://globaljuniorgolflive.com/tournament/gjg-season-kickoff-2027-spain/",
       "linkRotulo": "Página da prova 2027",
@@ -871,7 +891,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info_GJG_Season_Kickoff_2027-1.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Info_GJG_Season_Kickoff_2027.pdf",
           "rotulo": "Info sheet 2027 (PDF)"
         },
         {
@@ -1038,6 +1058,12 @@
           "jogadores": 12,
           "nota": "os U14 jogam as amarelas e ficam fora do WAGR"
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/Info_GJG_Season_Kickoff_2027.pdf",
+        "citacao": "GJG Season Kickoff 2027 … (Flamingos Golf Course) … 2nd - 5th January 2027 · Benahavís (Málaga), Spain — TOURNAMENT DATES 2 - 5 January 2027; PRACTICE & DINNER 2 January 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -1047,9 +1073,9 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2027-01-02",
-      "fim": "2027-01-02",
-      "dias": 1,
+      "ini": null,
+      "fim": null,
+      "dias": null,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
@@ -1086,9 +1112,9 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": false,
+      "semDatas": true,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "eu14",
@@ -1125,6 +1151,12 @@
           "power": 5.5991,
           "jogadores": 1
         }
+      },
+      "data2026": null,
+      "verificado": {
+        "url": "https://jgt24.de/en/livescoring",
+        "em": "2026-12-08",
+        "nota": "É um circuito de várias provas, não uma prova com uma data: as datas de cada etapa estão no calendário do circuito."
       }
     },
     {
@@ -1285,6 +1317,12 @@
           "power": 18.82,
           "jogadores": 4
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/tournament/gjg-season-kickoff-2027-number-2-spain/",
+        "citacao": "Jan 02 - Jan 05 2027 — GJG Season Kickoff 2027 NUMBER 2, Spain — Proudly hosted by Villa Padierna Golfclub",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -1301,7 +1339,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Villa Padierna — Alferini Golf Course (Benahavís, Marbella)",
+      "local": "Villa Padierna Golf Club — Alferini Golf Course (Benahavís, Málaga)",
       "regiao": "Espanha",
       "link": "https://globaljuniorgolflive.com/tournament/gjg-spanish-junior-classics-2027-spain/",
       "linkRotulo": "Página da prova 2027",
@@ -1309,7 +1347,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Tournament-_Info_GJG_Spanish_Junior_Classics_2027.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Info-sheet_GJG_Spanish_Junior_Classics_2027.pdf",
           "rotulo": "Info sheet 2027 (PDF)"
         },
         {
@@ -1441,6 +1479,12 @@
           "jogadores": 12,
           "nota": "os U14 jogam do Green e ficam fora do WAGR"
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/Info-sheet_GJG_Spanish_Junior_Classics_2027.pdf",
+        "citacao": "GJG Spanish Junior Classics 2027 … 7 - 10 January 2027 · Benahavís, Málaga — TOURNAMENT DATES 8 - 10 January 2027; OFFICIAL PRACTICE ROUND 7 January 2027; COURSE Alferini Golf Course",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -1457,7 +1501,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Valle Romano Golf & Resort (Estepona)",
+      "local": "Valle Romano Golf (Estepona, Málaga)",
       "regiao": "Espanha",
       "link": "https://globaljuniorgolflive.com/tournament/gjg-valle-romano-juniors-international/",
       "linkRotulo": "Página da prova 2027",
@@ -1465,7 +1509,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/GJG_Valle_Romano_Info_Sheet_2.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Tournament-Info_Sheet-GJG_Valle_Romano__2027.pdf",
           "rotulo": "Info sheet 2027 (PDF)"
         },
         {
@@ -1540,6 +1584,12 @@
         "portugueses": [],
         "notas": "Prova nova — sem edições anteriores encontradas. O scorecard tem tees \"Profesional\" 6213, \"Men\" 5804, \"Senior\" 5358, \"Ladies\" 4905 (par 71) — não bate com os 6300 m da página; CR/Slope não lidos. Live scoring da página aponta para tid 406 (placeholder).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/Tournament-Info_Sheet-GJG_Valle_Romano__2027.pdf",
+        "citacao": "GJG Valle Romano Juniors International 2027 … 11 - 14 January 2027 · Estepona, Málaga, Spain — TOURNAMENT DATES 12 - 14 January 2027; PRACTICE & DINNER 11 January 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -1564,7 +1614,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/The-Valle-del-Este-Challenge-By-GJG-iNFO-SHEET.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/iNFO-SHEET-The-Valle-del-Este-Challenge-By-GJG-.pdf",
           "rotulo": "Info sheet 2027 (PDF)"
         },
         {
@@ -1655,6 +1705,12 @@
         "portugueses": [],
         "notas": "1.ª edição (página: \"the very first edition\") — sem histórico. Todos os rapazes, U14 incluídos, no Caimán (o tee mais comprido do scorecard). A tabela de CR ligada como \"Boys\" é a da RFEG (válida desde 23/09/2023), com tees Blancas 70,5/135, Amarillas 69,3/132, Azules 67,0/125, Rojas 65,4/116 (par 71) — não diz qual corresponde ao Caimán, por isso CR/slope ficam null (provavelmente Blancas, por ser o mais comprido; não confirmado).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/iNFO-SHEET-The-Valle-del-Este-Challenge-By-GJG-.pdf",
+        "citacao": "The Valle del Este Challenge by GJG 2027 … 17 - 20 January 2027 · Vera, Almería, Spain — OFFICIAL PRACTICE ROUND Sunday 17 January 2027; INSCRIPTIONS OPEN UNTIL 17 December 2026",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -1772,6 +1828,11 @@
         ],
         "notas": "Como todos os rapazes jogam das pretas, os U14 contam para o WAGR (regra 19.4 da GJG: só não contam quando o U14 sai de outro tee). Campo comprido para um U14 (6185 m, CR 72.7) e quadro U14 pequeno (8 rapazes em 2026), mas o nível do vencedor é alto (+1 em 3 voltas). Na mesma janela de Inverno há mais duas provas no Médio Oriente, sem ficha própria por falta de dados: o Junior Dubai Desert Classic (Emirates GC, 3 voltas com corte, U18 com HCP ≤ 14.4, WAGR, sem quadro U14; 2025 ganho por Louis Klein, CZE, 69-63-69; a página aponta 21–24 Jan 2027) e o Infinity Juniors International Masters (Sharjah, 17–19 Mar 2026, WAGR, classe 12–14 ganha por Liu Ye; scores não publicados).",
         "wagr": null
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "Não está no calendário GJG de 2027: a 08/12/2026 há 51 provas (10 Dez 2026 a 7 Nov 2027) e nenhuma nos Emirados; a pesquisa do site por «UAE» só devolve a edição de 2026 (5–8 Fev 2026)."
       }
     },
     {
@@ -1782,8 +1843,8 @@
       "wagrFonte": null,
       "wagr2026": null,
       "ini": "2027-02-11",
-      "fim": "2027-02-11",
-      "dias": 1,
+      "fim": "2027-02-13",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
@@ -1852,7 +1913,7 @@
       "aoVivo": null,
       "semDatas": false,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "u16",
@@ -1928,275 +1989,12 @@
           "power": 31.5332,
           "jogadores": 6
         }
-      }
-    },
-    {
-      "id": "intl-greatgolf-junior-open",
-      "circ": "f-pt",
-      "nome": "GreatGolf Junior Open",
-      "wagr": false,
-      "wagrFonte": null,
-      "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
-      "voltas": null,
-      "voltasFonte": null,
-      "buracos": null,
-      "campo": null,
-      "local": "Vilamoura (2025: Millennium; 2026: Laguna) — campo de 2027 desconhecido",
-      "regiao": "Portugal",
-      "link": "https://greatgolf.pt/",
-      "linkRotulo": "Site GreatGolf (organizador)",
-      "regulamento": null,
-      "refRegulamento": null,
-      "links": [
-        {
-          "url": "https://www.barlavento.pt/diogo-rocha-vence-greatgolf-junior-open-vilamoura/",
-          "rotulo": "Resultados 2026 (Barlavento)"
-        },
-        {
-          "url": "https://www.record.pt/modalidades/golfe/detalhe/diogo-rocha-sagra-se-campeao-do-greatgolf-junior-open-by-fundacao-luis-figo-e-vai-estrear-se-nos-eua",
-          "rotulo": "Resultados 2026 (Record)"
-        },
-        {
-          "url": "https://www.record.pt/modalidades/golfe/detalhe/martim-pinto-johansen-campeao-vai-jogar-nos-estados-unidos",
-          "rotulo": "Resultados 2025 (Record)"
-        },
-        {
-          "url": "https://www.vilamouragolf.com/en/golf-courses/laguna/",
-          "rotulo": "Campo Laguna (Vilamoura Golf)"
-        },
-        {
-          "url": "https://orlandoamateur.com/",
-          "rotulo": "Orlando International Amateur (prémio do vencedor)"
-        }
-      ],
-      "quem": "Escalões vistos: geral (Sub-16/18/21 juntos em 2025), Sub-14 e Sub-12 (classificações mistas). 2026: geral 3 voltas; Sub-14 e Sub-12 2 voltas. Prova registada na FPG (cartões WHS; clube organizador Dom Pedro Golf, código 935, tcodes 10260 em 2025 e 10296 Sub-12 2026). O vencedor geral ganha convite (inscrição e viagem) para o Orlando International Amateur Junior. Regras de idade, limite de HCP, preço e forma de inscrição: não encontrados.",
-      "nivel": null,
-      "nivelNota": null,
-      "classificacoes": null,
-      "formato": null,
-      "preco": null,
-      "precoCurto": null,
-      "inscricao": null,
-      "regras": null,
-      "condicoesFicha": null,
-      "aviso": null,
-      "marcas": null,
-      "marcasFonte": null,
-      "marcasFonteCurta": null,
-      "anterior": null,
-      "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-02-15",
-      "datasVarias": false,
-      "inscritos": null,
-      "fora": {
-        "grupo": "pt",
-        "pais": "Portugal",
-        "nomeCompleto": "GreatGolf Junior Open by Fundação Luís Figo",
-        "datasTexto": null,
-        "campoTexto": "Vilamoura (2025: Millennium; 2026: Laguna) — campo de 2027 desconhecido",
-        "esc": "Sub-14",
-        "escNota": null,
-        "ref": {
-          "metros": 5783,
-          "ano": 2026,
-          "escalao": "Rapazes Sub-14",
-          "par": 72,
-          "doEscalao": true
-        },
-        "distancias": [
-          {
-            "ano": 2026,
-            "campo": "Vilamoura - Laguna",
-            "escalao": "Rapazes Sub-14",
-            "tee": "Amarelas",
-            "metros": 5783,
-            "par": 72,
-            "cr": 70.6,
-            "slope": 132,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2026,
-            "campo": "Vilamoura - Laguna",
-            "escalao": "Sub-12 (rapazes)",
-            "tee": "Vermelhas",
-            "metros": 4900,
-            "par": 72,
-            "cr": 66.1,
-            "slope": 123,
-            "fonte": "cartão FPG do Manuel (tcode 10296, CR 66,1/Slope 123) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2026,
-            "campo": "Vilamoura - Laguna",
-            "escalao": "Raparigas (Sub-14 e geral)",
-            "tee": "Azuis",
-            "metros": 5605,
-            "par": 72,
-            "cr": 76.3,
-            "slope": 139,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2026,
-            "campo": "Vilamoura - Laguna",
-            "escalao": "Geral rapazes (Sub-16/18/21)",
-            "tee": "Brancas",
-            "metros": 6121,
-            "par": 72,
-            "cr": 71.8,
-            "slope": 135,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2025,
-            "campo": "Vilamoura - Millennium",
-            "escalao": "Rapazes Sub-14",
-            "tee": "Amarelas",
-            "metros": 5725,
-            "par": 72,
-            "cr": 70.1,
-            "slope": 122,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2025,
-            "campo": "Vilamoura - Millennium",
-            "escalao": "Sub-12 (rapazes)",
-            "tee": "Vermelhas",
-            "metros": 4748,
-            "par": 72,
-            "cr": 64.9,
-            "slope": 111,
-            "fonte": "cartão FPG do Manuel (tcode 10260, CR 64,9/Slope 111) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2025,
-            "campo": "Vilamoura - Millennium",
-            "escalao": "Raparigas",
-            "tee": "Azuis",
-            "metros": 5440,
-            "par": 72,
-            "cr": 74.8,
-            "slope": 134,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          }
-        ],
-        "historico": [
-          {
-            "ano": 2026,
-            "campo": "Vilamoura - Laguna",
-            "escalao": "Rapazes Sub-14",
-            "vencedor": "Nuno Palmares (Estoril)",
-            "pais": "Portugal",
-            "score": 153,
-            "toPar": 9,
-            "voltas": 2,
-            "corte": null,
-            "fonte": "Barlavento/Record (74-79); 2.º João Rocha (Estoril) 159"
-          },
-          {
-            "ano": 2026,
-            "campo": "Vilamoura - Laguna",
-            "escalao": "Sub-12",
-            "vencedor": "Ricardo Castro Ferreira (Estoril)",
-            "pais": "Portugal",
-            "score": 154,
-            "toPar": 10,
-            "voltas": 2,
-            "corte": null,
-            "fonte": "Barlavento/Record (77-77); 2.º Joe Short (Vila Sol) 166"
-          },
-          {
-            "ano": 2026,
-            "campo": "Vilamoura - Laguna",
-            "escalao": "Geral (3 voltas)",
-            "vencedor": "Diogo Rocha (Oporto)",
-            "pais": "Portugal",
-            "score": 206,
-            "toPar": -10,
-            "voltas": 3,
-            "corte": null,
-            "notas": "Melhor rapariga: Kim Doyeon (COR) 227",
-            "fonte": "Barlavento/Record (73-66-67)"
-          },
-          {
-            "ano": 2025,
-            "campo": "Vilamoura - Millennium",
-            "escalao": "Rapazes Sub-14",
-            "vencedor": "Eathan Prybys Orton (Vilamoura/Vila Sol)",
-            "pais": "Portugal",
-            "score": 155,
-            "toPar": 11,
-            "voltas": 2,
-            "corte": null,
-            "fonte": "Record (76-79)"
-          },
-          {
-            "ano": 2025,
-            "campo": "Vilamoura - Millennium",
-            "escalao": "Sub-12",
-            "vencedor": "Ricardo Castro Ferreira (Estoril)",
-            "pais": "Portugal",
-            "score": 161,
-            "toPar": 17,
-            "voltas": 2,
-            "corte": null,
-            "fonte": "Record (81-80)"
-          },
-          {
-            "ano": 2025,
-            "campo": "Vilamoura - Millennium",
-            "escalao": "Geral",
-            "vencedor": "Martim Pinto Johansen (Vilamoura)",
-            "pais": "Portugal",
-            "score": 138,
-            "toPar": -6,
-            "voltas": 2,
-            "corte": null,
-            "notas": "1.ª edição; 41 jogadores de 14 países",
-            "fonte": "Record (71-67)"
-          }
-        ],
-        "portugueses": [
-          {
-            "ano": 2026,
-            "nome": "Manuel Goulartt Medeiros (Santo da Serra) — Sub-12",
-            "posicao": null,
-            "score": 169
-          },
-          {
-            "ano": 2025,
-            "nome": "Manuel Goulartt Medeiros (Santo da Serra) — Sub-12",
-            "posicao": null,
-            "score": 177
-          },
-          {
-            "ano": 2026,
-            "nome": "João Rocha (Estoril) — Sub-14",
-            "posicao": 2,
-            "score": 159
-          },
-          {
-            "ano": 2026,
-            "nome": "João Maria Ivo de Carvalho (Estoril) — geral",
-            "posicao": 2,
-            "score": 221
-          }
-        ],
-        "notas": "2025: 2–3 Mar (Millennium), 1.ª edição, 41 jogadores. 2026: 15–17 Fev (Laguna), 2.ª edição, 53 jogadores (Sub-14/Sub-12 jogaram 16–17 Fev). O Manuel jogou as duas edições em Sub-12 (Vermelhas): 2025 88+89, 2026 87+82 — posição não publicada. Datas e campo de 2027 não encontrados (greatgolf.pt devolveu 503). O vencedor de 2026 diz que a vitória somou pontos para o ranking mundial amador, mas não há confirmação oficial do estatuto WAGR. Escalão Sub-21 referido no pedido não aparece explicitamente nas notícias.",
-        "wagr": {
-          "id": "275087",
-          "nome": "Greatgolf Junior Open",
-          "ano": 2026,
-          "data": "2026-02-15",
-          "power": 16.5331,
-          "jogadores": 4
-        }
+      },
+      "datasFonte": {
+        "url": "https://golfmad.org/EN/18th-golf-mad-turkish-junior-open",
+        "citacao": "11.02.2027 – Tournament Round 1 (Pasha Course) · 12.02.2027 – Round 2 (PGA Sultan Course) · 13.02.2027 – Round 3 (Pasha Course)",
+        "provisorio": false,
+        "nota": "Pacote de 7–14 Fev 2027; as voltas de torneio são a 11, 12 e 13."
       }
     },
     {
@@ -2221,16 +2019,8 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://www.cgf.org.cy/events/NSCJO25",
-          "rotulo": "Federação Cipriota (CGF) — página 2025 (site suspenso em Nov 2026)"
-        },
-        {
-          "url": "https://scoring.cgf.org.cy/lists/Classifications.aspx?ccode=000&tcode=10184&score=&classif_order=",
-          "rotulo": "2025 — resultados raparigas (scoring.cgf.org.cy)"
-        },
-        {
           "url": "https://www.europeangolfrankings.com/events/10183",
-          "rotulo": "EGR 2025 (rapazes)"
+          "rotulo": "2025 — resultados raparigas (scoring.cgf.org.cy)"
         },
         {
           "url": "https://www.europeangolfrankings.com/events/8756",
@@ -2377,6 +2167,11 @@
           "power": 36.5512,
           "jogadores": 9
         }
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "Sem data de 2027: não está no calendário EGA 2027 (actualizado a 03/12/2026, nenhuma prova de Chipre) e o site da federação cipriota continua suspenso («Account Suspended»). A pesquisa web não devolve nada sobre a edição de 2027."
       }
     },
     {
@@ -2386,20 +2181,24 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-02-15",
+      "fim": "2027-02-15",
+      "dias": 1,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "La Manga Club, Cartagena, Murcia",
+      "local": "La Manga Club (Cartagena, Múrcia)",
       "regiao": "Espanha",
-      "link": "https://rockgolfleague.com/schedule/",
-      "linkRotulo": "Rock Golf League — calendário (só 2026; 2027 ainda vazio)",
+      "link": "https://rockgolfleague.com/event/world-wagr-series-at-la-manga-golf-2027/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://rockgolfleague.com/schedule/",
+          "rotulo": "Rock Golf League — calendário (só 2026; 2027 ainda vazio)"
+        },
         {
           "url": "https://rockgolfleague.com/event/world-wagr-series-at-la-manga-golf-2026/",
           "rotulo": "Página da etapa La Manga 2026 (categorias, tee sheet)"
@@ -2475,8 +2274,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-02-16",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -2593,6 +2392,12 @@
           "power": 22.8491,
           "jogadores": 3
         }
+      },
+      "datasFonte": {
+        "url": "https://rockgolfleague.com/event/world-wagr-series-at-la-manga-golf-2027/",
+        "citacao": "World WAGR Series at La Manga Golf (2027) — 15 February 2027 — Country: Spain — Venue: La Manga",
+        "provisorio": false,
+        "nota": "A fonte só escreve o dia de início."
       }
     },
     {
@@ -2609,7 +2414,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Anantara Villa Padierna Palace Resort, Benahavís/Marbella — percursos Alferini e Flamingos",
+      "local": "Anantara Villa Padierna Palace Resort, Benahavís/Marbella — Alferini e Flamingos",
       "regiao": "Espanha",
       "link": "https://worldjuniorgolf.co/",
       "linkRotulo": "Site oficial WJGC",
@@ -2651,14 +2456,6 @@
         {
           "url": "https://brjgt.bluegolf.com/bluegolf/brjgt25/event/brjgt2537/contest/85/leaderboard.htm",
           "rotulo": "Resultados 2026 — Girls 12-13"
-        },
-        {
-          "url": "https://brjgt.bluegolf.com/bluegolfw/brjgt25/event/brjgt251/contest/40/leaderboard.htm",
-          "rotulo": "Resultados 2025 — Boys 12-13"
-        },
-        {
-          "url": "https://brjgt.bluegolf.com/bluegolfw/brjgt24/event/brjgt2431/contest/9/leaderboard.htm",
-          "rotulo": "Resultados 2024 — Boys 12-13"
         },
         {
           "url": "https://villapadierna.es/en/world-junior-golf-championship-2024-villa-padierna",
@@ -3007,6 +2804,12 @@
           "power": 23.2377,
           "jogadores": 3
         }
+      },
+      "datasFonte": {
+        "url": "https://worldjuniorgolf.co/",
+        "citacao": "World Junior Golf Championship 2027 — Villa Padierna, Marbella, Spain — Tournament days: 24, 25 & 26 February 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -3023,7 +2826,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Empordà Golf — Links (Girona)",
+      "local": "Empordà Golf — Links (Gualta, Girona)",
       "regiao": "Espanha",
       "link": "https://globaljuniorgolflive.com/tournament/european-spring-junior-2027-spain/",
       "linkRotulo": "Página da prova 2027",
@@ -3031,7 +2834,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/the-European-Spring-Junior-info-sheet-2027-1.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/the-European-Spring-Junior-info_sheet-2027.pdf",
           "rotulo": "Info sheet 2027 (PDF)"
         },
         {
@@ -3178,6 +2981,12 @@
           "power": 24.2551,
           "jogadores": 7
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/the-European-Spring-Junior-info_sheet-2027.pdf",
+        "citacao": "European Spring Junior 2027 … (Links Golf Course) … 1 - 4 March 2027 · Gualta, Girona, Spain — OFFICIAL PRACTICE ROUND 1 March 2027; commencing on March 02nd 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -3202,7 +3011,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info-sheet-_SA_Juniors_International_2027_.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/SA_Juniors_International_2027_Info-sheet-.pdf",
           "rotulo": "Info sheet 2027 (PDF)"
         },
         {
@@ -3361,6 +3170,12 @@
           "power": 33.0941,
           "jogadores": 7
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/SA_Juniors_International_2027_Info-sheet-.pdf",
+        "citacao": "South African Juniors International 2027 — Proudly hosted by Rondebosch Golf Club — 1 - 4 March 2027 · Cape Town, South Africa; OFFICIAL PRACTICE ROUND 1 March 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -3377,7 +3192,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Empordà Golf — Forest (Girona)",
+      "local": "Empordà Golf — Forest (Gualta, Girona)",
       "regiao": "Espanha",
       "link": "https://globaljuniorgolflive.com/tournament/gjg-spanish-juniors-international-2027-spain/",
       "linkRotulo": "Página da prova 2027",
@@ -3385,7 +3200,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/GJG-Spanish-Juniors-International-info-sheet-2027-1.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Spanish-Juniors-International-_info-sheet_2027.pdf",
           "rotulo": "Info sheet 2027 (PDF)"
         },
         {
@@ -3533,6 +3348,12 @@
           "power": 34.0235,
           "jogadores": 8
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/Spanish-Juniors-International-_info-sheet_2027.pdf",
+        "citacao": "GJG Spanish Juniors International 2027 … (Forest Golf Course) … 5 - 8 March 2027 · Gualta, Girona, Spain — OFFICIAL PRACTICE ROUND 5 March 2027; commencing on March 06th 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -3542,30 +3363,34 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2027-03-11",
+      "ini": "2027-03-13",
       "fim": "2027-03-14",
-      "dias": 4,
+      "dias": 2,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Marco Simone Golf & Country Club (percurso Championship), Guidonia Montecelio, Roma",
+      "local": "Marco Simone Golf & Country Club (Championship), Guidonia Montecelio, Roma",
       "regiao": "Itália",
-      "link": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519720/marco-simone-invitational-2027/location",
-      "linkRotulo": "Página 2027 (localização/programa)",
+      "link": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519720/marco-simone-invitational-2027",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519720/marco-simone-invitational-2027/location",
+          "rotulo": "Página 2027 (localização/programa)"
+        },
         {
           "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519720/marco-simone-invitational-2027/registration",
           "rotulo": "Inscrições 2027 (registration)"
         },
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=21080",
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/results?tournament_id=516989",
           "rotulo": "Resultados 2026 (signupanytime, t=21080)"
         },
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=18438",
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/results?date%5Bvalue%5D%5Byear%5D=2025&tournament_id=514135",
           "rotulo": "Resultados 2025 (signupanytime, t=18438)"
         },
         {
@@ -3721,6 +3546,12 @@
         ],
         "notas": "Nos dados locais só há o Invitational em 2025 e 2026 (os eventos \"Marco Simone Golf Club\" de 2018–2025 são Local Tour de 1 volta, não incluídos). Jardas 2027 ainda não publicadas (página 'Age Groups and Yardages' não lida); 2025 e 2026 foram iguais. Sem CR/Slope encontrados.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519720/marco-simone-invitational-2027",
+        "citacao": "Marco Simone Invitational 2027 — March 13-14, 2027 … The 2027 Marco Simone Invitational Tournament Age Date is March 15, 2027.",
+        "provisorio": false,
+        "nota": "a data actual tem ini=11 Mar (programa com treinos); a página só escreve 13–14 — dei as voltas de torneio. Tournament Age Date 15 Mar 2027. Alojamento 2027 (PDF, abre): https://tournaments.uskidsgolf.com/sites/default/files/marco_simone_2027_-_accommodation_info.pdf."
       }
     },
     {
@@ -3730,16 +3561,16 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-03-10",
+      "fim": "2027-03-12",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Alhama Signature (Múrcia)",
+      "local": "Condado de Alhama Golf Resort — Alhama Signature (Múrcia)",
       "regiao": "Espanha",
-      "link": "https://www.golfbox.no",
+      "link": "https://www.golfforbundet.no/spiller/turneringer/srixon-winter-open",
       "linkRotulo": "Inscrição na GolfBox (federação norueguesa)",
       "regulamento": null,
       "refRegulamento": null,
@@ -3760,8 +3591,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-03-15",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -3824,6 +3655,12 @@
           "power": 30.5668,
           "jogadores": 14
         }
+      },
+      "datasFonte": {
+        "url": "https://www.golfforbundet.no/spiller/turneringer/srixon-winter-open",
+        "citacao": "Srixon Winter Open 2027 is played at Contado De Alhama Golf Resort 10.-12. march, 2027.",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -3842,14 +3679,14 @@
       "campo": null,
       "local": "Vários (França)",
       "regiao": "França",
-      "link": "https://www.ffgolf.org/golf-amateur/jeunes/calendrier-resultats/grands-prix-jeunes/2026",
-      "linkRotulo": "ffgolf — calendário Grands Prix Jeunes 2026 (o de 2027 ainda não existe)",
+      "link": "https://www.ffgolf.org/golf-amateur/jeunes/calendrier-resultats/grands-prix-jeunes/2027",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://cpi.ffgolf.org/fr/",
-          "rotulo": "Inscrições ffgolf (portal CPI — é aqui que as provas de 2027 vão aparecer)"
+          "url": "https://www.ffgolf.org/golf-amateur/jeunes/calendrier-resultats/grands-prix-jeunes/2026",
+          "rotulo": "ffgolf — calendário Grands Prix Jeunes 2026 (o de 2027 ainda não existe)"
         },
         {
           "url": "https://www.ffgolf.org/golf-amateur/inscriptions-entry-form",
@@ -3864,11 +3701,7 @@
           "rotulo": "GP n.º 1 de 2026 (Chiberta) — quadro oficial e resultados"
         },
         {
-          "url": "https://cpi.ffgolf.org/fr/detail/1765",
-          "rotulo": "Lista oficial de Evian 2025 (admitidos, wild cards e lista de espera, com índice e lugar no Mérite)"
-        },
-        {
-          "url": "https://www.ffgolf.org/content/download/92525/file/VADEMECUM%202026%20au%202906.pdf",
+          "url": "https://www.ffgolf.org/golf-amateur/reglements/vademecum-sportif",
           "rotulo": "Vademecum 2026 (PDF)"
         }
       ],
@@ -4150,6 +3983,11 @@
         "portugueses": [],
         "notas": "Lido no site da ffgolf a 11/11/2026. ⚠ Na prática um estrangeiro sem lugar no Mérite Jeunes francês não entra: a lista ordena-se primeiro pelo Mérite e quem não o tem vai para o fim da lista de espera, seja qual for o índice. Exemplo, Evian 2025 (rapazes): 43 admitidos (o último era o 220.º do Mérite), 5 wild cards (todos franceses, índices 3,0–7,0) e 25 em espera; um jogador com índice 2,9 mas sem Mérite ficou em 24.º da espera. Quadro: desde 2023 são sempre 45–51 rapazes e 21–25 raparigas, e nas seis provas de 2025–26 que temos foram exactamente 48 + 24 = 72 (em 2020–22 eram 60–66 rapazes e ~30 raparigas). Nos resultados de 2023–2026 há 1 a 3 jogadores por prova com outra nacionalidade (suíços, um alemão, um chinês), mas quase todos de clubes franceses e com lugar no Mérite (Vitula e Larens estão na lista de Evian 2025 por Campagne e Cannes-Mougins); a única excepção possível é um belga de um clube belga em Le Mans 2025 (31.º). Nenhum português. Em 2026 jogaram 47 rapazes em Chiberta (1.º 141, 10.º 150, mediana 156, último 174) e 48 em Bondues (1.º 146, 10.º 155, mediana 160, último 179). O GP #4 de 2026 (Evian, Ago) e o GP #2 de 2024 não estão no repo. A distância varia muito (5390–6330 m) com o campo. Como se entra no Mérite Jeunes (Vademecum 2026, § 6.6): só para licenciados na ffgolf, até Sub-16; é preciso pontuar pelo menos 3 vezes nos últimos 12 meses, e em cada prova só pontua a metade de cima da classificação. Pontuam os Grands Prix Jeunes regionais (sem limite de índice; lista por Mérite, depois índice, depois ordem de inscrição, mais wild cards da Liga), uma prova departamental, uma regional, as qualificações regionais e o Campeonato de França de Jovens, e provas internacionais U14 validadas pela ffgolf. Um miúdo novo começa pelos Grands Prix Jeunes regionais, onde entra pelo índice. O Majeur de Evian tem quadro mais pequeno: 63 (39 rapazes + 3 wild cards; 18 raparigas + 3).",
         "wagr": null
+      },
+      "verificado": {
+        "url": "https://cpi.ffgolf.org/fr/",
+        "em": "2026-12-08",
+        "nota": "O calendário «Grands prix jeunes 2027» da ffgolf JÁ EXISTE (53 provas a 08/12/2026, de 20 Fev a 6 Nov 2027), mas nenhuma é «Grand Prix Jeunes Majeur» — os 4 Majeurs U14 ainda não foram lançados (em 2026: Chiberta 28–29 Mar, Bondues 9–10…"
       }
     },
     {
@@ -4160,13 +3998,13 @@
       "wagrFonte": null,
       "wagr2026": null,
       "ini": "2027-03-21",
-      "fim": "2027-03-21",
-      "dias": 1,
+      "fim": "2027-03-28",
+      "dias": 8,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Esbjerg Golfklub (Marbæk by NorSea e Myrtue), Sønderhedevej 11, 6710 Esbjerg V — ~50 min do aeroporto de Billund",
+      "local": "Esbjerg Golfklub — Myrtue (Junior Games) e Marbæk by NorSea (Juniors International)",
       "regiao": "Dinamarca",
       "link": "https://globaljuniorgolflive.com/tournament/danish-junior-internationals-2027-denmark/",
       "linkRotulo": "GJG — Danish Junior Internationals 2027",
@@ -4174,7 +4012,7 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Danish-Junior-International-Info-Sheet-2027.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Info-Sheet-Danish-Junior-International-2027.pdf",
           "rotulo": "Info sheet Danish Juniors International 2027 (PDF)"
         },
         {
@@ -4182,7 +4020,7 @@
           "rotulo": "GJG — Danish Junior Games 2027"
         },
         {
-          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Danish-Junior-Games-Info-Sheet-2027.pdf",
+          "url": "https://globaljuniorgolflive.com/wp-content/uploads/Info-Sheet-Danish-Junior-Games-2027.pdf",
           "rotulo": "Info sheet Danish Junior Games 2027 (PDF)"
         },
         {
@@ -4218,7 +4056,7 @@
       "aoVivo": null,
       "semDatas": false,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "eu14",
@@ -4330,6 +4168,12 @@
           "power": 30.1926,
           "jogadores": 3
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/Info-Sheet-Danish-Junior-Games-2027.pdf",
+        "citacao": "Danish Junior Games 2027 … 21 - 24 March 2027 · Esbjerg, Denmark (TOURNAMENT DATES 22 - 24 March 2027; practice 21 March) · Danish Juniors International 2027 … 25 - 28 March 2027 · Esbjerg, Denmark (TOURNAMENT DATES 26…",
+        "provisorio": false,
+        "nota": "a data actual (ini=fim=2027-03-21) está errada no fim — o conjunto vai de 21 a 28 Mar; se o calendário quiser só a prova WAGR U14 «Juniors International», é 25–28 Mar. Inscrições fecham a 21 e 25 Fev 2027. Não há link de resultados de 2026 na entrada (só EGR 12408)."
       }
     },
     {
@@ -4339,9 +4183,9 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2027-03-21",
-      "fim": "2027-03-21",
-      "dias": 1,
+      "ini": null,
+      "fim": null,
+      "dias": null,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
@@ -4390,9 +4234,9 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": false,
+      "semDatas": true,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "eu14",
@@ -4545,6 +4389,12 @@
         "portugueses": [],
         "notas": "Agrupei aqui as provas GJG da Europa continental (as dinamarquesas têm ficha própria). Nas provas de Bogogno 2027 os U14 jogam AMARELAS, diferentes dos rapazes mais velhos (brancas) → pela regra GJG ficam fora do WAGR e dos pontos OoM. Quadros U14 muito pequenos (4–11 jogadores no EGR em 2024–25), nível fraco (+5 a +15). As edições italianas de 2024–25 foram em Out/Nov; em 2027 há duas em Março. Não encontrei a Rhein-Main Junior Golf Open no calendário 2027. Sem portugueses.",
         "wagr": null
+      },
+      "data2026": null,
+      "verificado": {
+        "url": "https://globaljuniorgolflive.com/tour-calendar/list/",
+        "em": "2026-12-08",
+        "nota": "É um circuito de várias provas, não uma prova com uma data: as datas de cada etapa estão no calendário do circuito."
       }
     },
     {
@@ -4595,10 +4445,6 @@
         {
           "url": "https://www.pressreader.com/malta/times-of-malta-1409/20240402/281861533517255",
           "rotulo": "Times of Malta 2024 (6.ª edição)"
-        },
-        {
-          "url": "https://www.fotomac.com.tr/english/other/2023/04/10/turkish-golfer-named-champion-of-malta-junior-open/amp",
-          "rotulo": "Fotomaç 2023"
         },
         {
           "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
@@ -4754,6 +4600,12 @@
           "power": 41.7064,
           "jogadores": 18
         }
+      },
+      "datasFonte": {
+        "url": "https://static.mt.ieprod.dotgolf.co.uk/clubs/1000/uploads/images/junior%20open%202027%20terms%20of%20competition.pdf",
+        "citacao": "MALTA JUNIOR GOLF OPEN 2027 — 22nd March - 24th March 2027 (Practice Day: 21st March 2027) … hosted by the Royal Malta Golf Club",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -4763,9 +4615,9 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2027-04-03",
-      "fim": "2027-04-03",
-      "dias": 1,
+      "ini": null,
+      "fim": null,
+      "dias": null,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
@@ -4832,9 +4684,9 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": false,
+      "semDatas": true,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "eu14",
@@ -5116,6 +4968,12 @@
           "jogadores": 5,
           "nota": "uma das etapas (as outras ~22–27)"
         }
+      },
+      "data2026": null,
+      "verificado": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "em": "2026-12-08",
+        "nota": "É um circuito de várias provas, não uma prova com uma data. Etapas de 2027 lidas no calendário: 3–4 Abr Metzenhof · 1–2 Mai Schloss Ebreichsdorf · 22–23 Mai Salzkammergut (Bad Ischl) · 19–20 Jun Klagenfurt-Seltenheim · 11–13 Jul Mieminger Plateau · 18–19 Set Schloss Finkenstein."
       }
     },
     {
@@ -5294,6 +5152,11 @@
           "power": 21.8678,
           "jogadores": 6
         }
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "Não está no calendário GJG de 2027: a 08/12/2026 o calendário tem 51 provas (10 Dez 2026 a 7 Nov 2027) e nenhuma na Suécia; a pesquisa do site por «Ljunghusen» só devolve 2024, 2025 e 2026."
       }
     },
     {
@@ -5303,31 +5166,27 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-04-08",
+      "fim": "2027-04-10",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Golf de Chantilly — percurso Vineuil (2026)",
+      "local": "Golf de Chantilly",
       "regiao": "França",
-      "link": "https://www.ffgolf.org/golf-amateur/jeunes/calendrier-resultats/national-international/2025/internationaux-de-france-u14-garcons-challenge-alexis-godillot/page-scores-tournoi",
-      "linkRotulo": "ffgolf — página 2025 Garçons (scores)",
+      "link": "https://www.ffgolf.org/golf-amateur/jeunes/calendrier-resultats/national-international/2026/internationaux-de-france-u14-garcons-challenge-alexis-godillot",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
         {
+          "url": "https://www.ffgolf.org/golf-amateur/jeunes/calendrier-resultats/national-international/2025/internationaux-de-france-u14-garcons-challenge-alexis-godillot/page-scores-tournoi",
+          "rotulo": "ffgolf — página 2025 Garçons (scores)"
+        },
+        {
           "url": "https://www.ffgolf.org/golf-amateur/jeunes/calendrier-resultats/national-international/2025/internationaux-de-france-u14-filles-challenge-alexis-godillot/page-scores-tournoi",
           "rotulo": "ffgolf — página 2025 Filles (scores)"
-        },
-        {
-          "url": "https://cpi.ffgolf.org/en/reglement/reglement_epreuve_Internationaux_de_France_U14_Filles_25022025.pdf",
-          "rotulo": "Regulamento 2025 Filles (PDF)"
-        },
-        {
-          "url": "https://cpi.ffgolf.org/fr/reglement/reglement_epreuve_Internationaux_de_France_U14_Garcons_07032023.pdf",
-          "rotulo": "Regulamento 2023 Garçons (PDF)"
         },
         {
           "url": "https://www.ffgolf.org/content/download/31174/file/R%C3%A8glement%20-%20Specific%20Regulation%20-%20Internationaux%20U14.pdf",
@@ -5372,8 +5231,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-04-09",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -5556,6 +5415,12 @@
         ],
         "notas": "Edição 2027 ainda não publicada (nem no calendário EGA 2027 descarregado a 19/10/2026). Habitualmente em Abril em Chantilly. Distâncias recentes por confirmar: o GolfGenius 2025 dá um tee de 5221 m e o de 2026 dá tees 'Black' 6258 m e 5274 m sem dizer quem jogou qual — por isso só se usam os ~5900 m / ~5255 m do regulamento (2022). O Vineuil teve renovação de bunkers em 2026.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "EUROPEAN INTERNATIONAL CALENDAR 2027 — APRIL — 8-10 French International Boys' and Girls' U14 Championships - Alexis Godillot Challenge — Golf de Chantilly — France (LAST UPDATE ON 03.12.2026)",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -5721,6 +5586,12 @@
           "power": 57.7023,
           "jogadores": 49
         }
+      },
+      "datasFonte": {
+        "url": "https://www.fairhavengolfclub.co.uk/fairhaven_trophies",
+        "citacao": "The Fairhaven Trophies 30th April - 2nd May 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -5909,6 +5780,11 @@
           "power": 31.503,
           "jogadores": 5
         }
+      },
+      "verificado": {
+        "url": "https://5stars.pl/en/turniej/5-stars-junior-cup-by-adrian-meronk-2026/",
+        "em": "2026-12-08",
+        "nota": "A página inicial do organizador (abriu, 200) só lista os torneios «5 Stars Junior Cup by Adrian Meronk 2026» e «5 Stars Junior Cup 2024» — nada de 2027. As páginas interiores responderam 429 a pedidos automáticos."
       }
     },
     {
@@ -5918,20 +5794,24 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-06-01",
+      "fim": "2027-06-03",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "East Lothian, Escócia (sede Craigielaw GC; 2026: Boys 12 e Boys 14 em The Glen GC, Boys 13 em Royal Musselburgh GC, Girls 13-14 em The Musselburgh GC)",
+      "local": "East Lothian, Escócia (campos por escalão ainda por publicar)",
       "regiao": "Escócia (Reino Unido)",
-      "link": "https://tournaments.uskidsgolf.com/node/517047",
-      "linkRotulo": "European Championship 2026 (página)",
+      "link": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/517047/european-championship-2026",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://tournaments.uskidsgolf.com/node/517047",
+          "rotulo": "European Championship 2026 (página)"
+        },
         {
           "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/517047/european-championship-2026/registration",
           "rotulo": "Inscrições 2026 (registration)"
@@ -5945,19 +5825,19 @@
           "rotulo": "European Championship 2025 (página)"
         },
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=21131",
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/517047/european-championship-2026/results",
           "rotulo": "Resultados 2026 (signupanytime, t=21131)"
         },
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=18242",
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/results?date%5Bvalue%5D%5Byear%5D=2025&tournament_id=514056",
           "rotulo": "Resultados 2025 (signupanytime, t=18242)"
         },
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=15704",
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/results?date%5Bvalue%5D%5Byear%5D=2024&tournament_id=511347",
           "rotulo": "Resultados 2024 (signupanytime, t=15704)"
         },
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=13568",
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/results?date%5Bvalue%5D%5Byear%5D=2023&tournament_id=509040",
           "rotulo": "Resultados 2023 (signupanytime, t=13568)"
         }
       ],
@@ -5977,8 +5857,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-05-26",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -6236,6 +6116,12 @@
           "power": 21.1281,
           "jogadores": 3
         }
+      },
+      "datasFonte": {
+        "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/517047/european-championship-2026",
+        "citacao": "European Championship 2026 — May 26-28, 2026 — 2027 Dates: June 1-3, 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -6245,20 +6131,24 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-07-11",
+      "fim": "2027-07-13",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Muda — 2026: Hill Side Golf & Sports Resort; 2024–2025: Kullo Golf (Porvoo)",
+      "local": "Kullo Golf (Kulloonkylä, Porvoo)",
       "regiao": "Finlândia",
-      "link": "https://globaljuniorgolflive.com/tournament/gjg-finnish-juniors-international-2026-finland/",
-      "linkRotulo": "GJG — página 2026",
+      "link": "https://globaljuniorgolflive.com/tournament/gjg-finnish-juniors-international-2027-finland/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://globaljuniorgolflive.com/tournament/gjg-finnish-juniors-international-2026-finland/",
+          "rotulo": "GJG — página 2026"
+        },
         {
           "url": "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info_GJG_Finnish_Juniors_International_Hillside_2026.pdf",
           "rotulo": "GJG — informação do torneio 2026 (PDF)"
@@ -6306,8 +6196,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-06-01",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -6435,6 +6325,12 @@
           "power": 19.8193,
           "jogadores": 4
         }
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info_GJG_Finnish_Juniors_International_2027.pdf",
+        "citacao": "GJG Finnish Juniors International 2027 — Proudly hosted by Kullo Golf — 11 - 13 July 2027 · Kulloonkylä, Finland; PRACTICE & DINNER 11 July 2027; 54 holes stroke play, 36 + 18 holes",
+        "provisorio": false,
+        "nota": "em 2027 o Junior Fream Challenge NÃO vem na semana seguinte — é ANTES: 19–22 Jun 2027 em Nordcenter (treino 19; voltas 20–22; página https://globaljuniorgolflive.com/tournament/junior-fream-challenge-2027-finland/; info sheet…"
       }
     },
     {
@@ -6453,14 +6349,14 @@
       "campo": null,
       "local": "Golf Club Folgaria (Trentino) · Margara Golf & Country Club (Fubine, Piemonte)",
       "regiao": "Itália",
-      "link": "https://www.federgolf.it/attivita-agonistica/gare/",
-      "linkRotulo": "Federgolf — calendário de provas",
+      "link": "https://www.federgolf.it/attivita-agonistica/dettaglio-gara/373ee1cb-4af1-f011-8406-7ced8d5cadb4/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://www.federgolf.it/attivita-agonistica/dettaglio-gara/373ee1cb-4af1-f011-8406-7ced8d5cadb4/",
-          "rotulo": "Federgolf — 28.º Trofeo Lucio Visonà 2026 (dá 403 a pedidos automáticos)"
+          "url": "https://www.federgolf.it/attivita-agonistica/gare/",
+          "rotulo": "Federgolf — calendário de provas"
         },
         {
           "url": "https://www.federgolf.it/attivita-agonistica/dettaglio-gara/c4dad2db-95f0-f011-8406-7ced8d0afb04/",
@@ -6644,6 +6540,11 @@
           "power": 25.8019,
           "jogadores": 6
         }
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "O calendário de 2027 da Federgolf ainda não foi publicado: a pesquisa de provas do ano 2027 (a mesma que alimenta a página «Gare») devolve 0 provas a 08/12/2026, com e sem as palavras «Visona»/«PGAI»."
       }
     },
     {
@@ -6653,14 +6554,14 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-06-30",
+      "fim": "2027-07-02",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Muda todos os anos — 2026: Helsingin Golfklubi (Tali, Helsínquia); 2025: Keimola Golf (Vantaa); 2024: Kymen Golf",
+      "local": "Espoon Golfseura (Espoo)",
       "regiao": "Finlândia",
       "link": "https://golf.fi/wp-content/uploads/2026/05/FIJC-invitation-2026.pdf",
       "linkRotulo": "Convite 2026 (PDF, golf.fi)",
@@ -6718,8 +6619,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-06-23",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -6860,6 +6761,12 @@
           "jogadores": 4,
           "nota": "U16"
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "EUROPEAN INTERNATIONAL CALENDAR 2027 — JUNE — 30-2 Finnish International Junior Championship U14/U16 — Espoon Golfseura — Finland — Boys +8,0 - 14,0 / Girls +8,0 - 18,0",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -6869,16 +6776,16 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2027-06-24",
-      "fim": "2027-06-26",
+      "ini": "2027-08-16",
+      "fim": "2027-08-18",
       "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "2026: Golf Resort Arboretum (Volčji Potok) · 2025: Livada Golf (Moravske Toplice)",
+      "local": "Golf Arboretum (Volčji Potok)",
       "regiao": "Eslovénia",
-      "link": "https://www.golfportal.si/direct-link/championship-news.html",
+      "link": "https://golfportal.si/championships",
       "linkRotulo": "Federação eslovena — campeonatos",
       "regulamento": null,
       "refRegulamento": null,
@@ -6894,6 +6801,10 @@
         {
           "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
           "rotulo": "Calendário EGA 2027 (PDF)"
+        },
+        {
+          "url": "https://golfportal.si/wp-content/uploads/2026/06/sijc-2026-BOYS-Cat.pdf",
+          "rotulo": "Resultados de 2026"
         }
       ],
       "quem": "2025: U21 2004–06, U18 2007–08, U16 2009–10, U14 2011 e mais novos (rapazes e raparigas)",
@@ -6978,6 +6889,12 @@
           "power": 38.7327,
           "jogadores": 13
         }
+      },
+      "datasFonte": {
+        "url": "https://golfportal.si/novice/koledar-tekmovanj-gzs-2027",
+        "citacao": "KOLEDAR TEKMOVANJ GZS 2027 — INT. BOYS GIRLS SLO | ARBORETUM | 16.- 18. avgust",
+        "provisorio": false,
+        "nota": "MUDA A DATA: a federação eslovena (organizador) publicou a 2 Dez 2026 o calendário de 2027 (imagem https://golfportal.si/wp-content/uploads/2026/12/TEKMOVANJA-2027-copy.jpg) com «INT. BOYS GIRLS SLO — ARBORETUM — 16.–18. avgust»."
       }
     },
     {
@@ -6987,9 +6904,9 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2027-06-28",
-      "fim": "2027-06-28",
-      "dias": 1,
+      "ini": null,
+      "fim": null,
+      "dias": null,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
@@ -7026,9 +6943,9 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": false,
+      "semDatas": true,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "eu14",
@@ -7154,6 +7071,12 @@
           "power": 13.3742,
           "jogadores": 4
         }
+      },
+      "data2026": null,
+      "verificado": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "em": "2026-12-08",
+        "nota": "É um circuito de várias provas, não uma prova com uma data. Etapas de 2027 lidas no calendário: Lithuanian Junior Open 28–30 Jun (The Capitals, Vilnius) · Latvian Junior Open 12–14 Jul (Ozo Golf Club) — cada uma tem a sua linha nas provas do EGR."
       }
     },
     {
@@ -7170,7 +7093,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Royal Waterloo Golf Club — La Marache (2027); 2026 foi no Le Lion",
+      "local": "Royal Waterloo GC (La Marache)",
       "regiao": "Bélgica",
       "link": "https://golfbelgium.be/fr/international/biac-u14/",
       "linkRotulo": "Página da prova (RBGF / Golf Belgium)",
@@ -7226,7 +7149,7 @@
           "rotulo": "Calendário EGA 2026 juniores (PDF)"
         },
         {
-          "url": "https://www.rwgc.be",
+          "url": "https://rwgc.be/",
           "rotulo": "Royal Waterloo GC"
         }
       ],
@@ -7542,6 +7465,12 @@
         ],
         "notas": "Datas e campo 2027 só do calendário EGA (La Marache); brochura 2027 ainda não encontrada. O site Golf Belgium liga os resultados para um GolfBox errado (5806861 é um Bélgica–Holanda U12-U14); os IDs certos saíram do calendário GolfBox da RBGF. Nenhum português na edição 2026 (Le Lion).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "JULY 1-3 Belgian International Girls' & Boys' (U14) Championship - Albert Vermeiren Trophy — Royal Waterloo GC (La Marache) — Belgium",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -7578,7 +7507,7 @@
           "rotulo": "EGR 2020 (Donaghadee)"
         },
         {
-          "url": "https://www.golfnet.ie/news/gui/ulster/4758/murphy-wins-the-ulster-u14-boys-open",
+          "url": "https://www.irishgolfdesk.com/news-files/2020/12/11/keating-hogg-and-murphy-win-2020-underage-orders-of-merit",
           "rotulo": "2020 — Golfnet (Murphy ganha o Ulster U14)"
         }
       ],
@@ -7676,6 +7605,11 @@
         "portugueses": [],
         "notas": "Existe como Open com quadro U14 — não é só U16. Jogou-se em 2024 e 2026 (anos em que o Leinster e o Munster U14 não se jogaram). Distância ≈5400 m em 2024. Em 2022 houve só o «Ulster U14 Boys Closed» (fechado). Resultado de 2026 e tee usado não encontrados. Sem portugueses.",
         "wagr": null
+      },
+      "verificado": {
+        "url": "https://irishgolfer.ie/latest-golf-news/2026/11/20/irish-golf-prepares-for-historic-year/",
+        "em": "2026-12-08",
+        "nota": "Programa 2027 da Golf Ireland: só encontrei os campeonatos principais (artigo «Irish golf prepares for historic year», Irish Golfer 20/11/2026, que recusa pedidos automáticos); nenhuma fonte lista ainda os U14 provinciais."
       }
     },
     {
@@ -7685,14 +7619,14 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-07-06",
+      "fim": "2027-07-06",
+      "dias": 1,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Cahir Park GC em 2025 segundo o GolfGenius (o EGR diz Clonmel GC); Tralee GC (2019); Lahinch Castle (2018)",
+      "local": "Muskerry Golf Club",
       "regiao": "Irlanda",
       "link": "https://www.golfgenius.com/pages/11123095542811359568",
       "linkRotulo": "2025 — Resultados (GolfGenius, «Cahir Park»)",
@@ -7728,8 +7662,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-03",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -7793,6 +7727,12 @@
         "portugueses": [],
         "notas": "Sede de 2025 com informação contraditória: o título do GolfGenius diz «Cahir Park» e o EGR diz Clonmel — fica Cahir Park, que é o nome dado pela organização. Distância ≈5530 m. Sem edição em 2024 nem em 2026. HCP-limite, preço e corte de idade não encontrados. Sem portugueses.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.golfgenius.com/pages/13257097484225771540",
+        "citacao": "6-Jul — Munster U14 Boy's Open Championship — Muskerry — Golf Ireland National Regional Championship Fixtures 2027 (versão de 04/12/2026)",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -7821,7 +7761,7 @@
           "rotulo": "Inscrições e resultados 2026 (NextCaddy 61181)"
         },
         {
-          "url": "https://www.rfga.org",
+          "url": "https://portal.golfandalucia.com/es/",
           "rotulo": "RFGA"
         }
       ],
@@ -7893,6 +7833,11 @@
         "portugueses": [],
         "notas": "É o «Internacional» do calendário infantil da Federação Andaluza. Só há dados no repo da edição de 2026; vencedores e distâncias de 2024 e 2025 não encontrados (o NextCaddy dessas edições não está no repo e a RFGA não publica o arquivo). CR/slope não publicados. Nenhum português em 2026.",
         "wagr": null
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "As circulares de 2027 da RFGA só têm a 1/27 e a 2/27 (Copa Andalucía feminina e masculina). A do Internacional Infantil de 2026 foi a 36/26."
       }
     },
     {
@@ -7902,23 +7847,23 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-07-04",
+      "fim": "2027-07-06",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Golf de Paris Val d'Europe (percurso Red/Blue para 12+; White 9 buracos para os mais novos), Magny-le-Hongre",
+      "local": "Golf de Paris Val d'Europe (Magny-le-Hongre) — o da página; a edição de 2027 ainda não tem página própria",
       "regiao": "França",
-      "link": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=21795",
-      "linkRotulo": "Resultados 2026 (signupanytime, t=21795)",
+      "link": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/517730/paris-invitational-2026",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=18975",
-          "rotulo": "Resultados 2025 (signupanytime, t=18975)"
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/517730/paris-invitational-2026/results",
+          "rotulo": "Resultados 2026 (signupanytime, t=21795)"
         },
         {
           "url": "https://tournaments.uskidsgolf.com/sites/default/files/international_partner_yardages_0.png",
@@ -7941,8 +7886,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-04",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -8081,6 +8026,12 @@
           "power": 16.6263,
           "jogadores": 1
         }
+      },
+      "datasFonte": {
+        "url": "https://tournaments.uskidsgolf.com/node/517730",
+        "citacao": "2027 Dates: July 4-6, 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -8264,6 +8215,12 @@
           "power": 26.9638,
           "jogadores": 14
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "6-8 Scottish Boys' U16 Open Championship — Deeside Golf Club — Scotland",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -8273,14 +8230,14 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-07-12",
+      "fim": "2027-07-12",
+      "dias": 1,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Muda todos os anos — Athlone GC (2026), Ballina GC (2024), Westport GC (2022), Ballinasloe GC (2019)",
+      "local": "Carrick-on-Shannon Golf Club",
       "regiao": "Irlanda",
       "link": "https://www.europeangolfrankings.com/events/9383",
       "linkRotulo": "EGR 2024 (Ballina)",
@@ -8316,8 +8273,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-06",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -8405,6 +8362,12 @@
         "portugueses": [],
         "notas": "Existe como Open com quadro U14 — não é só U16. Jogou-se em 2022, 2024 e 2026; em 2026 cai 5 dias depois do Ulster U14 (Portadown, 1 Jul) e três semanas antes do Irish U14 — dá para juntar numa viagem. Resultado de 2026 e tees não encontrados. Sem portugueses.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.golfgenius.com/pages/13257097484225771540",
+        "citacao": "12-Jul — Connacht U16 Boys' Open Championship (includes Cat. U14) — Carrick-on-Shannon — Golf Ireland National Regional Championship Fixtures 2027 (versão de 04/12/2026)",
+        "provisorio": false,
+        "nota": "Em 2027 os U14 jogam dentro do Connacht U16 Boys' Open."
       }
     },
     {
@@ -8414,14 +8377,14 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-06-28",
+      "fim": "2027-06-28",
+      "dias": 1,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Muda todos os anos — Wicklow GC (2025), Royal Tara GC (2021), Ashbourne GC (2020), Elmgreen (2019)",
+      "local": "Dundalk Golf Club",
       "regiao": "Irlanda",
       "link": "https://www.golfgenius.com/pages/11137983426286614770",
       "linkRotulo": "2025 — Resultados (GolfGenius, Wicklow)",
@@ -8465,8 +8428,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-07",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -8543,6 +8506,12 @@
         "portugueses": [],
         "notas": "Prova de uma só volta, curta (≈5300 m, CR 68.5 em 2025). Não há edição de 2024 no EGR nem no calendário Golf Ireland 2026; em 2025 jogou-se com o Munster U14. Limite de HCP, preço e corte de idade não encontrados (as páginas de condições da Golf Ireland não carregam). Sem portugueses (EGR 2021 e 2025).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.golfgenius.com/pages/13257097484225771540",
+        "citacao": "28-Jun — Leinster U14 Boys' Open Championship — Dundalk — Golf Ireland National Regional Championship Fixtures 2027 (versão de 04/12/2026)",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -8553,19 +8522,23 @@
       "wagrFonte": null,
       "wagr2026": null,
       "ini": "2027-07-11",
-      "fim": "2027-07-11",
-      "dias": 1,
+      "fim": "2027-07-16",
+      "dias": 6,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Trump National Doral, Miami — 2027: Boys 12-13 no Golden (Gold) Palm, Boys 14-15 no Golden Palm",
+      "local": "Trump National Doral, Miami",
       "regiao": "EUA",
-      "link": "https://optimist.org/golf/",
-      "linkRotulo": "Optimist Junior Golf (site oficial)",
+      "link": "https://optimist.org/golf/golf-championships.cfm",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://optimist.org/golf/",
+          "rotulo": "Optimist Junior Golf (site oficial)"
+        },
         {
           "url": "https://www.optimist.org/golf/golf-championships-courses.cfm",
           "rotulo": "Atribuição de campos e jardas 2027"
@@ -8587,7 +8560,7 @@
           "rotulo": "How to qualify"
         },
         {
-          "url": "https://www.optimist.org/documents/2026/golf/2026%2Doijgc%2Dmedia%2Drelease%2Epdf",
+          "url": "https://optimist.org/Documents/2027/Golf/2026_Optimist_Championship_Fact_Sheet.pdf",
           "rotulo": "Comunicado 2026 (datas das fases)"
         },
         {
@@ -8643,7 +8616,7 @@
       "aoVivo": null,
       "semDatas": false,
       "dataAprox": null,
-      "datasVarias": true,
+      "datasVarias": false,
       "inscritos": null,
       "fora": {
         "grupo": "usa",
@@ -8886,6 +8859,12 @@
           "jogadores": 25,
           "nota": "só o 16-18"
         }
+      },
+      "datasFonte": {
+        "url": "https://optimist.org/golf/",
+        "citacao": "July 11-16, 2027 — Boys 10-11, 12-13 and Girls 10-12 · July 15-20, 2027 — Boys 14-15 and Girls 13-14 · July 19-24, 2027 — Girls 15-18 · July 23-28, 2027 — Boys 16-18",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -8902,9 +8881,9 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "San Diego (vários campos; 15-18 em Torrey Pines). Boys 13-14: The Golf Club of California, Fallbrook (página 'course information', provavelmente de 2026); 2025 La Valle Coastal Club. Boys 11-12: El Camino CC, Oceanside",
+      "local": "San Diego — a página dos campos não tem ano (Boys 13-14: The Golf Club of California, Fallbrook; Boys 11-12: El Camino CC, Oceanside)",
       "regiao": "EUA",
-      "link": "https://juniorworldgolf.com/",
+      "link": "https://www.juniorworldgolf.com/",
       "linkRotulo": "Site oficial",
       "regulamento": null,
       "refRegulamento": null,
@@ -8922,24 +8901,12 @@
           "rotulo": "Campeões anteriores"
         },
         {
-          "url": "https://jwgc.bluegolf.com/bluegolf/jwgc26/event/jwgc261/contest/35/leaderboard.htm",
+          "url": "https://www.juniorworldgolf.com/leaderboard",
           "rotulo": "Resultados 2026 — Boys 13-14 (BlueGolf)"
-        },
-        {
-          "url": "https://jwgc.bluegolf.com/bluegolf/jwgc26/event/jwgc261/contest/31/leaderboard.htm",
-          "rotulo": "Resultados 2026 — Boys 11-12 (BlueGolf)"
         },
         {
           "url": "https://www.amateurgolf.com/golf-tournament-news/33426/RESULTS--2025-Junior-World-Golf-Championships",
           "rotulo": "Resultados 2025 (AmateurGolf)"
-        },
-        {
-          "url": "https://jwgc.bluegolf.com/bluegolf/jwgc23/event/jwgc231/contest/47/leaderboard.htm",
-          "rotulo": "Resultados 2023 — Boys 13-14 (BlueGolf)"
-        },
-        {
-          "url": "https://jwgc.bluegolf.com/bluegolf/jwgc23/event/jwgc231/contest/43/leaderboard.htm",
-          "rotulo": "Resultados 2023 — Boys 11-12 (BlueGolf)"
         },
         {
           "url": "https://indiagolfweekly.com/?p=24911",
@@ -9099,6 +9066,12 @@
           "power": 231.6247,
           "jogadores": 87
         }
+      },
+      "datasFonte": {
+        "url": "https://www.juniorworldgolf.com/",
+        "citacao": "July 12-15, 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -9304,6 +9277,12 @@
           "power": 33.6066,
           "jogadores": 29
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "13-15 English Boys' (U16) Open Amateur Stroke Play Championship (McGregor Trophy) — Sandiway Golf Club",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -9441,6 +9420,12 @@
           "power": 75.1316,
           "jogadores": 42
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "14-17 OK Dutch Junior Open - Boys and Girls — Golfclub Toxandria — Netherlands",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -9582,6 +9567,12 @@
         "portugueses": [],
         "notas": "Confirmado que não há quadro U14: é um U18 com campo de cerca de 6300–6500 m e CR de 74–75. Os melhores sub-14 ficaram a meio da tabela (21.º–30.º). A sede muda (Greensgate em 2024 e 2027). Sem portugueses em 2024–2026.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "15-17 Czech International Boys & Girls Championship — Greensgate GC/Dýšina — Czechia",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -9598,7 +9589,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Palm Desert / Rancho Mirage (Califórnia) — vários campos; 2026: Boys 13-14 em Desert Willow (Mountain View); 2025: Westin Mission Hills (Pete Dye)",
+      "local": "Palm Desert, CA (hotel-sede: Westin Rancho Mirage Golf Resort & Spa)",
       "regiao": "EUA",
       "link": "https://fcgworldchampionship.com/",
       "linkRotulo": "Site oficial",
@@ -9620,14 +9611,6 @@
         {
           "url": "https://fcgworldchampionship.com/2024/06/08/course-line-up/",
           "rotulo": "Campos"
-        },
-        {
-          "url": "https://fcg.bluegolf.com/bluegolf/fcg26/event/fcg268/contest/13/leaderboard.htm",
-          "rotulo": "Resultados 2026 — Boys 13-14 (BlueGolf)"
-        },
-        {
-          "url": "https://fcg.bluegolf.com/bluegolf/fcg25/event/fcg251/contest/17/leaderboard.htm",
-          "rotulo": "Resultados 2025 — Boys 13-14 (BlueGolf)"
         },
         {
           "url": "https://www.amateurgolf.com/amateur-golf-tournaments/12920/fcg-callaway-world-championship",
@@ -9821,6 +9804,12 @@
           "power": 84.7276,
           "jogadores": 33
         }
+      },
+      "datasFonte": {
+        "url": "https://fcgworldchampionship.com/",
+        "citacao": "July 19-21, 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -9830,16 +9819,16 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-07-20",
+      "fim": "2027-07-22",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Lough Erne Resort — Castle Hume (par 71) + Faldo Championship (par 72)",
+      "local": "Lough Erne Resort",
       "regiao": "Irlanda do Norte",
-      "link": "https://championofchampions.co",
+      "link": "https://championofchampions.co/",
       "linkRotulo": "Site oficial (só a edição em curso)",
       "regulamento": null,
       "refRegulamento": null,
@@ -9861,7 +9850,7 @@
           "rotulo": "2023 — Resultados (GolfGenius)"
         },
         {
-          "url": "https://cjga.com/champion-of-champions/",
+          "url": "https://cjga.com/2025/06/25/cjga-announces-landmark-international-partnership-with-champion-of-champions-world-championship/",
           "rotulo": "CJGA (Canadá) — isenções/qualificação"
         },
         {
@@ -9885,8 +9874,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-21",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -10025,6 +10014,12 @@
           "power": 22.5975,
           "jogadores": 3
         }
+      },
+      "datasFonte": {
+        "url": "https://championofchampions.co/",
+        "citacao": "will take place from 20–22 July 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -10041,7 +10036,7 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Royal Waterloo Golf Club (Bélgica) — o calendário EGA 2027 não diz qual percurso (o pedido refere La Marache, por confirmar)",
+      "local": "Royal Waterloo Golf Club (La Marache)",
       "regiao": "Bélgica",
       "link": "https://www.ega-golf.ch/events/ega/latest/957",
       "linkRotulo": "EGA — página do evento",
@@ -10423,6 +10418,12 @@
           "power": 63.3726,
           "jogadores": 33
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "22-24 European Young Masters — Royal Waterloo Golf Club — Belgium",
+        "provisorio": false,
+        "nota": "O percurso (La Marache) lê-se no calendário provisório da federação belga de 30/11/2026."
       }
     },
     {
@@ -10583,6 +10584,12 @@
         "portugueses": [],
         "notas": "O link node/517536 dado no pedido é a página de 2026 (lista 2027 como data futura). Age date 2027 não lida, assumida igual (fim de Julho) — confirmar.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://tournaments.uskidsgolf.com/node/517536",
+        "citacao": "Future Dates 2027: July 22 - July 24 | Cup: July 25",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -10592,8 +10599,8 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": "2027-07-23",
-      "fim": "2027-07-25",
+      "ini": "2027-07-16",
+      "fim": "2027-07-18",
       "dias": 3,
       "voltas": null,
       "voltasFonte": null,
@@ -10756,6 +10763,12 @@
           "jogadores": 27,
           "nota": "por confirmar"
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "16-18 Austrian Girls and Boys U10 - U21 — Diamond Country Club — Austria",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -10772,9 +10785,9 @@
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Golf Club Castelconturbia / Bogogno (Itália)",
+      "local": "Bogogno Golf Resort (Itália) — não Castelconturbia",
       "regiao": "Itália",
-      "link": "https://brjgt.bluegolf.com",
+      "link": "https://juniorgolftour.co.uk/european-open-italy/",
       "linkRotulo": "BJGT (BlueGolf) brjgt27",
       "regulamento": null,
       "refRegulamento": null,
@@ -10877,6 +10890,12 @@
           "power": 22.3756,
           "jogadores": 4
         }
+      },
+      "datasFonte": {
+        "url": "https://juniorgolftour.co.uk/european-open-italy/",
+        "citacao": "European Open - Bogogno Golf Resort, Northern Italy, 27th-29th July 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -11073,6 +11092,12 @@
           "jogadores": 2,
           "nota": "só o U16"
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "28-30 Irish Under-14 & Under-16 Boys' Open Championships — Clonmel Golf Club",
+        "provisorio": false,
+        "nota": "O calendário da Golf Ireland (04/12/2026) dá 27–30 Jul, com os Interprovinciais U14/U16."
       }
     },
     {
@@ -11224,6 +11249,12 @@
         "portugueses": [],
         "notas": "Aberta a estrangeiros por regulamento, mas quase só ingleses (2026: 73 de 76; 1 lituano, 1 escocês, 1 irlandês). Campo grande (~70 U14) e forte: 858 pontos EGR em 2026. A regra de idade (a 1 de Janeiro) dá ao Manuel duas edições, 2027 e 2028. ⚠ Coincide com o US Kids World Teen (29–31 Jul 2027) e com o Irish U14 & U16 (28–30 Jul 2027). Sem portugueses.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.northofenglandu14golf.co.uk/",
+        "citacao": "2027 North of England Under 14 Junior Strokeplay Championship 28th – 30th July 2027 · Chester le Street Golf Club",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -11233,20 +11264,24 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-08-02",
+      "fim": "2027-08-05",
+      "dias": 4,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Berliner Golf & Country Club Motzener See (Motzen), combinação A+C — 2025 e 2026; em 2024 foi no Golfclub Bad Saarow (Faldo Course)",
+      "local": "Berliner Golf & Country Club Motzener See",
       "regiao": "Alemanha",
-      "link": "https://globaljuniorgolflive.com/tournament/berlin-juniors-international-2026-germany/",
-      "linkRotulo": "GJG — página 2026",
+      "link": "https://globaljuniorgolflive.com/tournament/berlin-juniors-international-2027-germany/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://globaljuniorgolflive.com/tournament/berlin-juniors-international-2026-germany/",
+          "rotulo": "GJG — página 2026"
+        },
         {
           "url": "https://globaljuniorgolflive.com/wp-content/uploads/Berlin-Juniors-International-2026.pdf",
           "rotulo": "GJG — informação do torneio 2026 (PDF)"
@@ -11298,8 +11333,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-28",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -11390,6 +11425,12 @@
         "portugueses": [],
         "notas": "Prova GJG de Verão, fora do calendário GJG 2026/27 publicado (que pára em Julho). Rankings: WAGR, JGR, JGS (também EGR em 2024 e 2025). Os U14 jogam do MESMO tee que os rapazes mais velhos — em Motzen são as brancas, par 74 e CR 75,4: muito comprido para U14. Quadro U14 de 18–21 rapazes, quase só alemães. Até 2021 jogava-se em Schloss Wilkendorf (EGR 4944 e 5537: CR 72,7, 6096 m, par 72).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://globaljuniorgolflive.com/tournament/berlin-juniors-international-2027-germany/",
+        "citacao": "Aug 02 - Aug 05 2027 Berlin Juniors International 2027, Germany … Berliner Golf & Country Club Motzener See, Germany",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -11679,320 +11720,12 @@
           "power": 51.7452,
           "jogadores": 14
         }
-      }
-    },
-    {
-      "id": "intl-world-kids-golf-amendoeira",
-      "circ": "f-pt",
-      "nome": "World Kids Golf (Amendoeira)",
-      "wagr": false,
-      "wagrFonte": null,
-      "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
-      "voltas": null,
-      "voltasFonte": null,
-      "buracos": null,
-      "campo": null,
-      "local": "Amendoeira Golf Resort — Faldo Course (2024–2026; 2023: O'Connor Jnr)",
-      "regiao": "Portugal",
-      "link": "https://worldkidsgolf.amendoeiraresort.com/",
-      "linkRotulo": "Site oficial",
-      "regulamento": null,
-      "refRegulamento": null,
-      "links": [
-        {
-          "url": "https://worldkidsgolf.amendoeiraresort.com/worldkidsgolf2025_en",
-          "rotulo": "Versão inglesa"
-        },
-        {
-          "url": "https://worldkidsgolf.amendoeiraresort.com/wp-content/uploads/2026/03/WKG_CathegoriesTess26.pdf",
-          "rotulo": "Categorias e tees 2026 (PDF, com metros por tee)"
-        },
-        {
-          "url": "https://worldkidsgolf.amendoeiraresort.com/wp-content/uploads/2026/03/WKG_REGRAS-REGULAMENTO-26.pdf",
-          "rotulo": "Regras & Regulamento 2026 (PDF)"
-        },
-        {
-          "url": "https://worldkidsgolf.amendoeiraresort.com/wp-content/uploads/2026/03/Event-Schedule-WKG-2026.pdf",
-          "rotulo": "Programa 2026 (PDF)"
-        },
-        {
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfM6QIzSRh-rQdXbOQnqSDmPxu0EYgA395cZ_nutFQdKbcI5Q/viewform?usp=header",
-          "rotulo": "Formulário de inscrição 2026"
-        },
-        {
-          "url": "https://scoring-pt.datagolf.pt/scripts/tourn_admissions.asp?club=179&tourn=10605&ack=0LDOIDN3IJ",
-          "rotulo": "Inscritos Sub-14 2026 (FPG/DataGolf, tourn 10605)"
-        },
-        {
-          "url": "https://www.record.pt/modalidades/golfe/detalhe/luso-italiano-matteo-balzer-vence-world-kids-golf",
-          "rotulo": "Resultados 2026 (Record)"
-        },
-        {
-          "url": "https://postal.pt/nacional/rodrigo-marques-santos-conquista-titulo-nacional-juvenil-no-amendoeira-world-kids-golf/",
-          "rotulo": "Resultados 2025 (Postal)"
-        },
-        {
-          "url": "https://postal.pt/desporto/joao-crasi-alves-campeao-soma-segundo-titulo-na-12a-edicao-do-amendoeira-world-kids-golf/",
-          "rotulo": "Resultados 2023 (Postal)"
-        }
-      ],
-      "quem": "Regulamento 2026: aberto a jogadores Sub-21 filiados numa federação reconhecida; inscrições por ordem de chegada, confirmadas com o pagamento. Escalões por ano de nascimento (2026): Sub-21 2005–07, Sub-16/18 2008–11, Sub-14 2012–13, Sub-12 2014–15, Sub-10 2016. 3 voltas (Sub-10 9 buracos/dia; resto 18/dia), sem corte; Sub-10 e Sub-12 em Stableford gross/net, Sub-14 a Sub-21 stroke play gross/net. Campeões do torneio = melhor gross Sub-16/18 e Sub-21 (contam para o WAGR quando se aplicam as condições). Volta de treino na véspera e torneio Pais & Filhos. Preço e limite de HCP: não indicados no site. Por analogia, em 2027 o Sub-14 deve ser nascidos 2013–14 (Manuel entra) — confirmar.",
-      "nivel": null,
-      "nivelNota": null,
-      "classificacoes": null,
-      "formato": null,
-      "preco": null,
-      "precoCurto": null,
-      "inscricao": null,
-      "regras": null,
-      "condicoesFicha": null,
-      "aviso": null,
-      "marcas": null,
-      "marcasFonte": null,
-      "marcasFonteCurta": null,
-      "anterior": null,
-      "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-29",
-      "datasVarias": false,
-      "inscritos": null,
-      "fora": {
-        "grupo": "pt",
-        "pais": "Portugal",
-        "nomeCompleto": "World Kids Golf by Amendoeira Golf Resort",
-        "datasTexto": null,
-        "campoTexto": "Amendoeira Golf Resort — Faldo Course (2024–2026; 2023: O'Connor Jnr)",
-        "esc": "Sub-14",
-        "escNota": null,
-        "ref": {
-          "metros": 5858,
-          "ano": 2026,
-          "escalao": "Rapazes Sub-14",
-          "par": 72,
-          "doEscalao": true
-        },
-        "distancias": [
-          {
-            "ano": 2026,
-            "campo": "Faldo Course",
-            "escalao": "Rapazes Sub-14",
-            "tee": "Amarelo",
-            "metros": 5858,
-            "par": 72,
-            "cr": 70.9,
-            "slope": 134,
-            "fonte": "PDF Categorias & Tees 2026 (metros) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo); cartões WHS dos portugueses = AMARELAS"
-          },
-          {
-            "ano": 2026,
-            "campo": "Faldo Course",
-            "escalao": "Sub-12 (rapazes e raparigas)",
-            "tee": "Vermelho",
-            "metros": 4703,
-            "par": 72,
-            "cr": 65.1,
-            "slope": 123,
-            "fonte": "PDF Categorias & Tees 2026 + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo) (CR/Slope do tee vermelho masculino)"
-          },
-          {
-            "ano": 2026,
-            "campo": "Faldo Course",
-            "escalao": "Raparigas Sub-14",
-            "tee": "Vermelho",
-            "metros": 4703,
-            "par": 72,
-            "cr": 70.2,
-            "slope": 122,
-            "fonte": "PDF Categorias & Tees 2026 + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo) (CR/Slope femininos)"
-          },
-          {
-            "ano": 2026,
-            "campo": "Faldo Course",
-            "escalao": "Rapazes Sub-16/18 e Sub-21",
-            "tee": "Branco",
-            "metros": 6296,
-            "par": 72,
-            "cr": 73.1,
-            "slope": 139,
-            "fonte": "PDF Categorias & Tees 2026 + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2024,
-            "campo": "Faldo Course",
-            "escalao": "Rapazes Sub-14",
-            "tee": "Azuis",
-            "metros": 5334,
-            "par": 72,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2024,
-            "campo": "Faldo Course",
-            "escalao": "Sub-12",
-            "tee": "Verdes",
-            "metros": 3738,
-            "par": 72,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2023,
-            "campo": "O'Connor Jnr Course",
-            "escalao": "Rapazes Sub-14",
-            "tee": "Azuis",
-            "metros": 5640,
-            "par": 72,
-            "cr": 69.2,
-            "slope": 126,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          },
-          {
-            "ano": 2023,
-            "campo": "O'Connor Jnr Course",
-            "escalao": "Sub-12",
-            "tee": "Vermelhas",
-            "metros": 5242,
-            "par": 72,
-            "cr": 67.2,
-            "slope": 122,
-            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
-          }
-        ],
-        "historico": [
-          {
-            "ano": 2026,
-            "campo": "Faldo Course",
-            "escalao": "Rapazes Sub-14",
-            "vencedor": "Nuno Palmares (Estoril)",
-            "pais": "Portugal",
-            "score": 221,
-            "toPar": 5,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Record (73-76-72); 2.º João Rocha 226"
-          },
-          {
-            "ano": 2026,
-            "campo": "Faldo Course",
-            "escalao": "Raparigas Sub-14",
-            "vencedor": "Catarina Sousa Conceição (Vilamoura)",
-            "pais": "Portugal",
-            "score": 246,
-            "toPar": 30,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Record (84-82-80)"
-          },
-          {
-            "ano": 2026,
-            "campo": "Faldo Course",
-            "escalao": "Sub-12 rapazes (Stableford gross)",
-            "vencedor": "Ricardo Castro Ferreira (Estoril)",
-            "pais": "Portugal",
-            "score": "105 pts",
-            "toPar": null,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Record (36-34-35 pts)"
-          },
-          {
-            "ano": 2025,
-            "campo": "Faldo Course",
-            "escalao": "Rapazes Sub-14",
-            "vencedor": "Miguel Silva",
-            "pais": "Portugal",
-            "score": 235,
-            "toPar": 19,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Postal (29/07/2025); 2.º José Silva 247"
-          },
-          {
-            "ano": 2025,
-            "campo": "Faldo Course",
-            "escalao": "Raparigas Sub-14",
-            "vencedor": "Carlota Balzer (Amendoeira)",
-            "pais": "Portugal",
-            "score": 269,
-            "toPar": 53,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Postal"
-          },
-          {
-            "ano": 2025,
-            "campo": "Faldo Course",
-            "escalao": "Sub-12 (Stableford gross)",
-            "vencedor": "Ziyang Guo (Estoril)",
-            "pais": "Portugal",
-            "score": "101 pts",
-            "toPar": null,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Postal"
-          },
-          {
-            "ano": 2024,
-            "campo": "Faldo Course",
-            "escalao": "Rapazes Sub-14",
-            "vencedor": null,
-            "pais": null,
-            "score": null,
-            "toPar": null,
-            "voltas": 3,
-            "corte": null,
-            "notas": "Vencedor não encontrado. Pelos cartões WHS FPG, Brooks Barker fez 71-79-77 = 227 (melhor entre os jogadores com cartão FPG) e Eathan Prybys Orton 236 (noticiado como 2.º) — não confirmado",
-            "fonte": "—"
-          },
-          {
-            "ano": 2023,
-            "campo": "O'Connor Jnr Course",
-            "escalao": "Rapazes Sub-14",
-            "vencedor": "Matteo Balzer (Amendoeira)",
-            "pais": "Portugal",
-            "score": 232,
-            "toPar": 16,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Postal (76-77-79); 2.º Ethan Southerland ENG 241"
-          },
-          {
-            "ano": 2023,
-            "campo": "O'Connor Jnr Course",
-            "escalao": "Sub-12 (Stableford)",
-            "vencedor": "Rodrigo Sousa Correia (Vilamoura)",
-            "pais": "Portugal",
-            "score": "96 pts",
-            "toPar": null,
-            "voltas": 3,
-            "corte": null,
-            "fonte": "Postal"
-          }
-        ],
-        "portugueses": [
-          {
-            "ano": 2026,
-            "nome": "João Rocha (Estoril) — Sub-14",
-            "posicao": 2,
-            "score": 226
-          },
-          {
-            "ano": 2025,
-            "nome": "José Silva — Sub-14",
-            "posicao": 2,
-            "score": 247
-          },
-          {
-            "ano": 2023,
-            "nome": "Ethan Prybys Orton (Vila Sol) — Sub-12",
-            "posicao": 2,
-            "score": "87 pts"
-          }
-        ],
-        "notas": "15.ª edição em 28–31 Jul 2026 (72 jogadores, 15 países). Datas de 2027 não publicadas (padrão: última semana de Julho). Contradição em 2026: a notícia da Record diz Sub-14 nas \"azuis\", mas o regulamento (tee amarelo) e os cartões WHS FPG dão AMARELAS — usei amarelas. Em 2024 os Sub-14 jogaram azuis (cartões WHS). Prova organizada pelo Amendoeira (clube FPG 179), registada na FPG; resultados ficam em scoring-pt.datagolf.pt (classif.asp?club=179&tourn=...). Vencedor Sub-14 de 2024 por confirmar.",
-        "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://tournaments.uskidsgolf.com/tournaments/world-teen/find-tournament/517597/world-teen-championship-2026/player-hub",
+        "citacao": "Future Dates 2027: July 29 - July 31 | Cup: August 1",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -12002,20 +11735,24 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-07-29",
+      "fim": "2027-07-29",
+      "dias": 1,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Harewood Downs GC (Amersham, Buckinghamshire) — sempre o mesmo",
+      "local": "Harewood Downs Golf Club",
       "regiao": "Inglaterra",
-      "link": "https://bbogolf.com/event/douglas-johns-trophy-2/",
-      "linkRotulo": "BB&O — página da prova 2026",
+      "link": "https://bbogolf.com/event/douglas-johns-trophy-3/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://bbogolf.com/event/douglas-johns-trophy-2/",
+          "rotulo": "BB&O — página da prova 2026"
+        },
         {
           "url": "https://bbogolf.com/tiago-wins-douglas-johns-trophy/",
           "rotulo": "2026 — BB&O (Tiago Fernandes ganha)"
@@ -12053,8 +11790,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-07-29",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -12144,6 +11881,12 @@
         "portugueses": [],
         "notas": "Não é sub-14, mas conta para o EGR e os melhores sub-14 ingleses jogam-na (Duffield, Karim, Champness ficaram no top-5). Campo curto (≈5500 m, par 69). Elegibilidade de estrangeiros, HCP-limite e preço por confirmar. Sem portugueses.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://bbogolf.com/event/douglas-johns-trophy-3/",
+        "citacao": "Douglas Johns Trophy 29/07/2027 … Venue Harewood Downs Golf Club",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -12394,6 +12137,12 @@
         ],
         "notas": "Metros convertidos das jardas do GolfGenius (o rótulo da linha é 'Yardage'; Fulford a 6434 'metros' seria mais longo do que o campeonato da Open RQ, 6835 jd — logo são jardas). ATENÇÃO para o repo: o scrape-golfgenius-node.js só converte quando a linha diz 'Yards', e o GG mostra 'Yardage' — dados GG gravados como metros podem estar em jardas. Página 2027 (GolfGenius/England Golf) ainda não encontrada; preço e HCP de 2027 só o HCP confirmado pela EGA. Não há U12 nem raparigas (o English Girls' U16/U14 é outra prova).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "3-5 English Boys' (U14) Open Amateur Stroke Play Championship (Reid Trophy) — Shifnal Golf Club",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -12533,6 +12282,12 @@
           "power": 25.4297,
           "jogadores": 7
         }
+      },
+      "datasFonte": {
+        "url": "https://bayerischer-golfverband.de/bavarian-youth-open",
+        "citacao": "Die Bavarian Youth Open finden vom 3. bis 5. August 2027 im Golf- und Landclub Holledau statt",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -12699,6 +12454,12 @@
           "jogadores": 3,
           "nota": "U16"
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "3-5 Estonian Junior Open — Estonia",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -12881,6 +12642,11 @@
           "power": 20.3714,
           "jogadores": 2
         }
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "O calendário GJG tem hoje 51 provas, até 7 Nov 2027, e NÃO traz nenhuma «European Juniors International» nem prova em Verden (a mais parecida é a «European Spring Junior 2027», 1–4 Mar, Empordà — outra prova)."
       }
     },
     {
@@ -13057,6 +12823,12 @@
         "portugueses": [],
         "notas": "Jardas convertidas para metros (Scottish Golf publica jardas). Sem portugueses nos resultados EGR de 2023-2025 (2026 sem lista completa na EGR). Data-limite de idade (provavelmente <14 a 1 Jan) por confirmar. Página 2027 não encontrada.",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "9-10 Scottish U14 Open Championship — Kilmacolm Golf Club — Scotland",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -13066,20 +12838,24 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-08-09",
+      "fim": "2027-08-09",
+      "dias": 1,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Fairmont St Andrews (2025: Monteith & Fairmont)",
+      "local": "Fairmont St Andrews",
       "regiao": "Escócia",
-      "link": "https://rockgolfleague.com/event/world-wagr-series-fairmont-st-andrews-2026/",
-      "linkRotulo": "Rock Golf League — página da etapa 2026",
+      "link": "https://rockgolfleague.com/event/world-wagr-series-fairmont-st-andrews-2027/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://rockgolfleague.com/event/world-wagr-series-fairmont-st-andrews-2026/",
+          "rotulo": "Rock Golf League — página da etapa 2026"
+        },
         {
           "url": "https://rockgolfleague.com/schedule/",
           "rotulo": "Rock Golf League — calendário"
@@ -13119,8 +12895,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-08-10",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -13202,6 +12978,12 @@
           "power": 21.6121,
           "jogadores": 3
         }
+      },
+      "datasFonte": {
+        "url": "https://rockgolfleague.com/event/world-wagr-series-fairmont-st-andrews-2027/",
+        "citacao": "World WAGR Series- Fairmont St Andrews (2027) … 09 August 2027",
+        "provisorio": false,
+        "nota": "A fonte só escreve o dia de início."
       }
     },
     {
@@ -13319,6 +13101,12 @@
           "power": 43.1739,
           "jogadores": 12
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "10-12 Hungarian Junior Open Championship — Zala Springs Golf Resort — Hungary",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -13501,6 +13289,11 @@
           "power": 23.7774,
           "jogadores": 5
         }
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "A página ainda diz «11. - 13. August 2026»; não está no calendário EGA 2027."
       }
     },
     {
@@ -13510,31 +13303,23 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-08-12",
+      "fim": "2027-08-14",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
       "campo": null,
-      "local": "Pádua, Veneto (2023–2026: Boys 13/14 em Golf Club Frassanelle; Boys 12 em GC Della Montecchia White/Red; sede Galzignano Terme)",
+      "local": "Pádua (campos de 2027 por anunciar; 2026: Montecchia, Galzignano, Frassanelle)",
       "regiao": "Itália",
-      "link": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=22243",
-      "linkRotulo": "Resultados 2026 (signupanytime, t=22243)",
+      "link": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/518230/venice-open-2026",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=19418",
-          "rotulo": "Resultados 2025 (signupanytime, t=19418)"
-        },
-        {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=16428",
-          "rotulo": "Resultados 2024 (signupanytime, t=16428)"
-        },
-        {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=14302",
-          "rotulo": "Resultados 2023 (signupanytime, t=14302)"
+          "url": "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/518230/venice-open-2026/results",
+          "rotulo": "Resultados 2026 (signupanytime, t=22243)"
         },
         {
           "url": "https://tournaments.uskidsgolf.com/sites/default/files/international_partner_yardages_0.png",
@@ -13557,8 +13342,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-08-13",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -13826,6 +13611,12 @@
           "power": 24.5583,
           "jogadores": 8
         }
+      },
+      "datasFonte": {
+        "url": "https://tournaments.uskidsgolf.com/node/518230",
+        "citacao": "2027 Dates: August 12-14, 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -13850,12 +13641,12 @@
       "refRegulamento": null,
       "links": [
         {
-          "url": "https://shop.quintadolago.com/products/paul-mcginley-junior-cup-2026",
-          "rotulo": "Inscrição 2026 (loja Quinta do Lago)"
-        },
-        {
           "url": "https://golftoday.co.uk/quinta-do-lago-junior-golf-tournaments-2026/",
           "rotulo": "Calendário júnior 2026 da Quinta do Lago (Golf Today)"
+        },
+        {
+          "url": "https://scoring-pt.datagolf.pt/scripts/classif.asp?tourn=10083&club=962&ack=MN0JF0I697",
+          "rotulo": "Resultados de 2026"
         }
       ],
       "quem": "Escalões U18, U16, U14, U12 e U10, rapazes e raparigas (U18 e U16 jogam juntos na FPG). Data de corte da idade não publicada nas fontes lidas",
@@ -14065,6 +13856,11 @@
         ],
         "notas": "Prova anual da Quinta do Lago com Paul McGinley como anfitrião. Os resultados vão para a FPG (ccode 962): U14 = tcodes 10064 (2024), 10075 (2025) e 10083 (2026). O U14 é misto: rapazes nas Douradas, raparigas nas Brancas (2026: 4873 m, CR 71,1/125). O Manuel não jogou nenhuma edição. A data de 2027 não está publicada (consultado a 04/11/2026).",
         "wagr": null
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "A página continua a mostrar 20–22 Ago 2026. Resultados 2026 dados pela própria página: Sub-14 = tourn 10083 (o link dado), Sub-18/16 = 10082, Sub-12 = 10084 (mesmo endereço, club=962)."
       }
     },
     {
@@ -14216,6 +14012,12 @@
           "power": 57.9162,
           "jogadores": 37
         }
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "1-3 REPLY Italian Intl Boys (U16) Championship — Biella GC — Italy",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -14225,9 +14027,9 @@
       "wagr": false,
       "wagrFonte": null,
       "wagr2026": null,
-      "ini": null,
-      "fim": null,
-      "dias": null,
+      "ini": "2027-09-21",
+      "fim": "2027-09-23",
+      "dias": 3,
       "voltas": null,
       "voltasFonte": null,
       "buracos": null,
@@ -14252,10 +14054,6 @@
           "rotulo": "Scorecard oficial Evian Resort 2024 (PDF)"
         },
         {
-          "url": "https://swing-feminin.com/en/haribo-kids-evian-championship-junior-results-of-both-events/",
-          "rotulo": "Resultados 2022 (swing-feminin)"
-        },
-        {
           "url": "https://ega-golf.ch/events/calendar/planner/2026/age-group/junior/list/pdf",
           "rotulo": "Calendário EGA 2026 juniores (PDF)"
         }
@@ -14276,8 +14074,8 @@
       "marcasFonteCurta": null,
       "anterior": null,
       "aoVivo": null,
-      "semDatas": true,
-      "dataAprox": "2027-09-22",
+      "semDatas": false,
+      "dataAprox": null,
       "datasVarias": false,
       "inscritos": null,
       "fora": {
@@ -14541,6 +14339,12 @@
         ],
         "notas": "Datas 2027 não publicadas (2026: 22–24 Set; 2025: 16–18 Set; 2024: 17–19 Set; 2023: 19–21 Set — sempre a semana a seguir ao Evian Championship). Regulamento oficial com critérios de selecção não encontrado; o '2+2 por país' sai da contagem dos resultados e de notícias de 2007/2013/2017. Para o Manuel entrar teria de ser escolhido pela FPG (em 2026 foram Santiago Dias e Nuno Palmares).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://www.ega-golf.ch/events/calendar/planner/2027/list/pdf",
+        "citacao": "SEPTEMBER 21-23 The Amundi Evian Juniors Cup — Evian Resort — France",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -14697,6 +14501,11 @@
         "portugueses": [],
         "notas": "É a prova juvenil espanhola aberta mais perto da Madeira. É valedoura para o acesso aos Campeonatos de Espanha Infantil/Alevín/Benjamín do ano seguinte e WAGR nos Sub-18/Cadetes (barras brancas). Infantis e alevins rapazes jogam das amarelas e são classificados juntos (em 2026 havia também classificação só de infantis). Nível baixo: o vencedor infantil de 2026 fez +10 em 3 voltas. Não há estrangeiros nos resultados de 2025–2026 (só jogadores de outras regiões espanholas, com licença AM, MM ou CM). CR/slope não publicados.",
         "wagr": null
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "A página do calendário da RFCG só liga ao «Calendario de pruebas 2026»; não há circulares de 2027."
       }
     },
     {
@@ -14879,6 +14688,11 @@
           "power": 36.1396,
           "jogadores": 5
         }
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "O calendário GJG (51 provas, até 7 Nov 2027) já cobre Outubro de 2027 (Quénia 8–11, Motzen 11–14) e NÃO traz o Lübker; na Dinamarca só há Esbjerg em Março. Pode não se realizar em 2027; a GJG não o diz."
       }
     },
     {
@@ -14931,16 +14745,8 @@
           "rotulo": "Notícia Clubhouse Algarve"
         },
         {
-          "url": "https://faldoseries.bluegolf.com/bluegolfw/faldoseries/schedule/index.htm",
-          "rotulo": "Calendário Faldo Series (BlueGolf; protegido por captcha)"
-        },
-        {
           "url": "https://www.ft.lk/sports/29th-Faldo-Junior-Grand-Final-tees-off-in-UAE/23-784476",
           "rotulo": "Grand Final 2025 (29.ª, Al Ain)"
-        },
-        {
-          "url": "https://golfdigestme.com/double-delight-for-wales-at-faldo-junior-tour-european-grand-final-in-al-ain/",
-          "rotulo": "Grand Final — notícia Golf Digest ME"
         }
       ],
       "quem": "Junior Tour: Boys/Girls 13–16 e 17–21 (idade à data do torneio). Existe também o Faldo Junior Tour 14 & Under (10–14 anos, 36 buracos)",
@@ -15115,6 +14921,11 @@
           "power": 13.3983,
           "jogadores": 1
         }
+      },
+      "verificado": {
+        "url": "https://golfdigestme.com/double-delight-for-wales-at-faldo-junior-tour-european-grand-final-in-al-ain/",
+        "em": "2026-12-08",
+        "nota": "O directório 2027 do Faldo Junior Tour (Europe) só tem uma prova: Chipre, Eléa, 15–17 Fev 2027. O site tem o título «2027 Faldo Junior Tour Europe Schedule» sem provas por baixo. Madeira 2027 por anunciar."
       }
     },
     {
@@ -15149,10 +14960,6 @@
         {
           "url": "https://tournaments.uskidsgolf.com/node/516299",
           "rotulo": "Spanish Open 2025 (página)"
-        },
-        {
-          "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=20429",
-          "rotulo": "Resultados 2025 (signupanytime, t=20429)"
         }
       ],
       "quem": "3 dias / 3 voltas. Taxa 18 buracos: 475 USD (2025 e 2026). Pontua no Junior Golf Scoreboard (Boys 12+, Girls 13+) e no WAGR (13–18). Campos 2026 cheios: Boys 13-14 15/15, Boys 12 21/21. Priority Status da edição 2025 válido 16 Fev 2026–15 Fev 2027.",
@@ -15266,6 +15073,11 @@
           "power": 30.4433,
           "jogadores": 5
         }
+      },
+      "verificado": {
+        "url": "https://www.signupanytime.com/plugins/links/front/linksviews.aspx?v=results&fmt=nohead&ax=1129&t=20429",
+        "em": "2026-12-08",
+        "nota": "A página de 2026 (20–22 Nov 2026) não tem a linha «2027 Dates» e a lista de 2027 ainda não traz o Spanish Open («More Events will be added»)."
       }
     },
     {
@@ -15284,11 +15096,15 @@
       "campo": null,
       "local": "TBA (2025 e 2026: Quinta do Vale Golf, Castro Marim)",
       "regiao": "Portugal",
-      "link": "https://competicoes.fpg.pt/evento/1st-portuguese-international-u14-championship-quinta-do-vale/",
-      "linkRotulo": "Página FPG da 1.ª edição (2025)",
+      "link": "https://competicoes.fpg.pt/evento/3rd-portuguese-international-u14-championship-tba/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://competicoes.fpg.pt/evento/1st-portuguese-international-u14-championship-quinta-do-vale/",
+          "rotulo": "Página FPG da 1.ª edição (2025)"
+        },
         {
           "url": "https://competicoes.fpg.pt/wp-content/uploads/2024/11/Terms_of_Competition-V_2.pdf",
           "rotulo": "Terms of Competition 2025 (PDF)"
@@ -15304,10 +15120,6 @@
         {
           "url": "https://forms.gle/81jVCCzuhgb74xiF8",
           "rotulo": "Formulário de inscrição 2025"
-        },
-        {
-          "url": "https://scoring.fpg.pt/lists/linkpage.aspx?page=classif&club=000&ack=8428ACK987&tourn=10872",
-          "rotulo": "Resultados 2025 (FPG, tourn 10872)"
         },
         {
           "url": "https://competicoes.fpg.pt/wp-content/uploads/2026/02/Calendario-Geral-26_3-5.pdf",
@@ -15476,6 +15288,12 @@
         ],
         "notas": "Prova da FPG criada em 2025 com a Câmara de Castro Marim (1.ª edição 5–7/12/2025, 86 jogadores de 12 países, 15 portugueses). 2.ª edição 4–6/12/2026 na Quinta do Vale (calendário FPG; outra listagem FPG diz 3–6/12, provavelmente com o dia de treino). Datas/campo de 2027 (3.ª edição) não encontrados em fonte pública. Os Terms of Competition dão comprimento genérico \"M 5500 m / L 5000 m\"; os metros do tee 54/47 vêm do scorecard do campo. EGA/WAGR: não encontrei referência a ranking. Página da 2.ª edição em competicoes.fpg.pt não encontrada (URL testado dá 404).",
         "wagr": null
+      },
+      "datasFonte": {
+        "url": "https://competicoes.fpg.pt/evento/3rd-portuguese-international-u14-championship-tba/",
+        "citacao": "3rd Portuguese International U14 Championship – TBA · Início: Dezembro 3, 2027 · Fim: Dezembro 5, 2027",
+        "provisorio": false,
+        "nota": null
       }
     },
     {
@@ -15494,11 +15312,15 @@
       "campo": null,
       "local": "Trump National Doral, Miami — Boys 12-13 no Silver Fox; Boys 10-11 e 14-15 no Golden Palm",
       "regiao": "EUA",
-      "link": "https://2025firstteemiamidoraljrclassic.golfgenius.com/pages/5506943",
-      "linkRotulo": "Site/resultados 2025 (GolfGenius)",
+      "link": "https://thefirstteemiami.org/first-tee-miami-doral-jr-classic/",
+      "linkRotulo": "Página da prova",
       "regulamento": null,
       "refRegulamento": null,
       "links": [
+        {
+          "url": "https://2025firstteemiamidoraljrclassic.golfgenius.com/pages/5506943",
+          "rotulo": "Site/resultados 2025 (GolfGenius)"
+        },
         {
           "url": "https://2024firstteemiamidoraljrclassic.golfgenius.com/pages/4894994",
           "rotulo": "Resultados 2024 (GolfGenius)"
@@ -15518,6 +15340,10 @@
         {
           "url": "https://www.amateurgolf.com/amateur-golf-tournaments/4171/first-tee-miami-doral-junior-golf-classic",
           "rotulo": "AmateurGolf — ficha do torneio"
+        },
+        {
+          "url": "https://tftm-2026firstteemiamidoraljrclassic.golfgenius.com/pages/6172154",
+          "rotulo": "Resultados de 2026"
         }
       ],
       "quem": "Escalões 7&U, 8-9, 10-11, 12-13, 14-15, 16-18 (rapazes e raparigas). Data de referência da idade não encontrada. Manuel (12 em Dez 2026, 13 em Dez 2027) → Boys 12-13 nas duas edições.",
@@ -15677,6 +15503,11 @@
           "power": 31.226,
           "jogadores": 14
         }
+      },
+      "verificado": {
+        "url": null,
+        "em": "2026-12-08",
+        "nota": "A prova é em Dezembro: a edição de 2026 ainda não se jogou — 21–23 Dez 2026 (treino 20; 13 e menos: 21–22 no Red Tiger; 14 e mais: 21–23, final no Blue Monster), segundo o site GolfGenius de 2026 (o link dado em linkResultados2026 é esse…"
       }
     }
   ],
@@ -16153,6 +15984,215 @@
       }
     },
     {
+      "id": "pja-2027-07-29-greatgolf-junior-open",
+      "fora": {
+        "grupo": "pt",
+        "pais": "Portugal",
+        "nomeCompleto": "GreatGolf Junior Open by Fundação Luís Figo",
+        "datasTexto": null,
+        "campoTexto": "Vilamoura (2025: Millennium; 2026: Laguna) — campo de 2027 desconhecido",
+        "esc": "Sub-14",
+        "escNota": null,
+        "ref": {
+          "metros": 5783,
+          "ano": 2026,
+          "escalao": "Rapazes Sub-14",
+          "par": 72,
+          "doEscalao": true
+        },
+        "distancias": [
+          {
+            "ano": 2026,
+            "campo": "Vilamoura - Laguna",
+            "escalao": "Rapazes Sub-14",
+            "tee": "Amarelas",
+            "metros": 5783,
+            "par": 72,
+            "cr": 70.6,
+            "slope": 132,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2026,
+            "campo": "Vilamoura - Laguna",
+            "escalao": "Sub-12 (rapazes)",
+            "tee": "Vermelhas",
+            "metros": 4900,
+            "par": 72,
+            "cr": 66.1,
+            "slope": 123,
+            "fonte": "cartão FPG do Manuel (tcode 10296, CR 66,1/Slope 123) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2026,
+            "campo": "Vilamoura - Laguna",
+            "escalao": "Raparigas (Sub-14 e geral)",
+            "tee": "Azuis",
+            "metros": 5605,
+            "par": 72,
+            "cr": 76.3,
+            "slope": 139,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2026,
+            "campo": "Vilamoura - Laguna",
+            "escalao": "Geral rapazes (Sub-16/18/21)",
+            "tee": "Brancas",
+            "metros": 6121,
+            "par": 72,
+            "cr": 71.8,
+            "slope": 135,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2025,
+            "campo": "Vilamoura - Millennium",
+            "escalao": "Rapazes Sub-14",
+            "tee": "Amarelas",
+            "metros": 5725,
+            "par": 72,
+            "cr": 70.1,
+            "slope": 122,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2025,
+            "campo": "Vilamoura - Millennium",
+            "escalao": "Sub-12 (rapazes)",
+            "tee": "Vermelhas",
+            "metros": 4748,
+            "par": 72,
+            "cr": 64.9,
+            "slope": 111,
+            "fonte": "cartão FPG do Manuel (tcode 10260, CR 64,9/Slope 111) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2025,
+            "campo": "Vilamoura - Millennium",
+            "escalao": "Raparigas",
+            "tee": "Azuis",
+            "metros": 5440,
+            "par": 72,
+            "cr": 74.8,
+            "slope": 134,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          }
+        ],
+        "historico": [
+          {
+            "ano": 2026,
+            "campo": "Vilamoura - Laguna",
+            "escalao": "Rapazes Sub-14",
+            "vencedor": "Nuno Palmares (Estoril)",
+            "pais": "Portugal",
+            "score": 153,
+            "toPar": 9,
+            "voltas": 2,
+            "corte": null,
+            "fonte": "Barlavento/Record (74-79); 2.º João Rocha (Estoril) 159"
+          },
+          {
+            "ano": 2026,
+            "campo": "Vilamoura - Laguna",
+            "escalao": "Sub-12",
+            "vencedor": "Ricardo Castro Ferreira (Estoril)",
+            "pais": "Portugal",
+            "score": 154,
+            "toPar": 10,
+            "voltas": 2,
+            "corte": null,
+            "fonte": "Barlavento/Record (77-77); 2.º Joe Short (Vila Sol) 166"
+          },
+          {
+            "ano": 2026,
+            "campo": "Vilamoura - Laguna",
+            "escalao": "Geral (3 voltas)",
+            "vencedor": "Diogo Rocha (Oporto)",
+            "pais": "Portugal",
+            "score": 206,
+            "toPar": -10,
+            "voltas": 3,
+            "corte": null,
+            "notas": "Melhor rapariga: Kim Doyeon (COR) 227",
+            "fonte": "Barlavento/Record (73-66-67)"
+          },
+          {
+            "ano": 2025,
+            "campo": "Vilamoura - Millennium",
+            "escalao": "Rapazes Sub-14",
+            "vencedor": "Eathan Prybys Orton (Vilamoura/Vila Sol)",
+            "pais": "Portugal",
+            "score": 155,
+            "toPar": 11,
+            "voltas": 2,
+            "corte": null,
+            "fonte": "Record (76-79)"
+          },
+          {
+            "ano": 2025,
+            "campo": "Vilamoura - Millennium",
+            "escalao": "Sub-12",
+            "vencedor": "Ricardo Castro Ferreira (Estoril)",
+            "pais": "Portugal",
+            "score": 161,
+            "toPar": 17,
+            "voltas": 2,
+            "corte": null,
+            "fonte": "Record (81-80)"
+          },
+          {
+            "ano": 2025,
+            "campo": "Vilamoura - Millennium",
+            "escalao": "Geral",
+            "vencedor": "Martim Pinto Johansen (Vilamoura)",
+            "pais": "Portugal",
+            "score": 138,
+            "toPar": -6,
+            "voltas": 2,
+            "corte": null,
+            "notas": "1.ª edição; 41 jogadores de 14 países",
+            "fonte": "Record (71-67)"
+          }
+        ],
+        "portugueses": [
+          {
+            "ano": 2026,
+            "nome": "Manuel Goulartt Medeiros (Santo da Serra) — Sub-12",
+            "posicao": null,
+            "score": 169
+          },
+          {
+            "ano": 2025,
+            "nome": "Manuel Goulartt Medeiros (Santo da Serra) — Sub-12",
+            "posicao": null,
+            "score": 177
+          },
+          {
+            "ano": 2026,
+            "nome": "João Rocha (Estoril) — Sub-14",
+            "posicao": 2,
+            "score": 159
+          },
+          {
+            "ano": 2026,
+            "nome": "João Maria Ivo de Carvalho (Estoril) — geral",
+            "posicao": 2,
+            "score": 221
+          }
+        ],
+        "notas": "2025: 2–3 Mar (Millennium), 1.ª edição, 41 jogadores. 2026: 15–17 Fev (Laguna), 2.ª edição, 53 jogadores (Sub-14/Sub-12 jogaram 16–17 Fev). O Manuel jogou as duas edições em Sub-12 (Vermelhas): 2025 88+89, 2026 87+82 — posição não publicada. Datas e campo de 2027 não encontrados (greatgolf.pt devolveu 503). O vencedor de 2026 diz que a vitória somou pontos para o ranking mundial amador, mas não há confirmação oficial do estatuto WAGR. Escalão Sub-21 referido no pedido não aparece explicitamente nas notícias.",
+        "wagr": {
+          "id": "275087",
+          "nome": "Greatgolf Junior Open",
+          "ano": 2026,
+          "data": "2026-02-15",
+          "power": 16.5331,
+          "jogadores": 4
+        }
+      }
+    },
+    {
       "id": "gjg-2027-02-17-gjg-oom-junior-open-2027",
       "fora": {
         "grupo": "gjg",
@@ -16552,6 +16592,244 @@
           "power": 28.0383,
           "jogadores": 6
         }
+      }
+    },
+    {
+      "id": "pja-amendoeira-world-kids-golf",
+      "fora": {
+        "grupo": "pt",
+        "pais": "Portugal",
+        "nomeCompleto": "World Kids Golf by Amendoeira Golf Resort",
+        "datasTexto": null,
+        "campoTexto": "Amendoeira Golf Resort — Faldo Course (2024–2026; 2023: O'Connor Jnr)",
+        "esc": "Sub-14",
+        "escNota": null,
+        "ref": {
+          "metros": 5858,
+          "ano": 2026,
+          "escalao": "Rapazes Sub-14",
+          "par": 72,
+          "doEscalao": true
+        },
+        "distancias": [
+          {
+            "ano": 2026,
+            "campo": "Faldo Course",
+            "escalao": "Rapazes Sub-14",
+            "tee": "Amarelo",
+            "metros": 5858,
+            "par": 72,
+            "cr": 70.9,
+            "slope": 134,
+            "fonte": "PDF Categorias & Tees 2026 (metros) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo); cartões WHS dos portugueses = AMARELAS"
+          },
+          {
+            "ano": 2026,
+            "campo": "Faldo Course",
+            "escalao": "Sub-12 (rapazes e raparigas)",
+            "tee": "Vermelho",
+            "metros": 4703,
+            "par": 72,
+            "cr": 65.1,
+            "slope": 123,
+            "fonte": "PDF Categorias & Tees 2026 + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo) (CR/Slope do tee vermelho masculino)"
+          },
+          {
+            "ano": 2026,
+            "campo": "Faldo Course",
+            "escalao": "Raparigas Sub-14",
+            "tee": "Vermelho",
+            "metros": 4703,
+            "par": 72,
+            "cr": 70.2,
+            "slope": 122,
+            "fonte": "PDF Categorias & Tees 2026 + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo) (CR/Slope femininos)"
+          },
+          {
+            "ano": 2026,
+            "campo": "Faldo Course",
+            "escalao": "Rapazes Sub-16/18 e Sub-21",
+            "tee": "Branco",
+            "metros": 6296,
+            "par": 72,
+            "cr": 73.1,
+            "slope": 139,
+            "fonte": "PDF Categorias & Tees 2026 + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2024,
+            "campo": "Faldo Course",
+            "escalao": "Rapazes Sub-14",
+            "tee": "Azuis",
+            "metros": 5334,
+            "par": 72,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2024,
+            "campo": "Faldo Course",
+            "escalao": "Sub-12",
+            "tee": "Verdes",
+            "metros": 3738,
+            "par": 72,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2023,
+            "campo": "O'Connor Jnr Course",
+            "escalao": "Rapazes Sub-14",
+            "tee": "Azuis",
+            "metros": 5640,
+            "par": 72,
+            "cr": 69.2,
+            "slope": 126,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          },
+          {
+            "ano": 2023,
+            "campo": "O'Connor Jnr Course",
+            "escalao": "Sub-12",
+            "tee": "Vermelhas",
+            "metros": 5242,
+            "par": 72,
+            "cr": 67.2,
+            "slope": 122,
+            "fonte": "cartões WHS FPG de jogadores portugueses (repo public/data/cross-data.json) + repo public/data/master-courses.json (scorecard FPG/DataGolf do campo)"
+          }
+        ],
+        "historico": [
+          {
+            "ano": 2026,
+            "campo": "Faldo Course",
+            "escalao": "Rapazes Sub-14",
+            "vencedor": "Nuno Palmares (Estoril)",
+            "pais": "Portugal",
+            "score": 221,
+            "toPar": 5,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Record (73-76-72); 2.º João Rocha 226"
+          },
+          {
+            "ano": 2026,
+            "campo": "Faldo Course",
+            "escalao": "Raparigas Sub-14",
+            "vencedor": "Catarina Sousa Conceição (Vilamoura)",
+            "pais": "Portugal",
+            "score": 246,
+            "toPar": 30,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Record (84-82-80)"
+          },
+          {
+            "ano": 2026,
+            "campo": "Faldo Course",
+            "escalao": "Sub-12 rapazes (Stableford gross)",
+            "vencedor": "Ricardo Castro Ferreira (Estoril)",
+            "pais": "Portugal",
+            "score": "105 pts",
+            "toPar": null,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Record (36-34-35 pts)"
+          },
+          {
+            "ano": 2025,
+            "campo": "Faldo Course",
+            "escalao": "Rapazes Sub-14",
+            "vencedor": "Miguel Silva",
+            "pais": "Portugal",
+            "score": 235,
+            "toPar": 19,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Postal (29/07/2025); 2.º José Silva 247"
+          },
+          {
+            "ano": 2025,
+            "campo": "Faldo Course",
+            "escalao": "Raparigas Sub-14",
+            "vencedor": "Carlota Balzer (Amendoeira)",
+            "pais": "Portugal",
+            "score": 269,
+            "toPar": 53,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Postal"
+          },
+          {
+            "ano": 2025,
+            "campo": "Faldo Course",
+            "escalao": "Sub-12 (Stableford gross)",
+            "vencedor": "Ziyang Guo (Estoril)",
+            "pais": "Portugal",
+            "score": "101 pts",
+            "toPar": null,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Postal"
+          },
+          {
+            "ano": 2024,
+            "campo": "Faldo Course",
+            "escalao": "Rapazes Sub-14",
+            "vencedor": null,
+            "pais": null,
+            "score": null,
+            "toPar": null,
+            "voltas": 3,
+            "corte": null,
+            "notas": "Vencedor não encontrado. Pelos cartões WHS FPG, Brooks Barker fez 71-79-77 = 227 (melhor entre os jogadores com cartão FPG) e Eathan Prybys Orton 236 (noticiado como 2.º) — não confirmado",
+            "fonte": "—"
+          },
+          {
+            "ano": 2023,
+            "campo": "O'Connor Jnr Course",
+            "escalao": "Rapazes Sub-14",
+            "vencedor": "Matteo Balzer (Amendoeira)",
+            "pais": "Portugal",
+            "score": 232,
+            "toPar": 16,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Postal (76-77-79); 2.º Ethan Southerland ENG 241"
+          },
+          {
+            "ano": 2023,
+            "campo": "O'Connor Jnr Course",
+            "escalao": "Sub-12 (Stableford)",
+            "vencedor": "Rodrigo Sousa Correia (Vilamoura)",
+            "pais": "Portugal",
+            "score": "96 pts",
+            "toPar": null,
+            "voltas": 3,
+            "corte": null,
+            "fonte": "Postal"
+          }
+        ],
+        "portugueses": [
+          {
+            "ano": 2026,
+            "nome": "João Rocha (Estoril) — Sub-14",
+            "posicao": 2,
+            "score": 226
+          },
+          {
+            "ano": 2025,
+            "nome": "José Silva — Sub-14",
+            "posicao": 2,
+            "score": 247
+          },
+          {
+            "ano": 2023,
+            "nome": "Ethan Prybys Orton (Vila Sol) — Sub-12",
+            "posicao": 2,
+            "score": "87 pts"
+          }
+        ],
+        "notas": "15.ª edição em 28–31 Jul 2026 (72 jogadores, 15 países). Datas de 2027 não publicadas (padrão: última semana de Julho). Contradição em 2026: a notícia da Record diz Sub-14 nas \"azuis\", mas o regulamento (tee amarelo) e os cartões WHS FPG dão AMARELAS — usei amarelas. Em 2024 os Sub-14 jogaram azuis (cartões WHS). Prova organizada pelo Amendoeira (clube FPG 179), registada na FPG; resultados ficam em scoring-pt.datagolf.pt (classif.asp?club=179&tourn=...). Vencedor Sub-14 de 2024 por confirmar.",
+        "wagr": null
       }
     }
   ],

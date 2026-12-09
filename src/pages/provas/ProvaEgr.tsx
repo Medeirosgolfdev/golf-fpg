@@ -33,12 +33,12 @@ export function EgrResumo({ e }: { e: EgrProva }) {
   );
 }
 
-export function EgrAnalise({ e }: { e: EgrProva }) {
+export function EgrAnalise({ e, comData }: { e: EgrProva; comData?: boolean }) {
   return (
     <>
       <SectionTitle size="sm" as="h4" icon="🇪🇺" sub={"edição de " + e.ano + ", no European Golf Rankings"}>No EGR</SectionTitle>
-      <p className="pv-nota">As datas de 2027 ainda não são conhecidas: em {e.ano} jogou-se de {fmtDateSpan(e.ini, e.fim || e.ini)}
-        {e.campo ? <> em {e.campo}</> : null}{e.pais ? <> ({nomePais(e.pais) || e.pais})</> : null}. A prova aparece no calendário na mesma altura do ano, com «≈».</p>
+      <p className="pv-nota">{comData ? "" : "A data de 2027 ainda não foi publicada. "}Em {e.ano} jogou-se de {fmtDateSpan(e.ini, e.fim || e.ini)}
+        {e.campo ? <> em {e.campo}</> : null}{e.pais ? <> ({nomePais(e.pais) || e.pais})</> : null}.</p>
       <TabelaOrd<EgrQuadro> rows={e.quadros} def="idade" dir="asc" cols={[
         { k: "idade", h: "Quadro", cell: (q) => <>{rotulo(q)} <SexBadge sex={q.sexo} /></> },
         { k: "nome", h: "Prova no EGR", cell: (q) => <Link to={"/egr/evt/" + q.id}>{q.nome}</Link> },

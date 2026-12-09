@@ -27,10 +27,13 @@ describe("build-provas-egr", () => {
       expect(ids.has(p.id), p.id).toBe(false);
       expect(p.egr.ano, p.id).toBe(2026);
       expect(p.egr.quadros.length, p.id).toBeGreaterThan(0);
-      expect(p.dataAprox, p.id).toMatch(/^2027-\d\d-\d\d$/);
-      expect(p.semDatas, p.id).toBe(true);
+      // A data de 2027 só entra com a página onde foi lida (pesquisa de 08/12/2026); sem ela fica «sem data».
+      if (p.semDatas) { expect(p.ini, p.id).toBeNull(); expect(p.dataAprox, p.id).toMatch(/^2027-\d\d-\d\d$/); }
+      else { expect(p.ini, p.id).toMatch(/^2027-\d\d-\d\d$/); expect(p.fim >= p.ini, p.id).toBe(true); expect(p.datasFonte.url, p.id).toMatch(/^https?:/); }
       for (const s of p.sexos || []) expect(["M", "F"]).toContain(s);
     }
     for (const j of out.juntar) expect(ids.has(j.id), j.id).toBe(true);
+    expect(new Set(out.provas.map((p) => p.id)).size, "ids repetidos").toBe(out.provas.length);
+    expect(out.provas.filter((p) => !p.semDatas).length).toBeGreaterThan(150);
   });
 });

@@ -37,8 +37,9 @@ describe("build-provas-intl", () => {
     for (const j of out.juntar) expect(ids.has(j.id), j.id).toBe(true);
     for (const p of out.provas) {
       expect(out.circuitos[p.circ] || p.circ === "gjg", p.id).toBeTruthy();
-      if (p.ini) expect(p.fim >= p.ini, p.id).toBe(true);
-      else expect(p.dataAprox, p.id).toMatch(/^\d{4}-\d\d-\d\d$/);
+      // Data só com a página onde foi lida; sem ela, onde se procurou (ou a data provável da ficha).
+      if (p.ini) { expect(p.fim >= p.ini, p.id).toBe(true); expect(p.datasFonte && p.datasFonte.url, p.id).toMatch(/^https?:/); }
+      else expect(p.verificado || p.dataAprox, p.id).toBeTruthy();
     }
   });
 });

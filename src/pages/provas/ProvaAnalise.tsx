@@ -9,11 +9,11 @@ import KpiCard from "../../ui/KpiCard";
 import SectionTitle from "../../ui/SectionTitle";
 import TabRow from "../../ui/TabRow";
 import { HoleBadge } from "../../ui/tableCells";
-import { fmtDateSpan, fmtDateTime, fmtMonthYear, fmtSD } from "../../utils/format";
+import { fmtDateSpan, fmtDateTime, fmtSD } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
   ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
-  marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, quadroDeInscricao, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
+  edicao2026, marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, quadroDeInscricao, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
   type AbaCampo, type Campo, type EscId, type JogadorPja, type LinhaRes, type Prova, type Referencia,
   type ResultadosProva, type TeeCampo,
 } from "../../data/provas/provasModel";
@@ -21,6 +21,9 @@ import { EscP, Links, Lnk, MarcaP, NoveP, TabelaOrd, VoltasPill, WagrProva } fro
 import CopiarLink from "./CopiarLink";
 import { ForaAnalise } from "./ProvaFora";
 import { EgrAnalise } from "./ProvaEgr";
+
+/** «englandgolf.org» de um endereço (para dizer onde se leu). */
+const dominio = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; } };
 
 export interface CalcDrive { drive: string; segunda: string; setDrive: (v: string) => void; setSegunda: (v: string) => void }
 
@@ -35,7 +38,8 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
   for (const l of p.links || []) links.push(<Lnk key={l.url} url={l.url}>{l.rotulo}</Lnk>);
   links.push(<CopiarLink key="c" texto="🔗 Copiar o link desta prova" className="pv-copiar-prova" />);
 
-  const nv = p.semDatas ? p.voltas2026 : p.voltas;
+  const e26 = edicao2026(p);
+  const nv = p.semDatas ? p.voltas2026 ?? p.voltas : p.voltas;
   const fonteV = p.semDatas ? "como em 2026" : p.voltasFonte;
   const formato = nv
     ? <KpiCard size="sm" label="Formato" value={<span className="pv-kpi-val"><VoltasPill n={nv} /> {nv === 1 ? "1 volta" : nv + " voltas"}</span>} sub={(fonteV ? fonteV + " · " : "") + "18 buracos por volta"} />
@@ -55,17 +59,19 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
       {res && <Resultados p={p} r={res} hoje={hoje} />}
       {notaWAGR(p) && <p className="pv-nota"><WagrProva p={p} /> {notaWAGR(p)}</p>}
       {p.fora && <ForaAnalise f={p.fora} comDatas={!!(p.semDatas || p.datasVarias || p.fora.datasTexto)} />}
-      {p.egr && <EgrAnalise e={p.egr} />}
+      {p.egr && <EgrAnalise e={p.egr} comData={!p.semDatas && !!p.ini} />}
       {((p.regulamento?.ano && p.regulamento.ano < 2027) || p.refRegulamento) && <p className="pv-nota">Os textos abaixo vêm dos Termos de Competição de 2026; os de 2027 ainda não foram publicados.</p>}
       <div className="kpi-row pv-kpis">
         {p.semDatas || !p.ini
-          ? <KpiCard size="sm" label="Datas" value={p.dataAprox ? "Por confirmar" : "Por anunciar"} sub={p.dataAprox ? "provável: " + fmtMonthYear(p.dataAprox) : p.data2026 ? "em 2026: " + fmtDateSpan(p.data2026, p.data2026) : undefined} />
+          ? <KpiCard size="sm" label="Datas" value="Por publicar" sub={e26 ? "em 2026: " + fmtDateSpan(e26.ini, e26.fim) : undefined} />
           : p.datasVarias ? <KpiCard size="sm" label="Datas" value={"Desde " + fmtDateSpan(p.ini, p.ini)} sub="várias fases ou etapas · ver abaixo" />
           : <KpiCard size="sm" label="Datas" value={fmtDateSpan(p.ini, p.fim)} sub={<>{diasDaSemana(p.ini, p.fim)}{umaVoltaAoDomingo(p) && <> · <span className="pv-dom">uma volta ao domingo</span></>}</>} />}
         {formato}
         <KpiCard size="sm" label="Preço" value={precoDe(p) || "Por publicar"} sub={p.preco && precoDe(p) !== p.preco ? "ver abaixo" : undefined} />
         <KpiCard size="sm" label="Campo" value={campo ? campo.nome : p.local} sub={campo?.par ? "par " + campo.par : undefined} />
       </div>
+      {p.datasFonte && <p className="pv-nota">📅 Data de {ano} lida em <Lnk url={p.datasFonte.url}>{dominio(p.datasFonte.url)}</Lnk>{p.datasFonte.citacao ? <>: «{p.datasFonte.citacao}»</> : null}.{p.datasFonte.provisorio ? " O calendário é provisório — pode mudar." : ""}{p.datasFonte.nota ? " " + p.datasFonte.nota : ""}</p>}
+      {p.verificado && (p.semDatas || !p.ini) && <p className="pv-nota">📅 Data de {ano} por publicar{p.verificado.url ? <> — procurada em <Lnk url={p.verificado.url}>{dominio(p.verificado.url)}</Lnk></> : null} a {fmtDateSpan(p.verificado.em, p.verificado.em)}{p.verificado.nota ? ". " + p.verificado.nota : ""}.</p>}
       {info.length > 0 && <dl className="pv-info">{info.map(([k, v]) => <div key={k} className="u-d-contents"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
       {!!p.regras?.length && <ul className="pv-regras">{p.regras.map((r, i) => <li key={i}>{r}</li>)}</ul>}
       {p.condicoesFicha && <details className="pv-det"><summary>Condições da ficha da prova</summary><p>{p.condicoesFicha}</p></details>}

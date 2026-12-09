@@ -52,6 +52,10 @@ export interface Prova {
   egr?: EgrProva | null;
   /** Inscritos que o site já tem (lidos da FPG ou das Entry Lists): um quadro por código de torneio. */
   inscritos?: Inscritos | null;
+  /** Onde se leu a data de 2027 (página do organizador ou da federação) e o texto como lá está. */
+  datasFonte?: { url: string; citacao: string | null; provisorio?: boolean; nota?: string | null } | null;
+  /** Sem data de 2027: onde se procurou e em que dia (a data ainda não foi publicada). */
+  verificado?: { url: string | null; em: string; nota?: string | null } | null;
 }
 export interface Inscritos { total: number; quadros: { nome: string; tkey: string; data: string; n: number }[] }
 /** O quadro de uma inscrição pelo fim do nome: «… 2026 - U14» → «U14», «… — Raparigas» → «Raparigas»; sem nada, «Geral». */
@@ -136,6 +140,11 @@ export function diasDaSemana(ini: string, fim?: string | null): string {
 export const mesTitulo = (iso: string) => { const d = dia(iso); return MES[d.getMonth()] + " " + d.getFullYear(); };
 /** Prova de uma só volta jogada a um domingo. */
 export const umaVoltaAoDomingo = (p: Prova) => !!p.ini && p.dias === 1 && dia(p.ini).getDay() === 0;
+/** Sem data de 2027 publicada (não entra no calendário; vai para a lista à parte). */
+export const semData2027 = (p: Prova) => !!p.semDatas || !p.ini;
+/** A edição de 2026 de uma prova sem data de 2027: a do EGR, ou o dia de 2026 das de Portugal. */
+export const edicao2026 = (p: Prova): { ini: string; fim: string } | null =>
+  p.egr ? { ini: p.egr.ini, fim: p.egr.fim || p.egr.ini } : p.data2026 ? { ini: p.data2026, fim: p.data2026 } : null;
 /** Já acabou (o último dia é antes de hoje). Sem datas, não. */
 export const jaDecorreu = (p: Prova, hoje: string) => !p.semDatas && !!p.ini && (p.fim || p.ini) < hoje;
 
@@ -242,23 +251,23 @@ export function ordenar<T>(rows: T[], key: keyof T | string, dir: "asc" | "desc"
 }
 
 /* ---------- filtro e ordem ---------- */
-export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null; sexo?: Sexo | null }
+export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null; sexo?: Sexo | null; semData?: boolean }
 /** A prova joga-se neste sexo (sem sexos conhecidos, joga-se nos dois). */
 export const jogaSexo = (p: Prova, sx: Sexo | null | undefined) => !sx || !p.sexos?.length || p.sexos.includes(sx);
-/** As provas do filtro, por data (as sem datas de 2027 no fim, pela data de 2026). A aberta por link fica sempre. */
+/** As provas do filtro, por data. As sem data de 2027 só entram com `semData` (no fim, pela data de 2026). A aberta por link fica sempre. */
 export function filtrarProvas(provas: Prova[], f: Filtro, hoje: string): Prova[] {
   return provas
-    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
+    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (f.semData || !semData2027(p) || p.id === f.aberta) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
     .slice()
     .sort((a, b) => chaveData(a).localeCompare(chaveData(b)) || a.nome.localeCompare(b.nome, "pt"));
 }
-/** Data para ordenar: o início; sem ele, a provável (internacionais); sem nenhuma, no fim (pela de 2026). */
-export const chaveData = (p: Prova) => p.ini || p.dataAprox || "9999-" + (p.data2026 || "");
+/** Data para ordenar: o início; sem data de 2027, no fim, pela altura do ano da edição anterior. */
+export const chaveData = (p: Prova) => (!semData2027(p) ? p.ini! : "9999-" + (edicao2026(p)?.ini.slice(5) || p.dataAprox?.slice(5) || ""));
 export const escolhidos = (escs: EscId[]): EscId[] => (escs.length ? ESC.filter((e) => escs.includes(e)) : ESC);
 
 /* ---------- o endereço ---------- */
-export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null }
-/** `?vista=&esc=&circ=&sexo=M|F&wagr=1&passadas=1&prova=&aba=&marca=` → estado (os mesmos nomes do PJA). */
+export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null; semData?: boolean }
+/** `?vista=&esc=&circ=&sexo=M|F&wagr=1&passadas=1&semdata=1&prova=&aba=&marca=` → estado (os mesmos nomes do PJA). */
 export function lerEndereco(q: URLSearchParams): Endereco {
   const v = q.get("vista");
   const aba = q.get("aba");
@@ -269,6 +278,7 @@ export function lerEndereco(q: URLSearchParams): Endereco {
     sexo: q.get("sexo") === "M" || q.get("sexo") === "F" ? (q.get("sexo") as Sexo) : null,
     wagr: q.get("wagr") === "1",
     passadas: q.get("passadas") === "1",
+    semData: q.get("semdata") === "1",
     prova: q.get("prova") || null,
     aba: aba === "refs" || aba === "pja" || aba === "buracos" ? aba : null,
     marca: q.get("marca") || null,
@@ -283,6 +293,7 @@ export function escreverEndereco(e: Endereco): URLSearchParams {
   if (e.sexo) q.set("sexo", e.sexo);
   if (e.wagr) q.set("wagr", "1");
   if (e.passadas) q.set("passadas", "1");
+  if (e.semData) q.set("semdata", "1");
   if (e.prova && e.vista === "lista") {
     q.set("prova", e.prova);
     if (e.aba && e.aba !== "buracos") q.set("aba", e.aba);

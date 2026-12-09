@@ -23,6 +23,7 @@ const path = require("path");
 const fs = require("fs");
 const { fichasComMeta } = require("./lib/intl-2027.cjs");
 const { writeJsonGuarded } = require("./lib/shrink-guard.js");
+const { aplicarPesquisa } = require("./lib/provas-pesquisa.cjs");
 
 const DATA = path.join(__dirname, "..", "public", "data");
 const OUT_FILE = path.join(DATA, "provas-intl-2027.json");
@@ -50,6 +51,13 @@ function lerDatas(txt) {
 const dias = (a, b) => Math.round((Date.parse(b + "T12:00:00Z") - Date.parse(a + "T12:00:00Z")) / 864e5) + 1;
 const slug = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const chaveNome = (s) => slug(String(s).replace(/\(.*?\)/g, "").replace(/\b(2027|gjg)\b/gi, ""));
+
+const palavrasDe = (s) => new Set(chaveNome(s).split("-").filter(Boolean));
+/** O mesmo nome com as palavras por outra ordem ou com mais uma («World Kids Golf» = «Amendoeira World Kids Golf»). */
+function mesmoNome(a, b) {
+  const A = palavrasDe(a), B = palavrasDe(b), [x, y] = A.size <= B.size ? [A, B] : [B, A];
+  return x.size >= 3 && [...x].every((w) => y.has(w));
+}
 
 /** «Quem pode jogar» da ficha: texto, ou um objecto {idade, hcp, voltas, corte, entrada, preco, …}
  *  que se espalha pelas linhas da análise (as mesmas das provas de Portugal). */
@@ -102,8 +110,11 @@ function main() {
       portugueses: t.portugueses || [], notas: t.notas || null, wagr,
     };
     // A mesma prova que uma de Portugal (GJG): junta-se à que já existe (mesmo nome, ±3 dias).
-    const igual = (t.grupo === "gjg" || t.grupo === "pt") && pja.provas.find((p) => p.ini && ini &&
-      chaveNome(p.nome) === chaveNome(t.curto) && Math.abs(dias(p.ini, ini) - 1) <= 3);
+    // Sem data num dos lados (GreatGolf, World Kids Golf): o mesmo nome basta — todas as palavras
+    // do nome mais curto estão no outro (mínimo 3), só nas de Portugal.
+    const igual = (t.grupo === "gjg" || t.grupo === "pt") && (pja.provas.find((p) => p.ini && ini &&
+      chaveNome(p.nome) === chaveNome(t.curto) && Math.abs(dias(p.ini, ini) - 1) <= 3)
+      || (t.grupo === "pt" && pja.provas.find((p) => (!p.ini || !ini) && mesmoNome(p.nome, t.curto))));
     if (igual) { juntar.push({ id: igual.id, fora }); continue; }
     const [l0, ...ls] = t.links || [];
     const el = elegibilidade(t.elegibilidade);
@@ -137,7 +148,8 @@ function main() {
     _gerado: "scripts/build-provas-intl.js",
     _fonte: "docs/torneios-intl-2027/fichas.json + scripts/lib/intl-2027.cjs",
     circuitos: Object.fromEntries(Object.entries(GRUPOS).filter(([g]) => g !== "gjg").map(([g, nome]) => [circDe(g), { nome }])),
-    provas, juntar, inscritosPt,
+    // A pesquisa de datas e links (scripts/provas-pesquisa-2027.json): data só com a página onde foi lida.
+    provas: provas.map((p) => aplicarPesquisa(p)).filter(Boolean), juntar, inscritosPt,
   };
   writeJsonGuarded(OUT_FILE, out);
   console.log(`[provas-intl] ${provas.length} provas novas · ${juntar.length} juntas às de Portugal · inscritos no site: ${[...provas.filter((p) => p.inscritos).map((p) => p.id), ...Object.keys(inscritosPt)].join(", ")}`);

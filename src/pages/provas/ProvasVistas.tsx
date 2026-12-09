@@ -7,7 +7,7 @@ import EmptyState from "../../ui/EmptyState";
 import { fmtDateSpan, fmtSD } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
-  ESC, MES_C, MIN_VOLTAS, dia, diasDaSemana, escolhidos, estadoRes, fmtNum, fmtTP, marcaDe, marcasProvaveis,
+  ESC, MES_C, MIN_VOLTAS, dia, diasDaSemana, edicao2026, escolhidos, estadoRes, semData2027, fmtNum, fmtTP, marcaDe, marcasProvaveis,
   mesTitulo, metrosDaMarca, norm, precoDe, resultadosDaProva, resumoDistancias, teeDoCampo, umaVoltaAoDomingo,
   type AbaCampo, type AoVivo, type EscId, type Marca, type Prova, type ProvasData,
 } from "../../data/provas/provasModel";
@@ -31,9 +31,12 @@ export function Lista(props: ListaProps) {
     <>
       {comRN && <QuadroRN rn={D.rankingNacional} />}
       {ps.map((p) => {
-        const quando = p.ini || p.dataAprox;
-        const mes = quando ? mesTitulo(quando) : "Datas de " + props.ano + " por anunciar";
-        const titulo = mes !== mesAtual ? <h3 className="h-xs pv-mes">{mes}</h3> : null;
+        const sem = semData2027(p);
+        const mes = sem ? "Sem data de " + props.ano + " publicada" : mesTitulo(p.ini!);
+        const titulo = mes !== mesAtual ? <>
+          <h3 className="h-xs pv-mes">{mes}</h3>
+          {sem && <p className="pv-nota">O organizador ainda não publicou a data de {props.ano} destas provas. Estão pela altura do ano em que se jogaram em 2026 — a data que aparece é a de 2026.</p>}
+        </> : null;
         mesAtual = mes;
         return <Fragment key={p.id}>{titulo}<CartaoProva {...props} p={p} /></Fragment>;
       })}
@@ -46,7 +49,7 @@ function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, 
   const eAberta = aberta === p.id;
   // Aberta por um link: traz o cartão à vista.
   useEffect(() => { if (eAberta && ref.current && ref.current.getBoundingClientRect().top < 0) ref.current.scrollIntoView({ block: "start" }); }, [eAberta]);
-  const semData = p.semDatas || !p.ini;
+  const semData = semData2027(p), e26 = semData ? edicao2026(p) : null;
   const d = semData ? null : dia(p.ini!), f = semData ? null : dia(p.fim || p.ini!);
   const passada = !semData && (p.fim || p.ini)! < hoje, domingo = !semData && umaVoltaAoDomingo(p);
   const campo = p.campo ? D.campos[p.campo] ?? null : null;
@@ -54,10 +57,11 @@ function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, 
   return (
     <div ref={ref} id={"prova-" + p.id} className={"pv-prova" + (eAberta ? " aberta" : "") + (passada ? " passada" : "")}>
       <button type="button" className="pv-linha" onClick={() => abrir(eAberta ? null : p.id)}>
-        {semData && p.dataAprox
-          ? <span className="pv-data" title={p.fora?.datasTexto || "Datas por confirmar"}><b>≈ {MES_C[dia(p.dataAprox).getMonth()]}</b><span>por confirmar</span></span>
+        {semData && e26
+          ? <span className="pv-data pv-data-sem" title={"Data de " + ano + " por publicar. Em 2026: " + fmtDateSpan(e26.ini, e26.fim)}><b>{ano}</b><span>por publicar</span>
+              <span className="pv-dia">2026: {dia(e26.ini).getDate()}{e26.fim !== e26.ini ? "–" + dia(e26.fim).getDate() : ""} {MES_C[dia(e26.ini).getMonth()]}</span></span>
           : semData || !d || !f
-          ? <span className="pv-data"><b>{ano}</b><span>por anunciar</span></span>
+          ? <span className="pv-data pv-data-sem" title={p.fora?.datasTexto || undefined}><b>{ano}</b><span>por publicar</span></span>
           : p.datasVarias
           ? <span className="pv-data" title={p.fora?.datasTexto || undefined}><b>{d.getDate()}</b><span>{MES_C[d.getMonth()]}</span><span className="pv-dia">várias datas</span></span>
           : <span className="pv-data"><b>{d.getDate()}{p.fim !== p.ini ? "–" + f.getDate() : ""}</b>
@@ -67,7 +71,7 @@ function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, 
           <span className="pv-nome">{p.nome}</span>
           <span className="pv-tags">
             <CircNome circ={p.circ} nome={D.circuitos[p.circ]?.nome ?? p.circ} /><NivelRN p={p} /><WagrProva p={p} />
-            <VoltasPill n={p.semDatas ? p.voltas2026 : p.voltas} />
+            <VoltasPill n={p.semDatas ? p.voltas2026 ?? p.voltas : p.voltas} />
             <span className="pv-local">{p.local}{p.regiao ? " · " + p.regiao : ""}</span>
           </span>
           {(precoDe(p) || p.inscritos) && <span className="pv-resumo">{[precoDe(p), p.inscritos && "📝 " + p.inscritos.total + " inscritos"].filter(Boolean).join(" · ")}</span>}
@@ -201,7 +205,7 @@ export function Frequencia({ D, ps, hoje, irPara }: { D: ProvasData; ps: Prova[]
   const rows = [...porCampo.values()].map((r) => ({ ...r, proxima: r.provas.filter((p) => p.ini && (p.fim || p.ini) >= hoje).map((p) => p.ini!).sort()[0] || null }));
   return (
     <>
-      <p className="pv-nota">Em quantas das provas da lista (com o filtro de provas escolhido) se joga cada campo. As provas sem data de 2027 contam também. Toca numa prova para a abrir.</p>
+      <p className="pv-nota">Em quantas das provas da lista (com o filtro de provas escolhido) se joga cada campo. Toca numa prova para a abrir.</p>
       <TabelaOrd<LinhaFreq> rows={rows} def="total" dir="desc" extra="pv-freq" cols={[
         { k: "campo", h: "Campo", cell: (r) => <b>{r.campo}</b> },
         { k: "total", h: "Provas", r: true, cell: (r) => <b>{r.total}</b> },
