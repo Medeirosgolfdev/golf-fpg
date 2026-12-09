@@ -86,7 +86,11 @@ segunda 9h»; registar com `scripts/agendador/registar-uskids-consola.ps1 -Aplic
   `uskids-AAAA-MM-DD-HHMM*.json` nas Transferências, aplica o mais recente (draws `--replay`, números `--numeros`, inscritos e resultados `--replay` — cada um só se o ficheiro o trouxer; desde 18/11/2026 também grava `uskids-draws.json`, o catálogo e a descoberta), `npm test` com 30 s por
   teste (repete uma vez; desde 02/12/2026 — com os 5 s do vitest falhava só por tempo esgotado quando outras
   conversas corriam testes ao mesmo tempo) + `npm run build`, commit/push só dos `public/data/uskids-*`, arquiva em `logs/uskids-consola/` e mostra o
-  resumo numa janela. Falhou → desfaz os dados, ficheiro em `logs/uskids-consola/falhou/`, janela de aviso. Ficheiro
+  resumo numa janela. **A janela diz o que mudou** (09/12/2026, ela: «o pop up que aparece poderia dar mais info
+  sobre as alterações»): por escalão quem entrou e quem saiu (até 14 escalões, do torneio mais próximo para o mais
+  longe; o resto «no registo»), os torneios com resultados (datas, voltas, a decorrer ou não), os draws (escalões e
+  voltas publicadas) e os números novos com data e circuito (até 15). Ver o texto de um ficheiro sem aplicar nada:
+  `pwsh scripts/agendador/uskids-aplicar-consola.ps1 -SoResumo <ficheiro>`. Falhou → desfaz os dados, ficheiro em `logs/uskids-consola/falhou/`, janela de aviso. Ficheiro
   sem torneios ou dados USKids por gravar no repo → não publica. Log: `logs/uskids-consola.log`. Testar sem janelas
   noutra pasta: `USKIDS_CONSOLA_PASTA=<pasta> USKIDS_CONSOLA_SEM_AVISOS=1`.
 

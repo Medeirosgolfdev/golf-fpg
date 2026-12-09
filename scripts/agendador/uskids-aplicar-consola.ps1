@@ -22,7 +22,13 @@
 #  public/data/uskids-* (alguém a trabalhar no repo), não mexe e tenta depois.
 #  Vários ficheiros (um «-parcial» e o final): aplica o mais recente, que tem tudo.
 #  Log: C:\golf-fpg\logs\uskids-consola.log
+#
+#  A janela do fim diz O QUE mudou (09/12/2026, Mariana: «o pop up que aparece poderia dar mais
+#  info sobre as alterações»): quem entrou e saiu em cada escalão, os torneios com resultados e
+#  draws, os números novos com nome e data. Para ver o texto de um ficheiro sem aplicar nada:
+#    pwsh scripts/agendador/uskids-aplicar-consola.ps1 -SoResumo <ficheiro.json>
 # =====================================================================
+param([string]$SoResumo)
 $ErrorActionPreference = 'Stop'
 $Repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 $Log  = Join-Path $Repo 'logs\uskids-consola.log'
@@ -47,6 +53,120 @@ function Aviso([string]$texto, [string]$tipo = 'Information') {
 }
 # (não se pode chamar «Git»: o PowerShell não distingue maiúsculas e a função chamava-se a si própria)
 function G { & git.exe -C $Repo @args 2>&1 | ForEach-Object { "$_" } }
+
+# «12/20/2026» (M/D/AAAA, como vem da USKids) → «20/12/2026»
+function Format-DataPt([string]$s) {
+    if ($s -match '^(\d{1,2})/(\d{1,2})/(\d{4})') { return ('{0:00}/{1:00}/{2}' -f [int]$Matches[2], [int]$Matches[1], $Matches[3]) }
+    return $s
+}
+function Get-DataUs([string]$s) {
+    try { return [datetime]::ParseExact(($s -split ' ')[0], 'M/d/yyyy', [Globalization.CultureInfo]::InvariantCulture) } catch { return $null }
+}
+function Format-NomeCurto([string]$s) { return (($s -replace ' \(Tour Championship\)', ' (TC)') -replace '\s+', ' ') }
+
+# As contagens que a tarefa usa para decidir o que aplicar (e que entram no commit).
+function Get-Contagens($j) {
+    [pscustomobject]@{
+        Ins  = @($j.torneios).Count
+        Alt  = @($j.alteracoes).Count
+        Res  = if ($j.resultados) { @($j.resultados.torneios).Count } else { 0 }
+        Draw = if ($j.draws) { @($j.draws.torneios).Count } else { 0 }
+        Num  = if ($j.numeros -and $j.numeros.entradas) { @($j.numeros.entradas.PSObject.Properties).Count } else { 0 }
+    }
+}
+
+# O texto da janela: o que mudou, com nomes. Tectos para a janela não crescer sem fim —
+# o resto está sempre no registo (logs\uskids-consola.log) e no próprio ficheiro.
+function Get-ResumoDetalhado($j, $c, [string]$nomeFicheiro) {
+    $MAX_ESCALOES = 14; $MAX_NUMEROS = 15
+    $L = New-Object System.Collections.Generic.List[string]
+    $cab = "Ficheiro $nomeFicheiro · $($j.pedidos) pedidos à USKids"
+    if ($j.recusa) { $cab += " · a USKids RECUSOU a meio (HTTP $($j.recusa.status)); vai o que veio até aí" }
+    elseif ($j.parcial) { $cab += ' · gravado a meio (uskidsGravar)' }
+    $L.Add($cab); $L.Add('')
+
+    # ── Draws ──
+    if ($c.Draw -eq 0) { $L.Add('DRAWS: nenhum (só se pedem até 3 dias antes de um torneio do Manuel).') }
+    else {
+        $L.Add("DRAWS: $($c.Draw) torneio(s)")
+        $chaves = @($j.draws.respostas.PSObject.Properties.Name)
+        foreach ($d in $j.draws.torneios) {
+            $fids = @($d.alvos | ForEach-Object { "$($_.flight_id)" })
+            $voltas = @($chaves | ForEach-Object { if ($_ -match '^GetPlayerTeeTimes:(\d+):(\d+):' -and $fids -contains $Matches[1]) { [int]$Matches[2] } } | Sort-Object -Unique)
+            $txtV = if ($voltas.Count) { ($voltas | ForEach-Object { "R$_" }) -join ', ' } else { 'nenhuma ainda' }
+            $L.Add("  $(Format-NomeCurto $d.name) ($(Format-DataPt $d.date_inicio)): $(@($d.alvos).Count) escalões · voltas com draw: $txtV")
+        }
+    }
+    $L.Add('')
+
+    # ── Inscritos ──
+    $comNomes = @($j.alteracoes | Where-Object { $_.entraram -or $_.sairam })
+    $novosNaApp = @($j.alteracoes | Where-Object { $_.escalao -eq '(torneio novo na app)' })
+    $soContagem = $c.Alt - $comNomes.Count - $novosNaApp.Count
+    if ($c.Alt -eq 0) { $L.Add("INSCRITOS: $($c.Ins) torneios lidos, sem alterações.") }
+    else {
+        $L.Add("INSCRITOS: $($c.Ins) torneios lidos · $($c.Alt) alterações ($($comNomes.Count) com nomes, $soContagem só na contagem de um escalão)")
+        foreach ($a in ($comNomes | Select-Object -First $MAX_ESCALOES)) {
+            $partes = @()
+            if ($a.entraram) { $partes += "entrou $($a.entraram -replace '\s+', ' ')" }
+            if ($a.sairam) { $partes += "saiu $($a.sairam -replace '\s+', ' ')" }
+            $L.Add("  $(Format-NomeCurto $a.torneio) · $($a.escalao) ($($a.antes)→$($a.agora)): $($partes -join ' · ')")
+        }
+        if ($comNomes.Count -gt $MAX_ESCALOES) { $L.Add("  … e mais $($comNomes.Count - $MAX_ESCALOES) escalões com nomes (tudo no registo).") }
+        foreach ($a in $novosNaApp) { $L.Add("  Torneio novo na app: $(Format-NomeCurto $a.torneio) ($($a.agora) inscritos)") }
+    }
+    $L.Add('')
+
+    # ── Resultados ──
+    if ($c.Res -eq 0) { $L.Add('RESULTADOS: nenhum torneio novo nem a decorrer.') }
+    else {
+        $L.Add("RESULTADOS: $($c.Res) torneio(s)")
+        $hoje = (Get-Date).Date
+        foreach ($t in $j.resultados.torneios) {
+            $meta = $j.resultados.respostas."GetMeta:$t"
+            $tt = if ($meta) { $meta.tournament } else { $null }
+            $nome = if ($tt -and $tt.name) { Format-NomeCurto $tt.name } else { "t=$t" }
+            $ini = if ($tt) { Format-DataPt $tt.start_date } else { '' }
+            $fim = if ($tt) { Format-DataPt $tt.end_date } else { '' }
+            $datas = if ($ini -and $fim -and $ini -ne $fim) { "$ini–$fim" } else { $ini }
+            $dFim = if ($tt) { Get-DataUs $tt.end_date } else { $null }
+            $estado = if ($dFim -and $dFim -ge $hoje) { ' · A DECORRER (as voltas já jogadas)' } else { '' }
+            $esc = if (@($j.resultados.todos_escaloes) -contains $t) { 'todos os escalões' } else { 'escalões Boys' }
+            $voltas = if ($tt -and $tt.rounds) { "$($tt.rounds) volta(s), " } else { '' }
+            $L.Add("  $nome ($datas): $voltas$esc$estado")
+        }
+    }
+    $L.Add('')
+
+    # ── Números novos ──
+    $n = $j.numeros
+    $bur = ''
+    if ($n -and $n.buracos_vistos) {
+        $bur = " · buracos revistos: $($n.buracos_vistos)" + $(if ($n.buracos_achados) { ", $($n.buracos_achados) passaram a existir" } else { ', nenhum passou a existir' })
+    }
+    if ($c.Num -eq 0) {
+        $gama = if ($n) { " (pedidos $($n.inicio)–$($n.fim))" } else { '' }
+        $L.Add("NÚMEROS NOVOS DE TORNEIOS: nenhum$gama$bur.")
+    } else {
+        $L.Add("NÚMEROS NOVOS DE TORNEIOS: $($c.Num) ($($n.inicio)–$($n.fim))$bur")
+        $ents = @($n.entradas.PSObject.Properties | Sort-Object { [int]$_.Name })
+        foreach ($p in ($ents | Select-Object -First $MAX_NUMEROS)) {
+            $e = $p.Value
+            $tour = if ($e.tour -and $e.tour -ne $e.n) { " [$($e.tour)]" } else { '' }
+            $L.Add("  $($p.Name)  $(Format-DataPt $e.s)  $($e.n)$tour")
+        }
+        if ($ents.Count -gt $MAX_NUMEROS) { $L.Add("  … e mais $($ents.Count - $MAX_NUMEROS) (tudo no registo).") }
+        $L.Add('  (quais entram na app decide-o a classificação de sempre: internacionais, Tour Championships e os seguidos)')
+    }
+    return ($L -join "`n")
+}
+
+if ($SoResumo) {
+    $fx = Get-Item -LiteralPath $SoResumo
+    $jx = Get-Content -Raw -Encoding UTF8 $fx.FullName | ConvertFrom-Json
+    Write-Output (Get-ResumoDetalhado $jx (Get-Contagens $jx) $fx.Name)
+    exit 0
+}
 
 $ficheiros = @(Get-ChildItem -Path $Down -File -Filter 'uskids-*.json' -ErrorAction SilentlyContinue |
     Where-Object { $_.Name -match '^uskids-(inscritos-)?\d{4}-\d{2}-\d{2}-\d{4}' } | Sort-Object LastWriteTime)
@@ -73,11 +193,9 @@ try {
     if ($sujos) { Log "há alterações por gravar nos dados USKids — não mexo, tento daqui a pouco: $($sujos -join '; ')"; exit 0 }
 
     $j = Get-Content -Raw -Encoding UTF8 $f.FullName | ConvertFrom-Json
-    $nIns = @($j.torneios).Count; $nAlt = @($j.alteracoes).Count
-    $nRes = if ($j.resultados) { @($j.resultados.torneios).Count } else { 0 }
-    $nDraw = if ($j.draws) { @($j.draws.torneios).Count } else { 0 }
-    $nNum = if ($j.numeros -and $j.numeros.entradas) { @($j.numeros.entradas.PSObject.Properties).Count } else { 0 }
-    $resumo = "Draws: $nDraw torneio(s).`nInscritos: $nIns torneios ($nAlt alterações).`nResultados: $nRes torneios novos.`nNúmeros novos de torneios: $nNum."
+    $c = Get-Contagens $j
+    $nIns = $c.Ins; $nAlt = $c.Alt; $nRes = $c.Res; $nDraw = $c.Draw; $nNum = $c.Num
+    $resumo = Get-ResumoDetalhado $j $c $f.Name
     $recusa = if ($j.recusa) { " A USKids recusou a meio (HTTP $($j.recusa.status)); vai o que veio até aí." } else { '' }
     if ($nIns -eq 0 -and $nRes -eq 0 -and $nDraw -eq 0 -and $nNum -eq 0) {
         Log 'ficheiro sem torneios — nada a aplicar.'
@@ -118,7 +236,7 @@ try {
         if (-not $mudou) {
             Log 'nada de novo para gravar.'
             Arquivar $Arq
-            Aviso "Ficheiro aplicado: nada de novo.`n`n$resumo$recusa"
+            Aviso "Ficheiro aplicado: nada de novo para publicar (a app já tinha tudo).`n`n$resumo"
             exit 0
         }
 
@@ -143,7 +261,7 @@ try {
 
     Log "publicado: draws $nDraw, inscritos $nIns torneios ($nAlt alterações), resultados $nRes torneios, números novos $nNum."
     Arquivar $Arq
-    Aviso ("Site actualizado com a recolha da consola.`n`n$resumo$recusa`n`n" +
+    Aviso ("Site actualizado com a recolha da consola.`n`n$resumo`n`n" +
         "Daqui a uns minutos já se vê em golf-fpg.vercel.app.")
 } catch {
     $msg = $_.Exception.Message
