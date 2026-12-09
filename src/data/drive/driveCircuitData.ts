@@ -19,7 +19,7 @@
 import type { Tournament as FPGTournament } from "../fpgTypes";
 import { ESCALOES_DRIVE as DRIVE_ESCALOES } from "../../constants/escaloes";
 import type { CircuitEntry, CircuitConfig, CircuitDivision } from "../../ui/circuit/types";
-import { tournamentHasManuel } from "../fpgUtils";
+import { tournamentHasManuel, tournamentHasPt } from "../fpgUtils";
 import { yearOfDate } from "../../utils/format";
 import { withDivisionModel } from "../model/division";
 import { stripAccents } from "../../utils/normName";
@@ -330,6 +330,7 @@ export function buildDriveEntries(tournaments: FPGTournament[]): CircuitEntry[] 
       roundsCount: g.totalRounds,
       divisionCount: divisions.length,
       hasManuel: divisions.some(d => d.hasManuel),
+      hasPt: divisions.some(d => tournamentHasPt(d.results)),
       divisions,
     };
   });

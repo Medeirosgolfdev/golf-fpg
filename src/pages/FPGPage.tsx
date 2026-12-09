@@ -64,6 +64,7 @@ import {
 } from "./fpg/fpgCircuitData";
 import TabRow from "../ui/TabRow";
 import SearchInput from "../ui/SearchInput";
+import { circuitoDaProva, passaFiltroCircuito, FILTRO_CIRCUITO } from "../data/circuitoDaProva";
 
 /** Junta o tab do Match Play (Taça da Federação) e o da Ordem de Mérito (CGSS)
  *  aos tabs de "Edições anteriores". O «⛳ O campo» junta-o o TournamentDetail. */
@@ -364,6 +365,29 @@ function Content() {
   // Deep-link /FPG/torneio/{ccode}-{tcode} → (grupo, escalão) — ver resolveFpgTkey.
   const shellSel = useMemo(() => resolveFpgTkey(shellEntries, params.tkey), [params.tkey, shellEntries]);
 
+  // Filtro «Circuito» da barra (09/12/2026, ela: «cria um filtro GJG e PJT… para conseguir
+  // ver apenas essas provas ou não as ver»): só as provas da Global Junior Golf / do Portugal
+  // Junior Tour, ou sem elas. Vive no URL (`?circ=gjg|pjt|gjg-pjt|sem`), como a pesquisa. A
+  // prova aberta fica sempre na lista (um link directo para uma prova filtrada abre-a na mesma).
+  const circFiltro = searchParams.get("circ") ?? "";
+  const entradaPassa = useCallback((e: CircuitEntry, filtro: string) =>
+    (e.divisions ?? []).some((d) => passaFiltroCircuito(filtro, circuitoDaProva(d.results ?? {}))), []);
+  const shellEntriesVistas = useMemo(
+    () => (circFiltro ? shellEntries.filter((e) => e.id === shellSel.id || entradaPassa(e, circFiltro)) : shellEntries),
+    [circFiltro, shellEntries, shellSel.id, entradaPassa]);
+  // Mudar o filtro: se a prova aberta não passa, volta-se à lista da série (o shell abre a
+  // mais recente das que ficam); a aba é de cada prova, sai.
+  const mudaCircuito = useCallback((v: string) => {
+    const sp = new URLSearchParams(location.search);
+    if (v) sp.set("circ", v); else sp.delete("circ");
+    sp.delete("tab");
+    const aberta = shellEntries.find((e) => e.id === shellSel.id);
+    const seg = FILTER_TO_URL[seriesFilter];
+    const base = !v || (aberta && entradaPassa(aberta, v)) ? location.pathname : (seg ? `/FPG/${seg}` : "/FPG");
+    const s = sp.toString();
+    navigate(base + (s ? `?${s}` : ""), { replace: true });
+  }, [location.search, location.pathname, shellEntries, shellSel.id, seriesFilter, entradaPassa, navigate]);
+
   // Um drive/Aquapor pedido em /FPG/torneio/ (vem nos drive-data mensais, não
   // entra no shell) → reencaminhar para a DrivePage, onde ele vive.
   const tkeyDriveTarget = useMemo(() => {
@@ -439,7 +463,7 @@ function Content() {
       // Clubes remonta o shell: os filtros começam com ★Manuel ligado
       // (CLUBES_CONFIG.defaultToggles), como na lista antiga.
       key={isClubesView ? "clubes" : "fpg"}
-      entries={shellEntries}
+      entries={shellEntriesVistas}
       config={shellConfig}
       // Jovens: os ficheiros jovens_*.json chegam à parte — sem esta espera o
       // shell abria um juvenil dos pull-torneios e reescrevia o URL. Clubes só
@@ -663,6 +687,16 @@ function Content() {
                   const urlSeg = FILTER_TO_URL[key as keyof typeof FILTER_TO_URL];
                   navigate((urlSeg ? `/FPG/${urlSeg}` : "/FPG") + (_s ? `?${_s}` : ""));
                 }} />
+              {/* Circuitos de fora na /FPG: Global Junior Golf e Portugal Junior Tour —
+                  só essas provas, ou sem elas (`circuitoDaProva`). Os Clubes não têm. */}
+              {seriesFilter !== "clubes" && (<>
+                <ToolbarSep />
+                {/* O mesmo interruptor segmentado das séries e dos anos (09/12/2026, ela: a caixa
+                    de escolha «não tem nada a ver com nada»). */}
+                <TabRow ariaLabel="Circuito" active={circFiltro}
+                  tabs={FILTRO_CIRCUITO.map(({ key, label, title }) => ({ key: key as string, label, title }))}
+                  onChange={mudaCircuito} />
+              </>)}
             </>)}
             </>)}
   </>);

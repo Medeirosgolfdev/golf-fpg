@@ -22,6 +22,8 @@ import { normalizePlayer } from "../utils/playerUtils";
 import { ndbCapsForRound, roundDifferential } from "../utils/whsCalc";
 import { escalaoAtDate } from "../utils/format";
 import { isManuel } from "../constants/manuel";
+import { isPtCountry } from "../utils/flagUtils";
+import { clubeEhPais, semBandeira } from "../utils/clubePais";
 import { isNoCardGross, toParPlayed } from "./intlCommon";
 import { temCartao } from "../utils/classificacao";
 import { playerKey } from "../utils/playerKey";
@@ -85,6 +87,38 @@ export function tournamentHasManuel(t: Tournament | undefined | null): boolean {
     }
   }
   return false;
+}
+
+/** Um jogador de uma lista (resultados, inscrições ou draw), no que interessa ao filtro PT. */
+interface JogadorDaLista {
+  name?: string; nome?: string; fed?: string | null;
+  country?: string | null; club?: string | null; status?: string;
+  isPortuguese?: boolean; _isPortuguese?: boolean;
+}
+
+/** Uma lista de jogadores tem portugueses? Quem a fonte marca como português (ou o Manuel), quem
+ *  tem país Portugal (`country`, ou o «clube» que é um país); uma lista em que ninguém tem país é a
+ *  da FPG — federados, portugueses. Os desinscritos não contam. */
+function listaTemPortugueses(lista: readonly JogadorDaLista[]): boolean {
+  const ps = lista.filter((p) => p.status !== "desistente");
+  if (!ps.length) return false;
+  if (ps.some((p) => p._isPortuguese || p.isPortuguese || isManuel({ name: p.name ?? p.nome, fed: p.fed ?? undefined }))) return true;
+  const paises = ps.map((p) => p.country || (clubeEhPais(p.club) ? semBandeira(p.club) : null));
+  return paises.some((c) => isPtCountry(c)) || paises.every((c) => !c);
+}
+
+/** Há portugueses nesta prova da FPG? — o filtro 🇵🇹 PT da /FPG e da /drive (09/12/2026, ela:
+ *  «quando seleciono o botão PT desaparecem as provas… mas há PT inscritos… o do Manuel funciona»).
+ *  Procura onde o `tournamentHasManuel` procura: resultados, inscrições e draw. Antes só se viam os
+ *  resultados marcados com `_isPortuguese` — as provas por jogar (só inscrições) e as provas só da
+ *  FPG (ninguém marcado) saíam todas. */
+export function tournamentHasPt(t: Tournament | undefined | null): boolean {
+  if (!t) return false;
+  if (listaTemPortugueses((t.players || []) as JogadorDaLista[])) return true;
+  const adm = (t as any)._admissions?.players as JogadorDaLista[] | undefined;
+  if (adm && listaTemPortugueses(adm)) return true;
+  const dr = (t as any)._draws as Record<string, { groups?: Array<{ players?: JogadorDaLista[] }> }> | undefined;
+  return !!dr && Object.values(dr).some((round) => listaTemPortugueses((round?.groups || []).flatMap((g) => g.players || [])));
 }
 
 /**

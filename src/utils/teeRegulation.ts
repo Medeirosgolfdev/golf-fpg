@@ -96,6 +96,24 @@ export const QDL_JUNIOR_OPEN_TEE_RULE: TeeRule = (n, sex) => {
 export const MORGADO_PJT_TEE_RULE: TeeRule = (n, sex) =>
   sex === "F" || (n != null && n <= 14) ? "Azuis" : "Brancas";
 
+/**
+ * Provas da Global Junior Golf em Portugal 2026/27 (`gjgEmPortugal` em featuredTournaments.ts) —
+ * info sheets e páginas da GJG lidos a 30/11/2026 e 09/12/2026: em TODAS, rapazes (também os U14)
+ * das Brancas e raparigas das Azuis. No Algarve JI, Spring Junior Games e Juniors International os
+ * U14 podem pedir outro tee, mas então não contam para o WAGR — a regra é a das Brancas.
+ * Mariana, 09/12/2026: «porque é que puseste o tee das amarelas quando é das brancas?» — sem
+ * regra, a coluna TEE caía na tabela da FPG pelo escalão da prova («Sub 14-23» → Amarelas).
+ */
+export const GJG_PT_TEE_RULE: TeeRule = (_n, sex) => (sex === "F" ? "Azuis" : "Brancas");
+
+/** As provas GJG em Portugal: [ccode, tournamentid da GJG]. O tcode provisório é «9» + tid +
+ *  sexo (1 rapazes, 2 raparigas, 0 sem sexo) — registam-se os três, para um separador que
+ *  apareça depois (raparigas no Lisboa Junior Games, por ex.) já nascer com a regra. */
+const GJG_PT_PROVAS: [string, number][] = [
+  ["190", 426], ["000", 427], ["189", 478], ["189", 479], ["177", 436],
+  ["177", 437], ["152", 438], ["059", 457], ["029", 459], ["029", 460],
+];
+
 /** A regra numa DIVISÃO de um só escalão: o escalão de cada jogador nunca fica abaixo
  *  do da divisão (quem joga acima do escalão sai do tee de cima; sem escalão conhecido,
  *  o da divisão). Na Quinta do Lago a Previsão dava as Brancas do Sub 12 do Manuel nas
@@ -129,6 +147,10 @@ const TEE_RULES_BY_TOURNAMENT: Record<string, TeeRule> = {
   "962-90914": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 14), // U14
   "962-90916": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 16), // U16
   "962-90921": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 21), // U21
+  // Global Junior Golf em Portugal 2026/27 — tcodes PROVISÓRIOS (featuredTournaments.ts)
+  ...Object.fromEntries(
+    GJG_PT_PROVAS.flatMap(([cc, tid]) => [0, 1, 2].map((s): [string, TeeRule] => [`${cc}-9${tid}${s}`, GJG_PT_TEE_RULE])),
+  ),
 };
 
 /** Resolve a regra de tees de um torneio (undefined = usar tabela genérica). */
