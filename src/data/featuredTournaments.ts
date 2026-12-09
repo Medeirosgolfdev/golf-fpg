@@ -230,6 +230,7 @@ export function buildFeaturedSynthetic(ft: FeaturedTournament, ad: FpgTournament
  *  prova no PJT). O do Morgado no PJT (`naumorgado.com`) não existe — o domínio não
  *  resolve (02/12/2026); fica a página do campo no site do grupo NAU. */
 const CAMPO_NAU_MORGADO = { nome: "NAU Morgado", url: "https://www.nauhotels.com/golfe/morgado-golf-course" };
+const CAMPO_NAU_ALAMOS = { nome: "NAU Álamos", url: "https://www.nauhotels.com/golfe/alamos-golf" };
 const CAMPO_DOM_PEDRO = { nome: "Dom Pedro Golf, Vilamoura", url: "https://www.dompedrogolf.com/" };
 const CAMPO_PALMARES = { nome: "Palmares Ocean Living & Golf", url: "https://www.palmaresliving.com/" };
 
@@ -449,14 +450,16 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     hcpActual: true,
   })),
 
-  // ── Portugal Junior Tour 2026/27 — Series 2 e 3 (Janeiro de 2027) ──
+  // ── Portugal Junior Tour 2026/27 — Series 2 a 5 (Janeiro e Fevereiro de 2027) ──
   // O mesmo modelo do Morgado: provas do PJT (WAGR; 3 voltas sem cut), não da FPG, com
-  // os inscritos das Entry Lists em PDF do PJT de 02/12/2026 curados à mão (`_manual`
+  // os inscritos das Entry Lists do PJT (PDF de 02/12/2026; desde 09/12/2026 lidas na
+  // página de cada prova, os mesmos dados) curados à mão (`_manual`
   // em fpg-admissions-draws.json) em tcodes PROVISÓRIOS do clube 966 — o código que a
   // FPG dá às provas PTTOUR (Morgado, Palmares, Vilamoura Pinhal, Millennium). Ímpar =
-  // rapazes, par = raparigas; só há separador para o sexo que tem inscritos (96608 e
-  // 96612 ficam para as raparigas do Vilamoura e do Palmares II; o Palmares ainda não
-  // tem ninguém com nome, só 58 lugares reservados — uma carta sem sexo, 96609).
+  // rapazes, par = raparigas; só há separador para o sexo que tem inscritos (96608,
+  // 96612, 96618 e 96620 ficam para as raparigas; o Palmares, o Morgado II e o Palmares
+  // III ainda não têm ninguém com nome, só lugares reservados — uma carta sem sexo).
+  // Série 4/5 (Fev.) entrou a 09/12/2026; o Óbidos (Mar.) ainda não tem Entry List.
   // Palmares: o PJT não diz que percurso (Alvor/Lagos/Praia) — o campo fica com o nome
   // do PJT e não liga a nenhum da lista. Sem regra de tees (os Termos não dizem as marcas).
   // `slug` = endereço da prova no site do PJT; `fpg` = o da página no calendário da FPG.
@@ -468,6 +471,11 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     ["96607", "Rapazes", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship", "vilamoura-international-junior-championship", CAMPO_DOM_PEDRO],
     ["96609", null, "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic", "palmares-international-junior-classic", CAMPO_PALMARES],
     ["96611", "Rapazes", "Palmares International Junior Classic II 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii", "palmares-international-junior-classic-ii", CAMPO_PALMARES],
+    ["96613", null, "Morgado International Junior Classic II 2027", "2027-02-05", "Morgado Golf", "international-morgado-junior-classic-ii", "morgado-international-junior-classic-ii", CAMPO_NAU_MORGADO],
+    ["96615", null, "Palmares International Junior Classic III 2027", "2027-02-10", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-iii", "palmares-international-junior-classic-iii", CAMPO_PALMARES],
+    // A página da FPG do Morgado III é a «…-classic-ii-2» (a FPG chama-lhe «II»; as datas são as do III).
+    ["96617", "Rapazes", "Morgado International Junior Classic III 2027", "2027-02-17", "Morgado Golf", "international-morgado-junior-classic-iii", "morgado-international-junior-classic-ii-2", CAMPO_NAU_MORGADO],
+    ["96619", "Rapazes", "Álamos International Junior Classic II 2027", "2027-02-22", "Álamos Golf", "international-alamos-junior-classic-ii", "alamos-international-junior-classic", CAMPO_NAU_ALAMOS],
   ] as const).map(([tcode, sexo, nome, date, campo, slug, fpg, site]): FeaturedTournament => ({
     ccode: "966",
     tcode,

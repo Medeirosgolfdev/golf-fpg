@@ -61,6 +61,19 @@ handicap (homónimos afastados pelo HCP), o Miguel Ferreira sem ligação. Sem r
 por JavaScript e não foram lidos. Pormenores no `_note` das entradas. Actualizar = reler o PDF novo e regravar
 `admissions.players`.
 
+**Entry Lists do PJT sem PDF nem browser (2026-12-09, «verifica os inscritos de cada torneio»):** o botão «Entry
+List» da página de cada prova gera o PDF no browser a partir de uma função do servidor do site (TanStack Start), que
+responde a um pedido HTTP simples — sem Chrome nem Cloudflare: `GET https://portugaljuniortour.pt/_serverFn/<id>?payload=<json>`
+com o cabeçalho `x-tsr-serverFn: true`. O `<id>` está no `assets/events._slug-*.js` (`L({method:"GET"}).handler(E("…"))`;
+a 09/12 era `5221e0125ccff1bdea174b9f11982fe15896efe55d8a6ac5bcb201f1d4e789d8`; muda quando o site muda — tirá-lo da
+página da prova). O `payload` é o envelope do seroval: `{"t":{"t":10,"i":0,"p":{"k":["data"],"v":[{"t":10,"i":1,"p":{"k":["slug"],"v":[{"t":1,"s":"<slug>"}]},"o":0}]},"o":0},"f":63,"m":[]}`
+(sem o `f`/`m` dá «Seroval Error (step: 3)»). Resposta no mesmo formato (`t` 10 objecto, 9 lista, 1 texto, 0 número):
+`name`, `dates`, `players` (nome, `handicap` com o plus em negativo, `country` como o jogador escreveu — «Estonian»,
+«Française» —, `gender`), `groups` (lugares reservados por grupo), `reservedSpots` e `generatedAt`. Prova sem lista →
+0 + 0; prova escondida → erro «Event unavailable» (Palmares IV e Grand Final a 09/12). Os slugs vêm do `/schedule`
+(o Vilamoura é `portuguese-international-u16-championship` e o Óbidos `…-u18-championship`). Com isto as 13 provas
+leem-se num minuto; aplicar as diferenças continua a ser à mão (quem sai: regra das listas manuais).
+
 **Draw das provas do Portugal Junior Tour pelo GolfBox (2026-12-02, «quando o draw do Morgado sair no GolfBox,
 traz-o»):** o PJT faz horários e resultados no GolfBox (cliente 2766; Morgado = competição 5897611, classes U23/U14
 Boys e Girls). `scripts/golfbox-draw-manual.js` lê a lista de saídas (Tee Times, `TeeTimesHandler/GetTeeTimes`:
