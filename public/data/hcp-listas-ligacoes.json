@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:30:55.975Z",
+  "generatedAt": "2026-12-09T14:52:12.322Z",
   "listas": [
     {
       "id": "fpg-entry-list-girls-2026-10-01",
@@ -680,7 +680,7 @@
           "name": "Laura Santos",
           "club": "PXO Clube",
           "dob": "2012-02-12",
-          "hcp": -1.2,
+          "hcp": -1.1,
           "juniorId": "f45393",
           "inscrito": null,
           "anterior": {
@@ -793,23 +793,23 @@
         },
         {
           "rank": 8,
+          "fed": "50426",
+          "name": "Maria Luiza Freitas de Almeida",
+          "club": "Estoril",
+          "dob": "2012-01-06",
+          "hcp": 13.4,
+          "juniorId": null,
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 9,
           "fed": "49328",
           "name": "Catarina Loureiro",
           "club": "Oporto",
           "dob": "2015-09-14",
           "hcp": 13.5,
           "juniorId": "f49328",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 9,
-          "fed": "50426",
-          "name": "Maria Luiza Freitas de Almeida",
-          "club": "Estoril",
-          "dob": "2012-01-06",
-          "hcp": 14.7,
-          "juniorId": null,
           "inscrito": null,
           "anterior": null
         },
@@ -878,24 +878,35 @@
           "name": "Maria Madalena Neves Ferreira",
           "club": "Estoril",
           "dob": "2014-10-21",
-          "hcp": 22.4,
+          "hcp": 21.4,
           "juniorId": "f57587",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 16,
-          "fed": "46948",
-          "name": "Isabel Melo",
-          "club": "Verdegolf",
-          "dob": "2012-08-29",
-          "hcp": 23,
-          "juniorId": null,
+          "fed": "48045",
+          "name": "Marta Mendes",
+          "club": "Citynorte",
+          "dob": "2014-02-25",
+          "hcp": 22,
+          "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 17,
+          "fed": "46948",
+          "name": "Isabel Melo",
+          "club": "Verdegolf",
+          "dob": "2012-08-29",
+          "hcp": 22.5,
+          "juniorId": null,
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 18,
           "fed": "46026",
           "name": "Beatriz Mendes",
           "club": "Quinta do Peru",
@@ -906,7 +917,7 @@
           "anterior": null
         },
         {
-          "rank": 18,
+          "rank": 19,
           "fed": "50786",
           "name": "Maria La Piedad",
           "club": "Vilamoura, C. G",
@@ -917,24 +928,13 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "48113",
           "name": "Maria Luz",
           "club": "Belas",
           "dob": "2014-04-10",
           "hcp": 25.1,
           "juniorId": "f48113",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "48045",
-          "name": "Marta Mendes",
-          "club": "Citynorte",
-          "dob": "2014-02-25",
-          "hcp": 25.6,
-          "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
         }
@@ -2609,7 +2609,7 @@
           "name": "Santiago Dias",
           "club": "Oporto",
           "dob": "2012-05-29",
-          "hcp": -2.1,
+          "hcp": -1.8,
           "juniorId": "f42908",
           "inscrito": null,
           "anterior": {
@@ -2626,7 +2626,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.9,
+          "hcp": -0.1,
           "juniorId": "u591234",
           "inscrito": null,
           "anterior": {
@@ -2660,7 +2660,7 @@
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 2.4,
+          "hcp": 2.3,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -2681,33 +2681,18 @@
           "name": "Ricardo Castro Ferreira",
           "club": "Estoril",
           "dob": "2015-07-02",
-          "hcp": 2.6,
+          "hcp": 2.5,
           "juniorId": "u576306",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 6,
-          "fed": "46038",
-          "name": "João Balixa",
-          "club": "Miramar",
-          "dob": "2012-08-10",
-          "hcp": 3.3,
-          "juniorId": "f46038",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 30,
-            "hcp": 4.3
-          },
-          "anterior": null
-        },
-        {
-          "rank": 7,
           "fed": "43968",
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.6,
+          "hcp": 3.1,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -2717,12 +2702,27 @@
           "anterior": null
         },
         {
+          "rank": 7,
+          "fed": "46038",
+          "name": "João Balixa",
+          "club": "Miramar",
+          "dob": "2012-08-10",
+          "hcp": 4.4,
+          "juniorId": "f46038",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 30,
+            "hcp": 4.3
+          },
+          "anterior": null
+        },
+        {
           "rank": 8,
           "fed": "46311",
           "name": "Tomás Rente",
           "club": "Miramar",
           "dob": "2012-10-04",
-          "hcp": 4,
+          "hcp": 4.5,
           "juniorId": "f46311",
           "inscrito": null,
           "anterior": {
@@ -2746,6 +2746,21 @@
         },
         {
           "rank": 10,
+          "fed": "52856",
+          "name": "Francisco Vilardell Carvalho",
+          "club": "Vale Pisão",
+          "dob": "2013-03-20",
+          "hcp": 4.9,
+          "juniorId": "f52856",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 35,
+            "hcp": 6.7
+          },
+          "anterior": null
+        },
+        {
+          "rank": 11,
           "fed": "39097",
           "name": "Francisco Saraiva",
           "club": "Oporto",
@@ -2760,32 +2775,17 @@
           "anterior": null
         },
         {
-          "rank": 11,
+          "rank": 12,
           "fed": "46296",
           "name": "Raul Pazos (jr)",
           "club": "Miramar",
           "dob": "2013-02-08",
-          "hcp": 5.8,
+          "hcp": 5.9,
           "juniorId": "f46296",
           "inscrito": {
             "lista": "waiting",
             "pos": 33,
             "hcp": 6
-          },
-          "anterior": null
-        },
-        {
-          "rank": 12,
-          "fed": "52856",
-          "name": "Francisco Vilardell Carvalho",
-          "club": "Vale Pisão",
-          "dob": "2013-03-20",
-          "hcp": 6,
-          "juniorId": "f52856",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 35,
-            "hcp": 6.7
           },
           "anterior": null
         },
@@ -2806,6 +2806,17 @@
         },
         {
           "rank": 14,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.5,
+          "juniorId": "f40473",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -2820,7 +2831,7 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 16,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
@@ -2831,24 +2842,13 @@
           "anterior": null
         },
         {
-          "rank": 16,
+          "rank": 17,
           "fed": "47341",
           "name": "Sebastião Soares",
           "club": "Oporto",
           "dob": "2012-02-15",
           "hcp": 7,
           "juniorId": "f47341",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 17,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 7.3,
-          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
@@ -16374,7 +16374,7 @@
           "name": "Santiago Dias",
           "club": "Oporto",
           "dob": "2012-05-29",
-          "hcp": -2.1,
+          "hcp": -1.8,
           "juniorId": "f42908",
           "inscrito": {
             "lista": "entry",
@@ -16395,7 +16395,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.9,
+          "hcp": -0.1,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "waiting",
@@ -16437,7 +16437,7 @@
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 2.4,
+          "hcp": 2.3,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -16458,7 +16458,7 @@
           "name": "Ricardo Castro Ferreira",
           "club": "Estoril",
           "dob": "2015-07-02",
-          "hcp": 2.6,
+          "hcp": 2.5,
           "juniorId": "u576306",
           "inscrito": {
             "lista": "waiting",
@@ -16469,26 +16469,11 @@
         },
         {
           "rank": 6,
-          "fed": "46038",
-          "name": "João Balixa",
-          "club": "Miramar",
-          "dob": "2012-08-10",
-          "hcp": 3.3,
-          "juniorId": "f46038",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 42,
-            "hcp": 3.3
-          },
-          "anterior": null
-        },
-        {
-          "rank": 7,
           "fed": "43968",
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.6,
+          "hcp": 3.1,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -16498,12 +16483,27 @@
           "anterior": null
         },
         {
+          "rank": 7,
+          "fed": "46038",
+          "name": "João Balixa",
+          "club": "Miramar",
+          "dob": "2012-08-10",
+          "hcp": 4.4,
+          "juniorId": "f46038",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 42,
+            "hcp": 3.3
+          },
+          "anterior": null
+        },
+        {
           "rank": 8,
           "fed": "46311",
           "name": "Tomás Rente",
           "club": "Miramar",
           "dob": "2012-10-04",
-          "hcp": 4,
+          "hcp": 4.5,
           "juniorId": "f46311",
           "inscrito": {
             "lista": "waiting",
@@ -16531,6 +16531,21 @@
         },
         {
           "rank": 10,
+          "fed": "52856",
+          "name": "Francisco Vilardell Carvalho",
+          "club": "Vale Pisão",
+          "dob": "2013-03-20",
+          "hcp": 4.9,
+          "juniorId": "f52856",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 59,
+            "hcp": 6.7
+          },
+          "anterior": null
+        },
+        {
+          "rank": 11,
           "fed": "39097",
           "name": "Francisco Saraiva",
           "club": "Oporto",
@@ -16545,32 +16560,17 @@
           "anterior": null
         },
         {
-          "rank": 11,
+          "rank": 12,
           "fed": "46296",
           "name": "Raul Pazos (jr)",
           "club": "Miramar",
           "dob": "2013-02-08",
-          "hcp": 5.8,
+          "hcp": 5.9,
           "juniorId": "f46296",
           "inscrito": {
             "lista": "waiting",
             "pos": 57,
             "hcp": 6
-          },
-          "anterior": null
-        },
-        {
-          "rank": 12,
-          "fed": "52856",
-          "name": "Francisco Vilardell Carvalho",
-          "club": "Vale Pisão",
-          "dob": "2013-03-20",
-          "hcp": 6,
-          "juniorId": "f52856",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 59,
-            "hcp": 6.7
           },
           "anterior": null
         },
@@ -16591,6 +16591,17 @@
         },
         {
           "rank": 14,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.5,
+          "juniorId": "f40473",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -16605,7 +16616,7 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 16,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
@@ -16616,7 +16627,7 @@
           "anterior": null
         },
         {
-          "rank": 16,
+          "rank": 17,
           "fed": "47341",
           "name": "Sebastião Soares",
           "club": "Oporto",
@@ -16628,17 +16639,6 @@
             "pos": 63,
             "hcp": 6.1
           },
-          "anterior": null
-        },
-        {
-          "rank": 17,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 7.3,
-          "juniorId": "f40473",
-          "inscrito": null,
           "anterior": null
         },
         {
@@ -19079,7 +19079,7 @@
           "name": "Santiago Dias",
           "club": "Oporto",
           "dob": "2012-05-29",
-          "hcp": -2.1,
+          "hcp": -1.8,
           "juniorId": "f42908",
           "inscrito": {
             "lista": "entry",
@@ -19100,7 +19100,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.9,
+          "hcp": -0.1,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "waiting",
@@ -19142,7 +19142,7 @@
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 2.4,
+          "hcp": 2.3,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -19163,7 +19163,7 @@
           "name": "Ricardo Castro Ferreira",
           "club": "Estoril",
           "dob": "2015-07-02",
-          "hcp": 2.6,
+          "hcp": 2.5,
           "juniorId": "u576306",
           "inscrito": {
             "lista": "waiting",
@@ -19174,26 +19174,11 @@
         },
         {
           "rank": 6,
-          "fed": "46038",
-          "name": "João Balixa",
-          "club": "Miramar",
-          "dob": "2012-08-10",
-          "hcp": 3.3,
-          "juniorId": "f46038",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 42,
-            "hcp": 3.3
-          },
-          "anterior": null
-        },
-        {
-          "rank": 7,
           "fed": "43968",
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.6,
+          "hcp": 3.1,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -19203,12 +19188,27 @@
           "anterior": null
         },
         {
+          "rank": 7,
+          "fed": "46038",
+          "name": "João Balixa",
+          "club": "Miramar",
+          "dob": "2012-08-10",
+          "hcp": 4.4,
+          "juniorId": "f46038",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 42,
+            "hcp": 3.3
+          },
+          "anterior": null
+        },
+        {
           "rank": 8,
           "fed": "46311",
           "name": "Tomás Rente",
           "club": "Miramar",
           "dob": "2012-10-04",
-          "hcp": 4,
+          "hcp": 4.5,
           "juniorId": "f46311",
           "inscrito": {
             "lista": "waiting",
@@ -19236,6 +19236,21 @@
         },
         {
           "rank": 10,
+          "fed": "52856",
+          "name": "Francisco Vilardell Carvalho",
+          "club": "Vale Pisão",
+          "dob": "2013-03-20",
+          "hcp": 4.9,
+          "juniorId": "f52856",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 59,
+            "hcp": 6.7
+          },
+          "anterior": null
+        },
+        {
+          "rank": 11,
           "fed": "39097",
           "name": "Francisco Saraiva",
           "club": "Oporto",
@@ -19250,32 +19265,17 @@
           "anterior": null
         },
         {
-          "rank": 11,
+          "rank": 12,
           "fed": "46296",
           "name": "Raul Pazos (jr)",
           "club": "Miramar",
           "dob": "2013-02-08",
-          "hcp": 5.8,
+          "hcp": 5.9,
           "juniorId": "f46296",
           "inscrito": {
             "lista": "waiting",
             "pos": 56,
             "hcp": 6
-          },
-          "anterior": null
-        },
-        {
-          "rank": 12,
-          "fed": "52856",
-          "name": "Francisco Vilardell Carvalho",
-          "club": "Vale Pisão",
-          "dob": "2013-03-20",
-          "hcp": 6,
-          "juniorId": "f52856",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 59,
-            "hcp": 6.7
           },
           "anterior": null
         },
@@ -19296,6 +19296,17 @@
         },
         {
           "rank": 14,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.5,
+          "juniorId": "f40473",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -19310,7 +19321,7 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 16,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
@@ -19321,7 +19332,7 @@
           "anterior": null
         },
         {
-          "rank": 16,
+          "rank": 17,
           "fed": "47341",
           "name": "Sebastião Soares",
           "club": "Oporto",
@@ -19333,17 +19344,6 @@
             "pos": 58,
             "hcp": 6.1
           },
-          "anterior": null
-        },
-        {
-          "rank": 17,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 7.3,
-          "juniorId": "f40473",
-          "inscrito": null,
           "anterior": null
         },
         {
@@ -20616,7 +20616,7 @@
           "name": "Laura Santos",
           "club": "PXO Clube",
           "dob": "2012-02-12",
-          "hcp": -1.2,
+          "hcp": -1.1,
           "juniorId": "f45393",
           "inscrito": {
             "lista": "entry",
@@ -20737,23 +20737,23 @@
         },
         {
           "rank": 8,
+          "fed": "50426",
+          "name": "Maria Luiza Freitas de Almeida",
+          "club": "Estoril",
+          "dob": "2012-01-06",
+          "hcp": 13.4,
+          "juniorId": null,
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 9,
           "fed": "49328",
           "name": "Catarina Loureiro",
           "club": "Oporto",
           "dob": "2015-09-14",
           "hcp": 13.5,
           "juniorId": "f49328",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 9,
-          "fed": "50426",
-          "name": "Maria Luiza Freitas de Almeida",
-          "club": "Estoril",
-          "dob": "2012-01-06",
-          "hcp": 14.7,
-          "juniorId": null,
           "inscrito": null,
           "anterior": null
         },
@@ -20822,24 +20822,35 @@
           "name": "Maria Madalena Neves Ferreira",
           "club": "Estoril",
           "dob": "2014-10-21",
-          "hcp": 22.4,
+          "hcp": 21.4,
           "juniorId": "f57587",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 16,
-          "fed": "46948",
-          "name": "Isabel Melo",
-          "club": "Verdegolf",
-          "dob": "2012-08-29",
-          "hcp": 23,
-          "juniorId": null,
+          "fed": "48045",
+          "name": "Marta Mendes",
+          "club": "Citynorte",
+          "dob": "2014-02-25",
+          "hcp": 22,
+          "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 17,
+          "fed": "46948",
+          "name": "Isabel Melo",
+          "club": "Verdegolf",
+          "dob": "2012-08-29",
+          "hcp": 22.5,
+          "juniorId": null,
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 18,
           "fed": "46026",
           "name": "Beatriz Mendes",
           "club": "Quinta do Peru",
@@ -20850,7 +20861,7 @@
           "anterior": null
         },
         {
-          "rank": 18,
+          "rank": 19,
           "fed": "50786",
           "name": "Maria La Piedad",
           "club": "Vilamoura, C. G",
@@ -20861,24 +20872,13 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "48113",
           "name": "Maria Luz",
           "club": "Belas",
           "dob": "2014-04-10",
           "hcp": 25.1,
           "juniorId": "f48113",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "48045",
-          "name": "Marta Mendes",
-          "club": "Citynorte",
-          "dob": "2014-02-25",
-          "hcp": 25.6,
-          "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
         }
@@ -23331,7 +23331,7 @@
           "name": "Santiago Dias",
           "club": "Oporto",
           "dob": "2012-05-29",
-          "hcp": -2.1,
+          "hcp": -1.8,
           "juniorId": "f42908",
           "inscrito": {
             "lista": "entry",
@@ -23352,7 +23352,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.9,
+          "hcp": -0.1,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "waiting",
@@ -23394,7 +23394,7 @@
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 2.4,
+          "hcp": 2.3,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "waiting",
@@ -23415,7 +23415,7 @@
           "name": "Ricardo Castro Ferreira",
           "club": "Estoril",
           "dob": "2015-07-02",
-          "hcp": 2.6,
+          "hcp": 2.5,
           "juniorId": "u576306",
           "inscrito": {
             "lista": "waiting",
@@ -23426,26 +23426,11 @@
         },
         {
           "rank": 6,
-          "fed": "46038",
-          "name": "João Balixa",
-          "club": "Miramar",
-          "dob": "2012-08-10",
-          "hcp": 3.3,
-          "juniorId": "f46038",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 42,
-            "hcp": 3.3
-          },
-          "anterior": null
-        },
-        {
-          "rank": 7,
           "fed": "43968",
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.6,
+          "hcp": 3.1,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "waiting",
@@ -23455,12 +23440,27 @@
           "anterior": null
         },
         {
+          "rank": 7,
+          "fed": "46038",
+          "name": "João Balixa",
+          "club": "Miramar",
+          "dob": "2012-08-10",
+          "hcp": 4.4,
+          "juniorId": "f46038",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 42,
+            "hcp": 3.3
+          },
+          "anterior": null
+        },
+        {
           "rank": 8,
           "fed": "46311",
           "name": "Tomás Rente",
           "club": "Miramar",
           "dob": "2012-10-04",
-          "hcp": 4,
+          "hcp": 4.5,
           "juniorId": "f46311",
           "inscrito": {
             "lista": "waiting",
@@ -23488,6 +23488,21 @@
         },
         {
           "rank": 10,
+          "fed": "52856",
+          "name": "Francisco Vilardell Carvalho",
+          "club": "Vale Pisão",
+          "dob": "2013-03-20",
+          "hcp": 4.9,
+          "juniorId": "f52856",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 59,
+            "hcp": 6
+          },
+          "anterior": null
+        },
+        {
+          "rank": 11,
           "fed": "39097",
           "name": "Francisco Saraiva",
           "club": "Oporto",
@@ -23502,32 +23517,17 @@
           "anterior": null
         },
         {
-          "rank": 11,
+          "rank": 12,
           "fed": "46296",
           "name": "Raul Pazos (jr)",
           "club": "Miramar",
           "dob": "2013-02-08",
-          "hcp": 5.8,
+          "hcp": 5.9,
           "juniorId": "f46296",
           "inscrito": {
             "lista": "waiting",
             "pos": 53,
             "hcp": 5.1
-          },
-          "anterior": null
-        },
-        {
-          "rank": 12,
-          "fed": "52856",
-          "name": "Francisco Vilardell Carvalho",
-          "club": "Vale Pisão",
-          "dob": "2013-03-20",
-          "hcp": 6,
-          "juniorId": "f52856",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 59,
-            "hcp": 6
           },
           "anterior": null
         },
@@ -23548,6 +23548,17 @@
         },
         {
           "rank": 14,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.5,
+          "juniorId": "f40473",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -23562,7 +23573,7 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 16,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
@@ -23573,7 +23584,7 @@
           "anterior": null
         },
         {
-          "rank": 16,
+          "rank": 17,
           "fed": "47341",
           "name": "Sebastião Soares",
           "club": "Oporto",
@@ -23585,17 +23596,6 @@
             "pos": 61,
             "hcp": 6.6
           },
-          "anterior": null
-        },
-        {
-          "rank": 17,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 7.3,
-          "juniorId": "f40473",
-          "inscrito": null,
           "anterior": null
         },
         {
@@ -24868,7 +24868,7 @@
           "name": "Laura Santos",
           "club": "PXO Clube",
           "dob": "2012-02-12",
-          "hcp": -1.2,
+          "hcp": -1.1,
           "juniorId": "f45393",
           "inscrito": {
             "lista": "entry",
@@ -24989,23 +24989,23 @@
         },
         {
           "rank": 8,
+          "fed": "50426",
+          "name": "Maria Luiza Freitas de Almeida",
+          "club": "Estoril",
+          "dob": "2012-01-06",
+          "hcp": 13.4,
+          "juniorId": null,
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 9,
           "fed": "49328",
           "name": "Catarina Loureiro",
           "club": "Oporto",
           "dob": "2015-09-14",
           "hcp": 13.5,
           "juniorId": "f49328",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 9,
-          "fed": "50426",
-          "name": "Maria Luiza Freitas de Almeida",
-          "club": "Estoril",
-          "dob": "2012-01-06",
-          "hcp": 14.7,
-          "juniorId": null,
           "inscrito": null,
           "anterior": null
         },
@@ -25074,24 +25074,35 @@
           "name": "Maria Madalena Neves Ferreira",
           "club": "Estoril",
           "dob": "2014-10-21",
-          "hcp": 22.4,
+          "hcp": 21.4,
           "juniorId": "f57587",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 16,
-          "fed": "46948",
-          "name": "Isabel Melo",
-          "club": "Verdegolf",
-          "dob": "2012-08-29",
-          "hcp": 23,
-          "juniorId": null,
+          "fed": "48045",
+          "name": "Marta Mendes",
+          "club": "Citynorte",
+          "dob": "2014-02-25",
+          "hcp": 22,
+          "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
         },
         {
           "rank": 17,
+          "fed": "46948",
+          "name": "Isabel Melo",
+          "club": "Verdegolf",
+          "dob": "2012-08-29",
+          "hcp": 22.5,
+          "juniorId": null,
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 18,
           "fed": "46026",
           "name": "Beatriz Mendes",
           "club": "Quinta do Peru",
@@ -25102,7 +25113,7 @@
           "anterior": null
         },
         {
-          "rank": 18,
+          "rank": 19,
           "fed": "50786",
           "name": "Maria La Piedad",
           "club": "Vilamoura, C. G",
@@ -25113,24 +25124,13 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "48113",
           "name": "Maria Luz",
           "club": "Belas",
           "dob": "2014-04-10",
           "hcp": 25.1,
           "juniorId": "f48113",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "48045",
-          "name": "Marta Mendes",
-          "club": "Citynorte",
-          "dob": "2014-02-25",
-          "hcp": 25.6,
-          "juniorId": "f48045",
           "inscrito": null,
           "anterior": null
         }
@@ -27557,7 +27557,7 @@
           "name": "Santiago Dias",
           "club": "Oporto",
           "dob": "2012-05-29",
-          "hcp": -2.1,
+          "hcp": -1.8,
           "juniorId": "f42908",
           "inscrito": {
             "lista": "entry",
@@ -27578,7 +27578,7 @@
           "name": "Nuno Palmares Jr.",
           "club": "Estoril",
           "dob": "2012-04-28",
-          "hcp": 0.9,
+          "hcp": -0.1,
           "juniorId": "u591234",
           "inscrito": {
             "lista": "entry",
@@ -27620,7 +27620,7 @@
           "name": "João Rocha",
           "club": "Estoril",
           "dob": "2012-09-02",
-          "hcp": 2.4,
+          "hcp": 2.3,
           "juniorId": "u577982",
           "inscrito": {
             "lista": "entry",
@@ -27641,7 +27641,7 @@
           "name": "Ricardo Castro Ferreira",
           "club": "Estoril",
           "dob": "2015-07-02",
-          "hcp": 2.6,
+          "hcp": 2.5,
           "juniorId": "u576306",
           "inscrito": {
             "lista": "entry",
@@ -27652,26 +27652,11 @@
         },
         {
           "rank": 6,
-          "fed": "46038",
-          "name": "João Balixa",
-          "club": "Miramar",
-          "dob": "2012-08-10",
-          "hcp": 3.3,
-          "juniorId": "f46038",
-          "inscrito": {
-            "lista": "entry",
-            "pos": 9,
-            "hcp": 3.3
-          },
-          "anterior": null
-        },
-        {
-          "rank": 7,
           "fed": "43968",
           "name": "Salvador Ivo de Carvalho",
           "club": "Estoril",
           "dob": "2012-01-23",
-          "hcp": 3.6,
+          "hcp": 3.1,
           "juniorId": "f43968",
           "inscrito": {
             "lista": "entry",
@@ -27681,12 +27666,27 @@
           "anterior": null
         },
         {
+          "rank": 7,
+          "fed": "46038",
+          "name": "João Balixa",
+          "club": "Miramar",
+          "dob": "2012-08-10",
+          "hcp": 4.4,
+          "juniorId": "f46038",
+          "inscrito": {
+            "lista": "entry",
+            "pos": 9,
+            "hcp": 3.3
+          },
+          "anterior": null
+        },
+        {
           "rank": 8,
           "fed": "46311",
           "name": "Tomás Rente",
           "club": "Miramar",
           "dob": "2012-10-04",
-          "hcp": 4,
+          "hcp": 4.5,
           "juniorId": "f46311",
           "inscrito": {
             "lista": "entry",
@@ -27714,6 +27714,21 @@
         },
         {
           "rank": 10,
+          "fed": "52856",
+          "name": "Francisco Vilardell Carvalho",
+          "club": "Vale Pisão",
+          "dob": "2013-03-20",
+          "hcp": 4.9,
+          "juniorId": "f52856",
+          "inscrito": {
+            "lista": "waiting",
+            "pos": 47,
+            "hcp": 6
+          },
+          "anterior": null
+        },
+        {
+          "rank": 11,
           "fed": "39097",
           "name": "Francisco Saraiva",
           "club": "Oporto",
@@ -27728,32 +27743,17 @@
           "anterior": null
         },
         {
-          "rank": 11,
+          "rank": 12,
           "fed": "46296",
           "name": "Raul Pazos (jr)",
           "club": "Miramar",
           "dob": "2013-02-08",
-          "hcp": 5.8,
+          "hcp": 5.9,
           "juniorId": "f46296",
           "inscrito": {
             "lista": "waiting",
             "pos": 41,
             "hcp": 5.1
-          },
-          "anterior": null
-        },
-        {
-          "rank": 12,
-          "fed": "52856",
-          "name": "Francisco Vilardell Carvalho",
-          "club": "Vale Pisão",
-          "dob": "2013-03-20",
-          "hcp": 6,
-          "juniorId": "f52856",
-          "inscrito": {
-            "lista": "waiting",
-            "pos": 47,
-            "hcp": 6
           },
           "anterior": null
         },
@@ -27774,6 +27774,17 @@
         },
         {
           "rank": 14,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.5,
+          "juniorId": "f40473",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -27788,7 +27799,7 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 16,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
@@ -27799,7 +27810,7 @@
           "anterior": null
         },
         {
-          "rank": 16,
+          "rank": 17,
           "fed": "47341",
           "name": "Sebastião Soares",
           "club": "Oporto",
@@ -27811,17 +27822,6 @@
             "pos": 49,
             "hcp": 6.6
           },
-          "anterior": null
-        },
-        {
-          "rank": 17,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 7.3,
-          "juniorId": "f40473",
-          "inscrito": null,
           "anterior": null
         },
         {
