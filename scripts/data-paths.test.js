@@ -38,7 +38,43 @@ const GERADOS_NO_BUILD = {
   "/data/fpg-admissions-draws-drive.json": "build-drive-admissions.js",
   "/data/course-hole-field.json": "build-course-hole-field.js",
   "/data/egr/egr-fontes-ricas.json": "build-egr-fontes-ricas.js",
+  "/data/pja-provas-2027.json": "build-pja-provas.js",
 };
+
+/** Gerados fora do git que os TESTES lêem (`lerDadoPublico`): o `pretest` gera-os antes do
+ *  `npm test`. Sem isso o `npm test` passa no PC (o ficheiro ficou lá do `predev`) e falha na
+ *  CI e em qualquer cópia acabada de clonar — CI vermelha de 08/12 a 09/12/2026 com o
+ *  `pja-provas-2027.json`. O `pretest` gera também o `federados-lite.json`, que o
+ *  `build-pja-provas.js` lê (sexo dos federados), pela mesma ordem do `prebuild`. */
+const GERADOS_NO_PRETEST = {
+  "pja-provas-2027.json": "build-pja-provas.js",
+};
+
+/** Nomes dos ficheiros de public/data que o .gitignore deixa fora do git (sem curingas). */
+function foraDoGit() {
+  return new Set(fs.readFileSync(path.join(ROOT, ".gitignore"), "utf8").split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter((l) => l.startsWith("/public/data/") && !/[*?[\]!]/.test(l))
+    .map((l) => l.slice("/public/data/".length)));
+}
+
+/** Ficheiros de public/data que os testes lêem por `lerDadoPublico("…")` → o 1.º teste que o lê. */
+function lidosPelosTestes() {
+  const out = new Map();
+  const walk = (d) => {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) { if (e.name !== "node_modules" && e.name !== "_archive") walk(p); continue; }
+      if (!/\.(test|realdata)\.[cm]?[jt]sx?$/.test(e.name) && !/[\\/]__tests__[\\/]/.test(p)) continue;
+      if (!/\.[cm]?[jt]sx?$/.test(e.name)) continue;
+      for (const m of fs.readFileSync(p, "utf8").matchAll(/lerDadoPublico\(\s*["'`]([^"'`$]+)["'`]/g)) {
+        if (!out.has(m[1])) out.set(m[1], path.relative(ROOT, p).split(path.sep).join("/"));
+      }
+    }
+  };
+  for (const d of ["src", "scripts", "lib"]) if (fs.existsSync(path.join(ROOT, d))) walk(path.join(ROOT, d));
+  return out;
+}
 
 describe("caminhos /data/ do site", () => {
   it("existem em public/", () => {
@@ -51,5 +87,15 @@ describe("caminhos /data/ do site", () => {
   it("os gerados no build têm o gerador no prebuild", () => {
     const { prebuild } = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8")).scripts;
     for (const script of Object.values(GERADOS_NO_BUILD)) expect(prebuild).toContain(script);
+  });
+
+  it("os gerados fora do git que os testes lêem têm o gerador no pretest", () => {
+    const fora = foraDoGit();
+    const semGerador = [...lidosPelosTestes()]
+      .filter(([f]) => fora.has(f) && !(f in GERADOS_NO_PRETEST))
+      .map(([f, t]) => `${f} (${t})`);
+    expect(semGerador).toEqual([]);
+    const { pretest } = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8")).scripts;
+    for (const script of Object.values(GERADOS_NO_PRETEST)) expect(pretest).toContain(script);
   });
 });

@@ -54,7 +54,12 @@ testes «skipped».
   exista em `public/` (dá 404 em produção). Ficheiro que pode faltar: não o
   pedir, ou gerá-lo vazio (como o `ffgolf-lgpidf-index.json`). Os gerados no
   build (`fpg-files-index.json`) vão em `GERADOS_NO_BUILD`, com o gerador no
-  `prebuild`.
+  `prebuild`. **Um teste que lê um gerado fora do git** (`lerDadoPublico` de um
+  ficheiro do `.gitignore`, ex. `pja-provas-2027.json`) obriga a pôr o gerador no
+  `pretest` e em `GERADOS_NO_PRETEST` — o teste falha se faltar. No PC o ficheiro
+  está lá do `predev`, por isso o `npm test` local passa; a CI (testes ANTES do
+  build) e qualquer cópia acabada de clonar não o têm (CI vermelha de 08/12 a
+  09/12/2026).
 - `src/data/__tests__/fpgFilesIndex.test.ts` — a /FPG só pede os pull-torneios
   do índice (zero 404); `src/pages/fpg/__tests__/fpgDeepLinks.test.ts` — os
   deep-links 007-11011 (Sub 14) e 059-10685 (Clubes) com os dados reais.

@@ -18,8 +18,9 @@
  *  - os jogadores do PJA que já jogaram cada campo (`course-players.json`);
  *  - as fichas GJG (`docs/torneios-intl-2027/fichas.json`): marcas, metros e taxa.
  *
- * Gerado — NÃO vai para o git (.gitignore). Corre no `predev` e no `prebuild`,
- * depois do `build-federados-lite.js` (precisa do sexo dos federados).
+ * Gerado — NÃO vai para o git (.gitignore). Corre no `predev`, no `prebuild` e no
+ * `pretest` (os testes da /provas lêem o ficheiro; a CI corre os testes antes do
+ * build), sempre depois do `build-federados-lite.js` (precisa do sexo dos federados).
  * À mão: node scripts/build-pja-provas.js
  */
 "use strict";
