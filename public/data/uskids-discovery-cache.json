@@ -1574,6 +1574,17 @@
       "type": 2
     },
     {
+      "t": 24005,
+      "name": "Teen Series at Baylands Golf Links (CA)",
+      "date_inicio": "1/30/2027",
+      "date_fim": "1/31/2027",
+      "rondas": 2,
+      "campo": "Baylands Golf Links",
+      "fee_18": "315.00",
+      "tour": "Teen Series Tour",
+      "type": 2
+    },
+    {
       "t": 23809,
       "name": "Club de Golf Santa Margarita (Tour Championship)",
       "date_inicio": "2/7/2027",
@@ -1915,6 +1926,17 @@
       "type": 6
     },
     {
+      "t": 24001,
+      "name": "The Links at Boynton Beach (Tour Championship)",
+      "date_inicio": "3/20/2027",
+      "date_fim": "3/20/2027",
+      "rondas": 1,
+      "campo": "The Links at Boynton Beach",
+      "fee_18": "107.00",
+      "tour": "West Palm Beach Tour",
+      "type": 6
+    },
+    {
       "t": 23775,
       "name": "Al Hamra Golf Club (Tour Championship)",
       "date_inicio": "3/21/2027",
@@ -1923,6 +1945,17 @@
       "campo": "Al Hamra Golf Club",
       "fee_18": "87.00",
       "tour": "United Arab Emirates (UAE) Tour",
+      "type": 6
+    },
+    {
+      "t": 24011,
+      "name": "Country Club of Miami - East Course (Tour Championship)",
+      "date_inicio": "3/21/2027",
+      "date_fim": "3/21/2027",
+      "rondas": 1,
+      "campo": "Country Club of Miami - East Course",
+      "fee_18": "109.00",
+      "tour": "Miami Tour",
       "type": 6
     },
     {
@@ -1981,8 +2014,8 @@
       "type": 8
     }
   ],
-  "gerado_em": "2026-12-04T15:43:50.222Z",
-  "varredura_max_t": 23997,
+  "gerado_em": "2026-12-09T14:45:41.199Z",
+  "varredura_max_t": 24011,
   "varredura": {
     "fim": "rate-limit",
     "pedidos": 1,
@@ -1991,11 +2024,11 @@
     "catalogo": 1655,
     "backfill_falta": 0
   },
-  "fronteira_max_t_visto": 23997,
-  "fronteira_avancou_em": "2026-12-04",
+  "fronteira_max_t_visto": 24011,
+  "fronteira_avancou_em": "2026-12-09",
   "dias_sem_descoberta": 2,
   "dias_sem_avanco": 2,
-  "ultima_descoberta": "2026-12-04",
+  "ultima_descoberta": "2026-12-09",
   "buracos_rever": [
     23018,
     23019,
