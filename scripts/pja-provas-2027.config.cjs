@@ -108,6 +108,13 @@ const CIRCUITOS = {
     regulamento: null,
     links: [CPG_REG, RN_REG],
     nivel: "B",
+    // Escalões do circuito (Termos do 1.º torneio): Sub 14, Sub 16, Sub 18 e +18 — não há Sub 12
+    // (ela, 10/12/2026: «no circuito portugal golf eles não falam do sub-12, não coloques»).
+    escaloes: ["sub14", "sub16", "sub18"],
+    // Mas quem tem idade de Sub 12 joga no Sub 14 («Sub 14 — nascidos a partir de 2013», Termos do
+    // 1.º torneio; ela, 10/12/2026: «o sub-12 pode ir jogar ao escalão acima»): com o filtro Sub-12,
+    // as provas aparecem com a marca do Sub 14.
+    sobe: { sub12: "sub14" },
     nivelNota: "No Ranking Nacional conta a classificação geral do circuito, sem os escalões Sub 14 (não cada torneio, como em 2026).",
     // Termos do 1.º torneio, publicados a 07/12/2026; os dos outros torneios ainda não saíram.
     quem: "Termos do 1.º torneio (07/12/2026; os dos outros ainda não foram publicados): amadores filiados na FPG, com a quota em dia e o exame médico-desportivo válido. Sub 14 — nascidos a partir de 2013, VAC-F até 86,9 (rapazes) e 89,9 (raparigas); Sub 16 — nascidos em 2011 e 2012, até 84,9 e 87,9; Sub 18 — nascidos em 2009 e 2010, até 82,9 e 85,9; +18 — nascidos antes de 2009, até 80,9 (homens) e 83,9 (senhoras). No Sub 14 (e nas raparigas Sub 16), quem é admitido no circuito continua elegível, seja qual for o VAC-F de cada torneio.",
@@ -131,7 +138,7 @@ const CIRCUITOS = {
     // Morgado) — ela, 10/12/2026: «está visto que os tees para os sub14 são outros, de acordo
     // com os termos da competição». Nos torneios cujos Termos ainda não saíram: as cores do
     // 1.º, ditas como prováveis. Nunca as de outro circuito (ela, 30/11/2026).
-    marcas: { sub12m: "Amarelas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcas: { sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" }, // sem Sub 12: o circuito não tem esse escalão (ela, 10/12/2026: «eles não falam do sub-12, não coloques»)
     marcasFonte: "Prováveis: as cores do 1.º torneio de 2027, cujos Termos (07/12/2026) dão, no Morgado, Sub 14 — rapazes 5760 m (Amarelas), raparigas 4850 m (Vermelhas); Sub 16, Sub 18 e +18 — rapazes 6400 m (Brancas), raparigas 5500 m (Azuis). Aqui, as marcas com o mesmo nome neste campo; a confirmar nos Termos deste torneio. Em 2026 (AQUAPOR) os rapazes de todos os escalões jogaram das Brancas",
     marcasFonteCurta: "Prováveis (como no 1.º torneio de 2027)",
   },
@@ -253,7 +260,7 @@ const PROVAS = [
     formato: "36 buracos em stroke play, 18 por dia.",
     voltasFonte: "Termos de Competição",
     inscricao: "Só pelo formulário online da página da prova no portal da FPG, até às 12:00 de segunda-feira, 4 de Janeiro de 2027; conta o VAC-F nessa hora. A referência Multibanco aparece na Área do Jogador (my.fpg.pt → Documentos → Docum. Pagamentos) a partir das 12:00 de 4 de Janeiro e paga-se até às 12:00 de 6 de Janeiro; sem pagamento, a inscrição é cancelada.",
-    marcas: { sub12m: "Amarelas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcas: { sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" }, // sem Sub 12: o circuito não tem esse escalão (ela, 10/12/2026: «eles não falam do sub-12, não coloques»)
     marcasFonte: "Termos de Competição do 1.º Torneio (07/12/2026), que dão os metros: Sub 14 — rapazes 5760 m, raparigas 4850 m; Sub 16, Sub 18 e +18 — rapazes 6400 m, raparigas 5500 m (a Comissão Técnica pode alterá-los). A cor é a marca do Morgado com esses metros: Amarelas 5760 m, Vermelhas 4806 m, Brancas 6412 m, Azuis 5521 m. Quem tem idade de Sub 12 joga no Sub 14",
     marcasFonteCurta: "Metros dos Termos de 2027",
     anterior: "aquapor|circuito portugal" },

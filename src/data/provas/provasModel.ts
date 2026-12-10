@@ -38,6 +38,10 @@ export interface Prova {
   preco: string | null; precoCurto: string | null; inscricao: string | null; regras: string[] | null;
   condicoesFicha: string | null; aviso: string | null;
   marcas: Record<string, Marca | null> | null; marcasFonte: string | null; marcasFonteCurta: string | null;
+  /** Escalões que a prova tem (o circuito diz quais); sem lista, os quatro. */
+  escaloes?: EscId[] | null;
+  /** Escalão que a prova não tem → aquele onde esses jogadores jogam (ex.: Sub-12 → Sub-14). */
+  sobe?: Partial<Record<EscId, EscId>> | null;
   anterior: { ano: number; M?: { tee: string; n: number }; F?: { tee: string; n: number }; campo?: string } | null;
   aoVivo: string[] | null; semDatas?: boolean; data2026?: string | null; voltas2026?: number | null;
   /** Internacionais (fase 2): data provável para pôr a prova no mês (datas de 2027 por confirmar). */
@@ -270,13 +274,21 @@ export const jogaSexo = (p: Prova, sx: Sexo | null | undefined) => !sx || !p.sex
 /** As provas do filtro, por data. As sem data de 2027 só entram com `semData` (no fim, pela data de 2026). A aberta por link fica sempre. */
 export function filtrarProvas(provas: Prova[], f: Filtro, hoje: string): Prova[] {
   return provas
-    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (f.semData || !semData2027(p) || p.id === f.aberta) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
+    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (escaloesDaProva(p, f.escs).length > 0 || p.id === f.aberta) && (f.semData || !semData2027(p) || p.id === f.aberta) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
     .slice()
     .sort((a, b) => chaveData(a).localeCompare(chaveData(b)) || a.nome.localeCompare(b.nome, "pt"));
 }
 /** Data para ordenar: o início; sem data de 2027, no fim, pela altura do ano da edição anterior. */
 export const chaveData = (p: Prova) => (!semData2027(p) ? p.ini! : "9999-" + (edicao2026(p)?.ini.slice(5) || p.dataAprox?.slice(5) || ""));
 export const escolhidos = (escs: EscId[]): EscId[] => (escs.length ? ESC.filter((e) => escs.includes(e)) : ESC);
+/** Os escalões escolhidos que a prova tem (ex.: o Circuito Portugal Golf não tem Sub-12). Um escolhido
+ *  que a prova não tem conta como aquele onde esses jogadores jogam (`sobe`: Sub-12 → Sub-14), sem repetir. */
+export const escaloesDaProva = (p: Prova, escs: EscId[]): EscId[] => {
+  if (!p.escaloes) return escolhidos(escs);
+  const tem = p.escaloes;
+  const es = escolhidos(escs).map((e) => (tem.includes(e) ? e : p.sobe?.[e] ?? null)).filter((e): e is EscId => e != null && tem.includes(e));
+  return ESC.filter((e) => es.includes(e));
+};
 
 /* ---------- o endereço ---------- */
 export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null; semData?: boolean }

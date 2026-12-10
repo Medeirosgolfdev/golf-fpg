@@ -7,7 +7,7 @@ import EmptyState from "../../ui/EmptyState";
 import { fmtDateSpan, fmtSD } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
-  ESC, MES_C, MIN_VOLTAS, dia, diasDaSemana, edicao2026, escolhidos, estadoRes, semData2027, fmtNum, fmtTP, marcaDe, marcasProvaveis,
+  ESC, MES_C, MIN_VOLTAS, dia, diasDaSemana, edicao2026, escaloesDaProva, escolhidos, estadoRes, semData2027, fmtNum, fmtTP, marcaDe, marcasProvaveis,
   mesTitulo, metrosDaMarca, norm, precoDe, resultadosDaProva, resumoDistancias, teeDoCampo, umaVoltaAoDomingo,
   type AbaCampo, type AoVivo, type EscId, type Marca, type Prova, type ProvasData,
 } from "../../data/provas/provasModel";
@@ -106,7 +106,7 @@ const SdCurto = ({ x, nove }: { x: number | null | undefined; nove?: boolean }) 
 
 /** Uma linha por escalão escolhido: escalão, marca, metros e SD do par. Sem marcas, as prováveis do campo. */
 function EscalaoMarcas({ D, p, escs }: { D: ProvasData; p: Prova; escs: EscId[] }) {
-  const es = escolhidos(escs);
+  const es = escaloesDaProva(p, escs);
   const fonte = p.marcasFonteCurta ? <span className="pv-fonte">{p.marcasFonteCurta}</span> : null;
   if (es.every((e) => !marcaDe(p, e))) {
     const campo = p.campo ? D.campos[p.campo] : null;

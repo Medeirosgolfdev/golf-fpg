@@ -743,6 +743,10 @@ async function montar() {
       // O aviso do circuito (ex.: Termos trocados pela FPG) vem antes do da prova.
       aviso: [circ.aviso, p.aviso].filter(Boolean).join(" ") || null,
       marcas, marcasFonte, marcasFonteCurta,
+      // Escalões que a prova tem (o circuito diz quais); sem lista, os quatro.
+      escaloes: p.escaloes || circ.escaloes || null,
+      // Escalão que não existe na prova → aquele em que esses jogadores jogam (ex.: Sub 12 → Sub 14).
+      sobe: p.sobe || circ.sobe || null,
       anterior,
       // Chaves do resultados-ao-vivo.json: a página mostra os resultados da prova a decorrer ou acabada.
       aoVivo: Array.isArray(p.aoVivo) && p.aoVivo.length ? p.aoVivo : null,

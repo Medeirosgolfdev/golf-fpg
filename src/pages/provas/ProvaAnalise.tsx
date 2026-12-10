@@ -12,7 +12,7 @@ import { HoleBadge } from "../../ui/tableCells";
 import { fmtDateSpan, fmtDateTime, fmtSD } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
-  ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
+  ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escaloesDaProva, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
   edicao2026, marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, quadroDeInscricao, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
   type AbaCampo, type Campo, type EscId, type JogadorPja, type LinhaRes, type Prova, type Referencia,
   type ResultadosProva, type TeeCampo,
@@ -143,7 +143,7 @@ function Distancias({ p, campo, escs }: { p: Prova; campo: Campo | null; escs: E
     <>
       <SectionTitle size="sm" as="h4" icon="📏">Distância por escalão</SectionTitle>
       <div className="u-ox-auto"><table className="dtable"><thead><tr><th>Escalão</th><th>Marca</th><th className="r">Metros</th><th className="r">Par</th><th className="r">CR</th><th className="r">Slope</th><th className="r" title="SD de quem faz o par (rating de homens)">SD do par</th></tr></thead>
-        <tbody>{ESC.map((e) => {
+        <tbody>{escaloesDaProva(p, []).map((e) => {
           const mk = marcaDe(p, e);
           const on = escs.includes(e) ? "pv-on" : undefined;
           if (!mk) return <tr key={e} className={on}><td><EscP e={e} /></td><td colSpan={6} className="muted">a confirmar</td></tr>;
