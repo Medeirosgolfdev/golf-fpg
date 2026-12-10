@@ -25,6 +25,17 @@ pelo `scrape-bluegolf.js` contra um servidor local. Séries que entraram assim:
   posição com `parseInt` e «T4» ficava vazio. Corrigido; os `jwgc261_boys_*` de 2026 foram
   gravados antes e ainda têm o defeito.
 
+**Inscritos antes da prova e «Edições ant.» (10/12/2026)** — a lista «Approved Players» de uma
+edição por jogar vive em `public/data/bjgtinscritos_<ano>.json` (`BLUEGOLF_INSCRITOS`,
+`bluegolf.ts`) e entra nas Inscrições por `aceitesParaInscricoes`. A BlueGolf escreve o mesmo
+jogador de maneiras diferentes de ano para ano («Manuel Medeiros» em 2025, «Manuel Francisco
+Medeiros» em 2026; «Miroslavs Bogdanovs» nos resultados e «Miroslav» na lista de 2027), e a coluna
+«Edições ant.» só casava pelo nome igual. Agora: quando o nome do inscrito não está numa edição,
+vale a ficha do Kids 2 — a da seta ↗ (`fichaDoKids`, passada como `fichaDe` a
+`repetentesDasEdicoes`/`useRepetentes`); nunca contra o federado FPG, nunca quando o nome está lá
+mas é de várias pessoas. Se nem o Kids 2 conhece a grafia da lista, liga-se à mão no ficheiro dos
+inscritos com `juniorId` + `juniorIdNota` (a prova) — ex. Bogdanovs → `u634886`.
+
 **Pill «WAGR» (08/12/2026, `395e153f`)** — `WAGR_DO_CATALOGO` no `build-major-catalog.js` liga
 À MÃO cada prova do catálogo aos eventos do `public/data/wagr/wagr-events-list.json` (a ligação
 automática por palavras enganava-se); grava `wagr: { ids, power }` e o CircuitShell mostra a

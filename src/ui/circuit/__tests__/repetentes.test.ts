@@ -80,3 +80,45 @@ describe("repetentesDasEdicoes — quem já jogou, em qualquer escalão", () => 
     expect(rep(null, "Zé Sem Prova")).toEqual([]);
   });
 });
+
+describe("repetentesDasEdicoes — o mesmo jogador com o nome escrito de outra maneira (ficha do Kids 2)", () => {
+  // WJGC (BlueGolf): «Manuel Medeiros» em 2025, «Manuel Francisco Medeiros» em 2026;
+  // «Miroslavs Bogdanovs» nos resultados, «Miroslav» na lista de 2027 (10/12/2026).
+  const e2026 = entry("bjgt:2026", "2026-02-25", [
+    div("b1011", "Boys 10-11", [pl("Manuel Francisco Medeiros", [77, 78, 77]), pl("Miroslavs Bogdanovs", [88, 86, 78])]),
+  ]);
+  const e2025 = entry("bjgt:2025", "2025-02-25", [
+    div("b1011", "Boys 10-11", [pl("Manuel Medeiros", [86, 90, 89]), pl("Miroslavs Bogdanovs", [86, 88, 89])]),
+    div("b1213", "Boys 12-13", [pl("Pedro Aires", [80, 80, 80], "4939"), pl("Pedro Aires", [90, 90, 90], "42068")]),
+  ]);
+  const carregadas: EdicaoCarregada[] = [e2026, e2025].map((e) => ({ entry: e, divisions: e.divisions! }));
+  // A ficha de cada nome, como a da seta ↗ (o juniorId da lista ganha ao nome).
+  const fichas: Record<string, string> = {
+    "Manuel Medeiros": "u630106", "Manuel Francisco Medeiros": "u630106",
+    "Miroslavs Bogdanovs": "u634886", "Pedro Aires": "k-pedro",
+  };
+  const fichaDe = (q: { nome?: string | null; juniorId?: string | null }) => q.juniorId ?? fichas[q.nome ?? ""];
+  const rep = repetentesDasEdicoes(carregadas, fichaDe);
+
+  it("pela ficha: as duas edições do Manuel, mesmo com o nome de 2025 diferente", () => {
+    expect(rep(null, "Manuel Francisco Medeiros").map((p) => [p.year, p.total])).toEqual([[2026, 232], [2025, 265]]);
+    // Sem a ficha, só a de 2026 (o nome igual) — era o que o site mostrava.
+    expect(repetentesDasEdicoes(carregadas)(null, "Manuel Francisco Medeiros").map((p) => p.year)).toEqual([2026]);
+  });
+
+  it("pelo juniorId que a lista de inscritos dá (o nome não bate em edição nenhuma)", () => {
+    expect(rep(null, "Miroslav Bogdanovs", "u634886").map((p) => [p.year, p.total])).toEqual([[2026, 252], [2025, 263]]);
+    expect(rep(null, "Miroslav Bogdanovs")).toEqual([]);
+  });
+
+  it("o nome está na edição mas é de duas pessoas: a ficha não desempata", () => {
+    expect(rep(null, "Pedro Aires").map((p) => p.year)).toEqual([]);
+  });
+
+  it("nunca contra o federado FPG da linha", () => {
+    const e = entry("x:2025", "2025-01-01", [div("d", "Sub 12", [pl("Ana Silva", [80, 80, 80], "11")])]);
+    const r = repetentesDasEdicoes([{ entry: e, divisions: e.divisions! }], () => "k-ana");
+    expect(r("12", "Ana Maria Silva")).toEqual([]);
+    expect(r(null, "Ana Maria Silva").map((p) => p.total)).toEqual([240]);
+  });
+});

@@ -12,7 +12,7 @@
  * sabe ordenar pos/name/gross/toPar por ele próprio).
  */
 
-import { useContext, useMemo, useState, type ReactNode } from "react";
+import { useCallback, useContext, useMemo, useState, type ReactNode } from "react";
 import type { FpgAdmissions, FpgAdmissionPlayer } from "../data/nacional2026Loader";
 import { fmtHcp, escalaoAtDate, birthYearOf, isRecentHours, fmtDatePt, todayIso, fmtSignTipo, fmtOrd } from "../utils/format";
 import { formatPlayerName } from "../utils/playerUtils";
@@ -40,7 +40,7 @@ import { MUTED } from "./tableCells";
 import { useRepetentes } from "../hooks/useRepetentes";
 import { SoQuemJogaCtx, naoVaiJogar } from "./circuit/soQuemJoga";
 import { somaDe } from "../utils/mathUtils";
-import type { EdicoesDaProva, Participacao } from "./circuit/repetentes";
+import type { EdicoesDaProva, FichaDoJogador, Participacao } from "./circuit/repetentes";
 
 interface Props {
   admissions: FpgAdmissions;
@@ -198,13 +198,15 @@ export default function AdmissionsTab({
   // A data do Kids 2 pela regra comum (src/data/kidsDob.ts — a mesma do Draw e do Resumo).
   const kidsDobOf = useMemo(() => makeKidsDobLookup(kidsMap, scout), [kidsMap, scout]);
   // Repetentes: as participações de cada inscrito nas edições anteriores da prova
-  // (todas as divisões — `ui/circuit/repetentes.ts`).
-  const repetentes = useRepetentes(edicoes);
+  // (todas as divisões — `ui/circuit/repetentes.ts`). A ficha do Kids 2 (a da seta)
+  // junta o mesmo jogador com o nome escrito de outra maneira noutra edição.
+  const fichaDe = useCallback<FichaDoJogador>((q) => fichaDoKids(kidsMap, q)?.id, [kidsMap]);
+  const repetentes = useRepetentes(edicoes, fichaDe);
   const partsOf = useMemo(() => {
     const m = new Map<string, Participacao[]>();
     if (!repetentes) return m;
     for (const p of players) {
-      const ps = repetentes(p.fed, p.nome);
+      const ps = repetentes(p.fed, p.nome, p.juniorId);
       if (ps.length) m.set(scoutKey(p), ps);
     }
     return m;

@@ -13,13 +13,23 @@
  * Quem é quem: federado-senão-nome com as guardas de homónimos (`indexPlayers`),
  * UM índice por edição com as divisões todas juntas (um homónimo com outro
  * federado noutro escalão da mesma edição também trava o nome).
+ *
+ * Nome escrito de outra maneira (10/12/2026, Mariana: «o manuel participou em 2026
+ * e 2025» — a BlueGolf escreveu «Manuel Medeiros» em 2025 e «Manuel Francisco
+ * Medeiros» em 2026; «Miroslavs Bogdanovs» nos resultados e «Miroslav» na lista de
+ * 2027): quando o nome do inscrito NÃO está na edição, vale a ficha do Kids 2 — a
+ * mesma da seta ↗ (`fichaDoKids`, que conhece os nomes de cada jogador e o
+ * `juniorId` que a lista de inscritos traga). Nunca contra o federado, e nunca
+ * quando o nome está lá mas é de várias pessoas (aí a guarda dos homónimos manda).
  */
 import type { CircuitEntry, CircuitDivision } from "./types";
 import type { PastEditionPlayer } from "./PastEditionsTable";
 import { buildPastEditionFromTournament, buildPastEditionFromTotals } from "./pastEditions";
 import { editionPlaces } from "./repeaters";
-import { indexPlayers } from "../../utils/playerKey";
+import { indexPlayers, isFedFpg, playerKey } from "../../utils/playerKey";
+import { vetKey } from "../../utils/normName";
 import { diaIso } from "../../utils/dias";
+import type { QuemEKids } from "../../data/kidsFicha";
 
 /** As edições de uma prova, para a coluna dos repetentes das Inscrições. */
 export interface EdicoesDaProva {
@@ -54,8 +64,13 @@ export interface Participacao {
 /** Uma edição já carregada: a entrada e as suas divisões. */
 export interface EdicaoCarregada { entry: CircuitEntry; divisions: CircuitDivision[] }
 
-/** Procura as participações de um inscrito (mais recente primeiro; vazio = não repete). */
-export type Repetentes = (fed: unknown, nome: string | null | undefined) => Participacao[];
+/** Procura as participações de um inscrito (mais recente primeiro; vazio = não repete).
+ *  `juniorId`: a ficha do Kids 2 que a lista de inscritos dá (ganha ao nome). */
+export type Repetentes = (fed: unknown, nome: string | null | undefined, juniorId?: string | null) => Participacao[];
+
+/** A ficha do Kids 2 de um jogador — o id, pelo mesmo caminho da seta ↗
+ *  (`fichaDoKids`); nada quando não há ficha ou o nome é só de um homónimo. */
+export type FichaDoJogador = (q: QuemEKids) => string | null | undefined;
 
 const generico = (s: string | null | undefined) => !s || /^[—–-]+$/.test(s.trim());
 
@@ -82,8 +97,11 @@ export function edicoesAnteriores(editions: readonly CircuitEntry[], currentId: 
  * `edicoesAnteriores`, com as divisões). Uma participação por edição: um jogador
  * que a fonte põe em duas divisões da mesma edição (a prova conjunta «U21 & U16»
  * sem idade gravada) conta uma vez.
+ *
+ * `fichaDe` (opcional): a ficha do Kids 2 de cada jogador, para o mesmo jogador
+ * com o nome escrito de outra maneira noutra edição (ver o topo do ficheiro).
  */
-export function repetentesDasEdicoes(carregadas: readonly EdicaoCarregada[]): Repetentes {
+export function repetentesDasEdicoes(carregadas: readonly EdicaoCarregada[], fichaDe?: FichaDoJogador): Repetentes {
   type Linha = { p: PastEditionPlayer; division: string | null; pos: number | null; voltasProva: number };
   const idx = carregadas.map(({ entry: e, divisions }) => {
     const linhas: Linha[] = [];
@@ -99,12 +117,34 @@ export function repetentesDasEdicoes(carregadas: readonly EdicaoCarregada[]): Re
         linhas.push({ p, division: generico(label) ? null : label, pos: lugares.get(p) ?? null, voltasProva: ed.nRounds });
       }
     }
-    return { e, quem: indexPlayers(linhas, (l) => l.p.fed, (l) => l.p.name) };
+    // Os nomes da edição (para saber se o do inscrito lá está) e a ficha do Kids 2
+    // de cada linha. Duas pessoas diferentes (federado ou nome) com a mesma ficha
+    // → essa ficha não serve nesta edição.
+    const nomes = new Set(linhas.map((l) => vetKey(l.p.name || "")).filter(Boolean));
+    const porFicha = new Map<string, Linha | null>();
+    if (fichaDe) {
+      for (const l of linhas) {
+        const id = fichaDe({ nome: l.p.name, fed: l.p.fed ?? null });
+        if (!id) continue;
+        const ja = porFicha.get(id);
+        if (ja === undefined) porFicha.set(id, l);
+        else if (ja && playerKey(ja.p.fed, ja.p.name) !== playerKey(l.p.fed, l.p.name)) porFicha.set(id, null);
+      }
+    }
+    return { e, quem: indexPlayers(linhas, (l) => l.p.fed, (l) => l.p.name), nomes, porFicha };
   });
-  return (fed, nome) => {
+  return (fed, nome, juniorId) => {
+    const f = String(fed ?? "").trim();
+    const ficha = fichaDe ? fichaDe({ nome, fed: f || null, juniorId }) : null;
+    const nk = vetKey(nome || "");
     const out: Participacao[] = [];
-    for (const { e, quem } of idx) {
-      const l = quem.get(fed, nome);
+    for (const { e, quem, nomes, porFicha } of idx) {
+      let l = quem.get(fed, nome);
+      if (!l && ficha && !nomes.has(nk)) {
+        const c = porFicha.get(ficha);
+        // Nunca contra o federado: dois federados FPG diferentes são duas pessoas.
+        if (c && !(isFedFpg(f) && isFedFpg(c.p.fed) && String(c.p.fed).trim() !== f)) l = c;
+      }
       if (!l) continue;
       out.push({
         id: e.id, year: e.year ?? 0, date: diaIso(e.dateStart), label: e.name || null,

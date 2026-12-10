@@ -177,7 +177,9 @@ export interface BlueGolfInscritosFile {
   tournament: string; year: number; series: string; event: string; course?: string;
   startDate?: string; endDate?: string; source: string;
   acceptedList?: { url: string; published: string | null; total: number };
-  divisions: { category: string; accepted: { name: string; country: string; hometown?: string }[] }[];
+  /** `juniorId` (+ `juniorIdNota`, a prova): a ficha do Kids 2 ligada à mão, quando a
+   *  lista escreve o nome de outra maneira do que os resultados (ver `aceites.ts`). */
+  divisions: { category: string; accepted: { name: string; country: string; hometown?: string; juniorId?: string; juniorIdNota?: string }[] }[];
 }
 
 /* ── Flags ── */
