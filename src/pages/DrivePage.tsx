@@ -221,13 +221,15 @@ function DriveContent() {
   useEffect(() => {
     if (!ready || !urlTkey || tkeyDone === urlTkey) return;
     const patch = shellSel.id ? null : driveFiltersForTkey(allSrc, urlTkey, st, false);
-    if (patch) { go(patch); return; }
+    // Os filtros que o torneio pede (série, ano…) juntam-se à query SEM perder a
+    // aba do link (`?tab=sc-edicoes` ficava pelo caminho — 10/12/2026).
+    if (patch) { navigate({ pathname: location.pathname, search: driveQueryString({ ...st, ...patch }, tabParam) }, { replace: true }); return; }
     setTkeyDone(urlTkey);
     // Link antigo (`…_R1`, o tcode de um provisório): passa ao tkey canónico.
     const div = shellSel.id ? driveEntries.find(e => e.id === shellSel.id)?.divisions?.find(d => d.key === shellSel.divKey) : undefined;
     const canon = driveDivTkey(div);
     if (canon && canon !== urlTkey) goTkey(canon);
-  }, [ready, urlTkey, tkeyDone, shellSel.id, shellSel.divKey, driveEntries, allSrc, st, go, goTkey]);
+  }, [ready, urlTkey, tkeyDone, shellSel.id, shellSel.divKey, driveEntries, allSrc, st, navigate, location.pathname, tabParam, goTkey]);
   // `?t={id}` antigo → /FPG/drive/torneio/{ccode}-{tcode}.
   useEffect(() => {
     if (!ready || !legacyT) return;
