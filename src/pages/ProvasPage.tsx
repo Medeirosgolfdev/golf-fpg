@@ -18,13 +18,13 @@ import LoadingState from "../ui/LoadingState";
 import ErrorState from "../ui/ErrorState";
 import { todayIso } from "../utils/format";
 import {
-  ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco, semData2027,
+  ANO_PROVAS, ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco, semData2027,
   juntarInternacionais, juntarEgr, semCircuitosDeFora, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
 } from "../data/provas/provasModel";
 import { Comparar, Frequencia, Lista } from "./provas/ProvasVistas";
 import CopiarLink from "./provas/CopiarLink";
 
-const ANO = 2027;
+const ANO = ANO_PROVAS;
 const GUARDA = "provas_v1";
 interface Guardado { escs?: EscId[]; drive?: string; segunda?: string }
 function lerGuardado(): Guardado {

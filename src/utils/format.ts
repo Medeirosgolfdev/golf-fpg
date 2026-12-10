@@ -128,6 +128,16 @@ const TOURN_ABBR: [RegExp, string][] = [
   [/Daily\s+Mail\s+WJGC/i, "DM WJGC"],
   [/First\s+Tee\s+Miami\s+Doral\s+Jr\.?\s+Classic/i, "Doral Jr Classic"],
 ];
+/** Lista em português: «a» · «a e b» · «a, b e c». */
+export function listaComE(xs: readonly (string | number)[]): string {
+  return xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} e ${xs[xs.length - 1]}`;
+}
+
+/** O nome da prova sem o dia da volta: «PJA Masters 2026  D2» / «Taça X Dia 2» → «PJA Masters 2026» /
+ *  «Taça X» (os espaços seguidos ficam um só). */
+export function nomeSemDia(name: string | null | undefined): string {
+  return String(name ?? "").replace(/\s+/g, " ").replace(/\s+(?:D|R|Dia\s*|Day\s*)\d+$/i, "").trim();
+}
 export function shortTournamentName(name: string | null | undefined, opts: { year?: "keep" | "short"; max?: number } = {}): string {
   let s = String(name ?? "").replace(/\s+/g, " ").trim();
   for (const [re, to] of TOURN_ABBR) s = s.replace(re, to);

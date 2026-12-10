@@ -40,8 +40,8 @@ import { SDPill } from "../../ui/tournamentPrimitives";
 import { Fill, Tint } from "../../ui/DataStyle";
 import { parHoleColors } from "../../ui/CourseHeroCard";
 import { useJson } from "../../hooks/useJson";
+import { teeNoCampo, type CourseHoleField } from "../../data/buracosDoCampo";
 import { USKIDS_SEDES } from "../../data/uskidsVenues";
-import { stripAccents } from "../../utils/normName";
 import Select from "../../ui/Select";
 import SectionTitle from "../../ui/SectionTitle";
 import { FilterField } from "../../ui/FilterField";
@@ -272,11 +272,10 @@ export default function PrevisaoTab({ torneio = null, escalaoNome = "", mh = nul
   // Quem jogou este tee (os nossos seguidos, sem o Manuel) — buraco a buraco
   // (scripts/build-course-hole-field.js; chave = courseKey ou nome do campo).
   const { data: holeField } = useJson<CourseHoleField>("/data/course-hole-field.json");
-  const campoAqui = useMemo(() => {
-    if (!holeField || !resolved) return null;
-    const c = holeField.c[resolved.course.courseKey] ?? holeField.c[stripAccents(resolved.course.master.name).toLowerCase().trim()];
-    return c?.[resolved.tee.teeName.trim().toUpperCase()] ?? null;
-  }, [holeField, resolved]);
+  const campoAqui = useMemo(
+    () => resolved ? teeNoCampo(holeField, resolved.course, resolved.tee.teeName) : null,
+    [holeField, resolved],
+  );
   // Cor da coluna Par: a fórmula da «Vista do campo» (par 3 verde · 4 roxo ·
   // 5 vermelho; mais escuro = mais comprido dentro do par).
   const corPar = useMemo(() => resolved ? parHoleColors(resolved.tee) : new Map<number, { bg: string; fg: string; border: string }>(), [resolved]);
@@ -895,9 +894,6 @@ export default function PrevisaoTab({ torneio = null, escalaoNome = "", mh = nul
 }
 
 /** Classe da cor do valor face ao par (abaixo = verde, acima = vermelho). */
-/** `public/data/course-hole-field.json` (scripts/build-course-hole-field.js):
- *  por campo e tee, [n, birdies, pares, bogeys] de cada buraco. */
-interface CourseHoleField { c: Record<string, Record<string, { r: number; j: number; h: number[][] }>> }
 
 /** O buraco (e o gémeo, num campo de 9 jogado 2×) somados: [n, b, p, bg]. */
 function somaBuraco(h: number[][], hole: number, twin?: number): number[] | null {

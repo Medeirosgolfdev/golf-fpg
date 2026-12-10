@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import {
+  anoDasProximasProvas, escalaoNaData, marcasDoRapazNoCampo,
   atacarDefender, escreverEndereco, faltaAoGreen, filtrarProvas, fmtTP, lerEndereco, metrosDaMarca, precoCurto,
   resultadosDaProva, resumoDistancias, semCircuitosDeFora, wagrPill, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
 
@@ -78,5 +79,35 @@ describe("provasModel — com os dados reais", () => {
     const r = resultadosDaProva(av, p.aoVivo)!;
     expect(r.grupos.length).toBeGreaterThan(0);
     for (const g of r.grupos) expect(g.linhas.some((l) => l.lugar === 1)).toBe(true);
+  });
+});
+
+describe("provasModel — a marca de um rapaz nas provas", () => {
+  it("escalão pelo ano civil (o do Manuel muda a 1 de Janeiro de 2027)", () => {
+    expect(escalaoNaData(2014, "2026-12-31")).toBe("sub12");
+    expect(escalaoNaData(2014, "2027-01-01")).toBe("sub14");
+    expect(escalaoNaData(2018, "2027-05-01")).toBeNull(); // Sub-10 não é escalão da página
+  });
+  it("o escalão que a prova não tem sobe (Circuito Portugal Golf: Sub-12 → Sub-14)", () => {
+    const p = {
+      id: "x", circ: "cpg", nome: "Prova", campo: "campo-x", ini: "2027-02-20", fim: "2027-02-21",
+      escaloes: ["sub14", "sub16"], sobe: { sub12: "sub14" },
+      marcas: { sub12m: null, sub14m: { nome: "Amarelas", metros: 5564 }, sub16m: { nome: "Brancas", metros: 5979 } },
+    } as unknown as Prova;
+    const [m] = marcasDoRapazNoCampo([p], "campo-x", 2015, "2026-12-10");
+    expect(m.esc).toBe("sub14");
+    expect(m.marca.nome).toBe("Amarelas");
+    expect(marcasDoRapazNoCampo([p], "outro", 2015, "2026-12-10")).toEqual([]);
+    expect(marcasDoRapazNoCampo([p], "campo-x", 2015, "2027-03-01")).toEqual([]); // já decorreu
+  });
+  it("Quinta do Peru em 2027: o Manuel (Sub-14) joga das Amarelas nas duas provas", () => {
+    const D = semCircuitosDeFora(JSON.parse(lerDadoPublico("pja-provas-2027.json")) as ProvasData);
+    const ms = marcasDoRapazNoCampo(D.provas, "quinta-do-peru", 2014, "2026-12-10");
+    expect(ms.map((m) => m.prova.circ)).toEqual(expect.arrayContaining(["cpg", "dt"]));
+    for (const m of ms) {
+      expect(m.esc).toBe("sub14");
+      expect(m.marca.nome).toMatch(/amarelas/i);
+    }
+    expect(anoDasProximasProvas(D.provas, "2026-12-10")).toBe(2027);
   });
 });

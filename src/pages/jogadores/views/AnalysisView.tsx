@@ -6,7 +6,7 @@
  */
 import React, { useMemo, useState } from "react";
 import { hcpPrevisto, type PlayerPageData, type RoundData, type HcpInfo } from "../../../data/playerDataLoader";
-import { shortDate, fmtSign, fmtHcp } from "../../../utils/format";
+import { shortDate, fmtSign, fmtHcp, nomeSemDia } from "../../../utils/format";
 import { numSafe, meanArr, stdevArr, linearSlope, median, soma } from "../../../utils/mathUtils";
 import { toneClass } from "../../../utils/scoreDisplay";
 import UiKpiCard from "../../../ui/KpiCard";
@@ -55,7 +55,7 @@ export default function AnalysisView({ data }: { data: PlayerPageData }) {
   const previsto = useMemo(() => hcpPrevisto(data), [data]);
   const hcpJanela = previsto?.info ?? data.HCP_INFO;
   const provisoriasNomes = useMemo(() => [...new Set((previsto?.provisorias ?? [])
-    .map(r => String(r.eventName ?? "").replace(/\s+D\d+$/, "")))].join(", "), [previsto]);
+    .map(r => nomeSemDia(r.eventName)))].join(", "), [previsto]);
 
   // whsPosMap: scoreId → position 1-20 in the WHS window
   const whsPosMap = useMemo(() => {
