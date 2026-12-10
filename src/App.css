@@ -5523,7 +5523,7 @@ table th.lb-sortable.is-sorted { color: var(--accent); font-weight: 700; }
 .u-tnum { font-variant-numeric: tabular-nums; }
 
 /* ══ /provas — as provas do ano (a versão do separador «Provas» do PJA, 08/12/2026) ══ */
-.pv-pagina { height: 100%; overflow-y: auto; padding: var(--space-14) var(--space-18) var(--space-40); max-width: 1280px; margin: 0 auto; }
+.pv-pagina { padding: var(--space-14) var(--space-18) var(--space-40); max-width: 1280px; margin: 0 auto; }
 .pv-pagina .filter-pill-row { margin-bottom: var(--space-4); }
 .pv-intro { color: var(--text-3); font-size: var(--fs-12); margin: 0 0 var(--space-12); }
 .pv-barra-vista { display: flex; flex-wrap: wrap; gap: var(--space-8); align-items: center; margin: var(--space-4) 0 var(--space-8); }
