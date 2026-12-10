@@ -19,7 +19,7 @@ import ErrorState from "../ui/ErrorState";
 import { todayIso } from "../utils/format";
 import {
   ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco, semData2027,
-  juntarInternacionais, juntarEgr, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
+  juntarInternacionais, juntarEgr, semCircuitosDeFora, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
 } from "../data/provas/provasModel";
 import { Comparar, Frequencia, Lista } from "./provas/ProvasVistas";
 import CopiarLink from "./provas/CopiarLink";
@@ -37,7 +37,8 @@ export default function ProvasPage() {
   const { data: I, loading: loadingI } = useJson<ProvasIntl>(`/data/provas-intl-${ANO}.json`);
   // As do EGR de 2026 que devem voltar em 2027 (o mesmo: sem o ficheiro, ficam as outras).
   const { data: E, loading: loadingE } = useJson<ProvasEgr>(`/data/provas-egr-${ANO}.json`);
-  const D = useMemo(() => (P ? juntarEgr(juntarInternacionais(P, I), E) : null), [P, I, E]);
+  // Sem os circuitos em que o Manuel não pode jogar (o Drive Challenge, desde 10/12/2026).
+  const D = useMemo(() => (P ? semCircuitosDeFora(juntarEgr(juntarInternacionais(P, I), E)) : null), [P, I, E]);
   const { data: av } = useJson<AoVivo>("/data/resultados-ao-vivo.json");
   const [q, setQ] = useSearchParams();
   const [guard, setGuard] = useState<Guardado>(lerGuardado);
@@ -57,7 +58,7 @@ export default function ProvasPage() {
   const setEscs = (escs: EscId[]) => { setGuard((g) => ({ ...g, escs })); mudar({ esc: escs, marca: null }); };
 
   const hoje = todayIso();
-  const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ, wagr: e.wagr, passadas: e.passadas, aberta: e.prova, sexo: e.sexo, semData: e.semData }, hoje) : []), [D, e, hoje]);
+  const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ.filter((k) => k in D.circuitos), wagr: e.wagr, passadas: e.passadas, aberta: e.prova, sexo: e.sexo, semData: e.semData }, hoje) : []), [D, e, hoje]);
 
   if ((loading || loadingI || loadingE) && !D) return <div className="pv-pagina"><LoadingState message="A carregar as provas…" /></div>;
   if (error || !D) return <div className="pv-pagina"><ErrorState message="Não foi possível carregar as provas." detail={error} /></div>;
@@ -75,7 +76,7 @@ export default function ProvasPage() {
 
   return (
     <div className="pv-pagina">
-      <p className="pv-intro">Provas de {ANO} para jovens: em Portugal (Drive Tour, Drive Challenge, circuitos e campeonatos da Federação, os torneios do PJA,
+      <p className="pv-intro">Provas de {ANO} para jovens: em Portugal (Drive Tour, circuitos e campeonatos da Federação, os torneios do PJA,
         Global Junior Golf e Portugal Junior Tour) e os internacionais júnior (Sub-14 e Sub-16/18 na Europa, US Kids, EUA, Global Junior Golf) e as provas júnior do European Golf Rankings.
         Em cada prova: datas, formato, preço, quem pode jogar, a marca e a distância de cada escalão e a análise do campo; nos internacionais, o escalão do
         Manuel em {ANO} (nas do EGR, os quadros de 2026), as distâncias e o histórico das edições anteriores e os portugueses que lá jogaram. Onde o regulamento de {ANO} ainda não saiu,

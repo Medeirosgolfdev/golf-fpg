@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import {
   atacarDefender, escreverEndereco, faltaAoGreen, filtrarProvas, fmtTP, lerEndereco, metrosDaMarca, precoCurto,
-  resultadosDaProva, resumoDistancias, wagrPill, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
+  resultadosDaProva, resumoDistancias, semCircuitosDeFora, wagrPill, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
 
 describe("provasModel — contas", () => {
   it("precoCurto", () => {
@@ -50,6 +50,13 @@ describe("provasModel — com os dados reais", () => {
       expect(D.circuitos[p.circ], p.id).toBeTruthy();
       if (p.campo) expect(D.campos[p.campo], p.id).toBeTruthy();
     }
+  });
+  it("a página não mostra o Drive Challenge (o Manuel não pode jogar); o ficheiro do PJA continua a tê-lo", () => {
+    expect(D.provas.some((p) => p.circ === "dc")).toBe(true);
+    const S = semCircuitosDeFora(D);
+    expect(S.provas.some((p) => p.circ === "dc" || /drive challenge/i.test(p.nome))).toBe(false);
+    expect(S.circuitos.dc).toBeUndefined();
+    expect(S.provas.length).toBe(D.provas.filter((p) => p.circ !== "dc").length);
   });
   it("filtrar: as já decorridas saem, menos a aberta; ordem por data", () => {
     const hoje = "2027-06-01";

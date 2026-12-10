@@ -107,6 +107,19 @@ export function juntarEgr(D: ProvasData, E: ProvasEgr | null): ProvasData {
     provas: [...D.provas.map((p) => { const x = j.get(p.id); return x ? { ...p, egr: x.egr, sexos: p.sexos || x.sexos || null } : p; }), ...E.provas],
   };
 }
+/** Circuitos que a /provas não mostra: o Manuel não pode jogar. Drive Challenge — em 2027 ele é
+ *  Sub 14, e os Termos só aceitam índice entre 10,0 e 54,0 (Mariana, 10/12/2026: «tira os drive
+ *  challenge daqui que o manuel nao pode participar»). Os dados ficam no `pja-provas-2027.json`:
+ *  o separador «Provas» do ranking PJA continua a mostrá-los. */
+export const CIRCUITOS_FORA_DA_PAGINA: readonly string[] = ["dc"];
+export function semCircuitosDeFora(D: ProvasData): ProvasData {
+  const fora = new Set(CIRCUITOS_FORA_DA_PAGINA);
+  return {
+    ...D,
+    circuitos: Object.fromEntries(Object.entries(D.circuitos).filter(([k]) => !fora.has(k))),
+    provas: D.provas.filter((p) => !fora.has(p.circ)),
+  };
+}
 export interface SexoTee { par: number[]; si: number[]; cr: number | null; slope: number | null; sdPar?: number | null }
 export interface TeeCampo { nome: string; cor?: string | null; metros: number; m: number[]; sexos: { M?: SexoTee; F?: SexoTee } }
 export interface Referencia { prova: string; data: string; par: number; voltas: number; jogadores: number; melhor: number; media: number }
