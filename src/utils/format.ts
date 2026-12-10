@@ -1,3 +1,5 @@
+import { ehProvaDoDrive } from "../constants/drivePoints";
+
 const ptFmt = new Intl.NumberFormat("pt-PT");
 
 /** Formata número ou "—" */
@@ -510,7 +512,7 @@ export function medal(pos: number): string | null {
 /* ═══════ Deep-link canónico de torneios ═══════
  * URL schema: `/<base>/torneio/<ccode>-<tcode>`
  *   - FPGPage:   /FPG/torneio/007-99012
- *   - DrivePage: /drive/torneio/988-10301
+ *   - Drive:     /FPG/drive/torneio/988-10301 (série Drive da /FPG)
  *
  * `tkey` é a combinação `{ccode}-{tcode}` que serve de identificador único
  * canónico para qualquer torneio da app. Multi-dia (tcode com "+") aceite
@@ -535,12 +537,23 @@ export function parseTournKey(tkey: string | null | undefined): { ccode: string;
   return { ccode: s.slice(0, i), tcode: s.slice(i + 1) };
 }
 
-/** URL canónica para deep-link de torneio. `base` é o prefixo da página
- *  ("FPG" ou "drive"). Retorna string vazia se faltar ccode ou tcode. */
+/** O Drive (Tour, Challenge e Circuito Portugal Golf) é a série «Drive» da /FPG
+ *  desde 10/12/2026 — era a página /drive, que agora redirecciona para aqui. */
+export const DRIVE_ROUTE = "/FPG/drive";
+
+/** URL canónica para deep-link de torneio: da /FPG (`"FPG"`) ou da série Drive
+ *  dela (`"drive"` → /FPG/drive/torneio/…). Retorna string vazia se faltar ccode ou tcode. */
 export function tournamentUrl(base: "FPG" | "drive", ccode: string | null | undefined, tcode: string | null | undefined): string {
   const key = tournamentKey(ccode, tcode);
   if (!key) return "";
-  return `/${base}/torneio/${key}`;
+  return `${base === "drive" ? DRIVE_ROUTE : "/FPG"}/torneio/${key}`;
+}
+
+/** Link de um torneio da FPG pelo `{ccode}-{tcode}` e pelo NOME: as provas do Drive
+ *  e do Circuito Portugal Golf (ex-AQUAPOR) abrem na série Drive, as outras na /FPG
+ *  (`ehProvaDoDrive`, a regra única dos nomes). */
+export function linkDoTorneioFpg(tkey: string, nome?: string | null): string {
+  return `${ehProvaDoDrive(nome) ? DRIVE_ROUTE : "/FPG"}/torneio/${tkey}`;
 }
 
 /* ═══════ FPG Tournament URLs ═══════ */

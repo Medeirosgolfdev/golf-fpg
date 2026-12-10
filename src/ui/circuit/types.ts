@@ -445,6 +445,11 @@ export interface CircuitConfig {
   seasonKey?: (entry: CircuitEntry) => string | null;
   /** Rótulo da tab "Época" (default "Época"). */
   seasonTabLabel?: string;
+  /** «Época» própria (10/12/2026; era da capacidade `ranking`): quando devolve
+   *  conteúdo, substitui a lista das etapas — o Drive põe aqui a grelha jogador ×
+   *  etapa. `entries` = as etapas da época do torneio aberto; `division` = o
+   *  escalão/divisão aberto (rótulo). */
+  seasonRender?: (ctx: { entries: CircuitEntry[]; division?: string | null }) => React.ReactNode | null;
 
   /** Escalão correspondente noutra edição, para «Edições anteriores» — substitui
    *  o `matchDivision` partilhado (a /uskids não aceita o ±1 ano dele). */

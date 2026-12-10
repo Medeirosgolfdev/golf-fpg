@@ -9,7 +9,7 @@ import KpiCard from "../../ui/KpiCard";
 import SectionTitle from "../../ui/SectionTitle";
 import TabRow from "../../ui/TabRow";
 import { HoleBadge } from "../../ui/tableCells";
-import { fmtDateSpan, fmtDateTime, fmtSD } from "../../utils/format";
+import { fmtDateSpan, fmtDateTime, fmtSD, linkDoTorneioFpg } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
   ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escaloesDaProva, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
@@ -34,7 +34,7 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
   const links = [<Lnk key="p" url={p.link}>{p.linkRotulo || "Página da prova"}</Lnk>];
   if (p.regulamento) links.push(<Lnk key="r" url={p.regulamento.url}>{p.regulamento.rotulo || "Regulamento"}</Lnk>);
   else links.push(<span key="r"><span className="muted">Regulamento de {ano} por publicar</span>{p.refRegulamento && <> <Lnk url={p.refRegulamento.url}>{p.refRegulamento.rotulo}</Lnk></>}</span>);
-  for (const q of p.inscritos?.quadros || []) links.push(<Link key={q.tkey} to={"/FPG/torneio/" + q.tkey}>📝 {p.inscritos!.quadros.length > 1 ? quadroDeInscricao(q.nome) + ": " : ""}{q.n} inscritos</Link>);
+  for (const q of p.inscritos?.quadros || []) links.push(<Link key={q.tkey} to={linkDoTorneioFpg(q.tkey, q.nome)}>📝 {p.inscritos!.quadros.length > 1 ? quadroDeInscricao(q.nome) + ": " : ""}{q.n} inscritos</Link>);
   for (const l of p.links || []) links.push(<Lnk key={l.url} url={l.url}>{l.rotulo}</Lnk>);
   links.push(<CopiarLink key="c" texto="🔗 Copiar o link desta prova" className="pv-copiar-prova" />);
 
@@ -92,7 +92,7 @@ function Resultados({ p, r, hoje }: { p: Prova; r: ResultadosProva; hoje: string
       {r.grupos.map((g) => (
         <div key={g.chave + g.titulo}>
           <div className="pv-res-grupo"><span className="pv-res-tit">{g.titulo}</span>
-            <Links items={[<Lnk key="f" url={g.url}>Classificação na fonte</Lnk>, <Link key="c" to={"/FPG/torneio/" + g.chave}>Cartões buraco a buraco</Link>]} />
+            <Links items={[<Lnk key="f" url={g.url}>Classificação na fonte</Lnk>, <Link key="c" to={linkDoTorneioFpg(g.chave, p.nome)}>Cartões buraco a buraco</Link>]} />
           </div>
           <TabelaOrd<LinhaRes> rows={g.linhas} def="lugar" extra="dt-compact"
             rowClass={(l) => (l.manuel ? "row-manuel" : l.pt ? "row-portuguese" : undefined)}

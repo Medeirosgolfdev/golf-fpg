@@ -16,7 +16,7 @@
 | — (`/kids` e `/kids-legacy` → redirect `/kids2`) | KIDSPage REMOVIDA 2026-08-06 (sunset — ver "Páginas legadas") | — |
 | `/kids2` (+ `/scout/:tid`, `/inscricoes`, `/ranking`, `/ranking/:year`, `/:juniorId`, `/next-t`) | KIDS2Page | rebuild canonical-first do tracker de rivais; sub-rotas em `src/pages/kids2/`. `/next-t` (Próximos torneios) é um CircuitShell desde 20/10/2026 (`kids2/nextCircuit.tsx`; `?t=&esc=&tab=`, os links antigos `tab=players&vista=…` continuam) |
 | `/FPG` (+ `/torneio/:tkey`, `/:filter`, `/:filter/:sub`; `/diversos` → redirect `/FPG`; o antigo `/FPG/clubes?ct=ccode-tcode` → `/FPG/torneio/ccode-tcode`) | FPGPage (estrutura em «A /FPG por dentro», abaixo) | pull-torneiosNNN.json, jovens_YYYY.json, CLUBES/clubes_sub_14&18, drive/aquapor-data (só os do `fpg-files-index.json`) |
-| `/drive` (+ `/torneio/:tkey`) | DrivePage | drive-data-YYYY-MM.json, aquapor-data-YYYY-MM.json |
+| `/FPG/drive` (+ `/torneio/:tkey`) — a série «Drive» da /FPG; o antigo `/drive` (+ `/torneio/:tkey`) redirecciona, com o mesmo torneio e a query | DrivePage | drive-data-YYYY-MM.json, aquapor-data-YYYY-MM.json |
 | — (`/bjgt` e `/bjgt-legacy` → redirect `/major`) | BJGTPage.tsx é MÓDULO (bjgtMajorDivision, FStats/HoleDiff/ManuelDay) consumido pela MajorPage; os dados vivem em `src/data/major/bluegolf.ts` — UI standalone removida 2026-07-02 | brjgt*_*.json, wjgc_*.json |
 | `/bjgt-analysis/:fed?` | BJGTAnalysisPage | data.json por jogador |
 | `/major` (+ `/:source/:year`) | MajorPage | funde Doral + BJGT/EOWAGR no CircuitShell, agrupado por série/ano |
@@ -57,7 +57,7 @@
 - **O torneio aberto sai só do URL** (`/FPG/torneio/{ccode}-{tcode}`): `resolveFpgTkey` sobre as entradas da vista aberta dá `selectedId`/`selectedDivKey` ao shell; clicar na sidebar navega (`onSelectEntry`/`onSelectDivision`). Não há `selected`/`cur` nem efeitos URL↔estado do torneio (saíram no passo 8). O único estado é a vista (`seriesFilter`, `navMode`): um `/FPG/torneio/…` mantém a vista em que se estava.
 - **Interruptor «Circuito» na barra** (09/12/2026, ela: «cria um filtro GJG e PJT… para conseguir ver apenas essas provas ou não as ver»): `Todas · GJG · PJT · GJG+PJT · Sem GJG/PJT`, o mesmo `TabRow` das séries (uma caixa de escolha destoava — «não tem nada a ver com nada»), depois da Série; não aparece nos Clubes. Vive no URL (`?circ=gjg|pjt|gjg-pjt|sem`) e filtra as entradas antes do shell (`shellEntriesVistas`); a prova aberta fica sempre na lista, e mudar o filtro com uma prova que não passa volta à lista da série. A que circuito pertence uma prova: `src/data/circuitoDaProva.ts` — a marca `circuito: "GJG" | "PJT"` das entradas em destaque (`featuredTournaments.ts`, também pelo `tcodeReal`), senão o nome (`GJG`/`GjG`/«Global Junior Golf»; «International Junior Classic»/«Portugal Junior Tour»). Prova nova do PJT/GJG em destaque → levar a marca.
 - **🇵🇹 PT na /FPG e na /drive = há portugueses nos resultados, nas inscrições OU no draw** (09/12/2026, ela: «quando seleciono o botão PT desaparecem as provas… mas há PT inscritos… o do Manuel funciona»). `tournamentHasPt` (`src/data/fpgUtils.ts`, ao lado do `tournamentHasManuel`) dá o `hasPt` da entrada: conta quem a fonte marca como português (`_isPortuguese`/`isPortuguese`, o Manuel), quem tem país Portugal (`country`, ou o «clube» que é um país) e as listas sem país nenhum (as da FPG — federados); os desinscritos não contam. Antes só contavam os resultados com `_isPortuguese`: as provas por jogar e as só da FPG saíam todas e o PT era quase um segundo ★ Manuel (106 de 644). Agora saem só as provas sem nenhum português (na prática, GJG/PJT só com estrangeiros ou ainda sem inscritos).
-- Deep-link de um torneio que não está na vista aberta: match play de Clubes → passa para Clubes (`tkeyToClubes`); Drive/Aquapor → `/drive/torneio/…` (`tkeyDriveTarget`). Enquanto falta algum lote de dados o shell fica «a carregar» (`tkeyPending`), para não reescrever o URL com o torneio por omissão.
+- Deep-link de um torneio que não está na vista aberta: match play de Clubes → passa para Clubes (`tkeyToClubes`); Drive e Circuito Portugal Golf → `/FPG/drive/torneio/…` (`tkeyDriveTarget`: pelos mensais do PJA, ou pelo nome nos torneios lidos — os quadros do Circuito que a /provas liga). Enquanto falta algum lote de dados o shell fica «a carregar» (`tkeyPending`), para não reescrever o URL com o torneio por omissão.
 
 > **Páginas legadas** — `/bjgt-legacy` e `/doral-legacy` foram **removidas** 2026-07-02 (redirect → `/major`, que tem paridade total via CircuitShell; BJGTPage.tsx/DORALPage.tsx sobrevivem como módulos de dados+componentes ricos consumidos pela MajorPage). **`/kids-legacy` (KIDSPage) foi REMOVIDA em 2026-08-06** (sunset; redirect → `/kids2`). As 4 funcionalidades que bloqueavam o sunset resolveram-se assim: **(1)** tabela H2H detalhada → o `kids2/components/MatchupVsManuel.tsx` foi elevado à paridade (±par por lado, coluna Resultado c/ tinte, Dif. em ±par, médias de posição; e corrigidos 2 bugs: `totalGross ?? 0` a poluir médias e confrontos perdidos quando um jogador está em 2 flights do mesmo torneio, caso England cross-trophy); **(2-4)** Previsão WHS, Course Tab e Scorecards históricos NUNCA foram exclusivas — vivem no `kids/FieldRivaisDashboard.tsx`, que o kids2 renderiza em `/kids2/next-t` (tabs `?tab=previsao|campo|scorecards`). Apagados: `KIDSPage.tsx` + cadeia legacy-only (`kids/RivalDetail`, `RivalCharts`, `H2HSortableTable`, `RivaisSidebar`, `AnaliseSection`, `MemberHistTable`, `TournScorecard`, `courseScorecards`, `dobInference`, `tournDef`, `types`). **Mantêm-se** em `src/pages/kids/`: `FieldRivaisDashboard.tsx` + `CourseTab`/`PrevisaoTab`/`previsaoModel`/`HistoricScorecardsTab` (partilhados com o kids2). O array manual `D` da KIDSPage morreu com ela (a armadilha D vs TG_D ficou resolvida).
 >
@@ -65,16 +65,44 @@
 >
 > **`NacionaisJovensPage.tsx` foi REMOVIDA em 2026-07-02** (era código morto: lazy-importada sem `<Route>`). A funcionalidade vive na tab **`/titulos/nacional`** (`TitulosPage`), que reusa o mesmo `JovensAnaliseView` com os mesmos dados. A secção "Página `/nacionais-jovens`" mais abaixo descreve o pipeline de dados (continua válido) mas a página/rota já não existem.
 
-### A /drive por dentro (22/10/2026, fase 1 da reescrita por tipo de torneio)
+### O Drive por dentro (22/10/2026, fase 1 da reescrita por tipo de torneio)
+
+> **Desde 10/12/2026 o Drive é a série «Drive» da /FPG** (`/FPG/drive`, pedido da Mariana:
+> «podia ir tudo para /FPG a não ser que fique muito pesado»). Continua a ser a sua página
+> (`DrivePage`, rotas próprias antes de `/FPG/:filter`) para só carregar os dados do Drive
+> quando se abre, mas mostra a barra da /FPG — título «🏌️ FPG», Vista e Série pela peça
+> `pages/fpg/FpgSeparadores.tsx` (a mesma da FPGPage, com o separador «🏁 Drive» aceso),
+> e a seguir as séries Tour · Challenge · **Circuito Portugal Golf**, os anos e o ★ Manuel.
+> O botão «🇵🇹 DRIVE» saiu da barra de cima; `/drive…` redirecciona (`DriveRedirect`,
+> `App.tsx`); os links para torneios passam por `tournamentUrl("drive", …)` ou, pelo nome,
+> `linkDoTorneioFpg` (`utils/format.ts`, `DRIVE_ROUTE`). O «🏅 Ranking por pontos» (e o
+> Ranking Sub-12 do Drive, `nav=ranking-sub12`/`s12*`) **saíram** nesse dia; a «Época»
+> ficou, agora pelo `seasonRender` do CircuitConfig. O Ranking Sub-12 da /FPG
+> (`/FPG/rankingSub12`, fora da barra desde 23/11) é outro e não mudou.
+>
+> **Circuito Portugal Golf = o antigo Circuito AQUAPOR** (a FPG mudou-lhe o nome em 2027):
+> a mesma série, que por dentro continua `aquapor` (ficheiros `aquapor-data-*`, a chave
+> `series`); as edições de 2024–26 são as anteriores. Quem é de que série diz-se pelo nome,
+> numa só regra para o site e os scrapers: `DRIVE_NOME_RE`, `CPG_NOME_RE`,
+> `serieDriveDoNome`, `ehProvaDoDrive` em `src/constants/drivePoints.ts` (os scripts por
+> `scripts/lib/drive-points.cjs`). Desde 2027 cada torneio do Circuito vem em **8 quadros**
+> da FPG (escalão × sexo: «… Sub14 H», «… + 18 S»; `quadroDoCircuito`), que a lista junta
+> numa só entrada com um separador por quadro («Sub 14 Masculino»…, `mergeAquaporSexGroups`).
+> Na lista, o cabeçalho diz o nome do ano (`nomeDaSerieDrive`: «Circuito AQUAPOR» até 2026),
+> mas as edições casam pela série de sempre (`editionKey`): o Morgado de 2027 tem por edição
+> anterior o AQUAPOR do Morgado de 2026. Como o AQUAPOR não tinha quadros, a edição anterior de
+> um quadro é o torneio desse ano só com quem nele estaria — o sexo e o escalão do quadro
+> (`quadroDoEscalao`: Sub 14 e mais novos, Sub 16, Sub 18, os outros +18), lugares refeitos
+> (`divisaoDoQuadro`, `driveSub12.ts`, o `matchDivision` que a DrivePage dá ao shell).
 
 | O quê | Onde |
 |---|---|
 | Mensais `drive-data`/`aquapor-data` (pelo índice, `cachedFetchJson`; partilhados com o Ranking PJA da /FPG), arranque (`loadDriveData`: crus + voltas expandidas + players), equipas das Finais (`loadDriveEquipas`), inscrições/draws (`loadDriveAdmissions`) | `src/data/drive/driveLoader.ts` |
-| Lista de torneios da /drive: `attachDriveAdmissions` (⚠ pendura nos próprios objectos), `buildDriveSource` (futuros sintéticos + provisório da Final fundido), `filterDriveSource` (série/ano/zona) | `src/data/drive/driveSource.ts` |
+| Lista de torneios do Drive: `attachDriveAdmissions` (⚠ pendura nos próprios objectos), `buildDriveSource` (futuros sintéticos + provisório da Final fundido), `filterDriveSource` (série/ano/zona) | `src/data/drive/driveSource.ts` |
 | Adaptador para o CircuitShell (`buildDriveEntries`, `DRIVE_CONFIG`, `mergeDrivePlaceholders`) | `src/data/drive/driveCircuitData.ts` |
-| Ranking Sub-12 e Classificação por escalão (`buildSub12Data`, `filterBySub12Series`, `filterTournByEsc`, contagens, KPIs) | `src/data/drive/driveSub12.ts` |
-| Ranking (Sub-12 e restantes escalões) e a classificação acumulada da «Época»: capacidade `ranking` do CircuitShell | `src/pages/drive/driveRanking.tsx` (+ `ui/circuit/CircuitRanking.tsx`) |
-| A página (URL, barra, ligação ao shell) | `src/pages/DrivePage.tsx` |
+| Pontos da «Época» e Classificação por escalão (`buildSub12Data`, `filterBySub12Series`, `filterTournByEsc`, `driveEntriesByEsc`) | `src/data/drive/driveSub12.ts` |
+| A «Época» de cada torneio (grelha jogador × etapa, `DriveSeason`): `driveSeasonRender` → `seasonRender` do CircuitConfig | `src/pages/drive/driveEpoca.tsx` |
+| A página (URL, barra, ligação ao shell) | `src/pages/DrivePage.tsx` (+ `pages/fpg/FpgSeparadores.tsx`) |
 
 - **Abrir o torneio certo (decisão B, 22/10/2026):** o CircuitShell da /drive fica
   «a carregar» até chegarem as inscrições (`fpg-admissions-draws.json`) — os
@@ -93,11 +121,11 @@
 
 - **O URL é a única fonte de verdade (decisão A, 22/10/2026;
   `src/data/drive/driveUrl.ts`)** — como a /FPG: o torneio E o escalão abertos
-  vivem só no caminho `/drive/torneio/{ccode}-{tcode}` (`resolveDriveTkey` →
+  vivem só no caminho `/FPG/drive/torneio/{ccode}-{tcode}` (`resolveDriveTkey` →
   `selectedId`/`selectedDivKey` do shell; clicar na sidebar ou num escalão navega
   com `replace`). Os filtros vivem na query (`parseDriveQuery`/`driveQueryString`:
-  `nav`, `series`, `manuel`, `region`, `esc`, `year`, `s12s`, `s12v`, `s12r`,
-  `s12x`, `s12e`, e a aba em `tab`); só as acções do utilizador os mudam — não há
+  `series`, `manuel`, `region`, `esc`, `year`, e a aba em `tab`; os do antigo
+  Ranking — `nav`, `s12*` — ignoram-se); só as acções do utilizador os mudam — não há
   efeitos de «reset» ao montar. Não há estado do torneio na página nem efeitos
   URL↔estado: **não os voltar a pôr.**
   - Torneio por omissão (sem torneio no URL, ou escondido pelos filtros): é a
@@ -109,7 +137,7 @@
     (`driveFiltersForTkey` muda série/ano/zona/escalão/★Manuel para ele aparecer);
     depois, mudar filtros que o escondam abre o mais recente.
   - Links antigos: `?t={id da entrada}` redirecciona para o caminho
-    (`legacyDriveT`); `…_R1`/`…_Total` abrem o torneio; `s12v=list` abre o Ranking.
+    (`legacyDriveT`); `…_R1`/`…_Total` abrem o torneio.
   - Torneios com várias voltas ficam com o tcode da FPG (acabou a reescrita
     para `…_R1`, que saía da lista antiga `buildGroups`, apagada).
   - Testes: `src/data/drive/__tests__/driveUrl.realdata.ts` (com os dados reais).
@@ -121,16 +149,12 @@
   e as posições refazem-se em CÓPIAS; no Challenge ficam os eventos que têm esse
   escalão, com todos os escalões. Já não se reescreve `p.pos` dos jogadores
   partilhados (o efeito passava ao leaderboard e aos pontos do Ranking Sub-12).
-- **Ranking (decisões D e G, 22/10/2026)** — já não há modo «Rankings» com barra
-  e sidebar próprias: o botão «🏅 Ranking» da barra abre a vista do shell
-  (`nav=ranking-sub12` no URL), com a série/ano/zona da barra, ★ Manuel e a
-  pesquisa; escalão (`s12e`), sexo (`s12x`) e vista (`s12v`: Tabela, Ranking,
-  Evolução) no cabeçalho da vista; com «Todos» a série escolhe-se lá (`s12s`).
-  Os links antigos `s12s`/`s12r` passam a `series`/`region`. A zona filtra os
-  TORNEIOS da zona (era a zona «modal» de cada jogador): é o ranking regional.
-  A aba «Época» de cada torneio abre com a classificação acumulada das etapas da
-  época (série/zona/ano), no escalão aberto (Challenge) ou todos (com coluna
-  Escalão).
+- **Ranking (decisões D e G, 22/10/2026) — saiu a 10/12/2026** (ela: «ranking por
+  pontos e ranking Sub-12 deixa de ser relevante, pode desaparecer»). Fica a aba
+  «Época» de cada torneio: a grelha jogador × etapa da época (série/zona/ano), no
+  escalão aberto ou todos, com os pontos de sempre; no Circuito Portugal Golf rapazes
+  e raparigas à parte. Título «Circuito AQUAPOR» até 2026, «Circuito Portugal Golf»
+  depois; as etapas por jogar vêm do calendário (`fpg_aquapor` até 2026, `dest_cpg` depois).
 - **Bandeiras (decisão F, 22/10/2026)** — o playersDB da /drive é o da /FPG
   (`loadFpgPlayersDB`, `src/data/fpgPlayersDB.ts`): `players.json` +
   nacionalidades dos federados estrangeiros (bandeira antes do nome, nascimento
@@ -139,7 +163,7 @@
   em ~9 mil federados. A seta ↗ prefere o id canónico do mapa das páginas de
   circuito ao link por nome do playersDB (`TournPName`).
 - **Calendário (decisão E, 22/10/2026)** — sai dos dados: `driveCalendar`
-  (`src/data/drive/driveCalendar.ts`) sobre os torneios da /drive (resultados dos
+  (`src/data/drive/driveCalendar.ts`) sobre os torneios do Drive (resultados dos
   mensais + os por jogar das inscrições da FPG), um por evento, da série e do ano
   da barra; «hoje» = `todayIso()`. A lista escrita à mão (`CAL_ENTRIES`) saiu —
   todas as datas que lá estavam existem nos dados (o «3º DT Sul» de 04/04 é na

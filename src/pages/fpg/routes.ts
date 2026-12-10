@@ -12,6 +12,9 @@
  *   /FPG/rankingSub12         → modo Ranking Sub-12 (idem)
  *   /FPG/classificacoes       → modo CLASSIFICAÇÕES (calendário dos jogadores de referência)
  *   /FPG/jovens/inscritosCN   → tab Jovens com painel de inscrições aberto
+ *   /FPG/drive                → série Drive (Tour, Challenge, Circuito Portugal Golf): a
+ *                               DrivePage, página à parte (só carrega os dados do Drive
+ *                               quando se abre) com os mesmos separadores (FpgSeparadores)
  */
 // Mapa URL-segment ↔ seriesFilter — usado para sincronizar URL e estado.
 export type SeriesKey = "" | "circuit" | "santo" | "clubes" | "jovens";
@@ -72,4 +75,21 @@ export function clubesCtRedirect(urlSeg: string, search: string): string | null 
   if (sp.get("tab") === "individual") sp.delete("tab");
   const q = sp.toString();
   return `/FPG/torneio/${ct}${q ? `?${q}` : ""}`;
+}
+
+/** Os separadores de série da barra da /FPG. O «Drive» não é um `SeriesKey`: é a
+ *  página /FPG/drive (DrivePage), que mostra a mesma barra (10/12/2026). */
+export type SerieDaBarra = SeriesKey | "drive";
+export const SERIES_DA_BARRA: { key: SerieDaBarra; label: string }[] = [
+  { key: "",        label: "Todos" },
+  { key: "jovens",  label: "🏆 Jovens" },
+  { key: "clubes",  label: "🏅 Clubes" },
+  { key: "santo",   label: "⛳ STO" },
+  { key: "circuit", label: "🏆 PJA" },
+  { key: "drive",   label: "🏁 Drive" },
+];
+/** O endereço de um separador de série. */
+export function urlDaSerie(key: SerieDaBarra): string {
+  if (key === "drive") return "/FPG/drive";
+  return FILTER_TO_URL[key] ? `/FPG/${FILTER_TO_URL[key]}` : "/FPG";
 }

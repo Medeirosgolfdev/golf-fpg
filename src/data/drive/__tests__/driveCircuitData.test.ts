@@ -173,7 +173,7 @@ describe("buildDriveEntries", () => {
       t({ name: "A", tcode: "100", escalao: "Sub 12", series: "aquapor", region: "nacional", date: "2025-01-18" }),
     ]);
     expect(entries).toHaveLength(1);
-    expect(entries[0].series).toBe("AQUAPOR");
+    expect(entries[0].series).toBe("Circuito AQUAPOR");  // 2025: o nome antigo do Circuito Portugal Golf
     expect(entries[0].liga).toBe("nacional");
     expect(entries[0].year).toBe(2025);
     expect(entries[0].divisionCount).toBe(1);
@@ -192,7 +192,7 @@ describe("buildDriveEntries", () => {
 describe("DRIVE_CONFIG", () => {
   it("agrupa por série-ano e tem os filtros esperados", () => {
     expect(DRIVE_CONFIG.grouping).toBe("series-year");
-    expect(DRIVE_CONFIG.seriesOrder).toEqual(["Drive Tour", "Drive Challenge", "AQUAPOR"]);
+    expect(DRIVE_CONFIG.seriesOrder).toEqual(["Drive Tour", "Drive Challenge", "Circuito Portugal Golf", "Circuito AQUAPOR"]);
     expect(DRIVE_CONFIG.filters?.toggles).toContain("manuel");
   });
 });

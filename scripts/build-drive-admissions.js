@@ -4,7 +4,8 @@
  * do `fpg-admissions-draws.json` (inscrições e draws de TODOS os torneios FPG,
  * ~12 MB) só os torneios que a /drive usa:
  *   - os do Drive/AQUAPOR pelo nome (a mesma regra dos torneios por jogar em
- *     `src/data/drive/driveSource.ts`: «Drive Tour», «Drive Chall…», «Aquapor»);
+ *     `src/constants/drivePoints.ts`: «Drive Tour», «Drive Chall…», «Aquapor» e
+ *     «Circuito Portugal Golf», o nome novo do AQUAPOR desde 2027);
  *   - os que têm resultados nos mensais `drive-data-*`/`aquapor-data-*`
  *     (por `ccode-tcode`, que é como a /drive lhes pendura as inscrições).
  * O resto do ficheiro (cabeçalho) fica igual. Um torneio em destaque
@@ -23,8 +24,9 @@ const DATA_DIR = path.join(__dirname, "..", "public", "data");
 const IN_FILE = path.join(DATA_DIR, "fpg-admissions-draws.json");
 const OUT_FILE = path.join(DATA_DIR, "fpg-admissions-draws-drive.json");
 
-const DRIVE_RE = /\bdrive\s+(tour\b|chall)/i;
-const AQUA_RE = /\baquapor\b/i;
+// A mesma regra do site (src/constants/drivePoints.ts): Drive Tour/Challenge e o
+// Circuito Portugal Golf (o antigo AQUAPOR).
+const { DRIVE_NOME_RE, CPG_NOME_RE } = require("./lib/drive-points.cjs");
 
 /** `ccode-tcode` de todos os torneios dos mensais do Drive e do AQUAPOR. */
 function monthlyKeys(dir) {
@@ -39,7 +41,7 @@ function monthlyKeys(dir) {
 
 function buildDriveAdmissions(file, keys) {
   const tournaments = (file.tournaments || []).filter((t) =>
-    DRIVE_RE.test(t.name || "") || AQUA_RE.test(t.name || "") || keys.has(`${t.ccode}-${t.tcode}`));
+    DRIVE_NOME_RE.test(t.name || "") || CPG_NOME_RE.test(t.name || "") || keys.has(`${t.ccode}-${t.tcode}`));
   return { ...file, total: tournaments.length, tournaments };
 }
 
@@ -56,4 +58,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = { buildDriveAdmissions, DRIVE_RE, AQUA_RE };
+module.exports = { buildDriveAdmissions };

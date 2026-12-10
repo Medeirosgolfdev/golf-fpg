@@ -1,8 +1,11 @@
 // @refresh reset
 /**
- * DrivePage.tsx — DRIVE Tour & Challenge + AQUAPOR Results 2026
- * v10: Reads scraper v7 format directly (fedCode, roundScores)
- *      + multi-round support (R1/R2/Total tabs)
+ * DrivePage.tsx — a série «Drive» da /FPG (`/FPG/drive`): Drive Tour, Drive
+ * Challenge e Circuito Portugal Golf (o antigo AQUAPOR, que a FPG renomeou em 2027).
+ * Até 10/12/2026 era a página /drive (agora redirecciona para aqui). É página à parte
+ * da FPGPage para só carregar os dados do Drive quando se abre, mas mostra a mesma
+ * barra da /FPG (`FpgSeparadores`, com o separador «Drive» aceso). O «Ranking por
+ * pontos» saiu nesse dia; a classificação de cada época fica na aba «Época».
  */
 import { useEffect, useState, useMemo, useCallback } from "react";
 import TabRow from "../ui/TabRow";
@@ -15,22 +18,22 @@ import { buildTemporalEscLookup } from "../data/fpgUtils";
 import { DataSourcesChip, DataSourcesProvider, type DataSource } from "../ui/DataSources";
 import { ToolbarTitle, ToolbarSep } from "../ui/Toolbar";
 import { CircuitToolbarSlotCtx } from "../ui/circuit/toolbarSlot";
-import { circuitRanking } from "../ui/circuit/CircuitRanking";
 import { useFedBirthdates, useFedGenders } from "../ui/InscricoesComponents";
-import { availEscaloes, countEvents, driveEntriesByEsc, resolveEscForTournament, uniquePC } from "../data/drive/driveSub12";
+import { availEscaloes, countEvents, divisaoDoQuadro, driveEntriesByEsc, resolveEscForTournament, uniquePC } from "../data/drive/driveSub12";
 import { useMasterDetail } from "../hooks/useMasterDetail";
 import LoadingState from "../ui/LoadingState";
 import type { PlayersDB } from "../ui/tournamentPrimitives";
 import type { DriveEquipasData } from "../data/drive/driveLoader";
 import TeamStrokeStandings from "../ui/circuit/TeamStrokeStandings";
 import { buildDriveEquipas } from "../data/teamStroke";
-import { driveRanking, SERIE_LABELS } from "./drive/driveRanking";
-import { calendarStatus, driveCalendar, type DriveCalEntry } from "../data/drive/driveCalendar";
-import { todayIso } from "../utils/format";
+import { driveSeasonRender, SERIE_LABELS } from "./drive/driveEpoca";
+import { driveCalendar } from "../data/drive/driveCalendar";
+import { DRIVE_ROUTE } from "../utils/format";
 import CircuitShell from "../ui/circuit/CircuitShell";
+import type { CircuitDivision } from "../ui/circuit/types";
 import { buildDriveEntries, DRIVE_CONFIG } from "../data/drive/driveCircuitData";
 import { loadDriveAdmissions, loadDriveDataProgressive, loadDriveEquipas } from "../data/drive/driveLoader";
-import { attachDriveAdmissions, buildDriveSource, driveDefaultYear, driveEntradaPorOmissao, filterDriveSource, type DriveAdmissionsIndex, type DriveSeries } from "../data/drive/driveSource";
+import { attachDriveAdmissions, buildDriveSource, driveDefaultYear, driveEntradaPorOmissao, filterDriveSource, type DriveAdmissionsIndex } from "../data/drive/driveSource";
 import {
   driveDivTkey, driveFiltersForTkey, driveTournamentMatches, driveQueryString, driveRepDivision, legacyDriveT, parseDriveQuery,
   resolveDriveTkey, type DriveUrlState,
@@ -39,34 +42,10 @@ import type { Tournament, DriveData } from "../ui/driveTypes";
 import ExtLink from "../ui/ExternalLink";
 import ErrorState from "../ui/ErrorState";
 import { ToggleChip } from "../ui/FilterField";
-import { DRIVE_REGIONS, DRIVE_REGION_EMOJI } from "../data/drive/driveRegions";
+import { DRIVE_REGIONS } from "../data/drive/driveRegions";
 import { somaDe } from "../utils/mathUtils";
-
-/* ── Constants ── */
-
-/* ─ Calendário da época (decisão E): sai dos dados — src/data/drive/driveCalendar.ts ─ */
-const ddmm = (iso: string) => iso.slice(8, 10) + "/" + iso.slice(5, 7);
-function UpcomingSchedule({ series, year, entries }: { series: DriveSeries; year: string; entries: DriveCalEntry[] }) {
-  if (!entries.length) return null;
-  const status = calendarStatus(entries, todayIso());
-  return (
-    <div className="card p-8-12">
-      <div className="h-xs mb-6">📅 Calendário {SERIE_LABELS[series]} {year}</div>
-      <div className="flex-wrap gap-4 drive-cal-list">
-        {entries.map((e, i) => {
-          const isNext = status[i] === "next", isPast = status[i] === "past";
-          return (
-            // Cor da série por classe (decisão C): tokens --drive-* + color-mix.
-            <div key={i} className={`drive-cal-pill drive-serie-${series}` + (isNext ? " is-next" : isPast ? " is-past" : "")}>
-              {DRIVE_REGION_EMOJI[e.region] || ""} <span className="fw-700">{ddmm(e.date)}{e.endDate ? "–" + ddmm(e.endDate) : ""}</span> {e.name} <span className="c-muted">{e.campo}</span>
-              {isNext && <span className="badge-next">PRÓXIMO</span>}
-            </div>
-          );
-        })}
-      </div>
-    </div>
-  );
-}
+import FpgSeparadores from "./fpg/FpgSeparadores";
+import { NAV_TO_URL, urlDaSerie } from "./fpg/routes";
 
 function DriveContent() {
   const [data, setData]           = useState<DriveData | null>(null);
@@ -81,7 +60,7 @@ function DriveContent() {
   const fedBirthdates = useFedBirthdates();
   const fedGenders = useFedGenders();
   // O URL é a única fonte de verdade (decisão A, src/data/drive/driveUrl.ts):
-  // o torneio/escalão no caminho /drive/torneio/{ccode}-{tcode}, os filtros na
+  // o torneio/escalão no caminho /FPG/drive/torneio/{ccode}-{tcode}, os filtros na
   // query. Só as acções do utilizador mudam a query — nada se perde ao montar.
   const { tkey: urlTkey } = useParams<{ tkey?: string }>();
   const navigate = useNavigate();
@@ -90,24 +69,21 @@ function DriveContent() {
   const st = useMemo(() => parseDriveQuery(searchParams), [searchParams]);
   const tabParam = searchParams.get("tab");
   const legacyT = searchParams.get("t");
-  const { nav: navMode, series, manuel: filterManuel, region: regionFilter, esc: escFilter,
-    s12s: sub12Series, s12v: sub12View, s12x: sub12Sex, s12e: sub12Esc } = st;
+  const { series, manuel: filterManuel, region: regionFilter, esc: escFilter } = st;
   /** Muda filtros. Com `keepTkey` o torneio aberto fica (se deixar de estar
-   *  visível, o shell abre o mais recente); sem ele volta-se a /drive. */
+   *  visível, o shell abre o mais recente); sem ele volta-se a /FPG/drive. */
   const go = useCallback((patch: Partial<DriveUrlState>, keepTkey = true) => {
-    const pathname = keepTkey && urlTkey ? location.pathname : "/drive";
+    const pathname = keepTkey && urlTkey ? location.pathname : DRIVE_ROUTE;
     navigate({ pathname, search: driveQueryString({ ...st, ...patch }) }, { replace: true });
   }, [navigate, location.pathname, urlTkey, st]);
   /** Abre um torneio (tkey canónico); a aba fica só na aterragem (sem tkey). */
-  const goTkey = useCallback((tk: string | null, nav: DriveUrlState["nav"] = st.nav) => {
+  const goTkey = useCallback((tk: string | null) => {
     if (!tk) return;
-    const pathname = `/drive/torneio/${tk}`;
-    if (pathname === location.pathname && nav === st.nav) return;
-    navigate({ pathname, search: driveQueryString({ ...st, nav }, urlTkey ? null : tabParam) }, { replace: true });
+    const pathname = `${DRIVE_ROUTE}/torneio/${tk}`;
+    if (pathname === location.pathname) return;
+    navigate({ pathname, search: driveQueryString(st, urlTkey ? null : tabParam) }, { replace: true });
   }, [navigate, location.pathname, st, urlTkey, tabParam]);
   const md = useMasterDetail();
-  const [sub12Search, setSub12Search]   = useState("");
-  const [sub12Player, setSub12Player]   = useState<string | null>(null);
 
   const [monthlyMeta, setMonthlyMeta] = useState<DataSource[]>([]);
 
@@ -252,11 +228,11 @@ function DriveContent() {
     const canon = driveDivTkey(div);
     if (canon && canon !== urlTkey) goTkey(canon);
   }, [ready, urlTkey, tkeyDone, shellSel.id, shellSel.divKey, driveEntries, allSrc, st, go, goTkey]);
-  // `?t={id}` antigo → /drive/torneio/{ccode}-{tcode}.
+  // `?t={id}` antigo → /FPG/drive/torneio/{ccode}-{tcode}.
   useEffect(() => {
     if (!ready || !legacyT) return;
     const tk = legacyDriveT(buildDriveEntries(allSrc), legacyT);
-    navigate({ pathname: tk ? `/drive/torneio/${tk}` : location.pathname, search: driveQueryString(st, tabParam) }, { replace: true });
+    navigate({ pathname: tk ? `${DRIVE_ROUTE}/torneio/${tk}` : location.pathname, search: driveQueryString(st, tabParam) }, { replace: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, legacyT]);
   // Enquanto o deep-link (ou o `?t=`) não está resolvido, não se escolhe o
@@ -282,20 +258,19 @@ function DriveContent() {
 
 
 
-  // Ranking (decisões D e G): capacidade `ranking` do CircuitShell — vista
-  // «🏅 Ranking» (nav=ranking-sub12 no URL) e a classificação acumulada na «Época».
-  const rankingCap = useMemo(() => data ? circuitRanking(driveRanking({
+  // «Época» de cada torneio: a grelha jogador × etapa (driveEpoca.tsx).
+  const seasonRender = useMemo(() => data ? driveSeasonRender({
     expanded: data.tournaments, pdb, escLookup, temporal: temporalEscLookup, fedBirthdates, fedGenders,
-    series, seriesAll: sub12Series, year: activeYear, esc: sub12Esc, sex: sub12Sex, search: sub12Search,
-    view: sub12View, selected: sub12Player,
-    set: (p) => go(p),
-    setSearch: setSub12Search,
-    setSelected: setSub12Player,
     classEsc: escFilter,
     calendar: (s, y) => driveCalendar(allSrc, s, y),
-    top: (s) => { const y = activeYear ?? todayIso().slice(0, 4); return <UpcomingSchedule series={s} year={y} entries={driveCalendar(allSrc, s, y)} />; },
-  })) : undefined, [data, pdb, escLookup, temporalEscLookup, fedBirthdates, fedGenders, escFilter, series, sub12Series, activeYear, sub12Esc, sub12Sex, sub12Search, sub12View, sub12Player, go, allSrc]);
-  const shellConfig = useMemo(() => ({ ...DRIVE_CONFIG, color: "var(--color-good-dark)", filters: { search: true }, ranking: rankingCap }), [rankingCap]);
+  }) : undefined, [data, pdb, escLookup, temporalEscLookup, fedBirthdates, fedGenders, escFilter, allSrc]);
+  // Edições anteriores dos quadros do Circuito Portugal Golf: no AQUAPOR (até 2026)
+  // o quadro sai do torneio de todos, pelo sexo e pelo escalão de cada jogador.
+  const matchDivision = useCallback((divs: CircuitDivision[], label: string) =>
+    divisaoDoQuadro(divs, label, (p, t) => resolveEscForTournament(p, t, escLookup, pdb, temporalEscLookup, fedBirthdates)),
+  [escLookup, pdb, temporalEscLookup, fedBirthdates]);
+  const shellConfig = useMemo(() => ({ ...DRIVE_CONFIG, color: "var(--color-good-dark)", filters: { search: true }, seasonRender, matchDivision }),
+    [seasonRender, matchDivision]);
 
   // Série normal (tour/challenge/aquapor)
   const seriesT = series === "all" ? allT : series === "tour" ? tourT : series === "challenge" ? challT : aquaporT;
@@ -329,13 +304,14 @@ function DriveContent() {
     tcode: t.tcode,
     ccode: t.ccode,
   }));
-  // Controlos da página na barra do CircuitShell.
+  // Controlos da página na barra do CircuitShell: a barra da /FPG (Vista e Série,
+  // com o «Drive» aceso) e a seguir as séries, os anos e o ★ Manuel do Drive.
   const driveLead = (<>
-          <ToolbarTitle>🏁 DRIVE</ToolbarTitle>
+          <ToolbarTitle>🏌️ FPG</ToolbarTitle>
           <DataSourcesChip sources={allSources} />
-          <ExtLink href="https://competicoes.fpg.pt/ranking/"
-            className="p p-sm drive-rank-link"
-            title="Rankings oficiais da FPG (competicoes.fpg.pt)">🏆 Rankings FPG</ExtLink>
+          <FpgSeparadores vista="torneios" serie="drive"
+            onVista={(v) => navigate(NAV_TO_URL[v] ? `/FPG/${NAV_TO_URL[v]}` : "/FPG")}
+            onSerie={(k) => { if (k !== "drive") navigate(urlDaSerie(k)); }} />
           <ToolbarSep />
             <TabRow
               className="drive-tabrow"
@@ -343,7 +319,7 @@ function DriveContent() {
                 { key: "all",       label: "Todos" },
                 { key: "tour",      label: "🏌️ Tour", count: countTour },
                 { key: "challenge", label: "⚡ Challenge", count: countChall },
-                { key: "aquapor",   label: "💧 AQUAPOR", count: countAquapor },
+                { key: "aquapor",   label: `💧 ${SERIE_LABELS.aquapor}`, count: countAquapor, title: "O antigo Circuito AQUAPOR (até 2026)" },
               ]}
               active={series}
               onChange={(k) => {
@@ -362,6 +338,11 @@ function DriveContent() {
               <ToggleChip checked={filterManuel} onChange={v => go({ manuel: v })} label="★ Manuel" className="u-ws-nowrap" manuel />
             </>)}
   </>);
+  const driveTrail = (
+    <ExtLink href="https://competicoes.fpg.pt/ranking/"
+      className="p p-sm drive-rank-link"
+      title="Rankings oficiais da FPG (competicoes.fpg.pt)">🏆 Rankings FPG</ExtLink>
+  );
   const driveBelow = (<>
         {/* Linha 2: regiões + escalões. Quebra para a linha seguinte (todos os
             botões ao mesmo nível, alinhados à esquerda) — antes, em desktop,
@@ -384,8 +365,7 @@ function DriveContent() {
               <ToolbarSep />
             </>)}
             {/* Não é o mesmo que o filtro da tabela: este refaz a classificação
-                só com o(s) escalão(ões) escolhido(s). No Ranking o escalão é o da vista. */}
-            {navMode === "torneios" && (<>
+                só com o(s) escalão(ões) escolhido(s). */}
             <FilterPillRow inline label="Classificação:" title="Classificação só com estes escalões (as posições são recalculadas)"
               allLabel={md.isMobile ? `Todos ${uniquePCRegion}` : `Todos (${uniquePCRegion} jog)`}
               items={["Sub 10","Sub 12","Sub 14","Sub 16","Sub 18","Absoluto","Sénior"].map(e => ({
@@ -396,7 +376,6 @@ function DriveContent() {
               active={escFilter}
               onChange={esc => go({ esc })}
             />
-            </>)}
           </div>
         )}
   </>);
@@ -406,21 +385,19 @@ function DriveContent() {
     <div className="jogadores-page">
 
       {/* Uma só barra: os controlos da página entram na barra do CircuitShell
-          (CircuitToolbarSlotCtx); o Ranking é uma vista do shell (capacidade `ranking`). */}
-        <CircuitToolbarSlotCtx.Provider value={{ lead: driveLead, below: driveBelow, hideTitle: true }}>
+          (CircuitToolbarSlotCtx). */}
+        <CircuitToolbarSlotCtx.Provider value={{ lead: driveLead, trail: driveTrail, below: driveBelow, hideTitle: true }}>
         <CircuitShell entries={driveEntries} pastEditionsPool={driveEditionsPool} config={shellConfig}
-          selectedInfo={navMode === "ranking-sub12" ? "ranking" : null}
-          onSelectInfo={(k) => go({ nav: k ? "ranking-sub12" : "torneios" })}
           // «A carregar» até chegarem as inscrições: os torneios por jogar (a Final
           // de 07/11) só entram com elas, e o shell escolhia antes o penúltimo (B, 22/10/2026).
           loading={loading || admissionsMeta.length === 0 || needAll}
           // Nunca indefinido: o torneio por omissão escolhe-o a página (efeito acima).
           selectedId={shellSel.id ?? "__drive-pending__"}
           selectedDivKey={shellSel.divKey}
-          onSelectEntry={(e) => goTkey(driveDivTkey(driveRepDivision(e)), "torneios")}
+          onSelectEntry={(e) => goTkey(driveDivTkey(driveRepDivision(e)))}
           // Só o escalão do torneio do URL (o shell também chama isto para o
           // escalão por omissão do que mostra enquanto espera).
-          onSelectDivision={(e, d) => { if (e.id === shellSel.id) goTkey(driveDivTkey(d), "torneios"); }} />
+          onSelectDivision={(e, d) => { if (e.id === shellSel.id) goTkey(driveDivTkey(d)); }} />
         </CircuitToolbarSlotCtx.Provider>
 
 

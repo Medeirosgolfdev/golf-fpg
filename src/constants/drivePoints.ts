@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   DRIVE TOUR / DRIVE CHALLENGE — Tabelas de pontos do ranking
+   DRIVE TOUR / DRIVE CHALLENGE — Tabelas de pontos do ranking e nomes das séries
    ─────────────────────────────────────────────────────────
    FONTE ÚNICA DE VERDADE (espelho Node: scripts/lib/drive-points.cjs —
    manter sincronizado).
@@ -184,4 +184,64 @@ export function sharedPoints(pos: number | string | null, count: number, series?
   for (let i = 0; i < n; i++) sum += drivePoints(Number(pos) + i, series);
   // O oficial publica com 1 decimal (3 empatados no 12º → (26+24+23)/3 = 24,3).
   return Math.round((sum / n) * 10) / 10;
+}
+
+/* ── Nomes das séries (10/12/2026) ─────────────────────────────────────────
+   Quem é do Drive e do Circuito Portugal Golf diz-se pelo NOME que a FPG dá à
+   prova — um só sítio para o site e para os scrapers (scripts/lib/drive-points.cjs).
+   O Circuito Portugal Golf é o antigo «Circuito AQUAPOR» (o nome da FPG até 2026):
+   a mesma série, que por dentro continua a chamar-se `aquapor` (ficheiros
+   `aquapor-data-*`, a chave da série). */
+
+/** Drive Tour / Drive Challenge — `chall` como PREFIXO: os nomes longos vêm
+ *  abreviados pela FPG em pontos arbitrários («Drive Chall Tejo-…», «Drive Challe …»). */
+export const DRIVE_NOME_RE = /\bdrive\s+(tour\b|chall)/i;
+
+/** Circuito Portugal Golf (2027–) ou Circuito AQUAPOR (até 2026). */
+export const CPG_NOME_RE = /\baquapor\b|\bcircuito\s+portugal\s+golfe?(?![a-z])/i;  // «Golf_Morgado»: o «_» não faz fronteira
+
+/** A série do Drive pelo nome: `aquapor` (Circuito Portugal Golf), `challenge`,
+ *  `tour`, ou null quando não é nenhuma. */
+export function serieDriveDoNome(nome: string | null | undefined): "tour" | "challenge" | "aquapor" | null {
+  const n = String(nome || "");
+  if (CPG_NOME_RE.test(n)) return "aquapor";
+  if (DRIVE_NOME_RE.test(n)) return /\bchall/i.test(n) ? "challenge" : "tour";
+  return null;
+}
+
+/** O nome de uma série do Drive numa época (cabeçalhos da lista e títulos da
+ *  «Época»): o Circuito Portugal Golf chamava-se «Circuito AQUAPOR» até 2026. */
+export function nomeDaSerieDrive(serie: string, ano?: number | string | null): string {
+  if (serie === "challenge") return "Drive Challenge";
+  if (serie !== "aquapor") return "Drive Tour";
+  return ano != null && Number(ano) < 2027 ? "Circuito AQUAPOR" : "Circuito Portugal Golf";
+}
+
+/** Qualquer prova das séries da página do Drive (também as Finais e o
+ *  «Road To Drive Challenge», que têm «drive» no nome). */
+export function ehProvaDoDrive(nome: string | null | undefined): boolean {
+  const n = String(nome || "");
+  return /\bdrive\b/i.test(n) || CPG_NOME_RE.test(n);
+}
+
+/** Quadro do Circuito Portugal Golf: desde 2027 a FPG publica cada torneio em 8
+ *  quadros, um por escalão e sexo — «1º Torneio Circuito Portugal Golf_Morgado
+ *  Sub14 H», «… + 18 S» (H = masculino, S = senhoras). */
+export function quadroDoCircuito(nome: string | null | undefined): { escalao: string; sexo: "M" | "F" } | null {
+  const m = String(nome || "").match(/(?:\bsub\s*(\d{1,2})|\+\s*18)\s*([HS])\s*$/i);
+  if (!m) return null;
+  return { escalao: m[1] ? `Sub ${m[1]}` : "+18", sexo: m[2].toUpperCase() === "S" ? "F" : "M" };
+}
+
+/** Em que quadro do Circuito Portugal Golf joga quem é de um escalão (canónico,
+ *  «Sub 12», «Sub 21», «Absoluto»…): os mais novos jogam no Sub 14 (Termos de
+ *  2027: Sub 14 = nascidos a partir de 2013), os maiores de 18 no «+18».
+ *  Sem escalão → null. */
+export function quadroDoEscalao(escalao: string | null | undefined): string | null {
+  const e = String(escalao || "").trim();
+  if (!e) return null;
+  const m = /^Sub (\d+)$/.exec(e);
+  if (!m) return "+18";
+  const n = Number(m[1]);
+  return n <= 14 ? "Sub 14" : n <= 16 ? "Sub 16" : n <= 18 ? "Sub 18" : "+18";
 }

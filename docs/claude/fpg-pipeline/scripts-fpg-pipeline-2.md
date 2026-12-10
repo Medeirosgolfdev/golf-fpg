@@ -144,7 +144,7 @@ e com os mais velhos num só código («U21 & U16», «Under 18 & 16»). Em
 edição anterior do Sub 16 e do Sub 21. A aba só conta as edições em que o escalão aberto
 existiu. Antes: o U12 de 2026 dizia «Sem edições anteriores com dados» e o U16 nem tinha a aba.
 A prova conjunta parte-se pela **idade que a FPG dá a cada jogador na própria classificação**
-(`player_age`, no dia da prova; `player_gender`): até ao número do escalão mais novo é desse
+(`player_age` — ⚠ a idade que faz NESSE ANO, ano − ano de nascimento, não a do dia: ver as armadilhas; `player_gender`): até ao número do escalão mais novo é desse
 («U21 & U16»: ≤ 16 → Sub 16, o resto → Sub 21), com o lugar recalculado dentro do escalão
 (`porEscalao`). O `scrape-classif-node.js` grava agora `age` e `sex` em cada jogador
 (`mapPlayer`); as 15 provas do clube 962 já gravadas foram completadas a 12/11/2026 (leitura
@@ -156,10 +156,13 @@ com `classiforder`/`Classi` diferentes — não serve para filtrar.
 **Drives futuros AUTO-DESCOBERTOS (2026-07-10):** sem config manual — dois
 mecanismos em cadeia: (1) o `INCLUDE_RX` da Fonte 3 do
 `scrape-fpg-admissions-draws-node.js` ganhou `/\bdrive\s+(tour\b|chall)/i` (prefixo "chall": a FPG abrevia os nomes longos)
-e `/\baquapor\b/i`, por isso o cron `--auto-extend` (Sex/Sáb/Dom) descobre os
+e `/\baquapor\b/i` (desde 10/12/2026 são `DRIVE_NOME_RE` e `CPG_NOME_RE` de
+`src/constants/drivePoints.ts`, por `scripts/lib/drive-points.cjs` — a mesma regra do
+site; o `CPG_NOME_RE` apanha também o **Circuito Portugal Golf**, o nome do AQUAPOR
+desde 2027, cujos torneios vêm em 8 quadros escalão × sexo), por isso o cron `--auto-extend` (Sex/Sáb/Dom) descobre os
 torneios Drive futuros na TournamentsLST e scrapa admissions/draws; (2) a
-DrivePage auto-injecta qualquer torneio do `fpg-admissions-draws.json` cujo
-nome bata esses regex e que ainda não exista nos `drive-data-*` (série
+DrivePage (`/FPG/drive`) auto-injecta qualquer torneio do `fpg-admissions-draws.json` cujo
+nome bata esses regex (`serieDriveDoNome`) e que ainda não exista nos `drive-data-*` (série
 inferida do nome: aquapor/challenge/tour; região por
 madeira/açores/norte/tejo/sul; fallback null).
 ⚠ A TournamentsLST NÃO devolve torneios futuros (confirmado 2026-07-10 via

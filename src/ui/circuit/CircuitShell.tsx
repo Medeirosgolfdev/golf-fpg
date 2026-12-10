@@ -579,10 +579,11 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
   }, [cur, editionsSource, seasonKey]);
   const seasonTabNode = (() => {
     if (!curDiv || !cur || !seasonSiblings) return null;
-    // Com a capacidade «ranking», a «Época» abre com a classificação acumulada
-    // das etapas da época (a mesma vista Ranking, só com estes torneios).
+    // «Época» própria da página (o Drive: a grelha jogador × etapa); senão, com a
+    // capacidade «ranking», abre com a classificação acumulada das etapas da
+    // época (a mesma vista Ranking, só com estes torneios).
     const seasonCtx = { entries: seasonSiblings, scope: "season" as const, division: curDivLabel };
-    const own = ranking?.seasonRender?.(seasonCtx);
+    const own = config.seasonRender?.(seasonCtx);
     if (own) return { key: "season", label: config.seasonTabLabel ?? "Época", content: own };
     const rankingNode = ranking?.rows && ranking.seasonTitle
       ? <CircuitRankingView ranking={ranking} ctx={seasonCtx} />

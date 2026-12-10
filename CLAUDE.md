@@ -1,8 +1,8 @@
 # CLAUDE.md — Golf Portugal
 
 Aplicação web de golfe júnior português. Acompanha o percurso competitivo do
-Manuel (CGSS Santo da Serra, Madeira) e dos seus rivais: FPG (Drive, Aquapor,
-Nacionais, PJA), USKids e os circuitos internacionais (MAJOR, England, França,
+Manuel (CGSS Santo da Serra, Madeira) e dos seus rivais: FPG (Drive, Circuito Portugal
+Golf — o antigo Aquapor —, Nacionais, PJA), USKids e os circuitos internacionais (MAJOR, England, França,
 Espanha, WAGR, EGR, Faldo…).
 
 - Produção: `golf-fpg.vercel.app` · pasta local `C:\golf-fpg\`
@@ -143,7 +143,8 @@ descobrir um link novo, acrescentá-lo lá.**
 ## Páginas
 
 Rotas principais (tabela completa em [paginas.md](docs/claude/paginas.md)):
-`/jogadores` e `/jogadores/:fed` · `/FPG` · `/drive` · `/uskids` · `/kids2`
+`/jogadores` e `/jogadores/:fed` · `/FPG` (com a série Drive em `/FPG/drive`; `/drive`
+redirecciona) · `/uskids` · `/kids2`
 (tracker de rivais; `/kids` redirecciona) · `/major` (BJGT, Doral, GolfGenius,
 GolfBox) · `/ffg` · `/rfeg` · `/fig` · `/global-junior` · `/egr` · `/wagr` ·
 `/campos` · `/comparar` · `/calendario` ·

@@ -53,6 +53,8 @@ const { parseAdmissions, parseAdmissionsPt, parseDraw } = require("./fpg-admissi
 const { lisbonCivilDayStr } = require("../lib/helpers");
 const { Sessao, BASE_PT } = require("./lib/fpg-session.js");
 const { juntarDesistentes } = require("./lib/desistentes.cjs");
+// Nomes das séries do Drive e do Circuito Portugal Golf (ex-AQUAPOR): a mesma regra do site.
+const { DRIVE_NOME_RE, CPG_NOME_RE } = require("./lib/drive-points.cjs");
 
 /* ── Paths ──────────────────────────────────────────────────────────────── */
 const REPO = path.resolve(__dirname, "..");
@@ -461,9 +463,10 @@ const INCLUDE_RX = [
   // em fpg-admissions-draws.json) com tabs Inscrições/Draw + live. Os passados
   // já vinham via Fonte 2 (drive-data-*/aquapor-data-* mensais).
   // /chall/ como prefixo: nomes longos vêm abreviados em pontos arbitrários
-  // ("Drive Chall Tejo-…", "Drive Challe Tejo-Power…")
-  /\bdrive\s+(tour\b|chall)/i,
-  /\baquapor\b/i,
+  // ("Drive Chall Tejo-…", "Drive Challe Tejo-Power…"). Circuito Portugal Golf
+  // = o antigo AQUAPOR (2027–).
+  DRIVE_NOME_RE,
+  CPG_NOME_RE,
 ];
 const INCLUDE_CCODES = new Set(["007"]);  // Santo da Serra: qualquer torneio
 const EXCLUDE_RX = [
@@ -688,7 +691,7 @@ async function scanFpgTournamentsLst() {
    tcodes acima do máximo conhecido até PROBE_MISS_STOP falhas consecutivas
    (tecto PROBE_AHEAD). Página válida → entra no scope com a data REAL da
    página (passa o filtro --since do cron e alinha com o markSuspect). */
-const DRIVE_ORG_NAME_RX = [/\bdrive\s+(tour\b|chall)/i, /\baquapor\b/i];
+const DRIVE_ORG_NAME_RX = [DRIVE_NOME_RE, CPG_NOME_RE];
 const PROBE_AHEAD = 20;      // tecto de sondagem acima do máximo conhecido
 const PROBE_MISS_STOP = 5;   // pára após N tcodes seguidos sem página válida
 const PROBE_GAP_BACK = 12;   // backfill de buracos ABAIXO do máximo (ex: 10232

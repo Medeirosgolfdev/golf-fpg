@@ -7,7 +7,7 @@
  * do próprio torneio Challenge). Pontos: `constants/drivePoints.ts`.
  */
 import { ESCALOES_DRIVE as ESCALOES } from "../../constants/escaloes";
-import { tournamentPoints, rankingTotal, aquaporPlaces } from "../../constants/drivePoints";
+import { tournamentPoints, rankingTotal, aquaporPlaces, quadroDoEscalao } from "../../constants/drivePoints";
 import { resolveEsc, computeSD, computeRoundSDs, type TemporalEscLookup } from "../fpgUtils";
 import { isDNS } from "../../ui/driveUtils";
 import type { PlayersDB } from "../../ui/tournamentPrimitives";
@@ -19,6 +19,8 @@ import { isNoCardGross } from "../intlCommon";
 import { distFromCards } from "../../utils/analysisStats";
 import { soma, round1, somaDe } from "../../utils/mathUtils";
 import { classificarPorTotal, parsePos, temCartao, voltasComCartao } from "../../utils/classificacao";
+import { matchDivision } from "../../ui/circuit/pastEditions";
+import { quadroDoRotulo } from "./driveCircuitData";
 
 export type Sub12SeriesTab = "tour" | "challenge" | "aquapor";
 
@@ -182,6 +184,30 @@ export function filterTournByEsc(
     const sorted = [...ordenados, ...[0, 1, 2].flatMap(g => resto.filter(p => grupo(p) === g))];
     return { ...t, players: sorted, playerCount: sorted.length };
   }).filter(Boolean) as Tournament[];
+}
+
+/** A divisão de outra edição que corresponde a um quadro do Circuito Portugal
+ *  Golf («Sub 14 Masculino»…) — `matchDivision` do Drive (10/12/2026, ela: «a
+ *  edição anterior não está a aparecer… e existiu»). Até 2026 o AQUAPOR não tinha
+ *  quadros: só o torneio de todos (rapazes e raparigas juntos) e, quando a FPG as
+ *  publicava, as «Senhoras». Aí o quadro é esse torneio só com quem nele estaria —
+ *  o sexo e o escalão do quadro (`quadroDoEscalao`: Sub 14 e mais novos, Sub 16,
+ *  Sub 18, os outros +18) —, com os lugares refeitos. O resto casa como sempre. */
+export function divisaoDoQuadro(
+  divs: CircuitDivision[],
+  label: string,
+  escOf: (p: Player, t: Tournament) => string,
+): CircuitDivision | null {
+  const igual = matchDivision(divs, label);
+  if (igual) return igual;
+  const q = quadroDoRotulo(label);
+  if (!q) return null;
+  const base = (q.sexo === "F" ? matchDivision(divs, "Senhoras") : null) ?? matchDivision(divs, "Masculino");
+  const t = base?.results;
+  if (!base || !t) return null;
+  const doSexo = { ...t, players: t.players.filter(p => (p.sex ?? q.sexo) === q.sexo) };
+  const [f] = filterTournByEsc([doSexo], [q.escalao], new Map(), {}, undefined, undefined, p => quadroDoEscalao(escOf(p, t)) ?? "");
+  return f ? { ...base, tabLabel: label, results: f, hasManuel: f.players.some(p => isManuelByName(p.name)) } : null;
 }
 
 /** O mesmo filtro nas entradas da /drive. Divisões que SÃO um escalão (eventos
@@ -400,36 +426,4 @@ export function filterBySub12Series(rows: Sub12Row[], series: Sub12SeriesTab): S
       totalPts:  rankingTotal(fR),
     };
   }).filter(Boolean) as Sub12Row[];
-}
-
-/** Jogadores e torneios de cada série (a sidebar do Ranking Sub-12). */
-export function sub12SeriesCounts(rows: Sub12Row[], series: readonly Sub12SeriesTab[]): Record<string, { players: number; tourns: number }> {
-  const counts: Record<string, { players: number; tourns: number }> = {};
-  for (const s of series) {
-    const sr = filterBySub12Series(rows, s);
-    const tourns = new Set(sr.flatMap(p => p.results.map(r => r.tournKey)));
-    counts[s] = { players: sr.length, tourns: tourns.size };
-  }
-  return counts;
-}
-
-/** Os números do cabeçalho do Ranking Sub-12 (jogadores, rondas, média do melhor SD, melhor gross). */
-export function sub12Kpis(rows: Sub12Row[]): { players: number; rounds: number; bestSD: number | null; best: number | null } {
-  return {
-    players: rows.length,
-    rounds: somaDe(rows, p => p.tourneiosPlayed),
-    bestSD: numAvg(rows.filter(p => p.bestSD != null).map(p => p.bestSD!)),
-    best: rows.reduce<number | null>((best, p) => p.bestGross != null && (best == null || p.bestGross < best) ? p.bestGross : best, null),
-  };
-}
-
-/** Colunas da grelha: os torneios em que os jogadores visíveis jogaram, por data. */
-export function sub12Tournaments(rows: Sub12Row[]): { key: string; short: string; date: string; series: string; dateSort: number }[] {
-  const m = new Map<string, { key: string; short: string; date: string; series: string; dateSort: number }>();
-  for (const row of rows) {
-    for (const r of row.results) {
-      if (!m.has(r.tournKey)) m.set(r.tournKey, { key: r.tournKey, short: r.tournShort, date: r.date, series: r.series, dateSort: r.dateSort });
-    }
-  }
-  return [...m.values()].sort((a, b) => a.dateSort - b.dateSort);
 }

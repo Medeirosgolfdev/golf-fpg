@@ -8,6 +8,7 @@ import type { CircuitEntry } from "../../ui/circuit/types";
 import type { FpgTournamentData } from "../nacional2026Loader";
 import { FEATURED_TOURNAMENTS, buildFeaturedSynthetic } from "../featuredTournaments";
 import { isAquaporSenhoras, mergeDrivePlaceholders, stripEscalaoFromName } from "./driveCircuitData";
+import { serieDriveDoNome } from "../../constants/drivePoints";
 import { todayIso } from "../../utils/format";
 import { isNoCardGross } from "../intlCommon";
 import { classificarPorTotal, temCartao, voltasComCartao } from "../../utils/classificacao";
@@ -26,10 +27,6 @@ export function attachDriveAdmissions(raw: Tournament[], idx: DriveAdmissionsInd
   }
 }
 
-/** Nome FPG de um Drive ou AQUAPOR por jogar — `/chall/` como PREFIXO porque os
- *  nomes longos vêm abreviados em pontos arbitrários ("Drive Chall Tejo-…"). */
-const DRIVE_RE = /\bdrive\s+(tour\b|chall)/i;
-const AQUA_RE = /\baquapor\b/i;
 
 /** Zona Drive pelo nome do torneio. */
 export function inferDriveRegion(name: string): string | null {
@@ -69,11 +66,13 @@ export function buildDriveSource(raw: Tournament[], idx: DriveAdmissionsIndex): 
       const key = `${ad.ccode}/${ad.tcode}`;
       if (have.has(key)) continue;
       const name = ad.name || "";
-      if (!DRIVE_RE.test(name) && !AQUA_RE.test(name)) continue;
+      // Pelo nome (drivePoints.ts): Drive Tour/Challenge e o Circuito Portugal Golf (ex-AQUAPOR).
+      const series = serieDriveDoNome(name);
+      if (!series) continue;
       const ftAuto = {
         ccode: String(ad.ccode),
         tcode: String(ad.tcode),
-        series: (AQUA_RE.test(name) ? "aquapor" : /\bchall/i.test(name) ? "challenge" : "tour") as DriveSeries,
+        series: series as DriveSeries,
         region: inferDriveRegion(name),
       };
       src = [...src, buildFeaturedSynthetic(ftAuto, ad) as unknown as Tournament];

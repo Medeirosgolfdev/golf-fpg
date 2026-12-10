@@ -30,6 +30,8 @@ const path = require("path");
 const { writeJsonAtomic } = require("./lib/atomic-write");
 // Contas: o MESMO ficheiro do site (src/utils/whsCalc.ts → roundDifferential)
 const whs = require("./lib/whs.cjs");
+// Circuito Portugal Golf = o antigo AQUAPOR (2027–): a regra única dos nomes (src/constants/drivePoints.ts).
+const { CPG_NOME_RE } = require("./lib/drive-points.cjs");
 
 const ROOT = path.join(__dirname, "..");
 const DATA_DIR = path.join(ROOT, "public", "data");
@@ -90,7 +92,7 @@ function serieOf(name) {
   const n = name || "";
   if (/Drive\s+Chall\w*/i.test(n)) return "Drive Challenge";
   if (/Drive\s+Tour/i.test(n)) return "Drive Tour";
-  if (/Circuito\s+Aquapor/i.test(n)) return "Aquapor";
+  if (CPG_NOME_RE.test(n)) return "Aquapor";  // a chave de sempre (fpgRanking.ts ordena por ela)
   if (/Campeonato\s+(Nacional|Regional)\s+de\s+(Jovens|Clubes)|Greatgolf|Campeonato\s+Regional\s+de\s+Jovens/i.test(n)) return "Nacional";
   // ⚠ "Júnior"/"Juvenil" no nome ganha sempre ao padrão de Taça — a Taça
   // Yeatman Júnior (23 jogadores, 10 a 20 anos, zero adultos) estava a cair

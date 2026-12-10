@@ -8,7 +8,7 @@ import LoadingState from "./LoadingState";
 import FilterChip from "./FilterChip";
 import { CrossSeasonTable, SortTh as CSortTh } from "./CrossSeasonTable";
 import { isManuel, fmtTP, TournPName, type PlayersDB } from "./tournamentPrimitives";
-import { shortDateSlash, medal, fmtHcp } from "../utils/format";
+import { shortDateSlash, medal, fmtHcp, linkDoTorneioFpg } from "../utils/format";
 import { toneClass } from "../utils/scoreDisplay";
 import { RankingTable, type RankingCol } from "./ranking/RankingPage";
 import { CircuitRankingView, type CircuitRanking, type CircuitRankingContext } from "./circuit/CircuitRanking";
@@ -465,12 +465,10 @@ export function PJARankingView({
                 // Tipografia uniforme: mesma font-size e font-weight nas 3 linhas.
                 // Só a cor distingue hierarquia (título mais escuro; local+data mais muted).
                 // Link para o torneio — base URL depende do tipo:
-                //  - Drive Tour / Aquapor → /drive/torneio/... (estão na DrivePage)
+                //  - Drive e Circuito Portugal Golf (ex-AQUAPOR) → série Drive da /FPG
                 //  - Greatgolf, PJA exclusivos, torneios manuais → /FPG/torneio/...
                 const firstTcode = (tc.tcode || "").split("+")[0];
-                const isDriveOrAquapor = /Drive\s+Tour/i.test(tc.name) || /Circuito\s+Aquapor/i.test(tc.name);
-                const base = isDriveOrAquapor ? "/drive/torneio" : "/FPG/torneio";
-                const href = tc.ccode && firstTcode ? `${base}/${tc.ccode}-${firstTcode}` : null;
+                const href = tc.ccode && firstTcode ? linkDoTorneioFpg(`${tc.ccode}-${firstTcode}`, tc.name) : null;
                 const content = (
                   <>
                     <div className="pja-tc-line u-c-text-1">

@@ -29,6 +29,7 @@ import { temCartao } from "../utils/classificacao";
 import { playerKey } from "../utils/playerKey";
 import { soma, somaDe } from "../utils/mathUtils";
 import { parDosJogados } from "../utils/parJogado";
+import { ehProvaDoDrive } from "../constants/drivePoints";
 
 export function numGross(p: Player): number {
   return typeof p.grossTotal === "string" ? parseInt(p.grossTotal) : (p.grossTotal as number) ?? 999;
@@ -130,14 +131,14 @@ function isDriveSeries(t: Tournament | undefined | null): boolean {
 }
 
 /**
- * True para QUALQUER torneio do circuito Drive/Aquapor (pelo nome). Estes
- * circuitos têm a sua própria página `/drive` e não devem aparecer na `/FPG` —
- * mesmo os que o Manuel jogou (chegam à `/FPG` porque foram scrapeados para
- * pull-torneios). É um filtro de VISUALIZAÇÃO da sidebar da FPGPage: o torneio
- * continua em `displayList` (para deep-links resolverem) e nos ficheiros.
+ * True para QUALQUER torneio do Drive ou do Circuito Portugal Golf (ex-AQUAPOR),
+ * pelo nome (`ehProvaDoDrive`, drivePoints.ts). Estes vivem na série «Drive» da
+ * /FPG (`/FPG/drive`) e não entram nas outras listas da `/FPG` — mesmo os que o
+ * Manuel jogou (chegam aqui porque foram scrapeados para pull-torneios). É um
+ * filtro de VISUALIZAÇÃO: o torneio continua em `displayList` e nos ficheiros.
  */
 export function isDriveOrAquapor(t: Tournament | undefined | null): boolean {
-  return /\b(drive|aquapor)\b/i.test(t?.name || "");
+  return ehProvaDoDrive(t?.name);
 }
 
 /**

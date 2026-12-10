@@ -126,6 +126,12 @@ Output mensal em `public/data/drive-data-YYYY-MM.json` e
 Re-implementação pura Node do antigo `scrape-drive-aquapor-v8.js` (browser
 console). Elimina Playwright wrapper.
 
+**Circuito Portugal Golf (10/12/2026):** o AQUAPOR mudou de nome em 2027. A pesquisa
+procura «aquapor» e «portugal golf» e fica com o que bate `CPG_NOME_RE` (a regra única,
+`scripts/lib/drive-points.cjs`); continua a gravar em `aquapor-data-*`. Cada torneio vem
+em 8 quadros da FPG («… Sub14 H», «… + 18 S»): o escalão de cada um sai do nome
+(`quadroDoCircuito`).
+
 #### `scripts/cleanup-players-json.js`
 Limpeza de `players.json` segundo regras que podem ser combinadas:
 
