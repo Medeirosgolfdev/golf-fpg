@@ -173,6 +173,13 @@
 - **EGR e WAGR são ADITIVOS, nunca subtractivos** (Mariana, 19/09): as duas fontes apagam o que tem mais de ~2 anos (pontos caducam, a ficha EGR só mostra a janela do ranking). Ao regravar eventos ou fichas usar `scripts/lib/merge-aditivo.js` (o que vem actualiza, o que só existia no ficheiro fica, marcado `_mantido`). As fichas EGR refrescam-se todas uma vez por mês (`update-egr.yml`) para nada chegar aos 2 anos sem estar guardado.
 - **Escrever JSON com `writeJsonAtomic`** (`scripts/lib/atomic-write.js`) e usar a
   lib partilhada em scripts novos.
+- **Tarefa ou script local que grava no repo → `scripts/lib/git-publicar.js`** (10/12/2026):
+  `preparar` antes de mexer nos ficheiros e `publicarSoDestes` no fim (CLI para os `.ps1`). Nunca
+  `git commit` no índice partilhado nem `pull --rebase --autostash` — no `C:\golf-fpg` trabalham
+  outras conversas ao mesmo tempo: a tarefa USKids da consola levou as renomeações que outra tinha
+  preparado (`9143872b87`) e o `main` publicado deixou de compilar. O commit faz-se num índice à
+  parte por cima do `origin/main` e vai só ele; o main do PC só avança por fast-forward. Usam-no a
+  tarefa USKids da consola e o `process-draw-inbox.js`. (Os workflows têm o seu: `push-generated.sh`.)
 - **Jogadores seguidos:** o `players.json` é cortado pelo `prune-player-scope.js`
   (tectos de índice por escalão + tags fixas). Repor alguém:
   `prune-player-scope.js --restore <fed>`.

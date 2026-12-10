@@ -6,7 +6,7 @@
 #  Quando aparece nas Transferências um ficheiro gravado pela consola
 #  (scripts/uskids-consola.js: uskids-AAAA-MM-DD-HHMM*.json, ou o nome antigo
 #  uskids-inscritos-…), faz o que até 16/11/2026 se fazia à mão:
-#    1. git pull
+#    1. git fetch e fast-forward do main (nunca rebase nem stash — ver «Git» abaixo)
 #    2. node scripts/fetch-uskids-draws.js   --replay  <ficheiro>   (draws, desde 18/11/2026)
 #       node scripts/fetch-uskids-field.js   --numeros <ficheiro>   (números novos, idem)
 #       node scripts/fetch-uskids-field.js   --replay  <ficheiro>   (inscritos)
@@ -19,7 +19,17 @@
 #    5. arquiva o ficheiro em logs\uskids-consola\ e mostra o resumo
 #  Se os testes ou o build falharem: desfaz os dados, guarda o ficheiro em
 #  logs\uskids-consola\falhou\ e avisa. Se já houver alterações por gravar nos
-#  public/data/uskids-* (alguém a trabalhar no repo), não mexe e tenta depois.
+#  public/data/uskids-* (alguém a trabalhar no repo), ou se os dados USKids do PC não
+#  forem os do GitHub, não mexe e tenta depois (passados 30 min avisa, uma vez).
+#
+#  Git (10/12/2026): nesta pasta trabalham ao mesmo tempo outras conversas do Claude —
+#  ficheiros por gravar, coisas já preparadas no índice, commits locais por enviar. A tarefa
+#  não lhes toca: o commit faz-se num índice À PARTE, por cima do origin/main, só com os
+#  dados USKids, e envia-se esse commit e mais nada. Antes fazia `git commit` no índice de
+#  todos (a 10/12/2026 levou as renomeações que outra conversa tinha preparado e o main
+#  publicado deixou de compilar) e `pull --rebase --autostash` (pode deixar o trabalho
+#  alheio preso no stash). O main do PC só avança por fast-forward. Tudo isto vive em
+#  scripts/lib/git-publicar.js (com testes), o mesmo das outras tarefas que gravam no repo.
 #  Vários ficheiros (um «-parcial» e o final): aplica o mais recente, que tem tudo.
 #  Log: C:\golf-fpg\logs\uskids-consola.log
 #
@@ -184,13 +194,46 @@ New-Item -ItemType Directory -Force -Path $Arq | Out-Null
 
 function Arquivar([string]$destino) {
     New-Item -ItemType Directory -Force -Path $destino | Out-Null
-    foreach ($x in $ficheiros) { Move-Item -LiteralPath $x.FullName -Destination (Join-Path $destino $x.Name) -Force }
+    foreach ($x in $ficheiros) {
+        Move-Item -LiteralPath $x.FullName -Destination (Join-Path $destino $x.Name) -Force
+        Remove-Item -LiteralPath (Join-Path $Arq "espera-$($x.Name).txt") -Force -ErrorAction SilentlyContinue
+    }
 }
 
+# Fica para a próxima passagem (o ficheiro fica nas Transferências). Se já espera há mais de
+# 30 min, avisa — uma vez por ficheiro — para não ficar parado sem ninguém saber porquê.
+function Esperar([string]$motivo) {
+    Log "$motivo — não aplico, tento daqui a pouco."
+    $marca = Join-Path $Arq "espera-$($f.Name).txt"
+    if (((Get-Date) - $f.LastWriteTime).TotalMinutes -ge 30 -and -not (Test-Path -LiteralPath $marca)) {
+        Set-Content -LiteralPath $marca -Value $motivo -Encoding UTF8
+        Aviso ("A recolha USKids ($($f.Name)) está à espera há mais de 30 minutos:`n$motivo.`n`n" +
+            "A tarefa tenta de 10 em 10 minutos e aplica-a sozinha quando isto se resolver. Se continuar, diz ao Claude.") 'Warning'
+    }
+    exit 0
+}
+
+# O git das tarefas: scripts/lib/git-publicar.js (o mesmo do process-draw-inbox.js). Devolve o
+# código de saída (0 pronto/enviado · 2 esperar · 1 erro) e o motivo/erro; o resto vai para o registo.
+function GitPublicar {
+    # O node escreve UTF-8; sem isto os acentos chegavam trocados ao registo («ÔÇª»).
+    $antes = [Console]::OutputEncoding
+    [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
+    try {
+        $saida = @(& node (Join-Path $Repo 'scripts\lib\git-publicar.js') --repo $Repo @args 2>&1 | ForEach-Object { "$_" })
+        $rc = $LASTEXITCODE
+    } finally { [Console]::OutputEncoding = $antes }
+    $motivo = ''
+    foreach ($l in $saida) {
+        if ($l -match '^(ESPERA|ERRO): (.*)$') { $motivo = $Matches[2] }
+        elseif ($l -notmatch '^SHA: ') { Log "git: $l" }
+    }
+    return [pscustomobject]@{ Codigo = $rc; Motivo = $motivo }
+}
+
+$Repetir = $false   # true = a falha é de espera (os dados mudaram no GitHub a meio): o ficheiro fica para a próxima
 try {
     Log "ficheiro: $($f.Name) ($([math]::Round($f.Length / 1KB)) KB)"
-    $sujos = G status --porcelain -- $Dados
-    if ($sujos) { Log "há alterações por gravar nos dados USKids — não mexo, tento daqui a pouco: $($sujos -join '; ')"; exit 0 }
 
     $j = Get-Content -Raw -Encoding UTF8 $f.FullName | ConvertFrom-Json
     $c = Get-Contagens $j
@@ -204,14 +247,12 @@ try {
         exit 0
     }
 
-    # Outra conversa a fazer `git fetch` ao mesmo tempo deixa o FETCH_HEAD com mais de um ramo
-    # («Cannot rebase onto multiple branches», 18/11/2026 14:05): espera e tenta mais duas vezes.
-    foreach ($tentativa in 1..3) {
-        G pull --rebase --autostash -q | ForEach-Object { Log "git: $_" }
-        if ($LASTEXITCODE -eq 0) { break }
-        if ($tentativa -lt 3) { Log "git pull falhou — tento outra vez daqui a 30 s ($tentativa/3)"; Start-Sleep -Seconds 30 }
-    }
-    if ($LASTEXITCODE -ne 0) { throw 'git pull falhou (3 tentativas)' }
+    # Dados USKids sem nada por gravar; trazer o GitHub e avançar o main do PC só por fast-forward.
+    # Os dados da consola aplicam-se por cima dos ficheiros USKids do PC: têm de ser os do GitHub,
+    # senão o commit apagava o que lá entrou entretanto.
+    $prep = GitPublicar preparar @Dados
+    if ($prep.Codigo -eq 2) { Esperar "dados USKids: $($prep.Motivo)" }
+    if ($prep.Codigo -ne 0) { throw "git (preparar): $($prep.Motivo)" }
 
     Push-Location $Repo
     try {
@@ -248,15 +289,14 @@ try {
         & npm.cmd run build *>> $Log
         if ($LASTEXITCODE -ne 0) { throw 'npm run build falhou' }
 
-        G add -- $Dados | Out-Null
-        G commit -q -m "data: USKids pela consola do browser ($($f.Name): draws $nDraw, inscritos $nIns, resultados $nRes, números $nNum)" | ForEach-Object { Log "git: $_" }
-        $ok = $false
-        foreach ($i in 1..3) {
-            G push -q | ForEach-Object { Log "git: $_" }
-            if ($LASTEXITCODE -eq 0) { $ok = $true; break }
-            G pull --rebase --autostash -q | ForEach-Object { Log "git: $_" }
-        }
-        if (-not $ok) { throw 'git push falhou 3 vezes (o commit ficou feito no PC)' }
+        # Commit só dos dados, por cima do origin/main, num índice à parte, e push desse commit e de
+        # mais nada (nem o que outra conversa tenha preparado no índice, nem commits locais por
+        # enviar). Push recusado = o GitHub avançou: refaz por cima. Depois, o main do PC avança
+        # por fast-forward, que traz os dados de volta.
+        $msg = "data: USKids pela consola do browser ($($f.Name): draws $nDraw, inscritos $nIns, resultados $nRes, números $nNum)"
+        $pub = GitPublicar publicar --msg $msg @Dados
+        if ($pub.Codigo -eq 2) { $Repetir = $true; throw "dados USKids: $($pub.Motivo)" }
+        if ($pub.Codigo -ne 0) { throw "git (publicar): $($pub.Motivo)" }
     } finally { Pop-Location }
 
     Log "publicado: draws $nDraw, inscritos $nIns torneios ($nAlt alterações), resultados $nRes torneios, números novos $nNum."
@@ -265,9 +305,11 @@ try {
         "Daqui a uns minutos já se vê em golf-fpg.vercel.app.")
 } catch {
     $msg = $_.Exception.Message
-    Log "ERRO: $msg"
-    # Desfazer os dados (só os USKids) e pôr o ficheiro de lado, para não repetir de 10 em 10 minutos.
+    # Desfazer os dados (só os USKids).
     G checkout -- $Dados | Out-Null
+    if ($Repetir) { Esperar $msg }
+    Log "ERRO: $msg"
+    # Pôr o ficheiro de lado, para não repetir de 10 em 10 minutos.
     Arquivar (Join-Path $Arq 'falhou')
     Aviso ("A recolha USKids NÃO foi publicada: $msg.`n`nO ficheiro ficou em $Arq\falhou\ e o registo em $Log.`nDiz ao Claude para ver.") 'Warning'
     exit 1
