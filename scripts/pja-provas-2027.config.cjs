@@ -23,6 +23,11 @@ const UP = "https://competicoes.fpg.pt/wp-content/uploads/";
 // Regulamentos dos rankings (não das provas). Cópias em Golfe\Arquivo_GOLF7 (para se ver o que muda).
 const RN_REG = { url: UP + "2026/12/Ranking-Nacional-BPI-2027.pdf", rotulo: "Regulamento do Ranking Nacional BPI 2027 (03/12/2026)" };
 const CPG_REG = { url: UP + "2026/12/Regulamento-do-Circuito-Portugal_Golf_2027.pdf", rotulo: "Regulamento do Ranking do Circuito Portugal Golf 2027 (03/12/2026)" };
+// Calendário Geral FPG 2027, actualizado a 09/12/2026 (cópia em Golfe\Arquivo_GOLF\2027): o link das
+// provas que ainda não têm página na FPG.
+const CAL_0912 = UP + "2026/12/Calendario-Geral-Oficial_09_12_26.pdf";
+const CAL_0912_ROTULO = "Calendário Geral FPG 2027 (09/12/2026) — a página da prova ainda não existe";
+const WAGR_0912 = "Calendário Geral FPG 2027 (actualizado a 09/12/2026): torneio assinalado «*WAGR»";
 
 /** Níveis do Ranking Nacional BPI 2027 (regulamento de 03/12/2026): a linha que vai nas regras de cada prova. */
 const RN_NIVEIS = {
@@ -65,6 +70,7 @@ const CIRCUITOS = {
       "É obrigatório ter a quota da FPG em dia e o Exame Médico-Desportivo válido.",
       "Ranking por região: cada jogador conta numa só região (a escolha faz-se até 1 de Fevereiro de 2027; sem escolha, conta a região do clube). A Final Nacional junta os 15 primeiros de cada região com pelo menos 3 torneios.",
       "Os jogadores «RIO» (assim nos Termos) contam no ranking da região da morada registada na FPG; o pedido para mudar de região tem de levar comprovativo de morada.",
+      "Calendário Geral FPG 2027 de 09/12/2026: ainda sem data o 6.º torneio Sul (Amendoeira, a confirmar), os 4 torneios da Madeira e os 4 da Terceira; a Final do circuito é a 23 e 24 de Outubro de 2027, em Oeiras Green Valley.",
     ],
     marcas: { sub12m: "Vermelhas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
     marcasFonte: "Termos de Competição 2027",
@@ -103,29 +109,31 @@ const CIRCUITOS = {
     links: [CPG_REG, RN_REG],
     nivel: "B",
     nivelNota: "No Ranking Nacional conta a classificação geral do circuito, sem os escalões Sub 14 (não cada torneio, como em 2026).",
-    quem: "O regulamento de 2027 ainda não foi publicado. No 1.º torneio (Morgado do Reguengo) a FPG abriu classificações Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas. Em 2026 (Circuito AQUAPOR) o circuito era aberto a amadores com VAC-F até 82,0.",
-    classificacoes: "No 1.º torneio: Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas (códigos das provas na FPG); nos outros ainda não foram publicadas.",
-    formato: "Em 2026: 36 buracos em stroke play, 18 por dia.",
-    preco: "Em 2026: 35 € até aos 24 anos · 70 € a partir dos 25.",
-    precoCurto: "35 € (2026)",
-    inscricao: "Online, na página da prova na FPG. Em 2026 fechavam na segunda-feira da semana da prova, às 12:00, e pagava-se até às 12:00 de quarta-feira.",
+    // Termos do 1.º torneio, publicados a 07/12/2026; os dos outros torneios ainda não saíram.
+    quem: "Termos do 1.º torneio (07/12/2026; os dos outros ainda não foram publicados): amadores filiados na FPG, com a quota em dia e o exame médico-desportivo válido. Sub 14 — nascidos a partir de 2013, VAC-F até 86,9 (rapazes) e 89,9 (raparigas); Sub 16 — nascidos em 2011 e 2012, até 84,9 e 87,9; Sub 18 — nascidos em 2009 e 2010, até 82,9 e 85,9; +18 — nascidos antes de 2009, até 80,9 (homens) e 83,9 (senhoras). No Sub 14 (e nas raparigas Sub 16), quem é admitido no circuito continua elegível, seja qual for o VAC-F de cada torneio.",
+    classificacoes: "Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas. Prémios ao 1.º e ao 2.º gross de cada escalão, masculino e feminino (Termos do 1.º torneio).",
+    formato: "Termos do 1.º torneio: 36 buracos em stroke play, 18 por dia.",
+    preco: "Termos do 1.º torneio: 35 € até aos 18 anos · 55 € dos 19 aos 24 · 80 € a partir dos 25 (em 2026: 35 € até aos 24 e 70 € a partir dos 25).",
+    precoCurto: "35 € (Sub 18)",
+    inscricao: "Só pelo formulário online da página da prova no portal da FPG. No 1.º torneio fecham na segunda-feira da semana da prova, às 12:00, e paga-se por referência Multibanco (Área do Jogador) até às 12:00 de quarta-feira; sem pagamento, a inscrição é cancelada.",
     regras: [
-      "Ranking do circuito 2027 (regulamento de 03/12/2026): contam os 5 torneios e a Final, por escalão. Torneios: 25 pontos ao 1.º, 17 ao 2.º, 10 ao 3.º, 8, 7, 6, 5, 4, 4 e 3 ao 10.º; Final: 50, 33, 19, 15, 13, 11, 9, 8, 7 e 6. Prémios para os três primeiros do ranking gross. O calendário da FPG tem 6 torneios; o regulamento lista 5 e a Final.",
-      "Em 2026 havia vagas reservadas a 2 homens e 2 senhoras dos Açores e a 2 homens e 2 senhoras da Madeira, para quem tem clube de filiação e residência na região, por ordem de VAC-F.",
-      "Em 2026 o field era de 78 a 96 jogadores (metade homens, metade senhoras); com mais inscritos, saíam os VAC-F mais altos.",
-      "Em 2026 ficavam impedidos os jogadores que não devolveram o cartão ou faltaram sem justificação num torneio anterior do circuito.",
+      "Ranking do circuito 2027 (regulamento de 03/12/2026): contam os 5 torneios e a Final, por escalão. Torneios: 25 pontos ao 1.º, 17 ao 2.º, 10 ao 3.º, 8, 7, 6, 5, 4, 4 e 3 ao 10.º; Final: 50, 33, 19, 15, 13, 11, 9, 8, 7 e 6. Prémios para os três primeiros do ranking gross. Os 48 primeiros do ranking (6 rapazes e 6 raparigas por escalão) vão à Final, no Belas Clube de Campo, a 20 e 21 de Novembro de 2027 — o 6.º do calendário da FPG (Termos do 1.º torneio). No ranking não há desempates: os pontos dos lugares empatados somam-se e dividem-se.",
+      "Termos do 1.º torneio: 72 jogadores, 18 por escalão (9 rapazes e 9 raparigas); com mais inscritos, saem os VAC-F mais altos. Vagas de um sexo que sobrem passam ao outro, no mesmo escalão; depois, à lista de espera, por VAC-F e sem olhar ao escalão. Cada escalão precisa de pelo menos 3 jogadores no tee.",
+      "Vagas reservadas a 2 rapazes e 2 raparigas dos Açores e a 2 rapazes e 2 raparigas da Madeira, de qualquer escalão, com clube de filiação e residência fiscal na região, por ordem crescente de VAC-F (Termos do 1.º torneio).",
+      "A FPG pode admitir directamente até 6 jogadores fora do VAC-F, com índice de handicap até 16,0. Ficam impedidos os jogadores que não devolveram o resultado ou faltaram sem justificação num torneio anterior do circuito.",
+      "Sem caddies no Sub 14 (Termos do 1.º torneio).",
     ],
     voltas: 2,
-    voltasFonte: "como em 2026",
-    // O regulamento de 2027 ainda não saiu e o de 2026 não diz as marcas. Nunca as de
-    // outro circuito (ela, 30/11/2026: «onde é que tiraste a info que vai ser das
-    // vermelhas e das amarelas»): as que os rapazes jogaram no próprio circuito em 2026
-    // (AQUAPOR), lidas nos cartões — ela, 07/12/2026: «porquê é que há campos que estão
-    // sem marcas? … Temos isso tudo».
-    marcas: null,
-    observadoCircuito: { nome: "Circuito AQUAPOR", re: "aquapor", ano: 2026, ficheiros: "^aquapor-data-\\d{4}-\\d{2}\\.json$" },
-    marcasFonte: "Por confirmar: o regulamento de 2027 ainda não foi publicado e o de 2026 não indicava as marcas",
-    marcasFonteCurta: "Marcas por confirmar",
+    voltasFonte: "Termos do 1.º torneio",
+    // Marcas: até 10/12/2026 eram as que os rapazes jogaram no próprio circuito em 2026
+    // (AQUAPOR, Brancas em todos os escalões, lidas nos cartões — ela, 07/12/2026). Os Termos
+    // do 1.º torneio de 2027 (07/12/2026) põem o Sub 14 mais curto (5760 m = Amarelas do
+    // Morgado) — ela, 10/12/2026: «está visto que os tees para os sub14 são outros, de acordo
+    // com os termos da competição». Nos torneios cujos Termos ainda não saíram: as cores do
+    // 1.º, ditas como prováveis. Nunca as de outro circuito (ela, 30/11/2026).
+    marcas: { sub12m: "Amarelas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcasFonte: "Prováveis: as cores do 1.º torneio de 2027, cujos Termos (07/12/2026) dão, no Morgado, Sub 14 — rapazes 5760 m (Amarelas), raparigas 4850 m (Vermelhas); Sub 16, Sub 18 e +18 — rapazes 6400 m (Brancas), raparigas 5500 m (Azuis). Aqui, as marcas com o mesmo nome neste campo; a confirmar nos Termos deste torneio. Em 2026 (AQUAPOR) os rapazes de todos os escalões jogaram das Brancas",
+    marcasFonteCurta: "Prováveis (como no 1.º torneio de 2027)",
   },
   rn: {
     nome: "Ranking Nacional",
@@ -209,21 +217,46 @@ const CIRCUITOS = {
 const MARCAS_MORGADO_PJT = { sub12m: "Azuis", sub14m: "Azuis", sub16m: "Brancas", sub18m: "Brancas", sub12f: "Azuis", sub14f: "Azuis", sub16f: "Azuis", sub18f: "Azuis" };
 
 const PROVAS = [
-  // ── Drive Tour 2027 (o que a FPG publicou até 04/12/2026: os mesmos 10 desde 30/11) ──
+  // ── Drive Tour 2027 ──
+  // Os 10 com página na FPG (desde 30/11) e, pelo Calendário Geral de 09/12/2026, mais 5 e a Final,
+  // ainda sem página (o link é o calendário). Sem data nesse calendário: 6.º Sul (Amendoeira, TBC),
+  // os 4 da Madeira e os 4 da Terceira — ficam de fora até terem data. Os três 4.ºs (04–06/06) estão
+  // marcados «*WAGR» no calendário.
+  { circ: "dt", nome: "1.º Torneio Drive Tour Sul", ini: "2027-01-16", fim: "2027-01-16", campo: null, local: "Vilamoura (campo por confirmar)", regiao: "Sul", link: CAL_0912, linkRotulo: CAL_0912_ROTULO,
+    aviso: "Só no Calendário Geral da FPG de 09/12/2026, como «Vilamoura (TBC)»: Vilamoura tem vários campos e a página da prova ainda não existe." },
   { circ: "dt", nome: "1.º Torneio Drive Tour Tejo", ini: "2027-01-17", fim: "2027-01-17", campo: "montado", local: "Montado Golf Resort", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-montado-golf-resort/" },
+  { circ: "dt", nome: "1.º Torneio Drive Tour Norte", ini: "2027-01-17", fim: "2027-01-17", campo: "oporto", local: "Oporto GC (a confirmar)", regiao: "Norte", link: CAL_0912, linkRotulo: CAL_0912_ROTULO,
+    aviso: "Só no Calendário Geral da FPG de 09/12/2026, com o campo «Oporto GC (TBC)»; a página da prova ainda não existe." },
   { circ: "dt", nome: "2.º Torneio Drive Tour Sul", ini: "2027-02-06", fim: "2027-02-06", campo: "quinta-do-vale", local: "Quinta do Vale", regiao: "Sul", link: FPG + "2o-torneio-drive-tour-sul-quinta-do-vale/" },
   { circ: "dt", nome: "2.º Torneio Drive Tour Tejo", ini: "2027-03-07", fim: "2027-03-07", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-oeiras-green-valley/" },
   { circ: "dt", nome: "3.º Torneio Drive Tour Sul", ini: "2027-03-27", fim: "2027-03-27", campo: "penina-resort-course", local: "Penina Resort Course", regiao: "Sul", link: FPG + "1o-torneio-drive-tour-tejo-penina-resort-course/" },
   { circ: "dt", nome: "2.º Torneio Drive Tour Norte", ini: "2027-03-30", fim: "2027-03-30", campo: "miramar", local: "CG Miramar", regiao: "Norte", link: FPG + "2o-torneio-drive-tour-tejo-cg-miramar/" },
   { circ: "dt", nome: "3.º Torneio Drive Tour Tejo", ini: "2027-04-03", fim: "2027-04-04", campo: "campo-real", local: "Dolce Campo Real", regiao: "Tejo", link: FPG + "3o-torneio-drive-tour-tejo-dolce-campo-real/" },
   { circ: "dt", nome: "3.º Torneio Drive Tour Norte", ini: "2027-04-03", fim: "2027-04-04", campo: "vidago-palace", local: "Vidago Palace", regiao: "Norte", link: FPG + "3o-torneio-drive-tour-tejo-vidago-palace/" },
-  { circ: "dt", nome: "4.º Torneio Drive Tour Tejo", ini: "2027-06-04", fim: "2027-06-06", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "4o-torneio-drive-tour-tejo-oeiras-green-valley/" },
+  { circ: "dt", nome: "4.º Torneio Drive Tour Sul", ini: "2027-06-04", fim: "2027-06-06", campo: null, local: "Vilamoura (campo por confirmar)", regiao: "Sul", link: CAL_0912, linkRotulo: CAL_0912_ROTULO, wagr: true, wagrFonte: WAGR_0912,
+    aviso: "Só no Calendário Geral da FPG de 09/12/2026, como «Vilamoura (TBC)»: Vilamoura tem vários campos e a página da prova ainda não existe." },
+  { circ: "dt", nome: "4.º Torneio Drive Tour Tejo", ini: "2027-06-04", fim: "2027-06-06", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "4o-torneio-drive-tour-tejo-oeiras-green-valley/", wagr: true, wagrFonte: WAGR_0912 },
+  { circ: "dt", nome: "4.º Torneio Drive Tour Norte", ini: "2027-06-04", fim: "2027-06-06", campo: "vale-pisao", local: "Vale Pisão (a confirmar)", regiao: "Norte", link: CAL_0912, linkRotulo: CAL_0912_ROTULO, wagr: true, wagrFonte: WAGR_0912,
+    aviso: "Só no Calendário Geral da FPG de 09/12/2026, com o campo «Vale Pisão (TBC)»; a página da prova ainda não existe." },
   { circ: "dt", nome: "5.º Torneio Drive Tour Sul", ini: "2027-08-04", fim: "2027-08-05", campo: "boavista", local: "Boavista", regiao: "Sul", link: FPG + "5o-torneio-drive-tour-boavista/" },
   { circ: "dt", nome: "5.º Torneio Drive Tour Tejo", ini: "2027-09-03", fim: "2027-09-04", campo: "quinta-do-peru", local: "Quinta do Peru", regiao: "Tejo", link: FPG + "5o-torneio-drive-tour-tejo-quinta-do-peru/" },
+  { circ: "dt", nome: "5.º Torneio Drive Tour Norte", ini: "2027-09-25", fim: "2027-09-26", campo: "amarante", local: "Amarante (a confirmar)", regiao: "Norte", link: CAL_0912, linkRotulo: CAL_0912_ROTULO,
+    aviso: "Só no Calendário Geral da FPG de 09/12/2026, com o campo «Amarante (TBC)»; a página da prova ainda não existe." },
+  { circ: "dt", nome: "Final do Circuito Drive Tour", ini: "2027-10-23", fim: "2027-10-24", campo: "ncourse-105-1", local: "Oeiras Green Valley", link: CAL_0912, linkRotulo: CAL_0912_ROTULO,
+    aviso: "Só no Calendário Geral da FPG de 09/12/2026; a página da prova ainda não existe. Jogam os 15 primeiros de cada região com pelo menos 3 torneios (Termos 2027)." },
 
   // ── Circuito Portugal Golf (ex-AQUAPOR) ──
+  // Termos de Competição publicados a 07/12/2026 (cópia em Golfe\Arquivo_GOLF\2027). Dão os
+  // metros de cada escalão, não a cor: a cor é a marca do Morgado com esses metros.
   { circ: "cpg", nome: "1.º Torneio do Circuito Portugal Golf", ini: "2027-01-09", fim: "2027-01-10", campo: "morgado-golf", local: "Morgado do Reguengo", link: FPG + "1o-torneio-do-circuito-portugal-golfe-morgado-do-reguengo/",
-    ref2026: { url: UP + "2025/09/1o-Torneio-do-Circuito-AQUAPOR-2026.pdf", rotulo: "Termos 2026 (AQUAPOR, Morgado)" }, anterior: "aquapor|circuito portugal" },
+    regulamento: { url: UP + "2026/07/1-Torneio-Circuito-Portugal-Golf.pdf", rotulo: "Termos de Competição do 1.º Torneio (07/12/2026)", ano: 2027 },
+    formato: "36 buracos em stroke play, 18 por dia.",
+    voltasFonte: "Termos de Competição",
+    inscricao: "Só pelo formulário online da página da prova no portal da FPG, até às 12:00 de segunda-feira, 4 de Janeiro de 2027; conta o VAC-F nessa hora. A referência Multibanco aparece na Área do Jogador (my.fpg.pt → Documentos → Docum. Pagamentos) a partir das 12:00 de 4 de Janeiro e paga-se até às 12:00 de 6 de Janeiro; sem pagamento, a inscrição é cancelada.",
+    marcas: { sub12m: "Amarelas", sub12f: "Vermelhas", sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcasFonte: "Termos de Competição do 1.º Torneio (07/12/2026), que dão os metros: Sub 14 — rapazes 5760 m, raparigas 4850 m; Sub 16, Sub 18 e +18 — rapazes 6400 m, raparigas 5500 m (a Comissão Técnica pode alterá-los). A cor é a marca do Morgado com esses metros: Amarelas 5760 m, Vermelhas 4806 m, Brancas 6412 m, Azuis 5521 m. Quem tem idade de Sub 12 joga no Sub 14",
+    marcasFonteCurta: "Metros dos Termos de 2027",
+    anterior: "aquapor|circuito portugal" },
   { circ: "cpg", nome: "2.º Torneio do Circuito Portugal Golf", ini: "2027-02-20", fim: "2027-02-21", campo: "quinta-do-peru", local: "Quinta do Peru", link: FPG + "1o-torneio-do-circuito-portugal-golfe-morgado-do-reguengo-2/",
     ref2026: { url: UP + "2025/09/2o-Torneio-do-Circuito-AQUAPOR-2026-1.pdf", rotulo: "Termos 2026 (AQUAPOR, Quinta do Peru)" }, anterior: "aquapor|circuito portugal" },
   { circ: "cpg", nome: "3.º Torneio do Circuito Portugal Golf", ini: "2027-04-17", fim: "2027-04-18", campo: "oporto", local: "Oporto GC", link: FPG + "3o-torneio-do-circuito-portugal-golfe-oporto/",
@@ -234,6 +267,7 @@ const PROVAS = [
     aviso: "O calendário da FPG diz «Penina» e o título da página da prova diz «Penina Resort». A Penina tem dois campos de 18 buracos; aqui mostra-se o campo principal (Championship) até a FPG confirmar.",
     ref2026: { url: UP + "2025/09/1o-Torneio-do-Circuito-AQUAPOR-2026.pdf", rotulo: "Termos 2026 do circuito (AQUAPOR, Morgado)" }, anterior: "aquapor|circuito portugal" },
   { circ: "cpg", nome: "6.º Torneio do Circuito Portugal Golf", ini: "2027-11-20", fim: "2027-11-21", campo: "belas", local: "Belas Clube de Campo", link: FPG + "6o-torneio-do-circuito-portugal-golfe-belas/",
+    aviso: "Os Termos do 1.º torneio (07/12/2026) marcam para o Belas Clube de Campo, a 20 e 21 de Novembro de 2027, a Final do circuito, só para os 48 primeiros do ranking: 6 rapazes e 6 raparigas por escalão.",
     ref2026: { url: UP + "2025/09/6o-Torneio-do-Circuito-AQUAPOR-2026-2.pdf", rotulo: "Termos 2026 (AQUAPOR, Belas)" }, anterior: "aquapor|circuito portugal" },
 
   // ── Torneios do Ranking Nacional (* elegível WAGR) ──

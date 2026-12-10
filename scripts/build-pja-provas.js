@@ -544,34 +544,6 @@ async function montar() {
   const idx = indiceDeMarcas(campos);
   const { dif, refs, obs } = juntarProvas(torneios, idx, sexoDe, anteriores);
 
-  // Circuitos cujas marcas se lêem nos cartões do ano anterior (`observadoCircuito`):
-  // por campo e, somando todos os torneios, por escalão.
-  const obsCircuito = {};
-  for (const [ck, c] of Object.entries(CIRCUITOS)) {
-    const oc = c.observadoCircuito;
-    if (!oc) continue;
-    const re = new RegExp(oc.re, "i");
-    const ts = torneios.slice();
-    const ja = new Set(ts.map((t) => (t.ccode || "?") + "/" + t.tcode + "/" + t.date));
-    for (const f of fs.readdirSync(DATA).filter((x) => new RegExp(oc.ficheiros).test(x)).sort()) {
-      const d = lerJson(path.join(DATA, f), ilegiveis);
-      for (const t of (d && d.tournaments) || []) {
-        const k = (t.ccode || "?") + "/" + t.tcode + "/" + t.date;
-        if (!ja.has(k)) { ja.add(k); ts.push(t); }
-      }
-    }
-    if (ilegiveis.length) throw new Error("ficheiros ilegíveis — nada gravado:\n  " + ilegiveis.join("\n  "));
-    const sel = ts.filter((t) => re.test(String(t.name || "")) && String(t.date || "").startsWith(String(oc.ano)));
-    const porCampo = marcasPorEscalao(sel, idxTodos, sexoDe, nascDe);
-    const todos = {};
-    for (const porAno of Object.values(porCampo)) {
-      for (const [e, o] of Object.entries((porAno[oc.ano] || { esc: {} }).esc)) {
-        for (const [tee, n] of Object.entries(o)) (todos[e] ||= {})[tee] = (todos[e][tee] || 0) + n;
-      }
-    }
-    if (!Object.keys(todos).length) throw new Error("sem voltas casadas do " + oc.nome + " " + oc.ano + " (" + sel.length + " provas)");
-    obsCircuito[ck] = { ano: oc.ano, porCampo, todos };
-  }
 
   // Dados por campo: dificuldade, referências, jogadores do PJA
   for (const [key, c] of Object.entries(campos)) {
@@ -731,23 +703,6 @@ async function montar() {
         marcasFonte = `Como na edição de ${anterior.ano}, pelos cartões: os rapazes jogam com os homens (a confirmar no regulamento de 2027)`;
         marcasFonteCurta = `Marcas da edição de ${anterior.ano}`;
       }
-    } else if (circ.observadoCircuito && campo) {
-      // As marcas que os rapazes de cada escalão jogaram no circuito no ano anterior (cartões): as
-      // deste campo, se lá se jogou; senão, as mais jogadas em todos os torneios do circuito.
-      const oc = obsCircuito[p.circ];
-      const doCampo = oc.porCampo[p.campo] && oc.porCampo[p.campo][oc.ano];
-      for (const k of KEYS) {
-        const e = k.slice(0, -1);
-        const o = k.endsWith("m") ? ((doCampo && doCampo.esc[e]) || oc.todos[e]) : null;
-        if (!o) { marcas[k] = null; continue; }
-        const [tee, n] = Object.entries(o).sort((x, y) => y[1] - x[1])[0];
-        marcas[k] = { ...marcaNoCampo(campo, tee, "M"), n };
-      }
-      const tees = [...new Set(Object.values(oc.todos).map((o) => Object.entries(o).sort((x, y) => y[1] - x[1])[0][0]))];
-      marcasFonte = `Marcas que os rapazes de cada escalão jogaram no ${circ.observadoCircuito.nome} ${oc.ano}, lidas nos cartões` +
-        (doCampo ? `, no torneio deste campo` : ` (neste campo não houve torneio do circuito em ${oc.ano}: as mais jogadas no circuito)`) +
-        (tees.length === 1 ? `; em ${oc.ano} os rapazes jogaram das ${tees[0]} em todos os torneios` : "") + `. A confirmar no regulamento de 2027`;
-      marcasFonteCurta = `Marcas jogadas em ${oc.ano}` + (doCampo ? "" : " no circuito");
     } else {
       for (const k of KEYS) marcas[k] = null;
     }
