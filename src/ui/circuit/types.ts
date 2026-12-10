@@ -466,6 +466,10 @@ export interface CircuitConfig {
   /** Ordem da barra lateral: "desc" (mais recente primeiro, default) ou "asc"
    *  (o mais próximo primeiro — torneios por disputar). */
   sidebarOrder?: "asc" | "desc";
+  /** Entradas que o shell nunca abre por omissão (ao aterrar sem torneio no URL).
+   *  No «Todos» da /FPG, as provas do Drive: abrem no separador Drive, e abrir uma
+   *  por ser a mais recente levava a /FPG para lá sozinha (10/12/2026). */
+  foraDoDefault?: (e: CircuitEntry) => boolean;
   /** Séries (grouping "series-year") com a ordem ao contrário da `sidebarOrder`
    *  — ex.: no Kids 2 os «Próximos» do mais próximo para o mais longe e os
    *  passados do mais recente para trás. */

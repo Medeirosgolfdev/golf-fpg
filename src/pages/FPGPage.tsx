@@ -190,10 +190,9 @@ function Content() {
     [jovensTournaments, tournaments]
   );
 
-  /** Lista que alimenta o tab "Todos": pull-torneios + clubes + jovens, UMA
-   *  entrada por torneio (ver dedupDisplayTournaments). O Drive e o Circuito
-   *  Portugal Golf NÃO entram — são a série Drive (/FPG/drive); pjaExtraTournaments
-   *  só serve o Ranking PJA. */
+  /** pull-torneios + clubes + jovens, UMA entrada por torneio (ver
+   *  dedupDisplayTournaments). As provas do Drive e do Circuito Portugal Golf que
+   *  aqui vêm (as que os seguidos jogaram) só entram no «Todos» (`todosList`). */
   const displayList = useMemo(
     () => buildDisplayList(separarPeloTcodeReal(dedupDisplayTournaments(tournaments, jovensTournaments))),
     [tournaments, jovensTournaments]
@@ -239,18 +238,31 @@ function Content() {
   // Event-groups globais — os mesmos torneios agrupados por (date+ccode) com
   // nome simplificado e split por Jaccard<0.5. Usado pelos tabs "Todos",
   // "Santo" e "PJA" para mostrar 1 linha por evento físico (não 1 por tcode).
+  // «Todos» = todas as séries, também o Drive e o Circuito Portugal Golf (10/12/2026,
+  // ela: «em todos não estão a aparecer os drives»): os que vêm nos ficheiros da /FPG
+  // (os que os seguidos jogaram, de qualquer ano) e os de 2026 em diante que a /FPG
+  // já carrega para o Ranking PJA (pjaExtraTournaments). Abrem no separador Drive —
+  // uma só versão de cada prova, com a Época e os quadros juntos: o item da lista
+  // liga para lá, um deep-link também (tkeyDriveTarget), e nunca abrem por omissão
+  // (`foraDoDefault`). Os torneios de clubes em MATCH PLAY vivem na vista
+  // /FPG/clubes (um deep-link para eles passa para lá — ver tkeyToClubes) — não
+  // fazem sentido na lista strokeplay "Todos".
+  const todosList = useMemo(() => {
+    const chave = (t: Tournament) => `${t.ccode}-${t.tcode}-${String(t.date ?? "").slice(0, 4)}`;
+    const ja = new Set(displayList.map(chave));
+    return [
+      ...displayList.filter(t => !isClubesMatchPlay(t)),
+      ...pjaExtraTournaments.filter(t => !ja.has(chave(t))),
+    ];
+  }, [displayList, pjaExtraTournaments]);
   const allEventGroups = useMemo(
-    // Drive e Circuito Portugal Golf NÃO aparecem nestas listas (são a série
-    // «Drive», /FPG/drive). E os
-    // torneios de clubes em MATCH PLAY vivem na vista /FPG/clubes (um deep-link
-    // para eles passa para lá — ver tkeyToClubes) — não fazem sentido na lista
-    // strokeplay "Todos".
-    () => buildEventGroups(
-      displayList.filter(t =>
-        !isDriveOrAquapor(t) && !isClubesMatchPlay(t)),
-      { mergeEditions: true },
-    ),
-    [displayList]
+    () => buildEventGroups(todosList, { mergeEditions: true }),
+    [todosList]
+  );
+  /** Grupos do «Todos» que são provas do Drive: abrem no separador Drive. */
+  const gruposDoDrive = useMemo(
+    () => new Set(allEventGroups.filter(g => g.entries.every(isDriveOrAquapor)).map(g => g.key)),
+    [allEventGroups]
   );
 
   // Lista PJA (modo circuito) — apenas torneios com "PJA" no nome ou
@@ -395,15 +407,19 @@ function Content() {
   // nos drive-data mensais, ou chega pelas inscrições — os quadros do Circuito que
   // a /provas liga —, e não entra nas listas daqui) → a série Drive, onde ele vive.
   const tkeyDriveTarget = useMemo(() => {
-    if (!params.tkey || shellSel.id) return null;
+    if (!params.tkey) return null;
+    // Aberto no «Todos» mas é uma prova do Drive → o separador Drive.
+    const doDrive = !!shellSel.id && seriesFilter === "" && gruposDoDrive.has(shellSel.id);
+    if (shellSel.id && !doDrive) return null;
     const p = parseTournKey(params.tkey);
     if (!p) return null;
+    if (doDrive) return tournamentUrl("drive", p.ccode, p.tcode);
     const casa = (t: Tournament) => t.ccode === p.ccode && String(t.tcode ?? "").split("+").includes(p.tcode);
     const hit = pjaExtraTournaments.some(casa)
       || jovensTournaments.some(t => casa(t) && isDriveOrAquapor(t))
       || tournaments.some(t => casa(t) && isDriveOrAquapor(t));
     return hit ? tournamentUrl("drive", p.ccode, p.tcode) : null;
-  }, [params.tkey, shellSel.id, pjaExtraTournaments, jovensTournaments, tournaments]);
+  }, [params.tkey, shellSel.id, seriesFilter, gruposDoDrive, pjaExtraTournaments, jovensTournaments, tournaments]);
 
   // ⚠ Deep-link por resolver: os torneios chegam em lotes (jovens e drives
   // mensais, pequenos, costumam chegar ANTES dos pull-torneios). Com
@@ -423,8 +439,8 @@ function Content() {
   // que a vista aberta acabe de carregar.
   const tkeyToClubes = tkeyClubesHit && (
     isClubesMatchPlay(parseTournKey(params.tkey!) ?? {}) || (!loading && jovensLoaded && pjaExtraReady));
-  const tkeyPending = !isClubesView && !!params.tkey && !shellSel.id
-    && (loading || !jovensLoaded || !pjaExtraReady || !!tkeyDriveTarget || tkeyClubesHit);
+  const tkeyPending = !isClubesView && !!params.tkey && (!!tkeyDriveTarget || (!shellSel.id
+    && (loading || !jovensLoaded || !pjaExtraReady || tkeyClubesHit)));
 
   useEffect(() => {
     if (tkeyToClubes) setSeriesFilter("clubes");
@@ -459,6 +475,7 @@ function Content() {
   const shellConfig: CircuitConfig = isClubesView ? CLUBES_CONFIG : {
     ...FPG_CONFIG,
     grouping: seriesFilter === "" ? "month-year" : "year",
+    ...(seriesFilter === "" ? { foraDoDefault: (e: CircuitEntry) => gruposDoDrive.has(e.id) } : {}),
     escalaoSource: "fpg",
     title: seriesFilter === "santo" ? "⛳ Santo da Serra"
       : seriesFilter === "" ? "🇵🇹 FPG — Todos"
@@ -494,6 +511,11 @@ function Content() {
         }
         const g = shellGroups.find(gr => gr.key === entry.id);
         if (!g) return null;
+        // Prova do Drive no «Todos»: o item leva ao separador Drive.
+        if (seriesFilter === "" && gruposDoDrive.has(g.key)) {
+          const drive = tournamentUrl("drive", g.entries[0]?.ccode, String(g.entries[0]?.tcode ?? "").split("+")[0]);
+          return renderSidebarItem(g, { onClick: () => navigate(drive), href: drive, isActive: false });
+        }
         const href = tournHref(g.entries[0]?.ccode, g.entries[0]?.tcode);
         const jg = isJovensView ? jovensGroups.find(gr => gr.key === entry.id) : undefined;
         return jg

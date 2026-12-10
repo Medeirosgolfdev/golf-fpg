@@ -133,9 +133,9 @@ function isDriveSeries(t: Tournament | undefined | null): boolean {
 /**
  * True para QUALQUER torneio do Drive ou do Circuito Portugal Golf (ex-AQUAPOR),
  * pelo nome (`ehProvaDoDrive`, drivePoints.ts). Estes vivem na série «Drive» da
- * /FPG (`/FPG/drive`) e não entram nas outras listas da `/FPG` — mesmo os que o
- * Manuel jogou (chegam aqui porque foram scrapeados para pull-torneios). É um
- * filtro de VISUALIZAÇÃO: o torneio continua em `displayList` e nos ficheiros.
+ * /FPG (`/FPG/drive`): não entram em Jovens, STO nem PJA, e no «Todos» aparecem
+ * mas abrem no separador Drive (10/12/2026). É um filtro de VISUALIZAÇÃO: o
+ * torneio continua em `displayList` e nos ficheiros.
  */
 export function isDriveOrAquapor(t: Tournament | undefined | null): boolean {
   return ehProvaDoDrive(t?.name);

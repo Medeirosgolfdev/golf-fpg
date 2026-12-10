@@ -80,6 +80,16 @@
 > ficou, agora pelo `seasonRender` do CircuitConfig. O Ranking Sub-12 da /FPG
 > (`/FPG/rankingSub12`, fora da barra desde 23/11) é outro e não mudou.
 >
+> **No «Todos» da /FPG também aparecem as provas do Drive** (10/12/2026, ela: «em todos não estão
+> a aparecer os drives»; escolheu ela: abrem no separador Drive, de 2026 em diante). Entram as que
+> vêm nos ficheiros da /FPG (as que os seguidos jogaram, de qualquer ano) e as de 2026 em diante que
+> a /FPG já carrega para o Ranking PJA (`pjaExtraTournaments`) — `todosList` na FPGPage, sem carregar
+> mais nada. Cada uma abre no separador Drive (uma só versão da prova): o item da lista liga para lá
+> (`gruposDoDrive`), um `/FPG/torneio/…` também (`tkeyDriveTarget`), e nunca é a que a /FPG abre ao
+> entrar (`foraDoDefault` do CircuitConfig). As de 2027 só se vêem com o ano 2027 escolhido (o
+> «Todos» esconde os anos futuros, `hideFutureYears`); só com inscrições, a lista conta os escalões
+> que já têm inscritos (o Morgado diz «3 esc.» e o separador Drive mostra os 8).
+>
 > **Circuito Portugal Golf = o antigo Circuito AQUAPOR** (a FPG mudou-lhe o nome em 2027):
 > a mesma série, que por dentro continua `aquapor` (ficheiros `aquapor-data-*`, a chave
 > `series`); as edições de 2024–26 são as anteriores. Quem é de que série diz-se pelo nome,
