@@ -1992,6 +1992,17 @@
       "type": 8
     },
     {
+      "t": 24025,
+      "name": "2027 Nevada State Invitational",
+      "date_inicio": "4/17/2027",
+      "date_fim": "4/18/2027",
+      "rondas": 2,
+      "campo": "Las Vegas Golf Club",
+      "fee_18": "335.00",
+      "tour": "State Invitationals Tour",
+      "type": 7
+    },
+    {
       "t": 23857,
       "name": "International Teen Series at San Roque Golf (ES)",
       "date_inicio": "4/23/2027",
@@ -2003,6 +2014,17 @@
       "type": 13
     },
     {
+      "t": 24023,
+      "name": "Oakwood Country Club: Palms to Sonoran (Tour Championship)",
+      "date_inicio": "5/16/2027",
+      "date_fim": "5/16/2027",
+      "rondas": 1,
+      "campo": "Oakwood Golf Club - Palms to Sororan",
+      "fee_18": "79.00",
+      "tour": "Phoenix Tour",
+      "type": 6
+    },
+    {
       "t": 23949,
       "name": "European Championship 2027",
       "date_inicio": "6/1/2027",
@@ -2012,10 +2034,32 @@
       "fee_18": "575.00",
       "tour": "International Championships Tour",
       "type": 8
+    },
+    {
+      "t": 24014,
+      "name": "World Championship 2027",
+      "date_inicio": "7/22/2027",
+      "date_fim": "7/24/2027",
+      "rondas": 3,
+      "campo": "Longleaf (Back), Mid Pines (Front), Mid Pines (Back), Pinehurst No. 1, Legacy Golf Links, Talamore Golf Club, Pinehurst No. 8, Longleaf (Front), Quail Ridge, Pinehurst No. 6, Pinehurst No. 5",
+      "fee_18": "575.00",
+      "tour": "Domestic Championships Tour",
+      "type": 4
+    },
+    {
+      "t": 24024,
+      "name": "World Teen Championship 2027",
+      "date_inicio": "7/29/2027",
+      "date_fim": "7/31/2027",
+      "rondas": 3,
+      "campo": "Longleaf (Front), Pinehurst No. 6, Pinehurst No. 8, Pine Needles Lodge & Golf Club, Pinehurst No. 5",
+      "fee_18": "575.00",
+      "tour": "Domestic Championships Tour",
+      "type": 3
     }
   ],
-  "gerado_em": "2026-12-09T14:45:41.199Z",
-  "varredura_max_t": 24011,
+  "gerado_em": "2026-12-10T16:45:09.110Z",
+  "varredura_max_t": 24025,
   "varredura": {
     "fim": "rate-limit",
     "pedidos": 1,
@@ -2024,14 +2068,12 @@
     "catalogo": 1655,
     "backfill_falta": 0
   },
-  "fronteira_max_t_visto": 24011,
-  "fronteira_avancou_em": "2026-12-09",
+  "fronteira_max_t_visto": 24025,
+  "fronteira_avancou_em": "2026-12-10",
   "dias_sem_descoberta": 2,
   "dias_sem_avanco": 2,
-  "ultima_descoberta": "2026-12-09",
+  "ultima_descoberta": "2026-12-10",
   "buracos_rever": [
-    23018,
-    23019,
     23161,
     23162,
     23163,
