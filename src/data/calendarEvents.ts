@@ -519,6 +519,8 @@ export const EVENTS: CalEvent[] = [
      ⛳ CAMPO / TREINO
      ══════════════════════════════════════ */
   ev("treino", "Mypro Golf Algarve — Campo de Golf",          new Date(2026,2,28), "Algarve",     "", new Date(2026,3,4)),
+  // Páscoa de 2027 — pedido dela a 10/12/2026 («Easter Camp - Quinta do Lago | 27 March–3 April 2027»).
+  ev("treino", "Easter Camp — Quinta do Lago",                new Date(2027,2,27), "Quinta do Lago", "", new Date(2027,3,3)),
   ev("treino", "Volta de treino — Venice Open 2026",          new Date(2026,7,12), "Venice (IT)", ""),
   ev("treino", "Volta de treino — X Miramar Open U25",        new Date(2026,7,18), "CG Miramar",  ""),
   ev("colonias", "Aranhiços 1 — Colónia",                     new Date(2026,6,17), "",            "", new Date(2026,6,26)),
