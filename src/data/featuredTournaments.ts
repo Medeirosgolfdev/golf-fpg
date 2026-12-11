@@ -460,9 +460,11 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // página de cada prova, os mesmos dados) curados à mão (`_manual`
   // em fpg-admissions-draws.json) em tcodes PROVISÓRIOS do clube 966 — o código que a
   // FPG dá às provas PTTOUR (Morgado, Palmares, Vilamoura Pinhal, Millennium). Ímpar =
-  // rapazes, par = raparigas; só há separador para o sexo que tem inscritos (96608,
-  // 96612, 96618 e 96620 ficam para as raparigas; o Palmares, o Morgado II e o Palmares
-  // III ainda não têm ninguém com nome, só lugares reservados — uma carta sem sexo).
+  // rapazes, par = raparigas; só há separador para o sexo que tem inscritos (96612,
+  // 96616, 96618 e 96620 ficam para as raparigas; o Palmares e o Morgado II ainda não
+  // têm ninguém com nome, só lugares reservados — uma carta sem sexo). O 96608
+  // (Vilamoura, raparigas) entrou a 11/12/2026 com a Elena Leblond; o Palmares III
+  // passou a «Rapazes» no mesmo dia (Jonas Müller).
   // Série 4/5 (Fev.) entrou a 09/12/2026; o Óbidos (Mar.) ainda não tem Entry List.
   // Palmares: o PJT não diz que percurso (Alvor/Lagos/Praia) — o campo fica com o nome
   // do PJT e não liga a nenhum da lista. Sem regra de tees (os Termos não dizem as marcas).
@@ -473,10 +475,11 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     ["96605", "Rapazes", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic", "laguna-international-junior-classic", CAMPO_DOM_PEDRO],
     ["96606", "Raparigas", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic", "laguna-international-junior-classic", CAMPO_DOM_PEDRO],
     ["96607", "Rapazes", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship", "vilamoura-international-junior-championship", CAMPO_DOM_PEDRO],
+    ["96608", "Raparigas", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship", "vilamoura-international-junior-championship", CAMPO_DOM_PEDRO],
     ["96609", null, "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic", "palmares-international-junior-classic", CAMPO_PALMARES],
     ["96611", "Rapazes", "Palmares International Junior Classic II 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii", "palmares-international-junior-classic-ii", CAMPO_PALMARES],
     ["96613", null, "Morgado International Junior Classic II 2027", "2027-02-05", "Morgado Golf", "international-morgado-junior-classic-ii", "morgado-international-junior-classic-ii", CAMPO_NAU_MORGADO],
-    ["96615", null, "Palmares International Junior Classic III 2027", "2027-02-10", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-iii", "palmares-international-junior-classic-iii", CAMPO_PALMARES],
+    ["96615", "Rapazes", "Palmares International Junior Classic III 2027", "2027-02-10", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-iii", "palmares-international-junior-classic-iii", CAMPO_PALMARES],
     // A página da FPG do Morgado III é a «…-classic-ii-2» (a FPG chama-lhe «II»; as datas são as do III).
     ["96617", "Rapazes", "Morgado International Junior Classic III 2027", "2027-02-17", "Morgado Golf", "international-morgado-junior-classic-iii", "morgado-international-junior-classic-ii-2", CAMPO_NAU_MORGADO],
     ["96619", "Rapazes", "Álamos International Junior Classic II 2027", "2027-02-22", "Álamos Golf", "international-alamos-junior-classic-ii", "alamos-international-junior-classic", CAMPO_NAU_ALAMOS],

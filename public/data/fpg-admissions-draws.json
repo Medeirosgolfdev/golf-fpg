@@ -1,6 +1,6 @@
 {
   "scrapedAt": "2026-12-11T21:06:12.633Z",
-  "total": 1987,
+  "total": 1988,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -755498,14 +755498,14 @@
       "date": "2026-12-27",
       "campo": "Quinta do Lago Laranjal",
       "_manual": true,
-      "_note": "U12 (nascidos em 2014 e 2015; HI máx. 23). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Harley Botham (2017) e Harry Seabrook (2016) são mais novos do que o escalão (não há Sub-10 este ano). Zeyn Lababed: o PDF de 12/11 escrevia «Female» (corrigido para «Male» no de 16/11); é o federado 55498 «Zeyn Lababedi» (Vila Sol, 16/09/2015, HCP 18,3 = o do PDF), que a FPG tem como rapaz e que jogou as provas do clube de 2025 e 2026 — rapaz. Versão das 15:38: entra o Tomás Beires (48046 Tomás Sarmento de Beires, Citynorte, 2015, HCP 9,2 = o do PDF); o PDF passa a escrever «Zeyn Lababedi». Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Entra o Freddie Petrie (sem federado; GB nas provas do clube de 2024 e 2025, U10 → United Kingdom; HCP 12). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável).",
+      "_note": "U12 (nascidos em 2014 e 2015; HI máx. 23). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Harley Botham (2017) e Harry Seabrook (2016) são mais novos do que o escalão (não há Sub-10 este ano). Zeyn Lababed: o PDF de 12/11 escrevia «Female» (corrigido para «Male» no de 16/11); é o federado 55498 «Zeyn Lababedi» (Vila Sol, 16/09/2015, HCP 18,3 = o do PDF), que a FPG tem como rapaz e que jogou as provas do clube de 2025 e 2026 — rapaz. Versão das 15:38: entra o Tomás Beires (48046 Tomás Sarmento de Beires, Citynorte, 2015, HCP 9,2 = o do PDF); o PDF passa a escrever «Zeyn Lababedi». Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Entra o Freddie Petrie (sem federado; GB nas provas do clube de 2024 e 2025, U10 → United Kingdom; HCP 12). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável). Versão de 11/12/2026 (PDF criado a 11/12 às 18:09 UTC, descarregado do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-11_QDL_Junior_Open_Entry_List.pdf): 89 linhas = 87 inscritos (U12 22, U14 15, U16 28, U21 22); handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Mira Pasura (12,2; sem federado nem lista do clube → sem país; ficha do Kids 2 GB, irmã do Mihir) e U14 Mihir Pasura (0,6; sem federado nem lista do clube → sem país; ficha do Kids 2 u536445, GB — USKids); U21 João Alves = João Crasi Alves (39701, Vilamoura, 2007-08-23; o único «João … Alves» da federação com idade de U21 — os outros nove nasceram entre 1948 e 1999 —; PDF «+3.2», FPG plus 3,0 → fica o da FPG, como nos federados novos desde 18/11; `juniorId` f39701). Saem do U16 a Amélia Gabin (38233, plus 1,4) e a Cornelia Bermudo (Espanha, 2,5) — não estão em nenhuma categoria do PDF novo: ficam como desinscritas (`status: \"desistente\"`, `desinscritoEm` 2026-12-11) e em `admissions.saidos`.",
       "admissions": {
         "name": "Quinta do Lago Junior Open 2026 - U12",
         "date": "2026-12-27",
-        "status": "Entry List do clube de 07/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
-        "totalInscritos": 21,
+        "status": "Entry List do clube de 11/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
+        "totalInscritos": 22,
         "reservas": 0,
-        "_source": "PDF Entry List do clube, versão de 07/12/2026 (manual)",
+        "_source": "PDF Entry List do clube, versão de 11/12/2026 (manual)",
         "players": [
           {
             "pos": 1,
@@ -755677,6 +755677,18 @@
           {
             "pos": 14,
             "fed": null,
+            "nome": "Mira Pasura",
+            "clube": null,
+            "hcp": 12.2,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "sex": "F",
+            "escalao": "Sub 12"
+          },
+          {
+            "pos": 15,
+            "fed": null,
             "nome": "Ralfs Sokolovs",
             "clube": null,
             "hcp": 16.8,
@@ -755687,7 +755699,7 @@
             "escalao": "Sub 12"
           },
           {
-            "pos": 15,
+            "pos": 16,
             "fed": "49085",
             "nome": "Ricardo Castro Ferreira",
             "clube": "Estoril",
@@ -755700,7 +755712,7 @@
             "sex": "M"
           },
           {
-            "pos": 16,
+            "pos": 17,
             "fed": null,
             "nome": "Sofia Leblond",
             "clube": null,
@@ -755712,7 +755724,7 @@
             "escalao": "Sub 12"
           },
           {
-            "pos": 17,
+            "pos": 18,
             "fed": "59128",
             "nome": "Thiago González",
             "clube": null,
@@ -755726,7 +755738,7 @@
             "juniorId": "rAM85984457"
           },
           {
-            "pos": 18,
+            "pos": 19,
             "fed": "55579",
             "nome": "Thomas Starreveld",
             "clube": "Assoc. Qta.Lago",
@@ -755739,7 +755751,7 @@
             "sex": "M"
           },
           {
-            "pos": 19,
+            "pos": 20,
             "fed": "48046",
             "nome": "Tomás Beires",
             "clube": "Citynorte",
@@ -755752,7 +755764,7 @@
             "sex": "M"
           },
           {
-            "pos": 20,
+            "pos": 21,
             "fed": "55498",
             "nome": "Zeyn Lababedi",
             "clube": "Vila Sol",
@@ -755766,7 +755778,7 @@
             "juniorId": "f55498"
           },
           {
-            "pos": 21,
+            "pos": 22,
             "fed": "57904",
             "nome": "Ziyang Guo",
             "clube": "Estoril",
@@ -755791,14 +755803,14 @@
       "date": "2026-12-27",
       "campo": "Quinta do Lago Laranjal",
       "_manual": true,
-      "_note": "U14 (nascidos em 2012 e 2013; HI máx. 18). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Dois Oliver Smith na FPG: o da lista é o 51612 (03/05/2013, HCP 0,4), não o 45647 (mais velho). Afonso Pinto = 46480 Afonso de Sousa Pinto (2013, HCP 5,9 = o do PDF), não o 46309 Afonso Silva Pinto (2011). Versão das 15:38: entram o Emile Cuanalo (sem federado; ENG nas provas do clube de 2024, 2025 e 2026 → England), o Lucas Greveraars (em nenhuma lista → sem país) e o Tomás Pinto (46037 Tomás Lima Pinto, Vilamoura, 2012, HCP 8,5 = o do PDF; não os outros Tomás … Pinto, de outras idades e handicaps). Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Entra o Nuno Palmares (49124 «Nuno Palmares Jr.», Estoril, 28/04/2012, HCP 0,8 = o do PDF; `juniorId` u591234). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável).",
+      "_note": "U14 (nascidos em 2012 e 2013; HI máx. 18). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Dois Oliver Smith na FPG: o da lista é o 51612 (03/05/2013, HCP 0,4), não o 45647 (mais velho). Afonso Pinto = 46480 Afonso de Sousa Pinto (2013, HCP 5,9 = o do PDF), não o 46309 Afonso Silva Pinto (2011). Versão das 15:38: entram o Emile Cuanalo (sem federado; ENG nas provas do clube de 2024, 2025 e 2026 → England), o Lucas Greveraars (em nenhuma lista → sem país) e o Tomás Pinto (46037 Tomás Lima Pinto, Vilamoura, 2012, HCP 8,5 = o do PDF; não os outros Tomás … Pinto, de outras idades e handicaps). Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Entra o Nuno Palmares (49124 «Nuno Palmares Jr.», Estoril, 28/04/2012, HCP 0,8 = o do PDF; `juniorId` u591234). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável). Versão de 11/12/2026 (PDF criado a 11/12 às 18:09 UTC, descarregado do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-11_QDL_Junior_Open_Entry_List.pdf): 89 linhas = 87 inscritos (U12 22, U14 15, U16 28, U21 22); handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Mira Pasura (12,2; sem federado nem lista do clube → sem país; ficha do Kids 2 GB, irmã do Mihir) e U14 Mihir Pasura (0,6; sem federado nem lista do clube → sem país; ficha do Kids 2 u536445, GB — USKids); U21 João Alves = João Crasi Alves (39701, Vilamoura, 2007-08-23; o único «João … Alves» da federação com idade de U21 — os outros nove nasceram entre 1948 e 1999 —; PDF «+3.2», FPG plus 3,0 → fica o da FPG, como nos federados novos desde 18/11; `juniorId` f39701). Saem do U16 a Amélia Gabin (38233, plus 1,4) e a Cornelia Bermudo (Espanha, 2,5) — não estão em nenhuma categoria do PDF novo: ficam como desinscritas (`status: \"desistente\"`, `desinscritoEm` 2026-12-11) e em `admissions.saidos`.",
       "admissions": {
         "name": "Quinta do Lago Junior Open 2026 - U14",
         "date": "2026-12-27",
-        "status": "Entry List do clube de 07/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
-        "totalInscritos": 14,
+        "status": "Entry List do clube de 11/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
+        "totalInscritos": 15,
         "reservas": 0,
-        "_source": "PDF Entry List do clube, versão de 07/12/2026 (manual)",
+        "_source": "PDF Entry List do clube, versão de 11/12/2026 (manual)",
         "players": [
           {
             "pos": 1,
@@ -755907,6 +755919,18 @@
           },
           {
             "pos": 9,
+            "fed": null,
+            "nome": "Mihir Pasura",
+            "clube": null,
+            "hcp": 0.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "sex": "M",
+            "escalao": "Sub 14"
+          },
+          {
+            "pos": 10,
             "fed": "49124",
             "nome": "Nuno Palmares",
             "clube": "Estoril",
@@ -755920,7 +755944,7 @@
             "juniorId": "u591234"
           },
           {
-            "pos": 10,
+            "pos": 11,
             "fed": "51612",
             "nome": "Oliver Smith",
             "clube": "Vila Sol",
@@ -755933,7 +755957,7 @@
             "sex": "M"
           },
           {
-            "pos": 11,
+            "pos": 12,
             "fed": null,
             "nome": "Orly Ridge",
             "clube": null,
@@ -755945,7 +755969,7 @@
             "escalao": "Sub 14"
           },
           {
-            "pos": 12,
+            "pos": 13,
             "fed": null,
             "nome": "Tom Crowe",
             "clube": null,
@@ -755957,7 +755981,7 @@
             "escalao": "Sub 14"
           },
           {
-            "pos": 13,
+            "pos": 14,
             "fed": "46037",
             "nome": "Tomás Pinto",
             "clube": "Vilamoura, C. G",
@@ -755970,7 +755994,7 @@
             "sex": "M"
           },
           {
-            "pos": 14,
+            "pos": 15,
             "fed": "46311",
             "nome": "Tomás Rente",
             "clube": "Miramar",
@@ -755994,14 +756018,14 @@
       "date": "2026-12-27",
       "campo": "Quinta do Lago Laranjal",
       "_manual": true,
-      "_note": "U16 (nascidos em 2010 e 2011; HI máx. 12). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Luciana Reis (2005) e Francisco Reis (2010) estavam trocados no PDF de 12/11; no de 16/11 o Francisco está no Under 16 e a Luciana no Under 21. Max Galway: «-3.4» a 12/11, «+3.4» a 16/11 → +3,4. Dan Rowley: «-1.2» na versão da manhã de 16/11 (não se sabia ler); a das 15:38 escreve «+1.2» → +1,2. Versão das 15:38: entra a Chloé Lam (+2; em nenhuma lista → sem país). Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável).",
+      "_note": "U16 (nascidos em 2010 e 2011; HI máx. 12). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Luciana Reis (2005) e Francisco Reis (2010) estavam trocados no PDF de 12/11; no de 16/11 o Francisco está no Under 16 e a Luciana no Under 21. Max Galway: «-3.4» a 12/11, «+3.4» a 16/11 → +3,4. Dan Rowley: «-1.2» na versão da manhã de 16/11 (não se sabia ler); a das 15:38 escreve «+1.2» → +1,2. Versão das 15:38: entra a Chloé Lam (+2; em nenhuma lista → sem país). Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável). Versão de 11/12/2026 (PDF criado a 11/12 às 18:09 UTC, descarregado do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-11_QDL_Junior_Open_Entry_List.pdf): 89 linhas = 87 inscritos (U12 22, U14 15, U16 28, U21 22); handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Mira Pasura (12,2; sem federado nem lista do clube → sem país; ficha do Kids 2 GB, irmã do Mihir) e U14 Mihir Pasura (0,6; sem federado nem lista do clube → sem país; ficha do Kids 2 u536445, GB — USKids); U21 João Alves = João Crasi Alves (39701, Vilamoura, 2007-08-23; o único «João … Alves» da federação com idade de U21 — os outros nove nasceram entre 1948 e 1999 —; PDF «+3.2», FPG plus 3,0 → fica o da FPG, como nos federados novos desde 18/11; `juniorId` f39701). Saem do U16 a Amélia Gabin (38233, plus 1,4) e a Cornelia Bermudo (Espanha, 2,5) — não estão em nenhuma categoria do PDF novo: ficam como desinscritas (`status: \"desistente\"`, `desinscritoEm` 2026-12-11) e em `admissions.saidos`.",
       "admissions": {
         "name": "Quinta do Lago Junior Open 2026 - U16",
         "date": "2026-12-27",
-        "status": "Entry List do clube de 07/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
-        "totalInscritos": 30,
+        "status": "Entry List do clube de 11/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
+        "totalInscritos": 28,
         "reservas": 0,
-        "_source": "PDF Entry List do clube, versão de 07/12/2026 (manual)",
+        "_source": "PDF Entry List do clube, versão de 11/12/2026 (manual)",
         "players": [
           {
             "pos": 1,
@@ -756017,19 +756041,6 @@
           },
           {
             "pos": 2,
-            "fed": "38233",
-            "nome": "Amélia Gabin",
-            "clube": "Assoc. Qta.Lago",
-            "hcp": -1.4,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "country": "Portugal",
-            "dob": "2009-03-26",
-            "sex": "F"
-          },
-          {
-            "pos": 3,
             "fed": "50247",
             "nome": "Beau Delfortrie",
             "clube": "Vila Sol",
@@ -756042,7 +756053,7 @@
             "sex": "M"
           },
           {
-            "pos": 4,
+            "pos": 3,
             "fed": null,
             "nome": "Chloé Lam",
             "clube": null,
@@ -756055,7 +756066,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 5,
+            "pos": 4,
             "fed": "50919",
             "nome": "Clement Tarasov",
             "clube": "Vila Sol",
@@ -756069,21 +756080,7 @@
             "juniorId": "f50919"
           },
           {
-            "pos": 6,
-            "fed": null,
-            "nome": "Cornelia Bermudo",
-            "clube": null,
-            "hcp": 2.5,
-            "vac": null,
-            "dataInscricao": null,
-            "status": "confirmed",
-            "sex": "F",
-            "escalao": "Sub 16",
-            "country": "Spain",
-            "juniorId": "rAM85948360"
-          },
-          {
-            "pos": 7,
+            "pos": 5,
             "fed": null,
             "nome": "Dan Rowley",
             "clube": null,
@@ -756096,7 +756093,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 8,
+            "pos": 6,
             "fed": null,
             "nome": "Diana Fraile Herrero",
             "clube": null,
@@ -756108,7 +756105,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 9,
+            "pos": 7,
             "fed": "56654",
             "nome": "Diogo Sequeira",
             "clube": "Quinta do Peru",
@@ -756121,7 +756118,7 @@
             "sex": "M"
           },
           {
-            "pos": 10,
+            "pos": 8,
             "fed": null,
             "nome": "Elena Leblond",
             "clube": null,
@@ -756133,7 +756130,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 11,
+            "pos": 9,
             "fed": null,
             "nome": "Elias Almeling",
             "clube": null,
@@ -756145,7 +756142,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 12,
+            "pos": 10,
             "fed": "48990",
             "nome": "Ethan Hutchinson",
             "clube": "Vilamoura, C. G",
@@ -756158,7 +756155,7 @@
             "sex": "M"
           },
           {
-            "pos": 13,
+            "pos": 11,
             "fed": "42374",
             "nome": "Ethan Prybys-Orton",
             "clube": "Vila Sol",
@@ -756172,7 +756169,7 @@
             "juniorId": "f42374"
           },
           {
-            "pos": 14,
+            "pos": 12,
             "fed": null,
             "nome": "Esteban Ledesma",
             "clube": null,
@@ -756185,7 +756182,7 @@
             "country": "Spain"
           },
           {
-            "pos": 15,
+            "pos": 13,
             "fed": "46591",
             "nome": "Filipe Pinheiro",
             "clube": "Estoril",
@@ -756198,7 +756195,7 @@
             "sex": "M"
           },
           {
-            "pos": 16,
+            "pos": 14,
             "fed": null,
             "nome": "Findlay Nicol",
             "clube": null,
@@ -756210,7 +756207,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 17,
+            "pos": 15,
             "fed": "40534",
             "nome": "Francisco Reis",
             "clube": "Vilamoura, C. G",
@@ -756223,7 +756220,7 @@
             "sex": "M"
           },
           {
-            "pos": 18,
+            "pos": 16,
             "fed": null,
             "nome": "Gonzalo Carmona",
             "clube": null,
@@ -756237,7 +756234,7 @@
             "juniorId": "rAM85914437"
           },
           {
-            "pos": 19,
+            "pos": 17,
             "fed": null,
             "nome": "Greta Grohs",
             "clube": null,
@@ -756250,7 +756247,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 20,
+            "pos": 18,
             "fed": "57397",
             "nome": "Jack Barton",
             "clube": "Assoc. Qta.Lago",
@@ -756264,7 +756261,7 @@
             "juniorId": "f57397"
           },
           {
-            "pos": 21,
+            "pos": 19,
             "fed": "59142",
             "nome": "Kira González",
             "clube": null,
@@ -756278,7 +756275,7 @@
             "juniorId": "rAM85964619"
           },
           {
-            "pos": 22,
+            "pos": 20,
             "fed": null,
             "nome": "Lau Limpens",
             "clube": null,
@@ -756290,7 +756287,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 23,
+            "pos": 21,
             "fed": null,
             "nome": "Max Galway",
             "clube": null,
@@ -756303,7 +756300,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 24,
+            "pos": 22,
             "fed": null,
             "nome": "Maximilian Perndl",
             "clube": null,
@@ -756316,7 +756313,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 25,
+            "pos": 23,
             "fed": "50648",
             "nome": "Nathaniel Lacy",
             "clube": "Clube Qta. Lago",
@@ -756329,7 +756326,7 @@
             "sex": "M"
           },
           {
-            "pos": 26,
+            "pos": 24,
             "fed": null,
             "nome": "Owen Marlowe",
             "clube": null,
@@ -756342,7 +756339,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 27,
+            "pos": 25,
             "fed": null,
             "nome": "Patriks Pazars",
             "clube": null,
@@ -756355,7 +756352,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 28,
+            "pos": 26,
             "fed": "46706",
             "nome": "Pedro Costa Alemão",
             "clube": "Estoril",
@@ -756368,7 +756365,7 @@
             "sex": "M"
           },
           {
-            "pos": 29,
+            "pos": 27,
             "fed": null,
             "nome": "Toby Cooper",
             "clube": null,
@@ -756380,7 +756377,7 @@
             "escalao": "Sub 16"
           },
           {
-            "pos": 30,
+            "pos": 28,
             "fed": null,
             "nome": "Toby Hankin",
             "clube": null,
@@ -756392,9 +756389,61 @@
             "sex": "M",
             "escalao": "Sub 16",
             "juniorId": "x5f9e51cd41"
+          },
+          {
+            "pos": null,
+            "fed": "38233",
+            "nome": "Amélia Gabin",
+            "clube": "Assoc. Qta.Lago",
+            "hcp": -1.4,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "desistente",
+            "country": "Portugal",
+            "dob": "2009-03-26",
+            "sex": "F",
+            "desinscritoEm": "2026-12-11"
+          },
+          {
+            "pos": null,
+            "fed": null,
+            "nome": "Cornelia Bermudo",
+            "clube": null,
+            "hcp": 2.5,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "desistente",
+            "sex": "F",
+            "escalao": "Sub 16",
+            "country": "Spain",
+            "juniorId": "rAM85948360",
+            "desinscritoEm": "2026-12-11"
           }
         ],
-        "saidos": []
+        "saidos": [
+          {
+            "fed": "38233",
+            "nome": "Amélia Gabin",
+            "clube": "Assoc. Qta.Lago",
+            "hcp": -1.4,
+            "country": "Portugal",
+            "dob": "2009-03-26",
+            "sex": "F",
+            "ultimaLista": "2026-12-07",
+            "estavaEm": "2.º da lista"
+          },
+          {
+            "fed": null,
+            "nome": "Cornelia Bermudo",
+            "clube": null,
+            "hcp": 2.5,
+            "sex": "F",
+            "country": "Spain",
+            "juniorId": "rAM85948360",
+            "ultimaLista": "2026-12-07",
+            "estavaEm": "6.º da lista"
+          }
+        ]
       },
       "draws": {}
     },
@@ -756405,14 +756454,14 @@
       "date": "2026-12-27",
       "campo": "Quinta do Lago Laranjal",
       "_manual": true,
-      "_note": "U21 (nascidos em 2005 a 2009; HI máx. 12). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Luciana Reis (federada 40196, 2005, HCP +2,0 = o do PDF) passou para aqui no PDF de 16/11 (estava no Under 16 a 12/11, trocada com o Francisco Reis). John Rösch: «-2.5» na versão da manhã de 16/11 (não se sabia ler); a das 15:38 escreve «+2.5» → +2,5. Versão das 15:38: entram a Audrey Lam (+5,3; sem país), a Inês Belchior (38424, Comporta, 2007, HCP +3,5 = o do PDF) e o João Iglésias (38375, Oporto — único com esse nome; o mesmo federado nas listas do clube de 2024 e 2025, com +2,4 em 2025 = o do PDF, embora a FPG lhe dê +1,2 hoje). Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Entram o Benjamin Phillips (sem federado ligado: ENG na prova do clube de 2024 → England; o federado 54266 do Vila Sol com o mesmo nome é de 2009 e tem 17,7, não bate com o 12 do PDF), o Patriks Pazars (sem federado nem lista do clube → sem país; letão do Jurmala, n. 01/11/2010, pelo Kids 2) e o Pedro Costa Alemão (46706, Estoril, 15/01/2011, HCP 1,9 = o do PDF). O PDF põe os dois últimos e o Owen Marlowe no fim da tabela do U16 mas com a categoria «Under 21»; fica a categoria. Pelos Termos (nascidos 2010-11 = U16) o Pazars e o Costa Alemão seriam U16; os dois escalões jogam das Black e contam juntos para o WAGR (Termos 3.f). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável).",
+      "_note": "U21 (nascidos em 2005 a 2009; HI máx. 12). tcode PROVISÓRIO: a 12/11/2026 a prova ainda não existe no scoring da FPG (clube 962; sondados 10085-10089, vazios). Lido do PDF «QUINTA DO LAGO JUNIOR OPEN 2026 - ENTRY LIST» do clube (botão «Entry List» de quintadolago.com/en/events/quinta-do-lago-junior-open/, ficheiro 13xvrfV4W4sFx9hVoAFXCKtxDByvVIcbf no Google Drive), lido e conferido à vista a 12/11/2026 e relido a 16/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-16_QDL_Junior_Open_Entry_List.pdf, 47 inscritos) outra vez na versão das 15:38 do mesmo dia (…/2026-11-16_QDL_Junior_Open_Entry_List_15h38.pdf, 55 inscritos) e a 18/11/2026 (…/2026-11-18_QDL_Junior_Open_Entry_List.pdf): 60 inscritos (U12 14, U14 12, U16 18, U21 16). O PDF só traz nome, sexo, categoria e handicap, pela ordem do PDF; handicap = o que o PDF escreve («+» = plus). Federados FPG ligados por nome + idade + handicap e pelas listas das provas anteriores do clube (962/10063-10084); país de quem não tem federado = o dessas listas; quem não aparece em nenhuma fica sem país. 27-29/12/2026, 54 buracos (18 por dia), Laranjal; inscrições até 18/12 ou 85 jogadores. Quem não tem federado leva `escalao` = a categoria do PDF (sem ele o tee saía o dos mais velhos); os federados ficam com o escalão da idade. `juniorId` (ficha do Kids 2) em quem o PDF escreve de outra maneira: Zeyn Lababed = «Zeyn Lababedi», Afonso Pinto = «Afonso de Sousa Pinto», Clement Tarasov = «Clementy Tarasov», Ethan Prybys-Orton = «Ethan Prybys Orton» (os quatro pelo federado) e Toby Hankin = «Toby Hankins» das provas do clube de 2025. Tees pelos Termos (QDL_JUNIOR_OPEN_TEE_RULE em src/utils/teeRegulation.ts). Luciana Reis (federada 40196, 2005, HCP +2,0 = o do PDF) passou para aqui no PDF de 16/11 (estava no Under 16 a 12/11, trocada com o Francisco Reis). John Rösch: «-2.5» na versão da manhã de 16/11 (não se sabia ler); a das 15:38 escreve «+2.5» → +2,5. Versão das 15:38: entram a Audrey Lam (+5,3; sem país), a Inês Belchior (38424, Comporta, 2007, HCP +3,5 = o do PDF) e o João Iglésias (38375, Oporto — único com esse nome; o mesmo federado nas listas do clube de 2024 e 2025, com +2,4 em 2025 = o do PDF, embora a FPG lhe dê +1,2 hoje). Versão de 18/11: o PDF escreve «+» antes de todos os handicaps (até nos de 20 ou 21,9), por isso deixa de distinguir os plus — ficam os valores das versões anteriores, e os novos sem plus (os federados pelo HCP da FPG). Entram o Benjamin Phillips (sem federado ligado: ENG na prova do clube de 2024 → England; o federado 54266 do Vila Sol com o mesmo nome é de 2009 e tem 17,7, não bate com o 12 do PDF), o Patriks Pazars (sem federado nem lista do clube → sem país; letão do Jurmala, n. 01/11/2010, pelo Kids 2) e o Pedro Costa Alemão (46706, Estoril, 15/01/2011, HCP 1,9 = o do PDF). O PDF põe os dois últimos e o Owen Marlowe no fim da tabela do U16 mas com a categoria «Under 21»; fica a categoria. Pelos Termos (nascidos 2010-11 = U16) o Pazars e o Costa Alemão seriam U16; os dois escalões jogam das Black e contam juntos para o WAGR (Termos 3.f). Quando a FPG abrir a prova no scoring, trocar o tcode aqui, no featuredTournaments.ts e na regra de tees (ou usar tcodeReal, como em Castro Marim). Versão descarregada a 23/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-23_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 60 inscritos (U12 14, U14 12, U16 21, U21 13) — os mesmos nomes; Owen Marlowe, Patriks Pazars e Pedro Costa Alemão (46706, 2011) passam do Under 21 para o Under 16. Os handicaps são os mesmos números; o PDF volta a pôr «+» só em alguns, mas também em quem não é plus (Diogo Sequeira «+4.8», que a FPG dá 4,6, Afonso Pinto «+5.9», Ricardo Castro Ferreira «+2.9») — ficam os valores das versões anteriores. Versão descarregada a 25/11/2026 (OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-25_QDL_Junior_Open_Entry_List.pdf; o PDF não tem data): 65 inscritos (U12 16, U14 12, U16 23, U21 14), ninguém saiu, handicaps de quem já estava iguais. Entram: U12 Thiago González (59128, Thiago Gonzalez Bernases, Espanha, 2016, 12,5) e Ziyang Guo (57904, Guo Ziyang, Estoril, 2014; o PDF diz «Female» e não traz handicap — a FPG e o Kids 2 dão rapaz, e jogou o Boys 12 do Spanish Open 2026, por isso fica rapaz); U16 Amelie Steward (sem federado nem ficha no Kids 2, 0,0) e Kira González (59142, Kira Gonzalez Bernases, Espanha, 2011; o PDF escreve «+ 5.4», mas o HCP RFEG é 5,4 sem plus — como o Oscar Lent e o Paul Smith, fica sem plus); U21 Rodrigo Horta (50831, Quinta do Lago, 2007, 10,8). Versão de 27/11/2026 (criada a 27/11 16:51, descarregada a 30/11; OneDrive/Golfe/Arquivo_GOLF/2026/2026-11-27_QDL_Junior_Open_Entry_List.pdf): 81 linhas = 79 inscritos (U12 19, U14 13, U16 28, U21 19), ninguém saiu, handicaps de quem já estava iguais (o «+» continua posto sem critério; só o Ziyang Guo ganha handicap: 8 = FPG, e o PDF já o dá «Male»). O PDF repete dois irmãos com outro apelido — «Thiago Bernases» (U12, 12.5) e «Kira Bernases» (U16, +5.4) são o Thiago (59128) e a Kira (59142) González Bernases, que já estavam como «Thiago González» e «Kira González»: ficam uma vez só. Entram: U12 Gabriel Costa (53838, Amendoeira, 2015, 12), Jaime Carmona (Jaime Guillen Carmona, Espanha, 2015, 10,8; sem federado), Thomas Starreveld (55579, Quinta do Lago, 2015; PDF 23, FPG 32,8 — fica o do PDF); U14 Joshua Stone (55203, Quinta do Lago, 2012; FPG sem handicap (99) → 6,6 do PDF); U16 Amélia Gabin (38233, 2009, plus 1,4 = FPG), Cornelia Bermudo (Espanha, 2013; sem federado; 2,5 sem plus), Ethan Hutchinson (48990, Vilamoura, 2010, 10,1), Gonzalo Carmona (Gonzalo Guillen Carmona, Espanha, 2010; 1 sem plus), Jack Barton (57397 = «Jack Zelazny-Barton» das provas de 2024, 10,2); U21 Archie Storey (52088, 2006, 10,7), Charles Farrow (59148, Clube Qta. Lago, 2009; o PDF diz «Female», a FPG dá rapaz → rapaz; 5,8 = FPG, sem plus), David Bohill (IRL nas provas do clube de 2025; 3,8 sem plus), Louis Goodman (IRL nas de 2024 e 2025; 1,7 sem plus) e Oscar Muñoz (Oscar Munoz Tejera, ESP nas de 2024 e 2025; 1,9 sem plus). Sem federado e sem plus como os novos desde 18/11. Versão de 07/12/2026 (PDF alterado a 07/12 às 12:29, lido pelo conector do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-07_QDL_Junior_Open_Entry_List.pdf): 88 linhas = 86 inscritos (U12 21, U14 14, U16 30, U21 21) — passa o limite de 85 dos Termos —, ninguém saiu, handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Marek Pejas (52069, Vilamoura, Polónia, 2014, 14,3 = FPG) e Marta Mendes (48045, Citynorte, 2014; PDF 23, FPG 25,6 — fica o do PDF); U14 Marcos Ledesma (Marcos Ledesma Orozco, Espanha nas provas do clube de 2024 e 2025; sem federado; PDF «+2.1» → 2,1 sem plus); U16 Esteban Ledesma (Esteban Ledesma Orozco, Espanha nas de 2024 e 2025; sem federado; 0) e Filipe Pinheiro (46591, Estoril, 2011, 2,4 = FPG, sem plus); U21 Alyson Peaford (em nenhuma lista → sem país; sem federado; PDF «+0.8» → 0,8 sem plus) e Julia Moreno Aguirre (Espanha nas de 2024 e 2025, onde era plus 0,8 e plus 1,7; sem federado; PDF «+3.3» → 3,3 sem plus, pela regra dos novos desde 18/11, embora o plus seja provável). Versão de 11/12/2026 (PDF criado a 11/12 às 18:09 UTC, descarregado do Drive no mesmo dia; OneDrive/Golfe/Arquivo_GOLF/2026/2026-12-11_QDL_Junior_Open_Entry_List.pdf): 89 linhas = 87 inscritos (U12 22, U14 15, U16 28, U21 22); handicaps de quem já estava iguais; continuam repetidos «Thiago Bernases» e «Kira Bernases» (ficam uma vez só). Entram: U12 Mira Pasura (12,2; sem federado nem lista do clube → sem país; ficha do Kids 2 GB, irmã do Mihir) e U14 Mihir Pasura (0,6; sem federado nem lista do clube → sem país; ficha do Kids 2 u536445, GB — USKids); U21 João Alves = João Crasi Alves (39701, Vilamoura, 2007-08-23; o único «João … Alves» da federação com idade de U21 — os outros nove nasceram entre 1948 e 1999 —; PDF «+3.2», FPG plus 3,0 → fica o da FPG, como nos federados novos desde 18/11; `juniorId` f39701). Saem do U16 a Amélia Gabin (38233, plus 1,4) e a Cornelia Bermudo (Espanha, 2,5) — não estão em nenhuma categoria do PDF novo: ficam como desinscritas (`status: \"desistente\"`, `desinscritoEm` 2026-12-11) e em `admissions.saidos`.",
       "admissions": {
         "name": "Quinta do Lago Junior Open 2026 - U21",
         "date": "2026-12-27",
-        "status": "Entry List do clube de 07/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
-        "totalInscritos": 21,
+        "status": "Entry List do clube de 11/12/2026 · inscrições abertas até 18/12 ou 85 jogadores",
+        "totalInscritos": 22,
         "reservas": 0,
-        "_source": "PDF Entry List do clube, versão de 07/12/2026 (manual)",
+        "_source": "PDF Entry List do clube, versão de 11/12/2026 (manual)",
         "players": [
           {
             "pos": 1,
@@ -756559,6 +756608,20 @@
           },
           {
             "pos": 12,
+            "fed": "39701",
+            "nome": "João Alves",
+            "clube": "Vilamoura, C. G",
+            "hcp": -3,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Portugal",
+            "dob": "2007-08-23",
+            "sex": "M",
+            "juniorId": "f39701"
+          },
+          {
+            "pos": 13,
             "fed": "38375",
             "nome": "João Iglésias",
             "clube": "Oporto",
@@ -756571,7 +756634,7 @@
             "sex": "M"
           },
           {
-            "pos": 13,
+            "pos": 14,
             "fed": null,
             "nome": "John Rösch",
             "clube": null,
@@ -756584,7 +756647,7 @@
             "escalao": "Sub 21"
           },
           {
-            "pos": 14,
+            "pos": 15,
             "fed": null,
             "nome": "Julia Moreno Aguirre",
             "clube": null,
@@ -756597,7 +756660,7 @@
             "country": "Spain"
           },
           {
-            "pos": 15,
+            "pos": 16,
             "fed": "40196",
             "nome": "Luciana Reis",
             "clube": "Arquitectos",
@@ -756610,7 +756673,7 @@
             "sex": "F"
           },
           {
-            "pos": 16,
+            "pos": 17,
             "fed": null,
             "nome": "Louis Goodman",
             "clube": null,
@@ -756624,7 +756687,7 @@
             "juniorId": "x3c951bd5fb"
           },
           {
-            "pos": 17,
+            "pos": 18,
             "fed": null,
             "nome": "Rocco Shelton",
             "clube": null,
@@ -756637,7 +756700,7 @@
             "escalao": "Sub 21"
           },
           {
-            "pos": 18,
+            "pos": 19,
             "fed": "50831",
             "nome": "Rodrigo Horta",
             "clube": "Assoc. Qta.Lago",
@@ -756650,7 +756713,7 @@
             "sex": "M"
           },
           {
-            "pos": 19,
+            "pos": 20,
             "fed": null,
             "nome": "Oscar Lent",
             "clube": null,
@@ -756663,7 +756726,7 @@
             "escalao": "Sub 21"
           },
           {
-            "pos": 20,
+            "pos": 21,
             "fed": null,
             "nome": "Oscar Muñoz",
             "clube": null,
@@ -756677,7 +756740,7 @@
             "juniorId": "rAMD5913692"
           },
           {
-            "pos": 21,
+            "pos": 22,
             "fed": null,
             "nome": "Paul Smith",
             "clube": null,
@@ -757626,14 +757689,14 @@
       "date": "2027-01-04",
       "campo": "Vilamoura - Millennium",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 24 jogadores (17 rapazes, 7 raparigas) + 10 reservados «PJT». Entram Casey Coombes (Ireland, 4.3), Oliver Newman (United Kingdom, 0.3) e Sebastião Sardinha Saraiva (46195, Miramar, 2010, 3.8 = FPG). Saem Oliver Gorbunov (28.6) e Sandra Liis Ränk (37.4) — os dois acima do HI máximo dos Termos (18,0), por isso ficam em `admissions.saidos` e não como desinscritos (o PJT não diz porquê; a Lumia Saat 18.3 e a Gloria Veskimeister 21.3, também acima, continuam na lista). Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 25 jogadores (18 rapazes, 7 raparigas) + 10 reservados «PJT». Entra José Miguel Franco de Sousa (40112, Estoril, 2006, +1.8 = FPG); ninguém saiu.",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 24 jogadores (17 rapazes, 7 raparigas) + 10 reservados «PJT». Entram Casey Coombes (Ireland, 4.3), Oliver Newman (United Kingdom, 0.3) e Sebastião Sardinha Saraiva (46195, Miramar, 2010, 3.8 = FPG). Saem Oliver Gorbunov (28.6) e Sandra Liis Ränk (37.4) — os dois acima do HI máximo dos Termos (18,0), por isso ficam em `admissions.saidos` e não como desinscritos (o PJT não diz porquê; a Lumia Saat 18.3 e a Gloria Veskimeister 21.3, também acima, continuam na lista). Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 25 jogadores (18 rapazes, 7 raparigas) + 10 reservados «PJT». Entra José Miguel Franco de Sousa (40112, Estoril, 2006, +1.8 = FPG); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 28 linhas = 27 jogadores (20 rapazes, 7 raparigas) + 10 reservados «PJT» — o Hugo Erik Pääsuke está duas vezes («Estonia» e «Estonian», 12.3) e fica uma vez só. Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5; a FPG não lhe dá handicap — o mesmo federado do Morgado de 04/12) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7 na lista, a FPG não lhe dá handicap; único com este nome na federação, britânico e do clube de Vilamoura, como na lista); ninguém saiu.",
       "admissions": {
         "name": "Millennium International Junior Classic 2027 - Rapazes",
         "date": "2027-01-04",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 25 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
-        "totalInscritos": 18,
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 27 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
+        "totalInscritos": 20,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 10/12/2026 11:43 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
@@ -757698,6 +757761,19 @@
           },
           {
             "pos": 6,
+            "fed": "61264",
+            "nome": "Domeniks Tralmaks",
+            "clube": "Espiche",
+            "hcp": -0.5,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "dob": "2009-11-21",
+            "sex": "M"
+          },
+          {
+            "pos": 7,
             "fed": null,
             "nome": "Oliver Newman",
             "clube": null,
@@ -757709,7 +757785,7 @@
             "sex": "M"
           },
           {
-            "pos": 7,
+            "pos": 8,
             "fed": null,
             "nome": "Seb Creaser",
             "clube": null,
@@ -757721,7 +757797,7 @@
             "sex": "M"
           },
           {
-            "pos": 8,
+            "pos": 9,
             "fed": null,
             "nome": "Aleksander Kraag",
             "clube": null,
@@ -757733,7 +757809,7 @@
             "sex": "M"
           },
           {
-            "pos": 9,
+            "pos": 10,
             "fed": null,
             "nome": "Roberts Augusts Dombrovskis",
             "clube": null,
@@ -757745,7 +757821,7 @@
             "sex": "M"
           },
           {
-            "pos": 10,
+            "pos": 11,
             "fed": "58534",
             "nome": "Isaac Chin",
             "clube": "Vilamoura, C. G",
@@ -757758,7 +757834,7 @@
             "sex": "M"
           },
           {
-            "pos": 11,
+            "pos": 12,
             "fed": null,
             "nome": "Kristofers Ventinieks",
             "clube": null,
@@ -757770,7 +757846,7 @@
             "sex": "M"
           },
           {
-            "pos": 12,
+            "pos": 13,
             "fed": "46195",
             "nome": "Sebastião Sardinha Saraiva",
             "clube": "Miramar",
@@ -757783,7 +757859,7 @@
             "sex": "M"
           },
           {
-            "pos": 13,
+            "pos": 14,
             "fed": null,
             "nome": "Casey Coombes",
             "clube": null,
@@ -757795,7 +757871,7 @@
             "sex": "M"
           },
           {
-            "pos": 14,
+            "pos": 15,
             "fed": null,
             "nome": "Lui Saat",
             "clube": null,
@@ -757807,7 +757883,7 @@
             "sex": "M"
           },
           {
-            "pos": 15,
+            "pos": 16,
             "fed": null,
             "nome": "Kermo Sikaste",
             "clube": null,
@@ -757819,7 +757895,20 @@
             "sex": "M"
           },
           {
-            "pos": 16,
+            "pos": 17,
+            "fed": "61361",
+            "nome": "Hunter Armstrong",
+            "clube": "Vilamoura, C. G",
+            "hcp": 5.7,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "dob": "2012-04-23",
+            "sex": "M"
+          },
+          {
+            "pos": 18,
             "fed": null,
             "nome": "Platon Oja",
             "clube": null,
@@ -757831,7 +757920,7 @@
             "sex": "M"
           },
           {
-            "pos": 17,
+            "pos": 19,
             "fed": null,
             "nome": "Hugo Erik Pääsuke",
             "clube": null,
@@ -757843,7 +757932,7 @@
             "sex": "M"
           },
           {
-            "pos": 18,
+            "pos": 20,
             "fed": null,
             "nome": "Andreas Rebecchi",
             "clube": null,
@@ -757877,14 +757966,14 @@
       "date": "2027-01-04",
       "campo": "Vilamoura - Millennium",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 24 jogadores (17 rapazes, 7 raparigas) + 10 reservados «PJT». Entram Casey Coombes (Ireland, 4.3), Oliver Newman (United Kingdom, 0.3) e Sebastião Sardinha Saraiva (46195, Miramar, 2010, 3.8 = FPG). Saem Oliver Gorbunov (28.6) e Sandra Liis Ränk (37.4) — os dois acima do HI máximo dos Termos (18,0), por isso ficam em `admissions.saidos` e não como desinscritos (o PJT não diz porquê; a Lumia Saat 18.3 e a Gloria Veskimeister 21.3, também acima, continuam na lista). Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 25 jogadores (18 rapazes, 7 raparigas) + 10 reservados «PJT». Entra José Miguel Franco de Sousa (40112, Estoril, 2006, +1.8 = FPG); ninguém saiu.",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 24 jogadores (17 rapazes, 7 raparigas) + 10 reservados «PJT». Entram Casey Coombes (Ireland, 4.3), Oliver Newman (United Kingdom, 0.3) e Sebastião Sardinha Saraiva (46195, Miramar, 2010, 3.8 = FPG). Saem Oliver Gorbunov (28.6) e Sandra Liis Ränk (37.4) — os dois acima do HI máximo dos Termos (18,0), por isso ficam em `admissions.saidos` e não como desinscritos (o PJT não diz porquê; a Lumia Saat 18.3 e a Gloria Veskimeister 21.3, também acima, continuam na lista). Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 25 jogadores (18 rapazes, 7 raparigas) + 10 reservados «PJT». Entra José Miguel Franco de Sousa (40112, Estoril, 2006, +1.8 = FPG); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 28 linhas = 27 jogadores (20 rapazes, 7 raparigas) + 10 reservados «PJT» — o Hugo Erik Pääsuke está duas vezes («Estonia» e «Estonian», 12.3) e fica uma vez só. Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5; a FPG não lhe dá handicap — o mesmo federado do Morgado de 04/12) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7 na lista, a FPG não lhe dá handicap; único com este nome na federação, britânico e do clube de Vilamoura, como na lista); ninguém saiu.",
       "admissions": {
         "name": "Millennium International Junior Classic 2027 - Raparigas",
         "date": "2027-01-04",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 25 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 27 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
         "totalInscritos": 7,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 10/12/2026 11:43 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
@@ -757993,17 +758082,30 @@
       "date": "2027-01-09",
       "campo": "Vilamoura - Laguna",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 12 jogadores (10 rapazes, 2 raparigas) + 10 reservados «PJT»; entra Casey Coombes (Ireland, 4.3) — inscrição tardia (o prazo era 01/12); ninguém saiu. Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 14 jogadores (11 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Gabriel Costa (53838, Amendoeira, 2015, 12.0 = FPG) e Nora Linda Pääsuke (Estonia, 17.8) — inscrições tardias (o prazo era 01/12); ninguém saiu.",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 12 jogadores (10 rapazes, 2 raparigas) + 10 reservados «PJT»; entra Casey Coombes (Ireland, 4.3) — inscrição tardia (o prazo era 01/12); ninguém saiu. Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 14 jogadores (11 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Gabriel Costa (53838, Amendoeira, 2015, 12.0 = FPG) e Nora Linda Pääsuke (Estonia, 17.8) — inscrições tardias (o prazo era 01/12); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 17 jogadores (14 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5), Kristofers Ventinieks (Latvia, 3.6; já no Millennium) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7) — inscrições tardias (o prazo era 01/12); ninguém saiu.",
       "admissions": {
         "name": "Laguna International Junior Classic 2027 - Rapazes",
         "date": "2027-01-09",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 14 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
-        "totalInscritos": 11,
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 17 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
+        "totalInscritos": 14,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 10/12/2026 11:43 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
+            "fed": "61264",
+            "nome": "Domeniks Tralmaks",
+            "clube": "Espiche",
+            "hcp": -0.5,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "dob": "2009-11-21",
+            "sex": "M"
+          },
+          {
+            "pos": 2,
             "fed": null,
             "nome": "Kaur-Mattias Kuuskme",
             "clube": null,
@@ -758015,7 +758117,7 @@
             "sex": "M"
           },
           {
-            "pos": 2,
+            "pos": 3,
             "fed": null,
             "nome": "Aleksander Kraag",
             "clube": null,
@@ -758027,7 +758129,7 @@
             "sex": "M"
           },
           {
-            "pos": 3,
+            "pos": 4,
             "fed": null,
             "nome": "Roberts Augusts Dombrovskis",
             "clube": null,
@@ -758039,7 +758141,7 @@
             "sex": "M"
           },
           {
-            "pos": 4,
+            "pos": 5,
             "fed": "58534",
             "nome": "Isaac Chin",
             "clube": "Vilamoura, C. G",
@@ -758052,7 +758154,19 @@
             "sex": "M"
           },
           {
-            "pos": 5,
+            "pos": 6,
+            "fed": null,
+            "nome": "Kristofers Ventinieks",
+            "clube": null,
+            "hcp": 3.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Latvia",
+            "sex": "M"
+          },
+          {
+            "pos": 7,
             "fed": null,
             "nome": "Hart Oskar Aoveer",
             "clube": null,
@@ -758064,7 +758178,7 @@
             "sex": "M"
           },
           {
-            "pos": 6,
+            "pos": 8,
             "fed": null,
             "nome": "Casey Coombes",
             "clube": null,
@@ -758076,7 +758190,7 @@
             "sex": "M"
           },
           {
-            "pos": 7,
+            "pos": 9,
             "fed": null,
             "nome": "Lui Saat",
             "clube": null,
@@ -758088,7 +758202,7 @@
             "sex": "M"
           },
           {
-            "pos": 8,
+            "pos": 10,
             "fed": null,
             "nome": "Kermo Sikaste",
             "clube": null,
@@ -758100,7 +758214,20 @@
             "sex": "M"
           },
           {
-            "pos": 9,
+            "pos": 11,
+            "fed": "61361",
+            "nome": "Hunter Armstrong",
+            "clube": "Vilamoura, C. G",
+            "hcp": 5.7,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "dob": "2012-04-23",
+            "sex": "M"
+          },
+          {
+            "pos": 12,
             "fed": null,
             "nome": "Platon Oja",
             "clube": null,
@@ -758112,7 +758239,7 @@
             "sex": "M"
           },
           {
-            "pos": 10,
+            "pos": 13,
             "fed": "53838",
             "nome": "Gabriel Costa",
             "clube": "Amendoeira",
@@ -758125,7 +758252,7 @@
             "sex": "M"
           },
           {
-            "pos": 11,
+            "pos": 14,
             "fed": null,
             "nome": "Hugo Erik Pääsuke",
             "clube": null,
@@ -758147,14 +758274,14 @@
       "date": "2027-01-09",
       "campo": "Vilamoura - Laguna",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 12 jogadores (10 rapazes, 2 raparigas) + 10 reservados «PJT»; entra Casey Coombes (Ireland, 4.3) — inscrição tardia (o prazo era 01/12); ninguém saiu. Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 14 jogadores (11 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Gabriel Costa (53838, Amendoeira, 2015, 12.0 = FPG) e Nora Linda Pääsuke (Estonia, 17.8) — inscrições tardias (o prazo era 01/12); ninguém saiu.",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 12 jogadores (10 rapazes, 2 raparigas) + 10 reservados «PJT»; entra Casey Coombes (Ireland, 4.3) — inscrição tardia (o prazo era 01/12); ninguém saiu. Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 14 jogadores (11 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Gabriel Costa (53838, Amendoeira, 2015, 12.0 = FPG) e Nora Linda Pääsuke (Estonia, 17.8) — inscrições tardias (o prazo era 01/12); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 17 jogadores (14 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5), Kristofers Ventinieks (Latvia, 3.6; já no Millennium) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7) — inscrições tardias (o prazo era 01/12); ninguém saiu.",
       "admissions": {
         "name": "Laguna International Junior Classic 2027 - Raparigas",
         "date": "2027-01-09",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 14 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 17 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
         "totalInscritos": 3,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 10/12/2026 11:43 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
@@ -758840,14 +758967,14 @@
       "date": "2027-01-14",
       "campo": "Vilamoura - Pinhal",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January (prova «Championship»)), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/portuguese-international-u16-championship), actualizado a 02/12/2026 10:51:54 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Vilamoura_International_Junior_Championship_Entry_List.pdf): «10 players» + 10 lugares reservados «PJT» sem nome — o Aleksander Kraag aparece duas vezes (2.1 «Estonia» e 2.1 «Estonian») e fica uma vez só: 9 rapazes, nenhuma rapariga (o tcode 96608 fica guardado para elas). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Pinhal Vilamoura Golf Course, 14–16/01/2027 (treino a 13/01), WAGR, 54 buracos (3 × 18) sem cut; até 21 anos — Overall dos 14 aos 21 (WAGR, HI máx. 10,0), sem Sub-14; prémios: vencedor Overall e 1.º/2.º/3.º Sub-21, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão). O endereço da prova no site do PJT ainda é o antigo, «portuguese-international-u16-championship». Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima do HI máximo dos Termos (10,0) a 02/12: Hugo Erik Pääsuke 12,3. O Seb Creaser vem «United Kingdom» (no Millennium, «England») — fica o de cada PDF. Conferida a 09/12/2026 com a Entry List da página da prova no PJT (gerada às 18:45): igual à de 02/12.",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January (prova «Championship»)), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/portuguese-international-u16-championship), actualizado a 02/12/2026 10:51:54 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Vilamoura_International_Junior_Championship_Entry_List.pdf): «10 players» + 10 lugares reservados «PJT» sem nome — o Aleksander Kraag aparece duas vezes (2.1 «Estonia» e 2.1 «Estonian») e fica uma vez só: 9 rapazes, nenhuma rapariga (o tcode 96608 fica guardado para elas). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Pinhal Vilamoura Golf Course, 14–16/01/2027 (treino a 13/01), WAGR, 54 buracos (3 × 18) sem cut; até 21 anos — Overall dos 14 aos 21 (WAGR, HI máx. 10,0), sem Sub-14; prémios: vencedor Overall e 1.º/2.º/3.º Sub-21, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão). O endereço da prova no site do PJT ainda é o antigo, «portuguese-international-u16-championship». Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima do HI máximo dos Termos (10,0) a 02/12: Hugo Erik Pääsuke 12,3. O Seb Creaser vem «United Kingdom» (no Millennium, «England») — fica o de cada PDF. Conferida a 09/12/2026 com a Entry List da página da prova no PJT (gerada às 18:45): igual à de 02/12. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 12 linhas = 11 jogadores (o Aleksander Kraag continua duas vezes) — 10 rapazes e 1 rapariga — + 10 reservados «PJT». Entram Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7) e a 1.ª rapariga, Elena Leblond (France; a lista escreve «Leblond Elena», com -5 = plus 5,0 — o mesmo plus 5 da Entry List do Quinta do Lago; no Millennium e no Laguna a lista do PJT dá-lhe 0) → separador «Raparigas» novo, 966/96608; ninguém saiu.",
       "admissions": {
         "name": "Vilamoura International Junior Championship 2027 - Rapazes",
         "date": "2027-01-14",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 10 jogadores (o Aleksander Kraag está duas vezes) + 10 lugares reservados · inscrições até 01/12 às 18:00",
-        "totalInscritos": 9,
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 11 jogadores (o Aleksander Kraag está duas vezes) + 10 lugares reservados · inscrições até 01/12 às 18:00",
+        "totalInscritos": 10,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 09/12/2026 18:45 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
@@ -758936,6 +759063,19 @@
           },
           {
             "pos": 8,
+            "fed": "61361",
+            "nome": "Hunter Armstrong",
+            "clube": "Vilamoura, C. G",
+            "hcp": 5.7,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "United Kingdom",
+            "dob": "2012-04-23",
+            "sex": "M"
+          },
+          {
+            "pos": 9,
             "fed": null,
             "nome": "Platon Oja",
             "clube": null,
@@ -758947,7 +759087,7 @@
             "sex": "M"
           },
           {
-            "pos": 9,
+            "pos": 10,
             "fed": null,
             "nome": "Hugo Erik Pääsuke",
             "clube": null,
@@ -758964,6 +759104,38 @@
     },
     {
       "ccode": "966",
+      "tcode": "96608",
+      "name": "Vilamoura International Junior Championship 2027 - Raparigas",
+      "date": "2027-01-14",
+      "campo": "Vilamoura - Pinhal",
+      "_manual": true,
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January (prova «Championship»)), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/portuguese-international-u16-championship), actualizado a 02/12/2026 10:51:54 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Vilamoura_International_Junior_Championship_Entry_List.pdf): «10 players» + 10 lugares reservados «PJT» sem nome — o Aleksander Kraag aparece duas vezes (2.1 «Estonia» e 2.1 «Estonian») e fica uma vez só: 9 rapazes, nenhuma rapariga (o tcode 96608 fica guardado para elas). O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Pinhal Vilamoura Golf Course, 14–16/01/2027 (treino a 13/01), WAGR, 54 buracos (3 × 18) sem cut; até 21 anos — Overall dos 14 aos 21 (WAGR, HI máx. 10,0), sem Sub-14; prémios: vencedor Overall e 1.º/2.º/3.º Sub-21, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão). O endereço da prova no site do PJT ainda é o antigo, «portuguese-international-u16-championship». Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima do HI máximo dos Termos (10,0) a 02/12: Hugo Erik Pääsuke 12,3. O Seb Creaser vem «United Kingdom» (no Millennium, «England») — fica o de cada PDF. Conferida a 09/12/2026 com a Entry List da página da prova no PJT (gerada às 18:45): igual à de 02/12. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 12 linhas = 11 jogadores (o Aleksander Kraag continua duas vezes) — 10 rapazes e 1 rapariga — + 10 reservados «PJT». Entram Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7) e a 1.ª rapariga, Elena Leblond (France; a lista escreve «Leblond Elena», com -5 = plus 5,0 — o mesmo plus 5 da Entry List do Quinta do Lago; no Millennium e no Laguna a lista do PJT dá-lhe 0) → separador «Raparigas» novo, 966/96608; ninguém saiu.",
+      "admissions": {
+        "name": "Vilamoura International Junior Championship 2027 - Raparigas",
+        "date": "2027-01-14",
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 11 jogadores (o Aleksander Kraag está duas vezes) + 10 lugares reservados · inscrições até 01/12 às 18:00",
+        "totalInscritos": 1,
+        "reservas": 0,
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Elena Leblond",
+            "clube": null,
+            "hcp": -5,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "France",
+            "sex": "F"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "966",
       "tcode": "96609",
       "name": "Palmares International Junior Classic 2027",
       "date": "2027-01-22",
@@ -758973,10 +759145,10 @@
       "admissions": {
         "name": "Palmares International Junior Classic 2027",
         "date": "2027-01-22",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 0 jogadores + 58 lugares reservados · inscrições até 01/01 às 18:00",
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 0 jogadores + 58 lugares reservados · inscrições até 01/01 às 18:00",
         "totalInscritos": 0,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 09/12/2026 18:45 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "reservados": [
           {
             "grupo": "PJT",
@@ -759158,10 +759330,10 @@
       "admissions": {
         "name": "Palmares International Junior Classic II 2027 - Rapazes",
         "date": "2027-01-27",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 1 jogador + 51 lugares reservados (PJT 10, Team Finland 28, Team TGC 13) · inscrições até 01/01 às 18:00",
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 1 jogador + 51 lugares reservados (PJT 10, Team Finland 28, Team TGC 13) · inscrições até 01/01 às 18:00",
         "totalInscritos": 1,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 09/12/2026 18:45 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
@@ -759412,10 +759584,10 @@
       "admissions": {
         "name": "Morgado International Junior Classic II 2027",
         "date": "2027-02-05",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 0 jogadores + 30 lugares reservados (PJT 10, Team TGC 20) · inscrições até 01/01 às 18:00",
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 0 jogadores + 30 lugares reservados (PJT 10, Team TGC 20) · inscrições até 01/01 às 18:00",
         "totalInscritos": 0,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 09/12/2026 18:45 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "reservados": [
           {
             "grupo": "PJT",
@@ -760012,25 +760184,38 @@
     {
       "ccode": "966",
       "tcode": "96615",
-      "name": "Palmares International Junior Classic III 2027",
+      "name": "Palmares International Junior Classic III 2027 - Rapazes",
       "date": "2027-02-10",
       "campo": "Palmares Ocean Living & Golf",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 4 — February), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lida a 09/12/2026 na página da prova no PJT (portugaljuniortour.pt/events/international-palmares-junior-classic-iii), Entry List gerada às 18:45 (Lisboa) — os mesmos dados do PDF do botão «Entry List»: 0 jogadores — uma entrada só, sem sexo; quando houver nomes, passa a «- Rapazes» (96615) e «- Raparigas» (96616) + 10 lugares reservados sem nome (PJT 10). A Entry List só traz nome, HCP e país, por sexo (plus gravado negativo); sem categorias por idade. Actualizar = reler a lista nova e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Sem regra de tees (os Termos não dizem as marcas). Termos (página do PJT, lidos a 09/12/2026; iguais nas quatro provas de Fevereiro): Palmares Ocean Living & Golf, 10–12/02/2027 (treino a 9/02), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score; um Sub-14 pode pedir para jogar o Overall); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). O PJT não diz que percurso se joga (Alvor, Lagos ou Praia), por isso o campo fica com o nome do PJT e não liga a nenhum da lista.",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 4 — February), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lida a 09/12/2026 na página da prova no PJT (portugaljuniortour.pt/events/international-palmares-junior-classic-iii), Entry List gerada às 18:45 (Lisboa) — os mesmos dados do PDF do botão «Entry List»: 0 jogadores — uma entrada só, sem sexo; quando houver nomes, passa a «- Rapazes» (96615) e «- Raparigas» (96616) + 10 lugares reservados sem nome (PJT 10). A Entry List só traz nome, HCP e país, por sexo (plus gravado negativo); sem categorias por idade. Actualizar = reler a lista nova e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Sem regra de tees (os Termos não dizem as marcas). Termos (página do PJT, lidos a 09/12/2026; iguais nas quatro provas de Fevereiro): Palmares Ocean Living & Golf, 10–12/02/2027 (treino a 9/02), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score; um Sub-14 pode pedir para jogar o Overall); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). O PJT não diz que percurso se joga (Alvor, Lagos ou Praia), por isso o campo fica com o nome do PJT e não liga a nenhum da lista. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 1 jogador + 10 reservados «PJT». Entra Jonas Müller (Switzerland, 3.2; sem federado FPG) → a carta passa a «- Rapazes» (96615); o 96616 fica guardado para as raparigas.",
       "admissions": {
-        "name": "Palmares International Junior Classic III 2027",
+        "name": "Palmares International Junior Classic III 2027 - Rapazes",
         "date": "2027-02-10",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 0 jogadores + 10 lugares reservados · inscrições até 01/01 às 18:00",
-        "totalInscritos": 0,
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 1 jogador + 10 lugares reservados · inscrições até 01/01 às 18:00",
+        "totalInscritos": 1,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 09/12/2026 18:45 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "reservados": [
           {
             "grupo": "PJT",
             "lugares": 10
           }
         ],
-        "players": []
+        "players": [
+          {
+            "pos": 1,
+            "fed": null,
+            "nome": "Jonas Müller",
+            "clube": null,
+            "hcp": 3.2,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Switzerland",
+            "sex": "M"
+          }
+        ]
       },
       "draws": {}
     },
@@ -760404,17 +760589,29 @@
       "date": "2027-02-17",
       "campo": "Morgado Golf",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 5 — February), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lida a 09/12/2026 na página da prova no PJT (portugaljuniortour.pt/events/international-morgado-junior-classic-iii), Entry List gerada às 18:45 (Lisboa) — os mesmos dados do PDF do botão «Entry List»: 1 jogador (rapaz); nenhuma rapariga (o tcode 96618 fica guardado para elas) + 38 lugares reservados sem nome (PJT 10, Team Finland 28). A Entry List só traz nome, HCP e país, por sexo (plus gravado negativo); sem categorias por idade. Actualizar = reler a lista nova e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Sem regra de tees (os Termos não dizem as marcas). Termos (página do PJT, lidos a 09/12/2026; iguais nas quatro provas de Fevereiro): NAU Morgado Golf & Country Club, 17–19/02/2027 (treino a 16/02), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score; um Sub-14 pode pedir para jogar o Overall); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Lucas Lemeunier: a lista diz «Française» → France; sem federado FPG. A página da FPG desta prova é a «morgado-international-junior-classic-ii-2» (a FPG chama-lhe «II», mas as datas são as do III).",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 5 — February), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lida a 09/12/2026 na página da prova no PJT (portugaljuniortour.pt/events/international-morgado-junior-classic-iii), Entry List gerada às 18:45 (Lisboa) — os mesmos dados do PDF do botão «Entry List»: 1 jogador (rapaz); nenhuma rapariga (o tcode 96618 fica guardado para elas) + 38 lugares reservados sem nome (PJT 10, Team Finland 28). A Entry List só traz nome, HCP e país, por sexo (plus gravado negativo); sem categorias por idade. Actualizar = reler a lista nova e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Sem regra de tees (os Termos não dizem as marcas). Termos (página do PJT, lidos a 09/12/2026; iguais nas quatro provas de Fevereiro): NAU Morgado Golf & Country Club, 17–19/02/2027 (treino a 16/02), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score; um Sub-14 pode pedir para jogar o Overall); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/01 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Lucas Lemeunier: a lista diz «Française» → France; sem federado FPG. A página da FPG desta prova é a «morgado-international-junior-classic-ii-2» (a FPG chama-lhe «II», mas as datas são as do III). Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 2 jogadores + 38 reservados (PJT 10, Team Finland 28). Entra Taito Enqvist («Finnish» → Finland, 1.9; já no Álamos II); ninguém saiu.",
       "admissions": {
         "name": "Morgado International Junior Classic III 2027 - Rapazes",
         "date": "2027-02-17",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 1 jogador + 38 lugares reservados (PJT 10, Team Finland 28) · inscrições até 01/01 às 18:00",
-        "totalInscritos": 1,
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 2 jogadores + 38 lugares reservados (PJT 10, Team Finland 28) · inscrições até 01/01 às 18:00",
+        "totalInscritos": 2,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 09/12/2026 18:45 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
+            "fed": null,
+            "nome": "Taito Enqvist",
+            "clube": null,
+            "hcp": 1.9,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Finland",
+            "sex": "M"
+          },
+          {
+            "pos": 2,
             "fed": null,
             "nome": "Lucas Lemeunier",
             "clube": null,
@@ -760788,10 +760985,10 @@
       "admissions": {
         "name": "Álamos International Junior Classic II 2027 - Rapazes",
         "date": "2027-02-22",
-        "status": "Entry List do Portugal Junior Tour de 10/12/2026 · 1 jogador + 38 lugares reservados (PJT 10, Team Finland 28) · inscrições até 01/01 às 18:00",
+        "status": "Entry List do Portugal Junior Tour de 11/12/2026 · 1 jogador + 38 lugares reservados (PJT 10, Team Finland 28) · inscrições até 01/01 às 18:00",
         "totalInscritos": 1,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 09/12/2026 18:45 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 11/12/2026 20:29 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
