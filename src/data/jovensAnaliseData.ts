@@ -53,6 +53,8 @@ export interface PodiumEntry {
   pos: number | null;             // posição REAL no leaderboard
   gross: number | null;
   toPar: number | null;
+  /** HCP exacto com que jogou a prova (o da classificação/cartão da FPG; negativo = plus). */
+  hcp: number | null;
 }
 
 export interface Champion {
@@ -581,6 +583,7 @@ export function buildJovensAnalise(
         pos: px.pos,
         gross: px.gross,
         toPar,
+        hcp: typeof p.hcpExact === "number" && Number.isFinite(p.hcpExact) ? p.hcpExact : null,
       };
     };
 

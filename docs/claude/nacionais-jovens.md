@@ -33,6 +33,13 @@ interface, os nomes abreviados lêem-se com `provaPorExtenso` (`utils/format.ts`
 `classifyTournament` do `jovensAnaliseData.ts`; o `shortTournamentName` também os conhece.
 Trava: `src/data/__tests__/nacionaisAntigos.test.ts` (os 8 campeões de 2004).
 
+**HCP de cada campeão e vice** (11/12/2026, pedido dela: «aqui tb poderia estar o HCP do atleta no
+momento, pois está no cartão»): a linha de baixo da célula diz «fed · idade · HCP · total (±par)».
+É o `hcpExact` do jogador na própria prova (o `exact_hcp` da classificação da FPG — todos os 5135
+jogadores do ficheiro o têm, desde 2004; negativo = plus, escrito «+1.1» a dourado pelo `HcpText`).
+Vem em `PodiumEntry.hcp` (`jovensAnaliseData.ts`), por isso aparece também nos Regionais. O mesmo
+teste confere que cada campeão e vice traz o HCP da sua linha na prova.
+
 ### Workflow de scrape em chunks
 
 Devido a limites de tamanho do download via `URL.createObjectURL` no browser

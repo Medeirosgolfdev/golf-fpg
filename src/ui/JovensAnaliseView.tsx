@@ -38,6 +38,7 @@ import ExtLink from "./ExternalLink";
 import ShowMoreButton from "./ShowMoreButton";
 import SectionTitle from "./SectionTitle";
 import { Tint } from "./DataStyle";
+import { HcpText } from "./HcpPill";
 
 const ESC_ORDER = ["Sub 10", "Sub 12", "Sub 14", "Sub 16", "Sub 18", "Sub 24"];
 
@@ -112,6 +113,7 @@ function PodiumLine({ p, columnEsc, expectedPos, highlightManuel = true }: {
       <div className="fs-10 muted u-d-flex u-ai-center u-gap-4px u-fwr-wrap">
         {p.fed && <span>{p.fed}</span>}
         {p.age != null && <span>· {p.age}a</span>}
+        {p.hcp != null && <span title="HCP com que jogou a prova (o do cartão da FPG)">· HCP <HcpText hcp={p.hcp} /></span>}
         {p.gross != null && <span>· {p.gross}{toPar ? ` (${toPar})` : ""}</span>}
       </div>
     </div>

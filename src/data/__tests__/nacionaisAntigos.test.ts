@@ -45,6 +45,21 @@ describe("/titulos/nacional com os dados reais", () => {
     ]);
     expect(Math.min(...a.years)).toBe(2004);
   });
+  it("cada campeão e vice traz o HCP com que jogou a prova (o do cartão da FPG)", () => {
+    // Pedido da Mariana (11/12/2026): «aqui tb poderia estar o HCP do atleta no momento».
+    const a = buildJovensAnalise(tournaments.filter((t) => !/de\s+clubes/i.test(t.name || "")), {});
+    const pedro = a.nacionalChampions.find((c) => c.year === 2004 && c.escalao === "Sub 14" && c.sex === "M");
+    expect(pedro?.champion.hcp).toBe(3.1);
+    const porProva = new Map(tournaments.map((t) => [`${t.ccode}/${t.tcode}`, t]));
+    for (const c of a.nacionalChampions) {
+      for (const e of [c.champion, c.runnerUp]) {
+        if (!e?.fed) continue;
+        const jog = porProva.get(`${c.ccode}/${c.tcode}`)?.players.find((p) => String(p.fedCode ?? "") === e.fed);
+        expect(jog, `${c.year} ${c.escalao} ${e.name}`).toBeTruthy();
+        expect(e.hcp).toBe(typeof jog?.hcpExact === "number" ? jog.hcpExact : null);
+      }
+    }
+  });
   it("«Camp. Nac. de Clubes» não dá títulos individuais, mesmo sem o filtro da página", () => {
     const a = buildJovensAnalise(tournaments.filter((t) => t.date?.startsWith("2010")), {});
     expect(a.nacionalChampions.some((c) => c.tcode === "00259" || c.tcode === "00260")).toBe(false);
