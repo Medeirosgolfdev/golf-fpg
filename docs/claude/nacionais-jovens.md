@@ -3,11 +3,35 @@
 > Detalhe tirado do CLAUDE.md a 2026-09-15 (o CLAUDE.md fica só com o essencial e
 > aponta para aqui). Datas entre parênteses = quando a regra ou a medição foi feita.
 
-## Página `/nacionais-jovens` — Campeões Nacionais de Jovens (2005-2026)
+## Página `/nacionais-jovens` — Campeões Nacionais de Jovens (2004-2026)
 
 Página dedicada à vista histórica dos Campeonatos Nacionais Sub-10 a Sub-18.
 Reusa o `JovensAnaliseView` (mesmo layout de `/FPG/jovens`) mas alimentado por
-`fpg-nacionais-historico.json` (160 + 46 = 206 torneios, 21 anos).
+`fpg-nacionais-historico.json` (160 + 46 = 206 torneios, 21 anos; 212 desde 11/12/2026, 23 anos).
+
+### Nacionais antigos com o nome abreviado — 2004 e Clubes 2010 (11/12/2026)
+
+A página «Histórico de Resultados» de `competicoes.fpg.pt/historico-de-resultados/` é só um
+iframe para a lista de torneios do scoring (`scoring-pt.datagolf.pt/scripts/tournaments.asp?club=000`)
+— a mesma `TournamentsLST` de onde saiu este ficheiro. **Não há nada antes de 2004** (o 1.º torneio
+do clube 000 é o 00001, 10/01/2004). Faltavam 6 provas porque a FPG as escreveu abreviadas e o
+filtro só aceitava «Campeonato Nacional» por extenso:
+
+- **Nacional de Jovens 2004**, Quinta do Brinçal, 03/04/2004 — 000/00011 Sub-18 (20), 00012
+  Sub-16 (33), 00013 Sub-14 (34), 00014 Sub-12 (21, 4 voltas): «CAMP. NACIONAL DE JOVENS SUB-N».
+  Quadros mistos (rapazes e raparigas no mesmo torneio), como até 2017.
+- **Nacional de Clubes 2010**, Estela, 06/04/2010 — 000/00259 Sub-14 (40), 00260 Sub-18 (54):
+  «Camp. Nac. de Clubes Sub-N - 2010».
+- Fica de fora o 000/10203 «Campeonato Nacional de Jovens 3º Volta Cancelada» (Santo Estevão,
+  18/04/2019): a FPG não tem classificação nenhuma.
+
+Juntam-se com `node scripts/rebuild-nacionais-historico.js --novos [--dry-run]`: procura na
+`TournamentsLST` (todas as épocas) os Nacionais que o ficheiro não tem e junta-os **sem mexer nos
+que lá estão** (os de 2026 têm inscrições e draws juntados à mão). Pelo caminho público da FPG,
+sem cookies; cartões buraco a buraco, CR/Slope e federado de cada jogador (até em 2004). Na
+interface, os nomes abreviados lêem-se com `provaPorExtenso` (`utils/format.ts`), no
+`classifyTournament` do `jovensAnaliseData.ts`; o `shortTournamentName` também os conhece.
+Trava: `src/data/__tests__/nacionaisAntigos.test.ts` (os 8 campeões de 2004).
 
 ### Workflow de scrape em chunks
 
@@ -131,6 +155,7 @@ jogadores na última linha. Fix: `paddingBottom: 14px` na div wrapper.
 ### Tcodes Nacionais Jovens conhecidos
 
 **Pré-2018 (formato antigo "Sub N - YYYY", torneios mistos M+F):**
+- 2004: 00011-00014 (Sub-18 → Sub-12), «CAMP. NACIONAL DE JOVENS SUB-N»
 - 2005-2017: tcodes 00xxx (5 dígitos com zero leading) e 100xx
 - M e F competiam no MESMO torneio; campeões separados por sexo via `p.sex`
 

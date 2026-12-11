@@ -21,7 +21,7 @@
  */
 import type { Tournament, Player } from "./fpgTypes";
 import type { PlayersDB } from "../ui/tournamentPrimitives";
-import { escalaoAtDate } from "../utils/format";
+import { escalaoAtDate, provaPorExtenso } from "../utils/format";
 import { isPtCountry } from "../utils/flagUtils";
 import { parsePos, posicoesComEmpates, temCartao } from "../utils/classificacao";
 import { soma } from "../utils/mathUtils";
@@ -185,7 +185,8 @@ function ccodeToRegion(ccode: string | null | undefined): string {
 //   - "Campeonato Nacional de Clubes" → EXCLUI (competição de equipas, não
 //     individual).
 function classifyTournament(t: Tournament): ChampionshipType | null {
-  const name = t.name || "";
+  // «CAMP. NACIONAL DE JOVENS SUB-12» (2004) e «Camp. Nac. de Clubes» (2010) também contam.
+  const name = provaPorExtenso(t.name);
   // Clubes (equipas) — excluir
   if (/Campeonato\s+Nacional\s+(de\s+)?Clubes/i.test(name)) return null;
   // Drive Challenge — excluir (circuito regional/iniciação, não nacional)

@@ -13,11 +13,24 @@
  *
  * Persistência: se script interrompido, retoma exactamente onde parou.
  * Protecção: NÃO sobrescreve historico se 0 torneios processados (mantém o anterior).
+ *
+ * --novos [--dry-run] (11/12/2026): procura na FPG (TournamentsLST do clube 000, todas as
+ *   épocas) os Nacionais de Jovens/Clubes que ainda NÃO estão no ficheiro e junta-os, sem
+ *   tocar nos que lá estão (os de 2026 têm inscrições e draws juntados à mão). Foi assim que
+ *   entraram o Nacional de Jovens 2004 e o de Clubes 2010, que a primeira recolha deixou de
+ *   fora porque os nomes vinham abreviados («CAMP. NACIONAL DE JOVENS SUB-12», «Camp. Nac.
+ *   de Clubes»). A página «Histórico de Resultados» de competicoes.fpg.pt é só uma janela
+ *   para esta mesma lista (iframe tournaments.asp, clube 000); nada antes de 2004.
+ *
+ * Pedidos pelo caminho público da FPG (scripts/lib/fpg-session.js); as cookies, se houver,
+ * só como plano B.
  */
 
 const fs = require("fs");
 const path = require("path");
 const { lisbonCivilDayStr } = require("../lib/helpers");
+const { criarRoteador } = require("./lib/fpg-session");
+const { writeJsonGuarded } = require("./lib/shrink-guard");
 
 const ROOT = path.join(__dirname, "..");
 const DATA_DIR = path.join(ROOT, "public", "data");
@@ -27,37 +40,47 @@ const FEDERADOS_INATIVOS_PATH = path.join(ROOT, "data-archive", "federados-inati
 const STATE_PATH = path.join(DATA_DIR, ".rebuild-nacionais-state.json");
 const COOKIES_PATH = path.join(ROOT, "api", ".scoring-datagolf-cookies.json");
 
-const COOKIES = JSON.parse(fs.readFileSync(COOKIES_PATH, "utf8")).cookieHeader;
+// Cookies: só plano B — o caminho público não expira (ver scripts/lib/fpg-session.js).
+let COOKIES = null;
+try { COOKIES = JSON.parse(fs.readFileSync(COOKIES_PATH, "utf8")).cookieHeader || null; } catch { /* sem cookies: só o público */ }
 const BASE = "https://scoring.datagolf.pt";
 const HEADERS = {
   "Content-Type": "application/json; charset=utf-8",
   "X-Requested-With": "XMLHttpRequest",
   Origin: BASE,
   Referer: BASE + "/pt/tournaments.aspx",
-  Cookie: COOKIES,
 };
 
-let _logFirstError = true;
-async function callApi(endpoint, body) {
-  const res = await fetch(BASE + endpoint, {
+async function dgPostCookies(pathname, body, qs) {
+  const res = await fetch(`${BASE}/pt/${pathname}${qs ? "?" + qs : ""}`, {
     method: "POST",
-    headers: HEADERS,
+    headers: { ...HEADERS, Cookie: COOKIES },
     body: JSON.stringify(body),
   });
-  const text = await res.text();
+  const j = res.ok ? await res.json().catch(() => null) : null;
+  const d = j && j.d;
+  if (!d || d.Result !== "OK") {
+    const e = new Error(`${pathname}: HTTP ${res.status}, Result=${d ? d.Result : "?"}`);
+    e.status = 500; // o roteador tenta então o caminho público
+    throw e;
+  }
+  return { Records: d.Records || [], TotalRecordCount: d.TotalRecordCount || 0, Result: "OK" };
+}
+
+const rot = criarRoteador({ dgPost: COOKIES ? dgPostCookies : undefined, info: (m) => console.log("[fpg] " + m) });
+
+let _logFirstError = true;
+/** Um pedido à FPG → `{ ok, records }`. `ok: false` = o pedido FALHOU (≠ lista vazia). */
+async function api(pathname, body, qs) {
   try {
-    const j = JSON.parse(text);
-    if (j.d && j.d.Result !== "OK" && _logFirstError) {
-      console.error("[API ERROR]", endpoint, "->", j.d.Result || JSON.stringify(j.d).slice(0, 200));
-      _logFirstError = false;
-    }
-    return j;
-  } catch {
+    const r = await rot.post(pathname, body, qs);
+    return { ok: true, records: r.Records || [] };
+  } catch (e) {
     if (_logFirstError) {
-      console.error("[API HTML]", endpoint, "->", res.status, text.slice(0, 400));
+      console.error("[API ERROR]", pathname, "->", e.message);
       _logFirstError = false;
     }
-    return { d: { Result: "ERROR", Records: [] } };
+    return { ok: false, records: [] };
   }
 }
 
@@ -70,18 +93,18 @@ async function getClassif(ccode, tcode) {
     minhcp: "-8", maxhcp: "99", idfilter: "-1",
     jtStartIndex: "0", jtPageSize: "200", jtSorting: "classif_pos ASC",
   };
-  const j = await callApi("/pt/classif.aspx/ClassifLST?jtStartIndex=0&jtPageSize=200&jtSorting=classif_pos+ASC", body);
-  return j.d && j.d.Result === "OK" ? j.d.Records || [] : [];
+  return api("classif.aspx/ClassifLST", body, "jtStartIndex=0&jtPageSize=200&jtSorting=classif_pos+ASC");
 }
 
+/** Cartão de um jogador; `null` = a FPG não o tem; `{ erro: true }` = o pedido falhou. */
 async function getScoreCard(scoreId, ccode, tcode) {
   try {
-    const j = await callApi("/pt/classifAgregate.aspx/ScoreCard", {
+    const r = await api("classifAgregate.aspx/ScoreCard", {
       score_id: scoreId, tclub: ccode, tcode: tcode,
       scoringtype: "1", classiftype: "I", classifround: "",
     });
-    if (!j.d || j.d.Result !== "OK") return null;
-    const records = j.d.Records || [];
+    if (!r.ok) return { erro: true };
+    const records = r.records;
     if (records.length === 0) return null;
     const fed = records[0].federated_code || null;
     // Extrair hole-by-hole para cada ronda
@@ -171,29 +194,31 @@ const CHUNK5_EXTRAS = [
 ];
 
 async function fetchTargetsFromFPG() {
-  console.log("[bootstrap] historico vazio — a procurar via TournamentsLST...");
+  console.log("[bootstrap] a procurar via TournamentsLST (clube 000, todas as épocas)...");
   const all = [];
-  for (let start = 0; start < 500; start += 100) {
-    const j = await callApi(
-      "/pt/tournaments.aspx/TournamentsLST?jtStartIndex=" + start + "&jtPageSize=100&jtSorting=started_at%20DESC",
+  // Todas as páginas (eram 475 a 11/12/2026; o tecto antigo de 500 cortaria as mais antigas).
+  for (let start = 0; start < 10000; start += 100) {
+    const r = await api(
+      "tournaments.aspx/TournamentsLST",
       {
         ClubCode: "000", dtIni: "", dtFim: "", CourseName: "",
         TournCode: "", TournName: "Sub",
         jtStartIndex: String(start), jtPageSize: "100",
         jtSorting: "started_at DESC",
       },
+      "jtStartIndex=" + start + "&jtPageSize=100&jtSorting=started_at%20DESC",
     );
-    if (j.d && j.d.Result === "OK") {
-      const recs = j.d.Records || [];
-      all.push(...recs);
-      if (recs.length < 100) break;
-    } else {
-      console.error("[bootstrap] erro:", j.d?.Result || JSON.stringify(j).slice(0, 200));
-      break;
-    }
+    // Uma lista que falha a meio não passa por «não há mais torneios».
+    if (!r.ok) throw new Error("TournamentsLST falhou (jtStartIndex=" + start + ")");
+    all.push(...r.records);
+    if (r.records.length < 100) break;
   }
   function categorize(n) {
-    const t = (n || "").toLowerCase();
+    // Os nomes antigos vêm abreviados («CAMP. NACIONAL DE JOVENS SUB-12», 2004;
+    // «Camp. Nac. de Clubes Sub-18 - 2010»): por extenso antes de comparar.
+    const t = (n || "").toLowerCase()
+      .replace(/\bcamp\.\s*/g, "campeonato ")
+      .replace(/\bnac\.\s*/g, "nacional ");
     if (/drive\s+challenge/.test(t)) return null;
     if (/drive\s+tour/.test(t)) return null;
     if (/^drive\s/.test(t)) return null;
@@ -266,7 +291,8 @@ function detectEscalao(name) {
 }
 
 async function processTournament(t) {
-  const records = await getClassif(t.ccode, t.tcode);
+  const { ok, records } = await getClassif(t.ccode, t.tcode);
+  if (!ok) throw new Error("ClassifLST falhou");
   const players = [];
   for (const p of records) {
     const rs = [];
@@ -288,10 +314,12 @@ async function processTournament(t) {
       roundScores: rs,
     });
   }
+  let cardErrors = 0;
   for (let i = 0; i < players.length; i += 5) {
     const batch = players.slice(i, i + 5);
     const cards = await Promise.all(batch.map(async (p) => [p, await getScoreCard(p.scoreId, t.ccode, t.tcode)]));
     for (const [p, sc] of cards) {
+      if (sc && sc.erro) { cardErrors++; continue; }
       if (!sc) continue;
       if (sc.fed) p.fedCode = sc.fed;
       if (sc.parTotal) p.parTotal = sc.parTotal;
@@ -300,6 +328,8 @@ async function processTournament(t) {
       if (sc.rounds && sc.rounds.length > 0) p.roundScores = sc.rounds;
     }
   }
+  // Cartões que falharam não ficam gravados como «sem cartão»: a prova fica para a próxima corrida.
+  if (cardErrors > 0) throw new Error(cardErrors + " cartões falharam");
   const maxRounds = players.reduce((m, p) => Math.max(m, (p.roundScores || []).length), 1);
   return {
     name: t.name, ccode: t.ccode, tcode: t.tcode, date: t.date,
@@ -384,14 +414,18 @@ async function main() {
     process.exit(1);
   }
 
+  const { lastUpdated, ...resto } = totais(tournaments);
+  gravar({ lastUpdated, source: "rebuild-nacionais-historico.js", ...resto, tournaments });
+}
+
+/** Cabeçalho do ficheiro: data (ISO — a página lê os 10 primeiros caracteres) e contagens. */
+function totais(tournaments) {
   const totalPlayers = tournaments.reduce((s, t) => s + (t.players || []).length, 0);
   const totalScorecards = tournaments.reduce((s, t) => s + (t.players || []).reduce((s2, p) => s2 + (p.roundScores || []).length, 0), 0);
   const withFed = tournaments.reduce((s, t) => s + (t.players || []).filter((p) => p.fedCode).length, 0);
   const withCountry = tournaments.reduce((s, t) => s + (t.players || []).filter((p) => p.country).length, 0);
-
-  const out = {
-    lastUpdated: new Date().toISOString().slice(0, 10).split("-").reverse().join("/"),
-    source: "rebuild-nacionais-historico.js",
+  return {
+    lastUpdated: new Date().toISOString(),
     totalTournaments: tournaments.length,
     totalPlayers, totalScorecards,
     enrichmentStats: {
@@ -399,12 +433,63 @@ async function main() {
       playersWithCountry: withCountry,
       coverage: ((withFed / totalPlayers) * 100).toFixed(1) + "%",
     },
-    tournaments,
   };
-  fs.writeFileSync(HISTORICO_PATH, JSON.stringify(out, null, 2));
-  console.log("\n[ok] " + tournaments.length + " torneios escritos");
-  console.log("     " + totalPlayers + " jogadores | " + totalScorecards + " scorecards");
-  console.log("     " + withFed + " com fedCode (" + out.enrichmentStats.coverage + ") | " + withCountry + " com country");
 }
 
-main();
+function gravar(out) {
+  const w = writeJsonGuarded(HISTORICO_PATH, out, {
+    count: (d) => (d.tournaments || []).length, maxDrop: 0.05, label: "fpg-nacionais-historico", failOnRefuse: true,
+  });
+  if (!w.written) return;
+  console.log("\n[ok] " + out.totalTournaments + " torneios escritos");
+  console.log("     " + out.totalPlayers + " jogadores | " + out.totalScorecards + " scorecards");
+  console.log("     " + out.enrichmentStats.playersWithFed + " com fedCode (" + out.enrichmentStats.coverage + ") | " +
+    out.enrichmentStats.playersWithCountry + " com country");
+}
+
+/**
+ * --novos: junta os Nacionais que a FPG tem e o ficheiro não. Os que já lá estão ficam
+ * exactamente como estão (inscrições, draws e notas juntados à mão incluídos).
+ */
+async function juntarNovos({ dryRun }) {
+  // Ilegível é erro, nunca «vazio» (senão ia tudo como novo).
+  const h = JSON.parse(fs.readFileSync(HISTORICO_PATH, "utf8"));
+  const existentes = h.tournaments || [];
+  if (existentes.length === 0) throw new Error("fpg-nacionais-historico.json sem torneios — correr sem --novos");
+  const tem = new Set(existentes.map((t) => t.ccode + "/" + t.tcode));
+  const alvos = (await fetchTargetsFromFPG()).filter((t) => !tem.has(t.ccode + "/" + t.tcode));
+  console.log("[novos] " + alvos.length + " na FPG e não no ficheiro:");
+  for (const t of alvos) console.log("   " + t.date + " " + t.ccode + "/" + t.tcode + " [" + t.tipo + "] " + t.name + " — " + t.campo);
+  if (dryRun || alvos.length === 0) {
+    if (alvos.length === 0) process.exitCode = 2; // nada de novo
+    return;
+  }
+  const federadosIdx = loadFederadosIndex();
+  const novos = [];
+  let falhas = 0;
+  for (const t of alvos) {
+    try {
+      const r = await processTournament(t);
+      if ((r.players || []).length === 0) { console.log("   [vazio] " + t.ccode + "/" + t.tcode + " — a FPG não tem classificação; fica de fora"); continue; }
+      enrichWithFederados(r, federadosIdx);
+      novos.push(r);
+      console.log("   [ok] " + t.ccode + "/" + t.tcode + " " + r.name + ": " + r.players.length + " jogadores");
+    } catch (e) {
+      falhas++;
+      console.warn("   [falhou] " + t.ccode + "/" + t.tcode + ": " + e.message + " — fica para a próxima corrida");
+    }
+  }
+  if (falhas) process.exitCode = 1;
+  if (novos.length === 0) return;
+  // Mais recentes primeiro, como o resto do ficheiro (sort estável: a ordem dos outros não mexe).
+  const tournaments = [...existentes, ...novos].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  // Mesmas chaves, pela mesma ordem (o _consolidationNote fica onde estava).
+  gravar({ ...h, ...totais(tournaments), tournaments });
+}
+
+const ARGS = process.argv.slice(2);
+if (ARGS.includes("--novos")) {
+  juntarNovos({ dryRun: ARGS.includes("--dry-run") }).catch((e) => { console.error("[ERRO]", e.message); process.exitCode = 1; });
+} else {
+  main();
+}

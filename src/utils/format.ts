@@ -107,8 +107,9 @@ export function shortName(name: string): string {
  *  «USKids European Championship 2026» → «USKids Euro 2026», «Real Club de Golf El
  *  Prat» → «El Prat». `year: "short"` troca «2026» por «'26»; `max` corta no fim. */
 const TOURN_ABBR: [RegExp, string][] = [
-  [/Campeonato\s+Nacional\s+de\s+Jovens\s+/i, "CNJ "],
-  [/Campeonato\s+Nacional\s+(?:de\s+)?/i, "Nacional "],
+  // Também os nomes antigos abreviados («CAMP.NACIONAL DE JOVENS SUB-12», «Camp. Nac. de Clubes»).
+  [/Camp(?:eonato\s+|\.\s*)Nac(?:ional\s+|\.\s*)de\s+Jovens\s+/i, "CNJ "],
+  [/Camp(?:eonato\s+|\.\s*)Nac(?:ional\s+|\.\s*)(?:de\s+)?/i, "Nacional "],
   [/Greatgolf\s+Junior\s+Open(?:\s+with\s+[^·-]+)?/i, "Greatgolf JO"],
   [/Quinta\s+do\s+Lago\s+Junior\s+Open/i, "QdL JO"],
   [/USKids?\s+European\s+Championship/i, "USKids Euro"],
@@ -131,6 +132,13 @@ const TOURN_ABBR: [RegExp, string][] = [
 /** Lista em português: «a» · «a e b» · «a, b e c». */
 export function listaComE(xs: readonly (string | number)[]): string {
   return xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} e ${xs[xs.length - 1]}`;
+}
+
+/** Os nomes antigos da FPG vêm abreviados e em maiúsculas — «CAMP. NACIONAL DE JOVENS SUB-12»
+ *  (2004), «Camp. Nac. de Clubes Sub-18 - 2010» —: por extenso («Campeonato Nacional …») antes
+ *  de uma regra que procure o nome completo (11/12/2026). */
+export function provaPorExtenso(name: string | null | undefined): string {
+  return String(name ?? "").replace(/\bCamp\.\s*/gi, "Campeonato ").replace(/\bNac\.\s*/gi, "Nacional ");
 }
 
 /** O nome da prova sem o dia da volta: «PJA Masters 2026  D2» / «Taça X Dia 2» → «PJA Masters 2026» /
