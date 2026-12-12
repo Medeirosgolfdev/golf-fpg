@@ -11,7 +11,10 @@
  *   • Modo:  Agrupado (1 jogador × N rondas, as seguintes com ↳) |
  *            Independente (1 linha por (jogador, ronda), ordenado por ±par)
  *
- * Colunas: # | Jogador | Ano | País | Rnd | ± | Tot | 1..9 | Out | 10..18 | In | 🐦 | Par | ■
+ * Colunas: # | Jogador | Ano | País | Idade | Rnd | ± | Tot | 1..9 | Out | 10..18 | In | 🐦 | Par | ■
+ * — «País» só quando alguém o tem e «Idade» (à data da edição, pela peça
+ *   `birthCells`) só quando se sabe de alguém (10/12/2026, ela: «porque está a
+ *   mostrar a coluna de país? deveria mostrar a idade deles»).
  * Cada edição traz o seu par (`holePars`); sem par completo a linha fica sem
  * cores e o ± fica «—».
  *
@@ -31,6 +34,7 @@ import { kidsUrl } from "../../ui/KidsLink";
 import { ScorecardLeaderboard, type ScorecardRow } from "../../ui/ScorecardLeaderboard";
 import ExtLink from "../../ui/ExternalLink";
 import { somaDe } from "../../utils/mathUtils";
+import { birthCells, idadeNaData, type BirthInfo } from "../../ui/BirthCells";
 
 
 
@@ -50,6 +54,8 @@ export interface PlayerCard {
   memberId: string;
   name: string;
   country: string;
+  /** Nascimento / idade lida na fonte — a coluna «Idade» à data da edição. */
+  birth?: BirthInfo | null;
   officialPlace: number | null;
   total: number;
   rounds: PlayerRound[];
@@ -58,6 +64,8 @@ export interface Edition {
   tcode: string;
   name: string;
   year: string;
+  /** Dia da edição (ISO) — a idade de cada um é a desse dia. */
+  date?: string | null;
   course?: string;
   par: number[] | null;
   /** Metros por buraco (yards * 0.9144), arredondado. null se não houver yards. */
@@ -75,7 +83,30 @@ export interface Edition {
 }
 
 
-type SortKey = "pos" | "year" | "name" | "country" | "rnd" | "topar" | "gross" | "birds" | "pars" | "bogeys" | `h${number}`;
+type SortKey = "pos" | "year" | "name" | "country" | "age" | "rnd" | "topar" | "gross" | "birds" | "pars" | "bogeys" | `h${number}`;
+
+/** A idade de um jogador nessa edição (null = não se sabe). */
+const idadeDe = (pl: PlayerCard, ed: Edition) => idadeNaData(pl.birth ?? {}, ed.date);
+
+/** Que colunas de identidade a tabela leva: «País» e «Idade» só com alguém que as tenha. */
+interface ColsId { pais: boolean; idade: boolean }
+function colunasDeIdentidade(editions: Edition[]): ColsId {
+  return {
+    pais: editions.some((ed) => ed.players.some((pl) => !!pl.country)),
+    idade: editions.some((ed) => ed.players.some((pl) => idadeDe(pl, ed) != null)),
+  };
+}
+
+/** As células «País» e «Idade» de uma linha (as que a tabela leva). */
+function IdCells({ pl, ed, bt, show, cols }: { pl: PlayerCard; ed: Edition; bt: string; show: boolean; cols: ColsId }) {
+  const b = show && cols.idade ? birthCells(pl.birth ?? {}, ed.date) : null;
+  return (
+    <>
+      {cols.pais && <td className={"lb-club " + bt}>{show ? fmtCountry(pl.country) : ""}</td>}
+      {cols.idade && <td className={"lb-tee fs-10 " + bt} title={b?.tip || undefined}>{b ? b.idade : ""}</td>}
+    </>
+  );
+}
 
 /** Conta birdies/pars/bogeys/worse num scorecard. */
 export function tallyHoles(strokes: number[], par: number[] | null): { birds: number; pars: number; bogeys: number; worse: number } {
@@ -104,7 +135,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
     else {
       setSortKey(k);
       // Defaults sensatos: jogador/país/ano DESC para anos primeiro, gross/topar ASC
-      const ascByDefault = new Set(["topar", "gross", "name", "country", "rnd"]);
+      const ascByDefault = new Set(["topar", "gross", "name", "country", "age", "rnd"]);
       if (k.startsWith("h")) { setSortDir("asc"); return; }
       setSortDir(ascByDefault.has(k) ? "asc" : "desc");
     }
@@ -123,6 +154,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
   const ref = editions[0];
   const refTip = `Metros e par do tee da edição ${ref.year}${ref.course ? " (" + ref.course + ")" : ""} — anos anteriores podem ter ligeiras diferenças.`;
 
+  const cols = colunasDeIdentidade(editions);
   const rows: ScorecardRow[] = groupMode ? groupedRows() : independentRows();
 
   function groupedRows(): ScorecardRow[] {
@@ -130,7 +162,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
     // agregadas de cada jogador. Edições ordenam pelo seu year.
     const dir = sortDir === "asc" ? 1 : -1;
     // Métricas agregadas por jogador (na ronda "best" para gross/toPar)
-    const playerMetric = (pl: PlayerCard, key: SortKey): number | string | null => {
+    const playerMetric = (pl: PlayerCard, key: SortKey, ed: Edition): number | string | null => {
       if (key.startsWith("h")) {
         const hi = parseInt(key.slice(1), 10) - 1;
         // melhor (menor) resultado nesse buraco entre TODAS as
@@ -145,6 +177,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
       switch (key) {
         case "name":    return pl.name;
         case "country": return pl.country || null;
+        case "age":     return idadeDe(pl, ed);
         case "topar":   return Math.min(...pl.rounds.map(r => r.toPar));
         case "gross":   return Math.min(...pl.rounds.map(r => r.gross));
         case "birds":   return somaDe(pl.rounds, r => r.birds);
@@ -174,8 +207,8 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
       // oficial sempre no fim, nas duas direcções.
       if (sortKey !== "year") {
         players = [...players].sort((a, b) => {
-          const va = playerMetric(a, sortKey);
-          const vb = playerMetric(b, sortKey);
+          const va = playerMetric(a, sortKey, ed);
+          const vb = playerMetric(b, sortKey, ed);
           if (typeof va === "string" && typeof vb === "string") return va.localeCompare(vb) * dir;
           return compareValuesNullsLast(va, vb, dir);
         });
@@ -205,7 +238,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
             prefixCells: (
               <>
                 <YearCell ed={ed} bt={bt} show={first} />
-                <td className={"lb-club " + bt}>{first ? fmtCountry(pl.country) : ""}</td>
+                <IdCells pl={pl} ed={ed} bt={bt} show={first} cols={cols} />
                 <td className={"lb-tee fw-600 fs-10 c-muted " + bt}>R{r.rn}</td>
               </>
             ),
@@ -238,6 +271,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
         case "year":    return (a.ed.year.localeCompare(b.ed.year)) * dir;
         case "name":    return a.pl.name.localeCompare(b.pl.name) * dir;
         case "country": return compareTextNullsLast(a.pl.country, b.pl.country, dir);
+        case "age":     return compareNullsLast(idadeDe(a.pl, a.ed), idadeDe(b.pl, b.ed), dir);
         case "rnd":     return (a.r.rn - b.r.rn) * dir;
         case "topar":   return (a.r.toPar - b.r.toPar) * dir;
         case "gross":   return (a.r.gross - b.r.gross) * dir;
@@ -275,7 +309,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
         prefixCells: (
           <>
             <YearCell ed={ed} bt={bt} show />
-            <td className={"lb-club " + bt}>{fmtCountry(pl.country)}</td>
+            <IdCells pl={pl} ed={ed} bt={bt} show cols={cols} />
             <td className={"lb-tee fw-600 fs-10 c-muted " + bt}>R{r.rn}</td>
           </>
         ),
@@ -319,11 +353,12 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
         siLabel="m"
         rows={rows}
         showScorecard
-        parLabelColSpan={3}
+        parLabelColSpan={2 + Number(cols.pais) + Number(cols.idade)}
         prefixHeaderCells={
           <>
             {hdr("year", "lb-tee fs-10 fw-600 u-minw-38px", "Ano")}
-            {hdr("country", "lb-club", "País")}
+            {cols.pais && hdr("country", "lb-club", "País")}
+            {cols.idade && hdr("age", "lb-tee fs-10 fw-600", "Idade")}
             {hdr("rnd", "lb-tee fs-10 fw-600", "Rnd")}
           </>
         }
@@ -339,7 +374,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
       />
 
       {/* ── Linha ecléctica por jogador ── */}
-      <EcleticTable editions={editions} limit={limit} hpr={hpr} />
+      <EcleticTable editions={editions} limit={limit} hpr={hpr} cols={cols} />
     </div>
   );
 }
@@ -471,7 +506,7 @@ export function buildEclectic(pl: PlayerCard, ed: Edition): EcleticLine {
   };
 }
 
-type EclSortKey = "pos" | "year" | "name" | "country" | "topar" | "gross" | "best" | "delta" | `h${number}`;
+type EclSortKey = "pos" | "year" | "name" | "country" | "age" | "topar" | "gross" | "best" | "delta" | `h${number}`;
 
 interface EclRow {
   ed: Edition;
@@ -479,10 +514,11 @@ interface EclRow {
   ecl: EcleticLine;
 }
 
-function EcleticTable({ editions, limit, hpr }: {
+function EcleticTable({ editions, limit, hpr, cols }: {
   editions: Edition[];
   limit: number;
   hpr: number;
+  cols: ColsId;
 }) {
   const [sortKey, setSortKey] = useState<EclSortKey>("pos");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
@@ -516,6 +552,7 @@ function EcleticTable({ editions, limit, hpr }: {
         case "year":    return row.ed.year;
         case "name":    return row.pl.name;
         case "country": return row.pl.country || null;
+        case "age":     return idadeDe(row.pl, row.ed);
         case "topar":   return row.ecl.toPar;
         case "gross":   return row.ecl.total;
         case "delta":   return row.ecl.delta;
@@ -555,7 +592,7 @@ function EcleticTable({ editions, limit, hpr }: {
       prefixCells: (
         <>
           <YearCell ed={ed} bt={bt} show withMeters={false} />
-          <td className={"lb-club " + bt}>{fmtCountry(pl.country)}</td>
+          <IdCells pl={pl} ed={ed} bt={bt} show cols={cols} />
           <td className={"lb-tee fw-600 fs-10 u-c-accent " + bt} title={`Ecléctico de ${pl.rounds.length} voltas`}>Ecl</td>
         </>
       ),
@@ -588,11 +625,12 @@ function EcleticTable({ editions, limit, hpr }: {
         holes={hpr}
         rows={lbRows}
         showScorecard
-        parLabelColSpan={3}
+        parLabelColSpan={2 + Number(cols.pais) + Number(cols.idade)}
         prefixHeaderCells={
           <>
             {hdr("year", "lb-tee fs-10 fw-600 u-minw-38px", "Ano")}
-            {hdr("country", "lb-club", "País")}
+            {cols.pais && hdr("country", "lb-club", "País")}
+            {cols.idade && hdr("age", "lb-tee fs-10 fw-600", "Idade")}
             <th className="lb-tee fs-10 fw-600 c-muted">Ecl</th>
           </>
         }

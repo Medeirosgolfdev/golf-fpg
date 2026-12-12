@@ -61,6 +61,42 @@ handicap (homónimos afastados pelo HCP), o Miguel Ferreira sem ligação. Sem r
 por JavaScript e não foram lidos. Pormenores no `_note` das entradas. Actualizar = reler o PDF novo e regravar
 `admissions.players`.
 
+**Entry Lists do PJT sem PDF nem browser (2026-12-09, «verifica os inscritos de cada torneio»):** o botão «Entry
+List» da página de cada prova gera o PDF no browser a partir de uma função do servidor do site (TanStack Start), que
+responde a um pedido HTTP simples — sem Chrome nem Cloudflare: `GET https://portugaljuniortour.pt/_serverFn/<id>?payload=<json>`
+com o cabeçalho `x-tsr-serverFn: true`. O `<id>` está no `assets/events._slug-*.js` (`L({method:"GET"}).handler(E("…"))`;
+a 09/12 era `5221e0125ccff1bdea174b9f11982fe15896efe55d8a6ac5bcb201f1d4e789d8`; muda quando o site muda — tirá-lo da
+página da prova). O `payload` é o envelope do seroval: `{"t":{"t":10,"i":0,"p":{"k":["data"],"v":[{"t":10,"i":1,"p":{"k":["slug"],"v":[{"t":1,"s":"<slug>"}]},"o":0}]},"o":0},"f":63,"m":[]}`
+(sem o `f`/`m` dá «Seroval Error (step: 3)»). Resposta no mesmo formato (`t` 10 objecto, 9 lista, 1 texto, 0 número):
+`name`, `dates`, `players` (nome, `handicap` com o plus em negativo, `country` como o jogador escreveu — «Estonian»,
+«Française» —, `gender`), `groups` (lugares reservados por grupo), `reservedSpots` e `generatedAt`. Prova sem lista →
+0 + 0; prova escondida → erro «Event unavailable» (Palmares IV e Grand Final a 09/12). Os slugs vêm do `/schedule`
+(o Vilamoura é `portuguese-international-u16-championship` e o Óbidos `…-u18-championship`). Com isto as 13 provas
+leem-se num minuto; aplicar as diferenças continua a ser à mão (quem sai: regra das listas manuais).
+
+**Provas da Global Junior Golf em Portugal na /FPG (2026-12-09, «cria entradas iguais a esta [Palmares II] para cada
+torneio em Portugal»):** o mesmo modelo do PJT — `gjgEmPortugal([...])` + `linksGjg` no `featuredTournaments.ts` e
+`_manual` no `fpg-admissions-draws.json`. As 10 provas da GJG em Portugal de 2026/27 (Algarve JI, Season Opener, Lisboa
+Junior Games, Blue Carpet, Portuguese JI, #WeAreGJG Open, OoM Junior Open, Madeira JI, Spring Junior Games, Juniors
+International) → 16 entradas: **tcode provisório = «9» + `tournamentid` da GJG + sexo** (1 rapazes, 2 raparigas, 0 sem
+sexo enquanto a lista está vazia — 94571 = Madeira, rapazes); ccode do clube que a FPG usou nas edições GJG anteriores
+desses campos (177 Praia d'El Rey/West Cliffs, 152 Royal Óbidos, 029 Aroeira, 190 Quinta do Vale) ou do clube do campo
+(189 Montado, 059 Palheiro); 000 na Quinta de Cima. Inscritos: `https://globaljuniorgolflive.com/gjgdb/2021entryList.php?tournamentid=N&gender=1|2`
+(HTML; nome «Apelido, Nome», bandeira em gif numerado, ano de saída do liceu, HCP, AG). **Só a lista do Algarve JI
+está ligada na página da prova; as outras existem no mesmo endereço e acham-se pelo número** (426–479 a 09/12; o
+«Live Scoring» das páginas ainda aponta para o tid da edição anterior). HCP da GJG: «+» = normal, «−» = plus (gravado
+negativo, conferido com a FPG); o ano de liceu não serve de ano de nascimento. Há listas em UTF-8 e listas em
+cp1252 (ler em UTF-8 e, se aparecer «�», em windows-1252). Bandeiras: o gif 182 é **EUA** (o `COUNTRY_GIF_MAP` do
+`scrape-gjgl.js` diz FIN — erro). 17 inscritos ligados a federados FPG pelo nome + clube/HCP (notas no `_note` de
+cada entrada). Quando a FPG abrir a prova (em 2026 abriu as do Praia d'El Rey, Óbidos e Aroeira, só com os
+federados): `tcodeReal`. **Tees:** `GJG_PT_TEE_RULE` em `src/utils/teeRegulation.ts` (todas as provas: rapazes
+Brancas, raparigas Azuis, pelos info sheets), registada para os três tcodes de cada prova (`GJG_PT_PROVAS` — prova
+nova entra lá também). Sem regra, a coluna TEE caía na tabela da FPG pelo escalão da prova («Sub 14-23» → Amarelas;
+apanhado por ela a 09/12/2026). **Pill do tee no cabeçalho** (09/12/2026, «quero que tenha um destaque (pill) com as
+distâncias»): `TeesDaProvaPills`/`useTeesDaProva` (`pages/fpg/fpgCourseTab.tsx`) — em qualquer prova com regra de
+tees própria, um pill na cor de cada tee de que se joga, com os metros do campo da lista (CR e Slope ao passar o
+rato); sem sexo no separador, rapazes e raparigas. Provas sem regra não mostram pill (a tabela genérica engana).
+
 **Draw das provas do Portugal Junior Tour pelo GolfBox (2026-12-02, «quando o draw do Morgado sair no GolfBox,
 traz-o»):** o PJT faz horários e resultados no GolfBox (cliente 2766; Morgado = competição 5897611, classes U23/U14
 Boys e Girls). `scripts/golfbox-draw-manual.js` lê a lista de saídas (Tee Times, `TeeTimesHandler/GetTeeTimes`:
@@ -108,7 +144,7 @@ e com os mais velhos num só código («U21 & U16», «Under 18 & 16»). Em
 edição anterior do Sub 16 e do Sub 21. A aba só conta as edições em que o escalão aberto
 existiu. Antes: o U12 de 2026 dizia «Sem edições anteriores com dados» e o U16 nem tinha a aba.
 A prova conjunta parte-se pela **idade que a FPG dá a cada jogador na própria classificação**
-(`player_age`, no dia da prova; `player_gender`): até ao número do escalão mais novo é desse
+(`player_age` — ⚠ a idade que faz NESSE ANO, ano − ano de nascimento, não a do dia: ver as armadilhas; `player_gender`): até ao número do escalão mais novo é desse
 («U21 & U16»: ≤ 16 → Sub 16, o resto → Sub 21), com o lugar recalculado dentro do escalão
 (`porEscalao`). O `scrape-classif-node.js` grava agora `age` e `sex` em cada jogador
 (`mapPlayer`); as 15 provas do clube 962 já gravadas foram completadas a 12/11/2026 (leitura
@@ -120,10 +156,13 @@ com `classiforder`/`Classi` diferentes — não serve para filtrar.
 **Drives futuros AUTO-DESCOBERTOS (2026-07-10):** sem config manual — dois
 mecanismos em cadeia: (1) o `INCLUDE_RX` da Fonte 3 do
 `scrape-fpg-admissions-draws-node.js` ganhou `/\bdrive\s+(tour\b|chall)/i` (prefixo "chall": a FPG abrevia os nomes longos)
-e `/\baquapor\b/i`, por isso o cron `--auto-extend` (Sex/Sáb/Dom) descobre os
+e `/\baquapor\b/i` (desde 10/12/2026 são `DRIVE_NOME_RE` e `CPG_NOME_RE` de
+`src/constants/drivePoints.ts`, por `scripts/lib/drive-points.cjs` — a mesma regra do
+site; o `CPG_NOME_RE` apanha também o **Circuito Portugal Golf**, o nome do AQUAPOR
+desde 2027, cujos torneios vêm em 8 quadros escalão × sexo), por isso o cron `--auto-extend` (Sex/Sáb/Dom) descobre os
 torneios Drive futuros na TournamentsLST e scrapa admissions/draws; (2) a
-DrivePage auto-injecta qualquer torneio do `fpg-admissions-draws.json` cujo
-nome bata esses regex e que ainda não exista nos `drive-data-*` (série
+DrivePage (`/FPG/drive`) auto-injecta qualquer torneio do `fpg-admissions-draws.json` cujo
+nome bata esses regex (`serieDriveDoNome`) e que ainda não exista nos `drive-data-*` (série
 inferida do nome: aquapor/challenge/tour; região por
 madeira/açores/norte/tejo/sul; fallback null).
 ⚠ A TournamentsLST NÃO devolve torneios futuros (confirmado 2026-07-10 via

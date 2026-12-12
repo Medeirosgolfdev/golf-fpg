@@ -111,7 +111,9 @@ export function useFedCountries(): Map<string, string> {
  * combinados como o Campeonato Regional de Jovens (Sub 10+12, Sub 14-24).
  */
 let _fedBirthdatePromise: Promise<Map<string, string>> | null = null;
-function loadFedBirthdates(): Promise<Map<string, string>> {
+/** O mesmo mapa fora de um hook — para quem já está dentro de um carregamento
+ *  assíncrono (os «Scorecards anteriores»). */
+export function loadFedBirthdates(): Promise<Map<string, string>> {
   if (_fedBirthdatePromise) return _fedBirthdatePromise;
   _fedBirthdatePromise = loadFederadosLite().then(lite => new Map(Object.entries(lite.b)));
   return _fedBirthdatePromise;

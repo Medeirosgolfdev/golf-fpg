@@ -29,8 +29,9 @@ export interface BirthInfo {
   showDate?: boolean;
 }
 
-/** Nasc. e Idade (ReactNode) + tooltip, à data `refDate` (ISO). */
-export function birthCells(b: BirthInfo, refDate?: string | null): { nasc: ReactNode; idade: ReactNode; tip: string } {
+/** O que se sabe do nascimento à data `refDate`: a data ISO, o ano, a idade por
+ *  eles e a idade lida na fonte (só quando a prova é dessa altura, até 31 dias). */
+function lerNascimento(b: BirthInfo, refDate?: string | null) {
   // «AAAA-MM-DD» ou «DD/MM/AAAA» → ISO; só o ano («2014») conta como ano solto.
   const dp = dateParts(b.dob ? String(b.dob) : null);
   const dob = dp ? `${dp.y}-${String(dp.m).padStart(2, "0")}-${String(dp.d).padStart(2, "0")}` : null;
@@ -38,14 +39,27 @@ export function birthCells(b: BirthInfo, refDate?: string | null): { nasc: React
   const dobYear = dp ? dp.y : (b.birthYear ?? soAno);
   const y = Number(String(refDate || "").slice(0, 4)) || null;
   const age = dob ? ageAtDate(dob, refDate || undefined) : dobYear != null && y ? y - dobYear : null;
+  const il = b.idadeLida;
+  const idadeLida = age == null && il && refDate && Math.abs(Date.parse(String(refDate).slice(0, 10)) - Date.parse(il.data)) <= 31 * 864e5
+    ? il.idade : null;
+  return { dob, dobYear, y, age, il, idadeLida };
+}
+
+/** A idade à data `refDate`, a mesma que a coluna «Idade» mostra (sem as
+ *  estimativas): para ordenar e para saber se a coluna tem alguma coisa. */
+export function idadeNaData(b: BirthInfo, refDate?: string | null): number | null {
+  const { age, idadeLida } = lerNascimento(b, refDate);
+  return age ?? idadeLida;
+}
+
+/** Nasc. e Idade (ReactNode) + tooltip, à data `refDate` (ISO). */
+export function birthCells(b: BirthInfo, refDate?: string | null): { nasc: ReactNode; idade: ReactNode; tip: string } {
+  const { dob, dobYear, y, age, il, idadeLida } = lerNascimento(b, refDate);
   const lo = b.birthYearEst ?? null;
   const hi = b.birthYearEstMax;
   const est = dobYear == null && lo != null;
   const estYear = !est ? null : hi === null ? `≥${lo}` : hi != null && hi > lo! ? `${lo}–${String(hi).slice(2)}` : `${lo}`;
   const estAge = !est || !y ? null : hi === null ? `≤${y - lo!}` : hi != null && hi > lo! ? `~${y - hi}–${y - lo!}` : `~${y - lo!}`;
-  const il = b.idadeLida;
-  const idadeLida = age == null && il && refDate && Math.abs(Date.parse(String(refDate).slice(0, 10)) - Date.parse(il.data)) <= 31 * 864e5
-    ? il.idade : null;
   const tip = dob ? `${dob} (${age ?? "?"} anos à data)`
     : idadeLida != null ? `${idadeLida} anos a ${fmtDatePt(il!.data)} (lido na fonte)${est ? ` — ano estimado: ${b.estNote || "deduzido da idade"}` : ""}`
     : est ? `Estimativa — ${b.estNote || "ano deduzido, não lido"}` : "";

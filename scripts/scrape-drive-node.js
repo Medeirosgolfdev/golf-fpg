@@ -33,6 +33,7 @@ const path = require("path");
 const { writeAtomic } = require("../lib/atomic-write");
 const { lisbonCivilDayStr } = require("../lib/helpers");
 const { compareForRanking, assignPositions } = require("./lib/drive-countback.cjs");
+const { CPG_NOME_RE, quadroDoCircuito } = require("./lib/drive-points.cjs");
 
 // ═══════════════════════════════════════════════════════════
 // CONFIGURAÇÃO
@@ -290,6 +291,9 @@ function parseTournament(raw, circuit) {
   // se junta às irmãs do mesmo dia e aparecia uma entrada por escalão.
   const escMatch = desc.match(/Sub[\s-]*(\d+)/i);
   if (escMatch) escalao = `Sub ${escMatch[1]}`;
+  // Quadro do Circuito Portugal Golf («… Sub14 H», «… + 18 S»): o escalão é o do quadro.
+  const quadro = circuit === "aquapor" ? quadroDoCircuito(desc) : null;
+  if (quadro) escalao = quadro.escalao;
 
   let num = 1;
   const numMatch = desc.match(/(\d+)º/);
@@ -422,9 +426,16 @@ function writeIfChanged(filepath, newObj) {
   const drive = driveAll.filter(isInScope).filter(isDrive);
   ok(`DRIVE: ${drive.length} torneios no scope (de ${driveAll.length} total)`);
 
-  const aquaporAll = await tournSearchAll("aquapor");
-  const aquapor = aquaporAll.filter(isInScope);
-  ok(`AQUAPOR: ${aquapor.length} torneios no scope (de ${aquaporAll.length} total)`);
+  // Circuito Portugal Golf = o antigo AQUAPOR (a FPG mudou-lhe o nome em 2027):
+  // procura-se pelos dois nomes e fica tudo na série `aquapor` (ficheiros
+  // aquapor-data-*). A pesquisa «portugal golf» apanha outras provas — passa só o
+  // que a regra do site reconhece (CPG_NOME_RE, src/constants/drivePoints.ts).
+  const aquaporAll = [...await tournSearchAll("aquapor"), ...await tournSearchAll("portugal golf")];
+  const vistos = new Set();
+  const aquapor = aquaporAll.filter(r => CPG_NOME_RE.test(r.description || ""))
+    .filter(r => { const k = `${r.club_code}-${r.code}`; if (vistos.has(k)) return false; vistos.add(k); return true; })
+    .filter(isInScope);
+  ok(`CIRCUITO PORTUGAL GOLF (ex-AQUAPOR): ${aquapor.length} torneios no scope (de ${aquaporAll.length} encontrados)`);
 
   // Agrupar por mês
   const monthlyRaw = {};

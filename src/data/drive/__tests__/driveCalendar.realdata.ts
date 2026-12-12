@@ -19,7 +19,7 @@ describe("calendário do Drive (decisão E)", () => {
   it("etiquetas", () => {
     expect(driveCalLabel("1º Torneio Drive Tour Sul – Laguna", "tour", "sul")).toBe("1º DT Sul");
     expect(driveCalLabel("Final Drive Challenge Madeira", "challenge", "madeira")).toBe("Final DC Madeira");
-    expect(driveCalLabel("3º Torneio do Circuito Aquapor", "aquapor", "nacional")).toBe("3º AQUAPOR");
+    expect(driveCalLabel("3º Torneio do Circuito Aquapor", "aquapor", "nacional")).toBe("3º CPG");
   });
   it("Tour 2026: as datas que estavam à mão estão nos dados, mais a Final de 07/11", () => {
     const cal = driveCalendar(src, "tour", "2026");
@@ -33,7 +33,7 @@ describe("calendário do Drive (decisão E)", () => {
   it("Challenge e AQUAPOR 2026", () => {
     expect(driveCalendar(src, "challenge", "2026").map(e => e.date)).toEqual(expect.arrayContaining(["2026-01-04", "2026-01-24", "2026-02-08", "2026-02-28", "2026-03-08", "2026-04-12"]));
     const aq = driveCalendar(src, "aquapor", "2026");
-    expect(aq[0]).toMatchObject({ date: "2026-01-17", name: "1º AQUAPOR" });
+    expect(aq[0]).toMatchObject({ date: "2026-01-17", name: "1º CPG" });
   });
   it("estado em relação a hoje", () => {
     const e = (date: string, endDate?: string) => ({ name: "", date, endDate, campo: "", region: "", series: "tour" as const });

@@ -10,8 +10,10 @@ import { isPtCountry } from "../../utils/flagUtils";
 import { sexoDaProva } from "../../utils/tournamentSex";
 
 /** Jogador de uma lista de aceites: nome («Nome Apelido») e país ISO-2 (vazio
- *  quando a fonte não diz ou traz um país que não se reconhece). */
-export interface Aceite { name: string; country: string }
+ *  quando a fonte não diz ou traz um país que não se reconhece). `juniorId`: a
+ *  ficha do Kids 2, quando a lista a liga à mão (nome escrito de outra maneira
+ *  do que nos resultados — ex. «Miroslav» × «Miroslavs Bogdanovs», 10/12/2026). */
+export interface Aceite { name: string; country: string; juniorId?: string | null }
 
 /** Aceites de um escalão → inscrições. Lista vazia → undefined (a aba não aparece).
  *  `titulo` é o rótulo da lista («Aceites», «Inscritos»). */
@@ -28,6 +30,7 @@ export function aceitesParaInscricoes(
     status: "confirmed", country: a.country || null, escalao: categoria,
     ...(sex ? { sex } : {}),
     ...(isPtCountry(a.country) ? { isPortuguese: true } : {}),
+    ...(a.juniorId ? { juniorId: a.juniorId } : {}),
   }));
   return {
     name: `${titulo} — ${categoria}`,

@@ -19,21 +19,19 @@
 import type { Tournament as FPGTournament } from "../fpgTypes";
 import { ESCALOES_DRIVE as DRIVE_ESCALOES } from "../../constants/escaloes";
 import type { CircuitEntry, CircuitConfig, CircuitDivision } from "../../ui/circuit/types";
-import { tournamentHasManuel } from "../fpgUtils";
+import { tournamentHasManuel, tournamentHasPt } from "../fpgUtils";
 import { yearOfDate } from "../../utils/format";
 import { withDivisionModel } from "../model/division";
 import { stripAccents } from "../../utils/normName";
 import { DRIVE_REGION_LABEL } from "./driveRegions";
-import { isFinalEvent, isNacionalFinal } from "../../constants/drivePoints";
+import { isFinalEvent, isNacionalFinal, nomeDaSerieDrive, quadroDoCircuito } from "../../constants/drivePoints";
 
 /** Ordem canónica de escalões do Drive (para ordenar tabs/divisões). */
 
-/** Labels legíveis por série (usadas no agrupamento da sidebar). */
-const DRIVE_SERIES_LABEL: Record<string, string> = {
-  tour: "Drive Tour",
-  challenge: "Drive Challenge",
-  aquapor: "AQUAPOR",
-};
+/** A série para casar edições e épocas: o «Circuito AQUAPOR» (até 2026) é o
+ *  Circuito Portugal Golf com o nome antigo — o Morgado de 2027 tem por edição
+ *  anterior o AQUAPOR do Morgado de 2026. */
+const serieCanonica = (s: string) => (s === nomeDaSerieDrive("aquapor", 2026) ? nomeDaSerieDrive("aquapor") : s);
 
 
 
@@ -48,7 +46,10 @@ const escIdx = (esc: string | null | undefined): number => {
  *  redundante e confuso — a etapa "Final Drive Challenge Madeira-Palheiro-Sub 10"
  *  aparecia como se fosse só o Sub 10. */
 export function stripEscalaoFromName(name: string | undefined | null): string {
-  return (name || "").replace(/[\s\-–—]*\bsub\s*\d{1,2}\b\s*$/i, "").trim();
+  return (name || "")
+    // Quadro do Circuito Portugal Golf («… Sub14 H», «… + 18 S»): escalão e sexo.
+    .replace(/[\s\-–—_]*(?:\bsub\s*\d{1,2}|\+\s*18)\s*[HS]\s*$/i, "")
+    .replace(/[\s\-–—]*\bsub\s*\d{1,2}\b\s*$/i, "").trim();
 }
 
 /** Encurta o nome do campo para a sidebar/label (espelha shortCampo da DrivePage). */
@@ -89,7 +90,9 @@ export interface DriveGroup {
  *  aparecer como uma entrada só, com tabs Masculino/Senhoras. */
 const AQUAPOR_SENHORAS_RE = /\bS\s*$/;
 export function isAquaporSenhoras(t: { name?: string | null } | undefined): boolean {
-  return !!t && AQUAPOR_SENHORAS_RE.test((t.name || "").trim());
+  // Os quadros do Circuito Portugal Golf (2027–, «… Sub14 S») não são isto: cada
+  // um tem os seus resultados (`quadroDoCircuito`).
+  return !!t && !quadroDoCircuito(t.name) && AQUAPOR_SENHORAS_RE.test((t.name || "").trim());
 }
 
 /**
@@ -204,6 +207,17 @@ export function buildDriveGroups(tournaments: FPGTournament[]): DriveGroup[] {
   return mergeAquaporSexGroups(groups);
 }
 
+/** O separador de um quadro do Circuito Portugal Golf: «Sub 14 Masculino». */
+export function rotuloDoQuadro(q: { escalao: string; sexo: "M" | "F" }): string {
+  return `${q.escalao} ${q.sexo === "F" ? "Feminino" : "Masculino"}`;
+}
+
+/** O quadro de um separador («Sub 14 Masculino» → Sub 14, M); null nos outros. */
+export function quadroDoRotulo(label: string | null | undefined): { escalao: string; sexo: "M" | "F" } | null {
+  const m = /^(Sub \d+|\+18) (Masculino|Feminino)$/.exec(String(label || "").trim());
+  return m ? { escalao: m[1], sexo: m[2] === "Feminino" ? "F" : "M" } : null;
+}
+
 /** Funde os grupos AQUAPOR Masculino + Senhoras da mesma data/clube num só
  *  evento com dois sub-grupos (→ duas divisões/tabs). Grupos sem par ficam
  *  intactos (as épocas até 2025 só tinham a prova masculina). */
@@ -219,6 +233,26 @@ function mergeAquaporSexGroups(groups: DriveGroup[]): DriveGroup[] {
   const merged = new Map<string, DriveGroup>();
   for (const [key, gs] of byEvent) {
     if (gs.length < 2) continue;
+    // Circuito Portugal Golf (2027–): um quadro por escalão e sexo → uma divisão
+    // cada, «Sub 14 Masculino», «Sub 14 Feminino»…, pela ordem dos escalões.
+    const quadros = gs.map(g => quadroDoCircuito(g.entries[0]?.name));
+    if (quadros.every(Boolean)) {
+      const ordem = (q: { escalao: string; sexo: string }) => (q.escalao === "+18" ? 99 : escIdx(q.escalao)) * 2 + (q.sexo === "F" ? 1 : 0);
+      const subGroups = gs.map((g, i) => ({ g, q: quadros[i]! })).sort((a, b) => ordem(a.q) - ordem(b.q)).map(({ g, q }) => {
+        g.divLabel = rotuloDoQuadro(q);
+        g.divSex = q.sexo;
+        return g;
+      });
+      const main = subGroups[0];
+      merged.set(key, {
+        ...main,
+        escalao: null, isMulti: false, isEvent: true,
+        totalRounds: Math.max(...subGroups.map(s => s.totalRounds)),
+        entries: subGroups.flatMap(s => s.entries),
+        subGroups,
+      });
+      continue;
+    }
     // Masculino primeiro (é o que dá nome/id ao evento — mantém as URLs já
     // partilhadas), Senhoras depois.
     const subGroups = [...gs].sort((a, b) =>
@@ -318,9 +352,10 @@ export function buildDriveEntries(tournaments: FPGTournament[]): CircuitEntry[] 
     return {
       id: g.key,
       year: yearOfDate(g.date),
-      name: g.label || g.campo || "Torneio",
+      // «1º Torneio Circuito Portugal Golf_Morgado»: o «_» da FPG separa o campo.
+      name: (g.label || g.campo || "Torneio").replace(/\s*_\s*/g, " – "),
       tcode: g.tcode,
-      series: DRIVE_SERIES_LABEL[seriesKey] || seriesKey,
+      series: nomeDaSerieDrive(seriesKey, yearOfDate(g.date)),
       liga: g.entries[0]?.region || undefined,
       course: g.campo || undefined,
       dateStart: g.date,
@@ -330,16 +365,17 @@ export function buildDriveEntries(tournaments: FPGTournament[]): CircuitEntry[] 
       roundsCount: g.totalRounds,
       divisionCount: divisions.length,
       hasManuel: divisions.some(d => d.hasManuel),
+      hasPt: divisions.some(d => tournamentHasPt(d.results)),
       divisions,
     };
   });
 }
 
 export const DRIVE_CONFIG: CircuitConfig = {
-  routeBase: "/drive",
-  title: "💧 DRIVE",
+  routeBase: "/FPG/drive",
+  title: "🏁 Drive",
   grouping: "series-year",
-  seriesOrder: ["Drive Tour", "Drive Challenge", "AQUAPOR"],
+  seriesOrder: ["Drive Tour", "Drive Challenge", "Circuito Portugal Golf", "Circuito AQUAPOR"],
   ligaLabels: DRIVE_REGION_LABEL,
   filters: {
     search: true,
@@ -361,10 +397,11 @@ export const DRIVE_CONFIG: CircuitConfig = {
   // mesma série e zona (a Nacional à parte) — 02/11/2026.
   editionKey: (e) => {
     if (!e.series) return null;
-    if (isFinalEvent(e.name)) return `${e.series}|final|${isNacionalFinal(e.name) ? "nacional" : e.liga ?? ""}`;
+    const serie = serieCanonica(e.series);
+    if (isFinalEvent(e.name)) return `${serie}|final|${isNacionalFinal(e.name) ? "nacional" : e.liga ?? ""}`;
     const campo = campoKey(e.course || campoDoNome(e.name));
     if (!campo) return null;
-    return `${e.series}|${campo}`;
+    return `${serie}|${campo}`;
   },
   // "Época" = toda a série/região do ANO em curso (as etapas da temporada,
   // cada uma noutro campo). Complemento das "Edições anteriores" (mesma prova/
@@ -390,7 +427,8 @@ export function campoKey(c: string | null | undefined): string {
 /** O campo pelo nome, quando a FPG ainda não o deu (provas por disputar):
  *  «1º Torneio Drive Challenge Tejo -Qtª Peru - Sub 18» → «Qtª Peru». */
 export function campoDoNome(name: string | null | undefined): string {
-  const partes = String(name || "").split(/\s*[-–]\s*/).map(x => x.trim()).filter(Boolean);
+  // «_»: «1º Torneio Circuito Portugal Golf_Morgado Sub14 H» (sem o quadro) → «Morgado».
+  const partes = stripEscalaoFromName(name).split(/\s*[-–_]\s*/).map(x => x.trim()).filter(Boolean);
   return partes.find(x => !/torneio|drive|aquapor|circuito|final|^sub\s*\d+$/i.test(x)) ?? "";
 }
 

@@ -9,10 +9,10 @@ import KpiCard from "../../ui/KpiCard";
 import SectionTitle from "../../ui/SectionTitle";
 import TabRow from "../../ui/TabRow";
 import { HoleBadge } from "../../ui/tableCells";
-import { fmtDateSpan, fmtDateTime, fmtSD } from "../../utils/format";
+import { fmtDateSpan, fmtDateTime, fmtSD, linkDoTorneioFpg } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
-  ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
+  ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escaloesDaProva, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
   edicao2026, nosMesmosDias, marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, quadroDeInscricao, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
   type AbaCampo, type Campo, type EscId, type JogadorPja, type LinhaRes, type Prova, type Referencia,
   type ResultadosProva, type TeeCampo,
@@ -37,7 +37,7 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
   const links = [<Lnk key="p" url={p.link}>{p.linkRotulo || "Página da prova"}</Lnk>];
   if (p.regulamento) links.push(<Lnk key="r" url={p.regulamento.url}>{p.regulamento.rotulo || "Regulamento"}</Lnk>);
   else links.push(<span key="r"><span className="muted">Regulamento de {ano} por publicar</span>{p.refRegulamento && <> <Lnk url={p.refRegulamento.url}>{p.refRegulamento.rotulo}</Lnk></>}</span>);
-  for (const q of p.inscritos?.quadros || []) links.push(<Link key={q.tkey} to={"/FPG/torneio/" + q.tkey}>📝 {p.inscritos!.quadros.length > 1 ? quadroDeInscricao(q.nome) + ": " : ""}{q.n} inscritos</Link>);
+  for (const q of p.inscritos?.quadros || []) links.push(<Link key={q.tkey} to={linkDoTorneioFpg(q.tkey, q.nome)}>📝 {p.inscritos!.quadros.length > 1 ? quadroDeInscricao(q.nome) + ": " : ""}{q.n} inscritos</Link>);
   for (const l of p.links || []) links.push(<Lnk key={l.url} url={l.url}>{l.rotulo}</Lnk>);
   // No site: a prova na /major (edições anteriores, Scorecards e o Scout com os rivais do Kids 2) e no calendário.
   if (p.major) links.push(<Link key="mj" to={"/major/" + p.major.source + "/" + p.major.ano} title={p.major.nome + (p.major.edicoes > 1 ? " — " + p.major.edicoes + " edições no site" : "")}>
@@ -109,7 +109,7 @@ function Resultados({ p, r, hoje }: { p: Prova; r: ResultadosProva; hoje: string
       {r.grupos.map((g) => (
         <div key={g.chave + g.titulo}>
           <div className="pv-res-grupo"><span className="pv-res-tit">{g.titulo}</span>
-            <Links items={[<Lnk key="f" url={g.url}>Classificação na fonte</Lnk>, <Link key="c" to={"/FPG/torneio/" + g.chave}>Cartões buraco a buraco</Link>]} />
+            <Links items={[<Lnk key="f" url={g.url}>Classificação na fonte</Lnk>, <Link key="c" to={linkDoTorneioFpg(g.chave, p.nome)}>Cartões buraco a buraco</Link>]} />
           </div>
           <TabelaOrd<LinhaRes> rows={g.linhas} def="lugar" extra="dt-compact"
             rowClass={(l) => (l.manuel ? "row-manuel" : l.pt ? "row-portuguese" : undefined)}
@@ -160,7 +160,7 @@ function Distancias({ p, campo, escs }: { p: Prova; campo: Campo | null; escs: E
     <>
       <SectionTitle size="sm" as="h4" icon="📏">Distância por escalão</SectionTitle>
       <div className="u-ox-auto"><table className="dtable"><thead><tr><th>Escalão</th><th>Marca</th><th className="r">Metros</th><th className="r">Par</th><th className="r">CR</th><th className="r">Slope</th><th className="r" title="SD de quem faz o par (rating de homens)">SD do par</th></tr></thead>
-        <tbody>{ESC.map((e) => {
+        <tbody>{escaloesDaProva(p, []).map((e) => {
           const mk = marcaDe(p, e);
           const on = escs.includes(e) ? "pv-on" : undefined;
           if (!mk) return <tr key={e} className={on}><td><EscP e={e} /></td><td colSpan={6} className="muted">a confirmar</td></tr>;

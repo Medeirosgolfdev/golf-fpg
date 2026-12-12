@@ -10,7 +10,10 @@
 import { useEffect, useState } from "react";
 import { compareNullsLast } from "../../hooks/useSort";
 import { isNoCardGross } from "../../data/intlCommon";
-import type { Tournament as FPGTournament } from "../../data/fpgTypes";
+import type { Tournament as FPGTournament, Player as FPGPlayer } from "../../data/fpgTypes";
+import { playerDob } from "../../data/fpgUtils";
+import type { BirthInfo } from "../BirthCells";
+import { loadFedBirthdates } from "../InscricoesComponents";
 import type { CircuitDivision, CircuitEntry } from "./types";
 import { matchDivision, entryDivisions } from "./pastEditions";
 import {
@@ -27,12 +30,28 @@ import { soma, somaDe } from "../../utils/mathUtils";
 /** Menos do que isto não é um field (como no Kids 2). */
 const MIN_FIELD = 3;
 
+/** Nascimento de um jogador numa edição, para a coluna «Idade»: a data do
+ *  federado (federados-lite, como as outras tabelas — `playerDob`) ou a da fonte;
+ *  sem data, o ano — o da fonte, ou o que a idade da FPG dá. A FPG publica a idade
+ *  que se faz NESSE ANO, não a do dia (ver `Player.age`): nunca se mostra como a
+ *  idade no dia da prova (10/12/2026 — o Santiago Dias, nascido a 29/05/2012,
+ *  aparecia com 14 anos no Morgado de 17/01/2026, e tinha 13). */
+export function nascimentoNaEdicao(p: FPGPlayer, date: string | null, fedBirthdates?: Map<string, string>): BirthInfo {
+  const ano = Number(String(date ?? "").slice(0, 4)) || null;
+  return {
+    dob: playerDob(p, { fedBirthdates }) ?? p.identity?.dob ?? null,
+    birthYear: p.identity?.birthYear ?? (typeof p.age === "number" && ano ? ano - p.age : null),
+  };
+}
+
 /** Uma edição (Tournament no formato FPG) → `Edition` da tabela: só os que
  *  jogaram todas as voltas, com os buracos de cada uma. Null sem cartões. */
 export function editionFromTournament(
   t: FPGTournament,
-  meta: { id: string; year: number; name?: string | null; course?: string | null },
+  meta: { id: string; year: number; name?: string | null; course?: string | null; date?: string | null },
+  fedBirthdates?: Map<string, string>,
 ): Edition | null {
+  const date = meta.date || t.date || null;
   const comCartao = (t.players || []).filter((p) => (p.roundScores || []).some((r) => (r.scores || []).filter((x) => x > 0).length >= 9));
   if (!comCartao.length) return null;
   const ref = comCartao[0].roundScores!.find((r) => (r.scores || []).length) ?? comCartao[0].roundScores![0];
@@ -73,6 +92,7 @@ export function editionFromTournament(
       memberId: String(p.fed || p.fedCode || p.name),
       name: p.name,
       country: p.identity?.countryIso || "",
+      birth: nascimentoNaEdicao(p, date, fedBirthdates),
       officialPlace: pos,
       total,
       rounds: rds,
@@ -85,6 +105,7 @@ export function editionFromTournament(
     tcode: meta.id,
     name: meta.name || t.name,
     year: String(meta.year),
+    date,
     course: meta.course || t.campo || undefined,
     par: parOk,
     metersPerHole,
@@ -114,14 +135,17 @@ export function CircuitPastScorecardsTab({ editions, division, currentId, match 
     setState({ loading: true, eds: [] });
     (async () => {
       const anteriores = editions.filter((e) => e.id !== currentId);
-      const loaded = await Promise.all(anteriores.map(async (e) => {
-        try { return { e, divs: await entryDivisions(e) }; } catch { return { e, divs: [] as CircuitDivision[] }; }
-      }));
+      const [fedBirthdates, loaded] = await Promise.all([
+        loadFedBirthdates(),
+        Promise.all(anteriores.map(async (e) => {
+          try { return { e, divs: await entryDivisions(e) }; } catch { return { e, divs: [] as CircuitDivision[] }; }
+        })),
+      ]);
       const eds: { ed: Edition; stamp: string }[] = [];
       for (const { e, divs } of loaded) {
         const dv = match(divs, division);
         if (!dv?.results) continue;
-        const ed = editionFromTournament(dv.results, { id: e.id, year: e.year ?? 0, name: e.name, course: dv.results.campo || e.course });
+        const ed = editionFromTournament(dv.results, { id: e.id, year: e.year ?? 0, name: e.name, course: dv.results.campo || e.course, date: e.dateStart }, fedBirthdates);
         if (ed) eds.push({ ed, stamp: e.dateStart || String(e.year ?? 0) });
       }
       eds.sort((a, b) => (b.stamp < a.stamp ? -1 : b.stamp > a.stamp ? 1 : 0));

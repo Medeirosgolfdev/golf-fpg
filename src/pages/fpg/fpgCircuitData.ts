@@ -20,7 +20,7 @@
 import type { Tournament as FPGTournament } from "../../data/fpgTypes";
 import type { EventGroup, JovensGroup } from "../../ui/InscricoesComponents";
 import type { CircuitEntry, CircuitConfig, CircuitDivision, CircuitSex } from "../../ui/circuit/types";
-import { tournamentHasManuel } from "../../data/fpgUtils";
+import { tournamentHasManuel, tournamentHasPt } from "../../data/fpgUtils";
 import { clubesHasManuel, clubesIndividualTournament } from "../../data/clubesFormats";
 import { parseTournKey, yearOfDate } from "../../utils/format";
 import { withDivisionModel } from "../../data/model/division";
@@ -101,6 +101,8 @@ export function buildFpgEntries(groups: EventGroup[]): CircuitEntry[] {
       playerCount: somaDe(divisions, d => (d.results?.players.length ?? 0)),
       divisionCount: divisions.length,
       hasManuel: divisions.some(d => d.hasManuel),
+      // Filtro 🇵🇹 PT: resultados, inscrições e draw (como o do Manuel).
+      hasPt: g.entries.some(tournamentHasPt),
       divisions,
     };
   });

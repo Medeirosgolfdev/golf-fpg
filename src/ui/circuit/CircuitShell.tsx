@@ -376,9 +376,9 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
     // próximo, com `sidebarOrder: "asc"`). Antes era "primeiro com Manuel, senão
     // primeiro na ordem crua de entries", que podia aterrar num torneio antigo
     // qualquer conforme a ordem de build das fontes.
-    const sorted = [...visible].sort(entriesByDateDesc);
+    const sorted = visible.filter(e => !config.foraDoDefault?.(e)).sort(entriesByDateDesc);
     return (config.sidebarOrder === "asc" ? sorted[sorted.length - 1] : sorted[0]) ?? null;
-  }, [wantId, visible, entries, config.sidebarOrder]);
+  }, [wantId, visible, entries, config.sidebarOrder, config.foraDoDefault]);
 
   // Deep-link automático do torneio seleccionado por default. Ao aterrar na página
   // base (ex: /rfeg sem id), o `cur` cai no default mas o URL ficava em /rfeg — sem
@@ -579,10 +579,11 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
   }, [cur, editionsSource, seasonKey]);
   const seasonTabNode = (() => {
     if (!curDiv || !cur || !seasonSiblings) return null;
-    // Com a capacidade «ranking», a «Época» abre com a classificação acumulada
-    // das etapas da época (a mesma vista Ranking, só com estes torneios).
+    // «Época» própria da página (o Drive: a grelha jogador × etapa); senão, com a
+    // capacidade «ranking», abre com a classificação acumulada das etapas da
+    // época (a mesma vista Ranking, só com estes torneios).
     const seasonCtx = { entries: seasonSiblings, scope: "season" as const, division: curDivLabel };
-    const own = ranking?.seasonRender?.(seasonCtx);
+    const own = config.seasonRender?.(seasonCtx);
     if (own) return { key: "season", label: config.seasonTabLabel ?? "Época", content: own };
     const rankingNode = ranking?.rows && ranking.seasonTitle
       ? <CircuitRankingView ranking={ranking} ctx={seasonCtx} />

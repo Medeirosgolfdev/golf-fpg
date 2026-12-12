@@ -3,7 +3,7 @@
  *
  * Pagina "Titulos" - vista historica dos campeonatos de jovens FPG, dividida
  * em 3 tabs:
- *   - Nacional (default): Campeonatos Nacionais Sub-10 a Sub-18 (2005-2026)
+ *   - Nacional (default): Campeonatos Nacionais Sub-10 a Sub-18 (2004-2026)
  *     usando fpg-nacionais-historico.json (160+ torneios) + Top Clubes +
  *     Santo da Serra panel.
  *   - Regional: Campeonatos Regionais (Madeira/Norte/Sul/etc.) usando os

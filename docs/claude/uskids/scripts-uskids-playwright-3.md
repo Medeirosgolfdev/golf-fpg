@@ -86,9 +86,25 @@ segunda 9h»; registar com `scripts/agendador/registar-uskids-consola.ps1 -Aplic
   `uskids-AAAA-MM-DD-HHMM*.json` nas Transferências, aplica o mais recente (draws `--replay`, números `--numeros`, inscritos e resultados `--replay` — cada um só se o ficheiro o trouxer; desde 18/11/2026 também grava `uskids-draws.json`, o catálogo e a descoberta), `npm test` com 30 s por
   teste (repete uma vez; desde 02/12/2026 — com os 5 s do vitest falhava só por tempo esgotado quando outras
   conversas corriam testes ao mesmo tempo) + `npm run build`, commit/push só dos `public/data/uskids-*`, arquiva em `logs/uskids-consola/` e mostra o
-  resumo numa janela. Falhou → desfaz os dados, ficheiro em `logs/uskids-consola/falhou/`, janela de aviso. Ficheiro
+  resumo numa janela. **A janela diz o que mudou** (09/12/2026, ela: «o pop up que aparece poderia dar mais info
+  sobre as alterações»): por escalão quem entrou e quem saiu (até 14 escalões, do torneio mais próximo para o mais
+  longe; o resto «no registo»), os torneios com resultados (datas, voltas, a decorrer ou não), os draws (escalões e
+  voltas publicadas) e os números novos com data e circuito (até 15). Ver o texto de um ficheiro sem aplicar nada:
+  `pwsh scripts/agendador/uskids-aplicar-consola.ps1 -SoResumo <ficheiro>`. Falhou → desfaz os dados, ficheiro em `logs/uskids-consola/falhou/`, janela de aviso. Ficheiro
   sem torneios ou dados USKids por gravar no repo → não publica. Log: `logs/uskids-consola.log`. Testar sem janelas
   noutra pasta: `USKIDS_CONSOLA_PASTA=<pasta> USKIDS_CONSOLA_SEM_AVISOS=1`.
+  **Git sem mexer no trabalho das outras conversas** (10/12/2026): a tarefa fazia `git commit` no índice
+  partilhado e levou as renomeações `driveRanking`→`driveEpoca` que outra conversa tinha preparado (commit
+  `9143872b87`): o `main` publicado deixou de compilar até essa conversa gravar o resto. Agora: `git fetch` e o
+  `main` do PC só avança por fast-forward (nunca `pull --rebase --autostash`); os dados aplicam-se só se os
+  ficheiros USKids do PC forem os do GitHub; o commit faz-se num **índice à parte** (`GIT_INDEX_FILE`: árvore do
+  `origin/main` + os ficheiros USKids → `commit-tree`) e envia-se esse commit e mais nada
+  (`push origin <sha>:refs/heads/main` — nem o índice alheio, nem commits locais por enviar). Push recusado →
+  traz o GitHub e refaz por cima (3 vezes); se os dados USKids mudaram no GitHub a meio, desfaz e espera. A
+  espera deixa o ficheiro nas Transferências e repete de 10 em 10 min; passados 30 min avisa uma vez
+  (`logs/uskids-consola/espera-<ficheiro>.txt`). O git vive em `scripts/lib/git-publicar.js` (CLI `preparar` /
+  `publicar --msg`; o mesmo do `process-draw-inbox.js`), com testes em `git-publicar.test.js`: índice alheio
+  preparado, ficheiros por gravar, commit local por enviar, GitHub a avançar antes e durante, dados mudados no GitHub.
 
 ### Torneios no member-history (`ALL_TCODES` em fetch-uskids-member-history.js)
 

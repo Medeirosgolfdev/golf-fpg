@@ -14,7 +14,7 @@ import { DRIVE_REGION_LABEL } from "./driveRegions";
 import { addDaysIso } from "../../utils/dias";
 
 export interface DriveCalEntry {
-  /** «1º DT Sul», «Final DC Madeira», «3º AQUAPOR». */
+  /** «1º DT Sul», «Final DC Madeira», «3º CPG». */
   name: string;
   /** AAAA-MM-DD. */
   date: string;
@@ -28,7 +28,8 @@ export interface DriveCalEntry {
   estado?: string;
 }
 
-const PREFIX: Record<DriveSeries, string> = { tour: "DT", challenge: "DC", aquapor: "AQUAPOR" };
+// «CPG» = Circuito Portugal Golf (o antigo AQUAPOR).
+const PREFIX: Record<DriveSeries, string> = { tour: "DT", challenge: "DC", aquapor: "CPG" };
 
 /** Etiqueta curta de um evento: ordem (do nome) + série + zona. */
 export function driveCalLabel(name: string, series: DriveSeries, region: string | null | undefined): string {

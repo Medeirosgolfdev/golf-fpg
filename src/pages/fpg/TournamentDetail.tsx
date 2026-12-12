@@ -53,7 +53,7 @@ import { crossApuradosInscritos } from "../../data/drive/driveCircuitData";
 import type { FpgAdmissions } from "../../data/nacional2026Loader";
 import ExtLink from "../../ui/ExternalLink";
 import TabRow from "../../ui/TabRow";
-import { useCampoTabs, manuelTeeNaProva, CampoDoCircuito } from "./fpgCourseTab";
+import { useCampoTabs, manuelTeeNaProva, CampoDoCircuito, TeesDaProvaPills } from "./fpgCourseTab";
 import ScoutProva from "../../ui/circuit/ScoutProva";
 import { currentField } from "./repeatersModel";
 import { soma, somaDe } from "../../utils/mathUtils";
@@ -643,6 +643,8 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
               </span>
             )}
             {tournament.escalao && <EscPill esc={tournament.escalao} />}
+            {/* O tee e a distância de que se joga (só provas com regra de tees própria). */}
+            <TeesDaProvaPills tournament={tournament} sexo={sexoDaProva(tournament._tabLabel, tournament.escalao, tournament.name)} />
             {/NACIONAL/i.test(tournament.name || "") && <NacionalPill />}
             {/JUNIOR|J[ÚU]NIOR/i.test(tournament.name || "") && <JuniorPill />}
             {tournament.ccode === SSERRA_CCODE && <SserraPill />}

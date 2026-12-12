@@ -198,9 +198,12 @@ describe("pja-provas-2027.config — WAGR", () => {
   it("Kendall e Estoril não (sem asterisco no regulamento)", () => {
     for (const n of ["Taça Kendall", "Aberto do Estoril"]) expect(conta(PROVAS.find((p) => p.nome === n))).toBeFalsy();
   });
-  it("todas as do GJG e do PJT (15–23), nenhuma do Drive", () => {
+  it("todas as do GJG e do PJT (15–23); no Drive Tour só os três 4.ºs (Calendário Geral de 09/12/2026)", () => {
     for (const p of PROVAS.filter((x) => x.circ === "gjg" || x.circ === "pjt")) expect(conta(p)).toBe("15–23");
-    for (const p of PROVAS.filter((x) => ["dt", "dc", "cpg"].includes(x.circ))) expect(conta(p) || p.wagr2026).toBeFalsy();
+    for (const p of PROVAS.filter((x) => ["dc", "cpg"].includes(x.circ))) expect(conta(p) || p.wagr2026).toBeFalsy();
+    const dtWagr = PROVAS.filter((x) => x.circ === "dt" && conta(x));
+    expect(dtWagr.map((p) => p.nome).sort()).toEqual(["4.º Torneio Drive Tour Norte", "4.º Torneio Drive Tour Sul", "4.º Torneio Drive Tour Tejo"]);
+    for (const p of dtWagr) expect(p.wagrFonte).toMatch(/09\/12\/2026/);
   });
   it("as que contaram em 2026 dizem-no à parte", () => {
     for (const n of ["Campeonato Nacional Absoluto", "Campeonato Nacional de Jovens", "Miramar Junior Open"])
@@ -219,7 +222,7 @@ describe("pja-provas-2027.config — WAGR", () => {
 
 describe("pja-provas-2027.config — datas iguais às do calendário da app", () => {
   const iso = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  const CAL = { dt: ["drive_tour"], dc: ["drive_chall", "drive_chall_cont", "drive_final"], cpg: ["fpg_aquapor"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"], intl: ["dest_intl"] };
+  const CAL = { dt: ["drive_tour", "drive_final"], dc: ["drive_chall", "drive_chall_cont", "drive_final"], cpg: ["fpg_aquapor", "dest_cpg"], rn: ["fpg_torneios", "fpg_cn"], nac: ["dest_nac_jr", "fpg_cn"], pja: ["dest_pja"], gjg: ["dest_gjg"], pjt: ["dest_pjt"], intl: ["dest_intl"] };
 
   it.each(PROVAS.filter((p) => !p.semDatas).map((p) => [p.nome + " " + p.ini, p]))("%s", (_, p) => {
     expect(CIRCUITOS[p.circ]).toBeTruthy();

@@ -32,8 +32,12 @@ export interface Player extends BasePlayer {
   roundScores?: RoundScore[];
   /** Escalão do jogador nesta entrada (torneios multi-escalão trazem-no por linha). */
   escalao?: string | null;
-  /** Idade no dia da prova e sexo, dados pela FPG na própria classificação
-   *  (`player_age`/`player_gender`; gravados desde 12/11/2026). */
+  /** Idade e sexo dados pela FPG na própria classificação (`player_age`/
+   *  `player_gender`; gravados desde 12/11/2026). ⚠ A idade é, quase sempre, a que
+   *  o jogador faz NESSE ANO (ano da prova − ano de nascimento), não a do dia:
+   *  medido a 10/12/2026 em 12 365 linhas com data no federados-lite, 11 481 batem
+   *  com o ano e só 552 apenas com o dia. Serve para o escalão (a FPG conta-o pelo
+   *  ano); a idade no dia vem da data de nascimento (`playerDob`). */
   age?: number | null;
   sex?: "M" | "F";
   /** Campo jogado (presente em linhas de scorecard/volta individual). */

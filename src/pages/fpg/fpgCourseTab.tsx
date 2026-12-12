@@ -43,6 +43,8 @@ import { useDificuldadeDoCampo, DificuldadeNaProva } from "../campos/Dificuldade
 import LoadingState from "../../ui/LoadingState";
 import CourseHeroCard from "../../ui/CourseHeroCard";
 import Select from "../../ui/Select";
+import { Tint } from "../../ui/DataStyle";
+import { getTeeHex, textOnColor, teeBorder } from "../../utils/teeColors";
 import { campoDoCartao, teeInicial } from "../../data/campoDoCartao";
 
 const CourseComoJogou = lazy(() => import("../CamposPage").then((m) => ({ default: m.CourseComoJogou })));
@@ -189,6 +191,81 @@ function findTee(course: Course, teeName: string): Tee | null {
   const k = norm(teeName);
   const tees = course.master.tees.filter((t) => norm(t.teeName) === k);
   return tees.find((t) => t.sex === "M") ?? tees.find((t) => t.sex !== "F") ?? tees[0] ?? null;
+}
+
+/** Um tee da prova com os números do campo da lista (o pill do cabeçalho). */
+export interface TeeDaProva { tee: string; sexo: "M" | "F"; metros: number | null; cr: number | null; slope: number | null }
+
+/** Os tees de que se joga a prova, pela regra DELA (`teeRuleFor`), com os metros, o CR e o
+ *  Slope do campo da lista (o rating do sexo do separador). Só com regra própria: a tabela
+ *  genérica da FPG pelo escalão da prova enganava («Sub 14-23» → Amarelas, e as provas da
+ *  Global Junior Golf jogam-se das Brancas — 09/12/2026). `sexo` = o do separador; sem
+ *  sexo, os dois. Os escalões são os dos jogadores da prova; sem nenhum, a regra sem
+ *  escalão. Vazio enquanto se procura o campo. */
+export function useTeesDaProva(t: Tournament, sexo: "M" | "F" | undefined): TeeDaProva[] {
+  const regra = teeRuleFor(t.ccode, String(t.tcode ?? ""));
+  const campo = t.campo?.trim() || "";
+  const pedidos = useMemo(() => {
+    if (!regra) return [];
+    const escs = new Set<number | null>();
+    for (const p of [...(t.players ?? []), ...(t._admissions?.players ?? [])]) {
+      const n = parseSubNumber((p as { escalao?: string | null }).escalao);
+      if (n != null) escs.add(n);
+    }
+    if (!escs.size) escs.add(null);
+    const out = new Map<string, { tee: string; sexo: "M" | "F" }>();
+    for (const sx of sexo ? [sexo] : (["M", "F"] as const)) {
+      for (const n of escs) {
+        const tee = regra(n, sx);
+        if (tee) out.set(`${sx}|${norm(tee)}`, { tee, sexo: sx });
+      }
+    }
+    return [...out.values()];
+  }, [regra, t, sexo]);
+  const [tees, setTees] = useState<{ q: string; v: TeeDaProva[] } | null>(null);
+  const q = `${campo}|${pedidos.map((p) => `${p.sexo}${p.tee}`).join(",")}`;
+  useEffect(() => {
+    if (!pedidos.length) return;
+    let alive = true;
+    import("../../data/courses")
+      .then((m) => m.loadCourses())
+      .then(({ simCourses }) => {
+        if (!alive) return;
+        const course = campo ? findCourseByName(simCourses, campo) : null;
+        const v = pedidos.map(({ tee, sexo: sx }): TeeDaProva => {
+          const doNome = course ? course.master.tees.filter((x) => norm(x.teeName) === norm(tee)) : [];
+          const x = doNome.find((y) => y.sex === sx) ?? doNome[0];
+          const r = x?.ratings.holes18;
+          return { tee, sexo: sx, metros: x?.distances.total || null, cr: r?.courseRating ?? null, slope: r?.slopeRating ?? null };
+        });
+        setTees({ q, v: v.sort((a, b) => (b.metros ?? 0) - (a.metros ?? 0)) });
+      })
+      .catch(() => { if (alive) setTees({ q, v: pedidos.map((p) => ({ ...p, metros: null, cr: null, slope: null })) }); });
+    return () => { alive = false; };
+  }, [q, pedidos, campo]);
+  return pedidos.length && tees?.q === q ? tees.v : [];
+}
+
+/** Pill do cabeçalho da prova: o tee (cor) e a distância de cada tee de que se joga
+ *  (Mariana, 09/12/2026: «quero que tenha um destaque (pill) com as distâncias»). */
+export function TeesDaProvaPills({ tournament, sexo }: { tournament: Tournament; sexo: "M" | "F" | undefined }) {
+  const tees = useTeesDaProva(tournament, sexo);
+  const doisSexos = new Set(tees.map((x) => x.sexo)).size > 1;
+  return (
+    <>
+      {tees.map((x) => {
+        const quem = x.sexo === "F" ? "raparigas" : "rapazes";
+        const rating = x.cr != null ? ` · CR ${x.cr.toFixed(1)}${x.slope != null ? ` · Slope ${x.slope}` : ""}` : "";
+        return (
+          <Tint key={`${x.sexo}${x.tee}`} className={`p p-sm fw-700${teeBorder(getTeeHex(x.tee)) ? " tee-bd-claro" : ""}`}
+            bg={getTeeHex(x.tee)} fg={textOnColor(getTeeHex(x.tee))}
+            title={`Tee da prova (${quem}): ${x.tee}${x.metros ? ` — ${x.metros} m` : ""}${rating}`}>
+            ⛳ {doisSexos ? `${quem === "rapazes" ? "Rapazes" : "Raparigas"}: ` : ""}{x.tee}{x.metros ? ` · ${x.metros} m` : ""}
+          </Tint>
+        );
+      })}
+    </>
+  );
 }
 
 type DrawLite = Record<string, { groups?: { tee?: string | null; players?: { nome?: string; fed?: string | null; tee?: string | null }[] }[] }>;

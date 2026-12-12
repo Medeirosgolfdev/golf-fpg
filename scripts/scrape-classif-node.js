@@ -66,6 +66,8 @@ const PAGE_SIZE = parseInt(argVal("--page-size", "150"), 10);
 /* ── Cookies (scoring.datagolf.pt) ──────────────────────────────────────── */
 const { loadCookieHeader } = require("./lib/cookies");
 const { lisbonCivilDayStr } = require("../lib/helpers");
+// Circuito Portugal Golf = o antigo AQUAPOR (nome novo da FPG em 2027): a regra única dos nomes.
+const { CPG_NOME_RE } = require("./lib/drive-points.cjs");
 // ⚠ Opcional desde 2026-08-30: o caminho sem cookies (ver o fallback no
 // warmupLinkpage) cobre leaderboard + scorecards de um torneio conhecido, por
 // isso a falta de cookies já não é motivo para abortar.
@@ -365,7 +367,7 @@ const regionMap = {
 };
 function detectCircuit(raw) {
   if ((raw.acronym || "").startsWith("FPG_D")) return "drive";
-  if (/aquapor/i.test(raw.description || "") || /aquapor/i.test(raw.acronym || "")) return "aquapor";
+  if (CPG_NOME_RE.test(raw.description || "") || /aquapor/i.test(raw.acronym || "")) return "aquapor";
   return "tour";
 }
 function parseTournament(raw, circuit) {

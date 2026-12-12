@@ -6,6 +6,7 @@ import { loadPlayers, loadMelhorias } from "./data/loader";
 import type { PlayersDb } from "./data/types";
 import { deepFixMojibake } from "./utils/fixEncoding";
 import { isCalUnlocked, CAL_UNLOCK_EVENT } from "./utils/authConstants";
+import { DRIVE_ROUTE } from "./utils/format";
 import type { MelhoriasJson } from "./data/melhoriasTypes";
 import { AppContext } from "./context/AppContext";
 import { CoursesGate } from "./context/CoursesContext";
@@ -81,6 +82,13 @@ function Kids2ScoutRedirect() {
 }
 
 /** /england/t/2025_reid-trophy-2025 → /major/reidtrophy/2025; o resto → Reid Trophy 2026. */
+/** A antiga página /drive (até 10/12/2026) → a série Drive da /FPG, com o mesmo
+ *  torneio (`/drive/torneio/{tkey}` → `/FPG/drive/torneio/{tkey}`) e a mesma query. */
+function DriveRedirect() {
+  const { pathname, search, hash } = useLocation();
+  return <Navigate to={`${DRIVE_ROUTE}${pathname.replace(/^\/drive/i, "")}${search}${hash}`} replace />;
+}
+
 function EnglandRedirect() {
   const { pathname } = useLocation();
   const y = /reid-trophy-(\d{4})/.exec(pathname)?.[1] ?? "2026";
@@ -180,9 +188,9 @@ export default function App() {
                 <Route path="/comparar" element={<Navigate to="/campos?view=comparar" replace />} />
                 <Route path="/calendario" element={<CalendarioPage />} />
                 <Route path="/provas" element={<ProvasPage />} />
-                <Route path="/drive" element={<DrivePage />} />
-                {/* Deep-link canónico de torneio Drive: /drive/torneio/{ccode}-{tcode} */}
-                <Route path="/drive/torneio/:tkey" element={<DrivePage />} />
+                {/* O Drive passou para a /FPG (10/12/2026): os links antigos redireccionam. */}
+                <Route path="/drive" element={<DriveRedirect />} />
+                <Route path="/drive/torneio/:tkey" element={<DriveRedirect />} />
                 <Route path="/major" element={<MajorPage />} />
                 <Route path="/major/:source/:year" element={<MajorPage />} />
                 <Route path="/bjgt/:fed?" element={<Navigate to="/major" replace />} />
@@ -212,6 +220,11 @@ export default function App() {
                     Registado antes dos routes genéricos para ser escolhido quando
                     filter === "torneio" (caso contrário seria capturado por /FPG/:filter). */}
                 <Route path="/FPG/torneio/:tkey" element={<FPGPage />} />
+                {/* Série «Drive» da /FPG (Drive Tour, Drive Challenge, Circuito Portugal
+                    Golf): página própria, que só carrega os dados do Drive quando se abre.
+                    Deep-link: /FPG/drive/torneio/{ccode}-{tcode}. */}
+                <Route path="/FPG/drive" element={<DrivePage />} />
+                <Route path="/FPG/drive/torneio/:tkey" element={<DrivePage />} />
                 <Route path="/FPG/:filter" element={<FPGPage />} />
                 <Route path="/FPG/:filter/:sub" element={<FPGPage />} />
                 {/* Compat: URLs antigas continuam a funcionar (redirect) */}

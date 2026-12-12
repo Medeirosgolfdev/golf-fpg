@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { buildSub12Data, filterBySub12Series, filterTournByEsc, sub12Kpis, sub12SeriesCounts, sub12Tournaments, tournShort, countEvents, uniquePC } from "../driveSub12";
+import { buildSub12Data, filterBySub12Series, filterTournByEsc, tournShort, countEvents, uniquePC } from "../driveSub12";
 import type { Tournament } from "../../../ui/driveTypes";
 
 const par = Array(18).fill(4);
@@ -24,13 +24,13 @@ describe("driveSub12", () => {
     expect(buildSub12Data(ts, {}, new Map(), undefined, undefined, "all").length).toBe(2);
     expect(buildSub12Data(ts, {}, new Map(), undefined, undefined, "Sub 12").length).toBe(1); // só o Challenge Sub 12 dá escalão
   });
-  it("séries, contagens, KPIs e colunas", () => {
+  it("séries e nomes curtos das etapas", () => {
     const rows = buildSub12Data(ts, {}, esc);
     const ch = filterBySub12Series(rows, "challenge");
     expect(ch.map((r) => [r.fed, r.tourneiosPlayed])).toEqual([["2", 1]]);
-    expect(sub12SeriesCounts(rows, ["tour", "challenge", "aquapor"])).toEqual({ tour: { players: 2, tourns: 2 }, challenge: { players: 1, tourns: 1 }, aquapor: { players: 0, tourns: 0 } });
-    expect(sub12Kpis(filterBySub12Series(rows, "tour"))).toMatchObject({ players: 2, rounds: 4, best: 78 });
-    expect(sub12Tournaments(rows).map((t) => t.short)).toEqual(["DT1 Mad", "DT1 Sul", "DC1 Sul"]);
+    expect(filterBySub12Series(rows, "tour").map((r) => [r.fed, r.tourneiosPlayed]).sort()).toEqual([["1", 2], ["2", 2]]);
+    expect(filterBySub12Series(rows, "aquapor")).toEqual([]);
+    expect(rows.find((r) => r.fed === "2")!.results.map((r) => r.tournShort)).toEqual(["DT1 Mad", "DT1 Sul", "DC1 Sul"]);
     expect(tournShort(T({ name: "Final Drive Tour", players: [] }))).toBe("DTF");
   });
   it("Classificação por escalão: refaz posições em CÓPIAS (decisão H) — o torneio partilhado fica igual", () => {

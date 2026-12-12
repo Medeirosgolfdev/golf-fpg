@@ -11,28 +11,20 @@ import type { Tournament } from "../../fpgTypes";
 
 const q = (s: string) => parseDriveQuery(new URLSearchParams(s));
 
-describe("query da /drive (decisão A)", () => {
+describe("query da série Drive da /FPG (decisão A)", () => {
   it("região, escalões e ano do URL ficam", () => {
     const st = q("series=challenge&region=madeira&esc=Sub+12&year=2024");
     expect(st).toMatchObject({ series: "challenge", region: "madeira", esc: ["Sub 12"], year: "2024" });
     expect(driveQueryString(st)).toBe("?series=challenge&region=madeira&esc=Sub+12&year=2024");
   });
-  it("Ranking: Challenge, Ranking e Evolução reabrem; `list` (nome antigo) é o Ranking", () => {
-    expect(q("nav=ranking-sub12&s12s=challenge").series).toBe("challenge");
-    expect(q("nav=ranking-sub12&s12v=ranking").s12v).toBe("ranking");
-    expect(q("nav=ranking-sub12&s12v=evolucao").s12v).toBe("evolucao");
-    expect(q("nav=ranking-sub12&s12v=list").s12v).toBe("ranking");
-    // O Ranking é uma vista dos torneios (decisão D): a série e a zona são as da barra.
-    expect(driveQueryString(q("nav=ranking-sub12&s12s=challenge&s12v=evolucao&s12r=madeira&s12x=F&s12e=all")))
-      .toBe("?nav=ranking-sub12&series=challenge&region=madeira&s12v=evolucao&s12x=F&s12e=all");
-    // o AQUAPOR não tem zonas
-    expect(q("nav=ranking-sub12&s12s=aquapor&s12r=madeira").region).toBeNull();
-    expect(driveQueryString(q("nav=ranking-sub12&series=all&s12s=challenge"))).toBe("?nav=ranking-sub12&series=all&s12s=challenge");
+  it("os parâmetros do antigo Ranking Sub-12 (saiu a 10/12/2026) ignoram-se", () => {
+    expect(q("nav=ranking-sub12&s12s=challenge&s12v=evolucao&s12x=F&s12e=all")).toEqual(DRIVE_URL_DEFAULTS);
+    expect(driveQueryString(q("nav=ranking-sub12&series=challenge&region=madeira&s12v=evolucao")))
+      .toBe("?series=challenge&region=madeira");
   });
-  it("por omissão, URL limpo; a aba só na vista de torneios", () => {
+  it("por omissão, URL limpo; a aba fica", () => {
     expect(driveQueryString(DRIVE_URL_DEFAULTS)).toBe("");
     expect(driveQueryString(DRIVE_URL_DEFAULTS, "resumo")).toBe("?tab=resumo");
-    expect(driveQueryString({ ...DRIVE_URL_DEFAULTS, nav: "ranking-sub12" }, "resumo")).toBe("?nav=ranking-sub12");
   });
 });
 

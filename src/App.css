@@ -3876,17 +3876,7 @@ td.cell-portuguese { background: color-mix(in srgb, var(--pill-intl-bg) 16%, var
 
 /* ─── Torneio / competição ─── */
 .badge-gf      { font-size: var(--fs-10); font-weight: 800; color: var(--color-amber); margin-left: var(--space-4); }
-.badge-next    { display: inline-block; font-size: var(--fs-10); font-weight: 700; color: var(--text-on-color); padding: 0 var(--space-4); border-radius: var(--radius-sm); margin-left: var(--space-2); }
 
-/* ─── Série de torneios (a cor vem de uma classe .drive-serie-*) ─── */
-.badge-serie {
- display: inline-flex; align-items: center;
- font-size: var(--fs-10); font-weight: 600;
- padding: var(--space-1) var(--space-6);
- border-radius: var(--radius-sm);
- white-space: nowrap;
- vertical-align: middle;
-}
 
 /* ─── Evolução de categoria (BJGT) ─── */
 .badge-evo-up  { display: inline-block; font-size: var(--fs-10); font-weight: 700; padding: var(--space-1) var(--space-4); border-radius: var(--radius-sm); background: var(--badge-evo-up-bg);  color: var(--badge-evo-up-fg);  white-space: nowrap; }
@@ -4379,22 +4369,10 @@ table td.lb-col-divider {
 /* Doral — nº de edições na coluna «Ant.» da evolução. */
 .evo-ed-count { font-size: var(--fs-9); font-weight: 700; background: var(--bg-muted); color: var(--text-2); border-radius: var(--radius-lg); padding: 0 var(--space-4); line-height: 14px; }
 
-/* ═══ /drive — DrivePage (fase 1, 22/10/2026: os estilos em linha passaram para aqui) ═══ */
-.drive-cal-list { display: flex; }
-.drive-cal-pill { display: inline-flex; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-8); border-radius: var(--radius-pill); font-size: var(--fs-10); font-weight: 600; background: var(--bg-card); color: var(--text-2); border: 1px solid var(--border); text-decoration: none; opacity: 1; }
-.drive-cal-pill.is-past { font-weight: 400; background: transparent; color: var(--text-muted); border: 1px solid var(--border-light); text-decoration: line-through; opacity: 0.6; }
-.drive-cal-pill.is-next { font-weight: 800; background: color-mix(in srgb, var(--drive-serie) 9.4%, transparent); color: var(--drive-serie); border: 2px solid var(--drive-serie); }
-.drive-cal-pill .badge-next { background: var(--drive-serie); }
-/* Cor da série (decisão C): a classe define --drive-serie; fundo/borda por color-mix. */
-.drive-serie           { --drive-serie: var(--text-muted); }
-.drive-serie-tour      { --drive-serie: var(--drive-tour); }
-.drive-serie-challenge { --drive-serie: var(--drive-challenge); }
-.drive-serie-aquapor   { --drive-serie: var(--drive-aquapor); }
-.badge-serie.drive-serie { background: color-mix(in srgb, var(--drive-serie) 13.3%, transparent); color: var(--drive-serie); border: 1px solid color-mix(in srgb, var(--drive-serie) 26.7%, transparent); }
-/* Ranking como vista do CircuitShell (CircuitRanking.tsx) e o cabeçalho da /drive. */
+/* ═══ Série Drive da /FPG — DrivePage (fase 1, 22/10/2026: os estilos em linha passaram para aqui) ═══ */
+/* Ranking como vista do CircuitShell (CircuitRanking.tsx). */
 .circuit-ranking { display: flex; flex-direction: column; gap: var(--space-8); }
 .circuit-ranking-views { align-self: flex-start; }
-.drive-rank-filters { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; }
 .drive-pts { color: var(--color-warn-dark); }
 .card.drive-player-card { border: 2px solid var(--accent); position: relative; }
 .drive-player-card .drive-player-close { position: absolute; top: var(--space-8); right: var(--space-10); }
@@ -4450,9 +4428,6 @@ table td.lb-col-divider {
 .segmented-toggle.drive-tabrow { margin-bottom: 0; }
 .drive-below { display: flex; align-items: center; column-gap: var(--space-6); row-gap: var(--space-4); padding: var(--space-4) var(--space-12) var(--space-6); flex-wrap: wrap; border-top: 1px solid var(--border-light); }
 .drive-below.is-mobile { column-gap: var(--space-4); }
-.drive-kpi { font-weight: 700; color: var(--text); }
-.drive-kpi.is-good { color: var(--color-good); }
-.drive-kpi.is-good-dark { color: var(--color-good-dark); }
 
 /* Overlays (cartões para partilhar): valores fixos de propósito — o html-to-image
    não lê variáveis CSS. Tinham saído do ficheiro em Abril/2026 («scorecards v4»)
@@ -5523,7 +5498,7 @@ table th.lb-sortable.is-sorted { color: var(--accent); font-weight: 700; }
 .u-tnum { font-variant-numeric: tabular-nums; }
 
 /* ══ /provas — as provas do ano (a versão do separador «Provas» do PJA, 08/12/2026) ══ */
-.pv-pagina { height: 100%; overflow-y: auto; padding: var(--space-14) var(--space-18) var(--space-40); max-width: 1280px; margin: 0 auto; }
+.pv-pagina { padding: var(--space-14) var(--space-18) var(--space-40); max-width: 1280px; margin: 0 auto; }
 .pv-pagina .filter-pill-row { margin-bottom: var(--space-4); }
 .pv-intro { color: var(--text-3); font-size: var(--fs-12); margin: 0 0 var(--space-12); }
 .pv-barra-vista { display: flex; flex-wrap: wrap; gap: var(--space-8); align-items: center; margin: var(--space-4) 0 var(--space-8); }

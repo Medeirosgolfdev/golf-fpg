@@ -6,7 +6,10 @@
  * Corre de 15 em 15 min por Windows Scheduled Task ("GolfFPG-DrawInbox",
  * registada por scripts/setup-draw-inbox-task.ps1). Para cada *.pdf na pasta:
  *
- *   1. `git pull --rebase --autostash` (o repo auto-committa por Actions).
+ *   1. git: os 2 JSON sem nada por gravar, o GitHub trazido e o main do PC avançado só por
+ *      fast-forward (scripts/lib/git-publicar.js → preparar). Se os 2 JSON do PC não forem os
+ *      do GitHub, o PDF fica na pasta para a próxima passagem. (Até 10/12/2026 era
+ *      `git pull --rebase --autostash` — mexia no trabalho das outras conversas na pasta.)
  *   2. `node scripts/add-cgss-draw.js --pdf <pdf> --strict-cgss --update` —
  *      extrai o draw, atribui o placeholder 9xxxx seguinte, resolve feds,
  *      escreve entrada + stub. (--strict-cgss: PDFs de outros organizadores,
@@ -15,7 +18,9 @@
  *      exit 2 = já estava igual → processados/ sem commit.)
  *      Os PDFs chegam aqui à mão ou pelo scripts/outlook-draw-inbox.ps1
  *      (tarefa "GolfFPG-DrawsEmail", que os tira do Outlook).
- *   3. `npx vitest run` (sanidade) e commit+push dos 2 JSON.
+ *   3. `npx vitest run` (sanidade) e commit+push SÓ dos 2 JSON (git-publicar → publicarSoDestes:
+ *      commit num índice à parte por cima do origin/main; nem o índice nem os commits locais de
+ *      outras conversas vão com ele — 10/12/2026).
  *   4. Move o PDF para draws-inbox/processados/. Em erro: move para
  *      draws-inbox/erros/ + escreve <nome>.log com o output completo e avisa
  *      por email (issue no GitHub, aberta até se resolver — avisarFalha).
@@ -35,7 +40,8 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { execFileSync, execSync } = require("child_process");
+const { execFileSync } = require("child_process");
+const { preparar, publicarSoDestes } = require("./lib/git-publicar.js");
 
 const REPO = path.resolve(__dirname, "..");
 const INBOX = path.join(REPO, "draws-inbox");
@@ -106,18 +112,21 @@ const run = (cmd, cmdArgs, opts = {}) =>
 
 log(`inbox: ${pdfs.length} PDF(s) para processar.`);
 
-/* ── git pull primeiro (o repo auto-committa por Actions) ───────────────── */
-try {
-  run("git", ["-c", "rebase.autoStash=true", "pull", "--rebase", "-q"]);
-} catch (e) {
-  log(`⚠ git pull falhou (${String(e.message).split("\n")[0]}) — continuo com a árvore local.`);
-}
-
 const DATA_FILES = ["public/data/cgss-draws-manual.json", "public/data/pull-torneios001.json"];
+const gitLog = (m) => log(`  git: ${m}`);
 
 for (const pdf of pdfs) {
   const base = path.basename(pdf);
   let output = "";
+  // git antes de cada PDF (o anterior pode ter deixado o main do PC atrás). Sem o GitHub, ou
+  // com os 2 JSON do PC diferentes dos do GitHub, este PDF e os seguintes ficam para a próxima.
+  try {
+    const prep = preparar(REPO, DATA_FILES, { log: gitLog });
+    if (prep.espera) { log(`… ${base}: fica para a próxima passagem — ${prep.espera}.`); break; }
+  } catch (e) {
+    log(`… ${base}: fica para a próxima passagem — ${String(e.message).split("\n")[0]}.`);
+    break;
+  }
   try {
     try {
       output = run("node", [path.join("scripts", "add-cgss-draw.js"), "--pdf", pdf, "--strict-cgss", "--update"]);
@@ -149,23 +158,26 @@ for (const pdf of pdfs) {
       throw new Error("npm test falhou duas vezes depois da inserção — entrada revertida:\n" + (testes.stdout || testes.message));
     }
 
-    run("git", ["add", ...DATA_FILES]);
-    run("git", ["commit", "-q", "-m",
-      `data: draw CGSS via inbox (${base})\n\nInserido automaticamente por process-draw-inbox.js.\n\nCo-Authored-By: Claude Fable 5 <noreply@anthropic.com>`]);
-    let pushed = false;
-    for (let i = 1; i <= 3 && !pushed; i++) {
-      try {
-        run("git", ["-c", "rebase.autoStash=true", "pull", "--rebase", "-q"]);
-        run("git", ["push", "-q"]);
-        pushed = true;
-      } catch { execSync(`ping -n ${i * 5} 127.0.0.1 > NUL`, { shell: true }); }
+    // Os 2 JSON mudaram no GitHub enquanto se aplicava, ou o git falhou (rede, push recusado 3
+    // vezes): desfaz e volta na próxima passagem — o PDF está bom, não vai para erros/.
+    let pub;
+    try {
+      pub = publicarSoDestes(REPO, DATA_FILES,
+        `data: draw CGSS via inbox (${base})\n\nInserido automaticamente por process-draw-inbox.js.\n\nCo-Authored-By: Claude Fable 5 <noreply@anthropic.com>`,
+        { log: gitLog });
+    } catch (e) {
+      pub = { espera: `o git falhou (${String(e.message).split("\n")[0]})` };
     }
-    if (!pushed) {
-      log(`⚠ ${base}: commit local feito mas o PUSH falhou — fica para o próximo ciclo/push manual.`);
+    if (pub.espera) {
+      run("git", ["checkout", "--", ...DATA_FILES]);
+      log(`… ${base}: fica para a próxima passagem — ${pub.espera}.`);
+      break;
     }
     fs.renameSync(pdf, path.join(DONE, base));
-    log(`✓ ${base}: ${pushed ? "committado e pushed" : "committado (push pendente)"} → processados/.`);
+    log(`✓ ${base}: committado e pushed → processados/.`);
   } catch (e) {
+    // Os 2 JSON estavam limpos antes (preparar): o que ficou a meio desfaz-se.
+    try { run("git", ["checkout", "--", ...DATA_FILES]); } catch { /* fica no registo abaixo */ }
     const detail = [output, e.stdout || "", e.stderr || "", e.message].filter(Boolean).join("\n");
     try { fs.renameSync(pdf, path.join(ERR, base)); } catch { /* --once fora do inbox */ }
     fs.writeFileSync(path.join(ERR, base + ".log"), `[${ts()}] ${base} FALHOU\n\n${detail}\n`);

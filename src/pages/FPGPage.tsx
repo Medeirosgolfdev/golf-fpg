@@ -50,8 +50,9 @@ import { isPJACore } from "../../ranking-pja/pja-rules.mjs";
 import {
   type FpgNavMode,
   type SeriesKey, URL_TO_FILTER, URL_TO_NAV, NAV_TO_URL, FILTER_TO_URL, INSCRITOS_SHORTCUTS,
-  clubesCtRedirect,
+  clubesCtRedirect, urlDaSerie,
 } from "./fpg/routes";
+import FpgSeparadores from "./fpg/FpgSeparadores";
 import { buildFpgEditionsIndex, fpgPastEditionsTabs, fpgEdicoesDaProva, separarPeloTcodeReal } from "./fpg/fpgPastEditions";
 import { fpgOmRankingTabs } from "./fpg/fpgOmRanking";
 import { fpgMatchplayTabs, useFpgMatchplay, type FpgMatchplayData } from "./fpg/fpgMatchplay";
@@ -64,6 +65,7 @@ import {
 } from "./fpg/fpgCircuitData";
 import TabRow from "../ui/TabRow";
 import SearchInput from "../ui/SearchInput";
+import { circuitoDaProva, passaFiltroCircuito, FILTRO_CIRCUITO } from "../data/circuitoDaProva";
 
 /** Junta o tab do Match Play (Taça da Federação) e o da Ordem de Mérito (CGSS)
  *  aos tabs de "Edições anteriores". O «⛳ O campo» junta-o o TournamentDetail. */
@@ -188,9 +190,9 @@ function Content() {
     [jovensTournaments, tournaments]
   );
 
-  /** Lista que alimenta o tab "Todos": pull-torneios + clubes + jovens, UMA
-   *  entrada por torneio (ver dedupDisplayTournaments). Drive Tour + Aquapor
-   *  NÃO entram — vivem na /drive; pjaExtraTournaments só serve o Ranking PJA. */
+  /** pull-torneios + clubes + jovens, UMA entrada por torneio (ver
+   *  dedupDisplayTournaments). As provas do Drive e do Circuito Portugal Golf que
+   *  aqui vêm (as que os seguidos jogaram) só entram no «Todos» (`todosList`). */
   const displayList = useMemo(
     () => buildDisplayList(separarPeloTcodeReal(dedupDisplayTournaments(tournaments, jovensTournaments))),
     [tournaments, jovensTournaments]
@@ -236,17 +238,31 @@ function Content() {
   // Event-groups globais — os mesmos torneios agrupados por (date+ccode) com
   // nome simplificado e split por Jaccard<0.5. Usado pelos tabs "Todos",
   // "Santo" e "PJA" para mostrar 1 linha por evento físico (não 1 por tcode).
+  // «Todos» = todas as séries, também o Drive e o Circuito Portugal Golf (10/12/2026,
+  // ela: «em todos não estão a aparecer os drives»): os que vêm nos ficheiros da /FPG
+  // (os que os seguidos jogaram, de qualquer ano) e os de 2026 em diante que a /FPG
+  // já carrega para o Ranking PJA (pjaExtraTournaments). Abrem no separador Drive —
+  // uma só versão de cada prova, com a Época e os quadros juntos: o item da lista
+  // liga para lá, um deep-link também (tkeyDriveTarget), e nunca abrem por omissão
+  // (`foraDoDefault`). Os torneios de clubes em MATCH PLAY vivem na vista
+  // /FPG/clubes (um deep-link para eles passa para lá — ver tkeyToClubes) — não
+  // fazem sentido na lista strokeplay "Todos".
+  const todosList = useMemo(() => {
+    const chave = (t: Tournament) => `${t.ccode}-${t.tcode}-${String(t.date ?? "").slice(0, 4)}`;
+    const ja = new Set(displayList.map(chave));
+    return [
+      ...displayList.filter(t => !isClubesMatchPlay(t)),
+      ...pjaExtraTournaments.filter(t => !ja.has(chave(t))),
+    ];
+  }, [displayList, pjaExtraTournaments]);
   const allEventGroups = useMemo(
-    // Drive/Aquapor NÃO aparecem na sidebar da /FPG (têm a página /drive). E os
-    // torneios de clubes em MATCH PLAY vivem na vista /FPG/clubes (um deep-link
-    // para eles passa para lá — ver tkeyToClubes) — não fazem sentido na lista
-    // strokeplay "Todos".
-    () => buildEventGroups(
-      displayList.filter(t =>
-        !isDriveOrAquapor(t) && !isClubesMatchPlay(t)),
-      { mergeEditions: true },
-    ),
-    [displayList]
+    () => buildEventGroups(todosList, { mergeEditions: true }),
+    [todosList]
+  );
+  /** Grupos do «Todos» que são provas do Drive: abrem no separador Drive. */
+  const gruposDoDrive = useMemo(
+    () => new Set(allEventGroups.filter(g => g.entries.every(isDriveOrAquapor)).map(g => g.key)),
+    [allEventGroups]
   );
 
   // Lista PJA (modo circuito) — apenas torneios com "PJA" no nome ou
@@ -364,16 +380,46 @@ function Content() {
   // Deep-link /FPG/torneio/{ccode}-{tcode} → (grupo, escalão) — ver resolveFpgTkey.
   const shellSel = useMemo(() => resolveFpgTkey(shellEntries, params.tkey), [params.tkey, shellEntries]);
 
-  // Um drive/Aquapor pedido em /FPG/torneio/ (vem nos drive-data mensais, não
-  // entra no shell) → reencaminhar para a DrivePage, onde ele vive.
+  // Filtro «Circuito» da barra (09/12/2026, ela: «cria um filtro GJG e PJT… para conseguir
+  // ver apenas essas provas ou não as ver»): só as provas da Global Junior Golf / do Portugal
+  // Junior Tour, ou sem elas. Vive no URL (`?circ=gjg|pjt|gjg-pjt|sem`), como a pesquisa. A
+  // prova aberta fica sempre na lista (um link directo para uma prova filtrada abre-a na mesma).
+  const circFiltro = searchParams.get("circ") ?? "";
+  const entradaPassa = useCallback((e: CircuitEntry, filtro: string) =>
+    (e.divisions ?? []).some((d) => passaFiltroCircuito(filtro, circuitoDaProva(d.results ?? {}))), []);
+  const shellEntriesVistas = useMemo(
+    () => (circFiltro ? shellEntries.filter((e) => e.id === shellSel.id || entradaPassa(e, circFiltro)) : shellEntries),
+    [circFiltro, shellEntries, shellSel.id, entradaPassa]);
+  // Mudar o filtro: se a prova aberta não passa, volta-se à lista da série (o shell abre a
+  // mais recente das que ficam); a aba é de cada prova, sai.
+  const mudaCircuito = useCallback((v: string) => {
+    const sp = new URLSearchParams(location.search);
+    if (v) sp.set("circ", v); else sp.delete("circ");
+    sp.delete("tab");
+    const aberta = shellEntries.find((e) => e.id === shellSel.id);
+    const seg = FILTER_TO_URL[seriesFilter];
+    const base = !v || (aberta && entradaPassa(aberta, v)) ? location.pathname : (seg ? `/FPG/${seg}` : "/FPG");
+    const s = sp.toString();
+    navigate(base + (s ? `?${s}` : ""), { replace: true });
+  }, [location.search, location.pathname, shellEntries, shellSel.id, seriesFilter, entradaPassa, navigate]);
+
+  // Um torneio do Drive ou do Circuito Portugal Golf pedido em /FPG/torneio/ (vem
+  // nos drive-data mensais, ou chega pelas inscrições — os quadros do Circuito que
+  // a /provas liga —, e não entra nas listas daqui) → a série Drive, onde ele vive.
   const tkeyDriveTarget = useMemo(() => {
-    if (!params.tkey || shellSel.id) return null;
+    if (!params.tkey) return null;
+    // Aberto no «Todos» mas é uma prova do Drive → o separador Drive.
+    const doDrive = !!shellSel.id && seriesFilter === "" && gruposDoDrive.has(shellSel.id);
+    if (shellSel.id && !doDrive) return null;
     const p = parseTournKey(params.tkey);
     if (!p) return null;
-    const hit = pjaExtraTournaments.some(t =>
-      t.ccode === p.ccode && String(t.tcode ?? "").split("+").includes(p.tcode));
+    if (doDrive) return tournamentUrl("drive", p.ccode, p.tcode);
+    const casa = (t: Tournament) => t.ccode === p.ccode && String(t.tcode ?? "").split("+").includes(p.tcode);
+    const hit = pjaExtraTournaments.some(casa)
+      || jovensTournaments.some(t => casa(t) && isDriveOrAquapor(t))
+      || tournaments.some(t => casa(t) && isDriveOrAquapor(t));
     return hit ? tournamentUrl("drive", p.ccode, p.tcode) : null;
-  }, [params.tkey, shellSel.id, pjaExtraTournaments]);
+  }, [params.tkey, shellSel.id, seriesFilter, gruposDoDrive, pjaExtraTournaments, jovensTournaments, tournaments]);
 
   // ⚠ Deep-link por resolver: os torneios chegam em lotes (jovens e drives
   // mensais, pequenos, costumam chegar ANTES dos pull-torneios). Com
@@ -393,8 +439,8 @@ function Content() {
   // que a vista aberta acabe de carregar.
   const tkeyToClubes = tkeyClubesHit && (
     isClubesMatchPlay(parseTournKey(params.tkey!) ?? {}) || (!loading && jovensLoaded && pjaExtraReady));
-  const tkeyPending = !isClubesView && !!params.tkey && !shellSel.id
-    && (loading || !jovensLoaded || !pjaExtraReady || !!tkeyDriveTarget || tkeyClubesHit);
+  const tkeyPending = !isClubesView && !!params.tkey && (!!tkeyDriveTarget || (!shellSel.id
+    && (loading || !jovensLoaded || !pjaExtraReady || tkeyClubesHit)));
 
   useEffect(() => {
     if (tkeyToClubes) setSeriesFilter("clubes");
@@ -429,6 +475,7 @@ function Content() {
   const shellConfig: CircuitConfig = isClubesView ? CLUBES_CONFIG : {
     ...FPG_CONFIG,
     grouping: seriesFilter === "" ? "month-year" : "year",
+    ...(seriesFilter === "" ? { foraDoDefault: (e: CircuitEntry) => gruposDoDrive.has(e.id) } : {}),
     escalaoSource: "fpg",
     title: seriesFilter === "santo" ? "⛳ Santo da Serra"
       : seriesFilter === "" ? "🇵🇹 FPG — Todos"
@@ -439,7 +486,7 @@ function Content() {
       // Clubes remonta o shell: os filtros começam com ★Manuel ligado
       // (CLUBES_CONFIG.defaultToggles), como na lista antiga.
       key={isClubesView ? "clubes" : "fpg"}
-      entries={shellEntries}
+      entries={shellEntriesVistas}
       config={shellConfig}
       // Jovens: os ficheiros jovens_*.json chegam à parte — sem esta espera o
       // shell abria um juvenil dos pull-torneios e reescrevia o URL. Clubes só
@@ -464,6 +511,11 @@ function Content() {
         }
         const g = shellGroups.find(gr => gr.key === entry.id);
         if (!g) return null;
+        // Prova do Drive no «Todos»: o item leva ao separador Drive.
+        if (seriesFilter === "" && gruposDoDrive.has(g.key)) {
+          const drive = tournamentUrl("drive", g.entries[0]?.ccode, String(g.entries[0]?.tcode ?? "").split("+")[0]);
+          return renderSidebarItem(g, { onClick: () => navigate(drive), href: drive, isActive: false });
+        }
         const href = tournHref(g.entries[0]?.ccode, g.entries[0]?.tcode);
         const jg = isJovensView ? jovensGroups.find(gr => gr.key === entry.id) : undefined;
         return jg
@@ -625,44 +677,36 @@ function Content() {
               placeholder={navMode === "inscricoes-abertas" ? "torneio, clube ou zona…" : navMode === "ranking-sub12" ? "jogador…" : "jogador ou clube…"} />
           </>)}
           {!loading && (<>
-            <ToolbarSep />
-            {/* Vistas: interruptor segmentado (o mesmo de Campos/Jogadores/Drive). */}
-            <TabRow ariaLabel="Vista" active={navMode}
-              tabs={[
-                { key: "torneios" as const,           label: "Torneios" },
-                { key: "inscricoes-abertas" as const, label: "🟢 Inscrições abertas" },
-                { key: "classificacoes" as const,     label: "🏆 Classificações" },
-              ]}
-              onChange={(key) => {
+            {/* Vista e Série (com o «Drive», que é a página /FPG/drive): a peça
+                partilhada com a DrivePage. */}
+            <FpgSeparadores vista={navMode} serie={seriesFilter}
+              onVista={(key) => {
                 setNavMode(key);
                 setSeriesFilter("");
                 const seg = NAV_TO_URL[key];
                 const target = seg ? `/FPG/${seg}` : "/FPG";
                 if (location.pathname !== target) navigate(target);
+              }}
+              onSerie={(key) => {
+                if (key === "drive") { navigate(urlDaSerie(key)); return; }
+                setSeriesFilter(key);
+                // Preserva a query (ex.: ?q=…); remove `tab` (é por-torneio).
+                const _sp = new URLSearchParams(location.search);
+                _sp.delete("tab");
+                const _s = _sp.toString();
+                navigate(urlDaSerie(key) + (_s ? `?${_s}` : ""));
               }} />
-            {/* Tabs de série (Todos/JOVENS/CLUBES/STO/PJA) — na MESMA barra, a
-                seguir ao mode-switcher (antes ficavam numa 2ª linha). Só em modo
-                Torneios. */}
             {navMode === "torneios" && (<>
-              <ToolbarSep />
-              {/* Séries: o mesmo interruptor segmentado (activo = estilo-padrão). */}
-              <TabRow ariaLabel="Série" active={seriesFilter}
-                tabs={([
-                  { key: "",        label: "Todos" },
-                  { key: "jovens",  label: "🏆 Jovens" },
-                  { key: "clubes",  label: "🏅 Clubes" },
-                  { key: "santo",   label: "⛳ STO" },
-                  { key: "circuit", label: "🏆 PJA" },
-                ] as const).map(({ key, label }) => ({ key: key as string, label, href: FILTER_TO_URL[key] ? `/FPG/${FILTER_TO_URL[key]}` : "/FPG" }))}
-                onChange={(key) => {
-                  setSeriesFilter(key as typeof seriesFilter);
-                  // Preserva a query (ex.: ?q=…); remove `tab` (é por-torneio).
-                  const _sp = new URLSearchParams(location.search);
-                  _sp.delete("tab");
-                  const _s = _sp.toString();
-                  const urlSeg = FILTER_TO_URL[key as keyof typeof FILTER_TO_URL];
-                  navigate((urlSeg ? `/FPG/${urlSeg}` : "/FPG") + (_s ? `?${_s}` : ""));
-                }} />
+              {/* Circuitos de fora na /FPG: Global Junior Golf e Portugal Junior Tour —
+                  só essas provas, ou sem elas (`circuitoDaProva`). Os Clubes não têm. */}
+              {seriesFilter !== "clubes" && (<>
+                <ToolbarSep />
+                {/* O mesmo interruptor segmentado das séries e dos anos (09/12/2026, ela: a caixa
+                    de escolha «não tem nada a ver com nada»). */}
+                <TabRow ariaLabel="Circuito" active={circFiltro}
+                  tabs={FILTRO_CIRCUITO.map(({ key, label, title }) => ({ key: key as string, label, title }))}
+                  onChange={mudaCircuito} />
+              </>)}
             </>)}
             </>)}
   </>);

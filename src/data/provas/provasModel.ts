@@ -12,6 +12,11 @@ import { MANUEL_BIRTH_YEAR, MANUEL_FED } from "../../constants/manuel";
 import { calcSD } from "../../utils/whsCalc";
 import { compareValuesNullsLast } from "../../hooks/useSort";
 import { stripAccents } from "../../utils/normName";
+import { escalaoAtDate, yearOfDate } from "../../utils/format";
+import { parseSubNumber } from "../../utils/teeRegulation";
+
+/** O ano das provas da página (o ficheiro de dados é o `pja-provas-` desse ano). */
+export const ANO_PROVAS = 2027;
 
 /* ---------- tipos (os do JSON) ---------- */
 export type EscId = "sub12" | "sub14" | "sub16" | "sub18";
@@ -39,6 +44,10 @@ export interface Prova {
   preco: string | null; precoCurto: string | null; inscricao: string | null; regras: string[] | null;
   condicoesFicha: string | null; aviso: string | null;
   marcas: Record<string, Marca | null> | null; marcasFonte: string | null; marcasFonteCurta: string | null;
+  /** Escalões que a prova tem (o circuito diz quais); sem lista, os quatro. */
+  escaloes?: EscId[] | null;
+  /** Escalão que a prova não tem → aquele onde esses jogadores jogam (ex.: Sub-12 → Sub-14). */
+  sobe?: Partial<Record<EscId, EscId>> | null;
   anterior: { ano: number; M?: { tee: string; n: number }; F?: { tee: string; n: number }; campo?: string } | null;
   aoVivo: string[] | null; semDatas?: boolean; data2026?: string | null; voltas2026?: number | null;
   /** Internacionais (fase 2): data provável para pôr a prova no mês (datas de 2027 por confirmar). */
@@ -112,6 +121,19 @@ export function juntarEgr(D: ProvasData, E: ProvasEgr | null): ProvasData {
     ...D,
     circuitos: { ...D.circuitos, ...E.circuitos },
     provas: [...D.provas.map((p) => { const x = j.get(p.id); return x ? { ...p, egr: x.egr, sexos: p.sexos || x.sexos || null } : p; }), ...E.provas],
+  };
+}
+/** Circuitos que a /provas não mostra: o Manuel não pode jogar. Drive Challenge — em 2027 ele é
+ *  Sub 14, e os Termos só aceitam índice entre 10,0 e 54,0 (Mariana, 10/12/2026: «tira os drive
+ *  challenge daqui que o manuel nao pode participar»). Os dados ficam no `pja-provas-2027.json`:
+ *  o separador «Provas» do ranking PJA continua a mostrá-los. */
+export const CIRCUITOS_FORA_DA_PAGINA: readonly string[] = ["dc"];
+export function semCircuitosDeFora(D: ProvasData): ProvasData {
+  const fora = new Set(CIRCUITOS_FORA_DA_PAGINA);
+  return {
+    ...D,
+    circuitos: Object.fromEntries(Object.entries(D.circuitos).filter(([k]) => !fora.has(k))),
+    provas: D.provas.filter((p) => !fora.has(p.circ)),
   };
 }
 export interface SexoTee { par: number[]; si: number[]; cr: number | null; slope: number | null; sdPar?: number | null }
@@ -308,13 +330,71 @@ export const jogaSexo = (p: Prova, sx: Sexo | null | undefined) => !sx || !p.sex
 /** As provas do filtro, por data. As sem data de 2027 só entram com `semData` (no fim, pela data de 2026). A aberta por link fica sempre. */
 export function filtrarProvas(provas: Prova[], f: Filtro, hoje: string): Prova[] {
   return provas
-    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (f.semData || !semData2027(p) || p.id === f.aberta) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
+    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (escaloesDaProva(p, f.escs).length > 0 || p.id === f.aberta) && (f.semData || !semData2027(p) || p.id === f.aberta) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
     .slice()
     .sort((a, b) => chaveData(a).localeCompare(chaveData(b)) || a.nome.localeCompare(b.nome, "pt"));
 }
 /** Data para ordenar: o início; sem data de 2027, no fim, pela altura do ano da edição anterior. */
 export const chaveData = (p: Prova) => (!semData2027(p) ? p.ini! : "9999-" + (edicao2026(p)?.ini.slice(5) || p.dataAprox?.slice(5) || ""));
 export const escolhidos = (escs: EscId[]): EscId[] => (escs.length ? ESC.filter((e) => escs.includes(e)) : ESC);
+/** Os escalões escolhidos que a prova tem (ex.: o Circuito Portugal Golf não tem Sub-12). Um escolhido
+ *  que a prova não tem conta como aquele onde esses jogadores jogam (`sobe`: Sub-12 → Sub-14), sem repetir. */
+export const escaloesDaProva = (p: Prova, escs: EscId[]): EscId[] => {
+  if (!p.escaloes) return escolhidos(escs);
+  const tem = p.escaloes;
+  const es = escolhidos(escs).map((e) => (tem.includes(e) ? e : p.sobe?.[e] ?? null)).filter((e): e is EscId => e != null && tem.includes(e));
+  return ESC.filter((e) => es.includes(e));
+};
+
+/* ---------- a marca de um jogador nas provas ---------- */
+/** O escalão da página de quem nasceu em `anoNasc`, no ano de `data` — o da FPG, pelo ano civil
+ *  (`escalaoAtDate`). Sub-10 e acima de Sub-18 não são escalões desta página → null. */
+export function escalaoNaData(anoNasc: number, data: string): EscId | null {
+  const n = parseSubNumber(escalaoAtDate(String(anoNasc), data));
+  const e = n != null ? (`sub${n}` as EscId) : null;
+  return e && ESC.includes(e) ? e : null;
+}
+export interface MarcaNaProva { prova: Prova; esc: EscId; marca: Marca }
+/** As provas por jogar num campo (`campo` = chave do campo, a mesma do master) com a marca de um RAPAZ
+ *  nascido em `anoNasc`: o escalão dele na data de cada prova (o que a prova não tem sobe — `sobe`) e a
+ *  marca dos rapazes desse escalão. Por data. Sem data de 2027, sem o escalão ou sem marca, a prova fica de fora. */
+export function marcasDoRapazNoCampo(provas: Prova[], campo: string, anoNasc: number, hoje: string): MarcaNaProva[] {
+  const out: MarcaNaProva[] = [];
+  for (const p of provas) {
+    if (p.campo !== campo || semData2027(p) || jaDecorreu(p, hoje) || !jogaSexo(p, "M")) continue;
+    const e0 = escalaoNaData(anoNasc, p.ini!);
+    const esc = e0 ? escaloesDaProva(p, [e0])[0] : undefined;
+    const marca = esc ? marcaDe(p, esc) : null;
+    if (esc && marca?.nome) out.push({ prova: p, esc, marca });
+  }
+  return out.sort((a, b) => a.prova.ini!.localeCompare(b.prova.ini!));
+}
+/** Os anos de nascimento dos RAPAZES que jogam no escalão `esc` em `ano`: os do próprio escalão (`anos`)
+ *  e os que lá caem numa das `provas` por ela não ter o deles (`sobem`: no Circuito Portugal Golf os Sub-12
+ *  jogam no Sub-14), com essas provas. São os adversários de quem é desse escalão (Mariana, 10/12/2026:
+ *  «estes miúdos que mencionas vão subir de escalão?» — comparava-o com os Sub-14 de 2026, de 2012). */
+export interface AnosDoEscalao { anos: number[]; sobem: number[]; provasQueSobem: Prova[] }
+export function anosDoEscalao(provas: Prova[], esc: EscId, ano: number): AnosDoEscalao {
+  const candidatos = Array.from({ length: 16 }, (_, i) => ano - 20 + i);
+  const anos = candidatos.filter((y) => escalaoNaData(y, `${ano}-01-01`) === esc);
+  const sobem: number[] = [];
+  const provasQueSobem: Prova[] = [];
+  for (const p of provas) {
+    if (!p.ini) continue;
+    const ys = candidatos.filter((y) => {
+      const e0 = escalaoNaData(y, p.ini!);
+      return !anos.includes(y) && e0 != null && e0 !== esc && escaloesDaProva(p, [e0]).includes(esc);
+    });
+    if (ys.length) { provasQueSobem.push(p); for (const y of ys) if (!sobem.includes(y)) sobem.push(y); }
+  }
+  return { anos, sobem: sobem.sort(), provasQueSobem };
+}
+/** O ano das próximas provas: o da primeira por jogar; sem nenhuma, o de hoje. Em Dezembro de 2026 já é
+ *  2027 — o escalão que conta para preparar as provas é o desse ano, não o que acaba. */
+export function anoDasProximasProvas(provas: Prova[], hoje: string): number {
+  const prox = provas.filter((p) => !semData2027(p) && !jaDecorreu(p, hoje)).map((p) => p.ini!).sort()[0];
+  return yearOfDate(prox ?? hoje) ?? Number(hoje.slice(0, 4));
+}
 
 /* ---------- o endereço ---------- */
 export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null; semData?: boolean }

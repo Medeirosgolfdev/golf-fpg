@@ -32,7 +32,7 @@ import TabRow from "../ui/TabRow";
 import FilterPillRow from "../ui/FilterPillRow";
 import { EscPill, roundPillClass, CircuitPill, type Circuito } from "../ui/PillBadge";
 import { FLAG } from "../utils/flagUtils";
-import { norm, escalaoAtDate, displayName, fmtToPar, medal as medalOf, fmtDatePt } from "../utils/format";
+import { norm, escalaoAtDate, displayName, fmtToPar, medal as medalOf, fmtDatePt, linkDoTorneioFpg } from "../utils/format";
 import { MANUEL_FED } from "../constants/manuel";
 import { federadoPorNome, clubeCompativel } from "../utils/federadoPorNome";
 import { playerKey } from "../utils/playerKey";
@@ -385,15 +385,9 @@ function CircuitBadge({ circuitos }: { circuitos: Set<Circuito> }) {
 
 // ── Página principal ──────────────────────────────────────────────────
 
-// Para cada torneio FPG agregado, devolvemos uma URL canónica
-// `/{base}/torneio/{ccode}-{tcode}`. Drive Tour/Challenge e Aquapor vivem na
-// DrivePage (drive-data-*): a FPGPage só carrega os drives mensais desde 2026,
-// por isso um `/FPG/torneio/` de um drive de 2025 nunca era encontrado e o
-// shell abria outro torneio no lugar dele.
-const DRIVE_RX = /\b(drive|aquapor)\b/i;
-function linkTorneioFPG(torneioId: string, nome?: string | null): string {
-  return DRIVE_RX.test(nome || "") ? `/drive/torneio/${torneioId}` : `/FPG/torneio/${torneioId}`;
-}
+// Para cada torneio FPG agregado, a URL canónica `…/torneio/{ccode}-{tcode}`: as
+// provas do Drive e do Circuito Portugal Golf abrem na série Drive da /FPG (a FPGPage
+// só carrega os drives mensais desde 2026; um drive de 2025 nunca era encontrado).
 
 // Lista colapsável e ordenada de torneios — usada para "Com draw", "Sem draw"
 // e "Excluídos". Cada item é clicável e abre a página do torneio na FPGPage.
@@ -448,7 +442,7 @@ function TorneiosList({
                     {fmtDatePt(t.data)}
                   </span>
                   <Link
-                    to={linkTorneioFPG(t.torneioId, t.nome)}
+                    to={linkDoTorneioFpg(t.torneioId, t.nome)}
                     className="courseLink u-fl-1 u-lh-1_3"
                   >
                     {t.nome || t.torneioId}
@@ -497,7 +491,7 @@ function TorneiosView({ torneios, q, nome, primeiro }: { torneios: TournView[]; 
               <CircuitBadge circuitos={new Set([t.circuito])} />
               <SectionTitle size="lg" className="u-m-0">
                 {isFpg ? (
-                  <Link to={linkTorneioFPG(t.torneioId, t.nome)} className="courseLink">{t.nome}</Link>
+                  <Link to={linkDoTorneioFpg(t.torneioId, t.nome)} className="courseLink">{t.nome}</Link>
                 ) : t.nome}
               </SectionTitle>
             </div>
@@ -1168,7 +1162,7 @@ export default function DrawsPage({ fed, nome }: { fed: string; nome: string }) 
                                     </span>
                                     <span className="u-fl-1-1-160px u-minw-0 u-ov-hidden u-tov-ellipsis u-ws-nowrap">
                                       {r.circuito === "FPG" && r.torneioId.includes("-") ? (
-                                        <Link to={linkTorneioFPG(r.torneioId, r.torneioNome)} className="courseLink">{r.torneioNome}</Link>
+                                        <Link to={linkDoTorneioFpg(r.torneioId, r.torneioNome)} className="courseLink">{r.torneioNome}</Link>
                                       ) : (
                                         r.torneioNome
                                       )}

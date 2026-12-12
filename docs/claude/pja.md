@@ -163,7 +163,7 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
 |---|---|
 | `scripts/pja-provas-2027.config.cjs` | As provas (Drive Tour publicado, Circuito Portugal Golf, Ranking Nacional, Nacionais de jovens, GJG e Portugal Junior Tour) e o que os regulamentos dizem: link FPG, regulamento, quem pode jogar, formato, preço, inscrição, regras e **marcas por escalão** (`sub12m`…`sub18f`). Onde o regulamento de 2027 não saiu, o texto diz de que ano é. |
 | `scripts/build-pja-provas.js` | Junta os campos (`master-courses.json`, marcas físicas com metros/par/SI e CR/Slope por sexo), as provas já jogadas (drive-data, pull-torneios, jovens: cada volta com cartão completo cai na marca cujos metros batem buraco a buraco, ±5 m) → dificuldade real por buraco e resultados de referência; as marcas de homens e senhoras na edição anterior (sexo pelo `federados-lite.json`); os jogadores do PJA no campo (`course-players.json` × `pja-members.json`); e as fichas GJG (`docs/torneios-intl-2027/fichas.json`). Corre no `predev`/`prebuild` (depois do `build-federados-lite.js`). |
-| `public/data/pja-provas-2027.json` | O resultado (~260 KB, gerado, fora do git). A página lê-o por `/data/` (rewrite para a app). |
+| `public/data/pja-provas-2027.json` | O resultado (~600 KB, gerado, fora do git). A página lê-o por `/data/` (rewrite para a app); a /provas da app também. Gera-se também no `pretest` (09/12/2026): os testes da /provas lêem-no e a CI corre os testes antes do build. |
 | `ranking-pja/provas.mjs` | A vista: lista por mês, análise de cada prova, buraco a buraco com a calculadora (drive e 2.ª pancada → o que falta ao green), resultados de referência, jogadores do PJA, «Comparar campos». Servido em cru: **sem notas internas**. |
 | `scripts/build-pja-provas.test.js` | Contas do construtor e da página, e **as datas de cada prova iguais às do `src/data/calendarEvents.ts`** (mudar uma data no calendário obriga a mudá-la aqui). |
 | `scripts/build-pja-estilo.js` | O **aspecto da app** no separador (ela: «quero o aspecto mais aproximado à nossa página»): copia, a cada build, as variáveis do `src/tokens.css` e as regras do `src/App.css` das peças usadas (`PECAS`: pílulas, filtros, `segmented-toggle`, `.dtable`, `.sc-table-modern`, KPIs, títulos, avisos), todas presas ao `#vista-provas` → `public/data/pja-estilo.css` (gerado, fora do git; a página liga-o por `/data/`). Peça nova no separador = acrescentar a classe a `PECAS`. |
@@ -176,12 +176,20 @@ sem faltar às aulas — no site público o texto é neutro, «uma volta ao domi
   Penina Resort Course) → «o campo não tem esta marca», nunca outra marca no lugar.
 - Ranking Nacional sem regulamento: marcas «como na edição anterior» (homens → rapazes,
   senhoras → raparigas), lidas nos cartões, e dito assim na página.
-- Circuito Portugal Golf 2027: o regulamento não diz as marcas. ⛔ Nunca pôr as de outro
-  circuito: pus as do Drive Tour e ela perguntou «onde é que tiraste a info que vai ser das
-  vermelhas e das amarelas» — tirado. Desde 07/12/2026 (ela: «porquê é que há campos que estão
-  sem marcas? … Temos isso tudo») mostram-se as que os rapazes jogaram no PRÓPRIO circuito em
-  2026 (era o AQUAPOR), lidas nos cartões (`observadoCircuito` na config: as do mesmo campo,
-  senão as do circuito todo — em 2026 foram sempre as Brancas).
+- Circuito Portugal Golf 2027: ⛔ nunca as marcas de outro circuito (pus as do Drive Tour e ela
+  perguntou «onde é que tiraste a info que vai ser das vermelhas e das amarelas» — tirado).
+  De 07 a 10/12/2026 mostraram-se as que os rapazes jogaram no próprio circuito em 2026 (AQUAPOR,
+  Brancas em todos os escalões, lidas nos cartões). **Desde 10/12/2026** (ela: «está visto que os
+  tees para os sub14 são outros, de acordo com os termos da competição») mandam os Termos do 1.º
+  torneio (07/12/2026), que dão METROS: no Morgado, Sub 14 rapazes 5760 m = Amarelas, raparigas
+  4850 m ≈ Vermelhas; Sub 16/18/+18 rapazes 6400 m ≈ Brancas, raparigas 5500 m ≈ Azuis (a cor é a
+  marca do campo com esses metros). Nos torneios sem Termos, as mesmas cores na config do
+  circuito, ditas «Prováveis (como no 1.º torneio de 2027)»; quando saírem os Termos de cada um,
+  `marcas` na prova com os metros deles. O `observadoCircuito` saiu do gerador.
+- Provas sem página na FPG (as do Calendário Geral de 09/12/2026: Drive Tour 1.º Sul, 1.º Norte,
+  4.º Sul, 4.º Norte, 5.º Norte e Final): o link é o PDF do calendário (`CAL_0912`), com aviso; campo
+  «TBC» → `local` «(a confirmar)» e, se o sítio tiver vários campos (Vilamoura), `campo: null`.
+  Quando a FPG criar a página, trocar o link.
 - **Drive Challenge — 9 buracos, marcas e metros dos cartões** (07/12/2026, ela: «porquê é que
   não está a dizer as distâncias… porquê é que não colocaste nos drives todos?»). Cada prova da
   config tem `dcCampo` (regex do `campo` dos torneios em `drive-data-*.json`; `campo` quando o

@@ -6,21 +6,27 @@
  *      (PH = HI × Slope/113 + CR − Par). Tee mais longo costuma ter CR
  *      mais alto → mais pancadas recebidas → mais perdão.
  *   2. Distância habitual — percentil 70 dos metros das últimas voltas 18B
- *      do Manuel (a distância que já joga em competição). Quanto mais perto,
- *      mais "em casa".
+ *      do Manuel (a que joga mais vezes). Quanto mais perto, mais "em casa".
+ *      Não é o máximo: as voltas de torneio dos últimos 12 meses à distância
+ *      de um tee (voltasLongas) mostram que essa distância já não é nova.
  *   3. Perfil dos buracos — buracos alcançáveis em regulação dado o
  *      alcance de drive/2ª pancada do júnior. Lista os buracos que
  *      mudam de alcançável↔inalcançável entre tees.
  *   4. Histórico real — voltas do Manuel nesse campo/tee (média vs par).
  *
  * Conclusão final: veredicto ponderado com a contribuição de cada
- * critério visível e explicada.
+ * critério visível e explicada. Quando o campo tem o tee das PROVAS dele
+ * (marcas da página Provas pelo escalão na data da prova; sem provas, a regra
+ * geral da FPG), a conclusão é a preparação para esse tee, seja qual for o par
+ * do confronto: onde ele está entre os adversários dessas provas que jogaram
+ * AQUI (`data/provas/quemJogaAqui.ts`). Nada de frases que repitam a tabela nem
+ * de voltas de outros campos (10/12/2026).
  *
  * Estilos via classes existentes (.card, .dtable, .select, .input,
  * .muted) e tokens (sem hex hardcoded). Tabela ordenável (useSort +
  * SortableHdr) — regra absoluta do projecto.
  */
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import type { Course, Tee } from "../../data/types";
 import { useCamposOrdenados } from "./useCamposOrdenados";
 import { loadPlayerData, type PlayerPageData } from "../../data/playerDataLoader";
@@ -29,22 +35,33 @@ import { useSort, compareValuesNullsLast } from "../../hooks/useSort";
 import SortableHdr from "../../ui/SortableHdr";
 import EmptyState from "../../ui/EmptyState";
 import { Toolbar, ToolbarTitle, ToolbarMeta, ToolbarSep } from "../../ui/Toolbar";
-import { norm, fmtToPar, fmtSign, fmtHcp } from "../../utils/format";
+import { norm, fmtToPar, fmtSign, fmtHcp, todayIso, escalaoAtDate, fmtDateSpan, yearOfDate, listaComE } from "../../utils/format";
 import { median } from "../../utils/mathUtils";
 import { calcCourseHcp } from "../../utils/whsCalc";
 import { getTeeHex } from "../../utils/teeColors";
 import SharedTeePill from "../../ui/TeePill";
 import HoleDiffTable from "../../ui/HoleDiffTable";
-import { reachBudget } from "../../utils/reach";
-import { MANUEL_FED } from "../../constants/manuel";
-import { resolvePlayedMeters, resolvePlayedTee, courseKeyName } from "../../utils/playedDistance";
+import { reachBudget, buildReach, type HoleReach } from "../../utils/reach";
+import { MANUEL_FED, MANUEL_BIRTH_YEAR } from "../../constants/manuel";
+import { teeNameFor } from "../../utils/teeRegulation";
+import { useJson } from "../../hooks/useJson";
+import { ondePerdem, teeNoCampo, type CourseHoleField, type OndePerdem } from "../../data/buracosDoCampo";
+import {
+  ANO_PROVAS, ESC_NOME, anoDasProximasProvas, anosDoEscalao, escalaoNaData, marcasDoRapazNoCampo, semCircuitosDeFora,
+  type AnosDoEscalao, type EscId, type Prova, type ProvasData,
+} from "../../data/provas/provasModel";
+import { resolvePlayedMeters, resolvePlayedTee, courseMatchKey } from "../../utils/playedDistance";
 import ExtLink from "../../ui/ExternalLink";
 import SexSelect from "../../ui/SexSelect";
 import Select from "../../ui/Select";
 import NumberInput from "../../ui/NumberInput";
 import SectionTitle from "../../ui/SectionTitle";
 import { Tint } from "../../ui/DataStyle";
-import { CLUB_SCALE } from "../../utils/clubScale";
+import { CLUB_SCALE, secondShotClub } from "../../utils/clubScale";
+import { isNoCardGross } from "../../data/intlCommon";
+import { addMonthsIso } from "../../utils/dias";
+import { useCoursePlayerMeta } from "../../hooks/useCoursePlayerMeta";
+import { adversariosNoTee, type AdversarioNoTee } from "../../data/provas/quemJogaAqui";
 
 
 /** Coerção segura para número — alguns campos do JSON vêm como string (ex: sd "14"). */
@@ -125,8 +142,14 @@ function reachableHoles(tee: Tee, driveM: number, secondM: number): ReachOutcome
   return { reach, total, detail };
 }
 
+/** Um cartão completo (18 buracos) do Manuel neste campo e tee. */
+interface CartaoAqui { gross: number; g: number[]; p: number[] }
+
 interface TeeHist {
   n: number; typVsPar: number | null; best: number | null;
+  /** Cartões buraco a buraco das voltas dos últimos 12 meses (o mesmo último ano das outras contas), mais
+   *  recente primeiro — só os completos. */
+  cartoes: CartaoAqui[];
   /** Forma recente: nº de voltas consideradas e resultado típico (mediana) vs par das últimas (máx. 4). */
   recentN: number; recentTypVsPar: number | null;
 }
@@ -140,28 +163,31 @@ function teeKey(s: string): string {
 /** Histórico real do Manuel num campo+tee (voltas 18B com par conhecido).
  *  Devolve agregado (todas as voltas) e forma recente (últimas até 4, por data).
  *  A correspondência campo↔volta usa a mesma normalização robusta das distâncias
- *  (courseKeyName + resolvePlayedTee, com o override curado MANUEL_AWAY_TEE), para
+ *  (courseMatchKey + resolvePlayedTee, com o override curado MANUEL_AWAY_TEE), para
  *  não perder voltas por travessão vs hífen ou "Boys 11" vs "USKids Boys 11". */
 function teeHistory(
   data: PlayerPageData | null, courseName: string, tee: Tee,
   simCourses: Course[], fedId: string,
 ): TeeHist {
-  const empty: TeeHist = { n: 0, typVsPar: null, best: null, recentN: 0, recentTypVsPar: null };
+  const empty: TeeHist = { n: 0, typVsPar: null, best: null, recentN: 0, recentTypVsPar: null, cartoes: [] };
   if (!data) return empty;
-  const ck = courseKeyName(courseName);
+  // Sem ordem de palavras: a volta «Santo da Serra - Desertas+Machico» é o campo
+  // «Santo da Serra - Machico-Desertas» (com o courseKeyName não casava — 10/12/2026).
+  const ck = courseMatchKey(courseName);
   const tk = teeKey(tee.teeName);
-  const rs: { vsPar: number; gross: number; d: number }[] = [];
+  const rs: { vsPar: number; gross: number; d: number; id: string }[] = [];
   for (const c of data.DATA) {
-    if (courseKeyName(c.course) !== ck) continue;
+    if (courseMatchKey(c.course) !== ck) continue;
     for (const r of c.rounds) {
       if (r.holeCount !== 18) continue;
-      if (r.gross == null || r.par == null || r.gross <= 0) continue;
+      // Gross ≥ 900 (998/999) é «sem cartão» — o Camp. CGSS de Pares das Amarelas dava «+473 vs par».
+      if (r.gross == null || r.par == null || r.gross <= 0 || isNoCardGross(r.gross)) continue;
       // Esta volta foi jogada no tee em análise? Tenta a chave de tee (ignora
       // "USKids"); só se falhar recorre a resolvePlayedTee (override/cor curados).
       const sameTee = teeKey(r.tee) === tk
         || resolvePlayedTee(c.course, r.tee, simCourses, fedId)?.teeId === tee.teeId;
       if (!sameTee) continue;
-      rs.push({ vsPar: r.gross - r.par, gross: r.gross, d: r.dateSort });
+      rs.push({ vsPar: r.gross - r.par, gross: r.gross, d: r.dateSort, id: r.scoreId });
     }
   }
   if (rs.length === 0) return empty;
@@ -172,8 +198,56 @@ function teeHistory(
   const best = Math.min(...rs.map(x => x.gross));
   const recentN = Math.min(4, n);
   const recentTypVsPar = median(rs.slice(0, recentN).map(x => x.vsPar));
-  return { n, typVsPar, best, recentN, recentTypVsPar };
+  const cartoes: CartaoAqui[] = [];
+  const desde = Date.now() - 365 * 24 * 60 * 60 * 1000;
+  for (const x of rs) {
+    if (x.d < desde) continue;
+    const h = data.HOLES[x.id];
+    if (!h || h.g.length !== 18 || h.p.length !== 18) continue;
+    const g = h.g.filter((v): v is number => v != null && v > 0);
+    const pp = h.p.filter((v): v is number => v != null && v > 0);
+    if (g.length === 18 && pp.length === 18) cartoes.push({ gross: x.gross, g, p: pp });
+  }
+  return { n, typVsPar, best, recentN, recentTypVsPar, cartoes };
 }
+
+type CourseRounds = PlayerPageData["DATA"][number];
+
+/** Metros de uma volta de 18 buracos: os do registo quando válidos; senão, os do tee real do campo
+ *  (`resolvePlayedMeters`, o mesmo da JogadoresPage, com o override curado `MANUEL_AWAY_TEE`) — os
+ *  torneios internacionais vêm sem jardas (Marco Simone, Villa Padierna, Glen, La Forêt…). */
+function metrosDaVolta(c: CourseRounds, r: CourseRounds["rounds"][number], simCourses: Course[]): number | null {
+  const m = (r.meters != null && r.meters > 3000)
+    ? r.meters
+    : resolvePlayedMeters(c.course, r.tee, r.holeCount, simCourses, MANUEL_FED);
+  return m != null && m > 3000 ? m : null;
+}
+
+/** Voltas de torneio dos últimos 12 meses a `minM` metros ou mais — a prova de que uma distância já
+ *  não é nova, mesmo quando a distância habitual (o P70) fica abaixo (Mariana, 10/12/2026: «e ele já
+ *  jogou torneios das brancas inclusive»). Entra na DECISÃO; no texto só o número de voltas, nunca o
+ *  campo nem o torneio — «nem tem nada a ver com este campo». */
+interface VoltasLongas { minM: number; n: number }
+function voltasLongas(data: PlayerPageData | null, simCourses: Course[], minM: number): VoltasLongas {
+  const out: VoltasLongas = { minM, n: 0 };
+  if (!data) return out;
+  const cutoff = Date.now() - 365 * 24 * 60 * 60 * 1000;
+  for (const c of data.DATA) for (const r of c.rounds) {
+    if (r.holeCount !== 18 || r.dateSort < cutoff || isNoCardGross(r.gross)) continue;
+    const m = metrosDaVolta(c, r, simCourses);
+    if (m != null && m >= minM) out.n++;
+  }
+  return out;
+}
+/** O limiar das voltas longas para um tee: a distância dele menos 150 m (a mesma folga da distância
+ *  habitual), arredondada aos 50 m de baixo. */
+const limiarLongas = (dist: number) => Math.floor((dist - 150) / 50) * 50;
+
+/** O tee das provas do Manuel num campo: o nome da marca, o escalão, o ano e as provas de onde veio
+ *  (vazio = a regra geral da FPG para o escalão; `provavel` = marcas ainda não confirmadas pelos Termos). */
+interface TeeDasProvas { nome: string; esc: string; escId: EscId; ano: number; provas: Prova[] }
+/** A marca da prova ainda é a provável (a fonte das marcas diz «Prováveis…» até saírem os Termos). */
+const marcaProvavel = (p: Prova) => /prov[aá]ve/i.test(p.marcasFonteCurta ?? "");
 
 /** Distância habitual = percentil 70 dos metros das últimas `cap` voltas 18B.
  *  O P70 inclina para o lado mais longo: representa a distância que o Manuel já
@@ -195,10 +269,8 @@ function habitualDistance(
   const rounds: { m: number; d: number }[] = [];
   for (const c of data.DATA) for (const r of c.rounds) {
     if (r.holeCount !== 18) continue;
-    const m = (r.meters != null && r.meters > 3000)
-      ? r.meters
-      : resolvePlayedMeters(c.course, r.tee, r.holeCount, simCourses, MANUEL_FED);
-    if (m != null && m > 3000) rounds.push({ m, d: r.dateSort });
+    const m = metrosDaVolta(c, r, simCourses);
+    if (m != null) rounds.push({ m, d: r.dateSort });
   }
   if (rounds.length === 0) return { value: null, n: 0 };
   rounds.sort((a, b) => b.d - a.d);
@@ -242,10 +314,8 @@ function longTeePerformance(
     if (r.holeCount !== 18 || r.dateSort < cutoff) continue;
     const sd = toNum(r.sd);
     if (sd == null) continue;
-    const m = (r.meters != null && r.meters > 3000)
-      ? r.meters
-      : resolvePlayedMeters(c.course, r.tee, r.holeCount, simCourses, MANUEL_FED);
-    if (m == null || m <= 3000) continue;
+    const m = metrosDaVolta(c, r, simCourses);
+    if (m == null) continue;
     const good = sd <= index;
     if (m >= thresholdM) {
       longN++; if (good) nLongGood++;
@@ -313,124 +383,206 @@ interface Conclusion {
   short?: string;
 }
 
-function buildConclusions(a: TeeMetrics, b: TeeMetrics): Conclusion[] {
+interface ConclusionCtx {
+  /** Voltas de torneio (12 meses) à distância de um tee, menos 150 m. */
+  longas: (m: TeeMetrics) => VoltasLongas;
+  /** O tee das provas, quando é um dos dois (a distância deixa de ser escolha). */
+  daProva: TeeMetrics | null;
+  driveM: number;
+  secondM: number;
+}
+
+
+const PARES = [3, 4, 5] as const;
+
+/** O taco para `m` metros do chão (sem driver); menos de 50 m é um chip. */
+function tacoPara(m: number, driveM: number): string {
+  if (m < 50) return "chip";
+  return secondShotClub(m, driveM)?.abbr ?? "—";
+}
+
+/** O que muda no jogo de um tee para o outro, por tipo de buraco, em linguagem de golfe e com as
+ *  distâncias DE AGORA (o drive e a 2.ª configurados lá em cima): com que tacos sai nos par 3, a que
+ *  distância fica a pancada para o green nos par 4, quanto falta depois de 2 pancadas nos par 5, e os
+ *  buracos que deixam de chegar ao green em regulação. Sem pancadas previstas: os cartões de há meses
+ *  são de quando ele batia mais curto (Mariana, 10/12/2026: «o jogo dele vai evoluindo, bem como as
+ *  distâncias»; antes, «achas que isto diz alguma coisa??» a uma versão só de números). */
+function OndeSePerde({ longer, shorter, driveM, secondM }: { longer: TeeMetrics; shorter: TeeMetrics; driveM: number; secondM: number }) {
+  const TL = <TeeNameSpan tee={longer.tee} />, TS = <TeeNameSpan tee={shorter.tee} />;
+  const rL = buildReach(longer.tee, driveM, secondM), rS = buildReach(shorter.tee, driveM, secondM);
+  const doPar = (r: HoleReach[], p: number) => r.filter(h => h.par === p && h.dist != null);
+  const pares = PARES.filter(p => doPar(rL, p).length > 0 && doPar(rS, p).length > 0);
+  // Os buracos desse par que, do tee longo, ficam fora de alcance em regulação («das X» só quando a
+  // frase ainda não nomeou o tee longo no fim).
+  const longe = (p: number, dizTee: boolean) => {
+    const fora = longer.gir.detail.filter(d => d.par === p && !d.reachable);
+    if (fora.length === 0) return null;
+    const lista = listaComE(fora.map(d => `${d.hole} (${d.dist} m)`));
+    const um = fora.length === 1;
+    return <>; {dizTee ? <>das {TL}, </> : null}{um ? "fica" : "ficam"} fora de alcance em regulação {um ? "o" : "os"} {lista}</>;
+  };
+  const linha = (p: number) => {
+    const cab = <><b>Par {p}</b> — </>;
+    if (p === 3) {
+      const tacos = (r: HoleReach[]) => listaComE([...new Set(doPar(r, 3).sort((x, y) => (y.dist ?? 0) - (x.dist ?? 0)).map(h => h.first?.abbr ?? "—"))]);
+      const metros = (r: HoleReach[]) => { const ds = doPar(r, 3).map(h => h.dist!); return `${Math.min(...ds)}–${Math.max(...ds)} m`; };
+      return <>{cab}das {TS} sais de {tacos(rS)} ({metros(rS)}); das {TL}, de {tacos(rL)} ({metros(rL)}){longe(3, false)}.</>;
+    }
+    if (p === 4) {
+      // A pancada para o green: o que falta depois da 1.ª.
+      const aprox = (r: HoleReach[]) => Math.round(median(doPar(r, 4).map(h => h.afterDrive?.m ?? 0)) ?? 0);
+      const aS = aprox(rS), aL = aprox(rL);
+      return <>{cab}a pancada para o green passa de ~{aS} m ({tacoPara(aS, driveM)}) para ~{aL} m ({tacoPara(aL, driveM)}){longe(4, true)}.</>;
+    }
+    // Par 5: o que falta depois de 2 pancadas.
+    const falta = (r: HoleReach[]) => Math.round(median(doPar(r, p).map(h => h.after2?.m ?? 0)) ?? 0);
+    const fS = falta(rS), fL = falta(rL);
+    const onde = (m: number) => m <= 0 ? "chegas ao green em 2" : <>ficas a ~{m} m do green ({tacoPara(m, driveM)})</>;
+    return <>{cab}depois de 2 pancadas, das {TS} {onde(fS)}; das {TL}, {onde(fL)}{longe(5, false)}.</>;
+  };
+  return <>{pares.map(p => <div key={p}>{linha(p)}</div>)}</>;
+}
+
+/** Os cartões dele neste campo e tee (último ano): os resultados e os buracos onde fez bogey ou pior em
+ *  todas as voltas, com os metros (um bogey num par 3 de 93 m não é distância). Só factos: comparar com
+ *  «a tua média em buracos destes» misturava meses de distâncias diferentes. */
+function CartoesAqui({ m }: { m: TeeMetrics }) {
+  const cs = m.hist.cartoes;
+  const n = cs.length;
+  const maus = n >= 2 ? cs[0].g.map((_, i) => i).filter(i => cs.every(c => c.g[i] > c.p[i])).map(i => i + 1) : [];
+  const metros = (h: number) => m.tee.holes.find(x => x.hole === h)?.distance;
+  return (
+    <>
+      Das <TeeNameSpan tee={m.tee} /> fizeste <b>{listaComE(cs.map(c => c.gross))}</b> no último ano.
+      {maus.length > 0 && <>{" "}Bogey ou pior {n === 2 ? "nas duas voltas" : `nas ${n} voltas`}: {listaComE(maus.map(h => metros(h) != null ? `${h} (${metros(h)} m)` : String(h)))}.</>}
+    </>
+  );
+}
+
+/** A troca de tee numa frase: o perdão contra os buracos que ficam fora de alcance em regulação com as
+ *  distâncias de agora — o mesmo saldo do cartão ⚖️. */
+function Troca({ perdao, alerts, saldo }: { perdao: number; alerts: number; saldo: number }) {
+  return <>+{perdao} de perdão para {alerts} buraco{alerts === 1 ? "" : "s"} fora de alcance em regulação (saldo <b>{fmtSign(saldo)}</b>)</>;
+}
+
+function buildConclusions(a: TeeMetrics, b: TeeMetrics, ctx: ConclusionCtx): Conclusion[] {
   const cs: Conclusion[] = [];
   const A = <TeeNameSpan tee={a.tee} />;
   const B = <TeeNameSpan tee={b.tee} />;
 
-  // 1 — Saldo do tee longo: pancadas de perdão GANHAS vs nº de perigos CRIADOS.
-  // A pergunta central: +7 pancadas para cobrir só 2 buracos difíceis é um bom
-  // negócio; +2 pancadas para 3 perigos não é. O tee mais longo dá SEMPRE mais
-  // perdão — o que decide é se essa compensação cobre os perigos que cria.
+  // 1 — Saldo do tee longo: pancadas de perdão GANHAS vs buracos que deixa fora de alcance em regulação
+  // com as distâncias DE AGORA (drive e 2.ª configurados). Sem previsões de pancadas tiradas de voltas
+  // antigas — «o jogo dele vai evoluindo, bem como as distâncias» (Mariana, 10/12/2026): a média dos
+  // cartões de há meses deu «79 das Vermelhas» a quem fez 75 e 75 aqui.
+  const longer = (a.dist ?? 0) >= (b.dist ?? 0) ? a : b;
+  const L = <TeeNameSpan tee={longer.tee} />;
   if (a.ph != null && b.ph != null) {
-    const longer = (a.dist ?? 0) >= (b.dist ?? 0) ? a : b;
     const shorter = longer === a ? b : a;
     const perdao = (longer.ph ?? 0) - (shorter.ph ?? 0);
     const haveGir = longer.gir.total > 0;
-    const perigos = haveGir ? longer.gir.detail.filter(d => !d.reachable).length : 0;
-    const saldo = perdao - perigos;
-    // Banda morta: ±1 de saldo = empate (uma pancada de margem para um perigo
-    // não é vantagem — se o dia corre mal não há folga). Só ≥2 ("com folga")
-    // favorece mesmo o tee longo; ≤−2 favorece o curto.
+    const fora = haveGir ? longer.gir.detail.filter(d => !d.reachable) : [];
+    const saldo = perdao - fora.length;
+    const veredicto = saldo >= 2 ? "o handicap paga a distância, com folga"
+      : saldo >= 1 ? "o handicap paga a distância, à justa"
+      : saldo > -1 ? "fica ela por ela"
+      : saldo > -2 ? "o handicap quase paga a distância"
+      : "a distância custa mais do que o handicap dá";
+    // Banda morta: ±1 de saldo = empate (uma pancada de margem não é vantagem — se o dia corre mal
+    // não há folga). Só ≥2 («com folga») favorece mesmo o tee longo; ≤−2 favorece o curto.
     const ptsLonger = Math.abs(saldo) <= 1 ? 0 : Math.max(-3, Math.min(3, saldo > 0 ? saldo - 1 : saldo + 1));
     cs.push({
-      icon: "⚖️", title: "Saldo: perdão vs perigos", short: "Saldo",
-      text: (
-        <>
-          <TeeNameSpan tee={longer.tee} /> dá +{perdao} pancada{perdao === 1 ? "" : "s"} de perdão (gross alvo {longer.grossAlvo} vs {shorter.grossAlvo})
-          {haveGir
-            ? <> e cria {perigos} {perigos === 1 ? "perigo" : "perigos"} — buraco{perigos === 1 ? "" : "s"} fora de alcance em regulação. Saldo {fmtSign(saldo)}: {
-                saldo >= 2 ? <>a compensação cobre os perigos <b>com folga</b> — o tee longo compensa.</>
-                : saldo === 1 ? <>cobre os perigos <b>à justa</b>, sem margem — se algo correr mal não há folga. Na prática, <b>empate</b>.</>
-                : saldo === 0 ? <>iguala exatamente os perigos — <b>empate</b>.</>
-                : saldo === -1 ? <>fica a uma pancada de cobrir os perigos — sem margem; quase <b>empate</b>, ligeiramente desfavorável.</>
-                : <>os perigos superam a compensação — o tee longo cobra mais do que dá.</>
-              }</>
-            : <>; sem distâncias por buraco para contar os perigos neste campo.</>}
-        </>
-      ),
+      icon: "⚖️", title: "Saldo: o que o handicap dá vs o que a distância tira", short: "Saldo",
+      text: <>
+        Das {L} o handicap dá-te <b>{perdao} pancada{Math.abs(perdao) === 1 ? "" : "s"} a mais</b>.{" "}
+        {haveGir
+          ? <>
+              Com o drive de {ctx.driveM} m e a 2.ª de {ctx.secondM} m,{" "}
+              {fora.length === 0 ? "chegas a todos os greens em regulação"
+                : fora.length <= 3 ? <>{fora.length === 1 ? "só o" : "os"} {listaComE(fora.map(d => `${d.hole} (${d.dist} m)`))} {fora.length === 1 ? "fica" : "ficam"} fora de alcance em regulação</>
+                : <>{fora.length} buracos ficam fora de alcance em regulação</>}
+              : <b>{veredicto}</b>.
+              <div className="muted">As distâncias são as de cima: quando bateres mais, muda-as e a conta acompanha.</div>
+            </>
+          : <>Sem metros por buraco para ver o que a distância tira.</>}
+      </>,
       pts: haveGir ? (longer === a ? ptsLonger : -ptsLonger) : 0,
       available: true,
       informational: !haveGir,
     });
   } else {
-    cs.push({ icon: "⚖️", title: "Saldo: perdão vs perigos", short: "Saldo", text: "Sem CR/Slope num dos tees — impossível calcular o perdão.", pts: 0, available: false });
+    cs.push({ icon: "⚖️", title: "Saldo: o que o handicap dá vs o que a distância tira", short: "Saldo", text: "Sem CR/Slope num dos tees — impossível calcular o perdão.", pts: 0, available: false });
   }
 
-  // 2 — Ajuste à distância de competição (a distância que ele JÁ joga a sério).
-  // O ideal é jogar PERTO dela: muito acima estica o jogo longo; muito ABAIXO
-  // tira o desafio e trava o desenvolvimento — um júnior não cresce a recuar de
-  // tee. Por isso penaliza os dois lados, não só o excesso.
-  if (a.deltaHab != null && b.deltaHab != null) {
+  // 2 — Ajuste à distância habitual (o P70 das últimas voltas: a que ele joga
+  // mais vezes). O ideal é jogar PERTO dela: muito acima estica o jogo longo;
+  // muito ABAIXO tira o desafio e trava o desenvolvimento — um júnior não cresce a
+  // recuar de tee. Por isso penaliza os dois lados, não só o excesso. Mas o
+  // habitual não é o máximo: se ele já jogou torneios à distância do tee longo
+  // (as Brancas do Faldo Junior Tour, 10/12/2026), esticar não é território novo
+  // e não penaliza. Quando um dos dois é o tee das provas, a distância não é
+  // escolha e o cartão sai (os metros e o Δ hab. já estão na tabela — Mariana, 10/12/2026: «estas
+  // frases estão TODAS PARVAS… sem acrescentar nada de útil nem de novo»).
+  if (ctx.daProva) {
+    // nada: a distância das provas não se escolhe
+  } else if (a.deltaHab != null && b.deltaHab != null) {
     const fitA = Math.abs(a.deltaHab), fitB = Math.abs(b.deltaHab);
     const diff = fitB - fitA; // positivo → A ajusta-se melhor (mais perto do habitual)
-    const meaningful = Math.abs(diff) >= 150;
     const best = fitA <= fitB ? a : b;
     const other = best === a ? b : a;
+    const acima = other.deltaHab! > 200;
+    const jaJogado = acima ? ctx.longas(other) : null;
+    const naoENova = jaJogado != null && jaJogado.n >= 2;
+    const meaningful = Math.abs(diff) >= 150 && !naoENova;
     const desc = (m: TeeMetrics) => {
       const g = Math.round(m.deltaHab!);
-      if (g > 200) return `${g} m acima do que joga em competição`;
-      if (g < -200) return `${Math.abs(g)} m abaixo do que joga em competição`;
-      return `à distância que já joga em competição (${fmtSign(g)} m)`;
+      if (g > 200) return `${g} m acima da distância habitual`;
+      if (g < -200) return `${Math.abs(g)} m abaixo da distância habitual`;
+      return `à distância habitual (${fmtSign(g)} m)`;
     };
     cs.push({
-      icon: "📏", title: "Ajuste à distância de competição", short: "Distância",
+      icon: "📏", title: "Ajuste à distância habitual", short: "Distância",
       text: (
         <>
           {A}: {desc(a)} · {B}: {desc(b)}.{" "}
-          {!meaningful
-            ? "Ambos perto da distância que já enfrenta — sem diferença relevante."
-            : other.deltaHab! < -200
-              ? <><TeeNameSpan tee={best.tee} /> está à distância que já joga a sério; <TeeNameSpan tee={other.tee} /> fica {Math.abs(Math.round(other.deltaHab!))} m abaixo disso — oferece menos desafio.</>
-              : <><TeeNameSpan tee={other.tee} /> obriga a esticar o jogo para além do habitual; <TeeNameSpan tee={best.tee} /> está mais perto da sua distância de competição.</>}
+          {Math.abs(diff) < 150
+            ? "Ambos perto da distância a que joga mais vezes — sem diferença relevante."
+            : !acima
+              ? <><TeeNameSpan tee={best.tee} /> está à distância a que joga mais vezes; <TeeNameSpan tee={other.tee} /> fica {Math.abs(Math.round(other.deltaHab!))} m abaixo disso — oferece menos desafio.</>
+              : naoENova
+                ? <>Já jogou {jaJogado!.n} voltas de torneio a {jaJogado!.minM} m ou mais nos últimos 12 meses — a distância das <TeeNameSpan tee={other.tee} /> não é nova.</>
+                : <>Nos últimos 12 meses não jogou torneios à distância das <TeeNameSpan tee={other.tee} />.</>}
         </>
       ),
       pts: meaningful ? Math.sign(diff) * Math.min(2, Math.abs(diff) / 400) : 0,
       available: true,
+      informational: !meaningful,
     });
   } else {
-    cs.push({ icon: "📏", title: "Ajuste à distância de competição", short: "Distância", text: "Sem distância do tee ou sem histórico para estimar a distância de competição.", pts: 0, available: false });
+    cs.push({ icon: "📏", title: "Ajuste à distância habitual", short: "Distância", text: "Sem distância do tee ou sem histórico para estimar a distância habitual.", pts: 0, available: false });
   }
 
-  // 3 — Buracos de alerta (informativo, não pontua: um buraco fora de alcance
-  // não decide o tee — decide a ESTRATÉGIA com que esse buraco se joga)
+  // 3 — O que muda no jogo (informativo: o saldo já conta os buracos fora de alcance).
   if (a.gir.total > 0 && b.gir.total > 0) {
-    const alertsA = a.gir.detail.filter(d => !d.reachable);
-    const alertsB = b.gir.detail.filter(d => !d.reachable);
-    const describe = (ds: ReachInfo[]) =>
-      ds.map(d => `buraco ${d.hole} (par ${d.par}, ${d.dist} m — faltam ${Math.max(0, d.dist - d.budget).toFixed(0)} m)`).join("; ");
-    const hasAlerts = alertsA.length > 0 || alertsB.length > 0;
-    const nAlertHoles = new Set([...alertsA, ...alertsB].map(d => d.hole)).size;
+    const shorter = longer === a ? b : a;
     cs.push({
-      icon: "⚠️", title: "Buracos de alerta",
-      tone: hasAlerts ? "warn" : undefined,
-      text: !hasAlerts ? (
-        <>Com o alcance configurado, todos os buracos chegam em regulação a partir de qualquer um dos tees.</>
-      ) : (
-        <>
-          {alertsA.length > 0 && <>De {A}, green fora de alcance em regulação: {describe(alertsA)}. </>}
-          {alertsB.length > 0 && <>De {B}, green fora de alcance em regulação: {describe(alertsB)}. </>}
-          {nAlertHoles === 1 ? "Neste buraco" : "Nestes buracos"} a estratégia muda: máxima concentração
-          no plano de jogo, atacar por etapas (layup confortável + approach curto) e aceitar com
-          naturalidade perder aí uma pancada — o bogey é um bom resultado, o par é bónus.
-        </>
-      ),
+      icon: "📍", title: "O que muda no jogo", short: "Buracos",
+      text: <OndeSePerde longer={longer} shorter={shorter} driveM={ctx.driveM} secondM={ctx.secondM} />,
       pts: 0, available: true, informational: true,
     });
   } else {
-    cs.push({ icon: "⚠️", title: "Buracos de alerta", text: "Sem distâncias por buraco num dos tees.", pts: 0, available: false, informational: true });
+    cs.push({ icon: "📍", title: "O que muda no jogo", text: "Sem distâncias por buraco num dos tees.", pts: 0, available: false, informational: true });
   }
 
   // 4 — Histórico real (por tee). Mostra o que existe MESMO que só haja um tee
   // jogado — é normal jogar sempre o mesmo tee, e é precisamente essa transição
   // que se está a analisar. Só pontua quando há ≥2 voltas em AMBOS (comparável).
   if (a.hist.n === 0 && b.hist.n === 0) {
-    cs.push({ icon: "📊", title: "Histórico real neste campo", short: "Histórico", text: "Sem voltas registadas neste campo.", pts: 0, available: false });
+    cs.push({ icon: "📊", title: "Os teus cartões neste campo", short: "Histórico", text: "Sem voltas registadas neste campo.", pts: 0, available: false });
   } else {
     // Usa o típico RECENTE (mesma janela que a recomendação) para serem coerentes;
     // mostra o total de voltas entre parênteses.
     const desc = (m: TeeMetrics) => {
-      if (m.hist.n === 0) return <><TeeNameSpan tee={m.tee} />: ainda sem voltas</>;
+      if (m.hist.n === 0) return <><TeeNameSpan tee={m.tee} />: ainda sem voltas aqui</>;
       const v = m.hist.recentTypVsPar ?? m.hist.typVsPar;
       if (m.hist.n >= 2 && v != null)
         return <><TeeNameSpan tee={m.tee} />: típico {fmtToPar(Math.round(v))} vs par (últimas {m.hist.recentN}{m.hist.n > m.hist.recentN ? <> de {m.hist.n}</> : null} voltas)</>;
@@ -438,14 +590,17 @@ function buildConclusions(a: TeeMetrics, b: TeeMetrics): Conclusion[] {
     };
     const comparable = a.hist.n >= 2 && b.hist.n >= 2 && a.hist.recentTypVsPar != null && b.hist.recentTypVsPar != null;
     const diff = comparable ? (b.hist.recentTypVsPar! - a.hist.recentTypVsPar!) : 0;
+    // Com cartões buraco a buraco: os resultados e os buracos que lhe correram mal em todas as voltas.
+    const linha = (m: TeeMetrics) => m.hist.cartoes.length > 0
+      ? <div><CartoesAqui m={m} /></div>
+      : <div>{desc(m)}.</div>;
     cs.push({
-      icon: "📊", title: "Histórico real neste campo", short: "Histórico",
+      icon: "📊", title: "Os teus cartões neste campo", short: "Histórico",
       text: (
         <>
-          {desc(a)} · {desc(b)} <span className="muted">(mediana — ignora voltas atípicas)</span>.{" "}
-          {comparable
-            ? (Math.abs(diff) < 1 ? "Rendimento equivalente." : <>Scores típicos melhores de <TeeNameSpan tee={(diff > 0 ? a : b).tee} />.</>)
-            : "Só há histórico num dos tees — é exactamente a mudança de tee que estás a ponderar."}
+          {linha(a)}
+          {linha(b)}
+          {comparable && <div>{Math.abs(diff) < 1 ? "Rendimento equivalente." : <>Melhor de <TeeNameSpan tee={(diff > 0 ? a : b).tee} />.</>}</div>}
         </>
       ),
       pts: comparable ? Math.max(-3, Math.min(3, diff)) : 0,
@@ -467,11 +622,141 @@ function TeePill({ tee }: { tee: Tee }) {
 
 /** Tee referido no corpo do texto: pill partilhada num tamanho compacto (0.92em),
  *  para encaixar no fluxo das frases sem quebrar a linha. */
-function TeeNameSpan({ tee }: { tee: Tee }) {
+function TeeNameSpan({ tee }: { tee: Tee | string }) {
+  const name = typeof tee === "string" ? tee : tee.teeName;
+  const hex = typeof tee === "string" ? getTeeHex(tee) : getTeeHex(tee.teeName, tee.scorecardMeta?.teeColor);
   return (
     <span className="u-fs-0_92em u-ws-nowrap">
-      <SharedTeePill name={tee.teeName} hex={getTeeHex(tee.teeName, tee.scorecardMeta?.teeColor)} />
+      <SharedTeePill name={name} hex={hex} />
     </span>
+  );
+}
+
+interface Adversarios extends AnosDoEscalao {
+  /** Os anos do mesmo escalão no ano anterior ([2.º ano, 1.º ano]). */
+  anterior: number[];
+  lista: AdversarioNoTee[];
+  /** Os do ano anterior que já mudaram de escalão: as voltas aqui no seu 1.º ano do escalão. */
+  primeiroAno: { nasc: number; ano: number; lista: AdversarioNoTee[] }[];
+}
+
+
+/** A conclusão quando o campo tem o tee das provas: quais são as provas e quem jogou aqui DESSE tee
+ *  no último ano — os adversários dele nas provas (o escalão dele em {ano}, e os que sobem) e, como
+ *  referência, os do mesmo escalão no ano anterior. Só voltas reais desse tee (Mariana, 10/12/2026:
+ *  «estes miúdos que mencionas vão subir de escalão?», «o ano passado ele jogou das vermelhas, podes
+ *  fazer uma coisa COM SENTIDO E ÚTIL?»). Onde se ganham e perdem pancadas está nos cartões ⚖️ 📍 📊. */
+/** Para falar de um grupo, pelo menos 3 jogadores e 5 voltas com cartão completo. */
+const MIN_JOG_BURACOS = 3;
+const MIN_VOLTAS_BURACOS = 5;
+
+interface BuracosDoEscalao { primeiro: OndePerdem | null; segundo: OndePerdem | null }
+
+/** Onde os do escalão dele perdem pancadas aqui, buraco a buraco: os 3 que mais custam e os 3 que menos,
+ *  no 1.º ano (a fase dele no ano das provas) e no 2.º; e o que mais melhora de um ano para o outro. */
+function OndePerdemAqui({ tdp, T, b, nomes }: { tdp: TeeDasProvas; T: React.ReactNode; b: BuracosDoEscalao; nomes: Record<string, string> }) {
+  const v1 = (x: number) => fmtSign(Math.round(x * 10) / 10, 1);
+  const buraco = (x: OndePerdem["buracos"][number], comDuplos: number | null) => (
+    <>{x.hole} (par {x.par}{x.m != null ? `, ${x.m} m` : ""}: <b>{v1(x.vsPar)}</b>{comDuplos != null && x.duplos / comDuplos >= 0.3 ? ` — duplo bogey ou pior em ${x.duplos} de ${comDuplos} voltas` : ""})</>
+  );
+  const lista = (xs: OndePerdem["buracos"], voltas: number | null) => xs.map((x, i) => (
+    <React.Fragment key={x.hole}>{i === 0 ? "no " : i === xs.length - 1 ? " e no " : ", no "}{buraco(x, i === 0 ? voltas : null)}</React.Fragment>
+  ));
+  const quem = (o: OndePerdem) => `${o.jogadores} jogadores, ${o.voltas} voltas, ~${Math.round(o.gross)} em média`;
+  // Quem mais joga aqui nesse ano, um a um: onde ELE perde pancadas (Mariana, 10/12/2026: «o William Gao
+  // e o David Filip, que são os jogadores daquele campo, é bom analisar o que é que eles fazem lá»).
+  const nota = (x: OndePerdem["quem"][number]["buracos"][number], r: number) =>
+    x.parOuMelhor === 0 ? `; nunca fez par em ${r}` : x.duplos / r >= 0.4 ? `; duplo bogey ou pior em ${x.duplos} de ${r}` : "";
+  const umAUm = (o: OndePerdem) => o.quem.map(j => {
+    const top = j.buracos.slice(0, 3);
+    return (
+      <div key={j.fed} className="u-pl-16px">
+        ◦ {nomes[j.fed] ?? j.fed} ({j.voltas} voltas, {j.grossMin === j.grossMax ? j.grossMin : `de ${j.grossMin} a ${j.grossMax}`}): mais{" "}
+        {top.map((x, i) => (
+          <React.Fragment key={x.hole}>{i === 0 ? "no " : i === top.length - 1 ? " e no " : ", no "}{x.hole} ({v1(x.vsPar)}{nota(x, j.voltas)})</React.Fragment>
+        ))}.
+      </div>
+    );
+  });
+  const { primeiro: p1, segundo: p2 } = b;
+  const melhora = p1 && p2
+    ? p1.buracos.map(x => ({ x, y: p2.buracos.find(y => y.hole === x.hole)! }))
+        .filter(({ x, y }) => y && x.vsPar - y.vsPar >= 0.3)
+        .sort((a, c) => (c.x.vsPar - c.y.vsPar) - (a.x.vsPar - a.y.vsPar)).slice(0, 2)
+    : [];
+  return (
+    <>
+      <div className="u-mt-4px">Onde os {tdp.esc} perdem pancadas aqui das {T} (acima do par, por volta; cartões dos jogadores que seguimos, cada um conta uma vez):</div>
+      {p1 && (
+        <>
+          <div>• <b>1.º ano</b> ({quem(p1)}): perdem mais {lista(p1.buracos.slice(0, 3), p1.voltas)}; menos {lista(p1.buracos.slice(-3).reverse(), null)}.</div>
+          {umAUm(p1)}
+        </>
+      )}
+      {p2 && (
+        <div>• <b>2.º ano</b> ({quem(p2)}): perdem mais {lista(p2.buracos.slice(0, 3), p2.voltas)}
+          {melhora.length > 0 && <>. Do 1.º para o 2.º ano, o que mais melhora: {melhora.map(({ x, y }, i) => (
+            <React.Fragment key={x.hole}>{i > 0 ? " e " : null}o {x.hole} ({v1(x.vsPar)} para {v1(y.vsPar)})</React.Fragment>
+          ))}</>}.
+        </div>
+      )}
+      {p2 && umAUm(p2)}
+    </>
+  );
+}
+
+function PreparacaoDaProva({ tdp, prova, adversarios, buracos, nomes }: {
+  tdp: TeeDasProvas; prova: TeeMetrics; adversarios: Adversarios | null; buracos: BuracosDoEscalao | null;
+  nomes: Record<string, string>;
+}) {
+  const T = <TeeNameSpan tee={prova.tee} />;
+  const lista = adversarios?.lista ?? [];
+  const eu = lista.find(a => a.fed === MANUEL_FED);
+  const doAno = (y: number) => lista.filter(a => a.nasc === y && a !== eu);
+  const quem = (as: AdversarioNoTee[]) => as.map((a, i) => (
+    <React.Fragment key={a.fed}>{i > 0 ? "; " : null}{a.nome} <b>{a.gross.join(" · ")}</b></React.Fragment>
+  ));
+  const ad = adversarios;
+  const rivais = ad ? [...ad.anos, ...ad.sobem] : [];
+  const soReferencia = ad ? ad.anterior.filter(y => !rivais.includes(y)) : [];
+  const rotulo = (y: number) => {
+    if (!ad) return "";
+    const ant = ad.anterior.indexOf(y);
+    if (ant >= 0) return `${tdp.esc} do ${ant === 0 ? "2.º" : "1.º"} ano em ${tdp.ano - 1}`;
+    if (y === MANUEL_BIRTH_YEAR) return "o teu ano";
+    if (ad.sobem.includes(y)) return `sobem ao ${tdp.esc} ${ad.provasQueSobem.length === 1 ? "no" : "nos"} ${listaComE(ad.provasQueSobem.map(p => p.nome))}`;
+    return `${tdp.esc} em ${tdp.ano}`;
+  };
+  const vazios = rivais.filter(y => doAno(y).length === 0);
+  return (
+    <>
+      {tdp.provas.length > 0
+        ? <>{tdp.provas.map((p, i) => (
+            <React.Fragment key={p.id}>{i > 0 ? (i === tdp.provas.length - 1 ? " e " : ", ") : null}<b>{p.nome}</b> ({fmtDateSpan(p.ini, p.fim)}{marcaProvavel(p) ? ", marca provável" : ""})</React.Fragment>
+          ))}.</>
+        : <>É a regra geral da FPG para os rapazes {tdp.esc}; os Termos de cada prova confirmam.</>}
+      {buracos && <OndePerdemAqui tdp={tdp} T={T} b={buracos} nomes={nomes} />}
+      {ad && (
+        <>
+          <div className="u-mt-4px">Os teus adversários de {tdp.ano} que jogaram aqui das {T} no último ano:</div>
+          {rivais.filter(y => doAno(y).length > 0).map(y => (
+            <div key={y}>• <b>{y}</b> ({rotulo(y)}): {quem(doAno(y))}</div>
+          ))}
+          {vazios.length > 0 && <div>• Nascidos em {listaComE(vazios)}: nenhum.</div>}
+          <div>• Tu: {eu ? <b>{eu.gross.join(" · ")}</b> : <>ainda não jogaste aqui das {T}.</>}</div>
+          {soReferencia.filter(y => doAno(y).length > 0 || ad.primeiroAno.some(x => x.nasc === y && x.lista.length > 0)).map(y => {
+            const pa = ad.primeiroAno.find(x => x.nasc === y && x.lista.length > 0);
+            return (
+              <div key={y} className="muted u-mt-4px">
+                <div>Referência — os de <b>{y}</b> ({rotulo(y)}; já não jogam contigo):</div>
+                {pa && <div>• em {pa.ano}, no 1.º ano de {tdp.esc} — a fase em que estás em {tdp.ano}: {quem(pa.lista)}</div>}
+                {doAno(y).length > 0 && <div>• no último ano: {quem(doAno(y))}</div>}
+              </div>
+            );
+          })}
+        </>
+      )}
+    </>
   );
 }
 
@@ -611,6 +896,34 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
   const hab = useMemo(() => habitualDistance(manuelData, simCourses), [manuelData, simCourses]);
   const habEff = habOverride ?? hab.value;
 
+  // O tee em que o Manuel joga as PROVAS neste campo (Mariana, 10/12/2026: «ele já vai ter de jogar as
+  // amarelas…» e «já podes assumir que ele é sub-14; a próxima prova que jogar em Portugal é nesse
+  // escalão»). Das marcas de cada prova da página Provas (o escalão dele na data da prova); num campo
+  // sem provas, a regra geral da FPG para o escalão do ano das próximas provas. As USKids ficam de fora:
+  // têm os seus tees, por idade.
+  const { data: provasData, loading: provasLoading } = useJson<ProvasData>(`/data/pja-provas-${ANO_PROVAS}.json`);
+  const teeDasProvas = useMemo((): TeeDasProvas | null => {
+    if (!course || provasLoading || sexFilter !== "M") return null;
+    const hoje = todayIso();
+    const provas = provasData ? semCircuitosDeFora(provasData).provas : [];
+    const aqui = marcasDoRapazNoCampo(provas, course.courseKey, MANUEL_BIRTH_YEAR, hoje);
+    if (aqui.length) {
+      const nome = aqui[0].marca.nome;
+      const mesmas = aqui.filter(x => teeKey(x.marca.nome) === teeKey(nome));
+      return {
+        nome, esc: ESC_NOME[aqui[0].esc], escId: aqui[0].esc, ano: yearOfDate(aqui[0].prova.ini) ?? ANO_PROVAS,
+        provas: mesmas.map(x => x.prova),
+      };
+    }
+    const ano = anoDasProximasProvas(provas, hoje);
+    const esc = escalaoNaData(MANUEL_BIRTH_YEAR, `${ano}-01-01`);
+    const nome = teeNameFor(escalaoAtDate(String(MANUEL_BIRTH_YEAR), ano) ?? undefined, "M");
+    return esc && nome ? { nome, esc: ESC_NOME[esc], escId: esc, ano, provas: [] } : null;
+  }, [course, provasData, provasLoading, sexFilter]);
+  const ehTeeDasProvas = useCallback((m: TeeMetrics | undefined) =>
+    !!m && !!teeDasProvas && teeKey(m.tee.teeName) === teeKey(teeDasProvas.nome), [teeDasProvas]);
+
+  // Quanto ele faz por tipo de buraco e metros, nos cartões dos últimos 12 meses (um júnior muda depressa).
   const metrics = useMemo(
     () => tees.map(t => buildMetrics(t, hcp, driveM, secondM, habEff, manuelData, course?.master.name ?? "", simCourses, MANUEL_FED)),
     [tees, hcp, driveM, secondM, habEff, manuelData, course, simCourses]
@@ -635,9 +948,64 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
     return { teeA: a, teeB: b };
   }, [metrics, teeAId, teeBId]);
 
+  const daProva = ehTeeDasProvas(teeA) ? teeA! : ehTeeDasProvas(teeB) ? teeB! : null;
+  // O tee das provas neste campo, esteja ou não no confronto: com Brancas vs Vermelhas a conclusão
+  // mandava «consolidar nas Vermelhas» a quem vai jogar das Amarelas (10/12/2026).
+  const provaMetric = useMemo(() => metrics.find(ehTeeDasProvas) ?? null, [metrics, ehTeeDasProvas]);
+
+  // Os adversários dele nas provas (os anos de nascimento do escalão dele, e os que sobem) que jogaram
+  // AQUI do tee das provas no último ano — só voltas reais desse tee. Mariana, 10/12/2026: a 1.ª versão
+  // comparava-o com os Sub-14 de 2026 (quase todos de 2012, Sub-16 em 2027: «estes miúdos que mencionas
+  // vão subir de escalão?») e a 2.ª passava voltas das Vermelhas para as Amarelas pelo SD («o ano
+  // passado ele jogou das vermelhas, podes fazer uma coisa COM SENTIDO E ÚTIL?»).
+  const playerMeta = useCoursePlayerMeta();
+  const adversarios = useMemo((): Adversarios | null => {
+    if (!course || !teeDasProvas || !provaMetric) return null;
+    const anos = anosDoEscalao(teeDasProvas.provas, teeDasProvas.escId, teeDasProvas.ano);
+    // Os do mesmo escalão no ano anterior (1.º e 2.º ano) — referência, não o foco (Mariana, 10/12/2026:
+    // «podes referir os sub 14 do ano anterior (de 1.º ano e de 2.º ano) quanto fizeram, mas isso não
+    // deve ser o foco da conclusão»).
+    const anterior = anosDoEscalao([], teeDasProvas.escId, teeDasProvas.ano - 1).anos;
+    const todos = [...new Set([...anos.anos, ...anos.sobem, ...anterior])];
+    const pl = course.master._players;
+    const lista = adversariosNoTee(pl, playerMeta, todos, "M", addMonthsIso(todayIso(), -12), provaMetric.tee.teeName);
+    // E, desses do ano anterior que já não jogam com ele, o que fizeram aqui no 1.º ano do escalão — a
+    // mesma fase em que ele está em {ano} (Mariana, 10/12/2026: «podias também ir buscar as pancadas
+    // destes jogadores no seu 1.º ano de sub-14»).
+    const primeiroAno = anterior.filter(y => !anos.anos.includes(y) && !anos.sobem.includes(y)).flatMap(y => {
+      const z = Array.from({ length: 6 }, (_, i) => teeDasProvas.ano - i)
+        .find(z => { const as = anosDoEscalao([], teeDasProvas.escId, z).anos; return as[as.length - 1] === y; });
+      return z == null ? [] : [{ nasc: y, ano: z, lista: adversariosNoTee(pl, playerMeta, [y], "M", `${z}-01-01`, provaMetric.tee.teeName, `${z}-12-31`) }];
+    });
+    return { ...anos, anterior, lista, primeiroAno };
+  }, [course, teeDasProvas, provaMetric, playerMeta]);
+  // Onde os do escalão dele perdem pancadas neste campo, do tee das provas — buraco a buraco, no 1.º e
+  // no 2.º ano (Mariana, 10/12/2026: «quero saber onde é que os sub-14 de primeiro ano costumam perder
+  // pancadas naquele campo… isso é que é interessante saber»).
+  const { data: holeField } = useJson<CourseHoleField>("/data/course-hole-field.json");
+  const buracosDoEscalao = useMemo((): BuracosDoEscalao | null => {
+    if (!course || !teeDasProvas || !provaMetric) return null;
+    const aqui = teeNoCampo(holeField, course, provaMetric.tee.teeName);
+    const anos = anosDoEscalao([], teeDasProvas.escId, teeDasProvas.ano).anos;
+    if (!aqui || anos.length === 0) return null;
+    const grupo = (nasc: number) => {
+      const o = ondePerdem(aqui, `M${teeDasProvas.ano - nasc}`, provaMetric.tee);
+      return o && o.jogadores >= MIN_JOG_BURACOS && o.voltas >= MIN_VOLTAS_BURACOS ? o : null;
+    };
+    const primeiro = grupo(anos[anos.length - 1]);
+    const segundo = anos.length > 1 ? grupo(anos[0]) : null;
+    return primeiro || segundo ? { primeiro, segundo } : null;
+  }, [course, teeDasProvas, provaMetric, holeField]);
   const conclusions = useMemo(
-    () => (teeA && teeB ? buildConclusions(teeA, teeB) : []),
-    [teeA, teeB]
+    () => (teeA && teeB
+      ? buildConclusions(teeA, teeB, {
+          longas: m => voltasLongas(manuelData, simCourses, limiarLongas(m.dist ?? 0)),
+          daProva,
+          driveM,
+          secondM,
+        })
+      : []),
+    [teeA, teeB, manuelData, simCourses, daProva, driveM, secondM]
   );
 
   // Recomendação ancorada na EVIDÊNCIA: a distância que o Manuel já joga em
@@ -651,8 +1019,13 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
     const low = Math.round(24 * driveM), high = Math.round(28 * driveM);
     const alerts = longer.gir.detail.filter(d => !d.reachable).length;
     const perdao = longer.ph != null && shorter.ph != null ? longer.ph - shorter.ph : null;
-    // Já joga o tee longo? (cabe na distância de competição demonstrada)
-    const longerWithinPlayed = habEff != null && longer.dist! <= habEff + 150;
+    // Já jogou torneios à distância do tee longo nos últimos 12 meses? O habitual
+    // (P70) não é o máximo: as Brancas do Faldo Junior Tour (5594 m) contam.
+    const longas = voltasLongas(manuelData, simCourses, limiarLongas(longer.dist!));
+    const jaJogouLonger = longas.n >= 2;
+    const abaixoDoHabitual = habEff != null && longer.dist! <= habEff + 150;
+    // Já joga o tee longo? (cabe no habitual, ou já jogou torneios a essa distância)
+    const longerWithinPlayed = habEff != null && (abaixoDoHabitual || jaJogouLonger);
     // Quanto é que o tee curto fica abaixo da distância de competição (para a msg).
     const shorterBelowPlayed = habEff != null ? Math.round(habEff - shorter.dist!) : null;
     // Já joga ao handicap no tee curto? (melhor gross ≈ gross alvo) → superou-o
@@ -667,24 +1040,36 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
     const strugglesShorterHere = shorter.hist.n >= 2 && sForm != null && shorter.ph != null && sForm > shorter.ph + 4;
     // Já joga BEM o tee longo NESTE campo → sinal forte para subir.
     const longGoodHere = longer.hist.n >= 2 && lForm != null && longer.ph != null && lForm <= longer.ph + 2;
-    const readyByDistance = habEff != null && (longerWithinPlayed || outgrewShorter);
     const beyondWindow = habEff != null && habEff > high;
     // Desempenho real em campos do comprimento do tee longo (ou acima), 12 meses.
     const perfThreshold = Math.round(((longer.dist ?? 0) - 150) / 50) * 50;
     const longPerf = longTeePerformance(manuelData, simCourses, perfThreshold, hcp);
-    // Saldo: pancadas extra ganhas vs perigos criados ao subir de tee.
+    // Saldo: pancadas extra ganhas vs as que os metros a mais lhe custam (pelos cartões dele; sem
+    // cartões com metros, o nº de buracos fora de alcance) — o mesmo do cartão ⚖️.
     const saldo = perdao != null ? perdao - alerts : null;
     const goodDeal = saldo != null && saldo >= 2;          // cobre os perigos com folga
     const badDeal = saldo != null && saldo <= -2;          // perigos superam o perdão
     const neverPlayedHere = shorter.hist.n === 0 && longer.hist.n === 0;
+    // O handicap paga a distância: saldo com folga E poucos perigos (até 2, a regra
+    // de quando não há histórico). Mariana, 10/12/2026: «se só tem 1 buraco de
+    // perigo e tem mais 6 pancadas, esta resposta parece-me MUITO TONTA» — um saldo
+    // +5 mandava ficar nas Vermelhas só por causa do habitual. Com 6 buracos fora
+    // de alcance, um saldo +2 não chega.
+    const handicapPaga = goodDeal && alerts <= 2;
+    // Pronto pela distância: cabe no que já joga, já superou o tee curto, ou o handicap paga-a.
+    const readyByDistance = habEff != null && (longerWithinPlayed || outgrewShorter || handicapPaga);
+    // Há tee das provas neste campo → a conclusão é a preparação para ele, seja qual for o par.
+    const prova = provaMetric;
 
     // Modo da recomendação (por prioridade). Não há "arrisca sempre": a distância
     // abre a porta, mas um saldo negativo (mais perigos que perdão) ou não conhecer
     // o campo podem desaconselhar subir já.
-    type RecMode = "go" | "suit" | "caution" | "master" | "hold";
+    type RecMode = "prova" | "go" | "suit" | "caution" | "master" | "hold";
     let mode: RecMode;
-    if (habEff == null) {
-      mode = (longer.dist! <= high && alerts <= 2) ? "go" : "hold";
+    if (prova) {
+      mode = "prova";                              // o tee das provas: preparar, não escolher
+    } else if (habEff == null) {
+      mode = ((longer.dist! <= high && alerts <= 2) || handicapPaga) ? "go" : "hold";
     } else if (longGoodHere) {
       mode = "go";                                 // já joga BEM o tee longo aqui
     } else if (!readyByDistance) {
@@ -696,18 +1081,18 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
     } else {
       mode = "go";
     }
-    const stepUp = mode === "go" || mode === "suit";
+    const stepUp = mode === "go" || mode === "suit" || (mode === "prova" && prova === longer);
 
     return {
-      longer, shorter, low, high, alerts, perdao, saldo, goodDeal,
-      mode, neverPlayedHere,
+      longer, shorter, low, high, alerts, perdao, saldo, goodDeal, badDeal,
+      mode, neverPlayedHere, prova, longas, jaJogouLonger, abaixoDoHabitual,
       longerWithinPlayed, shorterBelowPlayed, stepUp, beyondWindow,
       habitual: habEff, strugglesShorterHere, longGoodHere, sForm, lForm,
       shorterPh: shorter.ph,
       shortRecentN: shorter.hist.recentN, longRecentN: longer.hist.recentN,
       longPerf,
     };
-  }, [teeA, teeB, driveM, habEff, manuelData, simCourses, hcp]);
+  }, [teeA, teeB, driveM, habEff, manuelData, simCourses, hcp, provaMetric]);
 
   // Frase de evidência (dados reais) sobre o desempenho dele em campos longos —
   // partilhada pelas mensagens de recomendação que mandam subir de tee.
@@ -789,7 +1174,9 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
           </button>
         ) : (
           <span className="muted u-fs-fs-13">
-            {hab.value != null ? `percentil 70 das últimas ${hab.n} voltas 18B do Manuel — a distância que já joga em competição` : "sem histórico — introduz um valor"}
+            {hab.value != null
+              ? <>percentil 70 das últimas {hab.n} voltas 18B do Manuel — a distância a que joga mais vezes</>
+              : "sem histórico — introduz um valor"}
           </span>
         )}
       </div>
@@ -852,15 +1239,18 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
               {recommendation && (
                 <div className="u-mt-14px u-p-14px-16px u-br-radius u-bg-accent-light u-bd-1px-solid-accent u-d-flex u-gap-12px u-ai-center u-fwr-wrap">
                   <span className="u-fs-fs-24">{
-                    recommendation.mode === "go" ? "🚀"
+                    recommendation.mode === "prova" ? "🏁"
+                    : recommendation.mode === "go" ? "🚀"
                     : recommendation.mode === "suit" ? "🎯"
                     : recommendation.mode === "caution" ? "🤔"
                     : "🛡️"
                   }</span>
                   <div className="u-fl-1 u-minw-220px">
                     <div className="u-fw-800 u-fs-fs-14 u-lh-1_5">
-                      {recommendation.mode === "go"
-                        ? <>Avança para as <TeeNameSpan tee={recommendation.longer.tee} /> — já jogas esta distância em competição</>
+                      {recommendation.mode === "prova" && teeDasProvas
+                        ? <>Nas provas de {teeDasProvas.ano} jogas das <TeeNameSpan tee={recommendation.prova!.tee} /></>
+                        : recommendation.mode === "go"
+                        ? <>Avança para as <TeeNameSpan tee={recommendation.longer.tee} /> — {recommendation.longerWithinPlayed || recommendation.longGoodHere ? "já jogas esta distância em competição" : "o handicap paga a distância"}</>
                         : recommendation.mode === "suit"
                           ? <>As <TeeNameSpan tee={recommendation.longer.tee} /> talvez sejam mais adequadas ao teu jogo</>
                           : recommendation.mode === "caution"
@@ -870,24 +1260,33 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
                               : <>Por agora, fica nas <TeeNameSpan tee={recommendation.shorter.tee} /> — o salto ainda é grande</>}
                     </div>
                     <div className="u-fs-fs-13 u-mt-4px u-lh-1_6">
-                      {recommendation.mode === "suit" ? (
+                      {teeDasProvas && recommendation.mode !== "prova" && (
+                        <>Nas provas os rapazes {teeDasProvas.esc} jogam das <TeeNameSpan tee={teeDasProvas.nome} />, que este campo não tem.{" "}</>
+                      )}
+                      {recommendation.mode === "prova" && teeDasProvas ? (
+                        <PreparacaoDaProva tdp={teeDasProvas} prova={recommendation.prova!} adversarios={adversarios} buracos={buracosDoEscalao} nomes={playerMeta.names} />
+                      ) : recommendation.mode === "suit" ? (
                         <>
-                          Ainda não bateste as <TeeNameSpan tee={recommendation.shorter.tee} /> deste campo{recommendation.sForm != null && <> (resultado típico {fmtToPar(Math.round(recommendation.sForm))} vs par {recommendation.shortRecentN === recommendation.shorter.hist.n ? "" : "nas últimas "}{recommendation.shortRecentN} volta{recommendation.shortRecentN === 1 ? "" : "s"}, quando o handicap aqui aponta para ~{fmtToPar(recommendation.shorterPh ?? 0)})</>} — mas isso pode não ser falta de jogo. Um campo curto demais <b>tira-te o driver da mão</b>, deixa-te distâncias <i>tweener</i> (nem wedge cheio, nem ferro confortável) e não premia o teu comprimento. As <TeeNameSpan tee={recommendation.longer.tee} /> ({recommendation.longer.dist} m) estão dentro da distância que já jogas a sério{recommendation.habitual != null ? <> ({Math.round(recommendation.habitual)} m)</> : null} e devolvem-te o driver, pancadas cheias e <b>variedade de tacos</b> no approach — podem encaixar melhor no teu jogo.{perfLine}{recommendation.perdao != null && recommendation.perdao > 0 && <> Ainda recebes +{recommendation.perdao} pancada{recommendation.perdao === 1 ? "" : "s"} de perdão{recommendation.alerts > 0 ? <> (saldo {fmtSign(recommendation.saldo!)})</> : null}.</>} Vale a pena experimentá-las e comparar os resultados.{recommendation.neverPlayedHere && <> Como é a tua estreia no campo, ganha-lhe a medida nas primeiras voltas.</>}
+                          Ainda não bateste as <TeeNameSpan tee={recommendation.shorter.tee} /> deste campo{recommendation.sForm != null && <> (resultado típico {fmtToPar(Math.round(recommendation.sForm))} vs par {recommendation.shortRecentN === recommendation.shorter.hist.n ? "" : "nas últimas "}{recommendation.shortRecentN} volta{recommendation.shortRecentN === 1 ? "" : "s"}, quando o handicap aqui aponta para ~{fmtToPar(recommendation.shorterPh ?? 0)})</>} — mas isso pode não ser falta de jogo. Um campo curto demais <b>tira-te o driver da mão</b>, deixa-te distâncias <i>tweener</i> (nem wedge cheio, nem ferro confortável) e não premia o teu comprimento. As <TeeNameSpan tee={recommendation.longer.tee} /> ({recommendation.longer.dist} m) estão dentro da distância que já jogas a sério{recommendation.habitual != null ? <> ({Math.round(recommendation.habitual)} m)</> : null} e devolvem-te o driver, pancadas cheias e <b>variedade de tacos</b> no approach — podem encaixar melhor no teu jogo.{perfLine}{recommendation.perdao != null && recommendation.perdao > 0 && <> A troca: <Troca perdao={recommendation.perdao} alerts={recommendation.alerts} saldo={recommendation.saldo!} />.</>} Vale a pena experimentá-las e comparar os resultados.{recommendation.neverPlayedHere && <> Como é a tua estreia no campo, ganha-lhe a medida nas primeiras voltas.</>}
                         </>
                       ) : recommendation.mode === "go" ? (
                         <>
                           <b>Estás pronto para as <TeeNameSpan tee={recommendation.longer.tee} /></b> ({recommendation.longer.dist} m):
-                          {recommendation.habitual != null
-                            ? <> é uma distância que já enfrentas a sério em competição ({Math.round(recommendation.habitual)} m).</>
-                            : <> está dentro do comprimento adequado ao teu drive de {driveM} m (24–28× ≈ {recommendation.low}–{recommendation.high} m).</>}
+                          {recommendation.habitual == null
+                            ? <> está dentro do comprimento adequado ao teu drive de {driveM} m (24–28× ≈ {recommendation.low}–{recommendation.high} m).</>
+                            : recommendation.abaixoDoHabitual
+                              ? <> é uma distância que já enfrentas a sério em competição ({Math.round(recommendation.habitual)} m).</>
+                              : recommendation.jaJogouLonger
+                                ? <> já jogaste {recommendation.longas.n} voltas de torneio a {recommendation.longas.minM} m ou mais nos últimos 12 meses.</>
+                                : <> fica {Math.round(recommendation.longer.dist! - recommendation.habitual)} m acima da distância a que jogas mais vezes ({Math.round(recommendation.habitual)} m), mas aqui o handicap paga essa distância.</>}
                           {perfLine}
                           {recommendation.longGoodHere && recommendation.lForm != null && (
                             <> E neste campo em concreto já lá jogas bem — resultado típico {fmtToPar(Math.round(recommendation.lForm))} {recommendation.longRecentN === recommendation.longer.hist.n ? "" : "nas últimas "}{recommendation.longRecentN} volta{recommendation.longRecentN === 1 ? "" : "s"}.</>
                           )}
                           {recommendation.perdao != null && recommendation.perdao > 0 && (
-                            <> Ainda por cima recebes +{recommendation.perdao} pancada{recommendation.perdao === 1 ? "" : "s"} de perdão{recommendation.alerts > 0
-                              ? <> para {recommendation.alerts} perigo{recommendation.alerts === 1 ? "" : "s"} (saldo {fmtSign(recommendation.saldo!)}{recommendation.goodDeal ? ", cobre-os com folga" : ""})</>
-                              : <> e nenhum buraco fica fora de alcance</>}.</>
+                            recommendation.alerts > 0
+                              ? <> A troca: <Troca perdao={recommendation.perdao} alerts={recommendation.alerts} saldo={recommendation.saldo!} />{recommendation.goodDeal ? " — o handicap cobre-as com folga" : ""}.</>
+                              : <> Ainda por cima recebes +{recommendation.perdao} pancada{recommendation.perdao === 1 ? "" : "s"} de perdão e nenhum buraco fica fora de alcance.</>
                           )}
                           {recommendation.beyondWindow && (
                             <> O teu alcance real já vai além da janela de {driveM} m de drive — não te limites a ela.</>
@@ -898,7 +1297,9 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
                         </>
                       ) : recommendation.mode === "caution" ? (
                         <>
-                          Tens distância para as <TeeNameSpan tee={recommendation.longer.tee} /> ({recommendation.longer.dist} m){recommendation.habitual != null && <> — já jogas {Math.round(recommendation.habitual)} m em competição</>}. Mas <b>neste campo</b> elas criam {recommendation.alerts} buraco{recommendation.alerts === 1 ? "" : "s"} fora de alcance em regulação e só dão +{recommendation.perdao} de perdão (<b>saldo {recommendation.saldo}</b>): mais castigo do que recompensa.{recommendation.neverPlayedHere && <> E ainda não o conheces.</>} As <TeeNameSpan tee={recommendation.shorter.tee} /> ({recommendation.shorter.dist} m) já são um teste a sério{recommendation.shorterBelowPlayed != null && recommendation.shorterBelowPlayed <= 400 ? " (perto da tua distância de competição)" : ""} e alcanças {recommendation.shorter.gir.reach.length}/{recommendation.shorter.gir.total} greens em regulação. {recommendation.neverPlayedHere ? "Conhece o campo primeiro" : "Fica nelas por agora"} e guarda as <TeeNameSpan tee={recommendation.longer.tee} /> para quando o saldo jogar a teu favor.
+                          Tens distância para as <TeeNameSpan tee={recommendation.longer.tee} /> ({recommendation.longer.dist} m){recommendation.habitual != null && (recommendation.abaixoDoHabitual
+                            ? <> — já jogas {Math.round(recommendation.habitual)} m em competição</>
+                            : recommendation.jaJogouLonger ? <> — já jogaste {recommendation.longas.n} voltas de torneio a {recommendation.longas.minM} m ou mais nos últimos 12 meses</> : null)}. Mas <b>neste campo</b> a troca é <Troca perdao={recommendation.perdao ?? 0} alerts={recommendation.alerts} saldo={recommendation.saldo!} />: mais castigo do que recompensa.{recommendation.neverPlayedHere && <> E ainda não o conheces.</>} As <TeeNameSpan tee={recommendation.shorter.tee} /> ({recommendation.shorter.dist} m) já são um teste a sério{recommendation.shorterBelowPlayed != null && recommendation.shorterBelowPlayed <= 400 ? " (perto da tua distância de competição)" : ""} e alcanças {recommendation.shorter.gir.reach.length}/{recommendation.shorter.gir.total} greens em regulação. {recommendation.neverPlayedHere ? "Conhece o campo primeiro" : "Fica nelas por agora"} e guarda as <TeeNameSpan tee={recommendation.longer.tee} /> para quando o saldo jogar a teu favor.
                         </>
                       ) : recommendation.mode === "master" ? (
                         <>
@@ -912,14 +1313,16 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
                         <>
                           <TeeNameSpan tee={recommendation.longer.tee} /> ({recommendation.longer.dist} m) está
                           {recommendation.habitual != null
-                            ? <> acima da distância que já jogas a sério ({Math.round(recommendation.habitual)} m){recommendation.perdao != null && recommendation.alerts > 0 && <>, e a troca só te dá +{recommendation.perdao} pancada{recommendation.perdao === 1 ? "" : "s"} para {recommendation.alerts} perigo{recommendation.alerts === 1 ? "" : "s"} (saldo {fmtSign(recommendation.saldo!)})</>}</>
+                            ? <> acima da distância a que jogas mais vezes ({Math.round(recommendation.habitual)} m) e nos últimos 12 meses não jogaste torneios a essa distância{recommendation.perdao != null && recommendation.alerts > 0 && (recommendation.goodDeal
+                                ? <>; a troca dá +{recommendation.perdao} pancadas (saldo {fmtSign(recommendation.saldo!)}), mas deixa {recommendation.alerts} buracos fora de alcance em regulação — demasiados para jogar a sério</>
+                                : <>; a troca: <Troca perdao={recommendation.perdao} alerts={recommendation.alerts} saldo={recommendation.saldo!} />, sem folga</>)}</>
                             : <> acima do comprimento adequado ao teu drive de {driveM} m (24–28× ≈ {recommendation.low}–{recommendation.high} m)</>}.
                           {" "}Consolida primeiro nas <TeeNameSpan tee={recommendation.shorter.tee} /> e sobe quando jogares esta distância com regularidade.
                         </>
                       )}
                     </div>
                   </div>
-                  <TeePill tee={(recommendation.stepUp ? recommendation.longer : recommendation.shorter).tee} />
+                  <TeePill tee={(recommendation.prova ?? (recommendation.stepUp ? recommendation.longer : recommendation.shorter)).tee} />
                 </div>
               )}
             </div>
@@ -927,12 +1330,24 @@ export default function TeeAdvisorView({ simCourses, initialCourseKey }: { simCo
 
           <div className="muted u-fs-fs-11 u-lh-1_6 u-mt-4px">
             Metodologia: o <b>saldo</b> compara as pancadas de perdão que o tee mais longo dá
-            (fórmula WHS de playing handicap — mais Course Rating = mais pancadas recebidas) com o
-            número de perigos que cria (buracos fora de alcance em regulação). Saldo positivo = a
-            compensação cobre os perigos com folga. A <b>distância de competição</b> é o percentil 70
-            das últimas 20 voltas de 18 buracos (a distância que ele já joga a sério, com os torneios
+            (fórmula WHS de playing handicap — mais Course Rating = mais pancadas recebidas) com os
+            buracos que deixa fora de alcance em regulação com o <b>drive e a 2.ª de agora</b> (os campos lá
+            em cima — mudam-se quando ele bater mais). Não se prevêem pancadas a partir de voltas antigas: o
+            jogo e as distâncias dele mudam de mês para mês. Saldo
+            positivo = o handicap cobre esses buracos com folga — e então o tee longo está ao
+            alcance seja qual for a distância habitual (o handicap paga-a). A <b>distância habitual</b> é o percentil 70
+            das últimas 20 voltas de 18 buracos (a que ele joga mais vezes, com os torneios
             internacionais ligados ao tee real do campo); o ajuste premia jogar PERTO dela — muito
-            acima estica o jogo longo, muito abaixo tira o desafio. Os buracos de alerta assumem
+            acima estica o jogo longo, muito abaixo tira o desafio. Mas o habitual não é o máximo:
+            contam-se à parte as <b>voltas de torneio dos últimos 12 meses</b> à distância de cada tee
+            (menos 150 m) — com duas ou mais, essa distância já não é nova. O <b>tee das provas</b> sai
+            das marcas de cada prova deste campo na página Provas (o escalão dele na data da prova —
+            Sub-14 em 2027); sem provas aqui, da regra geral da FPG para esse escalão. As provas USKids
+            não entram: têm os seus tees, por idade. Quando o campo tem o tee das provas, a conclusão é
+            sempre a preparação para ele, seja qual for o par do confronto: as provas e as voltas que os
+            teus adversários dessas provas (os anos de nascimento do teu escalão, e os que sobem) jogaram
+            aqui desse tee no último ano — só voltas reais desse tee —, com os do mesmo escalão no ano
+            anterior como referência. Os buracos de alerta assumem
             drive + 2ª pancada configurados acima (par 3 ≤ drive · par 4 ≤ drive+2ª · par 5 ≤ drive+2×2ª).
             A <b>forma no campo</b> usa a <b>mediana</b> ("resultado típico"), não a média — uma
             volta catastrófica não distorce o retrato — e dá prioridade às últimas voltas; o

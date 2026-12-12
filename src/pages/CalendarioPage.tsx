@@ -177,7 +177,7 @@ const NAO_DELE = new Set<string>([
   "cgss_patrocin",    // torneios de patrocinador (Diário de Notícias, BPI, …)
   "cgss_regional",    // Campeonatos Regionais Absolutos
   "cgss_fpg",         // Campeonatos Nacionais Absolutos / de Clubes
-  "fpg_aquapor",      // Circuito Portugal Golf (ex-AQUAPOR) — provas no continente
+  "fpg_aquapor",      // Circuito AQUAPOR de 2026 (o de 2027, Circuito Portugal Golf, é «dest_cpg») — provas no continente
   "fpg_torneios",     // Ranking Nacional — provas de absolutos (Lisbon Cup, Yeatman, …)
   "fpg_cn",           // Campeonatos Nacionais de adultos (Absoluto, Pares, Clubes, Taça FPG, …)
   "fpg_intl",         // Internacionais de adultos (Amadores, Open de Portugal, Mid-Amateur)

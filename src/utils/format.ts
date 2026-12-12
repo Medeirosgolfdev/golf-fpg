@@ -1,3 +1,5 @@
+import { ehProvaDoDrive } from "../constants/drivePoints";
+
 const ptFmt = new Intl.NumberFormat("pt-PT");
 
 /** Formata número ou "—" */
@@ -105,8 +107,9 @@ export function shortName(name: string): string {
  *  «USKids European Championship 2026» → «USKids Euro 2026», «Real Club de Golf El
  *  Prat» → «El Prat». `year: "short"` troca «2026» por «'26»; `max` corta no fim. */
 const TOURN_ABBR: [RegExp, string][] = [
-  [/Campeonato\s+Nacional\s+de\s+Jovens\s+/i, "CNJ "],
-  [/Campeonato\s+Nacional\s+(?:de\s+)?/i, "Nacional "],
+  // Também os nomes antigos abreviados («CAMP.NACIONAL DE JOVENS SUB-12», «Camp. Nac. de Clubes»).
+  [/Camp(?:eonato\s+|\.\s*)Nac(?:ional\s+|\.\s*)de\s+Jovens\s+/i, "CNJ "],
+  [/Camp(?:eonato\s+|\.\s*)Nac(?:ional\s+|\.\s*)(?:de\s+)?/i, "Nacional "],
   [/Greatgolf\s+Junior\s+Open(?:\s+with\s+[^·-]+)?/i, "Greatgolf JO"],
   [/Quinta\s+do\s+Lago\s+Junior\s+Open/i, "QdL JO"],
   [/USKids?\s+European\s+Championship/i, "USKids Euro"],
@@ -126,6 +129,23 @@ const TOURN_ABBR: [RegExp, string][] = [
   [/Daily\s+Mail\s+WJGC/i, "DM WJGC"],
   [/First\s+Tee\s+Miami\s+Doral\s+Jr\.?\s+Classic/i, "Doral Jr Classic"],
 ];
+/** Lista em português: «a» · «a e b» · «a, b e c». */
+export function listaComE(xs: readonly (string | number)[]): string {
+  return xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} e ${xs[xs.length - 1]}`;
+}
+
+/** Os nomes antigos da FPG vêm abreviados e em maiúsculas — «CAMP. NACIONAL DE JOVENS SUB-12»
+ *  (2004), «Camp. Nac. de Clubes Sub-18 - 2010» —: por extenso («Campeonato Nacional …») antes
+ *  de uma regra que procure o nome completo (11/12/2026). */
+export function provaPorExtenso(name: string | null | undefined): string {
+  return String(name ?? "").replace(/\bCamp\.\s*/gi, "Campeonato ").replace(/\bNac\.\s*/gi, "Nacional ");
+}
+
+/** O nome da prova sem o dia da volta: «PJA Masters 2026  D2» / «Taça X Dia 2» → «PJA Masters 2026» /
+ *  «Taça X» (os espaços seguidos ficam um só). */
+export function nomeSemDia(name: string | null | undefined): string {
+  return String(name ?? "").replace(/\s+/g, " ").replace(/\s+(?:D|R|Dia\s*|Day\s*)\d+$/i, "").trim();
+}
 export function shortTournamentName(name: string | null | undefined, opts: { year?: "keep" | "short"; max?: number } = {}): string {
   let s = String(name ?? "").replace(/\s+/g, " ").trim();
   for (const [re, to] of TOURN_ABBR) s = s.replace(re, to);
@@ -510,7 +530,7 @@ export function medal(pos: number): string | null {
 /* ═══════ Deep-link canónico de torneios ═══════
  * URL schema: `/<base>/torneio/<ccode>-<tcode>`
  *   - FPGPage:   /FPG/torneio/007-99012
- *   - DrivePage: /drive/torneio/988-10301
+ *   - Drive:     /FPG/drive/torneio/988-10301 (série Drive da /FPG)
  *
  * `tkey` é a combinação `{ccode}-{tcode}` que serve de identificador único
  * canónico para qualquer torneio da app. Multi-dia (tcode com "+") aceite
@@ -535,12 +555,23 @@ export function parseTournKey(tkey: string | null | undefined): { ccode: string;
   return { ccode: s.slice(0, i), tcode: s.slice(i + 1) };
 }
 
-/** URL canónica para deep-link de torneio. `base` é o prefixo da página
- *  ("FPG" ou "drive"). Retorna string vazia se faltar ccode ou tcode. */
+/** O Drive (Tour, Challenge e Circuito Portugal Golf) é a série «Drive» da /FPG
+ *  desde 10/12/2026 — era a página /drive, que agora redirecciona para aqui. */
+export const DRIVE_ROUTE = "/FPG/drive";
+
+/** URL canónica para deep-link de torneio: da /FPG (`"FPG"`) ou da série Drive
+ *  dela (`"drive"` → /FPG/drive/torneio/…). Retorna string vazia se faltar ccode ou tcode. */
 export function tournamentUrl(base: "FPG" | "drive", ccode: string | null | undefined, tcode: string | null | undefined): string {
   const key = tournamentKey(ccode, tcode);
   if (!key) return "";
-  return `/${base}/torneio/${key}`;
+  return `${base === "drive" ? DRIVE_ROUTE : "/FPG"}/torneio/${key}`;
+}
+
+/** Link de um torneio da FPG pelo `{ccode}-{tcode}` e pelo NOME: as provas do Drive
+ *  e do Circuito Portugal Golf (ex-AQUAPOR) abrem na série Drive, as outras na /FPG
+ *  (`ehProvaDoDrive`, a regra única dos nomes). */
+export function linkDoTorneioFpg(tkey: string, nome?: string | null): string {
+  return `${ehProvaDoDrive(nome) ? DRIVE_ROUTE : "/FPG"}/torneio/${tkey}`;
 }
 
 /* ═══════ FPG Tournament URLs ═══════ */

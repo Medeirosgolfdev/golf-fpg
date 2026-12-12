@@ -84,6 +84,9 @@ export interface FeaturedTournament {
   /** Nome da tab quando o evento tem várias entradas do mesmo escalão
    *  (ex.: «Rapazes»/«Raparigas»); também dá o sexo da divisão. */
   tabLabel?: string;
+  /** Circuito de fora da FPG a que a prova pertence (Global Junior Golf, Portugal Junior
+   *  Tour) — o filtro «Circuito» da barra da /FPG (`circuitoDaProva`, 09/12/2026). */
+  circuito?: "GJG" | "PJT";
 }
 
 /** Links arquivados do antigo painel "📋 Inscrições 2026" (desactivado
@@ -230,6 +233,7 @@ export function buildFeaturedSynthetic(ft: FeaturedTournament, ad: FpgTournament
  *  prova no PJT). O do Morgado no PJT (`naumorgado.com`) não existe — o domínio não
  *  resolve (02/12/2026); fica a página do campo no site do grupo NAU. */
 const CAMPO_NAU_MORGADO = { nome: "NAU Morgado", url: "https://www.nauhotels.com/golfe/morgado-golf-course" };
+const CAMPO_NAU_ALAMOS = { nome: "NAU Álamos", url: "https://www.nauhotels.com/golfe/alamos-golf" };
 const CAMPO_DOM_PEDRO = { nome: "Dom Pedro Golf, Vilamoura", url: "https://www.dompedrogolf.com/" };
 const CAMPO_PALMARES = { nome: "Palmares Ocean Living & Golf", url: "https://www.palmaresliving.com/" };
 
@@ -444,19 +448,24 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
       // A página do PJT do Morgado não liga aos pacotes (os do site começam na Series 2).
       ...linksPjt("international-morgado-junior-classic", "morgado-international-junior-classic", CAMPO_NAU_MORGADO, false),
     ],
+    circuito: "PJT",
     live: false,
     semLinksFpg: true,
     hcpActual: true,
   })),
 
-  // ── Portugal Junior Tour 2026/27 — Series 2 e 3 (Janeiro de 2027) ──
+  // ── Portugal Junior Tour 2026/27 — Series 2 a 5 (Janeiro e Fevereiro de 2027) ──
   // O mesmo modelo do Morgado: provas do PJT (WAGR; 3 voltas sem cut), não da FPG, com
-  // os inscritos das Entry Lists em PDF do PJT de 02/12/2026 curados à mão (`_manual`
+  // os inscritos das Entry Lists do PJT (PDF de 02/12/2026; desde 09/12/2026 lidas na
+  // página de cada prova, os mesmos dados) curados à mão (`_manual`
   // em fpg-admissions-draws.json) em tcodes PROVISÓRIOS do clube 966 — o código que a
   // FPG dá às provas PTTOUR (Morgado, Palmares, Vilamoura Pinhal, Millennium). Ímpar =
-  // rapazes, par = raparigas; só há separador para o sexo que tem inscritos (96608 e
-  // 96612 ficam para as raparigas do Vilamoura e do Palmares II; o Palmares ainda não
-  // tem ninguém com nome, só 58 lugares reservados — uma carta sem sexo, 96609).
+  // rapazes, par = raparigas; só há separador para o sexo que tem inscritos (96612,
+  // 96616, 96618 e 96620 ficam para as raparigas; o Palmares e o Morgado II ainda não
+  // têm ninguém com nome, só lugares reservados — uma carta sem sexo). O 96608
+  // (Vilamoura, raparigas) entrou a 11/12/2026 com a Elena Leblond; o Palmares III
+  // passou a «Rapazes» no mesmo dia (Jonas Müller).
+  // Série 4/5 (Fev.) entrou a 09/12/2026; o Óbidos (Mar.) ainda não tem Entry List.
   // Palmares: o PJT não diz que percurso (Alvor/Lagos/Praia) — o campo fica com o nome
   // do PJT e não liga a nenhum da lista. Sem regra de tees (os Termos não dizem as marcas).
   // `slug` = endereço da prova no site do PJT; `fpg` = o da página no calendário da FPG.
@@ -466,8 +475,14 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     ["96605", "Rapazes", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic", "laguna-international-junior-classic", CAMPO_DOM_PEDRO],
     ["96606", "Raparigas", "Laguna International Junior Classic 2027", "2027-01-09", "Vilamoura - Laguna", "international-laguna-junior-classic", "laguna-international-junior-classic", CAMPO_DOM_PEDRO],
     ["96607", "Rapazes", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship", "vilamoura-international-junior-championship", CAMPO_DOM_PEDRO],
+    ["96608", "Raparigas", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship", "vilamoura-international-junior-championship", CAMPO_DOM_PEDRO],
     ["96609", null, "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic", "palmares-international-junior-classic", CAMPO_PALMARES],
     ["96611", "Rapazes", "Palmares International Junior Classic II 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii", "palmares-international-junior-classic-ii", CAMPO_PALMARES],
+    ["96613", null, "Morgado International Junior Classic II 2027", "2027-02-05", "Morgado Golf", "international-morgado-junior-classic-ii", "morgado-international-junior-classic-ii", CAMPO_NAU_MORGADO],
+    ["96615", "Rapazes", "Palmares International Junior Classic III 2027", "2027-02-10", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-iii", "palmares-international-junior-classic-iii", CAMPO_PALMARES],
+    // A página da FPG do Morgado III é a «…-classic-ii-2» (a FPG chama-lhe «II»; as datas são as do III).
+    ["96617", "Rapazes", "Morgado International Junior Classic III 2027", "2027-02-17", "Morgado Golf", "international-morgado-junior-classic-iii", "morgado-international-junior-classic-ii-2", CAMPO_NAU_MORGADO],
+    ["96619", "Rapazes", "Álamos International Junior Classic II 2027", "2027-02-22", "Álamos Golf", "international-alamos-junior-classic-ii", "alamos-international-junior-classic", CAMPO_NAU_ALAMOS],
   ] as const).map(([tcode, sexo, nome, date, campo, slug, fpg, site]): FeaturedTournament => ({
     ccode: "966",
     tcode,
@@ -477,11 +492,245 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     campo,
     rounds: 3,
     extraLinks: linksPjt(slug, fpg, site, true),
+    circuito: "PJT",
     live: false,
     semLinksFpg: true,
     hcpActual: true,
   })),
+
+  // ── Global Junior Golf (GJG Tour) — as provas em Portugal de 2026/27 ──
+  // Pedido da Mariana a 09/12/2026 (a partir do Palmares II: «quero que cries entradas
+  // iguais a esta para cada torneio em portugal»). O mesmo modelo do PJT: provas da GJG, não
+  // da FPG, com os inscritos das Entry Lists da GJG (gjgdb/2021entryList.php?tournamentid=N,
+  // uma página HTML por sexo) curados à mão (`_manual` em fpg-admissions-draws.json) em
+  // tcodes PROVISÓRIOS «9» + tournamentid da GJG + sexo (1 = rapazes, 2 = raparigas, 0 = carta
+  // sem sexo, para a prova que ainda não tem ninguém): 94261 = Algarve Juniors International,
+  // rapazes. Só o Algarve Juniors International tem a Entry List ligada na página da prova; as
+  // outras existem no mesmo endereço e encontram-se pelo número (426–479, sondado a 09/12).
+  // ccode = o que a FPG deu às edições GJG anteriores nesses campos (177 Praia d'El Rey e West
+  // Cliffs, 152 Royal Óbidos, 029 Aroeira, 190 Quinta do Vale) ou o clube do campo (189 Montado,
+  // 059 Palheiro); a Quinta de Cima não tem clube na FPG (as provas da FPG lá estão no 000).
+  // Quando a FPG abrir a prova no scoring (em 2026 abriu as do Praia d'El Rey, Óbidos e
+  // Aroeira, só com os federados): `tcodeReal`, como no Castro Marim. Escalão «Sub 14-23», como
+  // no Morgado (o tecto de idade é 23). `date` = 1.ª volta (o 1.º dia é o treino). Tees:
+  // `GJG_PT_TEE_RULE` em utils/teeRegulation.ts (em todas, rapazes Brancas e raparigas Azuis; prova
+  // nova aqui → acrescentá-la também a `GJG_PT_PROVAS`, lá).
+  ...gjgEmPortugal([
+    {
+      tid: 426, sexos: ["Rapazes", "Raparigas"], ccode: "190", date: "2026-12-28", campo: "Quinta do Vale",
+      nome: "GJG Algarve Juniors International 2026", slug: "gjg-algarve-juniors-international-2026-portugal",
+      site: { nome: "Quinta do Vale", url: "https://www.quintadovalegolf.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Info-Sheet-GJG-Algarve-Juniors-International-2026.pdf", icon: "📋" },
+        { label: "tees e informação da prova (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info_GJG_Algarve-Juniors-International_2026.pdf", icon: "📐" },
+        { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/QDV-GJG-Algarve-Juniors-International-2026.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/scorecard_Quinta-do-Vale.pdf", icon: "⛳" },
+        { label: "course rating homens (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Qunita-do-vale-slope-rating-men.pdf", icon: "📏" },
+        { label: "course rating senhoras (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Qunita-do-vale-slope-rating-women.pdf", icon: "📏" },
+      ],
+    },
+    {
+      tid: 427, sexos: ["Rapazes", "Raparigas"], ccode: "000", date: "2027-01-03", campo: "Quinta de Cima",
+      nome: "GJG Algarve Season Opener 2027", slug: "gjg-algarve-season-opener-2027-portugal",
+      site: { nome: "Quinta da Ria e Quinta de Cima", url: "https://www.quintadaria.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Info-sheet-Algarve_Season_Opener_2027.pdf", icon: "📋" },
+        { label: "tees e informação da prova (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info_GJG_Algarve_Season_Opener_2027.pdf", icon: "📐" },
+        { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/QDC-GJG-Algarve-Season-Opener-2027.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Cima-Scorecard.pdf", icon: "⛳" },
+        { label: "course rating (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Slope-Rating-QDC.pdf", icon: "📏" },
+      ],
+    },
+    {
+      tid: 478, sexos: ["Rapazes"], ccode: "189", date: "2027-02-01", campo: "Montado",
+      nome: "GJG Lisboa Junior Games 2027", slug: "gjg-lisboa-junior-games-2027-portugal",
+      site: { nome: "Montado", url: "https://www.montadoresort.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Info-Sheet-GJG-Lisboa-Junior-Games-2027.pdf", icon: "📋" },
+        { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Montado-GJG-Lisboa-Junior-Games-2027.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/MHGR_ScoreCard-2026-1.pdf", icon: "⛳" },
+        { label: "course rating homens (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/MHGR-Slope-Mens-1.pdf", icon: "📏" },
+        { label: "course rating senhoras (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/MHGR-Slope-Ladies-1.pdf", icon: "📏" },
+      ],
+      anteriores: [
+        { label: "edição de 2025 (Dolce CampoReal)", url: "https://globaljuniorgolflive.com/tournament/gjg-lisboa-junior-games-2025-portugal/", icon: "🗂️" },
+        { label: "resultados de 2025 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=304", icon: "🗂️" },
+      ],
+    },
+    {
+      tid: 479, sexos: ["Rapazes"], ccode: "189", date: "2027-02-05", campo: "Montado",
+      nome: "GJG Blue Carpet Junior Classics 2027", slug: "gjg-blue-carpet-junior-classics-2027-portugal",
+      site: { nome: "Montado", url: "https://www.montadoresort.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Info-Sheet-GJG-Blue-Carpet-Junior-Classics-2027.pdf", icon: "📋" },
+        { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Montado-GJG-Lisboa-Junior-Games-2027.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/MHGR_ScoreCard-2026.pdf", icon: "⛳" },
+        { label: "course rating homens (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/MHGR-Slope-Mens.pdf", icon: "📏" },
+        { label: "course rating senhoras (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/MHGR-Slope-Ladies.pdf", icon: "📏" },
+      ],
+      anteriores: [
+        { label: "edição de 2026 (Quinta do Peru)", url: "https://globaljuniorgolflive.com/tournament/gjg-blue-carpet-junior-classics-2026-portugal/", icon: "🗂️" },
+        { label: "resultados de 2026 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=368", icon: "🗂️" },
+        { label: "edição de 2025 (Quinta do Peru)", url: "https://globaljuniorgolflive.com/tournament/gjg-blue-carpet-junior-classics-2025-portugal/", icon: "🗂️" },
+        { label: "resultados de 2025 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=305", icon: "🗂️" },
+      ],
+    },
+    {
+      tid: 436, sexos: ["Rapazes", "Raparigas"], ccode: "177", date: "2027-02-09", campo: "Praia d'El-Rey Golf",
+      nome: "GJG Portuguese Juniors International 2027", slug: "gjg-portuguese-juniors-international-2027-portugal",
+      site: { nome: "Praia d'El Rey", url: "https://www.praia-del-rey.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/tournament-Info-Sheet-GJG-Portuguese-Junior-Internationals-2027.pdf", icon: "📋" },
+        { label: "tees (PDF da comissão)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Committee-GJG-Praia-2024-1.pdf", icon: "📐" },
+        { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Packages-Golf_GJG-PDR-FEV27-1.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/scorecard-pdr.pdf", icon: "⛳" },
+        { label: "course rating rapazes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Course-Rating-Praia-Boys.pdf", icon: "📏" },
+        { label: "course rating raparigas (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Course-Rating-Praia-Girls.pdf", icon: "📏" },
+      ],
+      anteriores: [
+        { label: "edição de 2026 (GJG)", url: "https://globaljuniorgolflive.com/tournament/gjg-portuguese-juniors-international-2026-portugal/", icon: "🗂️" },
+        { label: "resultados de 2026 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=356", icon: "🗂️" },
+        { label: "resultados de 2025 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=296", icon: "🗂️" },
+      ],
+    },
+    {
+      tid: 437, sexos: ["Rapazes", "Raparigas"], ccode: "177", date: "2027-02-13", campo: "West Cliffs",
+      nome: "#WeAreGlobalJuniorGolf Open 2027", slug: "weareglobaljuniorgolf-open-2027",
+      site: { nome: "West Cliffs", url: "https://www.westcliffs.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/tournament-Info-Sheet-WeAreGlobalJuniorGolf-Open-2027.pdf", icon: "📋" },
+        { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Packages-Golf_GJG-PDR-FEV27-1.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Scorecard-West-Cliffs-2024.pdf", icon: "⛳" },
+        { label: "course rating (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Course-Rating-Westcliffs.pdf", icon: "📏" },
+      ],
+      anteriores: [
+        { label: "edição de 2026 (GJG)", url: "https://globaljuniorgolflive.com/tournament/weareglobaljuniorgolf-open-2026-portugal/", icon: "🗂️" },
+        { label: "resultados de 2026 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=355", icon: "🗂️" },
+        { label: "resultados de 2025 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=295", icon: "🗂️" },
+      ],
+    },
+    {
+      tid: 438, sexos: ["Rapazes", "Raparigas"], ccode: "152", date: "2027-02-17", campo: "Royal Óbidos",
+      nome: "GJG OoM Junior Open 2027", slug: "gjg-oom-junior-open-2027-portugal",
+      site: { nome: "Royal Óbidos", url: "https://www.royalobidos.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/tournament-info-sheet-2027-Oom-Junior.pdf", icon: "📋" },
+        { label: "hotel e alojamento (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Accomodations-RO-2027.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Royal-Obidos-Scorecard-1.pdf", icon: "⛳" },
+      ],
+      anteriores: [
+        { label: "edição de 2026 (GJG)", url: "https://globaljuniorgolflive.com/tournament/gjg-oom-junior-open-2026-portugal/", icon: "🗂️" },
+        { label: "resultados de 2026 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=361", icon: "🗂️" },
+      ],
+    },
+    {
+      tid: 457, sexos: ["Rapazes", "Raparigas"], ccode: "059", date: "2027-02-26", campo: "Palheiro Golf",
+      nome: "GJG Madeira Juniors International 2027", slug: "gjg-madeira-juniors-international-2027-portugal",
+      site: { nome: "Palheiro Golf", url: "https://palheironatureestate.com/palheiro-golf" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/tournament-Info-Sheet-Madeira-Junior-Internationals-2027-.pdf", icon: "📋" },
+        { label: "hotel (folheto PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/GJG-Palheiro-hotel-flyer.pdf", icon: "🏨" },
+        { label: "scorecard do campo (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Scorecard_Palheiro.pdf", icon: "⛳" },
+      ],
+    },
+    {
+      tid: 459, sexos: [], ccode: "029", date: "2027-03-26", campo: "PGA  Aroeira No.2",
+      nome: "GJG Spring Junior Games 2027", slug: "gjg-spring-junior-games-2027-portugal",
+      site: { nome: "PGA Aroeira", url: "https://pgaaroeira.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Info-sheet_GJG-Sping-Junior-Games-2027.pdf", icon: "📋" },
+        { label: "course rating homens (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/004-2-Aroeira-II_18-BURACOS_BAAV_MMMM_20221205.pdf", icon: "📏" },
+        { label: "course rating senhoras (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/004-2-Aroeira-II_18-BURACOS_AV_FF_20221205.pdf", icon: "📏" },
+      ],
+      anteriores: [
+        { label: "edição de 2026 (GJG)", url: "https://globaljuniorgolflive.com/tournament/gjg-spring-junior-games-2026-portugal/", icon: "🗂️" },
+        { label: "resultados de 2026 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=366", icon: "🗂️" },
+        { label: "resultados de 2025 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=302", icon: "🗂️" },
+      ],
+    },
+    {
+      tid: 460, sexos: [], ccode: "029", date: "2027-03-30", campo: "PGA  Aroeira No.1",
+      nome: "GJG Juniors International 2027", slug: "gjg-juniors-international-2027-portugal",
+      site: { nome: "PGA Aroeira", url: "https://pgaaroeira.com/" },
+      docs: [
+        { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Tournament-GJG-Juniors-International-Info-sheet-2027.pdf", icon: "📋" },
+        { label: "course rating homens (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/004-1-Aroeira-I_18-BURACOS_BAAV_MMMM_20200805.pdf", icon: "📏" },
+        { label: "course rating senhoras (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/004-1-Aroeira-I_18-BURACOS_AV_FF_20200805.pdf", icon: "📏" },
+      ],
+      anteriores: [
+        { label: "edição de 2026 (GJG)", url: "https://globaljuniorgolflive.com/tournament/gjg-juniors-international-2026-portugal/", icon: "🗂️" },
+        { label: "resultados de 2026 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=367", icon: "🗂️" },
+        { label: "resultados de 2025 (GJG)", url: "https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=303", icon: "🗂️" },
+      ],
+    },
+  ]),
 ];
+
+/** Uma prova da Global Junior Golf em Portugal: o que muda de prova para prova. */
+interface ProvaGjg {
+  /** `tournamentid` da GJG (Entry List, live scoring e resultados usam o mesmo). */
+  tid: number;
+  /** Separadores com inscritos; vazio = uma carta sem sexo até haver nomes. */
+  sexos: ("Rapazes" | "Raparigas")[];
+  ccode: string;
+  /** 1.ª volta (YYYY-MM-DD). */
+  date: string;
+  campo: string;
+  nome: string;
+  /** Endereço da prova em globaljuniorgolflive.com/tournament/{slug}/. */
+  slug: string;
+  site: { nome: string; url: string };
+  /** PDFs da página da prova (info sheet, tees, hotel, scorecard, course rating). */
+  docs: NonNullable<FeaturedTournament["extraLinks"]>;
+  /** Edições anteriores (página e resultados na GJG). */
+  anteriores?: NonNullable<FeaturedTournament["extraLinks"]>;
+}
+
+/** As entradas das provas GJG em Portugal: uma por sexo com inscritos (tcode 9 + tid + 1/2),
+ *  ou uma sem sexo (… + 0) enquanto a Entry List está vazia. */
+function gjgEmPortugal(provas: ProvaGjg[]): FeaturedTournament[] {
+  return provas.flatMap((p) => (p.sexos.length ? p.sexos : [null]).map((sexo): FeaturedTournament => ({
+    ccode: p.ccode,
+    tcode: `9${p.tid}${sexo === "Rapazes" ? 1 : sexo === "Raparigas" ? 2 : 0}`,
+    // Nomes diferentes de propósito (nome + data + campo iguais fundem-se); o «- Rapazes» sai
+    // do nome da carta.
+    name: sexo ? `${p.nome} - ${sexo}` : p.nome,
+    ...(sexo ? { tabLabel: sexo } : {}),
+    escalao: "Sub 14-23",
+    date: p.date,
+    campo: p.campo,
+    rounds: 3,
+    extraLinks: linksGjg(p),
+    circuito: "GJG",
+    live: false,
+    semLinksFpg: true,
+    hcpActual: true,
+  })));
+}
+
+/** Todos os links de uma prova da Global Junior Golf (Mariana, 02/12/2026: «todas as páginas
+ *  devem ter o máximo de links possíveis para toda a info que existe»). O 1.º é o que o 🔗 da
+ *  carta abre. As Entry Lists e os resultados ao vivo usam o `tournamentid` da edição (a página
+ *  da prova ainda aponta o «Live Scoring» para o da edição anterior). Todos conferidos a
+ *  09/12/2026 (respondem; os PDFs são PDFs). As provas GJG não estão no calendário da FPG. */
+function linksGjg(p: ProvaGjg): NonNullable<FeaturedTournament["extraLinks"]> {
+  const GJG = "https://globaljuniorgolflive.com";
+  return [
+    { label: "página do torneio (Global Junior Golf)", url: `${GJG}/tournament/${p.slug}/`, icon: "🏌️" },
+    // Sem `gender` a GJG mostra só os rapazes: uma lista por sexo (conferido a 09/12/2026).
+    { label: "Entry List rapazes (GJG)", url: `${GJG}/gjgdb/2021entryList.php?tournamentid=${p.tid}&gender=1`, icon: "📝" },
+    { label: "Entry List raparigas (GJG)", url: `${GJG}/gjgdb/2021entryList.php?tournamentid=${p.tid}&gender=2`, icon: "📝" },
+    { label: "resultados ao vivo (GJG)", url: `${GJG}/gjgdb/2021liveScoringresponsive.php?tournamentid=${p.tid}`, icon: "📊" },
+    ...p.docs,
+    { label: "inscrição (conta de jogador GJG)", url: "https://ssl.globaljuniorgolf.com/frames/player_add.php?header=1&lang=en", icon: "🛒" },
+    { label: "regras do circuito (GJG Tour Rules)", url: `${GJG}/tournaments/tour-rules/`, icon: "📜" },
+    { label: "condições de cancelamento (GJG)", url: "https://payment.globaljuniorgolf.com/general-terms-and-conditions/", icon: "↩️" },
+    { label: `site do campo (${p.site.nome})`, url: p.site.url, icon: "⛳" },
+    ...(p.anteriores ?? []),
+    { label: "Order of Merit (GJG)", url: `${GJG}/tournaments/order-of-merit/`, icon: "📈" },
+    { label: "calendário do circuito (GJG)", url: `${GJG}/tournaments/`, icon: "🗓️" },
+  ];
+}
 
 /** Todos os links de uma prova do Portugal Junior Tour — o que o site do PJT e o
  *  calendário da FPG têm (Mariana, 02/12/2026: «todas as páginas devem ter o máximo de

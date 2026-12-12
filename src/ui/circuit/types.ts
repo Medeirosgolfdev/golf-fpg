@@ -445,6 +445,11 @@ export interface CircuitConfig {
   seasonKey?: (entry: CircuitEntry) => string | null;
   /** Rótulo da tab "Época" (default "Época"). */
   seasonTabLabel?: string;
+  /** «Época» própria (10/12/2026; era da capacidade `ranking`): quando devolve
+   *  conteúdo, substitui a lista das etapas — o Drive põe aqui a grelha jogador ×
+   *  etapa. `entries` = as etapas da época do torneio aberto; `division` = o
+   *  escalão/divisão aberto (rótulo). */
+  seasonRender?: (ctx: { entries: CircuitEntry[]; division?: string | null }) => React.ReactNode | null;
 
   /** Escalão correspondente noutra edição, para «Edições anteriores» — substitui
    *  o `matchDivision` partilhado (a /uskids não aceita o ±1 ano dele). */
@@ -461,6 +466,10 @@ export interface CircuitConfig {
   /** Ordem da barra lateral: "desc" (mais recente primeiro, default) ou "asc"
    *  (o mais próximo primeiro — torneios por disputar). */
   sidebarOrder?: "asc" | "desc";
+  /** Entradas que o shell nunca abre por omissão (ao aterrar sem torneio no URL).
+   *  No «Todos» da /FPG, as provas do Drive: abrem no separador Drive, e abrir uma
+   *  por ser a mais recente levava a /FPG para lá sozinha (10/12/2026). */
+  foraDoDefault?: (e: CircuitEntry) => boolean;
   /** Séries (grouping "series-year") com a ordem ao contrário da `sidebarOrder`
    *  — ex.: no Kids 2 os «Próximos» do mais próximo para o mais longe e os
    *  passados do mais recente para trás. */

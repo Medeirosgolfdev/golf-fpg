@@ -58,7 +58,7 @@ export const CAL_DEFS: CalDef[] = [
   // ── FPG — os tipos do Calendário Geral da FPG (um tom de magenta cada) ──
   { id: "fpg_cn",         name: "Campeonatos Nacionais",   group: "FPG" },
   { id: "fpg_torneios",   name: "Ranking Nacional",        group: "FPG" },
-  { id: "fpg_aquapor",    name: "Circuito Portugal Golf (ex-AQUAPOR)", group: "FPG" },
+  { id: "fpg_aquapor",    name: "Circuito AQUAPOR (2026)", group: "FPG" },
   { id: "fpg_intl",       name: "Internacionais FPG",      group: "FPG" },
   { id: "fpg_midam",      name: "Circuito Mid-Amateur & Sénior", group: "FPG" },
 
@@ -68,7 +68,10 @@ export const CAL_DEFS: CalDef[] = [
   { id: "dest_pja",       name: "PJA Tour",                group: "DESTAQUE" },
   { id: "dest_intl",      name: "Internacionais",          group: "DESTAQUE" },
   { id: "dest_nac_jr",    name: "Nacional Sub14&18",       group: "DESTAQUE" },
-  { id: "dest_bjgt",      name: "BJGT",                    group: "DESTAQUE" },
+  // Circuito Portugal Golf 2027 (ex-AQUAPOR): o Manuel vai jogá-lo — inscrito no 1.º a
+  // 10/12/2026 (ela: «dizem que será daqui que será escolhida a selecção nacional»).
+  { id: "dest_cpg",       name: "Circuito Portugal Golf",  group: "DESTAQUE" },
+  { id: "dest_bjgt",     name: "BJGT",                    group: "DESTAQUE" },
   { id: "dest_uskids_tbc",name: "US Kids (a confirmar)",   group: "DESTAQUE" },
   // Cor própria (laranja), fora da rampa vermelha: o vermelho é das provas em
   // que ele vai jogar; o PJT é um circuito a considerar (pedido dela, 30/11/2026).
@@ -289,19 +292,27 @@ export const EVENTS: CalEvent[] = [
   ev("drive_tour", "4º Torneio Drive Tour Tejo",  new Date(2026,3,12), "Lisbon SC",      "Strokeplay e Medal"),
   // Final Nacional
   ev("drive_final", "Final Drive Tour",            new Date(2026,10,7), "Oeiras Green Valley (Lisboa)", "Strokeplay e Medal", new Date(2026,10,8)),
-  // 2027 — competicoes.fpg.pt, categoria Drive Tour (API lida a 30/11/2026).
-  // Ainda sem o Drive Tour Madeira nem a Final. Títulos como na FPG (os slugs
-  // de alguns dizem outra região — vale o título).
+  // 2027 — competicoes.fpg.pt, categoria Drive Tour (API lida a 30/11/2026), mais o que o
+  // Calendário Geral FPG 2027 de 09/12/2026 acrescentou (1.º Sul, 1.º Norte, 4.º Sul, 4.º Norte,
+  // 5.º Norte e a Final; campos «TBC» ditos assim). Os três 4.ºs estão marcados «*WAGR».
+  // Ainda sem data: 6.º Sul (Amendoeira, TBC) e os 4 da Madeira e da Terceira. Títulos como na
+  // FPG (os slugs de alguns dizem outra região — vale o título).
+  ev("drive_tour", "1º Torneio Drive Tour Sul",   new Date(2027,0,16), "Vilamoura (TBC)",     "Strokeplay e Medal"),
   ev("drive_tour", "1º Torneio Drive Tour Tejo",  new Date(2027,0,17), "Montado Golf Resort", "Strokeplay e Medal"),
+  ev("drive_tour", "1º Torneio Drive Tour Norte", new Date(2027,0,17), "Oporto GC (TBC)",     "Strokeplay e Medal"),
   ev("drive_tour", "2º Torneio Drive Tour Sul",   new Date(2027,1,6),  "Quinta do Vale",      "Strokeplay e Medal"),
   ev("drive_tour", "2º Torneio Drive Tour Tejo",  new Date(2027,2,7),  "Oeiras Green Valley", "Strokeplay e Medal"),
   ev("drive_tour", "3º Torneio Drive Tour Sul",   new Date(2027,2,27), "Penina Resort Course", "Strokeplay e Medal"),
   ev("drive_tour", "2º Torneio Drive Tour Norte", new Date(2027,2,30), "CG Miramar",          "Strokeplay e Medal"),
   ev("drive_tour", "3º Torneio Drive Tour Tejo",  new Date(2027,3,3),  "Dolce Campo Real",    "Strokeplay e Medal", new Date(2027,3,4)),
   ev("drive_tour", "3º Torneio Drive Tour Norte", new Date(2027,3,3),  "Vidago Palace",       "Strokeplay e Medal", new Date(2027,3,4)),
-  ev("drive_tour", "4º Torneio Drive Tour Tejo",  new Date(2027,5,4),  "Oeiras Green Valley", "Strokeplay e Medal", new Date(2027,5,6)),
+  ev("drive_tour", "4º Torneio Drive Tour Sul",   new Date(2027,5,4),  "Vilamoura (TBC)",     "Strokeplay e Medal · WAGR", new Date(2027,5,6)),
+  ev("drive_tour", "4º Torneio Drive Tour Tejo",  new Date(2027,5,4),  "Oeiras Green Valley", "Strokeplay e Medal · WAGR", new Date(2027,5,6)),
+  ev("drive_tour", "4º Torneio Drive Tour Norte", new Date(2027,5,4),  "Vale Pisão (TBC)",    "Strokeplay e Medal · WAGR", new Date(2027,5,6)),
   ev("drive_tour", "5º Torneio Drive Tour Sul",   new Date(2027,7,4),  "Boavista",            "Strokeplay e Medal", new Date(2027,7,5)),
   ev("drive_tour", "5º Torneio Drive Tour Tejo",  new Date(2027,8,3),  "Quinta do Peru",      "Strokeplay e Medal", new Date(2027,8,4)),
+  ev("drive_tour", "5º Torneio Drive Tour Norte", new Date(2027,8,25), "Amarante (TBC)",      "Strokeplay e Medal", new Date(2027,8,26)),
+  ev("drive_final", "Final Drive Tour",           new Date(2027,9,23), "Oeiras Green Valley", "Strokeplay e Medal", new Date(2027,9,24)),
 
   /* ══════════════════════════════════════
      DRIVE TOUR MADEIRA — esmeralda
@@ -324,14 +335,8 @@ export const EVENTS: CalEvent[] = [
   // "7o-…-belas-cc" mas os títulos são agora 5º e 6º. O circuito tem 6 provas.
   ev("fpg_aquapor", "5º Torneio do Circuito AQUAPOR",  new Date(2026,9,17), "Estela",              "Strokeplay", new Date(2026,9,18)),
   ev("fpg_aquapor", "6º Torneio do Circuito AQUAPOR",  new Date(2026,10,14),"Belas CC",            "Strokeplay", new Date(2026,10,15)),
-  // 2027 — Calendário Geral FPG 2027 (PDF actualizado a 17/11/2026): o circuito
-  // passa a chamar-se «Circuito Portugal Golf» e o 1º foi para 9–10 Jan.
-  ev("fpg_aquapor", "1º Torneio do Circuito Portugal Golf", new Date(2027,0,9),  "Morgado do Reguengo", "Strokeplay", new Date(2027,0,10)),
-  ev("fpg_aquapor", "2º Torneio do Circuito Portugal Golf", new Date(2027,1,20), "Quinta do Peru",      "Strokeplay", new Date(2027,1,21)),
-  ev("fpg_aquapor", "3º Torneio do Circuito Portugal Golf", new Date(2027,3,17), "Oporto GC",           "Strokeplay", new Date(2027,3,18)),
-  ev("fpg_aquapor", "4º Torneio do Circuito Portugal Golf", new Date(2027,4,8),  "Vidago Palace",       "Strokeplay", new Date(2027,4,9)),
-  ev("fpg_aquapor", "5º Torneio do Circuito Portugal Golf", new Date(2027,6,13), "Penina",              "Strokeplay", new Date(2027,6,14)),
-  ev("fpg_aquapor", "6º Torneio do Circuito Portugal Golf", new Date(2027,10,20),"Belas CC",            "Strokeplay", new Date(2027,10,21)),
+  // 2027: o circuito passa a chamar-se «Circuito Portugal Golf» e o Manuel vai jogá-lo
+  // — as provas estão no DESTAQUE («dest_cpg»), mais abaixo (10/12/2026).
 
   /* ══════════════════════════════════════
      FPG — Torneios do Ranking Nacional
@@ -394,10 +399,8 @@ export const EVENTS: CalEvent[] = [
   ev("dest_intl", "3rd Portuguese International U14 Championship",     new Date(2027,11,3), "TBA",                         "Strokeplay", new Date(2027,11,5)),
   ev("dest_intl", "Greatgolf Junior Open — Luis Figo Foundation",      new Date(2026,1,15), "Vilamoura",                   "Strokeplay", new Date(2026,1,17)),
   ev("dest_intl", "World Kids Golf 2026 by Amendoeira",                new Date(2026,6,29), "Amendoeira",                  "3R Strokeplay (jantar de encerramento)", new Date(2026,6,31)),
-  // Junior World (San Diego, 12–15/07/2027): Portugal não tem qualifier na lista
-  // do JWGC → candidatura directa online nesta janela (juniorworldgolf.com, lido a 08/12/2026).
-  { ...ev("dest_intl", "Inscrições Junior World 2027 (San Diego)",      new Date(2027,1,10), "Online — juniorworldgolf.com", "Candidatura", new Date(2027,2,15)),
-    note: "Portugal não tem qualifier: candidatura directa online até 15/03/2027" },
+  // As inscrições do Junior World 2027 (10/02–15/03) estão só no Google Calendar dela
+  // (KIDS - ESCOLA), não aqui — pedido dela a 10/12/2026: «isto é para estar só no calendário do google».
 
   /* ══════════════════════════════════════
      Global Junior Golf Tour — provas em Portugal, 2027 (cor própria).
@@ -424,6 +427,21 @@ export const EVENTS: CalEvent[] = [
   // 2027 — Calendário Geral FPG 2027 (PDF de 17/11/2026: Jovens em Tróia).
   ev("dest_nac_jr", "Camp. Nacional Clubes Sub14 & 18",  new Date(2027,2,23), "Montado", "Strokeplay", new Date(2027,2,25)),
   ev("dest_nac_jr", "Camp. Nacional de Jovens",          new Date(2027,3,30), "Tróia",   "Strokeplay", new Date(2027,4,2)),
+
+  /* ══════════════════════════════════════
+     DESTAQUE — Circuito Portugal Golf 2027 (ex-AQUAPOR)
+     Datas do Calendário Geral FPG 2027 (PDF de 17/11/2026). O 1.º pelos Termos de
+     Competição de 07/12/2026 (Golfe\Arquivo_GOLF\2027): Sub 14 rapazes 5760 m,
+     36 buracos, sem caddies; a Final («finalíssima») é no Belas a 20–21/11/2027.
+     ══════════════════════════════════════ */
+  { ...ev("dest_cpg", "1º Torneio do Circuito Portugal Golf", new Date(2027,0,9),  "Morgado do Reguengo", "Strokeplay · 36 buracos", new Date(2027,0,10)),
+    note: "Inscrito a 10/12/2026 (Sub 14, VAC-F 77,6). Pagar 35 € por Multibanco entre as 12:00 de 4/01 e as 12:00 de 6/01 (my.fpg.pt → Documentos → Docum. Pagamentos), senão a inscrição é cancelada. Sub 14: 5760 m, sem caddies" },
+  ev("dest_cpg", "2º Torneio do Circuito Portugal Golf", new Date(2027,1,20), "Quinta do Peru",      "Strokeplay", new Date(2027,1,21)),
+  ev("dest_cpg", "3º Torneio do Circuito Portugal Golf", new Date(2027,3,17), "Oporto GC",           "Strokeplay", new Date(2027,3,18)),
+  ev("dest_cpg", "4º Torneio do Circuito Portugal Golf", new Date(2027,4,8),  "Vidago Palace",       "Strokeplay", new Date(2027,4,9)),
+  ev("dest_cpg", "5º Torneio do Circuito Portugal Golf", new Date(2027,6,13), "Penina",              "Strokeplay", new Date(2027,6,14)),
+  { ...ev("dest_cpg", "6º Torneio do Circuito Portugal Golf", new Date(2027,10,20),"Belas CC",            "Strokeplay", new Date(2027,10,21)),
+    note: "É a Final do circuito: só os 6 primeiros rapazes Sub 14 do ranking (Termos do 1.º torneio)" },
 
   /* ══════════════════════════════════════
      DESTAQUE — US Kids International (rosa)
@@ -501,6 +519,8 @@ export const EVENTS: CalEvent[] = [
      ⛳ CAMPO / TREINO
      ══════════════════════════════════════ */
   ev("treino", "Mypro Golf Algarve — Campo de Golf",          new Date(2026,2,28), "Algarve",     "", new Date(2026,3,4)),
+  // Páscoa de 2027 — pedido dela a 10/12/2026 («Easter Camp - Quinta do Lago | 27 March–3 April 2027»).
+  ev("treino", "Easter Camp — Quinta do Lago",                new Date(2027,2,27), "Quinta do Lago", "", new Date(2027,3,3)),
   ev("treino", "Volta de treino — Venice Open 2026",          new Date(2026,7,12), "Venice (IT)", ""),
   ev("treino", "Volta de treino — X Miramar Open U25",        new Date(2026,7,18), "CG Miramar",  ""),
   ev("colonias", "Aranhiços 1 — Colónia",                     new Date(2026,6,17), "",            "", new Date(2026,6,26)),

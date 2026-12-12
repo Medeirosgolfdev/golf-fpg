@@ -26,7 +26,7 @@ import { PillBadge, EscPill } from "../ui/PillBadge";
 import ExtLink from "../ui/ExternalLink";
 import { useSort, compareNullsLast, compareTextNullsLast } from "../hooks/useSort";
 import SortableHdr from "../ui/SortableHdr";
-import { cachedFetchJson, memoAsync } from "../data/fetchCache";
+import { useCoursePlayerMeta } from "../hooks/useCoursePlayerMeta";
 import { isTournamentCourse } from "../constants/tournamentCourses";
 import { MANUEL_FED } from "../constants/manuel";
 import { calcSD, round1 } from "../utils/whsCalc";
@@ -46,23 +46,7 @@ import { toggleSet, somaDe } from "../utils/mathUtils";
 import { compareNomeCampo } from "../utils/nomeCampo";
 
 import ToPar from "../ui/ToPar";
-/* Mapa fed-code → nome para jogadores que não estão em players.json.
-   Gerado por scripts/build-course-player-names.js a partir de federados.json.
-   Carregado uma única vez ao nível do módulo. */
-type CoursePlayerMeta = {
-  names: Record<string, string>;
-  dob: Record<string, string>;   // fed → "YYYY-MM-DD"
-  sex: Record<string, "M" | "F">;
-};
-const EMPTY_META: CoursePlayerMeta = { names: {}, dob: {}, sex: {} };
-let _coursePlayerMeta: CoursePlayerMeta | null = null;
-/** Uma carga por sessão, pelo `memoAsync`: se o pedido falhar entrega-se o vazio mas NÃO fica
- *  guardado — a vez seguinte tenta outra vez (antes, um 502 passageiro ficava como «sem nomes»). */
-const loadCoursePlayerMeta = memoAsync(async (): Promise<CoursePlayerMeta> => {
-  const d = await cachedFetchJson<Partial<CoursePlayerMeta>>("/data/course-player-names.json");
-  _coursePlayerMeta = { names: d?.names ?? {}, dob: d?.dob ?? {}, sex: (d?.sex as CoursePlayerMeta["sex"]) ?? {} };
-  return _coursePlayerMeta;
-}, { fallback: () => EMPTY_META });
+
 
 
 
@@ -693,16 +677,6 @@ function PlayersTable({ entries, title, onSelectPlayer, bare }: { entries: Playe
   );
 }
 
-/* Hook partilhado: carrega o meta dos jogadores (nome + dob + sexo). */
-function useCoursePlayerMeta(): CoursePlayerMeta {
-  const [meta, setMeta] = useState<CoursePlayerMeta>(_coursePlayerMeta ?? EMPTY_META);
-  useEffect(() => {
-    let alive = true;
-    loadCoursePlayerMeta().then((m) => { if (alive) setMeta(m); });
-    return () => { alive = false; };
-  }, []);
-  return meta;
-}
 function useCoursePlayerNames(): Record<string, string> {
   return useCoursePlayerMeta().names;
 }

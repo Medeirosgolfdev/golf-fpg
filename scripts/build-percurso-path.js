@@ -87,7 +87,8 @@ const CIRCUITS = [
   // o "Miramar Internacional Open (sub10)" e o "Torneio Internacional Juvenil
   // Sub12" entravam aqui como se fossem Campeonatos Nacionais.
   { lab: "Camp. Nacional Sub-10/12", re: /\bnacional.*sub ?1[02]\b|sub ?1[02].*\bnacional/ },
-  { lab: "Circuito Aquapor", re: /aquapor|aquap\b/ },
+  // O Circuito Portugal Golf é o antigo AQUAPOR (nome novo da FPG em 2027).
+  { lab: "Circuito Aquapor", re: /aquapor|aquap\b|circuito portugal golf/ },
   { lab: "Taça Kendall", re: /kendall/ },
   // ⚠ "miramar" sozinho apanhava os torneios do CLUBE (Taça Praia de Miramar,
   // Escola de Golfe, Spring Cup) — 90 provas de 1 volta que afundavam o % de
