@@ -454,6 +454,9 @@ export default function CalendarioPage() {
 
 function CalendarioContent({ players }: { players?: PlayersDb }) {
   const [currentMonth, setCurrentMonth] = useState(() => {
+    // `?mes=2027-02` (o link das provas da /provas): abre nesse mês.
+    const m = /^(\d{4})-(\d{2})$/.exec(new URLSearchParams(window.location.search).get("mes") || "");
+    if (m) { const i = miDe(new Date(Number(m[1]), Number(m[2]) - 1, 1)); if (i >= 0 && i <= MI_MAX) return i; }
     const now = new Date();
     return now.getFullYear() >= ANO_BASE ? miDe(now) : 0;
   });

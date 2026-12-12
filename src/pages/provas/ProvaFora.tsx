@@ -6,8 +6,8 @@
  */
 import SectionTitle from "../../ui/SectionTitle";
 import ExtLink from "../../ui/ExternalLink";
-import { fmtToPar } from "../../utils/format";
-import { textoWagrFora, type DistanciaFora, type Fora, type HistoricoFora, type PortuguesFora } from "../../data/provas/provasModel";
+import { fmtSD, fmtToPar } from "../../utils/format";
+import { sdDoPar, textoWagrFora, type DistanciaFora, type Fora, type HistoricoFora, type PortuguesFora } from "../../data/provas/provasModel";
 import { TabelaOrd } from "./pecas";
 
 /** No cartão fechado: o escalão do Manuel em 2027 e a distância de referência. */
@@ -24,6 +24,8 @@ export function ForaResumo({ f }: { f: Fora }) {
 export function ForaAnalise({ f, comDatas }: { f: Fora; comDatas: boolean }) {
   const pts = f.portugueses.filter((x): x is PortuguesFora => typeof x !== "string");
   const ptsTxt = f.portugueses.filter((x): x is string => typeof x === "string");
+  const dRef = f.ref ? f.distancias.find((d) => d.ano === f.ref!.ano && d.metros === f.ref!.metros && d.escalao === f.ref!.escalao) : null;
+  const sdRef = f.ref ? sdDoPar(f.ref.par, dRef?.cr, dRef?.slope) : null;
   return (
     <>
       <SectionTitle size="sm" as="h4" icon="🌍" sub={f.pais}>Da pesquisa dos internacionais</SectionTitle>
@@ -32,7 +34,8 @@ export function ForaAnalise({ f, comDatas }: { f: Fora; comDatas: boolean }) {
         {comDatas && f.datasTexto && <><dt>Datas</dt><dd>{f.datasTexto}</dd></>}
         <dt>Campo</dt><dd>{f.campoTexto}</dd>
         <dt>Manuel em 2027</dt><dd>{f.esc}{f.escNota && <span className="muted"> — {f.escNota}</span>}</dd>
-        {f.ref && <><dt>Distância de referência</dt><dd>{f.ref.metros} m{f.ref.par ? ", par " + f.ref.par : ""} — {f.ref.escalao}, {f.ref.ano}{!f.ref.doEscalao && <span className="muted"> (quadro geral: não há o escalão dele)</span>}</dd></>}
+        {f.ref && <><dt>Distância de referência</dt><dd>{f.ref.metros} m{f.ref.par ? ", par " + f.ref.par : ""} — {f.ref.escalao}, {f.ref.ano}{!f.ref.doEscalao && <span className="muted"> (quadro geral: não há o escalão dele)</span>}
+          {sdRef != null && <span className="muted" title="SD de quem faz o par nesse tee (rating de homens)"> · SD do par {fmtSD(sdRef)}</span>}</dd></>}
         {f.wagr && <><dt>WAGR</dt><dd><ExtLink href={"https://www.wagr.com/events/x-" + f.wagr.id}>{textoWagrFora(f.wagr)} ↗</ExtLink> <span className="muted">· {f.wagr.jogadores} jogadores do ranking</span></dd></>}
         {f.notas && <><dt>Notas</dt><dd>{f.notas}</dd></>}
       </dl>
@@ -46,6 +49,7 @@ export function ForaAnalise({ f, comDatas }: { f: Fora; comDatas: boolean }) {
           { k: "par", h: "Par", r: true, cell: (d) => d.par ?? "" },
           { k: "cr", h: "CR", r: true, cell: (d) => d.cr ?? "" },
           { k: "slope", h: "Slope", r: true, cell: (d) => d.slope ?? "" },
+          { k: "sdPar", h: "SD do par", r: true, title: "SD de quem faz o par (só com CR e Slope)", ordena: false, cell: (d) => { const x = sdDoPar(d.par, d.cr, d.slope); return x == null ? "" : fmtSD(x); } },
           { k: "campo", h: "Campo", cell: (d) => d.campo },
           { k: "fonte", h: "Fonte", ordena: false, td: () => "pv-quebra muted", cell: (d) => d.fonte },
         ]} />

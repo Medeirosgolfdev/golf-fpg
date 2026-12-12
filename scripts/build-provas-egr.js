@@ -21,6 +21,7 @@ const path = require("path");
 const fs = require("fs");
 const { writeJsonGuarded } = require("./lib/shrink-guard.js");
 const { aplicarPesquisa } = require("./lib/provas-pesquisa.cjs");
+const { majorDaProva } = require("./lib/provas-no-site.cjs");
 
 const DATA = path.join(__dirname, "..", "public", "data");
 const OUT_FILE = path.join(DATA, "provas-egr-2027.json");
@@ -66,6 +67,10 @@ function mesmaProva(nomeEgr, x) {
   return comuns.length >= 2 || (a.size === 1 && curto.size === 1 && curto.has([...a][0]));
 }
 
+/** Provas do EGR cujo nome só tem palavras comuns e por isso não se juntam sozinhas à que já está
+ *  na /provas: escritas à mão (nome no EGR → id), e só valem com a data a ±10 dias. */
+const MESMAS = [[/^World Junior Golf Championship$/i, "intl-daily-mail-wjgc-bjgt"]];
+
 const ESC_EGR = { U10: "sub12", U12: "sub12", U14: "sub14", U15: "sub16", U16: "sub16", U18: "sub18" };
 
 function main() {
@@ -84,6 +89,7 @@ function main() {
     if (!grupos.has(k)) grupos.set(k, []);
     grupos.get(k).push(e);
   }
+  const catalogo = JSON.parse(fs.readFileSync(path.join(DATA, "major-catalog.json"), "utf8")).entries;
   const provas = [], juntar = [];
   for (const qs of grupos.values()) {
     qs.sort((a, b) => (a.ageNum || 99) - (b.ageNum || 99) || String(a.sex).localeCompare(String(b.sex)));
@@ -97,9 +103,19 @@ function main() {
     }));
     const egr = { ano: ANO, ini: e0.startDate, fim, campo: e0.venue, pais: e0.country, quadros };
     const aprox = addDias(e0.startDate, 364); // o mesmo dia da semana, um ano depois
-    const igual = existentes.find((x) => Math.abs(difDias(x.data, aprox)) <= 10 && mesmaProva(nome, x));
+    const aMao = (MESMAS.find(([re]) => re.test(nome)) || [])[1];
+    const igual = existentes.find((x) => Math.abs(difDias(x.data, aprox)) <= 10 && (aMao ? x.id === aMao : mesmaProva(nome, x)));
     const sexos = [...new Set(quadros.map((q) => q.sexo).filter(Boolean))];
-    if (igual) { juntar.push({ id: igual.id, egr, sexos: sexos.length ? sexos : null }); continue; }
+    if (igual) {
+      // A mesma prova em dois campos (o WJGC: Alferini e Flamingos): os quadros somam-se numa só entrada.
+      const ja = juntar.find((j) => j.id === igual.id);
+      if (ja) {
+        ja.egr.quadros.push(...quadros);
+        if (egr.campo && !String(ja.egr.campo).includes(egr.campo)) ja.egr.campo = ja.egr.campo + " · " + egr.campo;
+        ja.sexos = [...new Set([...(ja.sexos || []), ...sexos])];
+      } else juntar.push({ id: igual.id, egr, sexos: sexos.length ? sexos : null });
+      continue;
+    }
     provas.push({
       id: "egr-" + slug(nome) + "-" + e0.startDate.slice(5), circ: "egr", nome,
       wagr: false, wagrFonte: null, wagr2026: null,
@@ -111,7 +127,7 @@ function main() {
       regras: null, condicoesFicha: null, aviso: null, marcas: null, marcasFonte: null, marcasFonteCurta: null, anterior: null, aoVivo: null,
       semDatas: true, dataAprox: aprox, datasVarias: false,
       sexos: sexos.length ? sexos : null, escsEgr: [...new Set(quadros.map((q) => ESC_EGR[q.idade]).filter(Boolean))],
-      egr,
+      egr, major: majorDaProva(nome, catalogo),
     });
   }
   const idsVistos = new Set();

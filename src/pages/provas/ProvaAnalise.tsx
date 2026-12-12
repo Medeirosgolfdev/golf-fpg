@@ -13,7 +13,7 @@ import { fmtDateSpan, fmtDateTime, fmtSD } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
   ESC, MIN_VOLTAS, atacarDefender, diasDaSemana, escolhidos, estadoRes, faltaAoGreen, fmtNum, fmtTP, marcaDe,
-  edicao2026, marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, quadroDeInscricao, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
+  edicao2026, nosMesmosDias, marcasProvaveis, metrosDaMarca, notaWAGR, precoDe, quadroDeInscricao, resumoDistancias, teeDoCampo, textoNoves, umaVoltaAoDomingo,
   type AbaCampo, type Campo, type EscId, type JogadorPja, type LinhaRes, type Prova, type Referencia,
   type ResultadosProva, type TeeCampo,
 } from "../../data/provas/provasModel";
@@ -21,14 +21,17 @@ import { EscP, Links, Lnk, MarcaP, NoveP, TabelaOrd, VoltasPill, WagrProva } fro
 import CopiarLink from "./CopiarLink";
 import { ForaAnalise } from "./ProvaFora";
 import { EgrAnalise } from "./ProvaEgr";
+import { noCalendario } from "./noCalendario";
 
 /** «englandgolf.org» de um endereço (para dizer onde se leu). */
 const dominio = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; } };
 
 export interface CalcDrive { drive: string; segunda: string; setDrive: (v: string) => void; setSegunda: (v: string) => void }
 
-export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setAba, marca, setMarca, calc }: {
+export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setAba, marca, setMarca, calc, todas, circuitos, irPara }: {
   p: Prova; campo: Campo | null; ano: number; escs: EscId[]; res: ResultadosProva | null; hoje: string;
+  /** Todas as provas (para as que calham nos mesmos dias), os nomes dos circuitos e como abrir outra. */
+  todas: Prova[]; circuitos: Record<string, { nome: string }>; irPara: (id: string) => void;
   aba: AbaCampo; setAba: (a: AbaCampo) => void; marca: string | null; setMarca: (m: string) => void; calc: CalcDrive;
 }) {
   const links = [<Lnk key="p" url={p.link}>{p.linkRotulo || "Página da prova"}</Lnk>];
@@ -36,6 +39,11 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
   else links.push(<span key="r"><span className="muted">Regulamento de {ano} por publicar</span>{p.refRegulamento && <> <Lnk url={p.refRegulamento.url}>{p.refRegulamento.rotulo}</Lnk></>}</span>);
   for (const q of p.inscritos?.quadros || []) links.push(<Link key={q.tkey} to={"/FPG/torneio/" + q.tkey}>📝 {p.inscritos!.quadros.length > 1 ? quadroDeInscricao(q.nome) + ": " : ""}{q.n} inscritos</Link>);
   for (const l of p.links || []) links.push(<Lnk key={l.url} url={l.url}>{l.rotulo}</Lnk>);
+  // No site: a prova na /major (edições anteriores, Scorecards e o Scout com os rivais do Kids 2) e no calendário.
+  if (p.major) links.push(<Link key="mj" to={"/major/" + p.major.source + "/" + p.major.ano} title={p.major.nome + (p.major.edicoes > 1 ? " — " + p.major.edicoes + " edições no site" : "")}>
+    🏆 Na /major: edição de {p.major.ano}{p.major.edicoes > 1 ? ", edições e Scorecards anteriores" : ""}, Scout dos rivais</Link>);
+  if (noCalendario(p)) links.push(<Link key="cal" to={"/calendario?mes=" + p.ini!.slice(0, 7)}>📆 No calendário do site</Link>);
+  const mesmos = nosMesmosDias(p, todas);
   links.push(<CopiarLink key="c" texto="🔗 Copiar o link desta prova" className="pv-copiar-prova" />);
 
   const e26 = edicao2026(p);
@@ -75,6 +83,15 @@ export default function ProvaAnalise({ p, campo, ano, escs, res, hoje, aba, setA
       {info.length > 0 && <dl className="pv-info">{info.map(([k, v]) => <div key={k} className="u-d-contents"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
       {!!p.regras?.length && <ul className="pv-regras">{p.regras.map((r, i) => <li key={i}>{r}</li>)}</ul>}
       {p.condicoesFicha && <details className="pv-det"><summary>Condições da ficha da prova</summary><p>{p.condicoesFicha}</p></details>}
+      {mesmos.length > 0 && <>
+        <SectionTitle size="sm" as="h4" icon="⚠️" sub={mesmos.length + (mesmos.length === 1 ? " prova" : " provas") + " — não dá para jogar as duas"}>Nos mesmos dias</SectionTitle>
+        <TabelaOrd<Prova> rows={mesmos} def="ini" extra="dt-compact" cols={[
+          { k: "ini", h: "Datas", cell: (o) => fmtDateSpan(o.ini!, o.fim || o.ini!) },
+          { k: "nome", h: "Prova", cell: (o) => <button type="button" className="pv-ir" onClick={() => irPara(o.id)}>{o.nome}</button> },
+          { k: "circ", h: "Circuito", cell: (o) => <span className="muted">{circuitos[o.circ]?.nome ?? o.circ}</span> },
+          { k: "local", h: "Local", td: () => "pv-quebra", cell: (o) => <span className="muted">{o.local}{o.regiao ? " · " + o.regiao : ""}</span> },
+        ]} />
+      </>}
       {!soFicha && <Distancias p={p} campo={campo} escs={escs} />}
       {soFicha ? null : campo
         ? <SecaoCampo p={p} campo={campo} escs={escs} aba={aba} setAba={setAba} marca={marca} setMarca={setMarca} calc={calc} />

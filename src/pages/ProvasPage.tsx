@@ -21,7 +21,7 @@ import {
   ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco, semData2027,
   juntarInternacionais, juntarEgr, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
 } from "../data/provas/provasModel";
-import { Comparar, Frequencia, Lista } from "./provas/ProvasVistas";
+import { Comparar, Frequencia, Lista, Wagr } from "./provas/ProvasVistas";
 import CopiarLink from "./provas/CopiarLink";
 
 const ANO = 2027;
@@ -96,13 +96,15 @@ export default function ProvasPage() {
           { key: "lista", label: "📅 Calendário e análise" },
           { key: "comparar", label: "📏 Comparar campos" },
           { key: "frequencia", label: "📊 Frequência do campo" },
+          { key: "wagr", label: "🌍 WAGR e campos curtos" },
         ]} />
         <CopiarLink />
       </div>
       {e.vista === "comparar" ? <Comparar D={D} ps={ps} escs={e.esc} />
         : e.vista === "frequencia" ? <Frequencia D={D} ps={ps} hoje={hoje} irPara={irPara} />
+        : e.vista === "wagr" ? <Wagr D={D} ps={ps} ano={ANO} irPara={irPara} />
         : <Lista D={D} ps={ps} av={av} hoje={hoje} ano={ANO} escs={e.esc} comRN={e.circ.includes("rn")}
-            aberta={e.prova} abrir={(prova) => mudar({ prova })}
+            aberta={e.prova} abrir={(prova) => mudar({ prova })} irPara={irPara}
             aba={e.aba || "buracos"} setAba={(aba: AbaCampo) => mudar({ aba })} marca={e.marca} setMarca={(marca) => mudar({ marca })} calc={calc} />}
     </div>
   );

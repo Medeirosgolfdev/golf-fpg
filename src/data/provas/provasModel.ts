@@ -8,7 +8,8 @@
  */
 import { soma } from "../../utils/mathUtils";
 import { isPtCountry } from "../../utils/flagUtils";
-import { MANUEL_FED } from "../../constants/manuel";
+import { MANUEL_BIRTH_YEAR, MANUEL_FED } from "../../constants/manuel";
+import { calcSD } from "../../utils/whsCalc";
 import { compareValuesNullsLast } from "../../hooks/useSort";
 import { stripAccents } from "../../utils/normName";
 
@@ -16,7 +17,7 @@ import { stripAccents } from "../../utils/normName";
 export type EscId = "sub12" | "sub14" | "sub16" | "sub18";
 export const ESC: EscId[] = ["sub12", "sub14", "sub16", "sub18"];
 export const ESC_NOME: Record<EscId, string> = { sub12: "Sub-12", sub14: "Sub-14", sub16: "Sub-16", sub18: "Sub-18" };
-export type Vista = "lista" | "comparar" | "frequencia";
+export type Vista = "lista" | "comparar" | "frequencia" | "wagr";
 export type AbaCampo = "buracos" | "refs" | "pja";
 /** Mínimo de voltas de provas oficiais numa marca para medir a dificuldade. */
 export const MIN_VOLTAS = 5;
@@ -56,7 +57,12 @@ export interface Prova {
   datasFonte?: { url: string; citacao: string | null; provisorio?: boolean; nota?: string | null } | null;
   /** Sem data de 2027: onde se procurou e em que dia (a data ainda não foi publicada). */
   verificado?: { url: string | null; em: string; nota?: string | null } | null;
+  /** A prova na /major do site (edições anteriores, Scorecards, Scout): fonte e edição mais recente. */
+  major?: { source: string; ano: number; nome: string; edicoes: number } | null;
+  /** Provas de Portugal: a edição de 2026 na lista do WAGR, com a força (nome igual). */
+  wagrForca?: WagrEdicao | null;
 }
+export interface WagrEdicao { id: string; nome: string; ano: number; data: string; power: number; jogadores: number; nota?: string }
 export interface Inscritos { total: number; quadros: { nome: string; tkey: string; data: string; n: number }[] }
 /** O quadro de uma inscrição pelo fim do nome: «… 2026 - U14» → «U14», «… — Raparigas» → «Raparigas»; sem nada, «Geral». */
 export function quadroDeInscricao(nome: string): string {
@@ -78,9 +84,9 @@ export interface Fora {
   esc: string; escNota: string | null;
   ref: { metros: number; ano: number; escalao: string; par: number | null; doEscalao: boolean } | null;
   distancias: DistanciaFora[]; historico: HistoricoFora[]; portugueses: (PortuguesFora | string)[]; notas: string | null;
-  wagr: { id: string; nome: string; ano: number; data: string; power: number; jogadores: number; nota?: string } | null;
+  wagr: WagrEdicao | null;
 }
-export interface ProvasIntl { circuitos: Record<string, { nome: string }>; provas: Prova[]; juntar: { id: string; fora: Fora }[]; inscritosPt?: Record<string, Inscritos> }
+export interface ProvasIntl { circuitos: Record<string, { nome: string }>; provas: Prova[]; juntar: { id: string; fora: Fora }[]; inscritosPt?: Record<string, Inscritos>; wagrPt?: Record<string, WagrEdicao> }
 
 /** As provas de Portugal com os internacionais: os circuitos novos, as provas novas e, nas que já
  *  existem (GJG em Portugal), a ficha da pesquisa. Sem internacionais, fica como estava. */
@@ -91,8 +97,9 @@ export function juntarInternacionais(D: ProvasData, I: ProvasIntl | null): Prova
     ...D,
     circuitos: { ...D.circuitos, ...I.circuitos },
     provas: [...D.provas.map((p) => {
-      const insc = I.inscritosPt?.[p.id];
-      return fichas.has(p.id) || insc ? { ...p, ...(fichas.has(p.id) ? { fora: fichas.get(p.id) } : {}), ...(insc ? { inscritos: insc } : {}) } : p;
+      const insc = I.inscritosPt?.[p.id], forca = I.wagrPt?.[p.id];
+      return fichas.has(p.id) || insc || forca
+        ? { ...p, ...(fichas.has(p.id) ? { fora: fichas.get(p.id) } : {}), ...(insc ? { inscritos: insc } : {}), ...(forca ? { wagrForca: forca } : {}) } : p;
     }), ...I.provas],
   };
 }
@@ -162,11 +169,16 @@ export const precoDe = (p: Prova) => p.precoCurto || precoCurto(p.preco);
 export const contaWAGR = (p: Prova) => Boolean(p.wagr || p.wagr2026 || p.fora?.wagr);
 /** «BJGT European Open, 2026-07-28, força 22.4 — nota». */
 export const textoWagrFora = (w: NonNullable<Fora["wagr"]>) => w.nome + ", " + w.data + ", força " + w.power.toFixed(1) + (w.nota ? " — " + w.nota : "");
-/** Texto e dica da pílula WAGR: «WAGR», «WAGR 15–23», «WAGR 2026». */
+/** A última edição da prova na lista do WAGR (a da pesquisa dos internacionais, senão a de Portugal). */
+export const edicaoWagr = (p: Prova): WagrEdicao | null => p.fora?.wagr || p.wagrForca || null;
+/** Texto e dica da pílula WAGR: «WAGR», «WAGR 15–23», «WAGR 2026»; com a força da última edição, «WAGR · 26.5». */
 export function wagrPill(p: Prova): { txt: string; dica: string } | null {
-  if (p.wagr) return { txt: "WAGR" + (typeof p.wagr === "string" ? " " + p.wagr : ""), dica: p.wagrFonte || "Conta para o WAGR" };
-  if (p.wagr2026) return { txt: "WAGR 2026", dica: "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz" };
-  if (p.fora?.wagr) return { txt: "WAGR " + p.fora.wagr.ano, dica: "Contou para o WAGR em " + p.fora.wagr.ano + ": " + textoWagrFora(p.fora.wagr) };
+  const w = edicaoWagr(p);
+  const forca = w ? " · " + w.power.toFixed(1) : "";
+  const dicaForca = w ? ". Força em " + w.ano + ": " + w.power.toFixed(1) + " (" + w.nome + ", " + w.jogadores + " jogadores do ranking) — quanto mais alta, mais pontos dá" : "";
+  if (p.wagr) return { txt: "WAGR" + (typeof p.wagr === "string" ? " " + p.wagr : "") + forca, dica: (p.wagrFonte || "Conta para o WAGR") + dicaForca };
+  if (p.wagr2026) return { txt: "WAGR 2026" + forca, dica: "Contou para o WAGR em 2026 (" + p.wagr2026 + ", na lista de torneios do WAGR); o regulamento de 2027 ainda não o diz" + dicaForca };
+  if (p.fora?.wagr) return { txt: "WAGR " + p.fora.wagr.ano + forca, dica: "Contou para o WAGR em " + p.fora.wagr.ano + ": " + textoWagrFora(p.fora.wagr) };
   return null;
 }
 export function notaWAGR(p: Prova): string {
@@ -240,6 +252,45 @@ export function marcasProvaveis(tees: TeeCampo[] | null | undefined): TeeCampo[]
 export const teeDoCampo = (campo: Campo, nome: string) => campo.tees.find((t) => norm(t.nome) === norm(nome)) || null;
 export const marcaDe = (p: Prova, e: EscId): Marca | null => (p.marcas || {})[e + "m"] || null;
 
+/* ---------- o Manuel na prova (fase 3) ---------- */
+/** O escalão do Manuel nas provas de Portugal: pela idade que faz no ano (13 em 2027 → Sub-14). */
+export function escDoManuel(ano: number): EscId {
+  const idade = ano - MANUEL_BIRTH_YEAR;
+  return idade <= 12 ? "sub12" : idade <= 14 ? "sub14" : idade <= 16 ? "sub16" : "sub18";
+}
+/** SD de quem faz o par (rating de homens); sem CR e Slope não há SD. */
+export const sdDoPar = (par: number | null | undefined, cr: number | null | undefined, slope: number | null | undefined): number | null =>
+  par && cr && slope ? Math.round(calcSD(par, cr, slope) * 10) / 10 : null;
+export interface ManuelNaProva {
+  esc: string; marca: string | null; cor?: string | null; metros: number | null; par: number | null; cr: number | null; slope: number | null;
+  sdPar: number | null; /** De que edição é a distância (internacionais); nas de Portugal, a marca do regulamento. */ ano: number | null; nota: string | null;
+}
+/** Escalão, marca, metros e SD do par do Manuel: nas de Portugal a marca do escalão dele; nos
+ *  internacionais a distância de referência da ficha (o quadro dele, ou o geral quando não o há). */
+export function manuelNaProva(p: Prova, ano: number): ManuelNaProva | null {
+  const e = escDoManuel(ano), mk = marcaDe(p, e);
+  if (mk && !mk.falta && !mk.semCampo) {
+    return { esc: ESC_NOME[e], marca: mk.nome, cor: mk.cor, metros: mk.buracos === 9 ? null : mk.metros ?? null, par: mk.par ?? null, cr: mk.cr ?? null, slope: mk.slope ?? null,
+      sdPar: mk.buracos === 9 ? null : mk.sdPar ?? null, ano: null, nota: mk.buracos === 9 ? "9 buracos" : null };
+  }
+  const f = p.fora;
+  // De Portugal sem marca conhecida: o escalão sabe-se, o resto fica por confirmar. Do EGR sem ficha: nada.
+  if (!f) return p.egr && !p.marcas ? null : { esc: ESC_NOME[e], marca: null, metros: null, par: null, cr: null, slope: null, sdPar: null, ano: null, nota: null };
+  if (!f.ref) return { esc: f.esc, marca: null, metros: null, par: null, cr: null, slope: null, sdPar: null, ano: null, nota: f.escNota };
+  const d = f.distancias.find((x) => x.ano === f.ref!.ano && x.metros === f.ref!.metros && x.escalao === f.ref!.escalao);
+  return { esc: f.esc, marca: d?.tee ?? null, metros: f.ref.metros, par: f.ref.par, cr: d?.cr ?? null, slope: d?.slope ?? null,
+    sdPar: sdDoPar(f.ref.par, d?.cr, d?.slope), ano: f.ref.ano, nota: f.ref.doEscalao ? null : "quadro geral: sem o escalão dele" };
+}
+
+/* ---------- provas nos mesmos dias (fase 3) ---------- */
+/** As outras provas com data que calham em algum dia desta (não se pode estar nas duas), por data. */
+export function nosMesmosDias(p: Prova, todas: Prova[]): Prova[] {
+  if (semData2027(p)) return [];
+  const a = p.ini!, b = p.fim || p.ini!;
+  return todas.filter((o) => o.id !== p.id && !semData2027(o) && o.ini! <= b && (o.fim || o.ini!) >= a)
+    .sort((x, y) => x.ini!.localeCompare(y.ini!) || x.nome.localeCompare(y.nome, "pt"));
+}
+
 /** Ordenar linhas por uma chave: vazios sempre no fim, nas duas direcções. */
 export function ordenar<T>(rows: T[], key: keyof T | string, dir: "asc" | "desc"): T[] {
   const d = dir === "asc" ? 1 : -1;
@@ -272,7 +323,7 @@ export function lerEndereco(q: URLSearchParams): Endereco {
   const v = q.get("vista");
   const aba = q.get("aba");
   return {
-    vista: v === "comparar" || v === "frequencia" ? v : "lista",
+    vista: v === "comparar" || v === "frequencia" || v === "wagr" ? v : "lista",
     esc: (q.get("esc") || "").split(",").filter((x): x is EscId => (ESC as string[]).includes(x)),
     circ: (q.get("circ") || "").split(",").filter(Boolean),
     sexo: q.get("sexo") === "M" || q.get("sexo") === "F" ? (q.get("sexo") as Sexo) : null,

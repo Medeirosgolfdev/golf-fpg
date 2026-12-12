@@ -8,7 +8,7 @@ import { fmtDateSpan, fmtSD } from "../../utils/format";
 import { soma } from "../../utils/mathUtils";
 import {
   ESC, MES_C, MIN_VOLTAS, dia, diasDaSemana, edicao2026, escolhidos, estadoRes, semData2027, fmtNum, fmtTP, marcaDe, marcasProvaveis,
-  mesTitulo, metrosDaMarca, norm, precoDe, resultadosDaProva, resumoDistancias, teeDoCampo, umaVoltaAoDomingo,
+  contaWAGR, edicaoWagr, manuelNaProva, mesTitulo, metrosDaMarca, norm, precoDe, resultadosDaProva, resumoDistancias, teeDoCampo, umaVoltaAoDomingo,
   type AbaCampo, type AoVivo, type EscId, type Marca, type Prova, type ProvasData,
 } from "../../data/provas/provasModel";
 import { CircChip, CircNome, EscP, MarcaP, NivelRN, NoveP, QuadroRN, TabelaOrd, VoltasPill, WagrProva } from "./pecas";
@@ -18,7 +18,7 @@ import { EgrResumo } from "./ProvaEgr";
 
 export interface ListaProps {
   D: ProvasData; ps: Prova[]; av: AoVivo | null; hoje: string; ano: number; escs: EscId[]; comRN: boolean;
-  aberta: string | null; abrir: (id: string | null) => void;
+  aberta: string | null; abrir: (id: string | null) => void; irPara: (id: string) => void;
   aba: AbaCampo; setAba: (a: AbaCampo) => void; marca: string | null; setMarca: (m: string) => void; calc: CalcDrive;
 }
 
@@ -44,7 +44,7 @@ export function Lista(props: ListaProps) {
   );
 }
 
-function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, setMarca, calc, ano }: ListaProps & { p: Prova }) {
+function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, irPara, aba, setAba, marca, setMarca, calc, ano }: ListaProps & { p: Prova }) {
   const ref = useRef<HTMLDivElement>(null);
   const eAberta = aberta === p.id;
   // Aberta por um link: traz o cartão à vista.
@@ -82,7 +82,7 @@ function CartaoProva({ D, p, av, hoje, escs, aberta, abrir, aba, setAba, marca, 
           : <EscalaoMarcas D={D} p={p} escs={escs} />}</span>
         <span className="pv-seta">{eAberta ? "▾" : "▸"}</span>
       </button>
-      {eAberta && <ProvaAnalise p={p} campo={campo} ano={ano} escs={escs} res={res} hoje={hoje} aba={aba} setAba={setAba} marca={marca} setMarca={setMarca} calc={calc} />}
+      {eAberta && <ProvaAnalise p={p} campo={campo} ano={ano} escs={escs} res={res} hoje={hoje} aba={aba} setAba={setAba} marca={marca} setMarca={setMarca} calc={calc} todas={D.provas} circuitos={D.circuitos} irPara={irPara} />}
     </div>
   );
 }
@@ -215,6 +215,43 @@ export function Frequencia({ D, ps, hoje, irPara }: { D: ProvasData; ps: Prova[]
           <button key={p.id} type="button" className="pv-ir" onClick={() => irPara(p.id)}>
             <span className="muted">{p.ini ? fmtDateSpan(p.ini, p.ini).replace(/ \d{4}$/, "") : "s/ data"}</span> {p.nome}</button>
         ))}</> },
+      ]} />
+    </>
+  );
+}
+
+/* ---------- WAGR e campos curtos (fase 3) ---------- */
+interface LinhaWagr {
+  id: string; ini: string | null; nome: string; circ: string; local: string; forca: number | null; jogadores: number | null; anoForca: number | null;
+  esc: string | null; marca: string | null; cor?: string | null; metros: number | null; par: number | null; sdPar: number | null; nota: string | null; anoDist: number | null; p: Prova;
+}
+/** As provas que contam para o WAGR, com a força da última edição e o que o Manuel lá joga
+ *  (escalão, marca, metros, SD do par). Por omissão, das mais curtas para as mais compridas. */
+export function Wagr({ D, ps, ano, irPara }: { D: ProvasData; ps: Prova[]; ano: number; irPara: (id: string) => void }) {
+  const rows: LinhaWagr[] = ps.filter(contaWAGR).map((p) => {
+    const w = edicaoWagr(p), m = manuelNaProva(p, ano);
+    return { id: p.id, ini: semData2027(p) ? null : p.ini, nome: p.nome, circ: D.circuitos[p.circ]?.nome ?? p.circ, local: p.local + (p.regiao ? " · " + p.regiao : ""),
+      forca: w ? w.power : null, jogadores: w ? w.jogadores : null, anoForca: w ? w.ano : null,
+      esc: m?.esc ?? null, marca: m?.marca ?? null, cor: m?.cor, metros: m?.metros ?? null, par: m?.par ?? null, sdPar: m?.sdPar ?? null, nota: m?.nota ?? null, anoDist: m?.ano ?? null, p };
+  });
+  if (!rows.length) return <EmptyState size="sm" message="Sem provas do WAGR neste filtro." />;
+  return (
+    <>
+      <p className="pv-nota">As provas da lista que contam para o WAGR, da mais curta para a mais comprida no escalão do Manuel em {ano}. «Força» = a força do campo de jogadores
+        na última edição que está na lista do WAGR (quanto mais alta, mais pontos dá); «Jog.» = quantos jogadores do ranking lá estiveram. Nos internacionais os metros são os
+        da edição indicada; sem distância conhecida a prova fica no fim. Toca numa prova para a abrir.</p>
+      <TabelaOrd<LinhaWagr> rows={rows} def="metros" cols={[
+        { k: "ini", h: "Data", cell: (r) => (r.ini ? fmtDateSpan(r.ini, r.p.fim || r.ini) : <span className="muted">por publicar</span>) },
+        { k: "nome", h: "Prova", cell: (r) => <button type="button" className="pv-ir" onClick={() => irPara(r.id)}>{r.nome}</button> },
+        { k: "circ", h: "Circuito", cell: (r) => <CircNome circ={r.p.circ} nome={r.circ} /> },
+        { k: "local", h: "Local", td: () => "pv-quebra muted", cell: (r) => r.local },
+        { k: "forca", h: "Força", r: true, title: "Força do campo de jogadores na última edição na lista do WAGR", cell: (r) => (r.forca != null ? <><b>{fmtNum(r.forca)}</b> <span className="muted">({r.anoForca})</span></> : "") },
+        { k: "jogadores", h: "Jog.", r: true, title: "Jogadores do ranking WAGR nessa edição", cell: (r) => r.jogadores ?? "" },
+        { k: "esc", h: "Escalão do Manuel", cell: (r) => r.esc || <span className="muted">a confirmar</span> },
+        { k: "marca", h: "Marca", cell: (r) => (r.marca ? (r.p.marcas ? <MarcaP nome={r.marca} cor={r.cor} /> : r.marca) : "") },
+        { k: "metros", h: "Metros", r: true, cell: (r) => (r.metros ? <><b>{r.metros}</b>{r.anoDist && <span className="muted"> ({r.anoDist})</span>}</> : r.nota === "9 buracos" ? <span className="muted">9 buracos</span> : "") },
+        { k: "par", h: "Par", r: true, cell: (r) => r.par ?? "" },
+        { k: "sdPar", h: "SD do par", r: true, title: "SD de quem faz o par nessa marca (rating de homens)", cell: (r) => (r.sdPar != null ? fmtSD(r.sdPar) : "") },
       ]} />
     </>
   );

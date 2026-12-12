@@ -24,6 +24,7 @@ const fs = require("fs");
 const { fichasComMeta } = require("./lib/intl-2027.cjs");
 const { writeJsonGuarded } = require("./lib/shrink-guard.js");
 const { aplicarPesquisa } = require("./lib/provas-pesquisa.cjs");
+const { majorDaProva, forcaWagr } = require("./lib/provas-no-site.cjs");
 
 const DATA = path.join(__dirname, "..", "public", "data");
 const OUT_FILE = path.join(DATA, "provas-intl-2027.json");
@@ -95,6 +96,10 @@ function main() {
   const admJ = JSON.parse(fs.readFileSync(path.join(DATA, "fpg-admissions-draws.json"), "utf8"));
   const adm = Array.isArray(admJ) ? admJ : Object.values(admJ.tournaments || admJ);
   const pja = JSON.parse(fs.readFileSync(path.join(DATA, "pja-provas-2027.json"), "utf8"));
+  // Fase 3: o que o site já tem da prova — a /major (edições anteriores, Scorecards, Scout) e a
+  // força que as provas de Portugal tiveram no WAGR de 2026 (scripts/lib/provas-no-site.cjs).
+  const catalogo = JSON.parse(fs.readFileSync(path.join(DATA, "major-catalog.json"), "utf8")).entries;
+  const wagrEvs = JSON.parse(fs.readFileSync(path.join(DATA, "wagr", "wagr-events-list.json"), "utf8")).events;
   const provas = [], juntar = [];
   for (const t of fichas) {
     const insc = inscritosDe(t, adm);
@@ -132,6 +137,7 @@ function main() {
       semDatas: !ini, dataAprox: ini ? null : t.data, datasVarias: !!(ini && !ds && !insc),
       inscritos: insc ? { total: insc.total, quadros: insc.quadros } : null,
       fora,
+      major: majorDaProva(t.curto, catalogo),
     });
   }
   // As provas de Portugal (PJT, Castro Marim…) com inscritos no site: a página liga-lhes a lista.
@@ -144,12 +150,17 @@ function main() {
     const i = inscritosDe({ curto: p.nome, data: p.ini }, adm, 3);
     if (i) p.inscritos = { total: i.total, quadros: i.quadros };
   }
+  const wagrPt = {};
+  for (const p of pja.provas) if (p.wagr || p.wagr2026) {
+    const f = forcaWagr(p, wagrEvs);
+    if (f) wagrPt[p.id] = f;
+  }
   const out = {
     _gerado: "scripts/build-provas-intl.js",
     _fonte: "docs/torneios-intl-2027/fichas.json + scripts/lib/intl-2027.cjs",
     circuitos: Object.fromEntries(Object.entries(GRUPOS).filter(([g]) => g !== "gjg").map(([g, nome]) => [circDe(g), { nome }])),
     // A pesquisa de datas e links (scripts/provas-pesquisa-2027.json): data só com a página onde foi lida.
-    provas: provas.map((p) => aplicarPesquisa(p)).filter(Boolean), juntar, inscritosPt,
+    provas: provas.map((p) => aplicarPesquisa(p)).filter(Boolean), juntar, inscritosPt, wagrPt,
   };
   writeJsonGuarded(OUT_FILE, out);
   console.log(`[provas-intl] ${provas.length} provas novas · ${juntar.length} juntas às de Portugal · inscritos no site: ${[...provas.filter((p) => p.inscritos).map((p) => p.id), ...Object.keys(inscritosPt)].join(", ")}`);
