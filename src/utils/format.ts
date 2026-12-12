@@ -598,8 +598,21 @@ export function fpgScoringUrl(ccode: string, tcode: string): string {
   return `https://scoring.fpg.pt/lists/linkpage.aspx?page=classif&club=${cc}&tourn=${tc}&ack=${FPG_ACK}`;
 }
 
-/** URL directa das inscrições (tournAdmissions.aspx) no scoring.fpg.pt */
-export function fpgAdmissionsUrl(ccode: string, tcode: string): string {
+/** Ack das inscrições — o dos links que a FPG publica nas páginas de evento. */
+const FPG_ACK_INSCRICOES = "XH256YF450";
+/** Clubes que recusam o ack universal: o ack do link da FPG (Final Drive Tour, 985). */
+const ACK_INSCRICOES_DO_CLUBE: Record<string, string> = { "985": "K4KLCDCAAB" };
+
+/** Link das inscrições que abre SEMPRE, sem sessão (12/12/2026 — o `tournAdmissions.aspx`
+ *  directo só abre a quem já tem sessão no scoring, e falhava a quem chegava do site):
+ *  - torneios da FPG (clube 000), clubes com ack próprio, ou quando se sabe o ack (o da
+ *    página de evento, `fpgEventos`): `linkpage.aspx?page=admissions…&ack=`, o link da FPG;
+ *  - torneios de clube: `admissions.asp…&ack=XH256YF450` — o `linkpage` dá «Link address
+ *    inválido» para eles (conferido a 12/12 em 004/10588 e 982/10173). */
+export function fpgAdmissionsUrl(ccode: string, tcode: string, ack?: string | null): string {
   const [cc, tc] = fpgClean(ccode, tcode);
-  return `https://scoring.fpg.pt/lists/tournAdmissions.aspx?ccode=${cc}&tcode=${tc}`;
+  const ackLinkpage = ack || ACK_INSCRICOES_DO_CLUBE[cc] || (cc === "000" ? FPG_ACK_INSCRICOES : null);
+  return ackLinkpage
+    ? `https://scoring.fpg.pt/lists/linkpage.aspx?page=admissions&club=${cc}&tourn=${tc}&ack=${ackLinkpage}`
+    : `https://scoring-pt.datagolf.pt/scripts/admissions.asp?club=${cc}&tourn=${tc}&LANG_TXT=PT&ack=${FPG_ACK_INSCRICOES}`;
 }

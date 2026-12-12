@@ -231,6 +231,7 @@ Lido pelo agregador (`scripts/aggregator/sources/uskids.js`) como lookup de nome
 |----------|----------|------------|------------|----------|
 | pull-torneiosNNN.json (000-NNN) | FPG | scrape-classif-node.js (novos) ou pull-torneios.js browser (legacy) | ✓ | FPGPage, agregador (`sources/fpg.js`; pull-torneios000 autoritativo) |
 | fpg-admissions-draws.json | FPG | scrape-fpg-admissions-draws-node.js (novo) | ✗ | AdmissionsTab, DrawTab (inscrições + pairings pré-jogo) |
+| fpg-eventos.json | competicoes.fpg.pt (API tribe + HTML de cada evento) | build-fpg-eventos.js (`update-fpg-eventos.yml`, diário 06:20 UTC; aditivo) | ✗ | TournamentDetail — «🏆 página no calendário da FPG», «📋 Termos da Competição» e o ack das inscrições, por `{ccode}-{tcode}` + data (`data/fpgEventos.ts`). `{ generatedAt, fonte, eventos: [{ url, titulo, inicio, fim, termos, torneios: [{ ccode, tcode, rotulo, ackInscricoes }] }] }` |
 | players.json | FPG | pipeline.js | ✗ | JogadoresPage, FPGPage, agregador (enriquecimento) |
 | master-courses.json | FPG | pipeline.js (+ add-paco-do-lumiar.js p/ campos manuais) | ✓ | CamposPage |
 | course-players.json | FPG | build-course-players.js | ✓ | CamposPage (`_players` dos campos PT — quem jogou + scores por volta) |

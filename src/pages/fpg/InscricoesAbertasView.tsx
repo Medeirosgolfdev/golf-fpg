@@ -21,7 +21,7 @@ import SortableHdr from "../../ui/SortableHdr";
 import FilterPillRow from "../../ui/FilterPillRow";
 import ExtLink from "../../ui/ExternalLink";
 import { useSort, compareTextNullsLast } from "../../hooks/useSort";
-import { fmtDatePt, fmtDateTime } from "../../utils/format";
+import { fmtDatePt, fmtDateTime, fpgAdmissionsUrl } from "../../utils/format";
 import { stripAccents } from "../../utils/normName";
 
 interface TorneioAberto {
@@ -42,7 +42,6 @@ interface InscricoesAbertasFile {
 type SK = "data" | "nome" | "clube" | "zona";
 
 const FPG = "https://scoring-pt.datagolf.pt/scripts/";
-const inscritosUrl = (t: TorneioAberto) => `${FPG}admissions.asp?club=${t.ccode}&tourn=${t.tcode}&LANG_TXT=PT&ack=XH256YF450`;
 const listaUrl = (ccode: string) => `${FPG}tourn_admissions_list.asp?club=${ccode}&ack=XH256YF45T`;
 
 export default function InscricoesAbertasView({ query = "" }: { query?: string }) {
@@ -113,7 +112,7 @@ export default function InscricoesAbertasView({ query = "" }: { query?: string }
                   <td className="u-ws-nowrap"><span className="u-c-text-muted fs-12">{t.ccode}</span> {t.clube}</td>
                   <td className="u-ws-nowrap">{t.zona}</td>
                   <td className="u-ws-nowrap">
-                    <ExtLink href={inscritosUrl(t)}>Inscritos ↗</ExtLink>
+                    <ExtLink href={fpgAdmissionsUrl(t.ccode, t.tcode)}>Inscritos ↗</ExtLink>
                     {(porClube.get(t.ccode) ?? 0) > 1 && <> · <ExtLink href={listaUrl(t.ccode)}>Lista do clube ↗</ExtLink></>}
                   </td>
                 </tr>

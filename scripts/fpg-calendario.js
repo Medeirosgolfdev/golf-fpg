@@ -54,6 +54,7 @@
 const fs   = require("fs");
 const path = require("path");
 const { parseAdmissions } = require("./fpg-admissions-draw-parser.js");
+const { torneiosDoEvento } = require("./lib/fpg-eventos");
 
 const REPO_ROOT = path.resolve(__dirname, "..");
 const API_BASE  = "https://competicoes.fpg.pt/wp-json/tribe/events/v1/events";
@@ -162,42 +163,13 @@ async function fetchAllEvents() {
 // ═══════════════════════════════════════════════════════════
 // FASE 2 — EXTRAIR CCODE/TCODE DE CADA PÁGINA DE EVENTO
 // ═══════════════════════════════════════════════════════════
-const LINKPAGE_RE = /https?:\/\/scoring\.fpg\.pt\/lists\/linkpage\.aspx\?page=(admissions|draw|classif)&(?:club|tourn)=[^"'<\s]*/gi;
-// Também captura com ordem invertida dos params (alguns têm ack antes de tourn)
-const PARAMS_RE = /[?&](page|club|tourn|ack|round)=([^&"'<\s]+)/gi;
-
-function extractFpgLinksFromHtml(html) {
-  const matches = html.match(LINKPAGE_RE) || [];
-  const links = [];
-  for (const m of matches) {
-    const params = {};
-    let p;
-    PARAMS_RE.lastIndex = 0;
-    while ((p = PARAMS_RE.exec(m)) !== null) params[p[1]] = decodeURIComponent(p[2]);
-    links.push({ raw: m, ...params });
-  }
-  return links;
-}
+// A leitura dos links (com os `&amp;` do HTML) vive em scripts/lib/fpg-eventos.js —
+// a mesma do índice public/data/fpg-eventos.json (build-fpg-eventos.js).
 
 async function fetchEventHtml(url) {
   const r = await fetch(url, { headers: { "User-Agent": UA, "Accept": "text/html" } });
   if (!r.ok) throw new Error(`HTTP ${r.status} em ${url}`);
   return r.text();
-}
-
-/** Agrupa os links em torneios únicos por (ccode,tcode). */
-function groupLinksByTournament(links) {
-  const map = new Map(); // key = ccode|tcode
-  for (const l of links) {
-    if (!l.club || !l.tourn) continue;
-    const key = `${l.club}|${l.tourn}`;
-    if (!map.has(key)) map.set(key, { ccode: l.club, tcode: l.tourn, admissionsAck: null, drawAck: null, classifAck: null });
-    const t = map.get(key);
-    if (l.page === "admissions") t.admissionsAck = l.ack;
-    else if (l.page === "draw")  t.drawAck      = l.ack;
-    else if (l.page === "classif") t.classifAck = l.ack;
-  }
-  return [...map.values()];
 }
 
 // ═══════════════════════════════════════════════════════════
@@ -300,8 +272,7 @@ function titleOfEvent(ev) {
       warn(`${title} → ${e.message}`);
       continue;
     }
-    const links = extractFpgLinksFromHtml(html);
-    const tournaments = groupLinksByTournament(links);
+    const tournaments = torneiosDoEvento(html);
     if (tournaments.length === 0) {
       warn(`${title} — nenhum linkpage.aspx encontrado no HTML`);
       continue;
@@ -316,7 +287,7 @@ function titleOfEvent(ev) {
     }
     ok(`${title.slice(0, 60).padEnd(60)}  ${keepTourns.length} tcode(s)`);
     if (VERBOSE) {
-      for (const t of keepTourns) console.log(`     → club=${t.ccode} tourn=${t.tcode} admAck=${t.admissionsAck || "—"}`);
+      for (const t of keepTourns) console.log(`     → club=${t.ccode} tourn=${t.tcode} ${t.rotulo || ""} admAck=${t.ackInscricoes || "—"}`);
     }
 
     for (const t of keepTourns) {
@@ -329,14 +300,15 @@ function titleOfEvent(ev) {
         categories: (ev.categories || []).map(c => c.slug || c.name).filter(Boolean),
         ccode: t.ccode,
         tcode: t.tcode,
-        admissionsAck: t.admissionsAck,
-        drawAck:       t.drawAck,
-        classifAck:    t.classifAck,
+        rotulo: t.rotulo,
+        admissionsAck: t.ackInscricoes,
+        drawAck:       t.ackDraw,
+        classifAck:    t.ackClassif,
         admissionsUrl: `https://scoring.fpg.pt/lists/tournAdmissions.aspx?ccode=${t.ccode}&tcode=${t.tcode}`,
-        admissionsLinkpage: t.admissionsAck
-          ? `https://scoring.fpg.pt/lists/linkpage.aspx?page=admissions&club=${t.ccode}&tourn=${t.tcode}&ack=${t.admissionsAck}`
+        admissionsLinkpage: t.ackInscricoes
+          ? `https://scoring.fpg.pt/lists/linkpage.aspx?page=admissions&club=${t.ccode}&tourn=${t.tcode}&ack=${t.ackInscricoes}`
           : null,
-        classifLinkpage: `https://scoring.fpg.pt/lists/linkpage.aspx?page=classif&club=${t.ccode}&tourn=${t.tcode}&ack=${t.classifAck || "8428ACK987"}`,
+        classifLinkpage: `https://scoring.fpg.pt/lists/linkpage.aspx?page=classif&club=${t.ccode}&tourn=${t.tcode}&ack=${t.ackClassif || "8428ACK987"}`,
         admissionsStatus: null,
         totalInscritos:   null,
         reservas:         null,

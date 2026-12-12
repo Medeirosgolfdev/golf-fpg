@@ -23,7 +23,7 @@ import type { Tournament } from "../data/fpgTypes";
 import type { TorneioData, BdPlayer, StatsDb } from "../pages/nacionais/types";
 import { useAppContext } from "../context/AppContext";
 import { escCls } from "../utils/playerUtils";
-import { escShort, fmtTime, anoEscalao, todayIso, isRecentHours, fmtDatePt } from "../utils/format";
+import { escShort, fmtTime, anoEscalao, todayIso, isRecentHours, fmtDatePt, fpgAdmissionsUrl } from "../utils/format";
 import { MANUEL_FED } from "../constants/manuel";
 import { TORNEIOS_CONFIG, CN_JOVENS_EDICAO } from "../constants/config";
 import SexBadge from "./SexBadge";
@@ -567,7 +567,7 @@ export function InscricoesPanel() {
           <div className="detail-header-top">
             <h2 className="detail-title">Campeonato Nacional de Jovens — {escShort(torneioActivo.escalao).replace(/^S/, "Sub ")} {torneioActivo.sex === "F" ? "Feminino" : "Masculino"}</h2>
             <div className="u-d-flex u-gap-4px u-fwr-wrap u-ai-center">
-              <ExtLink href={`https://scoring.datagolf.pt/pt/tournAdmissions.aspx?ccode=000&tcode=${torneioActivo.tcode}`} className="tourn-ext-link">📋 Inscrições ↗</ExtLink>
+              <ExtLink href={fpgAdmissionsUrl("000", String(torneioActivo.tcode))} className="tourn-ext-link">📋 Inscrições ↗</ExtLink>
               <ExtLink href="https://competicoes.fpg.pt/evento/campeonato-nacional-de-jovens-sub10-12-14-16-18-pga-aroeira/" className="tourn-ext-link">🏆 Página oficial ↗</ExtLink>
             </div>
           </div>

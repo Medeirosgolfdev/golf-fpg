@@ -1,0 +1,57 @@
+name: Actualizar páginas de evento da FPG (índice por torneio)
+
+# Índice public/data/fpg-eventos.json (12/12/2026): cada página de evento de
+# competicoes.fpg.pt diz os torneios do scoring de cada quadro (club, tourn, ack) e os
+# Termos da Competição. A página de cada torneio liga daí «🏆 página no calendário da
+# FPG» e «📋 Termos», e o link das inscrições leva o ack da FPG.
+# scripts/build-fpg-eventos.js — API pública + o HTML de cada evento, um pedido de cada
+# vez, sem cookies (~1–2 min). Aditivo: os eventos antigos ficam. Sem alterações → exit 2
+# → não há commit nem deploy.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 6 * * *'   # 06:20 UTC, todos os dias
+
+permissions:
+  contents: write
+
+# Uma corrida de cada vez deste workflow; entre workflows diferentes resolve o
+# scripts/ci/push-generated.sh — ver docs/claude/workflows.md, «Push dos dados».
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  fpg-eventos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+
+      - name: Ler as páginas de evento da FPG
+        id: scrape
+        run: |
+          set +e
+          node scripts/build-fpg-eventos.js
+          EXIT_CODE=$?
+          echo "exit_code=$EXIT_CODE" >> $GITHUB_OUTPUT
+          # 0 = gravou → commit · 2 = nada mudou → sem commit · tudo o resto = erro
+          if [ "$EXIT_CODE" != "0" ] && [ "$EXIT_CODE" != "2" ]; then
+            echo "❌ falhou (exit $EXIT_CODE) — ver o registo acima"
+            exit 1
+          fi
+          exit 0
+
+      - name: Commit e push (se houver alterações)
+        if: steps.scrape.outputs.exit_code == '0'
+        run: |
+          bash scripts/ci/push-generated.sh -m "data: páginas de evento FPG $(date +'%Y-%m-%d %H:%M')" \
+            -- public/data/fpg-eventos.json

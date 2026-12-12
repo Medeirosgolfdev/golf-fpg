@@ -99,7 +99,7 @@
   circuito — nos destaques, os `extraLinks` (`data/featuredTournaments.ts`; os do Portugal Junior
   Tour por `linksPjt`). Antes de pôr um link, confirmar que responde (o do campo do Morgado no site
   do PJT nem resolvia). Com tcode provisório (`semLinksFpg`), o 🔗 da carta abre o 1.º `extraLink`
-  (`_linkProva`), nunca a FPG com um tcode que lá não existe.
+  (`_linkProva`), nunca a FPG com um tcode que lá não existe. Nas provas da FPG, a página no calendário (competicoes.fpg.pt) e os Termos chegam sozinhos pelo índice `public/data/fpg-eventos.json` (`build-fpg-eventos.js`, diário; `data/fpgEventos.ts`), e o link das inscrições é SEMPRE o `fpgAdmissionsUrl` com ack (12/12/2026 — o `tournAdmissions.aspx` directo só abre com sessão).
 - **O que a seta ↗ do Kids 2 sabe, a tabela mostra — pelo MESMO caminho** (Mariana,
   12/11/2026: «em todas as tabelas, de todas as páginas, da mesma forma que aparece a
   setinha para a página de kids2, também deve de vir de lá a info daquele jogador»). A ficha

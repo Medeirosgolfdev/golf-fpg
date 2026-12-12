@@ -30,6 +30,8 @@ import { playerKey } from "../../utils/playerKey";
 import { posicoesComEmpates, temCartao } from "../../utils/classificacao";
 import { FEATURED_TOURNAMENTS } from "../../data/featuredTournaments";
 import { useLiveAdmissions } from "../../hooks/useLiveAdmissions";
+import { useJson } from "../../hooks/useJson";
+import { FPG_EVENTOS_URL, eventoDoTorneio, linksDoEvento, type FpgEventosFile } from "../../data/fpgEventos";
 import { juntarDesistentes } from "../../data/desistentes";
 import { useKidsDob } from "../../hooks/useKidsDob";
 import { precisaKidsDob, withKidsDob } from "../../data/kidsDob";
@@ -194,6 +196,10 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
   // (`tcodeReal`), nenhum se o provisório ainda não tem real (`semLinksFpg`),
   // senão o da própria entrada.
   const tcodeFpg = featured?.tcodeReal ?? (featured?.semLinksFpg ? null : (tournament.tcode ? String(tournament.tcode) : null));
+  // A página da prova no calendário da FPG (competicoes.fpg.pt), os Termos e o ack das
+  // inscrições, pelo índice gerado das páginas de evento (12/12/2026, `data/fpgEventos.ts`).
+  const fpgEventos = useJson<FpgEventosFile>(tournament.ccode && tcodeFpg ? FPG_EVENTOS_URL : null);
+  const eventoFpg = eventoDoTorneio(fpgEventos.data, tournament.ccode, tcodeFpg, tournament.date);
   // Inscrições já encerradas no último scrape → não vale a pena ir ao live
   // (a lista não muda mais e a FPG deixa de a servir): evita fetches inúteis.
   const admissionsClosed = /fechad|encerrad/i.test(admissions?.status || "");
@@ -584,8 +590,8 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
                 ))
               : tournament.ccode && tcodeFpg && (
                   <>
-                    <ExtLink href={fpgAdmissionsUrl(tournament.ccode, tcodeFpg)}
-                      title="Inscrições (tournAdmissions) na Federação"
+                    <ExtLink href={fpgAdmissionsUrl(tournament.ccode, tcodeFpg, eventoFpg?.torneio.ackInscricoes)}
+                      title="Inscrições na Federação"
                       className="tourn-ext-link">
                       Inscrições ↗
                     </ExtLink>
@@ -609,11 +615,13 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
                      os resultados reais chegam, a versão com resultados ganha o
                      dedup e pode não trazer extraLinks; sem este fallback os
                      links do clube desapareciam a meio da prova
-                  3. TOURNAMENT_EXTRA_LINKS (mapa avulso em fpg/constants.ts) */}
+                  3. TOURNAMENT_EXTRA_LINKS (mapa avulso em fpg/constants.ts)
+                  4. a página da prova no calendário da FPG e os Termos (fpgEventos) */}
             {dedupLinks([
               ...(tournament.extraLinks || []),
               ...(featured?.extraLinks || []),
               ...(TOURNAMENT_EXTRA_LINKS[`${tournament.ccode}-${tournament.tcode}`] || []),
+              ...linksDoEvento(eventoFpg),
             ]).map((lnk) => (
               <ExtLink key={lnk.url} href={lnk.url}
                 title={lnk.label}
@@ -736,7 +744,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
               admissions={effAdmissions}
               playersDB={playersDB as any}
               date={tournament.date}
-              fpgUrl={tournament.ccode && tcodeFpg ? `https://scoring.fpg.pt/lists/tournAdmissions.aspx?ccode=${tournament.ccode}&tcode=${tcodeFpg}` : undefined}
+              fpgUrl={tournament.ccode && tcodeFpg ? fpgAdmissionsUrl(tournament.ccode, tcodeFpg, eventoFpg?.torneio.ackInscricoes) : undefined}
               reservaLabel={featured?.reservaLabel}
               hcpActual={featured?.hcpActual}
               edicoes={edicoes}
