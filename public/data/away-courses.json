@@ -13585,40 +13585,6 @@
               "sd": 0
             }
           ],
-          "39701": [
-            {
-              "date": "2025-09-07",
-              "gross": 68,
-              "toPar": -4,
-              "tee": "AMARELAS",
-              "event": "Campeonato Internac de Espana Sub18 Masculino 2025",
-              "sd": -4.9
-            },
-            {
-              "date": "2025-09-06",
-              "gross": 71,
-              "toPar": -1,
-              "tee": "AMARELAS",
-              "event": "Campeonato Internac de Espana Sub18 Masculino 2025",
-              "sd": -2.5
-            },
-            {
-              "date": "2025-09-05",
-              "gross": 74,
-              "toPar": 2,
-              "tee": "AMARELAS",
-              "event": "Campeonato Internac de Espana Sub18 Masculino 2025",
-              "sd": 0
-            },
-            {
-              "date": "2025-09-04",
-              "gross": 66,
-              "toPar": -6,
-              "tee": "AMARELAS",
-              "event": "Campeonato Internac de Espana Sub18 Masculino 2025",
-              "sd": -6.6
-            }
-          ],
           "40452": [
             {
               "date": "2025-09-07",
@@ -32243,6 +32209,146 @@
           {
             "teeId": "away-oitavos-dunes-links-golf-0",
             "sex": "M",
+            "lastPlayed": "2026-12-08",
+            "teeName": "AZUIS",
+            "ratings": {
+              "holes18": {
+                "par": 71,
+                "courseRating": 68,
+                "slopeRating": 122
+              },
+              "holes9Front": {
+                "par": 36,
+                "courseRating": 34,
+                "slopeRating": 122
+              },
+              "holes9Back": {
+                "par": 35,
+                "courseRating": 34,
+                "slopeRating": 122
+              }
+            },
+            "holes": [
+              {
+                "hole": 1,
+                "par": 4,
+                "si": 5,
+                "distance": 312
+              },
+              {
+                "hole": 2,
+                "par": 4,
+                "si": 15,
+                "distance": 262
+              },
+              {
+                "hole": 3,
+                "par": 3,
+                "si": 11,
+                "distance": 115
+              },
+              {
+                "hole": 4,
+                "par": 4,
+                "si": 13,
+                "distance": 268
+              },
+              {
+                "hole": 5,
+                "par": 4,
+                "si": 1,
+                "distance": 341
+              },
+              {
+                "hole": 6,
+                "par": 4,
+                "si": 9,
+                "distance": 334
+              },
+              {
+                "hole": 7,
+                "par": 5,
+                "si": 7,
+                "distance": 400
+              },
+              {
+                "hole": 8,
+                "par": 5,
+                "si": 3,
+                "distance": 455
+              },
+              {
+                "hole": 9,
+                "par": 3,
+                "si": 17,
+                "distance": 117
+              },
+              {
+                "hole": 10,
+                "par": 4,
+                "si": 4,
+                "distance": 328
+              },
+              {
+                "hole": 11,
+                "par": 4,
+                "si": 14,
+                "distance": 264
+              },
+              {
+                "hole": 12,
+                "par": 3,
+                "si": 10,
+                "distance": 148
+              },
+              {
+                "hole": 13,
+                "par": 5,
+                "si": 6,
+                "distance": 398
+              },
+              {
+                "hole": 14,
+                "par": 3,
+                "si": 12,
+                "distance": 128
+              },
+              {
+                "hole": 15,
+                "par": 3,
+                "si": 18,
+                "distance": 107
+              },
+              {
+                "hole": 16,
+                "par": 5,
+                "si": 16,
+                "distance": 444
+              },
+              {
+                "hole": 17,
+                "par": 4,
+                "si": 8,
+                "distance": 380
+              },
+              {
+                "hole": 18,
+                "par": 4,
+                "si": 2,
+                "distance": 368
+              }
+            ],
+            "distances": {
+              "total": 5169,
+              "front9": 2604,
+              "back9": 2565,
+              "holesCount": 18,
+              "complete18": true
+            }
+          },
+          {
+            "teeId": "away-oitavos-dunes-links-golf-1",
+            "sex": "M",
             "lastPlayed": "2026-11-29",
             "teeName": "BRANCAS",
             "ratings": {
@@ -32382,6 +32488,16 @@
           }
         ],
         "_players": {
+          "59328": [
+            {
+              "date": "2026-12-08",
+              "gross": 87,
+              "toPar": 16,
+              "tee": "AZUIS",
+              "event": "First round in 2 months",
+              "sd": 17.6
+            }
+          ],
           "60213": [
             {
               "date": "2026-11-29",
