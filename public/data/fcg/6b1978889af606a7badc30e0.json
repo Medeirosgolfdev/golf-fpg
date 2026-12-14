@@ -1,0 +1,278 @@
+{
+  "gameId": "6b1978889af606a7badc30e0",
+  "fetchedAt": "2026-12-14T20:39:39.252Z",
+  "game": {
+    "_id": "6b1978889af606a7badc30e0",
+    "name": "CAMPEONATO DE BALEARES SUB 21 - 18 HOYOS",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-07-03T07:00:25.244Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b1978889af606a7badc310e",
+      "name": "CAMPEONATO DE BALEARES SUB 21 - 18 HOYOS",
+      "clientName": "Federación Balear de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a6d4d36dfe90dea324a",
+      "name": "CLUB DEPORTIVO GOLF MAIORIS",
+      "city": "LLUCMAJOR",
+      "state": "MALLORCA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a6d4d36dfe90dea324b",
+      "name": "MAIORIS",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.9,
+        "slope": 134,
+        "par": 72,
+        "_id": "6b1978889af606a7badc31ef"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.6,
+        "slope": 127,
+        "par": 72,
+        "_id": "6b1978889af606a7badc3221"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.3,
+        "slope": 138,
+        "par": 72,
+        "_id": "6b1978889af606a7badc31d6"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 70.7,
+        "slope": 128,
+        "par": 72,
+        "_id": "6b1978889af606a7badc323a"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.9,
+        "slope": 134,
+        "par": 72,
+        "_id": "6b1978889af606a7badc3208"
+      },
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 76.9,
+        "slope": 139,
+        "par": 72,
+        "_id": "6b1978889af606a7badc3253"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 81,
+        "slope": 143,
+        "par": 72,
+        "_id": "6b1978889af606a7badc326c"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 79.2,
+        "slope": 139,
+        "par": 72,
+        "_id": "6b1978889af606a7badc3286"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b1978889af606a7badc3126",
+      "name": "Sub-16 Masculino",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc3129",
+      "name": "Sub-14 Masculino",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc312c",
+      "name": "Sub-12 Masculino",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc312f",
+      "name": "Sub-16 Femenino",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc3132",
+      "name": "Sub-14 Femenino",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc3135",
+      "name": "Sub-12 Femenino",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc3141",
+      "name": "SCRATCH MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc3144",
+      "name": "SCRATCH FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc3138",
+      "name": "handica general",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc313b",
+      "name": "General Masculino Sub-21",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc313e",
+      "name": "General Femenino Sub-21",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1978889af606a7badc3147",
+      "name": "HANDICAP GENERAL FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

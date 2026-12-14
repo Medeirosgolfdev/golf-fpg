@@ -1,7 +1,7 @@
 {
   "tourId": 75887,
   "url": "https://www.nextcaddy.com/tour/75887",
-  "scrapedAt": "2026-12-07T14:50:41.664Z",
+  "scrapedAt": "2026-12-14T20:34:47.155Z",
   "meta": {
     "name": "ESCUELA COMPETICIÓN 9 HOYOS",
     "organizer": null,
@@ -21,10 +21,124 @@
     "dateIso": "2026-12-08",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 28,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 7,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Jeronimo Rodriguez Astolfi",
+          "licencia": "AM02466106",
+          "hcp": 53.8,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": -5,
+          "inscribedId": 2463296
+        },
+        {
+          "pos": 2,
+          "name": "Carlos Salido Maesso",
+          "licencia": "AM02169809",
+          "hcp": 50.8,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2463297
+        },
+        {
+          "pos": 3,
+          "name": "Pablo Benjumea Rodriguez",
+          "licencia": "AM02483394",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2463292
+        },
+        {
+          "pos": 4,
+          "name": "Joaquin Muñiz Pumar",
+          "licencia": "AM02305564",
+          "hcp": 42.1,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2463290
+        },
+        {
+          "pos": 5,
+          "name": "Enrique Osborne Loring",
+          "licencia": "AM02488226",
+          "hcp": 46.2,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2463298
+        },
+        {
+          "pos": null,
+          "name": "Mateo Muñoz-Calero Fernandez De Cordova",
+          "licencia": "AM02474706",
+          "hcp": 51.1,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464322
+        },
+        {
+          "pos": null,
+          "name": "Beatriz Abaurre Romero",
+          "licencia": "AM02377545",
+          "hcp": 49.6,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2463291
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 7
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -93,7 +207,7 @@
           "time": "13:40",
           "tee": 1,
           "name": "Enrique Osborne Loring",
-          "hcp": 47.4,
+          "hcp": 46.2,
           "ins": "2463298",
           "jid": "81387",
           "nivel": "B"
@@ -108,11 +222,20 @@
           "nivel": "I"
         },
         {
-          "time": "13:50",
+          "time": "13:40",
           "tee": 1,
           "name": "Carlos Salido Maesso",
-          "hcp": 50.2,
+          "hcp": 50.8,
           "ins": "2463297",
+          "jid": "81387",
+          "nivel": "B"
+        },
+        {
+          "time": "13:50",
+          "tee": 1,
+          "name": "Mateo Muñoz-Calero Fernandez De Cordova",
+          "hcp": 51.1,
+          "ins": "2464322",
           "jid": "81387",
           "nivel": "B"
         },

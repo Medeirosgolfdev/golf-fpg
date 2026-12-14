@@ -1,7 +1,7 @@
 {
   "tourId": 75504,
   "url": "https://www.nextcaddy.com/tour/75504",
-  "scrapedAt": "2026-12-07T14:50:47.456Z",
+  "scrapedAt": "2026-12-14T20:34:56.396Z",
   "meta": {
     "name": "Torneo de Navidad Sherry Golf Jerez Categoría Campo Pitch & Putt",
     "organizer": null,
@@ -22,10 +22,220 @@
     "dateIso": "2026-12-12",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 32,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 15,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Jose Maria Montero De Espinosa Copado",
+          "licencia": "AM00613569",
+          "hcp": 24.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2462412
+        },
+        {
+          "pos": 2,
+          "name": "Andres Delgado Gomez",
+          "licencia": "AMC3374464",
+          "hcp": 38,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 40,
+          "toPar": -4,
+          "inscribedId": 2455884
+        },
+        {
+          "pos": 3,
+          "name": "Antonio Martín Domínguez",
+          "licencia": "AM00753463",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2455421
+        },
+        {
+          "pos": 4,
+          "name": "Shaun Eamonn Gavigan",
+          "licencia": "AMG3492187",
+          "hcp": 38.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2455419
+        },
+        {
+          "pos": 5,
+          "name": "Salvador Espinosa Rodriguez",
+          "licencia": "AMC3018258",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2459953
+        },
+        {
+          "pos": 6,
+          "name": "Jesus Fernandez Troncoso",
+          "licencia": "AMG3528972",
+          "hcp": 36.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2455417
+        },
+        {
+          "pos": 7,
+          "name": "Juan Romero Bernal",
+          "licencia": "AMC3965804",
+          "hcp": 3.1,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2463962
+        },
+        {
+          "pos": 8,
+          "name": "Maria Lopez Noguero",
+          "licencia": "AMG3079343",
+          "hcp": 41,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2455413
+        },
+        {
+          "pos": 9,
+          "name": "Bruno Mateos Alvarez",
+          "licencia": "AMC3965228",
+          "hcp": 5.7,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2461748
+        },
+        {
+          "pos": 10,
+          "name": "Sara Ruiz Bermudez",
+          "licencia": "AMF7996265",
+          "hcp": 9.8,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2455422
+        },
+        {
+          "pos": 11,
+          "name": "Marta Diaz Muñoz",
+          "licencia": "AMC3018259",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2459955
+        },
+        {
+          "pos": 12,
+          "name": "Maria Luisa Mayolin Delgado",
+          "licencia": "AMC3374467",
+          "hcp": 33.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2455885
+        },
+        {
+          "pos": 13,
+          "name": "Francisco Manuel Cala Barrera",
+          "licencia": "AM00903693",
+          "hcp": 23.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2467578
+        },
+        {
+          "pos": 14,
+          "name": "Jose Manuel Sanchez De Castro Lopez",
+          "licencia": "AM00919138",
+          "hcp": 30.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2464547
+        },
+        {
+          "pos": 15,
+          "name": "Manuela Mendez Verjano",
+          "licencia": "AMD5966272",
+          "hcp": 37.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2466042
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 15
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -57,9 +267,9 @@
     },
     {
       "orden": 5,
-      "name": "Guadalupe Agudo Montero",
-      "licencia": "AM00129678",
-      "hcp": 18.2,
+      "name": "Manuela Mendez Verjano",
+      "licencia": "AMD5966272",
+      "hcp": 37.4,
       "nivel": "S"
     },
     {
@@ -108,7 +318,7 @@
       "orden": 7,
       "name": "Jose Maria Montero De Espinosa Copado",
       "licencia": "AM00613569",
-      "hcp": 26.1,
+      "hcp": 24.3,
       "nivel": "S"
     },
     {
@@ -117,9 +327,164 @@
       "licencia": "AMC3965804",
       "hcp": 3.1,
       "nivel": "C"
+    },
+    {
+      "orden": 9,
+      "name": "Jose Manuel Sanchez De Castro Lopez",
+      "licencia": "AM00919138",
+      "hcp": 30.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 10,
+      "name": "Francisco Manuel Cala Barrera",
+      "licencia": "AM00903693",
+      "hcp": 23.7,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Jose Manuel Sanchez De Castro Lopez",
+          "hcp": 30.6,
+          "ins": "2464547",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Maria Luisa Mayolin Delgado",
+          "hcp": 33.3,
+          "ins": "2455885",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Jose Maria Montero De Espinosa Copado",
+          "hcp": 24.3,
+          "ins": "2462412",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Juan Romero Bernal",
+          "hcp": 3.1,
+          "ins": "2463962",
+          "jid": "80958",
+          "nivel": "C"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Bruno Mateos Alvarez",
+          "hcp": 5.7,
+          "ins": "2461748",
+          "jid": "80958",
+          "nivel": "C"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Sara Ruiz Bermudez",
+          "hcp": 9.8,
+          "ins": "2455422",
+          "jid": "80958",
+          "nivel": "I"
+        },
+        {
+          "time": "09:30",
+          "tee": 2,
+          "name": "Shaun Eamonn Gavigan",
+          "hcp": 38.8,
+          "ins": "2455419",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Antonio Martín Domínguez",
+          "hcp": 16.2,
+          "ins": "2455421",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Francisco Manuel Cala Barrera",
+          "hcp": 23.7,
+          "ins": "2467578",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Jesus Fernandez Troncoso",
+          "hcp": 36.4,
+          "ins": "2455417",
+          "jid": "80958",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Maria Lopez Noguero",
+          "hcp": 41,
+          "ins": "2455413",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Salvador Espinosa Rodriguez",
+          "hcp": 36,
+          "ins": "2459953",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Marta Diaz Muñoz",
+          "hcp": 36,
+          "ins": "2459955",
+          "jid": "80958",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Manuela Mendez Verjano",
+          "hcp": 37.4,
+          "ins": "2466042",
+          "jid": "80958",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Andres Delgado Gomez",
+          "hcp": 38,
+          "ins": "2455884",
+          "jid": "80958",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -135,11 +500,76 @@
       "roundId": 80958
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Mateos Alvarez, Bruno",
+          "holeNumber": 6,
+          "createdAt": "12/12/26 10:20:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mayolin Delgado, Maria Luisa",
+          "holeNumber": 10,
+          "createdAt": "12/12/26 11:15:11",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Romero  Bernal, Juan",
+          "holeNumber": 13,
+          "createdAt": "12/12/26 11:35:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mateos Alvarez, Bruno",
+          "holeNumber": 12,
+          "createdAt": "12/12/26 11:37:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mateos Alvarez, Bruno",
+          "holeNumber": 17,
+          "createdAt": "12/12/26 12:15:40",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Romero  Bernal, Juan",
+          "holeNumber": 17,
+          "createdAt": "12/12/26 12:15:52",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Montero De Espinosa Copado, Jose Maria",
+          "holeNumber": 18,
+          "createdAt": "12/12/26 12:29:12",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Bermudez, Sara",
+          "holeNumber": 2,
+          "createdAt": "12/12/26 12:41:59",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Fernandez Troncoso, Jesus",
+          "holeNumber": 16,
+          "createdAt": "12/12/26 12:44:14",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Espinosa Rodriguez, Salvador",
+          "holeNumber": 16,
+          "createdAt": "12/12/26 13:16:39",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/pdf/1119134790_torneo_navidad_2026_nextcaddy.pdf",
     "/uploads/reglamento-torneo-de-navidad-12-DICIEMBRE-2026.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-07T14:51:50.185Z"
+  ]
 }

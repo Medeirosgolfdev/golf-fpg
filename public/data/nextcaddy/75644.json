@@ -1,13 +1,13 @@
 {
   "tourId": 75644,
   "url": "https://www.nextcaddy.com/tour/75644",
-  "scrapedAt": "2026-12-07T14:50:49.092Z",
+  "scrapedAt": "2026-12-14T20:38:14.862Z",
   "meta": {
     "name": "torneo escuela infantil 9 hoyos largos",
     "organizer": null,
     "course": "Real Club el Candado",
     "courseCode": "AM04",
-    "dateStart": "2026-12-12",
+    "dateStart": "2026-12-14",
     "dateEnd": null,
     "format": "Stableford (Handicap)  Señoras  Caballer",
     "categories": [
@@ -19,23 +19,1708 @@
       "Senior",
       "Juvenil"
     ],
-    "dateIso": "2026-12-12",
+    "dateIso": "2026-12-14",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
-  "inscritos": [],
+  "course": {
+    "par": [
+      4,
+      4,
+      4,
+      5,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "si": [
+      9,
+      1,
+      7,
+      5,
+      17,
+      3,
+      13,
+      11,
+      15,
+      10,
+      2,
+      8,
+      6,
+      18,
+      4,
+      14,
+      12,
+      16
+    ],
+    "meters": [
+      254,
+      379,
+      236,
+      436,
+      100,
+      169,
+      104,
+      275,
+      288,
+      254,
+      379,
+      236,
+      436,
+      100,
+      169,
+      104,
+      275,
+      288
+    ],
+    "parTotal": 68
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap General",
+      "expectedJugadores": 19,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Alvaro Morales Navarro",
+          "licencia": "AM15158853",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": -11,
+          "inscribedId": 2468527,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                8,
+                3,
+                9,
+                3,
+                7,
+                3,
+                4,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 2,
+          "name": "Alfonso Queipo De Llano Burgos",
+          "licencia": "AM15156485",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": -5,
+          "inscribedId": 2468563,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                7,
+                4,
+                8,
+                3,
+                4,
+                3,
+                5,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 3,
+          "name": "Nacho Bustos Nieto",
+          "licencia": "AM04516676",
+          "hcp": null,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": -4,
+          "inscribedId": 2468528,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                4,
+                3,
+                5,
+                7,
+                3,
+                4,
+                4,
+                4,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 4,
+          "name": "Pablo Martin-Montalvo Diaz",
+          "licencia": "AM04986828",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": -4,
+          "inscribedId": 2468537,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                5,
+                5,
+                7,
+                3,
+                3,
+                3,
+                6,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 5,
+          "name": "Javier Anaya Molina",
+          "licencia": "AM04180828",
+          "hcp": null,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": -3,
+          "inscribedId": 2468529,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                5,
+                6,
+                5,
+                9,
+                2,
+                4,
+                3,
+                4,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 6,
+          "name": "Gonzalo Ruiz Valverde",
+          "licencia": "AM15516600",
+          "hcp": null,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2468532,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                6,
+                5,
+                7,
+                4,
+                5,
+                3,
+                5,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 7,
+          "name": "Amaia Garcia Zafra",
+          "licencia": "AM04989218",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2468574,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                9,
+                6,
+                5,
+                8,
+                3,
+                4,
+                5,
+                9,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                222,
+                362,
+                215,
+                367,
+                89,
+                154,
+                91,
+                248,
+                265,
+                222,
+                362,
+                215,
+                367,
+                89,
+                154,
+                91,
+                248,
+                265
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 8,
+          "name": "Jaime Llorca Suarez",
+          "licencia": "AM15418740",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2468568,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                4,
+                9,
+                7,
+                7,
+                5,
+                4,
+                4,
+                9,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 9,
+          "name": "Gonzalo Cazorla Perea",
+          "licencia": "AM15934958",
+          "hcp": null,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2468538,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                4,
+                5,
+                5,
+                5,
+                3,
+                4,
+                3,
+                4,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 10,
+          "name": "Martin Calero Mora",
+          "licencia": "AM04965059",
+          "hcp": null,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2468561,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                8,
+                7,
+                8,
+                3,
+                6,
+                4,
+                5,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 11,
+          "name": "Antonio Cano Leiva",
+          "licencia": "AM04373166",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2468567,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                9,
+                7,
+                7,
+                4,
+                5,
+                5,
+                9,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 12,
+          "name": "Hector Gonzalez Ortega",
+          "licencia": "AM04983718",
+          "hcp": null,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2468531,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                6,
+                4,
+                5,
+                3,
+                4,
+                4,
+                4,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 13,
+          "name": "Ana Garcia Zafra",
+          "licencia": "AM04989217",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2468570,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                9,
+                9,
+                8,
+                9,
+                6,
+                4,
+                3,
+                5,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                222,
+                362,
+                215,
+                367,
+                89,
+                154,
+                91,
+                248,
+                265,
+                222,
+                362,
+                215,
+                367,
+                89,
+                154,
+                91,
+                248,
+                265
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 14,
+          "name": "Jose Antonio Santos Sanchez-Ybarguen",
+          "licencia": "AM04962691",
+          "hcp": null,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2468525,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                7,
+                6,
+                6,
+                6,
+                5,
+                5,
+                6,
+                6,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 15,
+          "name": "Francisco Garcia Ramirez",
+          "licencia": "AM00481505",
+          "hcp": null,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 7,
+          "inscribedId": 2468605,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                9,
+                6,
+                9,
+                4,
+                5,
+                4,
+                6,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 16,
+          "name": "Marcus Garcia Roberts",
+          "licencia": "AM04477367",
+          "hcp": null,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 8,
+          "toPar": 10,
+          "inscribedId": 2468565,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                9,
+                5,
+                9,
+                9,
+                9,
+                6,
+                5,
+                7,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 17,
+          "name": "Rodrigo Dominguez Cano",
+          "licencia": "AM04977917",
+          "hcp": null,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 7,
+          "toPar": 11,
+          "inscribedId": 2468562,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                9,
+                9,
+                9,
+                5,
+                9,
+                5,
+                6,
+                6,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 18,
+          "name": "Aitana Alcaide Galacho",
+          "licencia": "AM04986520",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 7,
+          "toPar": 11,
+          "inscribedId": 2468572,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                9,
+                9,
+                9,
+                9,
+                6,
+                8,
+                6,
+                6,
+                6,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                222,
+                362,
+                215,
+                367,
+                89,
+                154,
+                91,
+                248,
+                265,
+                222,
+                362,
+                215,
+                367,
+                89,
+                154,
+                91,
+                248,
+                265
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 19,
+          "name": "Valentino Savino Gunther",
+          "licencia": "AM04473512",
+          "hcp": null,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 5,
+          "toPar": 13,
+          "inscribedId": 2468566,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                9,
+                9,
+                8,
+                9,
+                8,
+                6,
+                7,
+                7,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288,
+                254,
+                379,
+                236,
+                436,
+                100,
+                169,
+                104,
+                275,
+                288
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap General",
+      "jugadores": 19
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Jose Antonio Santos Sanchez-Ybarguen",
+      "licencia": "AM04962691",
+      "hcp": 35,
+      "nivel": "A"
+    },
+    {
+      "orden": 2,
+      "name": "Alvaro Morales Navarro",
+      "licencia": "AM15158853",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 3,
+      "name": "Nacho Bustos Nieto",
+      "licencia": "AM04516676",
+      "hcp": 21.7,
+      "nivel": "I"
+    },
+    {
+      "orden": 4,
+      "name": "Javier Anaya Molina",
+      "licencia": "AM04180828",
+      "hcp": 23.9,
+      "nivel": "I"
+    },
+    {
+      "orden": 5,
+      "name": "Jaime Martin-Montalvo Diaz",
+      "licencia": "AM04986826",
+      "hcp": 17.2,
+      "nivel": "I"
+    },
+    {
+      "orden": 6,
+      "name": "Hector Gonzalez Ortega",
+      "licencia": "AM04983718",
+      "hcp": 16.6,
+      "nivel": "A"
+    },
+    {
+      "orden": 7,
+      "name": "Gonzalo Ruiz Valverde",
+      "licencia": "AM15516600",
+      "hcp": 34.3,
+      "nivel": "I"
+    },
+    {
+      "orden": 8,
+      "name": "Sergio Lopez Lopez",
+      "licencia": "AM04937533",
+      "hcp": 5.8,
+      "nivel": "I"
+    },
+    {
+      "orden": 9,
+      "name": "Rafael Salido Reina",
+      "licencia": "AM15945944",
+      "hcp": 6.8,
+      "nivel": "B"
+    },
+    {
+      "orden": 10,
+      "name": "Pablo Martin-Montalvo Diaz",
+      "licencia": "AM04986828",
+      "hcp": 31.4,
+      "nivel": "B"
+    },
+    {
+      "orden": 11,
+      "name": "Gonzalo Cazorla Perea",
+      "licencia": "AM15934958",
+      "hcp": 9.1,
+      "nivel": "I"
+    },
+    {
+      "orden": 12,
+      "name": "Martin Calero Mora",
+      "licencia": "AM04965059",
+      "hcp": 46.5,
+      "nivel": "A"
+    },
+    {
+      "orden": 13,
+      "name": "Rodrigo Dominguez Cano",
+      "licencia": "AM04977917",
+      "hcp": 39.7,
+      "nivel": "A"
+    },
+    {
+      "orden": 14,
+      "name": "Alfonso Queipo De Llano Burgos",
+      "licencia": "AM15156485",
+      "hcp": 37.8,
+      "nivel": "B"
+    },
+    {
+      "orden": 15,
+      "name": "Marcus Garcia Roberts",
+      "licencia": "AM04477367",
+      "hcp": 41,
+      "nivel": "I"
+    },
+    {
+      "orden": 16,
+      "name": "Valentino Savino Gunther",
+      "licencia": "AM04473512",
+      "hcp": 37,
+      "nivel": "B"
+    },
+    {
+      "orden": 17,
+      "name": "Antonio Cano Leiva",
+      "licencia": "AM04373166",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 18,
+      "name": "Jaime Llorca Suarez",
+      "licencia": "AM15418740",
+      "hcp": 49.9,
+      "nivel": "B"
+    },
+    {
+      "orden": 19,
+      "name": "Francisco Garcia Ramirez",
+      "licencia": "AM00481505",
+      "hcp": 37.3,
+      "nivel": "I"
+    },
+    {
+      "orden": 20,
+      "name": "Jeronimo Molina Travesedo",
+      "licencia": "AM04469733",
+      "hcp": 47.2,
+      "nivel": "B"
+    },
+    {
+      "orden": 21,
+      "name": "Gonzalo Rico Rodriguez",
+      "licencia": "AM04031690",
+      "hcp": 36,
+      "nivel": "A"
+    },
+    {
+      "orden": 22,
+      "name": "Carlos Benavides Almagro",
+      "licencia": "AM04957368",
+      "hcp": 44.9,
+      "nivel": "A"
+    },
+    {
+      "orden": 1,
+      "name": "Ana Garcia Zafra",
+      "licencia": "AM04989217",
+      "hcp": 48,
+      "nivel": "B"
+    },
+    {
+      "orden": 2,
+      "name": "Aitana Alcaide Galacho",
+      "licencia": "AM04986520",
+      "hcp": 48,
+      "nivel": "B"
+    },
+    {
+      "orden": 3,
+      "name": "Amaia Garcia Zafra",
+      "licencia": "AM04989218",
+      "hcp": 50.8,
+      "nivel": "B"
+    }
+  ],
   "horarios": [],
   "estadisticas": {
-    "0": {},
-    "1": {},
-    "2": {},
-    "3": {},
-    "4": {},
-    "5": {},
-    "6": {}
+    "0": {
+      "p": {
+        "id": 162848,
+        "datos": [
+          [
+            "Tipo",
+            "Total"
+          ],
+          [
+            "Par",
+            46
+          ],
+          [
+            "Birdie",
+            5
+          ],
+          [
+            "Eagle",
+            0
+          ],
+          [
+            "Bogey",
+            43
+          ],
+          [
+            "Peor",
+            104
+          ]
+        ]
+      },
+      "bvg": {
+        "id": 162849,
+        "datos": [
+          [
+            "Hoyo",
+            "Sobrepar"
+          ],
+          [
+            "1",
+            55
+          ],
+          [
+            "2",
+            61
+          ],
+          [
+            "3",
+            45
+          ],
+          [
+            "4",
+            54
+          ],
+          [
+            "5",
+            26
+          ],
+          [
+            "6",
+            45
+          ],
+          [
+            "7",
+            22
+          ],
+          [
+            "8",
+            35
+          ],
+          [
+            "9",
+            30
+          ]
+        ]
+      }
+    },
+    "1": {
+      "lxy": {
+        "id": 162850,
+        "datos": [
+          [
+            "Hoyo",
+            "alvaro morales navarro",
+            "alfonso queipo de llano",
+            "PABLO MARTIN-MONTALVO"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 2",
+            0,
+            1,
+            0
+          ],
+          [
+            "Hoyo 3",
+            -4,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 4",
+            -3,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 5",
+            -5,
+            -1,
+            -2
+          ],
+          [
+            "Hoyo 6",
+            -4,
+            -2,
+            -4
+          ],
+          [
+            "Hoyo 7",
+            -6,
+            -4,
+            -5
+          ],
+          [
+            "Hoyo 8",
+            -9,
+            -5,
+            -4
+          ],
+          [
+            "Hoyo 9",
+            -11,
+            -5,
+            -4
+          ],
+          [
+            "Hoyo 10",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 11",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 12",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 13",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 14",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 15",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 16",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 17",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 18",
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "hvg": {
+        "id": 162851,
+        "datos": [
+          [
+            "Hoyo",
+            "alvaro morales navarro",
+            "alfonso queipo de llano",
+            "PABLO MARTIN-MONTALVO"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 2",
+            1,
+            1,
+            -1
+          ],
+          [
+            "Hoyo 3",
+            -4,
+            -2,
+            -1
+          ],
+          [
+            "Hoyo 4",
+            1,
+            1,
+            0
+          ],
+          [
+            "Hoyo 5",
+            -2,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 6",
+            1,
+            -1,
+            -2
+          ],
+          [
+            "Hoyo 7",
+            -2,
+            -2,
+            -1
+          ],
+          [
+            "Hoyo 8",
+            -3,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 9",
+            -2,
+            0,
+            0
+          ],
+          [
+            "Hoyo 10",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 11",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 12",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 13",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 14",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 15",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 16",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 17",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 18",
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
   },
   "roundIds": [
     {
@@ -43,9 +1728,45 @@
       "roundId": 81121
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Anaya Molina, Javier",
+          "holeNumber": 5,
+          "createdAt": "14/12/26 15:05:42",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Bustos Nieto, Nacho",
+          "holeNumber": 2,
+          "createdAt": "14/12/26 15:05:43",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lopez Lopez, Sergio",
+          "holeNumber": 8,
+          "createdAt": "14/12/26 15:05:43",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Salido Reina, Rafael",
+          "holeNumber": 7,
+          "createdAt": "14/12/26 15:05:43",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Morales Navarro, Alvaro",
+          "holeNumber": 3,
+          "createdAt": "14/12/26 15:05:43",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
   ],
-  "horariosScrapedAt": "2026-12-07T14:51:51.229Z"
+  "horariosScrapedAt": "2026-12-14T20:36:20.458Z"
 }

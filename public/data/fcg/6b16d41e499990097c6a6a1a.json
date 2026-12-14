@@ -1,0 +1,252 @@
+{
+  "gameId": "6b16d41e499990097c6a6a1a",
+  "fetchedAt": "2026-12-14T20:39:22.073Z",
+  "game": {
+    "_id": "6b16d41e499990097c6a6a1a",
+    "name": "I PRUEBA CIRCUITO JUNIOR 18 HOYOS + I PUNTUABLE ZONAL",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-02-13T08:00:01.134Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b16d41e499990097c6a6a48",
+      "name": "I PRUEBA CIRCUITO JUNIOR 18 HOYOS + I PUNTUABLE ZONAL",
+      "clientName": "Federación Balear de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a6d4d36dfe90dea3222",
+      "name": "CLUB DE GOLF CAPDEPERA",
+      "city": "ARTÀ",
+      "state": "MALLORCA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a6d4d36dfe90dea3223",
+      "name": "CAPDEPERA",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.9,
+        "slope": 143,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf8d6"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 70.7,
+        "slope": 140,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf8ef"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.6,
+        "slope": 130,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf921"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 66,
+        "slope": 128,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf953"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73.3,
+        "slope": 136,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf908"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.7,
+        "slope": 132,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf93a"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 78,
+        "slope": 145,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf96c"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 76.7,
+        "slope": 143,
+        "par": 72,
+        "_id": "6b16d6b0499990097cdbf985"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b16d41e499990097c6a6a61",
+      "name": "SCRATCH MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a67",
+      "name": "SCRATCH FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a6d",
+      "name": "CADETE MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a70",
+      "name": "CADETE FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a73",
+      "name": "INFANTIL MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a76",
+      "name": "INFANTIL FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a79",
+      "name": "SUB-12 MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a7c",
+      "name": "SUB-12 FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a64",
+      "name": "HANDICAP MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d41e499990097c6a6a6a",
+      "name": "HANDICAP FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

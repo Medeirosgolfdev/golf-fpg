@@ -1,7 +1,7 @@
 {
   "tourId": 75935,
   "url": "https://www.nextcaddy.com/tour/75935",
-  "scrapedAt": "2026-12-07T14:50:41.759Z",
+  "scrapedAt": "2026-12-14T20:34:48.560Z",
   "meta": {
     "name": "MENS DAY 8/12",
     "organizer": null,
@@ -20,20 +20,1586 @@
     "dateIso": "2026-12-08",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
-  "inscritos": [],
+  "course": {
+    "parTotal": 34,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap General",
+      "expectedJugadores": 62,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Graham Blackburn",
+          "licencia": "AM76777364",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2464879
+        },
+        {
+          "pos": 2,
+          "name": "Lars Ole Bell Andersen",
+          "licencia": "AM76923108",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 39,
+          "toPar": -3,
+          "inscribedId": 2464967
+        },
+        {
+          "pos": 3,
+          "name": "Thomas Keenan Mcmillan",
+          "licencia": "AM76488968",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2464910
+        },
+        {
+          "pos": 4,
+          "name": "Andrew Philip West",
+          "licencia": "AM76485663",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2464909
+        },
+        {
+          "pos": 5,
+          "name": "Mark Langley",
+          "licencia": "AM76033186",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2464897
+        },
+        {
+          "pos": 6,
+          "name": "Peter Bundgard",
+          "licencia": "AM76946855",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2464968
+        },
+        {
+          "pos": 7,
+          "name": "John R. Lawson",
+          "licencia": "AM76617774",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2464938
+        },
+        {
+          "pos": 8,
+          "name": "Shaun James",
+          "licencia": "AM76517674",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2464790
+        },
+        {
+          "pos": 9,
+          "name": "Martin Schmier",
+          "licencia": "AM76086891",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2464959
+        },
+        {
+          "pos": 10,
+          "name": "Hans Thorbojon Ekeberg",
+          "licencia": "AM76761235",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2464957
+        },
+        {
+          "pos": 11,
+          "name": "Martin Joerg Gehring",
+          "licencia": "AM76164310",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2464958
+        },
+        {
+          "pos": 12,
+          "name": "John Flynn",
+          "licencia": "AM76089138",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2464837
+        },
+        {
+          "pos": 13,
+          "name": "Bjarne Dideriksen",
+          "licencia": "AM76700327",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2464966
+        },
+        {
+          "pos": 14,
+          "name": "Martin Evans",
+          "licencia": "AM76172046",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2464978
+        },
+        {
+          "pos": 15,
+          "name": "Wayne Ashe-Browne",
+          "licencia": "AMB5489751",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2464976
+        },
+        {
+          "pos": 16,
+          "name": "Lippens Philippe Marcel",
+          "licencia": "AM76478287",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464935
+        },
+        {
+          "pos": 17,
+          "name": "Martin Harrington",
+          "licencia": "AM76918998",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464921
+        },
+        {
+          "pos": 18,
+          "name": "Marc Antoine Enlart",
+          "licencia": "AM76965471",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2465003
+        },
+        {
+          "pos": 19,
+          "name": "Timothy Barry",
+          "licencia": "AM76886717",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2464896
+        },
+        {
+          "pos": 20,
+          "name": "Andrew Mitchell",
+          "licencia": "AM76926037",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2464937
+        },
+        {
+          "pos": 21,
+          "name": "David Alsop",
+          "licencia": "AMB5417613",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2464906
+        },
+        {
+          "pos": 22,
+          "name": "Robert Richards",
+          "licencia": "AM76959136",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2464974
+        },
+        {
+          "pos": 23,
+          "name": "Michael Partridge",
+          "licencia": "AM76951885",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2464923
+        },
+        {
+          "pos": 24,
+          "name": "Paul Barrett",
+          "licencia": "AM76943935",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2464972
+        },
+        {
+          "pos": 25,
+          "name": "Carlos Maria Hirschfeld Cobian",
+          "licencia": "AM76091046",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2464797
+        },
+        {
+          "pos": 26,
+          "name": "Alexander Walsoe",
+          "licencia": "AM76198382",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464988
+        },
+        {
+          "pos": 27,
+          "name": "Aneel Singh Sohal",
+          "licencia": "AM76060131",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464801
+        },
+        {
+          "pos": 28,
+          "name": "Charles Jonathan Holden",
+          "licencia": "AM76096682",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464905
+        },
+        {
+          "pos": 29,
+          "name": "Yann Simonon",
+          "licencia": "AM76903258",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464962
+        },
+        {
+          "pos": 30,
+          "name": "Lawrence Davison",
+          "licencia": "AM76359536",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464836
+        },
+        {
+          "pos": 31,
+          "name": "John Hill",
+          "licencia": "AM76170029",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2464980
+        },
+        {
+          "pos": 32,
+          "name": "Graham John Robinson",
+          "licencia": "AM76783754",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2464940
+        },
+        {
+          "pos": 33,
+          "name": "Philip Orr",
+          "licencia": "AM76937266",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2464973
+        },
+        {
+          "pos": 34,
+          "name": "Bent Nielsen",
+          "licencia": "AM76930539",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2464948
+        },
+        {
+          "pos": 35,
+          "name": "Neil Copland",
+          "licencia": "AM76496228",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2464960
+        },
+        {
+          "pos": 36,
+          "name": "Gadde Sven Roger",
+          "licencia": "AM76322141",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2464918
+        },
+        {
+          "pos": 37,
+          "name": "Arthur Charles Armstrong",
+          "licencia": "AM76077049",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2465004
+        },
+        {
+          "pos": 38,
+          "name": "Michael De Rijk",
+          "licencia": "AM76898521",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464977
+        },
+        {
+          "pos": 39,
+          "name": "Derek Cooper",
+          "licencia": "AM76946225",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464877
+        },
+        {
+          "pos": 40,
+          "name": "David Ballard",
+          "licencia": "AM76966183",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464878
+        },
+        {
+          "pos": 41,
+          "name": "Marc Theeus",
+          "licencia": "AM76615636",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464955
+        },
+        {
+          "pos": 42,
+          "name": "William F. Nicholls",
+          "licencia": "AM76604230",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464903
+        },
+        {
+          "pos": 43,
+          "name": "Brendan Monaghan",
+          "licencia": "AM76481985",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2464979
+        },
+        {
+          "pos": 44,
+          "name": "Christian Andreas Solbrig",
+          "licencia": "AM76971494",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2464934
+        },
+        {
+          "pos": 45,
+          "name": "Guy Bisin",
+          "licencia": "AM76071888",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2464735
+        },
+        {
+          "pos": 46,
+          "name": "Neil Ingram",
+          "licencia": "AM76927634",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2465002
+        },
+        {
+          "pos": 47,
+          "name": "Orla Martin Joergensen",
+          "licencia": "AM76914987",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2464737
+        },
+        {
+          "pos": 48,
+          "name": "Kevin Burke",
+          "licencia": "AM76913697",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2464800
+        },
+        {
+          "pos": 49,
+          "name": "Sergio Contreras Fariñas",
+          "licencia": "AM49775043",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2464733
+        },
+        {
+          "pos": 50,
+          "name": "Dominic Michael Packwood",
+          "licencia": "AM76530407",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2464914
+        },
+        {
+          "pos": 51,
+          "name": "Born Norman",
+          "licencia": "AM76609551",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2464908
+        },
+        {
+          "pos": 52,
+          "name": "Olli-Pekka Vilianen",
+          "licencia": "AM76482058",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2464936
+        },
+        {
+          "pos": 53,
+          "name": "Nigel Ellerker",
+          "licencia": "AM76485413",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2464899
+        },
+        {
+          "pos": 54,
+          "name": "Olivier Katz",
+          "licencia": "AM76421011",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464995
+        },
+        {
+          "pos": 55,
+          "name": "Stephen Elsworth",
+          "licencia": "AM76099395",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464987
+        },
+        {
+          "pos": 56,
+          "name": "Tom Garneys",
+          "licencia": "AM76961090",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464835
+        },
+        {
+          "pos": 57,
+          "name": "Paul Smith",
+          "licencia": "AM76773125",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464956
+        },
+        {
+          "pos": 58,
+          "name": "Michael Alan Watson",
+          "licencia": "AM76817411",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2464838
+        },
+        {
+          "pos": 59,
+          "name": "Carlo Mazur",
+          "licencia": "AM76351376",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2464947
+        },
+        {
+          "pos": 60,
+          "name": "Peter Garvey",
+          "licencia": "AM76345734",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": 18,
+          "inscribedId": 2464939
+        },
+        {
+          "pos": 61,
+          "name": "Gary Walters",
+          "licencia": "AM76476345",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2464971
+        },
+        {
+          "pos": 62,
+          "name": "John Greenaway",
+          "licencia": "AM76977650",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 25,
+          "inscribedId": 2464902
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap General",
+      "jugadores": 62
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Sergio Contreras Fariñas",
+      "licencia": "AM49775043",
+      "hcp": 19.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Guy Bisin",
+      "licencia": "AM76071888",
+      "hcp": 16.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Orla Martin Joergensen",
+      "licencia": "AM76914987",
+      "hcp": 24.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Shaun James",
+      "licencia": "AM76517674",
+      "hcp": 23.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Carlos Maria Hirschfeld Cobian",
+      "licencia": "AM76091046",
+      "hcp": 25.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Kevin Burke",
+      "licencia": "AM76913697",
+      "hcp": 10.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Aneel Singh Sohal",
+      "licencia": "AM76060131",
+      "hcp": 17.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Tom Garneys",
+      "licencia": "AM76961090",
+      "hcp": 31.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "Lawrence Davison",
+      "licencia": "AM76359536",
+      "hcp": 22.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 10,
+      "name": "John Flynn",
+      "licencia": "AM76089138",
+      "hcp": 14.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 11,
+      "name": "Michael Alan Watson",
+      "licencia": "AM76817411",
+      "hcp": 13.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 12,
+      "name": "Derek Cooper",
+      "licencia": "AM76946225",
+      "hcp": 21.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 13,
+      "name": "David Ballard",
+      "licencia": "AM76966183",
+      "hcp": 26.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 14,
+      "name": "Graham Blackburn",
+      "licencia": "AM76777364",
+      "hcp": 21,
+      "nivel": "S"
+    },
+    {
+      "orden": 15,
+      "name": "Timothy Barry",
+      "licencia": "AM76886717",
+      "hcp": 12.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 16,
+      "name": "Mark Langley",
+      "licencia": "AM76033186",
+      "hcp": 12.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 17,
+      "name": "Nigel Ellerker",
+      "licencia": "AM76485413",
+      "hcp": 36.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 18,
+      "name": "John Greenaway",
+      "licencia": "AM76977650",
+      "hcp": 22.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 19,
+      "name": "William F. Nicholls",
+      "licencia": "AM76604230",
+      "hcp": 32.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 20,
+      "name": "Charles Jonathan Holden",
+      "licencia": "AM76096682",
+      "hcp": 21.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 21,
+      "name": "David Alsop",
+      "licencia": "AMB5417613",
+      "hcp": 18,
+      "nivel": "S"
+    },
+    {
+      "orden": 22,
+      "name": "Born Norman",
+      "licencia": "AM76609551",
+      "hcp": 30.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 23,
+      "name": "Andrew Philip West",
+      "licencia": "AM76485663",
+      "hcp": 7.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 24,
+      "name": "Thomas Keenan Mcmillan",
+      "licencia": "AM76488968",
+      "hcp": 8,
+      "nivel": "S"
+    },
+    {
+      "orden": 25,
+      "name": "Dominic Michael Packwood",
+      "licencia": "AM76530407",
+      "hcp": 19.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 26,
+      "name": "Gadde Sven Roger",
+      "licencia": "AM76322141",
+      "hcp": 28.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 27,
+      "name": "Martin Harrington",
+      "licencia": "AM76918998",
+      "hcp": 16,
+      "nivel": "S"
+    },
+    {
+      "orden": 28,
+      "name": "Michael Partridge",
+      "licencia": "AM76951885",
+      "hcp": 9.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 29,
+      "name": "Christian Andreas Solbrig",
+      "licencia": "AM76971494",
+      "hcp": 11.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 30,
+      "name": "Lippens Philippe Marcel",
+      "licencia": "AM76478287",
+      "hcp": 8.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 31,
+      "name": "Olli-Pekka Vilianen",
+      "licencia": "AM76482058",
+      "hcp": 14.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 32,
+      "name": "Andrew Mitchell",
+      "licencia": "AM76926037",
+      "hcp": 12.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 33,
+      "name": "John R. Lawson",
+      "licencia": "AM76617774",
+      "hcp": 21.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 34,
+      "name": "Peter Garvey",
+      "licencia": "AM76345734",
+      "hcp": 22.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 35,
+      "name": "Graham John Robinson",
+      "licencia": "AM76783754",
+      "hcp": 15.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 36,
+      "name": "Carlo Mazur",
+      "licencia": "AM76351376",
+      "hcp": 21.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 37,
+      "name": "Bent Nielsen",
+      "licencia": "AM76930539",
+      "hcp": 25.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 38,
+      "name": "Marc Theeus",
+      "licencia": "AM76615636",
+      "hcp": 26.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 39,
+      "name": "Paul Smith",
+      "licencia": "AM76773125",
+      "hcp": 8.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 40,
+      "name": "Hans Thorbojon Ekeberg",
+      "licencia": "AM76761235",
+      "hcp": 27.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 41,
+      "name": "Martin Joerg Gehring",
+      "licencia": "AM76164310",
+      "hcp": 13.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 42,
+      "name": "Martin Schmier",
+      "licencia": "AM76086891",
+      "hcp": 25.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 43,
+      "name": "Neil Copland",
+      "licencia": "AM76496228",
+      "hcp": 31.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 44,
+      "name": "Yann Simonon",
+      "licencia": "AM76903258",
+      "hcp": 22.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 45,
+      "name": "Bjarne Dideriksen",
+      "licencia": "AM76700327",
+      "hcp": 18.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 46,
+      "name": "Lars Ole Bell Andersen",
+      "licencia": "AM76923108",
+      "hcp": 13.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 47,
+      "name": "Peter Bundgard",
+      "licencia": "AM76946855",
+      "hcp": 14,
+      "nivel": "S"
+    },
+    {
+      "orden": 48,
+      "name": "Gary Walters",
+      "licencia": "AM76476345",
+      "hcp": 20.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 49,
+      "name": "Paul Barrett",
+      "licencia": "AM76943935",
+      "hcp": 17.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 50,
+      "name": "Philip Orr",
+      "licencia": "AM76937266",
+      "hcp": 23.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 51,
+      "name": "Robert Richards",
+      "licencia": "AM76959136",
+      "hcp": 19.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 52,
+      "name": "Wayne Ashe-Browne",
+      "licencia": "AMB5489751",
+      "hcp": 17.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 53,
+      "name": "Michael De Rijk",
+      "licencia": "AM76898521",
+      "hcp": 15.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 54,
+      "name": "Martin Evans",
+      "licencia": "AM76172046",
+      "hcp": 22.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 55,
+      "name": "Brendan Monaghan",
+      "licencia": "AM76481985",
+      "hcp": 23.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 56,
+      "name": "John Hill",
+      "licencia": "AM76170029",
+      "hcp": 7.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 57,
+      "name": "Stephen Elsworth",
+      "licencia": "AM76099395",
+      "hcp": 20.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 58,
+      "name": "Alexander Walsoe",
+      "licencia": "AM76198382",
+      "hcp": 13.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 59,
+      "name": "Olivier Katz",
+      "licencia": "AM76421011",
+      "hcp": 13.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 60,
+      "name": "Neil Ingram",
+      "licencia": "AM76927634",
+      "hcp": 21.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 61,
+      "name": "Marc Antoine Enlart",
+      "licencia": "AM76965471",
+      "hcp": 19.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 62,
+      "name": "Arthur Charles Armstrong",
+      "licencia": "AM76077049",
+      "hcp": 29.8,
+      "nivel": "S"
+    }
+  ],
   "horarios": [],
   "estadisticas": {
-    "0": {},
-    "1": {},
-    "2": {},
-    "3": {},
-    "4": {},
-    "5": {},
-    "6": {}
+    "0": {
+      "p": {
+        "id": 162796,
+        "datos": [
+          [
+            "Tipo",
+            "Total"
+          ],
+          [
+            "Par",
+            225
+          ],
+          [
+            "Birdie",
+            19
+          ],
+          [
+            "Eagle",
+            0
+          ],
+          [
+            "Bogey",
+            399
+          ],
+          [
+            "Peor",
+            307
+          ]
+        ]
+      },
+      "bvg": {
+        "id": 162797,
+        "datos": [
+          [
+            "Hoyo",
+            "Sobrepar"
+          ],
+          [
+            "1",
+            28
+          ],
+          [
+            "2",
+            45
+          ],
+          [
+            "3",
+            91
+          ],
+          [
+            "4",
+            64
+          ],
+          [
+            "5",
+            69
+          ],
+          [
+            "6",
+            92
+          ],
+          [
+            "7",
+            60
+          ],
+          [
+            "8",
+            54
+          ],
+          [
+            "9",
+            49
+          ],
+          [
+            "10",
+            39
+          ],
+          [
+            "11",
+            72
+          ],
+          [
+            "12",
+            42
+          ],
+          [
+            "13",
+            73
+          ],
+          [
+            "14",
+            36
+          ],
+          [
+            "15",
+            66
+          ],
+          [
+            "16",
+            74
+          ],
+          [
+            "17",
+            31
+          ],
+          [
+            "18",
+            71
+          ]
+        ]
+      }
+    },
+    "1": {
+      "lxy": {
+        "id": 162798,
+        "datos": [
+          [
+            "Hoyo",
+            "GRAHAM BLACKBURN ",
+            "LARS-OLE BELL ANDERSEN",
+            "TOMMY MCMILLAN"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 2",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 3",
+            -2,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 4",
+            -2,
+            -2,
+            0
+          ],
+          [
+            "Hoyo 5",
+            -2,
+            -4,
+            -1
+          ],
+          [
+            "Hoyo 6",
+            -3,
+            -4,
+            -1
+          ],
+          [
+            "Hoyo 7",
+            -4,
+            -2,
+            0
+          ],
+          [
+            "Hoyo 8",
+            -3,
+            -2,
+            2
+          ],
+          [
+            "Hoyo 9",
+            -2,
+            -2,
+            3
+          ],
+          [
+            "Hoyo 10",
+            -3,
+            -2,
+            3
+          ],
+          [
+            "Hoyo 11",
+            -4,
+            -2,
+            3
+          ],
+          [
+            "Hoyo 12",
+            -4,
+            -2,
+            2
+          ],
+          [
+            "Hoyo 13",
+            -4,
+            -2,
+            1
+          ],
+          [
+            "Hoyo 14",
+            -4,
+            -3,
+            0
+          ],
+          [
+            "Hoyo 15",
+            -5,
+            -3,
+            0
+          ],
+          [
+            "Hoyo 16",
+            -5,
+            -4,
+            0
+          ],
+          [
+            "Hoyo 17",
+            -5,
+            -3,
+            -1
+          ],
+          [
+            "Hoyo 18",
+            -6,
+            -3,
+            -1
+          ]
+        ]
+      },
+      "hvg": {
+        "id": 162799,
+        "datos": [
+          [
+            "Hoyo",
+            "GRAHAM BLACKBURN ",
+            "LARS-OLE BELL ANDERSEN",
+            "TOMMY MCMILLAN"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            -1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 2",
+            0,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 3",
+            -1,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 4",
+            0,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 5",
+            0,
+            -2,
+            -1
+          ],
+          [
+            "Hoyo 6",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 7",
+            -1,
+            2,
+            1
+          ],
+          [
+            "Hoyo 8",
+            1,
+            0,
+            2
+          ],
+          [
+            "Hoyo 9",
+            1,
+            0,
+            1
+          ],
+          [
+            "Hoyo 10",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 11",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 12",
+            0,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 13",
+            0,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 14",
+            0,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 15",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 16",
+            0,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 17",
+            0,
+            1,
+            -1
+          ],
+          [
+            "Hoyo 18",
+            -1,
+            0,
+            0
+          ]
+        ]
+      }
+    }
   },
   "roundIds": [
     {
@@ -41,9 +1607,129 @@
       "roundId": 81436
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Flynn, John",
+          "holeNumber": 1,
+          "createdAt": "08/12/26 16:11:24",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Flynn, John",
+          "holeNumber": 11,
+          "createdAt": "08/12/26 16:11:24",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Davison, Lawrence",
+          "holeNumber": 1,
+          "createdAt": "08/12/26 16:11:24",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Watson, Michael Alan",
+          "holeNumber": 15,
+          "createdAt": "08/12/26 16:11:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Langley, Mark",
+          "holeNumber": 1,
+          "createdAt": "08/12/26 16:11:28",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "West, Andrew Philip",
+          "holeNumber": 10,
+          "createdAt": "08/12/26 16:11:28",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mcmillan, Thomas Keenan",
+          "holeNumber": 2,
+          "createdAt": "08/12/26 16:11:29",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mcmillan, Thomas Keenan",
+          "holeNumber": 13,
+          "createdAt": "08/12/26 16:11:29",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mitchell, Andrew",
+          "holeNumber": 10,
+          "createdAt": "08/12/26 16:11:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Partridge, Michael",
+          "holeNumber": 10,
+          "createdAt": "08/12/26 16:11:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Harrington, Martin",
+          "holeNumber": 5,
+          "createdAt": "08/12/26 16:11:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Evans, Martin",
+          "holeNumber": 6,
+          "createdAt": "08/12/26 16:11:32",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vilianen, Olli-Pekka",
+          "holeNumber": 1,
+          "createdAt": "08/12/26 16:11:33",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Schmier, Martin",
+          "holeNumber": 15,
+          "createdAt": "08/12/26 16:11:34",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Bundgard, Peter",
+          "holeNumber": 4,
+          "createdAt": "08/12/26 16:11:37",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Bell Andersen, Lars Ole",
+          "holeNumber": 5,
+          "createdAt": "08/12/26 16:11:44",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Contreras Fariñas, Sergio",
+          "holeNumber": 1,
+          "createdAt": "08/12/26 16:11:46",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ashe-Browne, Wayne",
+          "holeNumber": 9,
+          "createdAt": "08/12/26 16:11:47",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ashe-Browne, Wayne",
+          "holeNumber": 10,
+          "createdAt": "08/12/26 16:11:47",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
   ],
-  "horariosScrapedAt": "2026-12-07T14:51:53.250Z"
+  "horariosScrapedAt": "2026-12-14T20:36:21.763Z"
 }

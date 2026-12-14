@@ -1,0 +1,232 @@
+{
+  "gameId": "6b16d8c2499990097c2b9fce",
+  "fetchedAt": "2026-12-14T20:39:30.906Z",
+  "game": {
+    "_id": "6b16d8c2499990097c2b9fce",
+    "name": "III PRUEBA CIRCUITO JUNIOR 18 HOYOS",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-05-08T07:00:47.282Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b16d8c2499990097c2b9ffc",
+      "name": "III PRUEBA CIRCUITO JUNIOR 18 HOYOS",
+      "clientName": "Federación Balear de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a664d36dfe90dea2a44",
+      "name": "SON ANTEM GOLF MALLORCA",
+      "city": "LLUCMAJOR,",
+      "state": "MALLORCA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a664d36dfe90dea2a4c",
+      "name": "SON ANTEM - Campo Oeste",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73.7,
+        "slope": 140,
+        "par": 72,
+        "_id": "6b16d8c2499990097c2ba0a2"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.8,
+        "slope": 134,
+        "par": 72,
+        "_id": "6b16d8c2499990097c2ba0bb"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.7,
+        "slope": 128,
+        "par": 72,
+        "_id": "6b16d8c2499990097c2ba0ed"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.7,
+        "slope": 123,
+        "par": 72,
+        "_id": "6b16d8c2499990097c2ba11f"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 75.1,
+        "slope": 137,
+        "par": 72,
+        "_id": "6b16d8c2499990097c2ba0d4"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.6,
+        "slope": 131,
+        "par": 72,
+        "_id": "6b16d8c2499990097c2ba106"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b16d8c2499990097c2ba015",
+      "name": "SCRATCH MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba01b",
+      "name": "SCRATCH FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba021",
+      "name": "CADETE MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba024",
+      "name": "CADETE FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba027",
+      "name": "INFANTIL MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba02a",
+      "name": "INFANTIL FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba02d",
+      "name": "SUB-12 MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba030",
+      "name": "SUB-12 FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba018",
+      "name": "HANDICAP MASCULINO",
+      "gender": "M",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b16d8c2499990097c2ba01e",
+      "name": "HANDICAP FEMENINO",
+      "gender": "F",
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

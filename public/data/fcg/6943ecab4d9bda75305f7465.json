@@ -1,0 +1,148 @@
+{
+  "gameId": "6943ecab4d9bda75305f7465",
+  "fetchedAt": "2026-12-14T20:39:16.284Z",
+  "game": {
+    "_id": "6943ecab4d9bda75305f7465",
+    "name": "XXIV Campeonato Juvenil Crema de Navidad \"Memorial José Luis Catoira\"",
+    "status": "scheduled",
+    "scheduleStartDate": "2026-12-27T09:00:54.233Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6943ecab4d9bda75305f7495",
+      "name": "XXIV Campeonato Juvenil Crema de Navidad \"Memorial José Luis Catoira\"",
+      "clientName": "Federación Gallega de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a724d36dfe90dea3799",
+      "name": "HERCULES CLUB DE GOLF",
+      "city": "ARTEIXO",
+      "state": "A CORUÑA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "668dfa0f2175ba28f7fb35e5",
+      "name": "HERCULES - Hércules",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.9,
+        "slope": 143,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f7552"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 66.9,
+        "slope": 124,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f75a2"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73.2,
+        "slope": 146,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f752a"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.3,
+        "slope": 128,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f757a"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 78.5,
+        "slope": 143,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f753e"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 80,
+        "slope": 147,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f7516"
+      },
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.8,
+        "slope": 134,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f7566"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72,
+        "slope": 134,
+        "par": 72,
+        "_id": "6943ecab4d9bda75305f758e"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6943ecab4d9bda75305f74a7",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6943ecab4d9bda75305f74aa",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

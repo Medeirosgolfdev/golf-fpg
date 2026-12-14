@@ -1,7 +1,7 @@
 {
   "tourId": 67829,
   "url": "https://www.nextcaddy.com/tour/67829",
-  "scrapedAt": "2026-12-07T14:50:45.416Z",
+  "scrapedAt": "2026-12-14T20:34:53.531Z",
   "meta": {
     "name": "Final Circuito 3ª Categoría Pitch & Putt",
     "organizer": "Federacion de Golf de Madrid",
@@ -21,12 +21,861 @@
     "dateIso": "2026-12-12",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
-  "inscritos": [],
-  "horarios": [],
+  "course": {
+    "parTotal": 30,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Clasificación Handicap",
+      "expectedJugadores": 29,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Jesus Maria Garcia Pinilla",
+          "licencia": "CM41765663",
+          "hcp": 32.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2466963
+        },
+        {
+          "pos": 2,
+          "name": "Emilio Garcia Horcajo",
+          "licencia": "CM17304130",
+          "hcp": 30.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 40,
+          "toPar": -4,
+          "inscribedId": 2466956
+        },
+        {
+          "pos": 3,
+          "name": "Jose Maria Mendez Batalla",
+          "licencia": "CM81347526",
+          "hcp": 19.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2466954
+        },
+        {
+          "pos": 4,
+          "name": "Alberto Redondo Crespo",
+          "licencia": "CM00382826",
+          "hcp": 31.3,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2466964
+        },
+        {
+          "pos": 5,
+          "name": "Antonio Muñoz Gutierrez",
+          "licencia": "CM41507868",
+          "hcp": 28.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2466949
+        },
+        {
+          "pos": 6,
+          "name": "Antonio Jesus Oliva Gonzalez",
+          "licencia": "CMD1793640",
+          "hcp": 36.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2466945
+        },
+        {
+          "pos": 7,
+          "name": "Almudena Espinosa Chicote",
+          "licencia": "CM33961029",
+          "hcp": 36.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2466930
+        },
+        {
+          "pos": 8,
+          "name": "Manuel Caballero Perez",
+          "licencia": "CM41346812",
+          "hcp": 34.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2466953
+        },
+        {
+          "pos": 9,
+          "name": "Jesus Escribano Alarcon",
+          "licencia": "CM18490180",
+          "hcp": 37.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2466928
+        },
+        {
+          "pos": 10,
+          "name": "Louis Lambert Sanchez",
+          "licencia": "CM00528420",
+          "hcp": 21.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2466962
+        },
+        {
+          "pos": 11,
+          "name": "Mariano Muñoz Gomez",
+          "licencia": "CM33513535",
+          "hcp": 29.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2466955
+        },
+        {
+          "pos": 12,
+          "name": "Jorge Solano Sanchez",
+          "licencia": "CMA8982199",
+          "hcp": 31.3,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2466932
+        },
+        {
+          "pos": 13,
+          "name": "Carlos Manuel Arozamena Ruiz",
+          "licencia": "CM41959330",
+          "hcp": 33.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2466937
+        },
+        {
+          "pos": 14,
+          "name": "Victor Manuel Estevez Muñumel",
+          "licencia": "CM00521404",
+          "hcp": 32.3,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2466957
+        },
+        {
+          "pos": 15,
+          "name": "Jaime Martin Alfageme",
+          "licencia": "CM33479022",
+          "hcp": 27.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2466959
+        },
+        {
+          "pos": 16,
+          "name": "Jose Maria Garcia Orrico",
+          "licencia": "CM00955265",
+          "hcp": 37.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2466958
+        },
+        {
+          "pos": 17,
+          "name": "Pedro Alvarez Mesuro",
+          "licencia": "CM09491817",
+          "hcp": 40,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2466940
+        },
+        {
+          "pos": 18,
+          "name": "Pedro Rodriguez Herranz",
+          "licencia": "CMF3102843",
+          "hcp": 30.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2466931
+        },
+        {
+          "pos": 19,
+          "name": "Javier Ordozgoiti Hernandez",
+          "licencia": "CM18492292",
+          "hcp": 32.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2466935
+        },
+        {
+          "pos": 20,
+          "name": "Mario Cortes Molis",
+          "licencia": "CM41416471",
+          "hcp": 34.2,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2466939
+        },
+        {
+          "pos": 21,
+          "name": "Sergio Moreno Perez",
+          "licencia": "CMA5091313",
+          "hcp": 29.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2466948
+        },
+        {
+          "pos": 22,
+          "name": "Jose Maria Soriano Moreno",
+          "licencia": "CM66814941",
+          "hcp": 32.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2466941
+        },
+        {
+          "pos": 23,
+          "name": "David Santana Martinez",
+          "licencia": "CMB7988189",
+          "hcp": 35.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2466952
+        },
+        {
+          "pos": 24,
+          "name": "Adelaida Herrero Gutierrez",
+          "licencia": "CMD1778774",
+          "hcp": 31.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2466929
+        },
+        {
+          "pos": 25,
+          "name": "Jose Olabarri Azagra",
+          "licencia": "CM18474153",
+          "hcp": 29.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2466950
+        },
+        {
+          "pos": 26,
+          "name": "Alicia Garcia Ruiz",
+          "licencia": "CME8898223",
+          "hcp": 31.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2466961
+        },
+        {
+          "pos": 27,
+          "name": "Magin Lozano Pascual",
+          "licencia": "CM09059806",
+          "hcp": 36.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2466951
+        },
+        {
+          "pos": 28,
+          "name": "Francisco Ignacio Souza Sanchez",
+          "licencia": "CME5472435",
+          "hcp": 36.8,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2466960
+        },
+        {
+          "pos": 29,
+          "name": "Rocio Lorenzo-Arroyo Poullet",
+          "licencia": "CM41633399",
+          "hcp": 29.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2466942
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Clasificación Handicap",
+      "jugadores": 29
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Jesus Escribano Alarcon",
+      "licencia": "CM18490180",
+      "hcp": 37.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Pedro Rodriguez Herranz",
+      "licencia": "CMF3102843",
+      "hcp": 30.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Jorge Solano Sanchez",
+      "licencia": "CMA8982199",
+      "hcp": 31.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 4,
+      "name": "Javier Ordozgoiti Hernandez",
+      "licencia": "CM18492292",
+      "hcp": 32.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Carlos Manuel Arozamena Ruiz",
+      "licencia": "CM41959330",
+      "hcp": 33.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Mario Cortes Molis",
+      "licencia": "CM41416471",
+      "hcp": 34.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 7,
+      "name": "Pedro Alvarez Mesuro",
+      "licencia": "CM09491817",
+      "hcp": 40,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Jose Maria Soriano Moreno",
+      "licencia": "CM66814941",
+      "hcp": 32.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "Antonio Jesus Oliva Gonzalez",
+      "licencia": "CMD1793640",
+      "hcp": 36.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 10,
+      "name": "Sergio Moreno Perez",
+      "licencia": "CMA5091313",
+      "hcp": 29.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 11,
+      "name": "Antonio Muñoz Gutierrez",
+      "licencia": "CM41507868",
+      "hcp": 28.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 12,
+      "name": "Jose Olabarri Azagra",
+      "licencia": "CM18474153",
+      "hcp": 29.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 13,
+      "name": "Magin Lozano Pascual",
+      "licencia": "CM09059806",
+      "hcp": 36.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 14,
+      "name": "David Santana Martinez",
+      "licencia": "CMB7988189",
+      "hcp": 35.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 15,
+      "name": "Manuel Caballero Perez",
+      "licencia": "CM41346812",
+      "hcp": 34.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 16,
+      "name": "Jose Maria Mendez Batalla",
+      "licencia": "CM81347526",
+      "hcp": 19.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 17,
+      "name": "Mariano Muñoz Gomez",
+      "licencia": "CM33513535",
+      "hcp": 29.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 18,
+      "name": "Emilio Garcia Horcajo",
+      "licencia": "CM17304130",
+      "hcp": 30.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 19,
+      "name": "Victor Manuel Estevez Muñumel",
+      "licencia": "CM00521404",
+      "hcp": 32.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 20,
+      "name": "Jose Maria Garcia Orrico",
+      "licencia": "CM00955265",
+      "hcp": 37.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 21,
+      "name": "Jaime Martin Alfageme",
+      "licencia": "CM33479022",
+      "hcp": 27.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 22,
+      "name": "Francisco Ignacio Souza Sanchez",
+      "licencia": "CME5472435",
+      "hcp": 36.8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 23,
+      "name": "Louis Lambert Sanchez",
+      "licencia": "CM00528420",
+      "hcp": 21.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 24,
+      "name": "Jesus Maria Garcia Pinilla",
+      "licencia": "CM41765663",
+      "hcp": 32.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 25,
+      "name": "Alberto Redondo Crespo",
+      "licencia": "CM00382826",
+      "hcp": 31.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 1,
+      "name": "Adelaida Herrero Gutierrez",
+      "licencia": "CMD1778774",
+      "hcp": 31.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Almudena Espinosa Chicote",
+      "licencia": "CM33961029",
+      "hcp": 36.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 3,
+      "name": "Rocio Lorenzo-Arroyo Poullet",
+      "licencia": "CM41633399",
+      "hcp": 29.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Alicia Garcia Ruiz",
+      "licencia": "CME8898223",
+      "hcp": 31.1,
+      "nivel": "S"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Jose Maria Mendez Batalla",
+          "hcp": 19.9,
+          "ins": "2466954",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Louis Lambert Sanchez",
+          "hcp": 21.6,
+          "ins": "2466962",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Jaime Martin Alfageme",
+          "hcp": 27.4,
+          "ins": "2466959",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Antonio Muñoz Gutierrez",
+          "hcp": 28.7,
+          "ins": "2466949",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 2,
+          "name": "Mariano Muñoz Gomez",
+          "hcp": 29.3,
+          "ins": "2466955",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 2,
+          "name": "Sergio Moreno Perez",
+          "hcp": 29.7,
+          "ins": "2466948",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 2,
+          "name": "Jose Olabarri Azagra",
+          "hcp": 29.7,
+          "ins": "2466950",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 2,
+          "name": "Rocio Lorenzo-Arroyo Poullet",
+          "hcp": 29.8,
+          "ins": "2466942",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 3,
+          "name": "Pedro Rodriguez Herranz",
+          "hcp": 30.4,
+          "ins": "2466931",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 3,
+          "name": "Emilio Garcia Horcajo",
+          "hcp": 30.9,
+          "ins": "2466956",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 3,
+          "name": "Alicia Garcia Ruiz",
+          "hcp": 31.1,
+          "ins": "2466961",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 4,
+          "name": "Jorge Solano Sanchez",
+          "hcp": 31.3,
+          "ins": "2466932",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 4,
+          "name": "Alberto Redondo Crespo",
+          "hcp": 31.3,
+          "ins": "2466964",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 4,
+          "name": "Adelaida Herrero Gutierrez",
+          "hcp": 31.8,
+          "ins": "2466929",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 5,
+          "name": "Jose Maria Soriano Moreno",
+          "hcp": 32.1,
+          "ins": "2466941",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 5,
+          "name": "Victor Manuel Estevez Muñumel",
+          "hcp": 32.3,
+          "ins": "2466957",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 5,
+          "name": "Javier Ordozgoiti Hernandez",
+          "hcp": 32.6,
+          "ins": "2466935",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 6,
+          "name": "Jesus Maria Garcia Pinilla",
+          "hcp": 32.6,
+          "ins": "2466963",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 6,
+          "name": "Carlos Manuel Arozamena Ruiz",
+          "hcp": 33.5,
+          "ins": "2466937",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 6,
+          "name": "Mario Cortes Molis",
+          "hcp": 34.2,
+          "ins": "2466939",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 7,
+          "name": "Manuel Caballero Perez",
+          "hcp": 34.6,
+          "ins": "2466953",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 7,
+          "name": "David Santana Martinez",
+          "hcp": 35.5,
+          "ins": "2466952",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 7,
+          "name": "Almudena Espinosa Chicote",
+          "hcp": 36.5,
+          "ins": "2466930",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 8,
+          "name": "Magin Lozano Pascual",
+          "hcp": 36.5,
+          "ins": "2466951",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 8,
+          "name": "Antonio Jesus Oliva Gonzalez",
+          "hcp": 36.8,
+          "ins": "2466945",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 8,
+          "name": "Francisco Ignacio Souza Sanchez",
+          "hcp": 36.8,
+          "ins": "2466960",
+          "jid": "72325",
+          "nivel": "M"
+        },
+        {
+          "time": "10:00",
+          "tee": 9,
+          "name": "Jesus Escribano Alarcon",
+          "hcp": 37.6,
+          "ins": "2466928",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 9,
+          "name": "Jose Maria Garcia Orrico",
+          "hcp": 37.8,
+          "ins": "2466958",
+          "jid": "72325",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 9,
+          "name": "Pedro Alvarez Mesuro",
+          "hcp": 40,
+          "ins": "2466940",
+          "jid": "72325",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -42,9 +891,111 @@
       "roundId": 72325
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Redondo Crespo, Alberto",
+          "holeNumber": 6,
+          "createdAt": "12/12/26 10:52:20",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Oliva Gonzalez, Antonio Jesus",
+          "holeNumber": 10,
+          "createdAt": "12/12/26 10:59:02",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Soriano Moreno, Jose Maria",
+          "holeNumber": 8,
+          "createdAt": "12/12/26 11:01:52",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mendez Batalla, Jose Maria",
+          "holeNumber": 5,
+          "createdAt": "12/12/26 11:15:08",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rodriguez Herranz, Pedro",
+          "holeNumber": 9,
+          "createdAt": "12/12/26 11:20:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Alvarez Mesuro, Pedro",
+          "holeNumber": 15,
+          "createdAt": "12/12/26 11:28:11",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Redondo Crespo, Alberto",
+          "holeNumber": 11,
+          "createdAt": "12/12/26 11:39:57",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Arozamena Ruiz, Carlos Manuel",
+          "holeNumber": 13,
+          "createdAt": "12/12/26 11:42:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ordozgoiti Hernandez, Javier",
+          "holeNumber": 14,
+          "createdAt": "12/12/26 11:59:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Estevez Muñumel, Victor Manuel",
+          "holeNumber": 15,
+          "createdAt": "12/12/26 12:05:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Solano Sanchez, Jorge",
+          "holeNumber": 16,
+          "createdAt": "12/12/26 12:16:58",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Garcia Horcajo, Emilio",
+          "holeNumber": 14,
+          "createdAt": "12/12/26 12:18:59",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mendez Batalla, Jose Maria",
+          "holeNumber": 13,
+          "createdAt": "12/12/26 12:26:58",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Martin Alfageme, Jaime",
+          "holeNumber": 15,
+          "createdAt": "12/12/26 12:43:18",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olabarri Azagra, Jose",
+          "holeNumber": 18,
+          "createdAt": "12/12/26 12:56:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mendez Batalla, Jose Maria",
+          "holeNumber": 17,
+          "createdAt": "12/12/26 12:59:31",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
-    "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-12-07T14:51:19.255Z"
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/",
+    "/uploads/competiciones/pdf/631215109_rrll_3ª_categoria.pdf"
+  ]
 }

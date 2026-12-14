@@ -1,0 +1,148 @@
+{
+  "gameId": "6b1a7485ea654e51d2ca163f",
+  "fetchedAt": "2026-12-14T20:39:34.097Z",
+  "game": {
+    "_id": "6b1a7485ea654e51d2ca163f",
+    "name": "MENSUAL JUVENIL - LA TORRE GOLF",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-05-16T10:30:41.060Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b1a7485ea654e51d2ca166d",
+      "name": "MENSUAL JUVENIL - LA TORRE GOLF",
+      "clientName": "Federación de Golf de la Región de Murcia",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a734d36dfe90dea3950",
+      "name": "LA TORRE GOLF",
+      "city": "ROLDÁN",
+      "state": "MURCIA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a734d36dfe90dea3953",
+      "name": "LA TORRE GOLF - La Torre",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 66.5,
+        "slope": 124,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca1716"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 60.4,
+        "slope": 106,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca172f"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.1,
+        "slope": 128,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca1748"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 63.7,
+        "slope": 116,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca1761"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.4,
+        "slope": 120,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca1793"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 64.5,
+        "slope": 119,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca177a"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.8,
+        "slope": 131,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca17ac"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.7,
+        "slope": 128,
+        "par": 68,
+        "_id": "6b1a7485ea654e51d2ca17c5"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b1a7485ea654e51d2ca1685",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1a7485ea654e51d2ca1688",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

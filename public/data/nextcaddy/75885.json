@@ -1,7 +1,7 @@
 {
   "tourId": 75885,
   "url": "https://www.nextcaddy.com/tour/75885",
-  "scrapedAt": "2026-12-07T14:50:56.590Z",
+  "scrapedAt": "2026-12-14T20:38:42.992Z",
   "meta": {
     "name": "FINAL LIGA INFANTIL 5 HOYOS",
     "organizer": null,
@@ -22,10 +22,386 @@
     "dateIso": "2026-12-13",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "par": [
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      5,
+      3,
+      4
+    ],
+    "si": [
+      14,
+      2,
+      12,
+      6,
+      18,
+      4,
+      8,
+      16,
+      10,
+      11,
+      9,
+      15,
+      17,
+      5,
+      1,
+      13,
+      7,
+      3
+    ],
+    "meters": [
+      196,
+      225,
+      73,
+      246,
+      271,
+      281,
+      96,
+      220,
+      339,
+      209,
+      83,
+      182,
+      304,
+      234,
+      235,
+      284,
+      101,
+      208
+    ],
+    "parTotal": 72
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 5,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Francisco Javier Torollo De La Escalera",
+          "licencia": "AM85491699",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 7,
+          "inscribedId": 2463288,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                7,
+                3,
+                6,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                196,
+                225,
+                73,
+                246,
+                271,
+                281,
+                96,
+                220,
+                339,
+                209,
+                83,
+                182,
+                304,
+                234,
+                235,
+                284,
+                101,
+                208
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 2,
+          "name": "Javier Larrea Clemente",
+          "licencia": "AM85523992",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 8,
+          "toPar": 10,
+          "inscribedId": 2465123,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                5,
+                9,
+                3,
+                8,
+                8,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                196,
+                225,
+                73,
+                246,
+                271,
+                281,
+                96,
+                220,
+                339,
+                209,
+                83,
+                182,
+                304,
+                234,
+                235,
+                284,
+                101,
+                208
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 3,
+          "name": "Ana Rincon Sanchez",
+          "licencia": "AM85416142",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 7,
+          "toPar": 11,
+          "inscribedId": 2465122,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                7,
+                3,
+                null,
+                8,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                196,
+                225,
+                73,
+                246,
+                271,
+                281,
+                96,
+                220,
+                339,
+                209,
+                83,
+                182,
+                304,
+                234,
+                235,
+                284,
+                101,
+                208
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 4,
+          "name": "Irene Barrio Garcia",
+          "licencia": "AM85348758",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 4,
+          "toPar": 14,
+          "inscribedId": 2467573,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                8,
+                5,
+                9,
+                9,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                196,
+                225,
+                73,
+                246,
+                271,
+                281,
+                96,
+                220,
+                339,
+                209,
+                83,
+                182,
+                304,
+                234,
+                235,
+                284,
+                101,
+                208
+              ]
+            }
+          ]
+        },
+        {
+          "pos": null,
+          "name": "Marcos Iñiguez Lazo",
+          "licencia": "AM85023597",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2463287,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                196,
+                225,
+                73,
+                246,
+                271,
+                281,
+                96,
+                220,
+                339,
+                209,
+                83,
+                182,
+                304,
+                234,
+                235,
+                284,
+                101,
+                208
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 5
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -40,9 +416,81 @@
       "licencia": "AM85491699",
       "hcp": 54,
       "nivel": "B"
+    },
+    {
+      "orden": 3,
+      "name": "Javier Larrea Clemente",
+      "licencia": "AM85523992",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 1,
+      "name": "Ana Rincon Sanchez",
+      "licencia": "AM85416142",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 2,
+      "name": "Irene Barrio Garcia",
+      "licencia": "AM85348758",
+      "hcp": 54,
+      "nivel": "B"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Marcos Iñiguez Lazo",
+          "hcp": 54,
+          "ins": "2463287",
+          "jid": "81385",
+          "nivel": "B"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Francisco Javier Torollo De La Escalera",
+          "hcp": 54,
+          "ins": "2463288",
+          "jid": "81385",
+          "nivel": "B"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Ana Rincon Sanchez",
+          "hcp": 54,
+          "ins": "2465122",
+          "jid": "81385",
+          "nivel": "B"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Javier Larrea Clemente",
+          "hcp": 54,
+          "ins": "2465123",
+          "jid": "81385",
+          "nivel": "B"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Irene Barrio Garcia",
+          "hcp": 54,
+          "ins": "2467573",
+          "jid": "81385",
+          "nivel": "B"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -62,6 +510,5 @@
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/3852376009_75885-final-liga-infantil-5-hoyos.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-07T14:51:53.086Z"
+  ]
 }

@@ -1,0 +1,168 @@
+{
+  "gameId": "6b1a70945e9b15052d6bb388",
+  "fetchedAt": "2026-12-14T20:39:25.287Z",
+  "game": {
+    "_id": "6b1a70945e9b15052d6bb388",
+    "name": "MENSUAL JUVENIL - ALHAMA SIGNATURE GOLF",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-02-21T07:00:35.016Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b1a70945e9b15052d6bb3b6",
+      "name": "MENSUAL JUVENIL - ALHAMA SIGNATURE GOLF",
+      "clientName": "Federación de Golf de la Región de Murcia",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a734d36dfe90dea3977",
+      "name": "ALHAMA SIGNATURE",
+      "city": null,
+      "state": "MURCIA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a734d36dfe90dea3978",
+      "name": "CONDADO DE ALHAMA",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.8,
+        "slope": 127,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb4c6"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 66.4,
+        "slope": 117,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb4f8"
+      },
+      {
+        "gender": "M",
+        "color": "black",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 76.7,
+        "slope": 135,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb543"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 70.8,
+        "slope": 131,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb47b"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.1,
+        "slope": 135,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb4ad"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 77.6,
+        "slope": 140,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb511"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 79.4,
+        "slope": 141,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb55c"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.7,
+        "slope": 130,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb4df"
+      },
+      {
+        "gender": "F",
+        "color": "black",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 83.7,
+        "slope": 148,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb52a"
+      },
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 75.2,
+        "slope": 138,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb494"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b1a70945e9b15052d6bb3ce",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1a70945e9b15052d6bb3d1",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

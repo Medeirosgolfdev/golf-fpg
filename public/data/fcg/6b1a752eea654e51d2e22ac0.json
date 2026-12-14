@@ -1,0 +1,128 @@
+{
+  "gameId": "6b1a752eea654e51d2e22ac0",
+  "fetchedAt": "2026-12-14T20:39:38.258Z",
+  "game": {
+    "_id": "6b1a752eea654e51d2e22ac0",
+    "name": "PUNTUABLE ZONAL FGRM/GOLFCV - GOLF ALTORREAL",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-05-22T07:00:26.324Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b1a752eea654e51d2e22aee",
+      "name": "PUNTUABLE ZONAL FGRM/GOLFCV - GOLF ALTORREAL",
+      "clientName": "Federación de Golf de la Región de Murcia",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a734d36dfe90dea3906",
+      "name": "CLUB DE GOLF ALTORREAL",
+      "city": "MOLINA DE SEGURA",
+      "state": "MURCIA",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a734d36dfe90dea3907",
+      "name": "ALTORREAL",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.8,
+        "slope": 123,
+        "par": 72,
+        "_id": "6b1a752eea654e51d2e22b91"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.9,
+        "slope": 128,
+        "par": 72,
+        "_id": "6b1a752eea654e51d2e22bc3"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.6,
+        "slope": 127,
+        "par": 72,
+        "_id": "6b1a752eea654e51d2e22bdc"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.6,
+        "slope": 115,
+        "par": 72,
+        "_id": "6b1a752eea654e51d2e22bf5"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 76,
+        "slope": 135,
+        "par": 72,
+        "_id": "6b1a752eea654e51d2e22b78"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73,
+        "slope": 131,
+        "par": 72,
+        "_id": "6b1a752eea654e51d2e22baa"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b1a752eea654e51d2e22b06",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1a752eea654e51d2e22b09",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

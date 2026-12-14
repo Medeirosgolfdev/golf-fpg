@@ -1,7 +1,7 @@
 {
   "tourId": 75363,
   "url": "https://www.nextcaddy.com/tour/75363",
-  "scrapedAt": "2026-12-07T14:50:47.391Z",
+  "scrapedAt": "2026-12-14T20:34:55.925Z",
   "meta": {
     "name": "LIGAS MAJ - 9 Hoyos - Noviembre",
     "organizer": null,
@@ -22,26 +22,210 @@
     "year": 2026
   },
   "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 6,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Emilio Yuste Ortega",
+          "licencia": "AMH1380101",
+          "hcp": 54,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2466381
+        },
+        {
+          "pos": 2,
+          "name": "Jesus Huertas Lopez",
+          "licencia": "AMI5499283",
+          "hcp": 36.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2466784
+        },
+        {
+          "pos": 3,
+          "name": "Maria De La Paloma Cañas Garcia-Rojo",
+          "licencia": "AMI5090402",
+          "hcp": 39.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 7,
+          "inscribedId": 2466892
+        },
+        {
+          "pos": 4,
+          "name": "Amit Thadani Vashi",
+          "licencia": "AM11528698",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 10,
+          "toPar": 8,
+          "inscribedId": 2464560
+        },
+        {
+          "pos": 5,
+          "name": "Jose Luis Rodriguez Meneses",
+          "licencia": "AMI5096081",
+          "hcp": 37.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 7,
+          "toPar": 11,
+          "inscribedId": 2464663
+        },
+        {
+          "pos": null,
+          "name": "Alfonso Garcia Royan",
+          "licencia": "AMI5998403",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2462878
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 6
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
-      "name": "Peel Dechaux Leo",
-      "licencia": "AMD7029357",
-      "hcp": 54,
-      "nivel": "A"
-    },
-    {
-      "orden": 2,
       "name": "Alfonso Garcia Royan",
       "licencia": "AMI5998403",
       "hcp": 36,
       "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Amit Thadani Vashi",
+      "licencia": "AM11528698",
+      "hcp": 36,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Jose Luis Rodriguez Meneses",
+      "licencia": "AMI5096081",
+      "hcp": 37.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Emilio Yuste Ortega",
+      "licencia": "AMH1380101",
+      "hcp": 54,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Jesus Huertas Lopez",
+      "licencia": "AMI5499283",
+      "hcp": 36.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Maria De La Paloma Cañas Garcia-Rojo",
+      "licencia": "AMI5090402",
+      "hcp": 39.3,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "13:00",
+          "tee": 1,
+          "name": "Alfonso Garcia Royan",
+          "hcp": 36,
+          "ins": "2462878",
+          "jid": "80789",
+          "nivel": "S"
+        },
+        {
+          "time": "13:00",
+          "tee": 1,
+          "name": "Amit Thadani Vashi",
+          "hcp": 36,
+          "ins": "2464560",
+          "jid": "80789",
+          "nivel": "M"
+        },
+        {
+          "time": "13:00",
+          "tee": 1,
+          "name": "Jesus Huertas Lopez",
+          "hcp": 36.9,
+          "ins": "2466784",
+          "jid": "80789",
+          "nivel": "S"
+        },
+        {
+          "time": "13:00",
+          "tee": 2,
+          "name": "Jose Luis Rodriguez Meneses",
+          "hcp": 37.4,
+          "ins": "2464663",
+          "jid": "80789",
+          "nivel": "S"
+        },
+        {
+          "time": "13:00",
+          "tee": 2,
+          "name": "Maria De La Paloma Cañas Garcia-Rojo",
+          "hcp": 39.3,
+          "ins": "2466892",
+          "jid": "80789",
+          "nivel": "S"
+        },
+        {
+          "time": "13:00",
+          "tee": 2,
+          "name": "Emilio Yuste Ortega",
+          "hcp": 54,
+          "ins": "2466381",
+          "jid": "80789",
+          "nivel": "M"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -57,9 +241,20 @@
       "roundId": 80789
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Yuste Ortega, Emilio",
+          "holeNumber": 6,
+          "createdAt": "12/12/26 13:48:53",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-12-07T14:51:49.496Z"
+  ]
 }

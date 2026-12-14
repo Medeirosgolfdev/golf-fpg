@@ -1,0 +1,148 @@
+{
+  "gameId": "6b1a71a6ea654e51d25d2ee6",
+  "fetchedAt": "2026-12-14T20:39:26.294Z",
+  "game": {
+    "_id": "6b1a71a6ea654e51d25d2ee6",
+    "name": "MENSUAL JUVENIL - PERALEJA GOLF",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-03-07T07:00:25.284Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "gold",
+    "defaultTeeColorFemale": "gold",
+    "tournament": {
+      "_id": "6b1a71a6ea654e51d25d2f14",
+      "name": "MENSUAL JUVENIL - PERALEJA GOLF",
+      "clientName": "Federación de Golf de la Región de Murcia",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a734d36dfe90dea395a",
+      "name": "CLUB DE GOLF LA PERALEJA",
+      "city": null,
+      "state": null,
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "6a4331bac4ea67c090e69329",
+      "name": "LA PERALEJA  9 HOYOS",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 64.9,
+        "slope": 113,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d3047"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.1,
+        "slope": 122,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d3013"
+      },
+      {
+        "gender": "M",
+        "color": "gold",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.6,
+        "slope": 125,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d2fdf"
+      },
+      {
+        "gender": "M",
+        "color": "pink",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 63.2,
+        "slope": 111,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d307b"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "gold",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 75.8,
+        "slope": 139,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d2fc5"
+      },
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.7,
+        "slope": 121,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d302d"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73.5,
+        "slope": 133,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d2ff9"
+      },
+      {
+        "gender": "F",
+        "color": "pink",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.8,
+        "slope": 117,
+        "par": 70,
+        "_id": "6b1a71a6ea654e51d25d3061"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b1a71a6ea654e51d25d2f2c",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b1a71a6ea654e51d25d2f2f",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

@@ -1,7 +1,7 @@
 {
   "tourId": 75840,
   "url": "https://www.nextcaddy.com/tour/75840",
-  "scrapedAt": "2026-12-07T14:50:41.293Z",
+  "scrapedAt": "2026-12-14T20:34:47.100Z",
   "meta": {
     "name": "ESCUELA COMPETICIÓN 18 HOYOS",
     "organizer": null,
@@ -23,10 +23,196 @@
     "dateIso": "2026-12-08",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 38,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Alvaro Brey Alvarez",
+          "licencia": "AM02971264",
+          "hcp": 30,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 44,
+          "toPar": -8,
+          "inscribedId": 2463281
+        },
+        {
+          "pos": 2,
+          "name": "Alejandro Corbacho Vazquez",
+          "licencia": "AM02925781",
+          "hcp": 9.2,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2463279
+        },
+        {
+          "pos": 3,
+          "name": "Joaquin Piñar De La Paz",
+          "licencia": "AM02948582",
+          "hcp": 11.9,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2463275
+        },
+        {
+          "pos": 4,
+          "name": "Asuncion Lopez-Obrero Pommarez",
+          "licencia": "AM02967073",
+          "hcp": 12.5,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2463274
+        },
+        {
+          "pos": 5,
+          "name": "Marcos Fernandez Pina",
+          "licencia": "AM02466760",
+          "hcp": 22.8,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2463226
+        },
+        {
+          "pos": 6,
+          "name": "Felipe Fernandez Pina",
+          "licencia": "AM02072859",
+          "hcp": 11.2,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2463097
+        },
+        {
+          "pos": 7,
+          "name": "Ignacio Ladron De Guevara Pablo-Romero",
+          "licencia": "AM02091534",
+          "hcp": 36.5,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2463280
+        },
+        {
+          "pos": 8,
+          "name": "Jaime Fernandez De Bobadilla Diaz",
+          "licencia": "AM02975531",
+          "hcp": 5.7,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2463278
+        },
+        {
+          "pos": 9,
+          "name": "Ramon Charlo Cruz-Guzman",
+          "licencia": "AM02969008",
+          "hcp": 13.1,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2463277
+        },
+        {
+          "pos": 10,
+          "name": "Ignacio Fernandez De Bobadilla Diaz",
+          "licencia": "AM02413274",
+          "hcp": 30.8,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2463282
+        },
+        {
+          "pos": 11,
+          "name": "Jaime Haya Pereyra",
+          "licencia": "AM02169765",
+          "hcp": 24.7,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2463270
+        },
+        {
+          "pos": 12,
+          "name": "Javier Cerezo Reina",
+          "licencia": "AM02998601",
+          "hcp": 28,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2463285
+        },
+        {
+          "pos": 13,
+          "name": "Pablo Espino Santizo",
+          "licencia": "AM02977502",
+          "hcp": 14.1,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2463276
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 13
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -37,38 +223,38 @@
     },
     {
       "orden": 2,
-      "name": "Joaquin Piñar De La Paz",
-      "licencia": "AM02948582",
-      "hcp": 11.9,
-      "nivel": "C"
+      "name": "Jaime Haya Pereyra",
+      "licencia": "AM02169765",
+      "hcp": 24.7,
+      "nivel": "A"
     },
     {
       "orden": 3,
-      "name": "Pablo Espino Santizo",
-      "licencia": "AM02977502",
-      "hcp": 14.1,
-      "nivel": "C"
+      "name": "Ignacio Ladron De Guevara Pablo-Romero",
+      "licencia": "AM02091534",
+      "hcp": 36.5,
+      "nivel": "A"
     },
     {
       "orden": 4,
-      "name": "Ramon Charlo Cruz-Guzman",
-      "licencia": "AM02969008",
-      "hcp": 13.1,
-      "nivel": "C"
+      "name": "Alvaro Brey Alvarez",
+      "licencia": "AM02971264",
+      "hcp": 30,
+      "nivel": "A"
     },
     {
       "orden": 5,
-      "name": "Jaime Fernandez De Bobadilla Diaz",
-      "licencia": "AM02975531",
-      "hcp": 5.7,
-      "nivel": "C"
+      "name": "Ignacio Fernandez De Bobadilla Diaz",
+      "licencia": "AM02413274",
+      "hcp": 30.8,
+      "nivel": "A"
     },
     {
       "orden": 6,
-      "name": "Alejandro Corbacho Vazquez",
-      "licencia": "AM02925781",
-      "hcp": 9.2,
-      "nivel": "C"
+      "name": "Javier Cerezo Reina",
+      "licencia": "AM02998601",
+      "hcp": 28,
+      "nivel": "A"
     },
     {
       "orden": 1,
@@ -79,45 +265,45 @@
     },
     {
       "orden": 1,
-      "name": "Jaime Haya Pereyra",
-      "licencia": "AM02169765",
-      "hcp": 24.7,
-      "nivel": "A"
-    },
-    {
-      "orden": 2,
-      "name": "Ignacio Ladron De Guevara Pablo-Romero",
-      "licencia": "AM02091534",
-      "hcp": 36.5,
-      "nivel": "A"
-    },
-    {
-      "orden": 3,
-      "name": "Alvaro Brey Alvarez",
-      "licencia": "AM02971264",
-      "hcp": 30,
-      "nivel": "A"
-    },
-    {
-      "orden": 4,
-      "name": "Ignacio Fernandez De Bobadilla Diaz",
-      "licencia": "AM02413274",
-      "hcp": 30.8,
-      "nivel": "A"
-    },
-    {
-      "orden": 5,
-      "name": "Javier Cerezo Reina",
-      "licencia": "AM02998601",
-      "hcp": 28,
-      "nivel": "A"
-    },
-    {
-      "orden": 1,
       "name": "Asuncion Lopez-Obrero Pommarez",
       "licencia": "AM02967073",
       "hcp": 12.5,
       "nivel": "I"
+    },
+    {
+      "orden": 1,
+      "name": "Joaquin Piñar De La Paz",
+      "licencia": "AM02948582",
+      "hcp": 11.9,
+      "nivel": "C"
+    },
+    {
+      "orden": 2,
+      "name": "Pablo Espino Santizo",
+      "licencia": "AM02977502",
+      "hcp": 14.1,
+      "nivel": "C"
+    },
+    {
+      "orden": 3,
+      "name": "Ramon Charlo Cruz-Guzman",
+      "licencia": "AM02969008",
+      "hcp": 13.1,
+      "nivel": "C"
+    },
+    {
+      "orden": 4,
+      "name": "Jaime Fernandez De Bobadilla Diaz",
+      "licencia": "AM02975531",
+      "hcp": 5.7,
+      "nivel": "C"
+    },
+    {
+      "orden": 5,
+      "name": "Alejandro Corbacho Vazquez",
+      "licencia": "AM02925781",
+      "hcp": 9.2,
+      "nivel": "C"
     }
   ],
   "horarios": [
@@ -164,7 +350,7 @@
           "time": "13:10",
           "tee": 1,
           "name": "Asuncion Lopez-Obrero Pommarez",
-          "hcp": 12.6,
+          "hcp": 12.5,
           "ins": "2463274",
           "jid": "81338",
           "nivel": "I"
@@ -259,7 +445,48 @@
       "roundId": 81338
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Piñar De La Paz, Joaquin",
+          "holeNumber": 3,
+          "createdAt": "08/12/26 17:41:56",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Fernandez De Bobadilla Diaz, Jaime",
+          "holeNumber": 16,
+          "createdAt": "08/12/26 17:42:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Corbacho Vazquez, Alejandro",
+          "holeNumber": 13,
+          "createdAt": "08/12/26 17:43:14",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Brey Alvarez, Alvaro",
+          "holeNumber": 12,
+          "createdAt": "08/12/26 18:16:32",
+          "roundNumber": 1
+        }
+      ]
+    },
+    "eagle": {
+      "scoreTypeKey": "eagle",
+      "players": [
+        {
+          "playerName": "Fernandez De Bobadilla Diaz, Jaime",
+          "holeNumber": 6,
+          "createdAt": "08/12/26 17:42:45",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/1328263257_75840-escuela-competicion.pdf"

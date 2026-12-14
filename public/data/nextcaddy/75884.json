@@ -1,7 +1,7 @@
 {
   "tourId": 75884,
   "url": "https://www.nextcaddy.com/tour/75884",
-  "scrapedAt": "2026-12-07T14:50:55.326Z",
+  "scrapedAt": "2026-12-14T20:38:38.538Z",
   "meta": {
     "name": "FINAL LIGA INFANTIL 9 HOYOS",
     "organizer": null,
@@ -25,10 +25,560 @@
     "dateIso": "2026-12-13",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "par": [
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      5,
+      3,
+      4
+    ],
+    "si": [
+      14,
+      2,
+      12,
+      6,
+      18,
+      4,
+      8,
+      16,
+      10,
+      11,
+      9,
+      15,
+      17,
+      5,
+      1,
+      13,
+      7,
+      3
+    ],
+    "meters": [
+      292,
+      331,
+      121,
+      328,
+      370,
+      342,
+      145,
+      279,
+      403,
+      308,
+      130,
+      288,
+      406,
+      340,
+      356,
+      389,
+      157,
+      320
+    ],
+    "parTotal": 72
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 8,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Julian Larrea Clemente",
+          "licencia": "AM85523991",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2465130,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                5,
+                5,
+                7,
+                7,
+                8,
+                6,
+                7,
+                8,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                292,
+                331,
+                121,
+                328,
+                370,
+                342,
+                145,
+                279,
+                403,
+                308,
+                130,
+                288,
+                406,
+                340,
+                356,
+                389,
+                157,
+                320
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 2,
+          "name": "Pilar Ramirez Rodriguez",
+          "licencia": "AM85077487",
+          "hcp": 52.8,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2465127,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                5,
+                8,
+                7,
+                9,
+                7,
+                7,
+                8,
+                7,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                292,
+                331,
+                121,
+                328,
+                370,
+                342,
+                145,
+                279,
+                403,
+                308,
+                130,
+                288,
+                406,
+                340,
+                356,
+                389,
+                157,
+                320
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 3,
+          "name": "Andres Flores Arevalo",
+          "licencia": "AMG3971119",
+          "hcp": 51.4,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2467564,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                5,
+                8,
+                6,
+                7,
+                7,
+                8,
+                6,
+                6,
+                9,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                312,
+                346,
+                135,
+                350,
+                396,
+                360,
+                160,
+                299,
+                421,
+                328,
+                144,
+                305,
+                427,
+                356,
+                375,
+                408,
+                172,
+                343
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 4,
+          "name": "Lorenzo Morales Perez",
+          "licencia": "AM85419489",
+          "hcp": 41.2,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2465128,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                5,
+                8,
+                4,
+                9,
+                7,
+                7,
+                6,
+                6,
+                8,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                292,
+                331,
+                121,
+                328,
+                370,
+                342,
+                145,
+                279,
+                403,
+                308,
+                130,
+                288,
+                406,
+                340,
+                356,
+                389,
+                157,
+                320
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 5,
+          "name": "Rodrigo Marin Fernandez",
+          "licencia": "AMG3481821",
+          "hcp": 48.6,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2467565,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                7,
+                7,
+                7,
+                null,
+                8,
+                5,
+                7,
+                8,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                312,
+                346,
+                135,
+                350,
+                396,
+                360,
+                160,
+                299,
+                421,
+                328,
+                144,
+                305,
+                427,
+                356,
+                375,
+                408,
+                172,
+                343
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 6,
+          "name": "Javier Rituerto Borges",
+          "licencia": "AM85348748",
+          "hcp": 48,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2465129,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                8,
+                6,
+                8,
+                9,
+                9,
+                4,
+                5,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                292,
+                331,
+                121,
+                328,
+                370,
+                342,
+                145,
+                279,
+                403,
+                308,
+                130,
+                288,
+                406,
+                340,
+                356,
+                389,
+                157,
+                320
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 7,
+          "name": "Victor Manuel Torollo De La Escalera",
+          "licencia": "AM85475937",
+          "hcp": 43.9,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 7,
+          "inscribedId": 2463289,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                6,
+                null,
+                6,
+                null,
+                6,
+                null,
+                7,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                292,
+                331,
+                121,
+                328,
+                370,
+                342,
+                145,
+                279,
+                403,
+                308,
+                130,
+                288,
+                406,
+                340,
+                356,
+                389,
+                157,
+                320
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 8,
+          "name": "Fernando Barrio Garcia",
+          "licencia": "AM85348752",
+          "hcp": 54,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 7,
+          "inscribedId": 2467563,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                11,
+                8,
+                5,
+                11,
+                9,
+                7,
+                6,
+                9,
+                8,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                312,
+                346,
+                135,
+                350,
+                396,
+                360,
+                160,
+                299,
+                421,
+                328,
+                144,
+                305,
+                427,
+                356,
+                375,
+                408,
+                172,
+                343
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 8
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -36,9 +586,136 @@
       "licencia": "AM85475937",
       "hcp": 43.9,
       "nivel": "B"
+    },
+    {
+      "orden": 2,
+      "name": "Lorenzo Morales Perez",
+      "licencia": "AM85419489",
+      "hcp": 41.2,
+      "nivel": "B"
+    },
+    {
+      "orden": 3,
+      "name": "Javier Rituerto Borges",
+      "licencia": "AM85348748",
+      "hcp": 48,
+      "nivel": "B"
+    },
+    {
+      "orden": 4,
+      "name": "Julian Larrea Clemente",
+      "licencia": "AM85523991",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 1,
+      "name": "Pilar Ramirez Rodriguez",
+      "licencia": "AM85077487",
+      "hcp": 52.8,
+      "nivel": "A"
+    },
+    {
+      "orden": 1,
+      "name": "Fernando Barrio Garcia",
+      "licencia": "AM85348752",
+      "hcp": 54,
+      "nivel": "A"
+    },
+    {
+      "orden": 2,
+      "name": "Andres Flores Arevalo",
+      "licencia": "AMG3971119",
+      "hcp": 51.4,
+      "nivel": "A"
+    },
+    {
+      "orden": 1,
+      "name": "Rodrigo Marin Fernandez",
+      "licencia": "AMG3481821",
+      "hcp": 48.6,
+      "nivel": "I"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Lorenzo Morales Perez",
+          "hcp": 41.2,
+          "ins": "2465128",
+          "jid": "81384",
+          "nivel": "B"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Victor Manuel Torollo De La Escalera",
+          "hcp": 43.9,
+          "ins": "2463289",
+          "jid": "81384",
+          "nivel": "B"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Javier Rituerto Borges",
+          "hcp": 48,
+          "ins": "2465129",
+          "jid": "81384",
+          "nivel": "B"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Rodrigo Marin Fernandez",
+          "hcp": 48.6,
+          "ins": "2467565",
+          "jid": "81384",
+          "nivel": "I"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Andres Flores Arevalo",
+          "hcp": 51.4,
+          "ins": "2467564",
+          "jid": "81384",
+          "nivel": "A"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Pilar Ramirez Rodriguez",
+          "hcp": 52.8,
+          "ins": "2465127",
+          "jid": "81384",
+          "nivel": "A"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Julian Larrea Clemente",
+          "hcp": 54,
+          "ins": "2465130",
+          "jid": "81384",
+          "nivel": "B"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Fernando Barrio Garcia",
+          "hcp": 54,
+          "ins": "2467563",
+          "jid": "81384",
+          "nivel": "A"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -58,6 +735,5 @@
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/675396477_75884-final-liga-infantil-9-hoyos.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-07T14:51:53.020Z"
+  ]
 }

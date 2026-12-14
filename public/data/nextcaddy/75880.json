@@ -1,7 +1,7 @@
 {
   "tourId": 75880,
   "url": "https://www.nextcaddy.com/tour/75880",
-  "scrapedAt": "2026-12-07T14:50:45.203Z",
+  "scrapedAt": "2026-12-14T20:34:53.054Z",
   "meta": {
     "name": "TORNEO SOCIAL DE NAVIDAD - VIERNES",
     "organizer": null,
@@ -23,8 +23,17 @@
   },
   "course": null,
   "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Scratch Pareja",
+      "jugadores": 25
+    },
+    "2": {
+      "name": "Handicap Pareja",
+      "jugadores": 25
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -70,16 +79,16 @@
     },
     {
       "orden": 4,
-      "name": "Alvaro Garcia Fajardo",
-      "licencia": "AME7102429",
-      "hcp": 4.9,
+      "name": "Jose Maria Lazaga Romero",
+      "licencia": "AME7812201",
+      "hcp": 13.9,
       "nivel": "Mid"
     },
     {
       "orden": 4,
-      "name": "Jose Maria Lazaga Romero",
-      "licencia": "AME7812201",
-      "hcp": 13.9,
+      "name": "Eduardo Almagro Blanco",
+      "licencia": "AME7608572",
+      "hcp": 21.4,
       "nivel": "Mid"
     },
     {
@@ -112,244 +121,728 @@
     },
     {
       "orden": 7,
-      "name": "Javier Ayuso Pimentel",
-      "licencia": "AM85520767",
-      "hcp": 8.4,
-      "nivel": "Mid"
-    },
-    {
-      "orden": 7,
-      "name": "Miguel Ayuso Soto",
-      "licencia": "AM02416274",
-      "hcp": 17.2,
-      "nivel": "Mid"
-    },
-    {
-      "orden": 8,
       "name": "Carlos Olle Bertrand",
       "licencia": "AM85091788",
       "hcp": 2.9,
       "nivel": "S"
     },
     {
-      "orden": 8,
+      "orden": 7,
       "name": "Jaime Olle Nuñez",
       "licencia": "AM85186918",
       "hcp": 11.8,
       "nivel": "Mid"
     },
     {
-      "orden": 9,
+      "orden": 8,
       "name": "Jose Antonio Azogue Espejo",
       "licencia": "AM85752262",
       "hcp": 22.9,
       "nivel": "Mid"
     },
     {
-      "orden": 9,
+      "orden": 8,
       "name": "Jose Azogue Camacho",
       "licencia": "AME7794246",
       "hcp": 24.4,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 9,
       "name": "Maria Isabel Lazo Leon",
       "licencia": "AM85468492",
       "hcp": 35,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 9,
       "name": "Elena Alvarez Kindelan",
       "licencia": "AM85802040",
       "hcp": null,
       "nivel": "S"
     },
     {
-      "orden": 11,
+      "orden": 10,
       "name": "Francisco Sanchez Castañeda",
       "licencia": "AM85949107",
       "hcp": 10.9,
       "nivel": "Mid"
     },
     {
-      "orden": 11,
+      "orden": 10,
       "name": "Alvaro Guillen Benjumea",
       "licencia": "AM02361614",
       "hcp": 12.8,
       "nivel": "S"
     },
     {
-      "orden": 12,
-      "name": "Lucila Puente Rodriguez De Austria",
-      "licencia": "AM85417015",
-      "hcp": 1,
-      "nivel": "Mid"
-    },
-    {
-      "orden": 12,
-      "name": "Francisco Puente Bautista",
-      "licencia": "AM85417067",
-      "hcp": 16,
-      "nivel": "S"
-    },
-    {
-      "orden": 13,
-      "name": "Miguel Angel Morales Ruiz-Tapiador",
-      "licencia": "CM52137407",
-      "hcp": 19.8,
-      "nivel": "S"
-    },
-    {
-      "orden": 13,
-      "name": "Maria Fernandez De Velasco",
-      "licencia": "AMG3983084",
-      "hcp": null,
-      "nivel": "S"
-    },
-    {
-      "orden": 14,
+      "orden": 11,
       "name": "Carlos Ruiz Del Portal Ruiz-Granados",
       "licencia": "AM85239949",
       "hcp": 12.7,
       "nivel": "S"
     },
     {
-      "orden": 14,
+      "orden": 11,
       "name": "Francisco Calle Rodriguez",
       "licencia": "AM85201655",
       "hcp": 15.8,
       "nivel": "S"
     },
     {
-      "orden": 15,
+      "orden": 12,
       "name": "Antonio Sanchez De Andres",
       "licencia": "1100504885",
       "hcp": 15.4,
       "nivel": "S"
     },
     {
-      "orden": 15,
+      "orden": 12,
       "name": "Juan De Dios Molina Chocano",
       "licencia": "AM85611347",
       "hcp": 15.5,
       "nivel": "S"
     },
     {
-      "orden": 16,
+      "orden": 13,
       "name": "Lucia Escamez Marin",
       "licencia": "AM95952636",
       "hcp": 5.4,
       "nivel": "C"
     },
     {
-      "orden": 16,
+      "orden": 13,
       "name": "David Escamez Artiles",
       "licencia": "AM95949162",
       "hcp": 9.9,
       "nivel": "Mid"
     },
     {
-      "orden": 17,
+      "orden": 14,
       "name": "Alberto Muñoz Sanchez",
       "licencia": "AMC9698509",
       "hcp": 11.8,
       "nivel": "S"
     },
     {
-      "orden": 17,
+      "orden": 14,
       "name": "Manuel Martin Grueso",
       "licencia": "AM85745999",
       "hcp": 21.5,
       "nivel": "S"
     },
     {
-      "orden": 18,
+      "orden": 15,
       "name": "Ernesto Arriaga Ollero",
       "licencia": "AME7506613",
       "hcp": 13.4,
       "nivel": "Mid"
     },
     {
-      "orden": 18,
+      "orden": 15,
       "name": "Luis Alvarez Ariza",
       "licencia": "AM85466223",
       "hcp": 26.3,
       "nivel": "S"
     },
     {
-      "orden": 19,
+      "orden": 16,
       "name": "Luis Herrero Fernandez De Mesa",
       "licencia": "AM85976975",
       "hcp": 8.6,
       "nivel": "Mid"
     },
     {
-      "orden": 19,
+      "orden": 16,
       "name": "Elena Guija Rodriguez",
       "licencia": "AM85609937",
       "hcp": 11.3,
       "nivel": "Mid"
     },
     {
-      "orden": 20,
+      "orden": 17,
       "name": "Yoshua De Las Nieves Trijueque Sayago",
       "licencia": "AMG8486327",
       "hcp": 19.5,
       "nivel": "Mid"
     },
     {
-      "orden": 20,
+      "orden": 17,
       "name": "Eduardo Mendez Hernandez",
       "licencia": "CM15414432",
       "hcp": null,
       "nivel": "Mid"
     },
     {
-      "orden": 21,
+      "orden": 18,
       "name": "Juan Llorente Giralt",
       "licencia": "AM85025847",
       "hcp": null,
       "nivel": "Mid"
     },
     {
-      "orden": 21,
+      "orden": 18,
       "name": "Jesus Torres Cano",
       "licencia": "AMG3924177",
       "hcp": null,
       "nivel": "Mid"
     },
     {
-      "orden": 22,
+      "orden": 19,
       "name": "Manuel Fernandez Flores",
       "licencia": "AM85108308",
       "hcp": 10,
       "nivel": "S"
     },
     {
-      "orden": 22,
+      "orden": 19,
       "name": "Carlos Fernandez Luque",
       "licencia": "AM85475547",
       "hcp": 15.9,
       "nivel": "Mid"
     },
     {
-      "orden": 23,
+      "orden": 20,
       "name": "Inmaculada Millares-Blanco Oliva",
       "licencia": "AM91895709",
       "hcp": 22.6,
       "nivel": "S"
     },
     {
-      "orden": 23,
+      "orden": 20,
       "name": "Manuel Enrile Benitez",
       "licencia": "AM85971948",
       "hcp": 24.9,
       "nivel": "S"
+    },
+    {
+      "orden": 21,
+      "name": "Juan Pedro Lerdo De Tejada Valiente",
+      "licencia": "AM85604133",
+      "hcp": 13.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 21,
+      "name": "Alberto Alonso De La Higuera",
+      "licencia": "AMA9159002",
+      "hcp": 15,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 22,
+      "name": "Antonio Benitez Roldan",
+      "licencia": "AMG3924545",
+      "hcp": 22.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 22,
+      "name": "Mariko Shihjon Walker",
+      "licencia": "AMG3468785",
+      "hcp": 22.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 23,
+      "name": "Antonio Morillo-Velarde Chiclana",
+      "licencia": "AM06071951",
+      "hcp": 17.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 23,
+      "name": "Salvador Basagoiti Osborne",
+      "licencia": "AM85482734",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 24,
+      "name": "Ramon Queiro Quijada",
+      "licencia": "AMA9618872",
+      "hcp": 16.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 24,
+      "name": "Pablo Cuñado Aguilar",
+      "licencia": "AM85921796",
+      "hcp": 17.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 25,
+      "name": "Carlos Vidal Moyano",
+      "licencia": "AM85201321",
+      "hcp": 1.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 25,
+      "name": "Carlos Vazquez Montero",
+      "licencia": "AME7808286",
+      "hcp": 1.9,
+      "nivel": "Mid"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Francisco Bolaños Rowe",
+          "hcp": 0.2,
+          "ins": "2463231",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Miguel Diaz Del Moral Berdun",
+          "hcp": 0.3,
+          "ins": "2463232",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Carlos Vidal Moyano",
+          "hcp": 1.2,
+          "ins": "2465995",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Carlos Vazquez Montero",
+          "hcp": 1.9,
+          "ins": "2465994",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Carlos Olle Bertrand",
+          "hcp": 2.9,
+          "ins": "2463242",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Jaime Olle Nuñez",
+          "hcp": 11.8,
+          "ins": "2463241",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Lucia Escamez Marin",
+          "hcp": 5.4,
+          "ins": "2463258",
+          "jid": "81380",
+          "nivel": "C"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "David Escamez Artiles",
+          "hcp": 9.9,
+          "ins": "2463257",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Luis Herrero Fernandez De Mesa",
+          "hcp": 8.6,
+          "ins": "2463263",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Elena Guija Rodriguez",
+          "hcp": 11.3,
+          "ins": "2463264",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Francisco Sanchez Castañeda",
+          "hcp": 10.9,
+          "ins": "2463247",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Alvaro Guillen Benjumea",
+          "hcp": 12.8,
+          "ins": "2463248",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Manuel Fernandez Flores",
+          "hcp": 10,
+          "ins": "2464025",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Carlos Fernandez Luque",
+          "hcp": 15.9,
+          "ins": "2464026",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Carlos Ruiz Del Portal Ruiz-Granados",
+          "hcp": 12.7,
+          "ins": "2463253",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Francisco Calle Rodriguez",
+          "hcp": 15.8,
+          "ins": "2463254",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Juan Pedro Lerdo De Tejada Valiente",
+          "hcp": 13.9,
+          "ins": "2464753",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Alberto Alonso De La Higuera",
+          "hcp": 15,
+          "ins": "2464752",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Antonio Sanchez De Andres",
+          "hcp": 15.4,
+          "ins": "2463255",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Juan De Dios Molina Chocano",
+          "hcp": 15.5,
+          "ins": "2463256",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:20",
+          "tee": 1,
+          "name": "Alberto Muñoz Sanchez",
+          "hcp": 11.8,
+          "ins": "2463259",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:20",
+          "tee": 1,
+          "name": "Manuel Martin Grueso",
+          "hcp": 21.5,
+          "ins": "2463938",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:20",
+          "tee": 1,
+          "name": "Maria Valle Garcia De Dionisio",
+          "hcp": 10.7,
+          "ins": "2463227",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:20",
+          "tee": 1,
+          "name": "Francisco Jose Valle Alvarez",
+          "hcp": 22.8,
+          "ins": "2463228",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Ramon Queiro Quijada",
+          "hcp": 16.9,
+          "ins": "2465187",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Pablo Cuñado Aguilar",
+          "hcp": 17.2,
+          "ins": "2465188",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Jose Maria Lazaga Romero",
+          "hcp": 13.9,
+          "ins": "2463233",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Eduardo Almagro Blanco",
+          "hcp": 21.4,
+          "ins": "2465157",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Fernando Goy Martin",
+          "hcp": 16.5,
+          "ins": "2463237",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Encarna Gallardo Merinas",
+          "hcp": 19,
+          "ins": "2463238",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Pedro Gonzalez Iñiguez",
+          "hcp": 12.1,
+          "ins": "2463230",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Francisco Jose Sanchez Mellado",
+          "hcp": 26.4,
+          "ins": "2463229",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Ernesto Arriaga Ollero",
+          "hcp": 13.4,
+          "ins": "2463262",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Luis Alvarez Ariza",
+          "hcp": 26.3,
+          "ins": "2463261",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Pablo Jose Gonzalez Moreno",
+          "hcp": 21.2,
+          "ins": "2463236",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Natalio Rodriguez Rojas",
+          "hcp": 22,
+          "ins": "2463235",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Antonio Benitez Roldan",
+          "hcp": 22.3,
+          "ins": "2464754",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Mariko Shihjon Walker",
+          "hcp": 22.6,
+          "ins": "2464755",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Antonio Morillo-Velarde Chiclana",
+          "hcp": 17.6,
+          "ins": "2465175",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Salvador Basagoiti Osborne",
+          "hcp": 26.4,
+          "ins": "2465174",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "10:10",
+          "tee": 1,
+          "name": "Jose Antonio Azogue Espejo",
+          "hcp": 22.9,
+          "ins": "2463244",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "10:10",
+          "tee": 1,
+          "name": "Jose Azogue Camacho",
+          "hcp": 24.4,
+          "ins": "2463243",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:10",
+          "tee": 1,
+          "name": "Inmaculada Millares-Blanco Oliva",
+          "hcp": 22.6,
+          "ins": "2464028",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:10",
+          "tee": 1,
+          "name": "Manuel Enrile Benitez",
+          "hcp": 24.9,
+          "ins": "2464027",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:20",
+          "tee": 1,
+          "name": "Yoshua De Las Nieves Trijueque Sayago",
+          "hcp": 19.5,
+          "ins": "2463265",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "10:20",
+          "tee": 1,
+          "name": "Eduardo Mendez Hernandez",
+          "hcp": 26.4,
+          "ins": "2463266",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "10:30",
+          "tee": 1,
+          "name": "Juan Llorente Giralt",
+          "hcp": 26.4,
+          "ins": "2464024",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "10:30",
+          "tee": 1,
+          "name": "Jesus Torres Cano",
+          "hcp": 26.4,
+          "ins": "2464023",
+          "jid": "81380",
+          "nivel": "M"
+        },
+        {
+          "time": "10:30",
+          "tee": 1,
+          "name": "Maria Isabel Lazo Leon",
+          "hcp": 35,
+          "ins": "2463245",
+          "jid": "81380",
+          "nivel": "S"
+        },
+        {
+          "time": "10:30",
+          "tee": 1,
+          "name": "Elena Alvarez Kindelan",
+          "hcp": 36,
+          "ins": "2463246",
+          "jid": "81380",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -365,10 +858,356 @@
       "roundId": 81380
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Escamez Marin, Lucia - Escamez Artiles, David",
+          "holeNumber": 1,
+          "createdAt": "11/12/26 08:57:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Guija Rodriguez, Elena - Herrero Fernandez De Mesa, Luis",
+          "holeNumber": 1,
+          "createdAt": "11/12/26 09:27:20",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 3,
+          "createdAt": "11/12/26 09:29:24",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Diaz Del Moral Berdun, Miguel - Bolaños Rowe, Francisco",
+          "holeNumber": 2,
+          "createdAt": "11/12/26 09:33:22",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Diaz Del Moral Berdun, Miguel - Bolaños Rowe, Francisco",
+          "holeNumber": 4,
+          "createdAt": "11/12/26 09:33:22",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Escamez Marin, Lucia - Escamez Artiles, David",
+          "holeNumber": 4,
+          "createdAt": "11/12/26 09:40:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Guija Rodriguez, Elena - Herrero Fernandez De Mesa, Luis",
+          "holeNumber": 3,
+          "createdAt": "11/12/26 09:41:49",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Queiro Quijada, Ramon - Cuñado Aguilar, Pablo",
+          "holeNumber": 1,
+          "createdAt": "11/12/26 09:43:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Guija Rodriguez, Elena - Herrero Fernandez De Mesa, Luis",
+          "holeNumber": 4,
+          "createdAt": "11/12/26 09:58:27",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lerdo De Tejada Valiente, Juan Pedro - Alonso De La Higuera, Alberto",
+          "holeNumber": 3,
+          "createdAt": "11/12/26 09:58:36",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Diaz Del Moral Berdun, Miguel - Bolaños Rowe, Francisco",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 10:02:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 10:03:15",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Almagro Blanco, Eduardo - Lazaga Romero, Jose Maria",
+          "holeNumber": 2,
+          "createdAt": "11/12/26 10:07:53",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 6,
+          "createdAt": "11/12/26 10:17:44",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Guija Rodriguez, Elena - Herrero Fernandez De Mesa, Luis",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 10:18:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Del Portal Ruiz-Granados, Carlos - Calle Rodriguez, Francisco",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 10:26:51",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 8,
+          "createdAt": "11/12/26 10:40:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Moreno, Pablo Jose - Rodriguez Rojas, Natalio",
+          "holeNumber": 3,
+          "createdAt": "11/12/26 10:41:18",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Muñoz Sanchez, Alberto - Martin Grueso, Manuel",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 10:46:53",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Diaz Del Moral Berdun, Miguel - Bolaños Rowe, Francisco",
+          "holeNumber": 8,
+          "createdAt": "11/12/26 10:47:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Almagro Blanco, Eduardo - Lazaga Romero, Jose Maria",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 10:55:34",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Del Portal Ruiz-Granados, Carlos - Calle Rodriguez, Francisco",
+          "holeNumber": 7,
+          "createdAt": "11/12/26 10:57:37",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 10:58:10",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Fernandez Flores, Manuel - Fernandez Luque, Carlos",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 11:27:18",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Escamez Marin, Lucia - Escamez Artiles, David",
+          "holeNumber": 12,
+          "createdAt": "11/12/26 11:42:57",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Muñoz Sanchez, Alberto - Martin Grueso, Manuel",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 11:49:08",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Almagro Blanco, Eduardo - Lazaga Romero, Jose Maria",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 11:53:26",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Diaz Del Moral Berdun, Miguel - Bolaños Rowe, Francisco",
+          "holeNumber": 12,
+          "createdAt": "11/12/26 11:53:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Diaz Del Moral Berdun, Miguel - Bolaños Rowe, Francisco",
+          "holeNumber": 13,
+          "createdAt": "11/12/26 11:53:46",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Escamez Marin, Lucia - Escamez Artiles, David",
+          "holeNumber": 13,
+          "createdAt": "11/12/26 11:59:57",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Mendez Hernandez, Eduardo - Trijueque  Sayago, Yoshua De Las Nieves",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 12:06:02",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Iñiguez, Pedro - Sanchez Mellado, Francisco Jose",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 12:11:29",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Muñoz Sanchez, Alberto - Martin Grueso, Manuel",
+          "holeNumber": 13,
+          "createdAt": "11/12/26 12:49:12",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Benitez Roldan, Antonio - Walker, Mariko Shihjon",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 12:50:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 16,
+          "createdAt": "11/12/26 12:51:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Moreno, Pablo Jose - Rodriguez Rojas, Natalio",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 12:52:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vidal Moyano, Carlos - Vazquez Montero, Carlos",
+          "holeNumber": 4,
+          "createdAt": "11/12/26 12:53:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vidal Moyano, Carlos - Vazquez Montero, Carlos",
+          "holeNumber": 8,
+          "createdAt": "11/12/26 12:53:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vidal Moyano, Carlos - Vazquez Montero, Carlos",
+          "holeNumber": 9,
+          "createdAt": "11/12/26 12:53:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vidal Moyano, Carlos - Vazquez Montero, Carlos",
+          "holeNumber": 12,
+          "createdAt": "11/12/26 12:53:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vidal Moyano, Carlos - Vazquez Montero, Carlos",
+          "holeNumber": 16,
+          "createdAt": "11/12/26 12:53:25",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Queiro Quijada, Ramon - Cuñado Aguilar, Pablo",
+          "holeNumber": 13,
+          "createdAt": "11/12/26 12:57:37",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Escamez Marin, Lucia - Escamez Artiles, David",
+          "holeNumber": 18,
+          "createdAt": "11/12/26 13:14:32",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 18,
+          "createdAt": "11/12/26 13:14:58",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Del Portal Ruiz-Granados, Carlos - Calle Rodriguez, Francisco",
+          "holeNumber": 16,
+          "createdAt": "11/12/26 13:16:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Iñiguez, Pedro - Sanchez Mellado, Francisco Jose",
+          "holeNumber": 13,
+          "createdAt": "11/12/26 13:17:19",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sanchez De Andres, Antonio - Molina Chocano, Juan De Dios",
+          "holeNumber": 16,
+          "createdAt": "11/12/26 13:29:06",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Del Portal Ruiz-Granados, Carlos - Calle Rodriguez, Francisco",
+          "holeNumber": 18,
+          "createdAt": "11/12/26 13:42:38",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Almagro Blanco, Eduardo - Lazaga Romero, Jose Maria",
+          "holeNumber": 16,
+          "createdAt": "11/12/26 13:49:06",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Queiro Quijada, Ramon - Cuñado Aguilar, Pablo",
+          "holeNumber": 16,
+          "createdAt": "11/12/26 13:51:02",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Iñiguez, Pedro - Sanchez Mellado, Francisco Jose",
+          "holeNumber": 17,
+          "createdAt": "11/12/26 14:19:53",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Goy Martin, Fernando - Gallardo Merinas, Encarna",
+          "holeNumber": 17,
+          "createdAt": "11/12/26 14:22:18",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Azogue Espejo, Jose Antonio - Azogue Camacho, Jose",
+          "holeNumber": 16,
+          "createdAt": "11/12/26 15:25:32",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Azogue Espejo, Jose Antonio - Azogue Camacho, Jose",
+          "holeNumber": 17,
+          "createdAt": "11/12/26 15:25:32",
+          "roundNumber": 1
+        }
+      ]
+    },
+    "eagle": {
+      "scoreTypeKey": "eagle",
+      "players": [
+        {
+          "playerName": "Olle Bertrand, Carlos - Olle Nuñez, Jaime",
+          "holeNumber": 13,
+          "createdAt": "11/12/26 12:01:56",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vidal Moyano, Carlos - Vazquez Montero, Carlos",
+          "holeNumber": 5,
+          "createdAt": "11/12/26 12:53:25",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/4042585494_75880-torneo-social-de-navidad-viernes.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-07T14:51:52.950Z"
+  ]
 }

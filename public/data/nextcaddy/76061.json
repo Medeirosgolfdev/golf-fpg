@@ -1,0 +1,290 @@
+{
+  "tourId": 76061,
+  "url": "https://www.nextcaddy.com/tour/76061",
+  "scrapedAt": "2026-12-14T20:38:58.835Z",
+  "meta": {
+    "name": "3ª P. Circuito Infantil B.K. 9 HOYOS 12-12-26",
+    "organizer": null,
+    "course": "Real Club de Golf Vista Hermosa",
+    "courseCode": "AM05",
+    "dateStart": "2026-12-12",
+    "dateEnd": null,
+    "format": "Stableford (Handicap)  Caballeros  Señor",
+    "categories": [
+      "Infantil",
+      "Caballeros",
+      "Señoras",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-12-12",
+    "year": 2026
+  },
+  "course": {
+    "par": [
+      5,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "si": [
+      9,
+      17,
+      3,
+      11,
+      15,
+      5,
+      1,
+      13,
+      7,
+      10,
+      18,
+      4,
+      12,
+      16,
+      6,
+      2,
+      14,
+      8
+    ],
+    "meters": [
+      412,
+      133,
+      304,
+      107,
+      246,
+      291,
+      295,
+      189,
+      388,
+      412,
+      133,
+      304,
+      107,
+      246,
+      291,
+      295,
+      189,
+      388
+    ],
+    "parTotal": 72
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 2,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Daniel Otero Sanchez",
+          "licencia": "AM05349349",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 13,
+          "toPar": 5,
+          "inscribedId": 2467140,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                null,
+                4,
+                8,
+                6,
+                7,
+                6,
+                7,
+                9,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                412,
+                133,
+                304,
+                107,
+                246,
+                291,
+                295,
+                189,
+                388,
+                412,
+                133,
+                304,
+                107,
+                246,
+                291,
+                295,
+                189,
+                388
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 2,
+          "name": "Matilde Lechuga Melgosa",
+          "licencia": "AM05492601",
+          "hcp": 54,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 7,
+          "toPar": 11,
+          "inscribedId": 2467143,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                null,
+                7,
+                8,
+                7,
+                8,
+                7,
+                10,
+                7,
+                9,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                412,
+                133,
+                304,
+                107,
+                246,
+                291,
+                295,
+                189,
+                388,
+                412,
+                133,
+                304,
+                107,
+                246,
+                291,
+                295,
+                189,
+                388
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 2
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Daniel Otero Sanchez",
+      "licencia": "AM05349349",
+      "hcp": null,
+      "nivel": "B"
+    },
+    {
+      "orden": 1,
+      "name": "Matilde Lechuga Melgosa",
+      "licencia": "AM05492601",
+      "hcp": null,
+      "nivel": "A"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Daniel Otero Sanchez",
+          "hcp": 48,
+          "ins": "2467140",
+          "jid": "81567",
+          "nivel": "B"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Matilde Lechuga Melgosa",
+          "hcp": 48,
+          "ins": "2467143",
+          "jid": "81567",
+          "nivel": "A"
+        }
+      ]
+    }
+  ],
+  "estadisticas": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81567
+    }
+  ],
+  "scoreTypes": null,
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/"
+  ]
+}

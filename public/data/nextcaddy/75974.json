@@ -1,0 +1,3897 @@
+{
+  "tourId": 75974,
+  "url": "https://www.nextcaddy.com/tour/75974",
+  "scrapedAt": "2026-12-14T20:35:02.433Z",
+  "meta": {
+    "name": "FINAL REGULARIDAD 1ª y 2ª",
+    "organizer": null,
+    "course": "Alborán Golf",
+    "courseCode": "AMC7",
+    "dateStart": "2026-12-12",
+    "dateEnd": null,
+    "format": "Medal Play (Handicap)  Caballeros  Señor",
+    "categories": [
+      "Caballeros",
+      "Señoras",
+      "Infantil",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-12-12",
+    "year": 2026
+  },
+  "course": {
+    "parTotal": 72,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Primera Y Segunda",
+      "expectedJugadores": 54,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "J1",
+        "HcpJuego J1",
+        "J2",
+        "HcpJuego J2",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Agata Gonzalez Galvez",
+          "licencia": "AMC7968513",
+          "hcp": 8.1,
+          "nivel": "C",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 76
+            },
+            {
+              "round": 2,
+              "gross": 64
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 11
+            },
+            {
+              "round": 2,
+              "ch": 11
+            }
+          ],
+          "total": 140,
+          "toPar": -4,
+          "inscribedId": 2464762
+        },
+        {
+          "pos": 2,
+          "name": "Juan Morales Garcia",
+          "licencia": "AM00344987",
+          "hcp": 17.4,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 74
+            },
+            {
+              "round": 2,
+              "gross": 68
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 18
+            },
+            {
+              "round": 2,
+              "ch": 18
+            }
+          ],
+          "total": 142,
+          "toPar": -2,
+          "inscribedId": 2464818
+        },
+        {
+          "pos": 3,
+          "name": "Jose Ortega Perez",
+          "licencia": "AM00924913",
+          "hcp": 24.3,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 76
+            },
+            {
+              "round": 2,
+              "gross": 69
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 26
+            },
+            {
+              "round": 2,
+              "ch": 26
+            }
+          ],
+          "total": 145,
+          "toPar": 1,
+          "inscribedId": 2464812
+        },
+        {
+          "pos": 4,
+          "name": "Alberto Joya Lupion",
+          "licencia": "AMC7608044",
+          "hcp": 10.4,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 70
+            },
+            {
+              "round": 2,
+              "gross": 77
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 11
+            },
+            {
+              "round": 2,
+              "ch": 11
+            }
+          ],
+          "total": 147,
+          "toPar": 3,
+          "inscribedId": 2464764
+        },
+        {
+          "pos": 5,
+          "name": "Alejandro Rodriguez Laserna",
+          "licencia": "AMC7912234",
+          "hcp": 11.8,
+          "nivel": "J",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 75
+            },
+            {
+              "round": 2,
+              "gross": 72
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 12
+            },
+            {
+              "round": 2,
+              "ch": 12
+            }
+          ],
+          "total": 147,
+          "toPar": 3,
+          "inscribedId": 2464786
+        },
+        {
+          "pos": 6,
+          "name": "David Baron Carrillo",
+          "licencia": "AM23341312",
+          "hcp": 13.5,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 74
+            },
+            {
+              "round": 2,
+              "gross": 74
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 14
+            },
+            {
+              "round": 2,
+              "ch": 14
+            }
+          ],
+          "total": 148,
+          "toPar": 4,
+          "inscribedId": 2464770
+        },
+        {
+          "pos": 7,
+          "name": "Iker Herrerias Catalicio",
+          "licencia": "AMC7963458",
+          "hcp": 6.8,
+          "nivel": "J",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 74
+            },
+            {
+              "round": 2,
+              "gross": 76
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 7
+            },
+            {
+              "round": 2,
+              "ch": 7
+            }
+          ],
+          "total": 150,
+          "toPar": 6,
+          "inscribedId": 2464759
+        },
+        {
+          "pos": 8,
+          "name": "Juan Manuel Cassinello Garcia",
+          "licencia": "AMC7150095",
+          "hcp": 7.2,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 75
+            },
+            {
+              "round": 2,
+              "gross": 76
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 7
+            },
+            {
+              "round": 2,
+              "ch": 7
+            }
+          ],
+          "total": 151,
+          "toPar": 7,
+          "inscribedId": 2464793
+        },
+        {
+          "pos": 9,
+          "name": "Carl Hubert",
+          "licencia": "AMC7352841",
+          "hcp": 7.8,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 73
+            },
+            {
+              "round": 2,
+              "gross": 78
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 8
+            },
+            {
+              "round": 2,
+              "ch": 8
+            }
+          ],
+          "total": 151,
+          "toPar": 7,
+          "inscribedId": 2464767
+        },
+        {
+          "pos": 10,
+          "name": "Juan Carlos Calatrava Espinosa",
+          "licencia": "AM23247422",
+          "hcp": 9.8,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 74
+            },
+            {
+              "round": 2,
+              "gross": 77
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 10
+            },
+            {
+              "round": 2,
+              "ch": 10
+            }
+          ],
+          "total": 151,
+          "toPar": 7,
+          "inscribedId": 2464760
+        },
+        {
+          "pos": 11,
+          "name": "Rafael Ordoño Ceba",
+          "licencia": "AM23990745",
+          "hcp": 10.3,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 76
+            },
+            {
+              "round": 2,
+              "gross": 76
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 11
+            },
+            {
+              "round": 2,
+              "ch": 11
+            }
+          ],
+          "total": 152,
+          "toPar": 8,
+          "inscribedId": 2464777
+        },
+        {
+          "pos": 12,
+          "name": "Jorma Peipponen",
+          "licencia": "AMC7965974",
+          "hcp": 12.6,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 74
+            },
+            {
+              "round": 2,
+              "gross": 78
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 11
+            },
+            {
+              "round": 2,
+              "ch": 11
+            }
+          ],
+          "total": 152,
+          "toPar": 8,
+          "inscribedId": 2464784
+        },
+        {
+          "pos": 13,
+          "name": "Daniel Mesa Garcia",
+          "licencia": "AMI9322554",
+          "hcp": 15.2,
+          "nivel": "C",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 78
+            },
+            {
+              "round": 2,
+              "gross": 74
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 16
+            },
+            {
+              "round": 2,
+              "ch": 16
+            }
+          ],
+          "total": 152,
+          "toPar": 8,
+          "inscribedId": 2464796
+        },
+        {
+          "pos": 14,
+          "name": "David Navarro Clemente",
+          "licencia": "AMC7164198",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 72
+            },
+            {
+              "round": 2,
+              "gross": 81
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 19
+            },
+            {
+              "round": 2,
+              "ch": 19
+            }
+          ],
+          "total": 153,
+          "toPar": 9,
+          "inscribedId": 2464819
+        },
+        {
+          "pos": 15,
+          "name": "Jose Miguel Romay Montes",
+          "licencia": "AMI9172952",
+          "hcp": 19.7,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 72
+            },
+            {
+              "round": 2,
+              "gross": 81
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 21
+            },
+            {
+              "round": 2,
+              "ch": 21
+            }
+          ],
+          "total": 153,
+          "toPar": 9,
+          "inscribedId": 2464804
+        },
+        {
+          "pos": 16,
+          "name": "Zoe Turner",
+          "licencia": "AMC7966753",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 78
+            },
+            {
+              "round": 2,
+              "gross": 76
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 30
+            },
+            {
+              "round": 2,
+              "ch": 30
+            }
+          ],
+          "total": 154,
+          "toPar": 10,
+          "inscribedId": 2464814
+        },
+        {
+          "pos": 17,
+          "name": "Stefano Goretti",
+          "licencia": "AMI9000277",
+          "hcp": 4.5,
+          "nivel": "Mid",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 79
+            },
+            {
+              "round": 2,
+              "gross": 76
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 4
+            },
+            {
+              "round": 2,
+              "ch": 4
+            }
+          ],
+          "total": 155,
+          "toPar": 11,
+          "inscribedId": 2464799
+        },
+        {
+          "pos": 18,
+          "name": "Cecilio Martinez Siles",
+          "licencia": "AMG3924897",
+          "hcp": 8.2,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 76
+            },
+            {
+              "round": 2,
+              "gross": 80
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 8
+            },
+            {
+              "round": 2,
+              "ch": 8
+            }
+          ],
+          "total": 156,
+          "toPar": 12,
+          "inscribedId": 2464771
+        },
+        {
+          "pos": 19,
+          "name": "Jose Manuel Rodrigues Pereira",
+          "licencia": "AMI9940023",
+          "hcp": 9.6,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 80
+            },
+            {
+              "round": 2,
+              "gross": 76
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 10
+            },
+            {
+              "round": 2,
+              "ch": 10
+            }
+          ],
+          "total": 156,
+          "toPar": 12,
+          "inscribedId": 2464783
+        },
+        {
+          "pos": 20,
+          "name": "Gines Simon Garcia",
+          "licencia": "AMA2617089",
+          "hcp": 14,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 74
+            },
+            {
+              "round": 2,
+              "gross": 82
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 14
+            },
+            {
+              "round": 2,
+              "ch": 14
+            }
+          ],
+          "total": 156,
+          "toPar": 12,
+          "inscribedId": 2464769
+        },
+        {
+          "pos": 21,
+          "name": "Gonzalo Peinado Padilla",
+          "licencia": "AMC7966801",
+          "hcp": 5.8,
+          "nivel": "A",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 79
+            },
+            {
+              "round": 2,
+              "gross": 78
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 6
+            },
+            {
+              "round": 2,
+              "ch": 6
+            }
+          ],
+          "total": 157,
+          "toPar": 13,
+          "inscribedId": 2464773
+        },
+        {
+          "pos": 22,
+          "name": "Javier Antonio Salvador Cañadas",
+          "licencia": "AM00934932",
+          "hcp": 16,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 77
+            },
+            {
+              "round": 2,
+              "gross": 80
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 17
+            },
+            {
+              "round": 2,
+              "ch": 17
+            }
+          ],
+          "total": 157,
+          "toPar": 13,
+          "inscribedId": 2468406
+        },
+        {
+          "pos": 23,
+          "name": "Geraldo Cesar Turbi Garcia",
+          "licencia": "AMI9377176",
+          "hcp": 16.9,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 80
+            },
+            {
+              "round": 2,
+              "gross": 77
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 18
+            },
+            {
+              "round": 2,
+              "ch": 18
+            }
+          ],
+          "total": 157,
+          "toPar": 13,
+          "inscribedId": 2464802
+        },
+        {
+          "pos": 24,
+          "name": "Jose Antonio Tripiana Lopez",
+          "licencia": "AMC7915829",
+          "hcp": 9.4,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 75
+            },
+            {
+              "round": 2,
+              "gross": 83
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 10
+            },
+            {
+              "round": 2,
+              "ch": 10
+            }
+          ],
+          "total": 158,
+          "toPar": 14,
+          "inscribedId": 2464787
+        },
+        {
+          "pos": 25,
+          "name": "Ernesto Javier Navarro Morales",
+          "licencia": "AMC7611381",
+          "hcp": 20.4,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 76
+            },
+            {
+              "round": 2,
+              "gross": 82
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 21
+            },
+            {
+              "round": 2,
+              "ch": 21
+            }
+          ],
+          "total": 158,
+          "toPar": 14,
+          "inscribedId": 2464823
+        },
+        {
+          "pos": 26,
+          "name": "Laureano Guillen Montoya",
+          "licencia": "AM62802848",
+          "hcp": 22.3,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 82
+            },
+            {
+              "round": 2,
+              "gross": 76
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 23
+            },
+            {
+              "round": 2,
+              "ch": 23
+            }
+          ],
+          "total": 158,
+          "toPar": 14,
+          "inscribedId": 2468416
+        },
+        {
+          "pos": 27,
+          "name": "Mario Cepeda Guzman",
+          "licencia": "AMC7922201",
+          "hcp": 9.1,
+          "nivel": "J",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 75
+            },
+            {
+              "round": 2,
+              "gross": 84
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 9
+            },
+            {
+              "round": 2,
+              "ch": 9
+            }
+          ],
+          "total": 159,
+          "toPar": 15,
+          "inscribedId": 2464774
+        },
+        {
+          "pos": 28,
+          "name": "Carlos Gazquez Piera",
+          "licencia": "AMC7760508",
+          "hcp": 11.2,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 80
+            },
+            {
+              "round": 2,
+              "gross": 79
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 11
+            },
+            {
+              "round": 2,
+              "ch": 11
+            }
+          ],
+          "total": 159,
+          "toPar": 15,
+          "inscribedId": 2464772
+        },
+        {
+          "pos": 29,
+          "name": "Antonio Jose Perez Moreno",
+          "licencia": "AMI9071123",
+          "hcp": 22,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 81
+            },
+            {
+              "round": 2,
+              "gross": 78
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 23
+            },
+            {
+              "round": 2,
+              "ch": 23
+            }
+          ],
+          "total": 159,
+          "toPar": 15,
+          "inscribedId": 2464810
+        },
+        {
+          "pos": 30,
+          "name": "Cesar Arias Piñero",
+          "licencia": "AMI9948573",
+          "hcp": 12.7,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 79
+            },
+            {
+              "round": 2,
+              "gross": 81
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 13
+            },
+            {
+              "round": 2,
+              "ch": 13
+            }
+          ],
+          "total": 160,
+          "toPar": 16,
+          "inscribedId": 2464766
+        },
+        {
+          "pos": 31,
+          "name": "Pedro Ruiz Otero",
+          "licencia": "AM23414693",
+          "hcp": 16.5,
+          "nivel": "Mid",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 78
+            },
+            {
+              "round": 2,
+              "gross": 82
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 17
+            },
+            {
+              "round": 2,
+              "ch": 17
+            }
+          ],
+          "total": 160,
+          "toPar": 16,
+          "inscribedId": 2464809
+        },
+        {
+          "pos": 32,
+          "name": "Juan Antonio Gil Campoy",
+          "licencia": "AMC7886937",
+          "hcp": 20.9,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 81
+            },
+            {
+              "round": 2,
+              "gross": 79
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 22
+            },
+            {
+              "round": 2,
+              "ch": 22
+            }
+          ],
+          "total": 160,
+          "toPar": 16,
+          "inscribedId": 2464816
+        },
+        {
+          "pos": 33,
+          "name": "Antonio Cañabate Gomez",
+          "licencia": "AMI9962236",
+          "hcp": 25.5,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 86
+            },
+            {
+              "round": 2,
+              "gross": 74
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 27
+            },
+            {
+              "round": 2,
+              "ch": 27
+            }
+          ],
+          "total": 160,
+          "toPar": 16,
+          "inscribedId": 2464811
+        },
+        {
+          "pos": 34,
+          "name": "Anibal Garcia Rodriguez",
+          "licencia": "AMI9475245",
+          "hcp": 22.6,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 81
+            },
+            {
+              "round": 2,
+              "gross": 80
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 24
+            },
+            {
+              "round": 2,
+              "ch": 24
+            }
+          ],
+          "total": 161,
+          "toPar": 17,
+          "inscribedId": 2464808
+        },
+        {
+          "pos": 35,
+          "name": "Jouni Maata",
+          "licencia": "AMC7081005",
+          "hcp": 19.1,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 83
+            },
+            {
+              "round": 2,
+              "gross": 79
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 18
+            },
+            {
+              "round": 2,
+              "ch": 18
+            }
+          ],
+          "total": 162,
+          "toPar": 18,
+          "inscribedId": 2464815
+        },
+        {
+          "pos": 36,
+          "name": "Juan Felix Garcia Cerezo",
+          "licencia": "AMC7787062",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 79
+            },
+            {
+              "round": 2,
+              "gross": 83
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 19
+            },
+            {
+              "round": 2,
+              "ch": 19
+            }
+          ],
+          "total": 162,
+          "toPar": 18,
+          "inscribedId": 2464821
+        },
+        {
+          "pos": 37,
+          "name": "Blas Fernandez Soriano",
+          "licencia": "AM23147174",
+          "hcp": 10.7,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 78
+            },
+            {
+              "round": 2,
+              "gross": 85
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 11
+            },
+            {
+              "round": 2,
+              "ch": 11
+            }
+          ],
+          "total": 163,
+          "toPar": 19,
+          "inscribedId": 2464765
+        },
+        {
+          "pos": 38,
+          "name": "Juan Manuel Salinas Garcia",
+          "licencia": "AMC7805817",
+          "hcp": 8.4,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 85
+            },
+            {
+              "round": 2,
+              "gross": 79
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 8
+            },
+            {
+              "round": 2,
+              "ch": 8
+            }
+          ],
+          "total": 164,
+          "toPar": 20,
+          "inscribedId": 2464775
+        },
+        {
+          "pos": 39,
+          "name": "Diego Salas Caparros",
+          "licencia": "AMC7784834",
+          "hcp": 10,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 88
+            },
+            {
+              "round": 2,
+              "gross": 77
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 10
+            },
+            {
+              "round": 2,
+              "ch": 10
+            }
+          ],
+          "total": 165,
+          "toPar": 21,
+          "inscribedId": 2464776
+        },
+        {
+          "pos": 40,
+          "name": "Mateo Cepeda Guzman",
+          "licencia": "AMC7922200",
+          "hcp": 12.1,
+          "nivel": "C",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 83
+            },
+            {
+              "round": 2,
+              "gross": 82
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 12
+            },
+            {
+              "round": 2,
+              "ch": 12
+            }
+          ],
+          "total": 165,
+          "toPar": 21,
+          "inscribedId": 2464805
+        },
+        {
+          "pos": 41,
+          "name": "Francisco Javier Uceda Cuadra",
+          "licencia": "AMI9941213",
+          "hcp": 21.2,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 84
+            },
+            {
+              "round": 2,
+              "gross": 82
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 22
+            },
+            {
+              "round": 2,
+              "ch": 22
+            }
+          ],
+          "total": 166,
+          "toPar": 22,
+          "inscribedId": 2464817
+        },
+        {
+          "pos": 42,
+          "name": "Ignacio Rodriguez Gracia",
+          "licencia": "AMC7896596",
+          "hcp": 17.4,
+          "nivel": "Mid",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 85
+            },
+            {
+              "round": 2,
+              "gross": 82
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 18
+            },
+            {
+              "round": 2,
+              "ch": 18
+            }
+          ],
+          "total": 167,
+          "toPar": 23,
+          "inscribedId": 2464825
+        },
+        {
+          "pos": 43,
+          "name": "Francisco Javier Gonzalez Torrecillas",
+          "licencia": "AMC7947502",
+          "hcp": 18.2,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 86
+            },
+            {
+              "round": 2,
+              "gross": 81
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 19
+            },
+            {
+              "round": 2,
+              "ch": 19
+            }
+          ],
+          "total": 167,
+          "toPar": 23,
+          "inscribedId": 2464803
+        },
+        {
+          "pos": 44,
+          "name": "Manuel Somoano Cordero",
+          "licencia": "AM23931857",
+          "hcp": 18.5,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 80
+            },
+            {
+              "round": 2,
+              "gross": 87
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 19
+            },
+            {
+              "round": 2,
+              "ch": 19
+            }
+          ],
+          "total": 167,
+          "toPar": 23,
+          "inscribedId": 2464824
+        },
+        {
+          "pos": 45,
+          "name": "Antonio Saez Lopez",
+          "licencia": "AMC7616358",
+          "hcp": 20.4,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 89
+            },
+            {
+              "round": 2,
+              "gross": 82
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 21
+            },
+            {
+              "round": 2,
+              "ch": 21
+            }
+          ],
+          "total": 171,
+          "toPar": 27,
+          "inscribedId": 2464798
+        },
+        {
+          "pos": 46,
+          "name": "Manuel Lores Muñoz",
+          "licencia": "AMC7813583",
+          "hcp": 5.7,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 86
+            },
+            {
+              "round": 2,
+              "gross": 87
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 6
+            },
+            {
+              "round": 2,
+              "ch": 6
+            }
+          ],
+          "total": 173,
+          "toPar": 29,
+          "inscribedId": 2464756
+        },
+        {
+          "pos": 47,
+          "name": "Luis Francisco Pardo Castro",
+          "licencia": "AMI9154081",
+          "hcp": 23.7,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 87
+            },
+            {
+              "round": 2,
+              "gross": 86
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 25
+            },
+            {
+              "round": 2,
+              "ch": 25
+            }
+          ],
+          "total": 173,
+          "toPar": 29,
+          "inscribedId": 2464820
+        },
+        {
+          "pos": 48,
+          "name": "Marco Taillez",
+          "licencia": "AM00780097",
+          "hcp": 12.9,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 87
+            },
+            {
+              "round": 2,
+              "gross": 87
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 13
+            },
+            {
+              "round": 2,
+              "ch": 13
+            }
+          ],
+          "total": 174,
+          "toPar": 30,
+          "inscribedId": 2464778
+        },
+        {
+          "pos": 49,
+          "name": "Juan Rafael Moreno Rubio",
+          "licencia": "AMC7973526",
+          "hcp": 25.7,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 87
+            },
+            {
+              "round": 2,
+              "gross": 90
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 27
+            },
+            {
+              "round": 2,
+              "ch": 27
+            }
+          ],
+          "total": 177,
+          "toPar": 33,
+          "inscribedId": 2464813
+        },
+        {
+          "pos": 50,
+          "name": "Jose Miguel Sanchez Sanchez",
+          "licencia": "AMI9471497",
+          "hcp": 25.8,
+          "nivel": "Mid",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": 97
+            },
+            {
+              "round": 2,
+              "gross": 99
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 27
+            },
+            {
+              "round": 2,
+              "ch": 27
+            }
+          ],
+          "total": 196,
+          "toPar": 52,
+          "inscribedId": 2464807
+        },
+        {
+          "pos": null,
+          "name": "Ramon Terres Martos",
+          "licencia": "AMC7062368",
+          "hcp": 7.7,
+          "nivel": "Mid",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": null
+            },
+            {
+              "round": 2,
+              "gross": null
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 8
+            },
+            {
+              "round": 2,
+              "ch": 8
+            }
+          ],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464785
+        },
+        {
+          "pos": null,
+          "name": "Jose Maria Martinez Ramos",
+          "licencia": "AMI9497870",
+          "hcp": 22,
+          "nivel": "Mid",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": null
+            },
+            {
+              "round": 2,
+              "gross": null
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 23
+            },
+            {
+              "round": 2,
+              "ch": 23
+            }
+          ],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464822
+        },
+        {
+          "pos": null,
+          "name": "Luis Bueno Rubio",
+          "licencia": "AM23779604",
+          "hcp": 16.8,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": null
+            },
+            {
+              "round": 2,
+              "gross": null
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 18
+            },
+            {
+              "round": 2,
+              "ch": 18
+            }
+          ],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464826
+        },
+        {
+          "pos": null,
+          "name": "Jose Carlos Asensio Garcia",
+          "licencia": "AM00488619",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [
+            {
+              "round": 1,
+              "gross": null
+            },
+            {
+              "round": 2,
+              "gross": null
+            }
+          ],
+          "hcpJuego": [
+            {
+              "round": 1,
+              "ch": 15
+            },
+            {
+              "round": 2,
+              "ch": 15
+            }
+          ],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464788
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Primera Y Segunda J1",
+      "expectedJugadores": 54,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Alberto Joya Lupion",
+          "licencia": "AMC7608044",
+          "hcp": 10.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 70,
+          "toPar": -2,
+          "inscribedId": 2464764
+        },
+        {
+          "pos": 2,
+          "name": "David Navarro Clemente",
+          "licencia": "AMC7164198",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 72,
+          "toPar": null,
+          "inscribedId": 2464819
+        },
+        {
+          "pos": 3,
+          "name": "Jose Miguel Romay Montes",
+          "licencia": "AMI9172952",
+          "hcp": 19.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 72,
+          "toPar": null,
+          "inscribedId": 2464804
+        },
+        {
+          "pos": 4,
+          "name": "Carl Hubert",
+          "licencia": "AMC7352841",
+          "hcp": 7.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 73,
+          "toPar": 1,
+          "inscribedId": 2464767
+        },
+        {
+          "pos": 5,
+          "name": "Iker Herrerias Catalicio",
+          "licencia": "AMC7963458",
+          "hcp": 6.8,
+          "nivel": "J",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2464759
+        },
+        {
+          "pos": 6,
+          "name": "Juan Carlos Calatrava Espinosa",
+          "licencia": "AM23247422",
+          "hcp": 9.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2464760
+        },
+        {
+          "pos": 7,
+          "name": "Jorma Peipponen",
+          "licencia": "AMC7965974",
+          "hcp": 12.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2464784
+        },
+        {
+          "pos": 8,
+          "name": "David Baron Carrillo",
+          "licencia": "AM23341312",
+          "hcp": 13.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2464770
+        },
+        {
+          "pos": 9,
+          "name": "Gines Simon Garcia",
+          "licencia": "AMA2617089",
+          "hcp": 14,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2464769
+        },
+        {
+          "pos": 10,
+          "name": "Juan Morales Garcia",
+          "licencia": "AM00344987",
+          "hcp": 17.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2464818
+        },
+        {
+          "pos": 11,
+          "name": "Juan Manuel Cassinello Garcia",
+          "licencia": "AMC7150095",
+          "hcp": 7.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2464793
+        },
+        {
+          "pos": 12,
+          "name": "Ramon Terres Martos",
+          "licencia": "AMC7062368",
+          "hcp": 7.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2464785
+        },
+        {
+          "pos": 13,
+          "name": "Mario Cepeda Guzman",
+          "licencia": "AMC7922201",
+          "hcp": 9.1,
+          "nivel": "J",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2464774
+        },
+        {
+          "pos": 14,
+          "name": "Jose Antonio Tripiana Lopez",
+          "licencia": "AMC7915829",
+          "hcp": 9.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2464787
+        },
+        {
+          "pos": 15,
+          "name": "Alejandro Rodriguez Laserna",
+          "licencia": "AMC7912234",
+          "hcp": 11.8,
+          "nivel": "J",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 75,
+          "toPar": 3,
+          "inscribedId": 2464786
+        },
+        {
+          "pos": 16,
+          "name": "Cecilio Martinez Siles",
+          "licencia": "AMG3924897",
+          "hcp": 8.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2464771
+        },
+        {
+          "pos": 17,
+          "name": "Rafael Ordoño Ceba",
+          "licencia": "AM23990745",
+          "hcp": 10.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2464777
+        },
+        {
+          "pos": 18,
+          "name": "Agata Gonzalez Galvez",
+          "licencia": "AMC7968513",
+          "hcp": 8.1,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2464762
+        },
+        {
+          "pos": 19,
+          "name": "Ernesto Javier Navarro Morales",
+          "licencia": "AMC7611381",
+          "hcp": 20.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2464823
+        },
+        {
+          "pos": 20,
+          "name": "Jose Ortega Perez",
+          "licencia": "AM00924913",
+          "hcp": 24.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2464812
+        },
+        {
+          "pos": 21,
+          "name": "Javier Antonio Salvador Cañadas",
+          "licencia": "AM00934932",
+          "hcp": 16,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 77,
+          "toPar": 5,
+          "inscribedId": 2468406
+        },
+        {
+          "pos": 22,
+          "name": "Blas Fernandez Soriano",
+          "licencia": "AM23147174",
+          "hcp": 10.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2464765
+        },
+        {
+          "pos": 23,
+          "name": "Daniel Mesa Garcia",
+          "licencia": "AMI9322554",
+          "hcp": 15.2,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2464796
+        },
+        {
+          "pos": 24,
+          "name": "Pedro Ruiz Otero",
+          "licencia": "AM23414693",
+          "hcp": 16.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2464809
+        },
+        {
+          "pos": 25,
+          "name": "Zoe Turner",
+          "licencia": "AMC7966753",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 78,
+          "toPar": 6,
+          "inscribedId": 2464814
+        },
+        {
+          "pos": 26,
+          "name": "Stefano Goretti",
+          "licencia": "AMI9000277",
+          "hcp": 4.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 79,
+          "toPar": 7,
+          "inscribedId": 2464799
+        },
+        {
+          "pos": 27,
+          "name": "Gonzalo Peinado Padilla",
+          "licencia": "AMC7966801",
+          "hcp": 5.8,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 79,
+          "toPar": 7,
+          "inscribedId": 2464773
+        },
+        {
+          "pos": 28,
+          "name": "Cesar Arias Piñero",
+          "licencia": "AMI9948573",
+          "hcp": 12.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 79,
+          "toPar": 7,
+          "inscribedId": 2464766
+        },
+        {
+          "pos": 29,
+          "name": "Juan Felix Garcia Cerezo",
+          "licencia": "AMC7787062",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 79,
+          "toPar": 7,
+          "inscribedId": 2464821
+        },
+        {
+          "pos": 30,
+          "name": "Jose Manuel Rodrigues Pereira",
+          "licencia": "AMI9940023",
+          "hcp": 9.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 80,
+          "toPar": 8,
+          "inscribedId": 2464783
+        },
+        {
+          "pos": 31,
+          "name": "Carlos Gazquez Piera",
+          "licencia": "AMC7760508",
+          "hcp": 11.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 80,
+          "toPar": 8,
+          "inscribedId": 2464772
+        },
+        {
+          "pos": 32,
+          "name": "Geraldo Cesar Turbi Garcia",
+          "licencia": "AMI9377176",
+          "hcp": 16.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 80,
+          "toPar": 8,
+          "inscribedId": 2464802
+        },
+        {
+          "pos": 33,
+          "name": "Manuel Somoano Cordero",
+          "licencia": "AM23931857",
+          "hcp": 18.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 80,
+          "toPar": 8,
+          "inscribedId": 2464824
+        },
+        {
+          "pos": 34,
+          "name": "Juan Antonio Gil Campoy",
+          "licencia": "AMC7886937",
+          "hcp": 20.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 81,
+          "toPar": 9,
+          "inscribedId": 2464816
+        },
+        {
+          "pos": 35,
+          "name": "Antonio Jose Perez Moreno",
+          "licencia": "AMI9071123",
+          "hcp": 22,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 81,
+          "toPar": 9,
+          "inscribedId": 2464810
+        },
+        {
+          "pos": 36,
+          "name": "Anibal Garcia Rodriguez",
+          "licencia": "AMI9475245",
+          "hcp": 22.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 81,
+          "toPar": 9,
+          "inscribedId": 2464808
+        },
+        {
+          "pos": 37,
+          "name": "Laureano Guillen Montoya",
+          "licencia": "AM62802848",
+          "hcp": 22.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 82,
+          "toPar": 10,
+          "inscribedId": 2468416
+        },
+        {
+          "pos": 38,
+          "name": "Mateo Cepeda Guzman",
+          "licencia": "AMC7922200",
+          "hcp": 12.1,
+          "nivel": "C",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 83,
+          "toPar": 11,
+          "inscribedId": 2464805
+        },
+        {
+          "pos": 39,
+          "name": "Jouni Maata",
+          "licencia": "AMC7081005",
+          "hcp": 19.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 83,
+          "toPar": 11,
+          "inscribedId": 2464815
+        },
+        {
+          "pos": 40,
+          "name": "Francisco Javier Uceda Cuadra",
+          "licencia": "AMI9941213",
+          "hcp": 21.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 84,
+          "toPar": 12,
+          "inscribedId": 2464817
+        },
+        {
+          "pos": 41,
+          "name": "Juan Manuel Salinas Garcia",
+          "licencia": "AMC7805817",
+          "hcp": 8.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 85,
+          "toPar": 13,
+          "inscribedId": 2464775
+        },
+        {
+          "pos": 42,
+          "name": "Ignacio Rodriguez Gracia",
+          "licencia": "AMC7896596",
+          "hcp": 17.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 85,
+          "toPar": 13,
+          "inscribedId": 2464825
+        },
+        {
+          "pos": 43,
+          "name": "Manuel Lores Muñoz",
+          "licencia": "AMC7813583",
+          "hcp": 5.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 86,
+          "toPar": 14,
+          "inscribedId": 2464756
+        },
+        {
+          "pos": 44,
+          "name": "Francisco Javier Gonzalez Torrecillas",
+          "licencia": "AMC7947502",
+          "hcp": 18.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 86,
+          "toPar": 14,
+          "inscribedId": 2464803
+        },
+        {
+          "pos": 45,
+          "name": "Antonio Cañabate Gomez",
+          "licencia": "AMI9962236",
+          "hcp": 25.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 86,
+          "toPar": 14,
+          "inscribedId": 2464811
+        },
+        {
+          "pos": 46,
+          "name": "Marco Taillez",
+          "licencia": "AM00780097",
+          "hcp": 12.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 87,
+          "toPar": 15,
+          "inscribedId": 2464778
+        },
+        {
+          "pos": 47,
+          "name": "Luis Francisco Pardo Castro",
+          "licencia": "AMI9154081",
+          "hcp": 23.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 87,
+          "toPar": 15,
+          "inscribedId": 2464820
+        },
+        {
+          "pos": 48,
+          "name": "Juan Rafael Moreno Rubio",
+          "licencia": "AMC7973526",
+          "hcp": 25.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 87,
+          "toPar": 15,
+          "inscribedId": 2464813
+        },
+        {
+          "pos": 49,
+          "name": "Diego Salas Caparros",
+          "licencia": "AMC7784834",
+          "hcp": 10,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 88,
+          "toPar": 16,
+          "inscribedId": 2464776
+        },
+        {
+          "pos": 50,
+          "name": "Antonio Saez Lopez",
+          "licencia": "AMC7616358",
+          "hcp": 20.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 89,
+          "toPar": 17,
+          "inscribedId": 2464798
+        },
+        {
+          "pos": 51,
+          "name": "Jose Miguel Sanchez Sanchez",
+          "licencia": "AMI9471497",
+          "hcp": 25.8,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 97,
+          "toPar": 25,
+          "inscribedId": 2464807
+        },
+        {
+          "pos": null,
+          "name": "Luis Bueno Rubio",
+          "licencia": "AM23779604",
+          "hcp": 16.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464826
+        },
+        {
+          "pos": null,
+          "name": "Jose Carlos Asensio Garcia",
+          "licencia": "AM00488619",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464788
+        },
+        {
+          "pos": null,
+          "name": "Jose Maria Martinez Ramos",
+          "licencia": "AMI9497870",
+          "hcp": 22,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2464822
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Primera Y Segunda",
+      "jugadores": 54
+    },
+    "2": {
+      "name": "Primera Y Segunda J1",
+      "jugadores": 54
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Manuel Lores Muñoz",
+      "licencia": "AMC7813583",
+      "hcp": 5.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Iker Herrerias Catalicio",
+      "licencia": "AMC7963458",
+      "hcp": 6.8,
+      "nivel": "J"
+    },
+    {
+      "orden": 3,
+      "name": "Juan Carlos Calatrava Espinosa",
+      "licencia": "AM23247422",
+      "hcp": 9.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 4,
+      "name": "Alberto Joya Lupion",
+      "licencia": "AMC7608044",
+      "hcp": 10.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Blas Fernandez Soriano",
+      "licencia": "AM23147174",
+      "hcp": 10.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 6,
+      "name": "Cesar Arias Piñero",
+      "licencia": "AMI9948573",
+      "hcp": 12.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Carl Hubert",
+      "licencia": "AMC7352841",
+      "hcp": 7.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 8,
+      "name": "Gines Simon Garcia",
+      "licencia": "AMA2617089",
+      "hcp": 14,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "David Baron Carrillo",
+      "licencia": "AM23341312",
+      "hcp": 13.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 10,
+      "name": "Cecilio Martinez Siles",
+      "licencia": "AMG3924897",
+      "hcp": 8.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 11,
+      "name": "Carlos Gazquez Piera",
+      "licencia": "AMC7760508",
+      "hcp": 11.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 12,
+      "name": "Gonzalo Peinado Padilla",
+      "licencia": "AMC7966801",
+      "hcp": 5.8,
+      "nivel": "A"
+    },
+    {
+      "orden": 13,
+      "name": "Mario Cepeda Guzman",
+      "licencia": "AMC7922201",
+      "hcp": 9.1,
+      "nivel": "J"
+    },
+    {
+      "orden": 14,
+      "name": "Juan Manuel Salinas Garcia",
+      "licencia": "AMC7805817",
+      "hcp": 8.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 15,
+      "name": "Diego Salas Caparros",
+      "licencia": "AMC7784834",
+      "hcp": 10,
+      "nivel": "S"
+    },
+    {
+      "orden": 16,
+      "name": "Rafael Ordoño Ceba",
+      "licencia": "AM23990745",
+      "hcp": 10.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 17,
+      "name": "Marco Taillez",
+      "licencia": "AM00780097",
+      "hcp": 12.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 18,
+      "name": "Jose Manuel Rodrigues Pereira",
+      "licencia": "AMI9940023",
+      "hcp": 9.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 19,
+      "name": "Ramon Terres Martos",
+      "licencia": "AMC7062368",
+      "hcp": 7.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 20,
+      "name": "Alejandro Rodriguez Laserna",
+      "licencia": "AMC7912234",
+      "hcp": 11.8,
+      "nivel": "J"
+    },
+    {
+      "orden": 21,
+      "name": "Jose Antonio Tripiana Lopez",
+      "licencia": "AMC7915829",
+      "hcp": 9.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 22,
+      "name": "Jose Carlos Asensio Garcia",
+      "licencia": "AM00488619",
+      "hcp": 14.1,
+      "nivel": "S"
+    },
+    {
+      "orden": 23,
+      "name": "Juan Manuel Cassinello Garcia",
+      "licencia": "AMC7150095",
+      "hcp": 7.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 24,
+      "name": "Daniel Mesa Garcia",
+      "licencia": "AMI9322554",
+      "hcp": 15.2,
+      "nivel": "C"
+    },
+    {
+      "orden": 25,
+      "name": "Antonio Saez Lopez",
+      "licencia": "AMC7616358",
+      "hcp": 20.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 26,
+      "name": "Stefano Goretti",
+      "licencia": "AMI9000277",
+      "hcp": 4.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 27,
+      "name": "Geraldo Cesar Turbi Garcia",
+      "licencia": "AMI9377176",
+      "hcp": 16.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 28,
+      "name": "Francisco Javier Gonzalez Torrecillas",
+      "licencia": "AMC7947502",
+      "hcp": 18.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 29,
+      "name": "Jose Miguel Romay Montes",
+      "licencia": "AMI9172952",
+      "hcp": 19.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 30,
+      "name": "Mateo Cepeda Guzman",
+      "licencia": "AMC7922200",
+      "hcp": 12.1,
+      "nivel": "C"
+    },
+    {
+      "orden": 31,
+      "name": "Jose Miguel Sanchez Sanchez",
+      "licencia": "AMI9471497",
+      "hcp": 25.8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 32,
+      "name": "Anibal Garcia Rodriguez",
+      "licencia": "AMI9475245",
+      "hcp": 22.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 33,
+      "name": "Pedro Ruiz Otero",
+      "licencia": "AM23414693",
+      "hcp": 16.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 34,
+      "name": "Antonio Jose Perez Moreno",
+      "licencia": "AMI9071123",
+      "hcp": 22,
+      "nivel": "S"
+    },
+    {
+      "orden": 35,
+      "name": "Antonio Cañabate Gomez",
+      "licencia": "AMI9962236",
+      "hcp": 25.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 36,
+      "name": "Jose Ortega Perez",
+      "licencia": "AM00924913",
+      "hcp": 24.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 37,
+      "name": "Juan Rafael Moreno Rubio",
+      "licencia": "AMC7973526",
+      "hcp": 25.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 38,
+      "name": "Juan Antonio Gil Campoy",
+      "licencia": "AMC7886937",
+      "hcp": 20.9,
+      "nivel": "S"
+    },
+    {
+      "orden": 39,
+      "name": "Francisco Javier Uceda Cuadra",
+      "licencia": "AMI9941213",
+      "hcp": 21.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 40,
+      "name": "Juan Morales Garcia",
+      "licencia": "AM00344987",
+      "hcp": 17.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 41,
+      "name": "David Navarro Clemente",
+      "licencia": "AMC7164198",
+      "hcp": 18.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 42,
+      "name": "Luis Francisco Pardo Castro",
+      "licencia": "AMI9154081",
+      "hcp": 23.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 43,
+      "name": "Juan Felix Garcia Cerezo",
+      "licencia": "AMC7787062",
+      "hcp": 18.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 44,
+      "name": "Jose Maria Martinez Ramos",
+      "licencia": "AMI9497870",
+      "hcp": 22,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 45,
+      "name": "Ernesto Javier Navarro Morales",
+      "licencia": "AMC7611381",
+      "hcp": 20.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 46,
+      "name": "Manuel Somoano Cordero",
+      "licencia": "AM23931857",
+      "hcp": 18.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 47,
+      "name": "Ignacio Rodriguez Gracia",
+      "licencia": "AMC7896596",
+      "hcp": 17.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 48,
+      "name": "Luis Bueno Rubio",
+      "licencia": "AM23779604",
+      "hcp": 16.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 49,
+      "name": "Javier Antonio Salvador Cañadas",
+      "licencia": "AM00934932",
+      "hcp": 16,
+      "nivel": "S"
+    },
+    {
+      "orden": 50,
+      "name": "Laureano Guillen Montoya",
+      "licencia": "AM62802848",
+      "hcp": 22.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Agata Gonzalez Galvez",
+      "licencia": "AMC7968513",
+      "hcp": 8.1,
+      "nivel": "C"
+    },
+    {
+      "orden": 2,
+      "name": "Zoe Turner",
+      "licencia": "AMC7966753",
+      "hcp": 26.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Jorma Peipponen",
+      "licencia": "AMC7965974",
+      "hcp": 12.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 2,
+      "name": "Jouni Maata",
+      "licencia": "AMC7081005",
+      "hcp": 19.1,
+      "nivel": "S"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "08:00",
+          "tee": 1,
+          "name": "Jose Carlos Asensio Garcia",
+          "hcp": 14.1,
+          "ins": "2464788",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:00",
+          "tee": 1,
+          "name": "Jose Antonio Tripiana Lopez",
+          "hcp": 9.4,
+          "ins": "2464787",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:00",
+          "tee": 1,
+          "name": "Alejandro Rodriguez Laserna",
+          "hcp": 11.8,
+          "ins": "2464786",
+          "jid": "81475",
+          "nivel": "J"
+        },
+        {
+          "time": "08:10",
+          "tee": 1,
+          "name": "Juan Manuel Cassinello Garcia",
+          "hcp": 7.2,
+          "ins": "2464793",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:10",
+          "tee": 1,
+          "name": "Ramon Terres Martos",
+          "hcp": 7.7,
+          "ins": "2464785",
+          "jid": "81475",
+          "nivel": "M"
+        },
+        {
+          "time": "08:10",
+          "tee": 1,
+          "name": "Jorma Peipponen",
+          "hcp": 12.6,
+          "ins": "2464784",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:20",
+          "tee": 1,
+          "name": "Jose Manuel Rodrigues Pereira",
+          "hcp": 9.6,
+          "ins": "2464783",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:20",
+          "tee": 1,
+          "name": "Marco Taillez",
+          "hcp": 12.9,
+          "ins": "2464778",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:20",
+          "tee": 1,
+          "name": "Rafael Ordoño Ceba",
+          "hcp": 10.3,
+          "ins": "2464777",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Diego Salas Caparros",
+          "hcp": 10,
+          "ins": "2464776",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Juan Manuel Salinas Garcia",
+          "hcp": 8.4,
+          "ins": "2464775",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:30",
+          "tee": 1,
+          "name": "Mario Cepeda Guzman",
+          "hcp": 9.1,
+          "ins": "2464774",
+          "jid": "81475",
+          "nivel": "J"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Gonzalo Peinado Padilla",
+          "hcp": 5.8,
+          "ins": "2464773",
+          "jid": "81475",
+          "nivel": "A"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Carlos Gazquez Piera",
+          "hcp": 11.2,
+          "ins": "2464772",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:40",
+          "tee": 1,
+          "name": "Cecilio Martinez Siles",
+          "hcp": 8.2,
+          "ins": "2464771",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "David Baron Carrillo",
+          "hcp": 13.5,
+          "ins": "2464770",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Gines Simon Garcia",
+          "hcp": 14,
+          "ins": "2464769",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "08:50",
+          "tee": 1,
+          "name": "Carl Hubert",
+          "hcp": 7.8,
+          "ins": "2464767",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Cesar Arias Piñero",
+          "hcp": 12.7,
+          "ins": "2464766",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Blas Fernandez Soriano",
+          "hcp": 10.7,
+          "ins": "2464765",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Alberto Joya Lupion",
+          "hcp": 10.4,
+          "ins": "2464764",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Agata Gonzalez Galvez",
+          "hcp": 8.1,
+          "ins": "2464762",
+          "jid": "81475",
+          "nivel": "C"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Juan Carlos Calatrava Espinosa",
+          "hcp": 9.8,
+          "ins": "2464760",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Iker Herrerias Catalicio",
+          "hcp": 6.8,
+          "ins": "2464759",
+          "jid": "81475",
+          "nivel": "J"
+        },
+        {
+          "time": "09:10",
+          "tee": 1,
+          "name": "Manuel Lores Muñoz",
+          "hcp": 5.7,
+          "ins": "2464756",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:20",
+          "tee": 1,
+          "name": "Luis Bueno Rubio",
+          "hcp": 16.8,
+          "ins": "2464826",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:20",
+          "tee": 1,
+          "name": "Ignacio Rodriguez Gracia",
+          "hcp": 17.4,
+          "ins": "2464825",
+          "jid": "81475",
+          "nivel": "M"
+        },
+        {
+          "time": "09:20",
+          "tee": 1,
+          "name": "Manuel Somoano Cordero",
+          "hcp": 18.5,
+          "ins": "2464824",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Ernesto Javier Navarro Morales",
+          "hcp": 20.4,
+          "ins": "2464823",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Juan Felix Garcia Cerezo",
+          "hcp": 18.3,
+          "ins": "2464821",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Luis Francisco Pardo Castro",
+          "hcp": 23.7,
+          "ins": "2464820",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "David Navarro Clemente",
+          "hcp": 18.3,
+          "ins": "2464819",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Jose Maria Martinez Ramos",
+          "hcp": 22,
+          "ins": "2464822",
+          "jid": "81475",
+          "nivel": "M"
+        },
+        {
+          "time": "09:40",
+          "tee": 1,
+          "name": "Juan Morales Garcia",
+          "hcp": 17.4,
+          "ins": "2464818",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Francisco Javier Uceda Cuadra",
+          "hcp": 21.2,
+          "ins": "2464817",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Juan Antonio Gil Campoy",
+          "hcp": 20.9,
+          "ins": "2464816",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "09:50",
+          "tee": 1,
+          "name": "Jouni Maata",
+          "hcp": 19.1,
+          "ins": "2464815",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Zoe Turner",
+          "hcp": 26.3,
+          "ins": "2464814",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Juan Rafael Moreno Rubio",
+          "hcp": 25.7,
+          "ins": "2464813",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:00",
+          "tee": 1,
+          "name": "Jose Ortega Perez",
+          "hcp": 24.3,
+          "ins": "2464812",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:10",
+          "tee": 1,
+          "name": "Antonio Cañabate Gomez",
+          "hcp": 25.5,
+          "ins": "2464811",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:10",
+          "tee": 1,
+          "name": "Antonio Jose Perez Moreno",
+          "hcp": 22,
+          "ins": "2464810",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:10",
+          "tee": 1,
+          "name": "Pedro Ruiz Otero",
+          "hcp": 16.5,
+          "ins": "2464809",
+          "jid": "81475",
+          "nivel": "M"
+        },
+        {
+          "time": "10:20",
+          "tee": 1,
+          "name": "Anibal Garcia Rodriguez",
+          "hcp": 22.6,
+          "ins": "2464808",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:20",
+          "tee": 1,
+          "name": "Jose Miguel Sanchez Sanchez",
+          "hcp": 25.8,
+          "ins": "2464807",
+          "jid": "81475",
+          "nivel": "M"
+        },
+        {
+          "time": "10:20",
+          "tee": 1,
+          "name": "Mateo Cepeda Guzman",
+          "hcp": 12.1,
+          "ins": "2464805",
+          "jid": "81475",
+          "nivel": "C"
+        },
+        {
+          "time": "10:30",
+          "tee": 1,
+          "name": "Jose Miguel Romay Montes",
+          "hcp": 19.7,
+          "ins": "2464804",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:30",
+          "tee": 1,
+          "name": "Francisco Javier Gonzalez Torrecillas",
+          "hcp": 18.2,
+          "ins": "2464803",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:30",
+          "tee": 1,
+          "name": "Geraldo Cesar Turbi Garcia",
+          "hcp": 16.9,
+          "ins": "2464802",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:40",
+          "tee": 1,
+          "name": "Stefano Goretti",
+          "hcp": 4.5,
+          "ins": "2464799",
+          "jid": "81475",
+          "nivel": "M"
+        },
+        {
+          "time": "10:40",
+          "tee": 1,
+          "name": "Antonio Saez Lopez",
+          "hcp": 20.4,
+          "ins": "2464798",
+          "jid": "81475",
+          "nivel": "S"
+        },
+        {
+          "time": "10:40",
+          "tee": 1,
+          "name": "Daniel Mesa Garcia",
+          "hcp": 15.2,
+          "ins": "2464796",
+          "jid": "81475",
+          "nivel": "C"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "players": [
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Iker Herrerias Catalicio",
+          "hcp": 6.8,
+          "ins": "2464759",
+          "jid": "81476",
+          "nivel": "J"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Alberto Joya Lupion",
+          "hcp": 10.4,
+          "ins": "2464764",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Juan Carlos Calatrava Espinosa",
+          "hcp": 9.8,
+          "ins": "2464760",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 1,
+          "name": "Carl Hubert",
+          "hcp": 7.8,
+          "ins": "2464767",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 2,
+          "name": "Agata Gonzalez Galvez",
+          "hcp": 8.1,
+          "ins": "2464762",
+          "jid": "81476",
+          "nivel": "C"
+        },
+        {
+          "time": "09:00",
+          "tee": 2,
+          "name": "David Baron Carrillo",
+          "hcp": 13.5,
+          "ins": "2464770",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 2,
+          "name": "Gines Simon Garcia",
+          "hcp": 14,
+          "ins": "2464769",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 2,
+          "name": "Mario Cepeda Guzman",
+          "hcp": 9.1,
+          "ins": "2464774",
+          "jid": "81476",
+          "nivel": "J"
+        },
+        {
+          "time": "09:00",
+          "tee": 3,
+          "name": "Jorma Peipponen",
+          "hcp": 12.6,
+          "ins": "2464784",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 3,
+          "name": "Cecilio Martinez Siles",
+          "hcp": 8.2,
+          "ins": "2464771",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 3,
+          "name": "Juan Manuel Cassinello Garcia",
+          "hcp": 7.2,
+          "ins": "2464793",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 3,
+          "name": "Ramon Terres Martos",
+          "hcp": 7.7,
+          "ins": "2464785",
+          "jid": "81476",
+          "nivel": "M"
+        },
+        {
+          "time": "09:00",
+          "tee": 4,
+          "name": "Rafael Ordoño Ceba",
+          "hcp": 10.3,
+          "ins": "2464777",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 4,
+          "name": "Blas Fernandez Soriano",
+          "hcp": 10.7,
+          "ins": "2464765",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 4,
+          "name": "Alejandro Rodriguez Laserna",
+          "hcp": 11.8,
+          "ins": "2464786",
+          "jid": "81476",
+          "nivel": "J"
+        },
+        {
+          "time": "09:00",
+          "tee": 4,
+          "name": "Jose Antonio Tripiana Lopez",
+          "hcp": 9.4,
+          "ins": "2464787",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 5,
+          "name": "Manuel Lores Muñoz",
+          "hcp": 5.7,
+          "ins": "2464756",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 5,
+          "name": "Cesar Arias Piñero",
+          "hcp": 12.7,
+          "ins": "2464766",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 5,
+          "name": "Gonzalo Peinado Padilla",
+          "hcp": 5.8,
+          "ins": "2464773",
+          "jid": "81476",
+          "nivel": "A"
+        },
+        {
+          "time": "09:00",
+          "tee": 5,
+          "name": "Carlos Gazquez Piera",
+          "hcp": 11.2,
+          "ins": "2464772",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 6,
+          "name": "Jose Manuel Rodrigues Pereira",
+          "hcp": 9.6,
+          "ins": "2464783",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 6,
+          "name": "Juan Manuel Salinas Garcia",
+          "hcp": 8.4,
+          "ins": "2464775",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 6,
+          "name": "Marco Taillez",
+          "hcp": 12.9,
+          "ins": "2464778",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 6,
+          "name": "Diego Salas Caparros",
+          "hcp": 10,
+          "ins": "2464776",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 7,
+          "name": "Daniel Mesa Garcia",
+          "hcp": 15.2,
+          "ins": "2464796",
+          "jid": "81476",
+          "nivel": "C"
+        },
+        {
+          "time": "09:00",
+          "tee": 7,
+          "name": "Jose Miguel Romay Montes",
+          "hcp": 19.7,
+          "ins": "2464804",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 7,
+          "name": "David Navarro Clemente",
+          "hcp": 18.3,
+          "ins": "2464819",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 7,
+          "name": "Stefano Goretti",
+          "hcp": 4.5,
+          "ins": "2464799",
+          "jid": "81476",
+          "nivel": "M"
+        },
+        {
+          "time": "09:00",
+          "tee": 8,
+          "name": "Juan Morales Garcia",
+          "hcp": 17.4,
+          "ins": "2464818",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 8,
+          "name": "Jose Ortega Perez",
+          "hcp": 24.3,
+          "ins": "2464812",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 8,
+          "name": "Pedro Ruiz Otero",
+          "hcp": 16.5,
+          "ins": "2464809",
+          "jid": "81476",
+          "nivel": "M"
+        },
+        {
+          "time": "09:00",
+          "tee": 8,
+          "name": "Geraldo Cesar Turbi Garcia",
+          "hcp": 16.9,
+          "ins": "2464802",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 9,
+          "name": "Ernesto Javier Navarro Morales",
+          "hcp": 20.4,
+          "ins": "2464823",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 9,
+          "name": "Zoe Turner",
+          "hcp": 26.3,
+          "ins": "2464814",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 9,
+          "name": "Javier Antonio Salvador Cañadas",
+          "hcp": 16,
+          "ins": "2468406",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 9,
+          "name": "Anibal Garcia Rodriguez",
+          "hcp": 22.6,
+          "ins": "2464808",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 10,
+          "name": "Juan Felix Garcia Cerezo",
+          "hcp": 18.3,
+          "ins": "2464821",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 10,
+          "name": "Antonio Jose Perez Moreno",
+          "hcp": 22,
+          "ins": "2464810",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 10,
+          "name": "Mateo Cepeda Guzman",
+          "hcp": 12.1,
+          "ins": "2464805",
+          "jid": "81476",
+          "nivel": "C"
+        },
+        {
+          "time": "09:00",
+          "tee": 10,
+          "name": "Manuel Somoano Cordero",
+          "hcp": 18.5,
+          "ins": "2464824",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 11,
+          "name": "Juan Antonio Gil Campoy",
+          "hcp": 20.9,
+          "ins": "2464816",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 11,
+          "name": "Antonio Saez Lopez",
+          "hcp": 20.4,
+          "ins": "2464798",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 11,
+          "name": "Francisco Javier Gonzalez Torrecillas",
+          "hcp": 18.2,
+          "ins": "2464803",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 11,
+          "name": "Jouni Maata",
+          "hcp": 19.1,
+          "ins": "2464815",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Laureano Guillen Montoya",
+          "hcp": 22.3,
+          "ins": "2468416",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Francisco Javier Uceda Cuadra",
+          "hcp": 21.2,
+          "ins": "2464817",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Antonio Cañabate Gomez",
+          "hcp": 25.5,
+          "ins": "2464811",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 12,
+          "name": "Ignacio Rodriguez Gracia",
+          "hcp": 17.4,
+          "ins": "2464825",
+          "jid": "81476",
+          "nivel": "M"
+        },
+        {
+          "time": "09:00",
+          "tee": 13,
+          "name": "Juan Rafael Moreno Rubio",
+          "hcp": 25.7,
+          "ins": "2464813",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 13,
+          "name": "Luis Francisco Pardo Castro",
+          "hcp": 23.7,
+          "ins": "2464820",
+          "jid": "81476",
+          "nivel": "S"
+        },
+        {
+          "time": "09:00",
+          "tee": 13,
+          "name": "Jose Miguel Sanchez Sanchez",
+          "hcp": 25.8,
+          "ins": "2464807",
+          "jid": "81476",
+          "nivel": "M"
+        }
+      ]
+    }
+  ],
+  "estadisticas": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81475
+    },
+    {
+      "roundNumber": 2,
+      "roundId": 81476
+    }
+  ],
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Herrerias Catalicio, Iker",
+          "holeNumber": 9,
+          "createdAt": "12/12/26 11:41:10",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Joya Lupion, Alberto",
+          "holeNumber": 1,
+          "createdAt": "12/12/26 09:14:09",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Fernandez Soriano, Blas",
+          "holeNumber": 4,
+          "createdAt": "12/12/26 10:01:05",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gazquez Piera, Carlos",
+          "holeNumber": 13,
+          "createdAt": "12/12/26 11:42:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Cepeda Guzman, Mario",
+          "holeNumber": 17,
+          "createdAt": "12/12/26 12:24:22",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Salas Caparros, Diego",
+          "holeNumber": 12,
+          "createdAt": "12/12/26 11:18:27",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Peipponen, Jorma",
+          "holeNumber": 12,
+          "createdAt": "12/12/26 10:45:42",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Terres Martos, Ramon",
+          "holeNumber": 5,
+          "createdAt": "12/12/26 09:15:32",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Terres Martos, Ramon",
+          "holeNumber": 15,
+          "createdAt": "12/12/26 11:21:00",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rodriguez Laserna, Alejandro",
+          "holeNumber": 12,
+          "createdAt": "12/12/26 10:22:44",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Cassinello Garcia, Juan Manuel",
+          "holeNumber": 10,
+          "createdAt": "12/12/26 10:24:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Goretti, Stefano",
+          "holeNumber": 15,
+          "createdAt": "12/12/26 15:27:43",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Torrecillas, Francisco Javier",
+          "holeNumber": 17,
+          "createdAt": "12/12/26 14:59:34",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Navarro Clemente, David",
+          "holeNumber": 15,
+          "createdAt": "12/12/26 13:52:07",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Navarro Clemente, David",
+          "holeNumber": 17,
+          "createdAt": "12/12/26 14:16:05",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Somoano Cordero, Manuel",
+          "holeNumber": 5,
+          "createdAt": "12/12/26 10:42:50",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lores Muñoz, Manuel",
+          "holeNumber": 3,
+          "createdAt": "13/12/26 13:33:02",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Herrerias Catalicio, Iker",
+          "holeNumber": 18,
+          "createdAt": "13/12/26 14:05:26",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Gonzalez Galvez, Agata",
+          "holeNumber": 2,
+          "createdAt": "13/12/26 09:12:23",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Gonzalez Galvez, Agata",
+          "holeNumber": 7,
+          "createdAt": "13/12/26 10:41:29",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Joya Lupion, Alberto",
+          "holeNumber": 3,
+          "createdAt": "13/12/26 09:50:13",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Hubert, Carl",
+          "holeNumber": 13,
+          "createdAt": "13/12/26 12:45:17",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Martinez Siles, Cecilio",
+          "holeNumber": 13,
+          "createdAt": "13/12/26 11:48:11",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Salinas Garcia, Juan Manuel",
+          "holeNumber": 15,
+          "createdAt": "13/12/26 11:45:55",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Salas Caparros, Diego",
+          "holeNumber": 3,
+          "createdAt": "13/12/26 13:23:52",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Ordoño Ceba, Rafael",
+          "holeNumber": 9,
+          "createdAt": "13/12/26 10:36:46",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Taillez, Marco",
+          "holeNumber": 1,
+          "createdAt": "13/12/26 12:50:05",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Rodrigues Pereira, Jose Manuel",
+          "holeNumber": 15,
+          "createdAt": "13/12/26 11:46:45",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Cassinello Garcia, Juan Manuel",
+          "holeNumber": 3,
+          "createdAt": "13/12/26 09:17:05",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Goretti, Stefano",
+          "holeNumber": 8,
+          "createdAt": "13/12/26 10:06:55",
+          "roundNumber": 2
+        },
+        {
+          "playerName": "Morales Garcia, Juan",
+          "holeNumber": 15,
+          "createdAt": "13/12/26 11:13:07",
+          "roundNumber": 2
+        }
+      ]
+    },
+    "eagle": {
+      "scoreTypeKey": "eagle",
+      "players": [
+        {
+          "playerName": "Gonzalez Galvez, Agata",
+          "holeNumber": 14,
+          "createdAt": "13/12/26 12:44:11",
+          "roundNumber": 2
+        }
+      ]
+    }
+  },
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/",
+    "/uploads/competiciones/cartel/686498819_75974-final-regularidad-1-y-2.pdf"
+  ]
+}
