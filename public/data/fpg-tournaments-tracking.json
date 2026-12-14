@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-14T08:54:51.573Z",
+  "lastUpdated": "2026-12-14T15:31:46.784Z",
   "generatedBy": "scripts/build-tournaments-tracking.js",
   "today": "2026-12-14",
   "summary": {
     "total": 2448,
-    "complete": 921,
-    "in_progress": 1,
+    "complete": 922,
+    "in_progress": 0,
     "future": 20,
     "stale": 390,
     "excluded": 1113,
@@ -1784,15 +1784,15 @@
       "has_draws": false,
       "draws_rounds_with_data": 0,
       "draws_players_total": 0,
-      "has_classif": false,
-      "player_count": 0,
-      "players_with_scorecards": 0,
-      "players_with_full_scorecards": 0,
-      "scorecards_source": null,
-      "scorecards_ratio": 0,
-      "full_scorecards_ratio": 0,
+      "has_classif": true,
+      "player_count": 46,
+      "players_with_scorecards": 42,
+      "players_with_full_scorecards": 42,
+      "scorecards_source": "pull-torneios002.json",
+      "scorecards_ratio": 0.913,
+      "full_scorecards_ratio": 0.913,
       "has_manuel": false,
-      "status": "in_progress"
+      "status": "complete"
     },
     {
       "ccode": "051",
