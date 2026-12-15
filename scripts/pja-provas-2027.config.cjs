@@ -116,30 +116,32 @@ const CIRCUITOS = {
     // as provas aparecem com a marca do Sub 14.
     sobe: { sub12: "sub14" },
     nivelNota: "No Ranking Nacional conta a classificação geral do circuito, sem os escalões Sub 14 (não cada torneio, como em 2026).",
-    // Termos do 1.º torneio, publicados a 07/12/2026; os dos outros torneios ainda não saíram.
-    quem: "Termos do 1.º torneio (07/12/2026; os dos outros ainda não foram publicados): amadores filiados na FPG, com a quota em dia e o exame médico-desportivo válido. Sub 14 — nascidos a partir de 2013, VAC-F até 86,9 (rapazes) e 89,9 (raparigas); Sub 16 — nascidos em 2011 e 2012, até 84,9 e 87,9; Sub 18 — nascidos em 2009 e 2010, até 82,9 e 85,9; +18 — nascidos antes de 2009, até 80,9 (homens) e 83,9 (senhoras). No Sub 14 (e nas raparigas Sub 16), quem é admitido no circuito continua elegível, seja qual for o VAC-F de cada torneio.",
-    classificacoes: "Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas. Prémios ao 1.º e ao 2.º gross de cada escalão, masculino e feminino (Termos do 1.º torneio).",
-    formato: "Termos do 1.º torneio: 36 buracos em stroke play, 18 por dia.",
-    preco: "Termos do 1.º torneio: 35 € até aos 18 anos · 55 € dos 19 aos 24 · 80 € a partir dos 25 (em 2026: 35 € até aos 24 e 70 € a partir dos 25).",
+    // Termos do 1.º, 2.º e 4.º torneios publicados a 07/12/2026 e do 3.º a 09/12/2026 (ligados nas
+    // páginas das provas a 14/12/2026); os do 5.º e da Final ainda não saíram. Iguais nos quatro, menos
+    // as datas, o número de jogadores e os metros.
+    quem: "Termos dos 1.º a 4.º torneios (07 e 09/12/2026; os do 5.º e da Final ainda não foram publicados): amadores filiados na FPG, com a quota em dia e o exame médico-desportivo válido. Sub 14 — nascidos a partir de 2013, VAC-F até 86,9 (rapazes) e 89,9 (raparigas); Sub 16 — nascidos em 2011 e 2012, até 84,9 e 87,9; Sub 18 — nascidos em 2009 e 2010, até 82,9 e 85,9; +18 — nascidos antes de 2009, até 80,9 (homens) e 83,9 (senhoras). No Sub 14 (e nas raparigas Sub 16), quem é admitido no circuito continua elegível, seja qual for o VAC-F de cada torneio.",
+    classificacoes: "Sub 14, Sub 16, Sub 18 e +18, rapazes e raparigas. Prémios ao 1.º e ao 2.º gross de cada escalão, masculino e feminino (Termos dos 1.º a 4.º torneios).",
+    formato: "Termos dos 1.º a 4.º torneios: 36 buracos em stroke play, 18 por dia.",
+    preco: "Termos dos 1.º a 4.º torneios: 35 € até aos 18 anos · 55 € dos 19 aos 24 · 80 € a partir dos 25 (em 2026: 35 € até aos 24 e 70 € a partir dos 25).",
     precoCurto: "35 € (Sub 18)",
-    inscricao: "Só pelo formulário online da página da prova no portal da FPG. No 1.º torneio fecham na segunda-feira da semana da prova, às 12:00, e paga-se por referência Multibanco (Área do Jogador) até às 12:00 de quarta-feira; sem pagamento, a inscrição é cancelada.",
+    inscricao: "Só pelo formulário online da página da prova no portal da FPG. Nos 1.º a 4.º torneios fecham na segunda-feira da semana da prova, às 12:00, e paga-se por referência Multibanco (Área do Jogador); sem pagamento, a inscrição é cancelada.",
     regras: [
-      "Ranking do circuito 2027 (regulamento de 03/12/2026): contam os 5 torneios e a Final, por escalão. Torneios: 25 pontos ao 1.º, 17 ao 2.º, 10 ao 3.º, 8, 7, 6, 5, 4, 4 e 3 ao 10.º; Final: 50, 33, 19, 15, 13, 11, 9, 8, 7 e 6. Prémios para os três primeiros do ranking gross. Os 48 primeiros do ranking (6 rapazes e 6 raparigas por escalão) vão à Final, no Belas Clube de Campo, a 20 e 21 de Novembro de 2027 — o 6.º do calendário da FPG (Termos do 1.º torneio). No ranking não há desempates: os pontos dos lugares empatados somam-se e dividem-se.",
-      "Termos do 1.º torneio: 72 jogadores, 18 por escalão (9 rapazes e 9 raparigas); com mais inscritos, saem os VAC-F mais altos. Vagas de um sexo que sobrem passam ao outro, no mesmo escalão; depois, à lista de espera, por VAC-F e sem olhar ao escalão. Cada escalão precisa de pelo menos 3 jogadores no tee.",
-      "Vagas reservadas a 2 rapazes e 2 raparigas dos Açores e a 2 rapazes e 2 raparigas da Madeira, de qualquer escalão, com clube de filiação e residência fiscal na região, por ordem crescente de VAC-F (Termos do 1.º torneio).",
+      "Ranking do circuito 2027 (regulamento de 03/12/2026): contam os 5 torneios e a Final, por escalão. Torneios: 25 pontos ao 1.º, 17 ao 2.º, 10 ao 3.º, 8, 7, 6, 5, 4, 4 e 3 ao 10.º; Final: 50, 33, 19, 15, 13, 11, 9, 8, 7 e 6. Prémios para os três primeiros do ranking gross. Os 48 primeiros do ranking (6 rapazes e 6 raparigas por escalão) vão à Final, no Belas Clube de Campo, a 20 e 21 de Novembro de 2027 — o 6.º do calendário da FPG (Termos dos 1.º a 4.º torneios). No ranking não há desempates: os pontos dos lugares empatados somam-se e dividem-se.",
+      "Termos dos 1.º a 4.º torneios: 72 jogadores no 1.º e no 2.º, 18 por escalão (9 rapazes e 9 raparigas); 96 no 3.º e no 4.º, 24 por escalão (12 rapazes e 12 raparigas). Com mais inscritos, saem os VAC-F mais altos. Vagas de um sexo que sobrem passam ao outro, no mesmo escalão; depois, à lista de espera, por VAC-F e sem olhar ao escalão. Cada escalão precisa de pelo menos 3 jogadores no tee.",
+      "Vagas reservadas a 2 rapazes e 2 raparigas dos Açores e a 2 rapazes e 2 raparigas da Madeira, de qualquer escalão, com clube de filiação e residência fiscal na região, por ordem crescente de VAC-F (Termos dos 1.º a 4.º torneios).",
       "A FPG pode admitir directamente até 6 jogadores fora do VAC-F, com índice de handicap até 16,0. Ficam impedidos os jogadores que não devolveram o resultado ou faltaram sem justificação num torneio anterior do circuito.",
-      "Sem caddies no Sub 14 (Termos do 1.º torneio).",
+      "Sem caddies no Sub 14 (Termos dos 1.º a 4.º torneios).",
     ],
     voltas: 2,
-    voltasFonte: "Termos do 1.º torneio",
+    voltasFonte: "Termos dos 1.º a 4.º torneios",
     // Marcas: até 10/12/2026 eram as que os rapazes jogaram no próprio circuito em 2026
     // (AQUAPOR, Brancas em todos os escalões, lidas nos cartões — ela, 07/12/2026). Os Termos
     // do 1.º torneio de 2027 (07/12/2026) põem o Sub 14 mais curto (5760 m = Amarelas do
     // Morgado) — ela, 10/12/2026: «está visto que os tees para os sub14 são outros, de acordo
-    // com os termos da competição». Nos torneios cujos Termos ainda não saíram: as cores do
-    // 1.º, ditas como prováveis. Nunca as de outro circuito (ela, 30/11/2026).
+    // com os termos da competição». Nos torneios cujos Termos ainda não saíram (5.º e Final, a
+    // 15/12/2026): as cores do 1.º, ditas como prováveis. Nunca as de outro circuito (ela, 30/11/2026).
     marcas: { sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" }, // sem Sub 12: o circuito não tem esse escalão (ela, 10/12/2026: «eles não falam do sub-12, não coloques»)
-    marcasFonte: "Prováveis: as cores do 1.º torneio de 2027, cujos Termos (07/12/2026) dão, no Morgado, Sub 14 — rapazes 5760 m (Amarelas), raparigas 4850 m (Vermelhas); Sub 16, Sub 18 e +18 — rapazes 6400 m (Brancas), raparigas 5500 m (Azuis). Aqui, as marcas com o mesmo nome neste campo; a confirmar nos Termos deste torneio. Em 2026 (AQUAPOR) os rapazes de todos os escalões jogaram das Brancas",
+    marcasFonte: "Prováveis: as cores do 1.º torneio de 2027, cujos Termos (07/12/2026) dão, no Morgado, Sub 14 — rapazes 5760 m (Amarelas), raparigas 4850 m (Vermelhas); Sub 16, Sub 18 e +18 — rapazes 6400 m (Brancas), raparigas 5500 m (Azuis). Aqui, as marcas com o mesmo nome neste campo; a confirmar nos Termos deste torneio. Nos Termos do 2.º ao 4.º torneio os metros são os de cada campo e nem sempre dão estas cores (no Oporto, o Sub 16 e mais velhos jogam das Pretas; no Vidago Palace, o Sub 14 das Douradas). Em 2026 (AQUAPOR) os rapazes de todos os escalões jogaram das Brancas",
     marcasFonteCurta: "Prováveis (como no 1.º torneio de 2027)",
   },
   rn: {
@@ -253,8 +255,9 @@ const PROVAS = [
     aviso: "Só no Calendário Geral da FPG de 09/12/2026; a página da prova ainda não existe. Jogam os 15 primeiros de cada região com pelo menos 3 torneios (Termos 2027)." },
 
   // ── Circuito Portugal Golf (ex-AQUAPOR) ──
-  // Termos de Competição publicados a 07/12/2026 (cópia em Golfe\Arquivo_GOLF\2027). Dão os
-  // metros de cada escalão, não a cor: a cor é a marca do Morgado com esses metros.
+  // Termos de Competição do 1.º ao 4.º torneio publicados a 07 e 09/12/2026 (cópias em
+  // Golfe\Arquivo_GOLF\2027). Dão os metros de cada escalão, não a cor: a cor é a marca do campo
+  // com os metros mais próximos (master-courses.json; diferenças até 44 m, nas Vermelhas do Morgado).
   { circ: "cpg", nome: "1.º Torneio do Circuito Portugal Golf", ini: "2027-01-09", fim: "2027-01-10", campo: "morgado-golf", local: "Morgado do Reguengo", link: FPG + "1o-torneio-do-circuito-portugal-golfe-morgado-do-reguengo/",
     regulamento: { url: UP + "2026/07/1-Torneio-Circuito-Portugal-Golf.pdf", rotulo: "Termos de Competição do 1.º Torneio (07/12/2026)", ano: 2027 },
     formato: "36 buracos em stroke play, 18 por dia.",
@@ -264,17 +267,40 @@ const PROVAS = [
     marcasFonte: "Termos de Competição do 1.º Torneio (07/12/2026), que dão os metros: Sub 14 — rapazes 5760 m, raparigas 4850 m; Sub 16, Sub 18 e +18 — rapazes 6400 m, raparigas 5500 m (a Comissão Técnica pode alterá-los). A cor é a marca do Morgado com esses metros: Amarelas 5760 m, Vermelhas 4806 m, Brancas 6412 m, Azuis 5521 m. Quem tem idade de Sub 12 joga no Sub 14",
     marcasFonteCurta: "Metros dos Termos de 2027",
     anterior: "aquapor|circuito portugal" },
+  // Termos do 2.º, 3.º e 4.º torneios (07 e 09/12/2026, ligados nas páginas a 14/12/2026). Repetem, por
+  // lapso da FPG, as datas de pagamento do 1.º (4–6 de Janeiro): diz-se o que lá está, sem corrigir.
   { circ: "cpg", nome: "2.º Torneio do Circuito Portugal Golf", ini: "2027-02-20", fim: "2027-02-21", campo: "quinta-do-peru", local: "Quinta do Peru", link: FPG + "1o-torneio-do-circuito-portugal-golfe-morgado-do-reguengo-2/",
-    ref2026: { url: UP + "2025/09/2o-Torneio-do-Circuito-AQUAPOR-2026-1.pdf", rotulo: "Termos 2026 (AQUAPOR, Quinta do Peru)" }, anterior: "aquapor|circuito portugal" },
+    regulamento: { url: UP + "2026/07/2o-Torneio-do-Circuito-Portugal-Golf-Quinta-do-Peru.pdf", rotulo: "Termos de Competição do 2.º Torneio (07/12/2026)", ano: 2027 },
+    formato: "36 buracos em stroke play, 18 por dia.",
+    voltasFonte: "Termos de Competição",
+    inscricao: "Só pelo formulário online da página da prova no portal da FPG, até às 12:00 de segunda-feira, 15 de Fevereiro de 2027; conta o VAC-F nessa hora. Paga-se por referência Multibanco na Área do Jogador (my.fpg.pt → Documentos → Docum. Pagamentos); sem pagamento, a inscrição é cancelada. Para o pagamento, os Termos indicam as mesmas datas do 1.º torneio (das 12:00 de 4 de Janeiro às 12:00 de 6 de Janeiro).",
+    marcas: { sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcasFonte: "Termos de Competição do 2.º Torneio (07/12/2026), que dão os metros: Sub 14 — rapazes 5560 m, raparigas 4550 m; Sub 16, Sub 18 e +18 — rapazes 5970 m, raparigas 5370 m (a Comissão Técnica pode alterá-los). A cor é a marca da Quinta do Peru com esses metros: Amarelas 5564 m, Vermelhas 4529 m, Brancas 5979 m, Azuis 5377 m. Quem tem idade de Sub 12 joga no Sub 14",
+    marcasFonteCurta: "Metros dos Termos de 2027",
+    anterior: "aquapor|circuito portugal" },
   { circ: "cpg", nome: "3.º Torneio do Circuito Portugal Golf", ini: "2027-04-17", fim: "2027-04-18", campo: "oporto", local: "Oporto GC", link: FPG + "3o-torneio-do-circuito-portugal-golfe-oporto/",
-    ref2026: { url: UP + "2025/09/1o-Torneio-do-Circuito-AQUAPOR-2026.pdf", rotulo: "Termos 2026 do circuito (AQUAPOR, Morgado)" }, anterior: "aquapor|circuito portugal" },
+    regulamento: { url: UP + "2026/07/3-Torneio-Circuito-Portugal-Golf.pdf", rotulo: "Termos de Competição do 3.º Torneio (09/12/2026)", ano: 2027 },
+    formato: "36 buracos em stroke play, 18 por dia.",
+    voltasFonte: "Termos de Competição",
+    inscricao: "Só pelo formulário online da página da prova no portal da FPG, até às 12:00 de segunda-feira, 12 de Abril de 2027; conta o VAC-F nessa hora. Paga-se por referência Multibanco na Área do Jogador (my.fpg.pt → Documentos → Docum. Pagamentos); sem pagamento, a inscrição é cancelada. Para o pagamento, os Termos indicam as mesmas datas do 1.º torneio (das 12:00 de 4 de Janeiro às 12:00 de 6 de Janeiro).",
+    marcas: { sub14m: "Amarelas", sub14f: "Vermelhas", sub16m: "Pretas", sub16f: "Amarelas", sub18m: "Pretas", sub18f: "Amarelas" },
+    marcasFonte: "Termos de Competição do 3.º Torneio (09/12/2026), que dão os metros: Sub 14 — rapazes 5400 m, raparigas 4960 m; Sub 16, Sub 18 e +18 — rapazes 5690 m, raparigas 5400 m (a Comissão Técnica pode alterá-los). A cor é a marca do Oporto com esses metros: Amarelas 5408 m, Vermelhas 4969 m, Pretas 5692 m (as Brancas têm 5640 m). Quem tem idade de Sub 12 joga no Sub 14",
+    marcasFonteCurta: "Metros dos Termos de 2027",
+    anterior: "aquapor|circuito portugal" },
   { circ: "cpg", nome: "4.º Torneio do Circuito Portugal Golf", ini: "2027-05-08", fim: "2027-05-09", campo: "vidago-palace", local: "Vidago Palace", link: FPG + "4o-torneio-do-circuito-portugal-golfe/",
-    ref2026: { url: UP + "2025/09/3o-Torneio-do-Circuito-AQUAPOR-2026-1.pdf", rotulo: "Termos 2026 (AQUAPOR, Vidago Palace)" }, anterior: "aquapor|circuito portugal" },
+    regulamento: { url: UP + "2026/07/4-Torneio-Circuito-Portugal-Golf.pdf", rotulo: "Termos de Competição do 4.º Torneio (07/12/2026)", ano: 2027 },
+    formato: "36 buracos em stroke play, 18 por dia.",
+    voltasFonte: "Termos de Competição",
+    inscricao: "Só pelo formulário online da página da prova no portal da FPG, até às 12:00 de segunda-feira, 3 de Maio de 2027; conta o VAC-F nessa hora. Paga-se por referência Multibanco na Área do Jogador (my.fpg.pt → Documentos → Docum. Pagamentos); sem pagamento, a inscrição é cancelada. Para o pagamento, os Termos indicam as mesmas datas do 1.º torneio (das 12:00 de 4 de Janeiro às 12:00 de 6 de Janeiro).",
+    marcas: { sub14m: "Douradas", sub14f: "Vermelhas", sub16m: "Brancas", sub16f: "Azuis", sub18m: "Brancas", sub18f: "Azuis" },
+    marcasFonte: "Termos de Competição do 4.º Torneio (07/12/2026), que dão os metros: Sub 14 — rapazes 5688 m, raparigas 4790 m; Sub 16, Sub 18 e +18 — rapazes 6300 m, raparigas 5450 m (a Comissão Técnica pode alterá-los). A cor é a marca do Vidago Palace com esses metros: Douradas 5688 m, Vermelhas 4797 m, Brancas 6308 m, Azuis 5454 m. Quem tem idade de Sub 12 joga no Sub 14",
+    marcasFonteCurta: "Metros dos Termos de 2027",
+    anterior: "aquapor|circuito portugal" },
   { circ: "cpg", nome: "5.º Torneio do Circuito Portugal Golf", ini: "2027-07-13", fim: "2027-07-14", campo: "penina-golf-course", local: "Penina", link: FPG + "5o-torneio-do-circuito-portugal-golfe-penina/",
     aviso: "O calendário da FPG diz «Penina» e o título da página da prova diz «Penina Resort». A Penina tem dois campos de 18 buracos; aqui mostra-se o campo principal (Championship) até a FPG confirmar.",
     ref2026: { url: UP + "2025/09/1o-Torneio-do-Circuito-AQUAPOR-2026.pdf", rotulo: "Termos 2026 do circuito (AQUAPOR, Morgado)" }, anterior: "aquapor|circuito portugal" },
   { circ: "cpg", nome: "6.º Torneio do Circuito Portugal Golf", ini: "2027-11-20", fim: "2027-11-21", campo: "belas", local: "Belas Clube de Campo", link: FPG + "6o-torneio-do-circuito-portugal-golfe-belas/",
-    aviso: "Os Termos do 1.º torneio (07/12/2026) marcam para o Belas Clube de Campo, a 20 e 21 de Novembro de 2027, a Final do circuito, só para os 48 primeiros do ranking: 6 rapazes e 6 raparigas por escalão.",
+    aviso: "Os Termos dos 1.º a 4.º torneios (07 e 09/12/2026) marcam para o Belas Clube de Campo, a 20 e 21 de Novembro de 2027, a Final do circuito, só para os 48 primeiros do ranking: 6 rapazes e 6 raparigas por escalão.",
     ref2026: { url: UP + "2025/09/6o-Torneio-do-Circuito-AQUAPOR-2026-2.pdf", rotulo: "Termos 2026 (AQUAPOR, Belas)" }, anterior: "aquapor|circuito portugal" },
 
   // ── Torneios do Ranking Nacional (* elegível WAGR) ──
@@ -400,6 +426,16 @@ const PROVAS = [
     quem: "Com a Fundação Luís Figo: classificações Sub 12, Sub 14 e uma classificação que conta para o WAGR (cartaz de 2027). Contou para o ranking PJA em 2026. Regulamento de 2027 por publicar.",
     formato: "Em 2026: 3 voltas de stroke play.",
     aviso: "O cartaz de 2027 diz só «Vilamoura»; em 2026 jogou-se no Laguna, que é o campo mostrado aqui até a organização confirmar." },
+  // Página na FPG criada a 10/12/2026 (31/08–02/09/2027, ainda sem Termos); acrescentada a pedido dela a
+  // 15/12/2026. Em 2026 (6–8/07, 004/10580 Escalão A e 10581 Escalão B) esteve no calendário do PJA mas
+  // não contou para o ranking — a nota pública é a de PJA_NOTAS (ranking-pja/pja-rules.mjs); o texto
+  // aqui é o mesmo, em registo formal. Campo: o de 18 buracos do Estoril (par 69), onde se jogaram as
+  // edições de 2023 a 2026 (a imagem da página da FPG é do Blue Course). Nos cartões de 2026 os nomes
+  // vêm como «T.V.P.M.».
+  { circ: "pja", nome: "Taça Visconde de Pereira Machado", ini: "2027-08-31", fim: "2027-09-02", campo: "estoril", local: "Golf do Estoril", link: FPG + "campeonato-juvenil-taca-visconde-de-pereira-machado-estoril/",
+    anteriorEscalao: "T\\.V\\.P\\.M|Visconde", voltas: 3, voltasFonte: "como em 2026 (Escalão A)",
+    quem: "Campeonato Juvenil — Taça Visconde de Pereira Machado. Em 2026 esteve no calendário do PJA, mas não contou para o ranking: os tees de partida utilizados não corresponderam aos estabelecidos para as restantes provas do circuito. Termos de 2027 por publicar.",
+    formato: "Em 2026: Escalão A em 3 voltas de stroke play; Escalão B, o dos mais novos, em 2 voltas." },
   { circ: "pja", nome: "Torneios do PJA 2026 sem data em 2027", semDatas: true, tipo: "pja2026" },
 
   // ── Global Junior Golf — provas em Portugal (fichas em docs/torneios-intl-2027) ──

@@ -488,6 +488,8 @@ export const EVENTS: CalEvent[] = [
   ev("dest_pja", "Miramar Junior Open",              new Date(2027,7,25), "CG Miramar",         "3R Strokeplay", new Date(2027,7,27)),
   // Cartaz de 2027 (greatgolf_, 30/11/2026): Sub 12 / Sub 14 e WAGR; o campo em Vilamoura está por confirmar (2026: Laguna).
   ev("dest_pja", "Greatgolf Junior Open 2027",       new Date(2027,6,29), "Vilamoura",          "3R Strokeplay · WAGR", new Date(2027,6,31)),
+  // Página da FPG de 10/12/2026, ainda sem Termos. Em 2026 (6–8/07) esteve no calendário do PJA mas não contou para o ranking.
+  ev("dest_pja", "Taça Visconde de Pereira Machado", new Date(2027,7,31), "Golf do Estoril",    "Strokeplay", new Date(2027,8,2)),
 
   /* ══════════════════════════════════════
      Portugal Junior Tour 2026/27 (portugaljuniortour.pt/schedule, lido a
