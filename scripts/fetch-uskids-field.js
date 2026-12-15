@@ -46,6 +46,11 @@ const escalaoComNomes = (nome) => ESCALOES_PREFIXOS.some(p => nome.toLowerCase()
 /** Torneios do Manuel: nomes de TODOS os escalões (18/11/2026, Mariana: «como temos portugueses
  *  a participar nos escalões, quero descarregar tudo dos outros escalões também»). Enche-se no main. */
 let TODOS_ESCALOES = new Set();
+/** Torneios marcados para ter os nomes de TODOS os escalões (15/12/2026, Mariana, sobre o European
+ *  Championship 2027: «quero ter os inscritos de todos os escalões»). A marca chega num ficheiro da
+ *  consola (`todos_escaloes: [t]`, scripts/uskids-consola-inscritos-torneio.js), fica no torneio do
+ *  uskids-field.json (`todos_escaloes: true`) e daí em diante a consola grande também pede esses nomes. */
+let MARCADOS = new Set();
 
 // ── Pedidos à USKids ─────────────────────
 // Um de cada vez, com pausa. A varredura antiga (5 em paralelo, sem pausa,
@@ -652,6 +657,7 @@ async function processarTorneio(page, torneio, prev, modo = 'completo') {
       rondas: tn.rounds, campo: tn.courses || null, fee_18: tn.fee_18 || null,
       tour: tn.tour || torneio.tour || null, type: tn.type ?? torneio.type ?? null,
       total_inscritos: 0, total_maximo: 0, sem_flights: true, escaloes: [],
+      ...(MARCADOS.has(torneio.t) ? { todos_escaloes: true } : {}),
       ultima_atualizacao: new Date().toISOString(),
     };
   }
@@ -748,6 +754,7 @@ async function processarTorneio(page, torneio, prev, modo = 'completo') {
     tour: tn.tour || torneio.tour || null, type: tn.type ?? torneio.type ?? null,
     total_inscritos: escaloes.reduce((s,e)=>s+e.inscritos,0),
     total_maximo:    escaloes.reduce((s,e)=>s+e.maximo,0),
+    ...(MARCADOS.has(torneio.t) ? { todos_escaloes: true } : {}),
     escaloes, ultima_atualizacao: new Date().toISOString(),
   };
 }
@@ -835,7 +842,9 @@ async function main() {
     const doManuel = new Set([...prevMap.prevTorneios.values()]
       .filter(p => (p.escaloes || []).some(e => (e.jogadores || []).some(j => /manuel.*medeiros/i.test(j.nome))))
       .map(p => p.t));
-    TODOS_ESCALOES = doManuel;
+    MARCADOS = new Set([...prevMap.prevTorneios.values()].filter(p => p.todos_escaloes).map(p => p.t));
+    for (const t of (REPLAY?.todos_escaloes || [])) MARCADOS.add(Number(t));
+    TODOS_ESCALOES = new Set([...doManuel, ...MARCADOS]);
     const plano2 = REPLAY
       ? new Map(REPLAY.torneios.map(x => [Number(x.t), x.modo === 'contagens' ? 'contagens' : 'completo']))
       : only
