@@ -53569,8 +53569,9 @@
       "fee_18": "585.00",
       "tour": "International Championships Tour",
       "type": 8,
-      "total_inscritos": 45,
+      "total_inscritos": 46,
       "total_maximo": 642,
+      "todos_escaloes": true,
       "escaloes": [
         {
           "age_group": 2101,
@@ -53582,8 +53583,76 @@
           "maximo": 54,
           "vagas": 48,
           "pct_cheio": 11,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Darwin Fallows",
+              "pais": "GB-ENG",
+              "cidade": "SOUTHPORT",
+              "pid": 1891862,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Finlay Westwood",
+              "pais": "GB",
+              "cidade": "Chelmsford , ESS",
+              "pid": 1891954,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Jack Kachel",
+              "pais": "GB-ENG",
+              "cidade": "Ascot",
+              "pid": 1891849,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Lucas Hogan",
+              "pais": "US",
+              "cidade": "Irvine , CA",
+              "pid": 1891929,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Max Everard-Pennell",
+              "pais": "GB",
+              "cidade": "Sevenoaks , KEN",
+              "pid": 1891847,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Titus S  Wu",
+              "pais": "US",
+              "cidade": "Las Vegas, NV",
+              "pid": 1891913,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "GB-ENG",
+              "n": 2
+            },
+            {
+              "pais": "GB",
+              "n": 2
+            },
+            {
+              "pais": "US",
+              "n": 2
+            }
+          ]
         },
         {
           "age_group": 2102,
@@ -53910,8 +53979,32 @@
           "maximo": 36,
           "vagas": 34,
           "pct_cheio": 6,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Aydin Mawjee",
+              "pais": "US",
+              "cidade": "Bellevue, WA",
+              "pid": 1891864,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Jackson Blanda",
+              "pais": "US",
+              "cidade": "New Albany, OH",
+              "pid": 1891860,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 2
+            }
+          ]
         },
         {
           "age_group": 2113,
@@ -53923,8 +54016,23 @@
           "maximo": 39,
           "vagas": 38,
           "pct_cheio": 3,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Ronan Duffy",
+              "pais": "IE",
+              "cidade": "Belfast , DG",
+              "pid": 1891955,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "IE",
+              "n": 1
+            }
+          ]
         },
         {
           "age_group": 2114,
@@ -53986,8 +54094,45 @@
           "maximo": 36,
           "vagas": 33,
           "pct_cheio": 8,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Emin Zulfikari",
+              "pais": "TR",
+              "cidade": "Istanbul, IST",
+              "pid": 1891859,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Joseph Mitchell",
+              "pais": "US",
+              "cidade": "Ponte Vedra Beach, FL",
+              "pid": 1891963,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Liam Mccallum",
+              "pais": "US",
+              "cidade": "Saint Simons Island, GA",
+              "pid": 1891870,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 2
+            },
+            {
+              "pais": "TR",
+              "n": 1
+            }
+          ]
         },
         {
           "age_group": 2112,
@@ -54012,8 +54157,23 @@
           "maximo": 36,
           "vagas": 35,
           "pct_cheio": 3,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Chloe Zhang",
+              "pais": "US",
+              "cidade": "Fontana, CA",
+              "pid": 1891850,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 1
+            }
+          ]
         },
         {
           "age_group": 2117,
@@ -54021,12 +54181,45 @@
           "genero": "Girls",
           "holes": 9,
           "flight_id": 311252,
-          "inscritos": 2,
+          "inscritos": 3,
           "maximo": 33,
-          "vagas": 31,
-          "pct_cheio": 6,
-          "jogadores": null,
-          "paises": null
+          "vagas": 30,
+          "pct_cheio": 9,
+          "jogadores": [
+            {
+              "nome": "Anna Lam",
+              "pais": "US",
+              "cidade": "Short Hills, NJ",
+              "pid": 1892050,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Kennedy Sporn",
+              "pais": "US",
+              "cidade": "Houston, TX",
+              "pid": 1891871,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Mia Seifert",
+              "pais": "US",
+              "cidade": "Germantown , MD",
+              "pid": 1891946,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 3
+            }
+          ]
         },
         {
           "age_group": 2118,
@@ -54038,8 +54231,23 @@
           "maximo": 24,
           "vagas": 23,
           "pct_cheio": 4,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Riley-Harper Lawrence",
+              "pais": "US",
+              "cidade": "Spanish Fort, AL",
+              "pid": 1891924,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 1
+            }
+          ]
         },
         {
           "age_group": 2119,
@@ -54051,8 +54259,36 @@
           "maximo": 27,
           "vagas": 25,
           "pct_cheio": 7,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Alina Wang",
+              "pais": "US",
+              "cidade": "Woodinville, WA",
+              "pid": 1891891,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            },
+            {
+              "nome": "Erin Doherty",
+              "pais": "GB",
+              "cidade": "Anstruther, FIF",
+              "pid": 1891863,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 1
+            },
+            {
+              "pais": "GB",
+              "n": 1
+            }
+          ]
         },
         {
           "age_group": 2120,
@@ -54064,8 +54300,23 @@
           "maximo": 30,
           "vagas": 29,
           "pct_cheio": 3,
-          "jogadores": null,
-          "paises": null
+          "jogadores": [
+            {
+              "nome": "Emma Langdoc",
+              "pais": "US",
+              "cidade": "San Francisco, CA",
+              "pid": 1891855,
+              "firstSeen": "2026-12-15T03:19:03.948Z",
+              "regDia": "2026-12-15",
+              "regObs": false
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 1
+            }
+          ]
         },
         {
           "age_group": 2121,
@@ -54081,7 +54332,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-15T03:02:40.658Z"
+      "ultima_atualizacao": "2026-12-15T03:19:03.538Z"
     },
     {
       "t": 23970,
