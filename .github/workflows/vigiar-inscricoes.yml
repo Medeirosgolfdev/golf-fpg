@@ -1,0 +1,71 @@
+# Vigia as inscrições de provas da FPG e avisa por email (issue) quando abrem.
+# Pedido da Mariana (16/12/2026): «avisa-me quando abrirem as inscrições do
+# Drive Tour Norte». Uma issue por prova, nunca repetida (procura pelo título,
+# abertas e fechadas). Não grava nada no repo.
+# Quando já não for preciso: tirar a procura de `matrix.procura` ou apagar o ficheiro.
+
+name: Vigiar inscrições FPG
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'   # de 3 em 3 horas
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        procura: ["Drive Tour Norte"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Ver o calendário da FPG
+        id: vigia
+        run: |
+          set +e
+          node scripts/vigiar-inscricoes-fpg.js --procura "${{ matrix.procura }}" --out abertas.json
+          rc=$?
+          if [ $rc -eq 0 ]; then echo "abertas=1" >> $GITHUB_OUTPUT
+          elif [ $rc -ne 2 ]; then exit $rc; fi
+
+      - name: Avisar (uma issue por prova, sem repetir)
+        if: steps.vigia.outputs.abertas == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DONO: ${{ github.repository_owner }}
+        run: |
+          node -e '
+            const L = require("./abertas.json");
+            for (const p of L) {
+              const titulo = "⛳ Inscrições abertas: " + p.titulo;
+              const d = p.inicio.split("-").reverse().join("/");
+              const corpo = [
+                "@" + process.env.DONO + " — abriram as inscrições na FPG.",
+                "",
+                "**" + p.titulo + "** — " + d,
+                "",
+                ...p.inscricoes.map(t => "- [" + (t.rotulo || "Inscrições") + " (" + t.ccode + "/" + t.tcode + ")](" + t.link + ")"),
+                "",
+                "Página da prova: " + p.url,
+              ].join("\n");
+              require("fs").appendFileSync("avisos.tsv", titulo + "\t" + Buffer.from(corpo).toString("base64") + "\n");
+            }'
+          while IFS=$'\t' read -r titulo corpo64; do
+            ja=$(gh issue list --repo "$GITHUB_REPOSITORY" --state all --search "\"$titulo\" in:title" --json title --jq "map(select(.title == \"$titulo\")) | length")
+            if [ "$ja" != "0" ]; then echo "Já avisado: $titulo"; continue; fi
+            echo "$corpo64" | base64 -d > corpo.md
+            url=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "$titulo" --body-file corpo.md)
+            echo "Avisado: $titulo → $url"
+          done < avisos.tsv
