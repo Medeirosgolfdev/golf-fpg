@@ -56,15 +56,15 @@ const TODOS = (m, f) => ({ sub12m: m, sub14m: m, sub16m: m, sub18m: m, sub12f: f
 const CIRCUITOS = {
   dt: {
     nome: "Drive Tour",
-    regulamento: { url: UP + "2026/11/Drive-Tour-_-Termos-de-CompeticaoII.pdf", rotulo: "Termos de Competição 2027 (2.ª versão, 03/12/2026)", ano: 2027 },
-    quem: "Jogadores amadores Sub 18 filiados na FPG, com índice de handicap até 27,0. O Sub 16 joga no escalão Sub 18.",
-    classificacoes: "Geral, Raparigas, Sub 18, Sub 14 e Sub 12 (sem distinção de género, excepto a de Raparigas).",
-    precoPorDias: { 1: "18 €", 2: "36 €", 3: "54 €" }, // Termos v2: 18 € (18 buracos) · 36 € (36) · 54 € (54); 18 buracos por dia
-    aviso: "Actualizado a 04/12/2026: a FPG substituiu a 03/12/2026 os Termos de Competição do Drive Tour 2027 por uma 2.ª versão. A inscrição passa a 18 € (18 buracos), 36 € (36) e 54 € (54) — na 1.ª versão era 15 €, 30 € e 35 € — e passa a haver provas de 54 buracos. A 1.ª versão já não está no site da FPG.",
+    regulamento: { url: UP + "2026/11/Drive-Tour-_-Termos-de-Competicao_V1.pdf", rotulo: "Termos de Competição 2027 (3.ª versão, 16/12/2026)", ano: 2027 },
+    quem: "Jogadores amadores Sub 18 filiados na FPG, com índice de handicap até 27,0. O Sub 16 joga das marcas do Sub 18, mas desde a 3.ª versão dos Termos (16/12/2026) tem classificação e prémio próprios.",
+    classificacoes: "Geral, Raparigas, Sub 18, Sub 16, Sub 14 e Sub 12 (sem distinção de género, excepto a de Raparigas). Os prémios não se acumulam: conta primeiro a Gross Geral, depois a Gross Geral Senhoras e depois a de cada escalão.",
+    precoPorDias: { 1: "18 €", 2: "36 €", 3: "45 €" }, // Termos v3 (16/12/2026): 18 € (18 buracos) · 36 € (36) · 45 € (54; na v2 era 54 €); 18 buracos por dia
+    aviso: "Actualizado a 16/12/2026: a FPG publicou hoje uma 3.ª versão dos Termos de Competição do Drive Tour 2027 (as páginas das provas já apontam para ela). Muda: passa a haver classificação e prémio Sub 16; a inscrição nas provas de 54 buracos baixa de 54 € para 45 € (18 e 36 buracos continuam a 18 € e 36 €); o play-off nas provas de 54 buracos passa a ser só para o 1.º lugar da classificação conjunta Sub 18 e Sub 16, para efeito do WAGR; na Final deixa de haver prémio para o 2.º Gross Geral. Não muda: marcas, handicap máximo 27, Final e tabela de pontos. (Na 2.ª versão, de 03/12/2026, a inscrição tinha passado de 15 €, 30 € e 35 € para 18 €, 36 € e 54 €, e tinham aparecido as provas de 54 buracos.)",
     inscricao: "Online, na página da prova em competicoes.fpg.pt, até às 12:00 do dia indicado no formulário. Pagamento por referência Multibanco até às 12:00 da quarta-feira anterior ao torneio.",
     regras: [
       "Stroke play, com resultado máximo de 10 pancadas por buraco.",
-      "Empates: decidem-se pelos melhores últimos 18, 9, 6, 3 e último buraco, depois a favor do handicap mais alto e por fim por sorteio; nas provas de 54 buracos, um empate no 1.º lugar do Sub 18 decide-se por play-off de morte súbita.",
+      "Empates: decidem-se pelos melhores últimos 18, 9, 6, 3 e último buraco, depois a favor do handicap mais alto e por fim por sorteio; nas provas de 54 buracos, um empate no 1.º lugar da classificação conjunta Sub 18 e Sub 16 decide-se por play-off de morte súbita (só para o 1.º lugar, para efeito do WAGR).",
       "Com mais inscritos do que vagas, têm prioridade os jogadores dos clubes da região do torneio; depois, os de VAC-F mais baixo.",
       "Não são permitidos caddies.",
       "É obrigatório ter a quota da FPG em dia e o Exame Médico-Desportivo válido.",

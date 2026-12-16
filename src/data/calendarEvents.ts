@@ -396,7 +396,7 @@ export const EVENTS: CalEvent[] = [
      ══════════════════════════════════════ */
   ev("dest_intl", "Faldo Series Madeira",                              new Date(2026,9,16),  "Santo da Serra",              "Strokeplay · WAGR", new Date(2026,9,18)),
   ev("dest_intl", "2nd Castro Marim Portuguese International U14",     new Date(2026,11,3), "Championship Quinta do Vale", "Strokeplay", new Date(2026,11,6)),
-  ev("dest_intl", "3rd Portuguese International U14 Championship",     new Date(2027,11,3), "TBA",                         "Strokeplay", new Date(2027,11,5)),
+  ev("dest_intl", "3rd Portuguese International U14 Championship",     new Date(2027,11,3), "Quinta do Vale",              "Strokeplay", new Date(2027,11,5)),  // campo na página da FPG a 16/12/2026
   ev("dest_intl", "Greatgolf Junior Open — Luis Figo Foundation",      new Date(2026,1,15), "Vilamoura",                   "Strokeplay", new Date(2026,1,17)),
   ev("dest_intl", "World Kids Golf 2026 by Amendoeira",                new Date(2026,6,29), "Amendoeira",                  "3R Strokeplay (jantar de encerramento)", new Date(2026,6,31)),
   // As inscrições do Junior World 2027 (10/02–15/03) estão só no Google Calendar dela
