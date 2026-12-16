@@ -165,6 +165,16 @@ DrivePage (`/FPG/drive`) auto-injecta qualquer torneio do `fpg-admissions-draws.
 nome bata esses regex (`serieDriveDoNome`) e que ainda não exista nos `drive-data-*` (série
 inferida do nome: aquapor/challenge/tour; região por
 madeira/açores/norte/tejo/sul; fallback null).
+**Fonte 5 — o calendário da FPG (16/12/2026, a fonte principal dos futuros):** o
+auto-extend lê `public/data/fpg-eventos.json` (gerado todas as noites pelo
+`build-fpg-eventos.js`) e põe no scope cada quadro dos eventos Drive/Circuito Portugal Golf
+que ainda não acabaram, com a **data do evento**, o nome «título – quadro» e o **ack** do link
+(`torneiosFuturosDoIndice`, `scripts/lib/fpg-eventos.js`; tcode repetido noutro evento → fica
+o link com ack). Também no `--tcodes` sem `--auto-extend`. Motivo: a Fonte 4 só tinha
+apanhado 3 quadros dos 6 Drive Challenge de 2027, gravados SEM data — e a `/FPG/drive`
+arruma por ano, por isso não apareciam (Mariana: «não tem ainda os torneios drive de 2027
+porquê?»). Trazer já à mão: `node scripts/scrape-fpg-admissions-draws-node.js --tcodes
+988:10318,…` (os tcodes saem do índice) → `node scripts/build-drive-admissions.js`.
 ⚠ A TournamentsLST NÃO devolve torneios futuros (confirmado 2026-07-10 via
 `scripts/probe-tournlist-future.js` — max(started_at) = hoje). A descoberta
 de futuros é a **Fonte 4** do auto-extend (`scanDriveFutureProbes`): os

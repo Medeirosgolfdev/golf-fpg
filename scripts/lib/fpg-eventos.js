@@ -12,8 +12,9 @@
  * ⚠ Os `href` vêm com `&amp;` (HTML): descodificar antes de ler os parâmetros —
  * a expressão antiga do `fpg-calendario.js` só aceitava `&` e não apanhava nada.
  *
- * Usado por scripts/build-fpg-eventos.js (índice public/data/fpg-eventos.json) e
- * scripts/fpg-calendario.js (diagnóstico na consola).
+ * Usado por scripts/build-fpg-eventos.js (índice public/data/fpg-eventos.json),
+ * scripts/fpg-calendario.js (diagnóstico na consola) e, pelo índice, pelo
+ * scrape-fpg-admissions-draws-node.js (Fonte 5: torneios Drive futuros).
  */
 
 const decodificar = (s) => String(s || '')
@@ -70,4 +71,49 @@ function termosDoEvento(html) {
   return m ? decodificar(m[1]) : null;
 }
 
-module.exports = { linksDoScoring, torneiosDoEvento, termosDoEvento };
+/** Torneios FUTUROS de uma série a partir do índice `fpg-eventos.json` (16/12/2026).
+ *  O calendário da FPG tem as provas meses antes de a TournamentsLST as devolver, com a
+ *  data certa e um link de inscrições por quadro (Mariana: «não tem ainda os torneios
+ *  drive de 2027 porquê?» — a sonda de tcodes só apanhou 3 quadros, sem data, e a
+ *  /FPG/drive não os punha em ano nenhum). Daqui sai, por quadro, uma entrada de scope
+ *  com a data do evento, o nome «título – quadro» (é ele que diz a série e a região na
+ *  página) e o ack do link.
+ *  - Só eventos cujo título bate uma das `expressoes` e que acabam em `desde` ou depois.
+ *  - A FPG às vezes repete um tcode noutro evento (988/10326: «Sub 10» sem ack no 2.º Sul
+ *    e Sub 18 do 3.º): fica o link COM ack; se os dois tiverem, nenhum (não se adivinha).
+ *  → [{ ccode, tcode, date, name, ack, expectedYear, _src: "fpg-eventos" }] */
+function torneiosFuturosDoIndice(indice, expressoes, desde) {
+  const porChave = new Map();   // ccode/tcode → [candidatos]
+  for (const ev of (indice && indice.eventos) || []) {
+    const titulo = String(ev.titulo || '').trim();
+    if (!titulo || !expressoes.some(rx => rx.test(titulo))) continue;
+    const ini = ev.inicio || null;
+    const fim = ev.fim || ini;
+    if (!ini || (desde && fim < desde)) continue;
+    for (const t of ev.torneios || []) {
+      const ccode = String(t.ccode || '').padStart(3, '0');
+      const tcode = String(t.tcode || '');
+      if (!/^\d{3}$/.test(ccode) || !/^\d+$/.test(tcode)) continue;
+      const k = `${ccode}/${tcode}`;
+      if (!porChave.has(k)) porChave.set(k, []);
+      porChave.get(k).push({
+        ccode, tcode, date: ini,
+        name: t.rotulo ? `${titulo} - ${String(t.rotulo).replace(/^Inscri[çc][õo]es\s*/i, '')}` : titulo,
+        ack: t.ackInscricoes || null,
+        expectedYear: Number(ini.slice(0, 4)),
+        _src: 'fpg-eventos',
+      });
+    }
+  }
+  const out = [];
+  for (const cands of porChave.values()) {
+    const distintos = new Set(cands.map(c => `${c.date}|${c.name}`));
+    if (distintos.size === 1) { out.push(cands[0]); continue; }
+    const comAck = cands.filter(c => c.ack);
+    if (comAck.length === 1) out.push(comAck[0]);
+  }
+  for (const t of out) if (!t.ack) delete t.ack;
+  return out.sort((a, b) => a.date.localeCompare(b.date) || a.ccode.localeCompare(b.ccode) || a.tcode.localeCompare(b.tcode));
+}
+
+module.exports = { linksDoScoring, torneiosDoEvento, termosDoEvento, torneiosFuturosDoIndice };

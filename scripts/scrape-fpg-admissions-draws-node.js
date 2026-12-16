@@ -55,6 +55,7 @@ const { Sessao, BASE_PT } = require("./lib/fpg-session.js");
 const { juntarDesistentes } = require("./lib/desistentes.cjs");
 // Nomes das séries do Drive e do Circuito Portugal Golf (ex-AQUAPOR): a mesma regra do site.
 const { DRIVE_NOME_RE, CPG_NOME_RE } = require("./lib/drive-points.cjs");
+const { torneiosFuturosDoIndice } = require("./lib/fpg-eventos.js");
 
 /* ── Paths ──────────────────────────────────────────────────────────────── */
 const REPO = path.resolve(__dirname, "..");
@@ -766,6 +767,25 @@ async function scanDriveFutureProbes(known) {
   return out;
 }
 
+/* Fonte 5: o calendário da FPG (índice public/data/fpg-eventos.json, gerado todas as
+   noites pelo build-fpg-eventos.js) — 16/12/2026. Os torneios Drive e do Circuito
+   Portugal Golf aparecem lá meses antes, com a DATA do evento e um link de inscrições
+   (com o ack certo) por quadro. A Fonte 4 só os adivinha pelos tcodes seguintes e
+   grava-os sem data (a /FPG/drive não os punha em ano nenhum: só 3 dos 6 Drive
+   Challenge de 2027 tinham sido apanhados, e nenhum aparecia). Índice ilegível é erro. */
+function scanFpgEventosFuturos(sinceDate) {
+  const f = path.join(REPO, "public", "data", "fpg-eventos.json");
+  if (!fs.existsSync(f)) {
+    console.warn("[adm-draws] auto-extend Fonte 5: sem public/data/fpg-eventos.json — saltada");
+    return [];
+  }
+  const indice = JSON.parse(fs.readFileSync(f, "utf8"));   // ilegível → erro (não é «vazio»)
+  const desde = sinceDate || lisbonCivilDayStr(Date.now());
+  const out = torneiosFuturosDoIndice(indice, [DRIVE_NOME_RE, CPG_NOME_RE], desde);
+  console.log(`[adm-draws] auto-extend Fonte 5 (calendário da FPG): ${out.length} quadros Drive/Circuito desde ${desde}`);
+  return out;
+}
+
 async function buildAutoExtendedScope(manual, sinceDate = null) {
   const local = scanLocalJsons(sinceDate);
   const fpg = await scanFpgTournamentsLst();
@@ -787,13 +807,23 @@ async function buildAutoExtendedScope(manual, sinceDate = null) {
     const k = `${t.ccode}/${t.tcode}`;
     if (!byKey.has(k)) { byKey.set(k, t); addedFpg++; }
   }
+  // Fonte 5: calendário da FPG — entra antes da sonda (que assim não os volta a
+  // adivinhar) e completa o que já lá estava sem data nem ack.
+  let addedEventos = 0;
+  for (const t of scanFpgEventosFuturos(sinceDate)) {
+    const k = `${t.ccode}/${t.tcode}`;
+    const cur = byKey.get(k);
+    if (!cur) { byKey.set(k, t); addedEventos++; continue; }
+    if (cur.date == null && t.date) cur.date = t.date;
+    if (!cur.ack && t.ack) cur.ack = t.ack;
+  }
   // Fonte 4: probe de tcodes futuros dos organizadores Drive/Aquapor
   const probes = await scanDriveFutureProbes([...byKey.values()]);
   for (const t of probes) {
     const k = `${t.ccode}/${t.tcode}`;
     if (!byKey.has(k)) { byKey.set(k, t); addedProbe++; }
   }
-  console.log(`[adm-draws] auto-extend total: ${byKey.size} torneios (manual=${manual.length} + local=${addedLocal} novos + fpg=${addedFpg} novos + probe=${addedProbe} futuros)`);
+  console.log(`[adm-draws] auto-extend total: ${byKey.size} torneios (manual=${manual.length} + local=${addedLocal} novos + fpg=${addedFpg} novos + calendário=${addedEventos} + probe=${addedProbe} futuros)`);
   return [...byKey.values()];
 }
 
@@ -831,6 +861,14 @@ async function buildAutoExtendedScope(manual, sinceDate = null) {
     for (const t of scope) {
       byKey.set(`${String(t.ccode).padStart(3, "0")}/${String(t.tcode)}`, t);
       if (!byTcode.has(String(t.tcode))) byTcode.set(String(t.tcode), t);
+    }
+    // Sem --auto-extend, o calendário da FPG (Fonte 5, ficheiro local) dá na mesma a
+    // data e o ack dos torneios futuros pedidos pelo número (16/12/2026).
+    if (!AUTO_EXTEND) {
+      for (const t of scanFpgEventosFuturos(null)) {
+        const k = `${t.ccode}/${t.tcode}`;
+        if (!byKey.has(k)) byKey.set(k, t);
+      }
     }
     const today = new Date().toISOString().slice(0, 10);
     scope = FILTER_TCODE_SPECS.map(spec => {
