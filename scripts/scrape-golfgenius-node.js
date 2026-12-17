@@ -760,12 +760,24 @@ function mergeWithDisk(file, out) {
     // voltas que só existem em disco ficam; as que vêm no scrape ganham.
     if (prevEntry.div.draws && typeof prevEntry.div.draws === 'object') {
       for (const [rn, rd] of Object.entries(prevEntry.div.draws)) {
-        if (!dv.draws || !dv.draws[rn]) { dv.draws = { ...(dv.draws || {}), [rn]: rd }; restored++; }
+        if (!dv.draws || !dv.draws[rn]) { dv.draws = { ...(dv.draws || {}), [rn]: rd }; restored++; continue; }
+        // HCP do draw: o GG tira o HCP dos nomes do tee sheet depois da prova (Evian JC 2026,
+        // re-scrape de 17/12/2026 com todos a null). O que já estava lido fica.
+        const hcpAntes = new Map();
+        for (const g of rd.groups || []) for (const q of g.players || []) if (q.hcp != null) hcpAntes.set(q.name, q.hcp);
+        for (const g of dv.draws[rn].groups || []) for (const q of g.players || []) {
+          if (q.hcp == null && hcpAntes.has(q.name)) q.hcp = hcpAntes.get(q.name);
+        }
       }
     }
     const old = prevEntry.players;
     for (const p of dv.players) {
       const o = old.get(pKey(p));
+      // O mesmo para o HCP do jogador (com a fonte que o trouxe).
+      if (o && p.hcp == null && o.hcp != null) {
+        p.hcp = o.hcp;
+        if (o.hcpSource != null && p.hcpSource == null) p.hcpSource = o.hcpSource;
+      }
       if (!o || !Array.isArray(o.rounds) || !o.rounds.length) continue;
       const byDate = new Map();
       for (const r of p.rounds || []) if (r.date) byDate.set(r.date, r);
