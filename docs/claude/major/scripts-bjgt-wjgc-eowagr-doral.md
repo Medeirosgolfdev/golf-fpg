@@ -35,6 +35,11 @@ vale a ficha do Kids 2 — a da seta ↗ (`fichaDoKids`, passada como `fichaDe` 
 `repetentesDasEdicoes`/`useRepetentes`); nunca contra o federado FPG, nunca quando o nome está lá
 mas é de várias pessoas. Se nem o Kids 2 conhece a grafia da lista, liga-se à mão no ficheiro dos
 inscritos com `juniorId` + `juniorIdNota` (a prova) — ex. Bogdanovs → `u634886`.
+**Actualizar a lista (17/12/2026: de 183 para 193, ninguém saiu):** no Chrome dela, ler a `contest/0/contestant`
+(todos, com país e residência) e comparar com o ficheiro; o escalão de quem é novo lê-se nas páginas
+`contest/{n}/contestant` de cada escalão (números no doc 04 da base, `bluegolf.md`). As Girls 14-15
+(#77) mostram a MESMA lista das Girls 16-18 (#69): no ficheiro ficam só em Girls 16-18. Quem sair
+fica, marcado como desistente (regra das listas copiadas à mão). Depois: `node scripts/build-major-catalog.js`.
 
 **Pill «WAGR» (08/12/2026, `395e153f`)** — `WAGR_DO_CATALOGO` no `build-major-catalog.js` liga
 À MÃO cada prova do catálogo aos eventos do `public/data/wagr/wagr-events-list.json` (a ligação
