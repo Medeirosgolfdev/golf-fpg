@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:50:28.427Z",
+  "generatedAt": "2026-12-17T02:29:06.375Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -26064,6 +26064,22 @@
       "editionsCount": 6
     },
     {
+      "id": "wagr-campeonato-nacional-juvenil",
+      "label": "Campeonato Nacional Juvenil",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-221315",
+        "wagr-270110",
+        "wagr-72795",
+        "wagr-223298",
+        "wagr-258087",
+        "wagr-236227"
+      ],
+      "firstDate": "2022-12-09",
+      "lastDate": "2026-02-05",
+      "editionsCount": 6
+    },
+    {
       "id": "wagr-junior-asian-tour",
       "label": "Junior Asian Tour",
       "sourceId": "wagr",
@@ -26077,22 +26093,6 @@
       ],
       "firstDate": "2023-01-27",
       "lastDate": "2023-11-24",
-      "editionsCount": 6
-    },
-    {
-      "id": "wagr-campeonato-nacional-juvenil",
-      "label": "Campeonato Nacional Juvenil",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270110",
-        "wagr-221315",
-        "wagr-72795",
-        "wagr-223298",
-        "wagr-258087",
-        "wagr-236227"
-      ],
-      "firstDate": "2022-12-09",
-      "lastDate": "2026-02-05",
       "editionsCount": 6
     },
     {
@@ -30101,18 +30101,243 @@
       "editionsCount": 5
     },
     {
+      "id": "wagr-victorian-junior-open",
+      "label": "Victorian Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272067",
+        "wagr-236022",
+        "wagr-260656",
+        "wagr-226014",
+        "wagr-78066"
+      ],
+      "firstDate": "2022-09-19",
+      "lastDate": "2026-09-22",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-australian-boys-amateur",
+      "label": "Australian Boys' Amateur",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269086",
+        "wagr-256695",
+        "wagr-74053",
+        "wagr-232416",
+        "wagr-222699"
+      ],
+      "firstDate": "2022-04-05",
+      "lastDate": "2026-04-07",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-jack-newton-international-junior-classic",
+      "label": "Jack Newton International Junior Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260816",
+        "wagr-272193",
+        "wagr-77890",
+        "wagr-236154",
+        "wagr-226121"
+      ],
+      "firstDate": "2022-09-27",
+      "lastDate": "2026-10-06",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-german-international-youth-trophy",
+      "label": "German International Youth Trophy",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-259589",
+        "wagr-234828",
+        "wagr-271298",
+        "wagr-224952",
+        "wagr-75751"
+      ],
+      "firstDate": "2022-07-26",
+      "lastDate": "2026-08-11",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-hanseatic-international-youth-open",
+      "label": "Hanseatic International Youth Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258899",
+        "wagr-234668",
+        "wagr-270751",
+        "wagr-75818",
+        "wagr-225066"
+      ],
+      "firstDate": "2022-08-02",
+      "lastDate": "2026-07-08",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-tommy-fleetwood-international-pathway-series-presented-by-dp-world",
+      "label": "Tommy Fleetwood International Pathway Series Presented by DP World",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272767",
+        "wagr-261172",
+        "wagr-262592",
+        "wagr-254835",
+        "wagr-254282"
+      ],
+      "firstDate": "2024-10-15",
+      "lastDate": "2026-02-09",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-u18-teams-championship",
+      "label": "U18 Teams Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-236019",
+        "wagr-226003",
+        "wagr-272066",
+        "wagr-260655",
+        "wagr-76830"
+      ],
+      "firstDate": "2022-09-23",
+      "lastDate": "2026-09-18",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-czech-national-youth-u16-championship",
+      "label": "Czech National Youth U16 Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234350",
+        "wagr-270567",
+        "wagr-258673",
+        "wagr-224281",
+        "wagr-218944"
+      ],
+      "firstDate": "2022-06-28",
+      "lastDate": "2026-06-19",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-triple-a-european-classic",
+      "label": "Triple A European Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-231730",
+        "wagr-253438",
+        "wagr-265904",
+        "wagr-73546",
+        "wagr-222077"
+      ],
+      "firstDate": "2022-02-15",
+      "lastDate": "2026-11-26",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-triple-a-european-invitational",
+      "label": "Triple A European Invitational",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-231524",
+        "wagr-255717",
+        "wagr-268390",
+        "wagr-221951",
+        "wagr-73429"
+      ],
+      "firstDate": "2022-01-26",
+      "lastDate": "2026-01-21",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-serbian-international-junior-open",
+      "label": "Serbian International Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271338",
+        "wagr-259634",
+        "wagr-225040",
+        "wagr-75036",
+        "wagr-235149"
+      ],
+      "firstDate": "2022-08-05",
+      "lastDate": "2026-08-07",
+      "editionsCount": 5
+    },
+    {
       "id": "wagr-u-s-junior-amateur-championship",
       "label": "U.S. Junior Amateur Championship",
       "sourceId": "wagr",
       "tournamentIds": [
+        "wagr-259238",
         "wagr-271029",
         "wagr-224887",
         "wagr-234798",
-        "wagr-259238",
         "wagr-75608"
       ],
       "firstDate": "2022-07-25",
       "lastDate": "2026-07-20",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-campeonato-nacional-djcg-copa-camilo-villegas",
+      "label": "Campeonato Nacional DJCG Copa Camilo Villegas",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260500",
+        "wagr-271963",
+        "wagr-230781",
+        "wagr-226105",
+        "wagr-77182"
+      ],
+      "firstDate": "2022-09-30",
+      "lastDate": "2026-04-24",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-byron-nelson-junior-championship",
+      "label": "Byron Nelson Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269928",
+        "wagr-257865",
+        "wagr-74659",
+        "wagr-233553",
+        "wagr-223699"
+      ],
+      "firstDate": "2022-06-07",
+      "lastDate": "2026-06-02",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-team-taylormade-invitational",
+      "label": "Team TaylorMade Invitational",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269762",
+        "wagr-257673",
+        "wagr-233276",
+        "wagr-223611",
+        "wagr-74638"
+      ],
+      "firstDate": "2022-05-28",
+      "lastDate": "2026-05-21",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-nomads-sa-boys-u19-championship",
+      "label": "NOMADS SA Boys U19 Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268909",
+        "wagr-256444",
+        "wagr-232227",
+        "wagr-222585",
+        "wagr-74222"
+      ],
+      "firstDate": "2022-03-28",
+      "lastDate": "2026-03-29",
       "editionsCount": 5
     },
     {
@@ -30161,6 +30386,21 @@
       "editionsCount": 5
     },
     {
+      "id": "wagr-toyota-junior-world-cup",
+      "label": "Toyota Junior World Cup",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270196",
+        "wagr-258216",
+        "wagr-233914",
+        "wagr-224095",
+        "wagr-78340"
+      ],
+      "firstDate": "2022-06-22",
+      "lastDate": "2026-06-23",
+      "editionsCount": 5
+    },
+    {
       "id": "wagr-campeonato-sudamericano-juvenil",
       "label": "Campeonato Sudamericano Juvenil",
       "sourceId": "wagr",
@@ -30176,33 +30416,18 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-toyota-junior-world-cup",
-      "label": "Toyota Junior World Cup",
+      "id": "wagr-southern-junior-championship",
+      "label": "Southern Junior Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-258216",
-        "wagr-270196",
-        "wagr-233914",
-        "wagr-224095",
-        "wagr-78340"
+        "wagr-270055",
+        "wagr-258028",
+        "wagr-233698",
+        "wagr-223849",
+        "wagr-74798"
       ],
-      "firstDate": "2022-06-22",
-      "lastDate": "2026-06-23",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-jack-newton-international-junior-classic",
-      "label": "Jack Newton International Junior Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272193",
-        "wagr-260816",
-        "wagr-77890",
-        "wagr-236154",
-        "wagr-226121"
-      ],
-      "firstDate": "2022-09-27",
-      "lastDate": "2026-10-06",
+      "firstDate": "2022-06-15",
+      "lastDate": "2026-06-17",
       "editionsCount": 5
     },
     {
@@ -30221,48 +30446,78 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-triple-a-european-classic",
-      "label": "Triple A European Classic",
+      "id": "wagr-austrian-u18-match-play",
+      "label": "Austrian U18 Match Play",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-265904",
-        "wagr-253438",
-        "wagr-231730",
-        "wagr-73546",
-        "wagr-222077"
+        "wagr-271505",
+        "wagr-235388",
+        "wagr-225527",
+        "wagr-259853",
+        "wagr-76294"
       ],
-      "firstDate": "2022-02-15",
-      "lastDate": "2026-11-26",
+      "firstDate": "2022-08-21",
+      "lastDate": "2026-08-14",
       "editionsCount": 5
     },
     {
-      "id": "wagr-us-kids-teen-world-championship",
-      "label": "US Kids - Teen World Championship",
+      "id": "wagr-slovenian-international-junior-championship",
+      "label": "Slovenian International Junior Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-271027",
-        "wagr-259236",
-        "wagr-224882",
-        "wagr-234795",
-        "wagr-75555"
+        "wagr-270334",
+        "wagr-258396",
+        "wagr-233995",
+        "wagr-223971",
+        "wagr-74782"
       ],
-      "firstDate": "2022-07-28",
-      "lastDate": "2026-07-23",
+      "firstDate": "2022-06-24",
+      "lastDate": "2026-06-25",
       "editionsCount": 5
     },
     {
-      "id": "wagr-eastern-india-junior-boys-championship",
-      "label": "Eastern India Junior Boys Championship",
+      "id": "wagr-austrian-u16-match-play",
+      "label": "Austrian U16 Match Play",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-265899",
-        "wagr-254881",
-        "wagr-232921",
-        "wagr-226417",
-        "wagr-72820"
+        "wagr-259854",
+        "wagr-235389",
+        "wagr-271506",
+        "wagr-225530",
+        "wagr-76301"
       ],
-      "firstDate": "2022-10-18",
-      "lastDate": "2026-11-24",
+      "firstDate": "2022-08-21",
+      "lastDate": "2026-08-14",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-scottish-boys-open-championship",
+      "label": "Scottish Boys Open Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-256697",
+        "wagr-222716",
+        "wagr-232420",
+        "wagr-269088",
+        "wagr-77509"
+      ],
+      "firstDate": "2022-04-06",
+      "lastDate": "2026-04-08",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-all-india-juniors",
+      "label": "All India Juniors",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265947",
+        "wagr-254967",
+        "wagr-231005",
+        "wagr-221445",
+        "wagr-72995"
+      ],
+      "firstDate": "2022-12-20",
+      "lastDate": "2026-12-01",
       "editionsCount": 5
     },
     {
@@ -30285,14 +30540,89 @@
       "label": "IGU Northern India Junior Boys Golf Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-271330",
         "wagr-259626",
         "wagr-235134",
+        "wagr-271330",
         "wagr-222734",
         "wagr-219837"
       ],
       "firstDate": "2022-04-05",
       "lastDate": "2026-08-11",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-dutch-international-junior-open",
+      "label": "Dutch International Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-259026",
+        "wagr-234588",
+        "wagr-270851",
+        "wagr-224593",
+        "wagr-75445"
+      ],
+      "firstDate": "2022-07-13",
+      "lastDate": "2026-07-15",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-igu-andhra-pradesh-junior-boys-golf-championship",
+      "label": "IGU Andhra Pradesh Junior Boys Golf Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-257084",
+        "wagr-269359",
+        "wagr-233279",
+        "wagr-223669",
+        "wagr-219839"
+      ],
+      "firstDate": "2022-05-31",
+      "lastDate": "2026-05-12",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-igu-haryana-junior-boys-golf-championship",
+      "label": "IGU Haryana Junior Boys Golf Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-259809",
+        "wagr-235296",
+        "wagr-271464",
+        "wagr-222865",
+        "wagr-219838"
+      ],
+      "firstDate": "2022-04-12",
+      "lastDate": "2026-04-21",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-eastern-india-junior-boys-championship",
+      "label": "Eastern India Junior Boys Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265899",
+        "wagr-254881",
+        "wagr-232921",
+        "wagr-226417",
+        "wagr-72820"
+      ],
+      "firstDate": "2022-10-18",
+      "lastDate": "2026-11-24",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-us-kids-teen-world-championship",
+      "label": "US Kids - Teen World Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271027",
+        "wagr-259236",
+        "wagr-224882",
+        "wagr-234795",
+        "wagr-75555"
+      ],
+      "firstDate": "2022-07-28",
+      "lastDate": "2026-07-23",
       "editionsCount": 5
     },
     {
@@ -30308,51 +30638,6 @@
       ],
       "firstDate": "2022-05-24",
       "lastDate": "2026-05-21",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-igu-andhra-pradesh-junior-boys-golf-championship",
-      "label": "IGU Andhra Pradesh Junior Boys Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269359",
-        "wagr-257084",
-        "wagr-233279",
-        "wagr-223669",
-        "wagr-219839"
-      ],
-      "firstDate": "2022-05-31",
-      "lastDate": "2026-05-12",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-igu-haryana-junior-boys-golf-championship",
-      "label": "IGU Haryana Junior Boys Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271464",
-        "wagr-259809",
-        "wagr-235296",
-        "wagr-222865",
-        "wagr-219838"
-      ],
-      "firstDate": "2022-04-12",
-      "lastDate": "2026-04-21",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-tommy-fleetwood-international-pathway-series-presented-by-dp-world",
-      "label": "Tommy Fleetwood International Pathway Series Presented by DP World",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272767",
-        "wagr-262592",
-        "wagr-261172",
-        "wagr-254835",
-        "wagr-254282"
-      ],
-      "firstDate": "2024-10-15",
-      "lastDate": "2026-02-09",
       "editionsCount": 5
     },
     {
@@ -30398,21 +30683,6 @@
       ],
       "firstDate": "2022-08-02",
       "lastDate": "2026-07-28",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-team-taylormade-invitational",
-      "label": "Team TaylorMade Invitational",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-257673",
-        "wagr-233276",
-        "wagr-269762",
-        "wagr-223611",
-        "wagr-74638"
-      ],
-      "firstDate": "2022-05-28",
-      "lastDate": "2026-05-21",
       "editionsCount": 5
     },
     {
@@ -30551,21 +30821,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-southern-junior-championship",
-      "label": "Southern Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-258028",
-        "wagr-270055",
-        "wagr-233698",
-        "wagr-223849",
-        "wagr-74798"
-      ],
-      "firstDate": "2022-06-15",
-      "lastDate": "2026-06-17",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-florida-junior-tour-tour-championship",
       "label": "Florida Junior Tour - Tour Championship",
       "sourceId": "wagr",
@@ -30608,21 +30863,6 @@
       ],
       "firstDate": "2022-09-03",
       "lastDate": "2026-09-05",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-byron-nelson-junior-championship",
-      "label": "Byron Nelson Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269928",
-        "wagr-257865",
-        "wagr-74659",
-        "wagr-233553",
-        "wagr-223699"
-      ],
-      "firstDate": "2022-06-07",
-      "lastDate": "2026-06-02",
       "editionsCount": 5
     },
     {
@@ -30731,21 +30971,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-scottish-boys-open-championship",
-      "label": "Scottish Boys Open Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256697",
-        "wagr-222716",
-        "wagr-232420",
-        "wagr-269088",
-        "wagr-77509"
-      ],
-      "firstDate": "2022-04-06",
-      "lastDate": "2026-04-08",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-coca-cola-junior-championship-at-the-highlands",
       "label": "Coca Cola Junior Championship at The Highlands",
       "sourceId": "wagr",
@@ -30773,21 +30998,6 @@
       ],
       "firstDate": "2022-10-21",
       "lastDate": "2026-10-16",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-dutch-international-junior-open",
-      "label": "Dutch International Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270851",
-        "wagr-224593",
-        "wagr-259026",
-        "wagr-234588",
-        "wagr-75445"
-      ],
-      "firstDate": "2022-07-13",
-      "lastDate": "2026-07-15",
       "editionsCount": 5
     },
     {
@@ -30836,21 +31046,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-austrian-u18-match-play",
-      "label": "Austrian U18 Match Play",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271505",
-        "wagr-235388",
-        "wagr-225527",
-        "wagr-259853",
-        "wagr-76294"
-      ],
-      "firstDate": "2022-08-21",
-      "lastDate": "2026-08-14",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-youth-region-tour",
       "label": "Youth Region Tour",
       "sourceId": "wagr",
@@ -30866,21 +31061,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-austrian-u16-match-play",
-      "label": "Austrian U16 Match Play",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259854",
-        "wagr-271506",
-        "wagr-235389",
-        "wagr-225530",
-        "wagr-76301"
-      ],
-      "firstDate": "2022-08-21",
-      "lastDate": "2026-08-14",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-malta-junior-open",
       "label": "Malta Junior Open",
       "sourceId": "wagr",
@@ -30893,21 +31073,6 @@
       ],
       "firstDate": "2022-04-11",
       "lastDate": "2026-03-30",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-slovenian-international-junior-championship",
-      "label": "Slovenian International Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270334",
-        "wagr-258396",
-        "wagr-233995",
-        "wagr-223971",
-        "wagr-74782"
-      ],
-      "firstDate": "2022-06-24",
-      "lastDate": "2026-06-25",
       "editionsCount": 5
     },
     {
@@ -30968,21 +31133,6 @@
       ],
       "firstDate": "2022-03-31",
       "lastDate": "2026-05-07",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-campeonato-nacional-djcg-copa-camilo-villegas",
-      "label": "Campeonato Nacional DJCG Copa Camilo Villegas",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271963",
-        "wagr-260500",
-        "wagr-230781",
-        "wagr-226105",
-        "wagr-77182"
-      ],
-      "firstDate": "2022-09-30",
-      "lastDate": "2026-04-24",
       "editionsCount": 5
     },
     {
@@ -31076,36 +31226,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-u18-teams-championship",
-      "label": "U18 Teams Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272066",
-        "wagr-236019",
-        "wagr-260655",
-        "wagr-226003",
-        "wagr-76830"
-      ],
-      "firstDate": "2022-09-23",
-      "lastDate": "2026-09-18",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-czech-national-youth-u16-championship",
-      "label": "Czech National Youth U16 Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270567",
-        "wagr-258673",
-        "wagr-224281",
-        "wagr-234350",
-        "wagr-218944"
-      ],
-      "firstDate": "2022-06-28",
-      "lastDate": "2026-06-19",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-regional-youth-tour",
       "label": "Regional Youth Tour",
       "sourceId": "wagr",
@@ -31133,21 +31253,6 @@
       ],
       "firstDate": "2022-08-02",
       "lastDate": "2026-08-06",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-serbian-international-junior-open",
-      "label": "Serbian International Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271338",
-        "wagr-259634",
-        "wagr-225040",
-        "wagr-75036",
-        "wagr-235149"
-      ],
-      "firstDate": "2022-08-05",
-      "lastDate": "2026-08-07",
       "editionsCount": 5
     },
     {
@@ -31211,21 +31316,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-victorian-junior-open",
-      "label": "Victorian Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272067",
-        "wagr-236022",
-        "wagr-260656",
-        "wagr-226014",
-        "wagr-78066"
-      ],
-      "firstDate": "2022-09-19",
-      "lastDate": "2026-09-22",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-hessische-jugendmeisterschaften",
       "label": "Hessische Jugendmeisterschaften",
       "sourceId": "wagr",
@@ -31253,51 +31343,6 @@
       ],
       "firstDate": "2022-09-23",
       "lastDate": "2026-09-04",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-nomads-sa-boys-u19-championship",
-      "label": "NOMADS SA Boys U19 Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268909",
-        "wagr-256444",
-        "wagr-232227",
-        "wagr-222585",
-        "wagr-74222"
-      ],
-      "firstDate": "2022-03-28",
-      "lastDate": "2026-03-29",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-german-international-youth-trophy",
-      "label": "German International Youth Trophy",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259589",
-        "wagr-234828",
-        "wagr-271298",
-        "wagr-224952",
-        "wagr-75751"
-      ],
-      "firstDate": "2022-07-26",
-      "lastDate": "2026-08-11",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-hanseatic-international-youth-open",
-      "label": "Hanseatic International Youth Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-258899",
-        "wagr-234668",
-        "wagr-270751",
-        "wagr-75818",
-        "wagr-225066"
-      ],
-      "firstDate": "2022-08-02",
-      "lastDate": "2026-07-08",
       "editionsCount": 5
     },
     {
@@ -31331,21 +31376,6 @@
       "editionsCount": 5
     },
     {
-      "id": "wagr-triple-a-european-invitational",
-      "label": "Triple A European Invitational",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255717",
-        "wagr-268390",
-        "wagr-231524",
-        "wagr-221951",
-        "wagr-73429"
-      ],
-      "firstDate": "2022-01-26",
-      "lastDate": "2026-01-21",
-      "editionsCount": 5
-    },
-    {
       "id": "wagr-angso-international-junior-masters-invitational",
       "label": "Angso International Junior Masters Invitational",
       "sourceId": "wagr",
@@ -31358,21 +31388,6 @@
       ],
       "firstDate": "2022-07-03",
       "lastDate": "2026-06-28",
-      "editionsCount": 5
-    },
-    {
-      "id": "wagr-australian-boys-amateur",
-      "label": "Australian Boys' Amateur",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269086",
-        "wagr-256695",
-        "wagr-74053",
-        "wagr-232416",
-        "wagr-222699"
-      ],
-      "firstDate": "2022-04-05",
-      "lastDate": "2026-04-07",
       "editionsCount": 5
     },
     {
@@ -37500,31 +37515,87 @@
       "editionsCount": 4
     },
     {
-      "id": "wagr-singapore-junior-golf-championship",
-      "label": "Singapore Junior Golf Championship",
+      "id": "wagr-magix-moments-juniors-international",
+      "label": "Magix Moments Juniors International",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-257857",
-        "wagr-233543",
-        "wagr-223676",
-        "wagr-73029"
+        "wagr-272672",
+        "wagr-262075",
+        "wagr-227877",
+        "wagr-77064"
       ],
-      "firstDate": "2022-06-07",
-      "lastDate": "2025-06-03",
+      "firstDate": "2022-08-02",
+      "lastDate": "2026-10-19",
       "editionsCount": 4
     },
     {
-      "id": "wagr-the-royal-junior",
-      "label": "The Royal Junior",
+      "id": "wagr-svenska-juniortouren-div-1-3-stockholm",
+      "label": "Svenska Juniortouren Div 1 #3 Stockholm",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-228114",
-        "wagr-269239",
-        "wagr-232823",
-        "wagr-256906"
+        "wagr-270310",
+        "wagr-228548",
+        "wagr-258368",
+        "wagr-233786"
       ],
-      "firstDate": "2023-04-22",
-      "lastDate": "2026-04-17",
+      "firstDate": "2023-06-16",
+      "lastDate": "2026-06-24",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-grand-opening",
+      "label": "Grand Opening",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269291",
+        "wagr-256997",
+        "wagr-232640",
+        "wagr-223123"
+      ],
+      "firstDate": "2023-04-21",
+      "lastDate": "2026-04-18",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-slovak-junior-championship",
+      "label": "Slovak Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258225",
+        "wagr-233930",
+        "wagr-270205",
+        "wagr-224263"
+      ],
+      "firstDate": "2023-06-23",
+      "lastDate": "2026-08-25",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-triple-a-european-open",
+      "label": "Triple A European Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-232209",
+        "wagr-256366",
+        "wagr-222561",
+        "wagr-73802"
+      ],
+      "firstDate": "2022-03-29",
+      "lastDate": "2025-02-19",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-the-junior-players-championship-presented-by-rolex",
+      "label": "The Junior PLAYERS Championship presented by Rolex",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-235601",
+        "wagr-271703",
+        "wagr-260138",
+        "wagr-225609"
+      ],
+      "firstDate": "2023-08-31",
+      "lastDate": "2026-09-04",
       "editionsCount": 4
     },
     {
@@ -37542,17 +37613,73 @@
       "editionsCount": 4
     },
     {
-      "id": "wagr-future-challenge-4",
-      "label": "Future Challenge #4",
+      "id": "wagr-sergio-garcia-junior-championship",
+      "label": "Sergio Garcia Junior Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-271675",
-        "wagr-261005",
-        "wagr-72801",
-        "wagr-237436"
+        "wagr-260728",
+        "wagr-236252",
+        "wagr-226134",
+        "wagr-219532"
       ],
-      "firstDate": "2022-09-06",
-      "lastDate": "2026-09-29",
+      "firstDate": "2022-09-30",
+      "lastDate": "2025-10-03",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-north-and-south-junior-championship",
+      "label": "North and South Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271524",
+        "wagr-259873",
+        "wagr-235518",
+        "wagr-225605"
+      ],
+      "firstDate": "2023-08-24",
+      "lastDate": "2026-12-09",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-nomads-inland-noom-1",
+      "label": "NOMADS Inland NOoM 1",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268294",
+        "wagr-255570",
+        "wagr-231420",
+        "wagr-221852"
+      ],
+      "firstDate": "2023-01-09",
+      "lastDate": "2026-01-12",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-nomads-coastal-noom-1",
+      "label": "NOMADS Coastal NOoM 1",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268259",
+        "wagr-255523",
+        "wagr-231375",
+        "wagr-221816"
+      ],
+      "firstDate": "2023-01-05",
+      "lastDate": "2026-01-05",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-st-andrews-boys-open-merchants-cup",
+      "label": "St Andrews Boys' Open - Merchants' Cup",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-235043",
+        "wagr-259608",
+        "wagr-225133",
+        "wagr-75957"
+      ],
+      "firstDate": "2022-08-02",
+      "lastDate": "2025-08-04",
       "editionsCount": 4
     },
     {
@@ -37598,6 +37725,34 @@
       "editionsCount": 4
     },
     {
+      "id": "wagr-campeonato-provincial-de-menores-y-torneo-internacional",
+      "label": "Campeonato Provincial de Menores y Torneo Internacional",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269062",
+        "wagr-256667",
+        "wagr-232187",
+        "wagr-222241"
+      ],
+      "firstDate": "2023-03-31",
+      "lastDate": "2026-04-17",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-campeonato-argentino-de-menores",
+      "label": "Campeonato Argentino de Menores",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260831",
+        "wagr-236246",
+        "wagr-226084",
+        "wagr-76866"
+      ],
+      "firstDate": "2022-09-30",
+      "lastDate": "2025-10-03",
+      "editionsCount": 4
+    },
+    {
       "id": "wagr-all-africa-junior-team-championship",
       "label": "All Africa Junior Team Championship",
       "sourceId": "wagr",
@@ -37612,12 +37767,54 @@
       "editionsCount": 4
     },
     {
+      "id": "wagr-singapore-junior-golf-championship",
+      "label": "Singapore Junior Golf Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-257857",
+        "wagr-233543",
+        "wagr-223676",
+        "wagr-73029"
+      ],
+      "firstDate": "2022-06-07",
+      "lastDate": "2025-06-03",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-the-royal-junior",
+      "label": "The Royal Junior",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-228114",
+        "wagr-269239",
+        "wagr-232823",
+        "wagr-256906"
+      ],
+      "firstDate": "2023-04-22",
+      "lastDate": "2026-04-17",
+      "editionsCount": 4
+    },
+    {
+      "id": "wagr-first-tee-miami-doral-junior-classic",
+      "label": "First Tee Miami Doral Junior Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-262770",
+        "wagr-231013",
+        "wagr-221460",
+        "wagr-159460"
+      ],
+      "firstDate": "2022-12-21",
+      "lastDate": "2025-12-21",
+      "editionsCount": 4
+    },
+    {
       "id": "wagr-triple-a-european-masters",
       "label": "Triple A European Masters",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-272133",
         "wagr-236626",
+        "wagr-272133",
         "wagr-77176",
         "wagr-226536"
       ],
@@ -37626,17 +37823,17 @@
       "editionsCount": 4
     },
     {
-      "id": "wagr-all-india-juniors",
-      "label": "All India Juniors",
+      "id": "wagr-future-challenge-4",
+      "label": "Future Challenge #4",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-254967",
-        "wagr-231005",
-        "wagr-221445",
-        "wagr-72995"
+        "wagr-271675",
+        "wagr-261005",
+        "wagr-72801",
+        "wagr-237436"
       ],
-      "firstDate": "2022-12-20",
-      "lastDate": "2025-12-02",
+      "firstDate": "2022-09-06",
+      "lastDate": "2026-09-29",
       "editionsCount": 4
     },
     {
@@ -37665,20 +37862,6 @@
       ],
       "firstDate": "2023-07-09",
       "lastDate": "2026-08-04",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-the-junior-players-championship-presented-by-rolex",
-      "label": "The Junior PLAYERS Championship presented by Rolex",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271703",
-        "wagr-260138",
-        "wagr-235601",
-        "wagr-225609"
-      ],
-      "firstDate": "2023-08-31",
-      "lastDate": "2026-09-04",
       "editionsCount": 4
     },
     {
@@ -38018,20 +38201,6 @@
       "editionsCount": 4
     },
     {
-      "id": "wagr-grand-opening",
-      "label": "Grand Opening",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256997",
-        "wagr-232640",
-        "wagr-269291",
-        "wagr-223123"
-      ],
-      "firstDate": "2023-04-21",
-      "lastDate": "2026-04-18",
-      "editionsCount": 4
-    },
-    {
       "id": "wagr-svenska-juniortouren-final",
       "label": "Svenska Juniortouren Final",
       "sourceId": "wagr",
@@ -38043,20 +38212,6 @@
       ],
       "firstDate": "2023-09-29",
       "lastDate": "2026-09-25",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-svenska-juniortouren-div-1-3-stockholm",
-      "label": "Svenska Juniortouren Div 1 #3 Stockholm",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-228548",
-        "wagr-270310",
-        "wagr-258368",
-        "wagr-233786"
-      ],
-      "firstDate": "2023-06-16",
-      "lastDate": "2026-06-24",
       "editionsCount": 4
     },
     {
@@ -38088,20 +38243,6 @@
       "editionsCount": 4
     },
     {
-      "id": "wagr-first-tee-miami-doral-junior-classic",
-      "label": "First Tee Miami Doral Junior Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-262770",
-        "wagr-231013",
-        "wagr-221460",
-        "wagr-159460"
-      ],
-      "firstDate": "2022-12-21",
-      "lastDate": "2025-12-21",
-      "editionsCount": 4
-    },
-    {
       "id": "wagr-fcg-callaway-world-championship",
       "label": "FCG Callaway World Championship",
       "sourceId": "wagr",
@@ -38113,20 +38254,6 @@
       ],
       "firstDate": "2022-07-18",
       "lastDate": "2025-07-14",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-sergio-garcia-junior-championship",
-      "label": "Sergio Garcia Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260728",
-        "wagr-236252",
-        "wagr-226134",
-        "wagr-219532"
-      ],
-      "firstDate": "2022-09-30",
-      "lastDate": "2025-10-03",
       "editionsCount": 4
     },
     {
@@ -38239,34 +38366,6 @@
       ],
       "firstDate": "2022-09-28",
       "lastDate": "2026-09-30",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-slovak-junior-championship",
-      "label": "Slovak Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270205",
-        "wagr-258225",
-        "wagr-233930",
-        "wagr-224263"
-      ],
-      "firstDate": "2023-06-23",
-      "lastDate": "2026-08-25",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-magix-moments-juniors-international",
-      "label": "Magix Moments Juniors International",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272672",
-        "wagr-262075",
-        "wagr-227877",
-        "wagr-77064"
-      ],
-      "firstDate": "2022-08-02",
-      "lastDate": "2026-10-19",
       "editionsCount": 4
     },
     {
@@ -38410,20 +38509,6 @@
       "editionsCount": 4
     },
     {
-      "id": "wagr-triple-a-european-open",
-      "label": "Triple A European Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256366",
-        "wagr-222561",
-        "wagr-232209",
-        "wagr-73802"
-      ],
-      "firstDate": "2022-03-29",
-      "lastDate": "2025-02-19",
-      "editionsCount": 4
-    },
-    {
       "id": "wagr-portuguese-intercollegiate-open",
       "label": "Portuguese Intercollegiate Open",
       "sourceId": "wagr",
@@ -38491,34 +38576,6 @@
       ],
       "firstDate": "2022-11-04",
       "lastDate": "2025-04-22",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-campeonato-provincial-de-menores-y-torneo-internacional",
-      "label": "Campeonato Provincial de Menores y Torneo Internacional",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269062",
-        "wagr-256667",
-        "wagr-232187",
-        "wagr-222241"
-      ],
-      "firstDate": "2023-03-31",
-      "lastDate": "2026-04-17",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-campeonato-argentino-de-menores",
-      "label": "Campeonato Argentino de Menores",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260831",
-        "wagr-236246",
-        "wagr-226084",
-        "wagr-76866"
-      ],
-      "firstDate": "2022-09-30",
-      "lastDate": "2025-10-03",
       "editionsCount": 4
     },
     {
@@ -38687,48 +38744,6 @@
       ],
       "firstDate": "2022-08-02",
       "lastDate": "2025-08-05",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-nomads-coastal-noom-1",
-      "label": "NOMADS Coastal NOoM 1",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268259",
-        "wagr-231375",
-        "wagr-255523",
-        "wagr-221816"
-      ],
-      "firstDate": "2023-01-05",
-      "lastDate": "2026-01-05",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-nomads-inland-noom-1",
-      "label": "NOMADS Inland NOoM 1",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255570",
-        "wagr-268294",
-        "wagr-231420",
-        "wagr-221852"
-      ],
-      "firstDate": "2023-01-09",
-      "lastDate": "2026-01-12",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-st-andrews-boys-open-merchants-cup",
-      "label": "St Andrews Boys' Open - Merchants' Cup",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-235043",
-        "wagr-259608",
-        "wagr-225133",
-        "wagr-75957"
-      ],
-      "firstDate": "2022-08-02",
-      "lastDate": "2025-08-04",
       "editionsCount": 4
     },
     {
@@ -47838,6 +47853,32 @@
       "editionsCount": 3
     },
     {
+      "id": "wagr-bonville-champions-trophy",
+      "label": "Bonville Champions Trophy",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-254941",
+        "wagr-230881",
+        "wagr-221316"
+      ],
+      "firstDate": "2023-12-04",
+      "lastDate": "2025-11-25",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-nsw-junior-championship",
+      "label": "NSW Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258780",
+        "wagr-224444",
+        "wagr-234258"
+      ],
+      "firstDate": "2023-07-04",
+      "lastDate": "2025-07-15",
+      "editionsCount": 3
+    },
+    {
       "id": "wagr-north-island-u19",
       "label": "North Island U19",
       "sourceId": "wagr",
@@ -47851,16 +47892,315 @@
       "editionsCount": 3
     },
     {
+      "id": "wagr-srixon-winter-open",
+      "label": "Srixon Winter Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268733",
+        "wagr-256215",
+        "wagr-231689"
+      ],
+      "firstDate": "2024-03-11",
+      "lastDate": "2026-03-11",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-dresden-juniors-international",
+      "label": "Dresden Juniors International",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-257230",
+        "wagr-236562",
+        "wagr-227871"
+      ],
+      "firstDate": "2023-10-20",
+      "lastDate": "2025-04-22",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-svenska-juniortouren-div-1-5-halland",
+      "label": "Svenska Juniortouren Div 1 #5 Halland",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271528",
+        "wagr-259877",
+        "wagr-235543"
+      ],
+      "firstDate": "2024-08-17",
+      "lastDate": "2026-08-15",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-rak-amateur-world-junior-golf-championship",
+      "label": "RAK Amateur World Junior Golf Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265980",
+        "wagr-255035",
+        "wagr-230962"
+      ],
+      "firstDate": "2024-12-13",
+      "lastDate": "2026-12-11",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-aps-junior-tour",
+      "label": "APS Junior Tour",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-252166",
+        "wagr-235755",
+        "wagr-234302"
+      ],
+      "firstDate": "2024-04-26",
+      "lastDate": "2024-10-25",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-rmtm-celadna",
+      "label": "RMTM Celadna",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-235652",
+        "wagr-260163",
+        "wagr-228912"
+      ],
+      "firstDate": "2023-08-28",
+      "lastDate": "2025-07-28",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-triple-a-series-world-final",
+      "label": "Triple A Series World Final",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-232743",
+        "wagr-257037",
+        "wagr-74172"
+      ],
+      "firstDate": "2022-04-26",
+      "lastDate": "2025-04-02",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-triple-a-european-championship",
+      "label": "Triple A European Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-221257",
+        "wagr-272430",
+        "wagr-72792"
+      ],
+      "firstDate": "2022-11-30",
+      "lastDate": "2026-10-21",
+      "editionsCount": 3
+    },
+    {
       "id": "wagr-apgc-junior-championship",
       "label": "APGC Junior Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-233173",
         "wagr-275647",
+        "wagr-233173",
         "wagr-263428"
       ],
       "firstDate": "2024-09-04",
       "lastDate": "2026-06-17",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-54-hole-fort-myers-junior-open",
+      "label": "54 Hole Fort Myers Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268579",
+        "wagr-256002",
+        "wagr-252425"
+      ],
+      "firstDate": "2024-02-17",
+      "lastDate": "2026-02-14",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-campeonato-nacional-infantil-u16",
+      "label": "Campeonato Nacional Infantil (U16)",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265955",
+        "wagr-254999",
+        "wagr-254263"
+      ],
+      "firstDate": "2024-12-03",
+      "lastDate": "2026-12-11",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-junior-presidents-cup",
+      "label": "Junior Presidents Cup",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-267203",
+        "wagr-237348",
+        "wagr-78061"
+      ],
+      "firstDate": "2022-09-18",
+      "lastDate": "2026-09-19",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-campeonato-nacional-copa-eduardo-herrera",
+      "label": "Campeonato Nacional Copa Eduardo Herrera",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-236619",
+        "wagr-272465",
+        "wagr-261239"
+      ],
+      "firstDate": "2024-10-24",
+      "lastDate": "2026-11-12",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-junior-americas-cup",
+      "label": "Junior Americas Cup",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-274831",
+        "wagr-259432",
+        "wagr-234994"
+      ],
+      "firstDate": "2024-07-30",
+      "lastDate": "2026-07-28",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-cape-town-junior",
+      "label": "Cape Town Junior",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-236413",
+        "wagr-226371",
+        "wagr-219170"
+      ],
+      "firstDate": "2022-10-09",
+      "lastDate": "2024-09-29",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-nomads-coastal-noom2",
+      "label": "NOMADS Coastal NoOM2",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234262",
+        "wagr-224448",
+        "wagr-78375"
+      ],
+      "firstDate": "2022-07-03",
+      "lastDate": "2024-06-24",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-nomads-south-african-boys-u17-stroke-play",
+      "label": "NOMADS South African Boys U17 Stroke Play",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234087",
+        "wagr-224276",
+        "wagr-78385"
+      ],
+      "firstDate": "2022-06-28",
+      "lastDate": "2024-06-19",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-nedbank-junior-challenge",
+      "label": "Nedbank Junior Challenge",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-232899",
+        "wagr-223195",
+        "wagr-74338"
+      ],
+      "firstDate": "2022-05-02",
+      "lastDate": "2024-04-22",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-emiliano-grillo-junior-open",
+      "label": "Emiliano Grillo Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265995",
+        "wagr-255071",
+        "wagr-253949"
+      ],
+      "firstDate": "2024-12-12",
+      "lastDate": "2026-12-08",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-copa-enrique-santos",
+      "label": "Copa Enrique Santos",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-261259",
+        "wagr-227233",
+        "wagr-236657"
+      ],
+      "firstDate": "2023-10-27",
+      "lastDate": "2025-10-23",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-campeonato-nacional-de-menores",
+      "label": "Campeonato Nacional de Menores",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-266547",
+        "wagr-237376",
+        "wagr-251588"
+      ],
+      "firstDate": "2023-12-07",
+      "lastDate": "2026-02-23",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-campeonato-internacional-infantil-y-juvenil",
+      "label": "Campeonato Internacional Infantil y Juvenil",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-256488",
+        "wagr-268944",
+        "wagr-237568"
+      ],
+      "firstDate": "2024-03-28",
+      "lastDate": "2026-04-03",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-drummond-golf-54-hole-junior-classic",
+      "label": "Drummond Golf 54 Hole Junior Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272116",
+        "wagr-260712",
+        "wagr-236169"
+      ],
+      "firstDate": "2024-09-25",
+      "lastDate": "2026-09-30",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-central-rift-junior-open",
+      "label": "Central Rift Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265986",
+        "wagr-255049",
+        "wagr-237601"
+      ],
+      "firstDate": "2024-12-06",
+      "lastDate": "2026-11-27",
       "editionsCount": 3
     },
     {
@@ -47874,19 +48214,6 @@
       ],
       "firstDate": "2022-03-26",
       "lastDate": "2024-03-23",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-campeonato-internacional-infantil-y-juvenil",
-      "label": "Campeonato Internacional Infantil y Juvenil",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268944",
-        "wagr-237568",
-        "wagr-256488"
-      ],
-      "firstDate": "2024-03-28",
-      "lastDate": "2026-04-03",
       "editionsCount": 3
     },
     {
@@ -47942,16 +48269,55 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-copa-enrique-santos",
-      "label": "Copa Enrique Santos",
+      "id": "wagr-greens-to-glory-junior-masters-golf-championship",
+      "label": "GREENS TO GLORY JUNIOR MASTERS GOLF CHAMPIONSHIP",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-227233",
-        "wagr-261259",
-        "wagr-236657"
+        "wagr-254734",
+        "wagr-253951",
+        "wagr-268136"
       ],
-      "firstDate": "2023-10-27",
-      "lastDate": "2025-10-23",
+      "firstDate": "2024-11-12",
+      "lastDate": "2026-09-29",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-igu-gujarat-state-junior-boys-golf-championship",
+      "label": "IGU Gujarat State Junior Boys Golf Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272429",
+        "wagr-261192",
+        "wagr-230767"
+      ],
+      "firstDate": "2024-10-22",
+      "lastDate": "2026-10-13",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-pga-west-junior-championship",
+      "label": "PGA WEST Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270202",
+        "wagr-258222",
+        "wagr-233922"
+      ],
+      "firstDate": "2024-06-18",
+      "lastDate": "2026-06-16",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-taiwan-junior-open",
+      "label": "Taiwan Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271460",
+        "wagr-259805",
+        "wagr-235267"
+      ],
+      "firstDate": "2024-08-14",
+      "lastDate": "2026-08-05",
       "editionsCount": 3
     },
     {
@@ -47994,45 +48360,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-central-rift-junior-open",
-      "label": "Central Rift Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-265986",
-        "wagr-255049",
-        "wagr-237601"
-      ],
-      "firstDate": "2024-12-06",
-      "lastDate": "2026-11-27",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-triple-a-european-championship",
-      "label": "Triple A European Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272430",
-        "wagr-72792",
-        "wagr-221257"
-      ],
-      "firstDate": "2022-11-30",
-      "lastDate": "2026-10-21",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-taiwan-junior-open",
-      "label": "Taiwan Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271460",
-        "wagr-259805",
-        "wagr-235267"
-      ],
-      "firstDate": "2024-08-14",
-      "lastDate": "2026-08-05",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-vietnam-junior-open",
       "label": "Vietnam Junior Open",
       "sourceId": "wagr",
@@ -48059,45 +48386,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-igu-gujarat-state-junior-boys-golf-championship",
-      "label": "IGU Gujarat State Junior Boys Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272429",
-        "wagr-261192",
-        "wagr-230767"
-      ],
-      "firstDate": "2024-10-22",
-      "lastDate": "2026-10-13",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-greens-to-glory-junior-masters-golf-championship",
-      "label": "GREENS TO GLORY JUNIOR MASTERS GOLF CHAMPIONSHIP",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268136",
-        "wagr-254734",
-        "wagr-253951"
-      ],
-      "firstDate": "2024-11-12",
-      "lastDate": "2026-09-29",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-pga-west-junior-championship",
-      "label": "PGA WEST Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270202",
-        "wagr-258222",
-        "wagr-233922"
-      ],
-      "firstDate": "2024-06-18",
-      "lastDate": "2026-06-16",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-chang-thailand-junior-golf-circuit-international-championship",
       "label": "Chang Thailand Junior Golf Circuit  International Championship",
       "sourceId": "wagr",
@@ -48121,19 +48409,6 @@
       ],
       "firstDate": "2024-08-10",
       "lastDate": "2026-07-27",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-junior-presidents-cup",
-      "label": "Junior Presidents Cup",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-267203",
-        "wagr-237348",
-        "wagr-78061"
-      ],
-      "firstDate": "2022-09-18",
-      "lastDate": "2026-09-19",
       "editionsCount": 3
     },
     {
@@ -48371,19 +48646,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-54-hole-fort-myers-junior-open",
-      "label": "54 Hole Fort Myers Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256002",
-        "wagr-268579",
-        "wagr-252425"
-      ],
-      "firstDate": "2024-02-17",
-      "lastDate": "2026-02-14",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-texas-cup-invitational",
       "label": "Texas Cup Invitational",
       "sourceId": "wagr",
@@ -48524,19 +48786,6 @@
       ],
       "firstDate": "2024-08-12",
       "lastDate": "2026-08-10",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-junior-americas-cup",
-      "label": "Junior Americas Cup",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-274831",
-        "wagr-259432",
-        "wagr-234994"
-      ],
-      "firstDate": "2024-07-30",
-      "lastDate": "2026-07-28",
       "editionsCount": 3
     },
     {
@@ -48706,19 +48955,6 @@
       ],
       "firstDate": "2024-08-14",
       "lastDate": "2026-07-08",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-svenska-juniortouren-div-1-5-halland",
-      "label": "Svenska Juniortouren Div 1 #5 Halland",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271528",
-        "wagr-259877",
-        "wagr-235543"
-      ],
-      "firstDate": "2024-08-17",
-      "lastDate": "2026-08-15",
       "editionsCount": 3
     },
     {
@@ -48904,19 +49140,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-rmtm-celadna",
-      "label": "RMTM Celadna",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260163",
-        "wagr-235652",
-        "wagr-228912"
-      ],
-      "firstDate": "2023-08-28",
-      "lastDate": "2025-07-28",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-swedish-junior-classics",
       "label": "Swedish Junior Classics",
       "sourceId": "wagr",
@@ -49018,19 +49241,6 @@
       ],
       "firstDate": "2023-08-12",
       "lastDate": "2026-09-19",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-campeonato-nacional-copa-eduardo-herrera",
-      "label": "Campeonato Nacional Copa Eduardo Herrera",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272465",
-        "wagr-236619",
-        "wagr-261239"
-      ],
-      "firstDate": "2024-10-24",
-      "lastDate": "2026-11-12",
       "editionsCount": 3
     },
     {
@@ -49320,19 +49530,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-aps-junior-tour",
-      "label": "APS Junior Tour",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-235755",
-        "wagr-234302",
-        "wagr-252166"
-      ],
-      "firstDate": "2024-04-26",
-      "lastDate": "2024-10-25",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-mauritius-junior-open",
       "label": "Mauritius Junior Open",
       "sourceId": "wagr",
@@ -49343,19 +49540,6 @@
       ],
       "firstDate": "2024-08-16",
       "lastDate": "2026-08-01",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-srixon-winter-open",
-      "label": "Srixon Winter Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268733",
-        "wagr-256215",
-        "wagr-231689"
-      ],
-      "firstDate": "2024-03-11",
-      "lastDate": "2026-03-11",
       "editionsCount": 3
     },
     {
@@ -49489,19 +49673,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-drummond-golf-54-hole-junior-classic",
-      "label": "Drummond Golf 54 Hole Junior Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272116",
-        "wagr-260712",
-        "wagr-236169"
-      ],
-      "firstDate": "2024-09-25",
-      "lastDate": "2026-09-30",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-german-national-championship-u16",
       "label": "German National Championship U16",
       "sourceId": "wagr",
@@ -49512,71 +49683,6 @@
       ],
       "firstDate": "2023-09-22",
       "lastDate": "2025-09-12",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-north-and-south-junior-championship",
-      "label": "North and South Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259873",
-        "wagr-235518",
-        "wagr-225605"
-      ],
-      "firstDate": "2023-08-24",
-      "lastDate": "2025-08-13",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-nomads-coastal-noom2",
-      "label": "NOMADS Coastal NoOM2",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-234262",
-        "wagr-224448",
-        "wagr-78375"
-      ],
-      "firstDate": "2022-07-03",
-      "lastDate": "2024-06-24",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-nomads-south-african-boys-u17-stroke-play",
-      "label": "NOMADS South African Boys U17 Stroke Play",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-234087",
-        "wagr-224276",
-        "wagr-78385"
-      ],
-      "firstDate": "2022-06-28",
-      "lastDate": "2024-06-19",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-nedbank-junior-challenge",
-      "label": "Nedbank Junior Challenge",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-232899",
-        "wagr-223195",
-        "wagr-74338"
-      ],
-      "firstDate": "2022-05-02",
-      "lastDate": "2024-04-22",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-cape-town-junior",
-      "label": "Cape Town Junior",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-226371",
-        "wagr-236413",
-        "wagr-219170"
-      ],
-      "firstDate": "2022-10-09",
-      "lastDate": "2024-09-29",
       "editionsCount": 3
     },
     {
@@ -49603,19 +49709,6 @@
       ],
       "firstDate": "2023-06-17",
       "lastDate": "2025-06-26",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-dresden-juniors-international",
-      "label": "Dresden Juniors International",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-257230",
-        "wagr-236562",
-        "wagr-227871"
-      ],
-      "firstDate": "2023-10-20",
-      "lastDate": "2025-04-22",
       "editionsCount": 3
     },
     {
@@ -49762,32 +49855,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-bonville-champions-trophy",
-      "label": "Bonville Champions Trophy",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-254941",
-        "wagr-230881",
-        "wagr-221316"
-      ],
-      "firstDate": "2023-12-04",
-      "lastDate": "2025-11-25",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-nsw-junior-championship",
-      "label": "NSW Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-258780",
-        "wagr-224444",
-        "wagr-234258"
-      ],
-      "firstDate": "2023-07-04",
-      "lastDate": "2025-07-15",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-monrepos-loewen-open",
       "label": "Monrepos Loewen Open",
       "sourceId": "wagr",
@@ -49837,19 +49904,6 @@
       ],
       "firstDate": "2022-12-13",
       "lastDate": "2024-12-26",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-campeonato-nacional-de-menores",
-      "label": "Campeonato Nacional de Menores",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-266547",
-        "wagr-237376",
-        "wagr-251588"
-      ],
-      "firstDate": "2023-12-07",
-      "lastDate": "2026-02-23",
       "editionsCount": 3
     },
     {
@@ -50006,19 +50060,6 @@
       ],
       "firstDate": "2022-08-16",
       "lastDate": "2024-08-12",
-      "editionsCount": 3
-    },
-    {
-      "id": "wagr-triple-a-series-world-final",
-      "label": "Triple A Series World Final",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-257037",
-        "wagr-232743",
-        "wagr-74172"
-      ],
-      "firstDate": "2022-04-26",
-      "lastDate": "2025-04-02",
       "editionsCount": 3
     },
     {
@@ -67237,6 +67278,522 @@
       "editionsCount": 2
     },
     {
+      "id": "wagr-uswing-mojing-junior-world",
+      "label": "Uswing Mojing Junior World",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258848",
+        "wagr-270704"
+      ],
+      "firstDate": "2025-07-08",
+      "lastDate": "2026-07-07",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-queensland-junior-amateur",
+      "label": "Queensland Junior Amateur",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258445",
+        "wagr-234067"
+      ],
+      "firstDate": "2024-06-25",
+      "lastDate": "2025-07-01",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-ping-an-life-insurance-pilot-cup-golf-youth-elite-tournament",
+      "label": "Ping An Life Insurance Pilot Cup Golf Youth Elite Tournament",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273963",
+        "wagr-264823"
+      ],
+      "firstDate": "2025-08-08",
+      "lastDate": "2026-05-29",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-guangdong-junior-golf-tour-3",
+      "label": "Guangdong Junior Golf Tour #3",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269653",
+        "wagr-252522"
+      ],
+      "firstDate": "2024-05-18",
+      "lastDate": "2026-04-18",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-54-junior-tour-by-visit-trelleborg-6",
+      "label": "54 Junior Tour by Visit Trelleborg #6",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273398",
+        "wagr-263847"
+      ],
+      "firstDate": "2025-10-11",
+      "lastDate": "2026-10-25",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-swedish-golf-team-invitational",
+      "label": "Swedish Golf Team Invitational",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268087",
+        "wagr-260843"
+      ],
+      "firstDate": "2025-10-04",
+      "lastDate": "2026-10-03",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-54-junior-tour-by-visit-trelleborg-4",
+      "label": "54 Junior Tour by Visit Trelleborg #4",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273396",
+        "wagr-263845"
+      ],
+      "firstDate": "2025-08-23",
+      "lastDate": "2026-09-12",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-svenska-juniortouren-div-1-4-stockholm",
+      "label": "Svenska Juniortouren Div 1 #4 Stockholm",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271088",
+        "wagr-259306"
+      ],
+      "firstDate": "2025-07-24",
+      "lastDate": "2026-07-30",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-54-junior-tour-by-visit-trelleborg-1",
+      "label": "54 Junior Tour by Visit Trelleborg #1",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273390",
+        "wagr-263839"
+      ],
+      "firstDate": "2025-04-12",
+      "lastDate": "2026-03-30",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-svartinge-junior-open",
+      "label": "Svartinge Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-259128",
+        "wagr-252771"
+      ],
+      "firstDate": "2024-07-14",
+      "lastDate": "2025-07-28",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-us-kids-united-arab-emirates-championship",
+      "label": "US Kids - United Arab Emirates Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-255136",
+        "wagr-253685"
+      ],
+      "firstDate": "2024-12-17",
+      "lastDate": "2025-12-16",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-pan-arab-junior",
+      "label": "Pan Arab Junior",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272157",
+        "wagr-254299"
+      ],
+      "firstDate": "2024-09-23",
+      "lastDate": "2026-10-08",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-junior-invitational",
+      "label": "Junior Invitational",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268808",
+        "wagr-256319"
+      ],
+      "firstDate": "2025-03-19",
+      "lastDate": "2026-03-11",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-campeonato-nacional-tour-elite-cc-manizales",
+      "label": "Campeonato Nacional Tour Elite CC Manizales",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-254811",
+        "wagr-252326"
+      ],
+      "firstDate": "2024-12-13",
+      "lastDate": "2025-12-04",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-campeonato-nacional-tour-elite-el-rodeo",
+      "label": "Campeonato Nacional Tour Elite El Rodeo",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-256291",
+        "wagr-252314"
+      ],
+      "firstDate": "2024-03-15",
+      "lastDate": "2025-02-14",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-gaby-lopez-open",
+      "label": "Gaby Lopez Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-262023",
+        "wagr-272652"
+      ],
+      "firstDate": "2025-09-03",
+      "lastDate": "2026-08-04",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-ajga-albany-junior-presented-by-uhy",
+      "label": "AJGA Albany Junior presented by UHY",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271685",
+        "wagr-260116"
+      ],
+      "firstDate": "2025-08-19",
+      "lastDate": "2026-08-18",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-ajga-junior-at-rayburn-resort-presented-by-city-of-jasper",
+      "label": "AJGA Junior at Rayburn Resort presented by City of Jasper",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272877",
+        "wagr-262838"
+      ],
+      "firstDate": "2025-03-27",
+      "lastDate": "2026-03-26",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-cjga-mizuno-national-junior-championship",
+      "label": "CJGA Mizuno National Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260109",
+        "wagr-271678"
+      ],
+      "firstDate": "2025-08-25",
+      "lastDate": "2026-08-18",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-cape-town-junior-championship",
+      "label": "Cape Town Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272239",
+        "wagr-260870"
+      ],
+      "firstDate": "2025-10-11",
+      "lastDate": "2026-10-03",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-nomads-coastal-noom2-championship",
+      "label": "NOMADS Coastal NoOM2 Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270413",
+        "wagr-258482"
+      ],
+      "firstDate": "2025-06-30",
+      "lastDate": "2026-06-30",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-nomads-south-african-boys-u17-stroke-play-championship",
+      "label": "NOMADS South African Boys U17 Stroke Play Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258247",
+        "wagr-270224"
+      ],
+      "firstDate": "2025-07-09",
+      "lastDate": "2026-07-07",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-south-african-juniors-international",
+      "label": "South African Juniors International",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-256131",
+        "wagr-231933"
+      ],
+      "firstDate": "2024-03-05",
+      "lastDate": "2025-03-04",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-junior-u19-inter-provincial",
+      "label": "Junior U19 Inter-Provincial",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-231007",
+        "wagr-221447"
+      ],
+      "firstDate": "2023-12-18",
+      "lastDate": "2024-12-16",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-nedbank-junior-challenge-championship",
+      "label": "Nedbank Junior Challenge Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269350",
+        "wagr-257075"
+      ],
+      "firstDate": "2025-07-21",
+      "lastDate": "2026-07-20",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-dimension-data-unior-u19",
+      "label": "Dimension Data Unior U19",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-221764",
+        "wagr-236221"
+      ],
+      "firstDate": "2023-10-04",
+      "lastDate": "2024-09-25",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-int-d-italia-u-16-trofeo-teodoro-soldati",
+      "label": "Int. D'Italia U 16 Trofeo Teodoro Soldati",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-225632",
+        "wagr-235618"
+      ],
+      "firstDate": "2023-08-29",
+      "lastDate": "2024-09-04",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-abierto-elite-junior-tour",
+      "label": "Abierto Elite Junior Tour",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-266263",
+        "wagr-263163"
+      ],
+      "firstDate": "2025-12-01",
+      "lastDate": "2026-11-30",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-golfaction",
+      "label": "GOLFACTION",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269555",
+        "wagr-229663"
+      ],
+      "firstDate": "2023-09-08",
+      "lastDate": "2026-05-08",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-candy-hannemann-ajga-ips-junior-championship",
+      "label": "Candy Hannemann AJGA IPS Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272176",
+        "wagr-260796"
+      ],
+      "firstDate": "2025-06-20",
+      "lastDate": "2026-06-05",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-golfaction-prince-of-wales-c-c",
+      "label": "GOLFACTION Prince of Wales C.C.",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-257367",
+        "wagr-251719"
+      ],
+      "firstDate": "2024-05-10",
+      "lastDate": "2025-05-09",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-quito-junior-open",
+      "label": "Quito Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260468",
+        "wagr-253941"
+      ],
+      "firstDate": "2024-09-12",
+      "lastDate": "2025-10-09",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-guaymaral-junior-open",
+      "label": "Guaymaral Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-261025",
+        "wagr-253945"
+      ],
+      "firstDate": "2024-10-10",
+      "lastDate": "2025-06-12",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-gira-junior-de-arrayanes-country-club",
+      "label": "Gira Junior de Arrayanes Country Club",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-232482",
+        "wagr-256719"
+      ],
+      "firstDate": "2024-04-12",
+      "lastDate": "2025-06-06",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-gira-del-club-los-chillos",
+      "label": "Gira del Club Los Chillos",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-221990",
+        "wagr-73608"
+      ],
+      "firstDate": "2022-02-02",
+      "lastDate": "2023-10-20",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-1er-torneo-nacional-de-menores-varones",
+      "label": "1er. Torneo Nacional de Menores - Varones",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-256167",
+        "wagr-251559"
+      ],
+      "firstDate": "2024-03-08",
+      "lastDate": "2025-03-07",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-faldo-series-kenya-championship",
+      "label": "Faldo Series - Kenya Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-275708",
+        "wagr-259933"
+      ],
+      "firstDate": "2025-05-31",
+      "lastDate": "2026-05-30",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-kenya-junior-stroke-play",
+      "label": "Kenya Junior Stroke Play",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269129",
+        "wagr-256746"
+      ],
+      "firstDate": "2025-04-07",
+      "lastDate": "2026-04-13",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-us-kids-ncba-kenya-invitational",
+      "label": "US Kids - NCBA Kenya Invitational",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265603",
+        "wagr-263433"
+      ],
+      "firstDate": "2025-01-04",
+      "lastDate": "2025-12-20",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-limuru-junior-open",
+      "label": "Limuru Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-259562",
+        "wagr-271277"
+      ],
+      "firstDate": "2025-08-04",
+      "lastDate": "2026-08-03",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-kabete-junior-open",
+      "label": "Kabete Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-256791",
+        "wagr-269151"
+      ],
+      "firstDate": "2025-04-14",
+      "lastDate": "2026-04-07",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-sigona-junior-open",
+      "label": "Sigona Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-231008",
+        "wagr-255104"
+      ],
+      "firstDate": "2024-12-16",
+      "lastDate": "2025-12-15",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-north-rift-junior-open",
+      "label": "North Rift Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-237288",
+        "wagr-254638"
+      ],
+      "firstDate": "2024-11-08",
+      "lastDate": "2025-11-14",
+      "editionsCount": 2
+    },
+    {
       "id": "wagr-pondok-indah-junior-golf-championship",
       "label": "Pondok Indah Junior Golf Championship",
       "sourceId": "wagr",
@@ -67294,30 +67851,6 @@
       ],
       "firstDate": "2024-08-09",
       "lastDate": "2025-08-08",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-ping-an-life-insurance-pilot-cup-golf-youth-elite-tournament",
-      "label": "Ping An Life Insurance Pilot Cup Golf Youth Elite Tournament",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273963",
-        "wagr-264823"
-      ],
-      "firstDate": "2025-08-08",
-      "lastDate": "2026-05-29",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-guangdong-junior-golf-tour-3",
-      "label": "Guangdong Junior Golf Tour #3",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269653",
-        "wagr-252522"
-      ],
-      "firstDate": "2024-05-18",
-      "lastDate": "2026-04-18",
       "editionsCount": 2
     },
     {
@@ -67417,6 +67950,30 @@
       "editionsCount": 2
     },
     {
+      "id": "wagr-santa-clara-masters",
+      "label": "Santa Clara Masters",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-277179",
+        "wagr-264952"
+      ],
+      "firstDate": "2025-12-06",
+      "lastDate": "2026-12-05",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-5-austrian-juniors-golf-tour",
+      "label": "5 Austrian Juniors Golf Tour",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234486",
+        "wagr-228021"
+      ],
+      "firstDate": "2023-07-08",
+      "lastDate": "2024-07-06",
+      "editionsCount": 2
+    },
+    {
       "id": "wagr-abierto-juvenil-guataparo-country-club",
       "label": "Abierto Juvenil Guataparo Country Club",
       "sourceId": "wagr",
@@ -67450,18 +68007,6 @@
       ],
       "firstDate": "2024-08-06",
       "lastDate": "2025-08-05",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-uswing-mojing-junior-world",
-      "label": "Uswing Mojing Junior World",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-258848",
-        "wagr-270704"
-      ],
-      "firstDate": "2025-07-08",
-      "lastDate": "2026-07-07",
       "editionsCount": 2
     },
     {
@@ -67513,51 +68058,63 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-abierto-elite-junior-tour",
-      "label": "Abierto Elite Junior Tour",
+      "id": "wagr-thailand-junior-championship-ajga-ips",
+      "label": "Thailand Junior Championship - AJGA IPS",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-266263",
-        "wagr-263163"
+        "wagr-264954",
+        "wagr-273855"
       ],
-      "firstDate": "2025-12-01",
-      "lastDate": "2026-11-30",
+      "firstDate": "2025-09-05",
+      "lastDate": "2026-08-14",
       "editionsCount": 2
     },
     {
-      "id": "wagr-golfaction",
-      "label": "GOLFACTION",
+      "id": "wagr-igu-jharkhand-state-junior-boys-golf-championship",
+      "label": "IGU Jharkhand State Junior Boys Golf Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-269555",
-        "wagr-229663"
+        "wagr-266302",
+        "wagr-263588"
       ],
-      "firstDate": "2023-09-08",
-      "lastDate": "2026-05-08",
+      "firstDate": "2025-11-11",
+      "lastDate": "2026-11-17",
       "editionsCount": 2
     },
     {
-      "id": "wagr-candy-hannemann-ajga-ips-junior-championship",
-      "label": "Candy Hannemann AJGA IPS Junior Championship",
+      "id": "wagr-seri-pak-desert-junior",
+      "label": "SERI PAK Desert Junior",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-260796",
-        "wagr-272176"
+        "wagr-270059",
+        "wagr-258032"
       ],
-      "firstDate": "2025-06-20",
-      "lastDate": "2026-06-05",
+      "firstDate": "2025-06-10",
+      "lastDate": "2026-06-09",
       "editionsCount": 2
     },
     {
-      "id": "wagr-golfaction-prince-of-wales-c-c",
-      "label": "GOLFACTION Prince of Wales C.C.",
+      "id": "wagr-igu-rajasthan-state-junior-boys-golf-championship",
+      "label": "IGU Rajasthan State Junior Boys Golf Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-257367",
-        "wagr-251719"
+        "wagr-273266",
+        "wagr-263589"
       ],
-      "firstDate": "2024-05-10",
-      "lastDate": "2025-05-09",
+      "firstDate": "2025-04-22",
+      "lastDate": "2026-04-14",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-ajga-preview-at-oakwing-presented-by-exlore-alexandria-pineville",
+      "label": "AJGA Preview at OakWing presented by Exlore Alexandria/Pineville",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268856",
+        "wagr-256373"
+      ],
+      "firstDate": "2025-03-27",
+      "lastDate": "2026-03-12",
       "editionsCount": 2
     },
     {
@@ -67573,30 +68130,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-emiliano-grillo-junior-open",
-      "label": "Emiliano Grillo Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255071",
-        "wagr-253949"
-      ],
-      "firstDate": "2024-12-12",
-      "lastDate": "2025-12-10",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-quito-junior-open",
-      "label": "Quito Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260468",
-        "wagr-253941"
-      ],
-      "firstDate": "2024-09-12",
-      "lastDate": "2025-10-09",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-mayakoba-invitational",
       "label": "Mayakoba Invitational",
       "sourceId": "wagr",
@@ -67606,102 +68139,6 @@
       ],
       "firstDate": "2023-04-20",
       "lastDate": "2024-05-10",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-faldo-series-kenya-championship",
-      "label": "Faldo Series - Kenya Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-275708",
-        "wagr-259933"
-      ],
-      "firstDate": "2025-05-31",
-      "lastDate": "2026-05-30",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-kenya-junior-stroke-play",
-      "label": "Kenya Junior Stroke Play",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269129",
-        "wagr-256746"
-      ],
-      "firstDate": "2025-04-07",
-      "lastDate": "2026-04-13",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-us-kids-ncba-kenya-invitational",
-      "label": "US Kids - NCBA Kenya Invitational",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-265603",
-        "wagr-263433"
-      ],
-      "firstDate": "2025-01-04",
-      "lastDate": "2025-12-20",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-limuru-junior-open",
-      "label": "Limuru Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259562",
-        "wagr-271277"
-      ],
-      "firstDate": "2025-08-04",
-      "lastDate": "2026-08-03",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-kabete-junior-open",
-      "label": "Kabete Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256791",
-        "wagr-269151"
-      ],
-      "firstDate": "2025-04-14",
-      "lastDate": "2026-04-07",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-sigona-junior-open",
-      "label": "Sigona Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-231008",
-        "wagr-255104"
-      ],
-      "firstDate": "2024-12-16",
-      "lastDate": "2025-12-15",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-north-rift-junior-open",
-      "label": "North Rift Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-237288",
-        "wagr-254638"
-      ],
-      "firstDate": "2024-11-08",
-      "lastDate": "2025-11-14",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-swedish-golf-team-invitational",
-      "label": "Swedish Golf Team Invitational",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268087",
-        "wagr-260843"
-      ],
-      "firstDate": "2025-10-04",
-      "lastDate": "2026-10-03",
       "editionsCount": 2
     },
     {
@@ -67825,66 +68262,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-igu-jharkhand-state-junior-boys-golf-championship",
-      "label": "IGU Jharkhand State Junior Boys Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-266302",
-        "wagr-263588"
-      ],
-      "firstDate": "2025-11-11",
-      "lastDate": "2026-11-17",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-seri-pak-desert-junior",
-      "label": "SERI PAK Desert Junior",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270059",
-        "wagr-258032"
-      ],
-      "firstDate": "2025-06-10",
-      "lastDate": "2026-06-09",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-igu-rajasthan-state-junior-boys-golf-championship",
-      "label": "IGU Rajasthan State Junior Boys Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273266",
-        "wagr-263589"
-      ],
-      "firstDate": "2025-04-22",
-      "lastDate": "2026-04-14",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-ajga-preview-at-oakwing-presented-by-exlore-alexandria-pineville",
-      "label": "AJGA Preview at OakWing presented by Exlore Alexandria/Pineville",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268856",
-        "wagr-256373"
-      ],
-      "firstDate": "2025-03-27",
-      "lastDate": "2026-03-12",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-thailand-junior-championship-ajga-ips",
-      "label": "Thailand Junior Championship - AJGA IPS",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-264954",
-        "wagr-273855"
-      ],
-      "firstDate": "2025-09-05",
-      "lastDate": "2026-08-14",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-fcg-fall-college-showcase",
       "label": "FCG Fall College Showcase",
       "sourceId": "wagr",
@@ -67894,18 +68271,6 @@
       ],
       "firstDate": "2025-11-24",
       "lastDate": "2026-11-23",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-junior-invitational",
-      "label": "Junior Invitational",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268808",
-        "wagr-256319"
-      ],
-      "firstDate": "2025-03-19",
-      "lastDate": "2026-03-11",
       "editionsCount": 2
     },
     {
@@ -68026,18 +68391,6 @@
       ],
       "firstDate": "2025-04-24",
       "lastDate": "2026-04-23",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-ajga-junior-at-rayburn-resort-presented-by-city-of-jasper",
-      "label": "AJGA Junior at Rayburn Resort presented by City of Jasper",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-262838",
-        "wagr-272877"
-      ],
-      "firstDate": "2025-03-27",
-      "lastDate": "2026-03-26",
       "editionsCount": 2
     },
     {
@@ -68278,18 +68631,6 @@
       ],
       "firstDate": "2022-03-17",
       "lastDate": "2023-03-15",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-ajga-albany-junior-presented-by-uhy",
-      "label": "AJGA Albany Junior presented by UHY",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271685",
-        "wagr-260116"
-      ],
-      "firstDate": "2025-08-19",
-      "lastDate": "2026-08-18",
       "editionsCount": 2
     },
     {
@@ -68545,30 +68886,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-54-junior-tour-by-visit-trelleborg-6",
-      "label": "54 Junior Tour by Visit Trelleborg #6",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273398",
-        "wagr-263847"
-      ],
-      "firstDate": "2025-10-11",
-      "lastDate": "2026-10-25",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-gaby-lopez-open",
-      "label": "Gaby Lopez Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-262023",
-        "wagr-272652"
-      ],
-      "firstDate": "2025-09-03",
-      "lastDate": "2026-08-04",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-jr-islands-championship",
       "label": "JR Islands Championship",
       "sourceId": "wagr",
@@ -68593,18 +68910,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-cjga-mizuno-national-junior-championship",
-      "label": "CJGA Mizuno National Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260109",
-        "wagr-271678"
-      ],
-      "firstDate": "2025-08-25",
-      "lastDate": "2026-08-18",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-boys-amateur-championship",
       "label": "Boys' Amateur Championship",
       "sourceId": "wagr",
@@ -68614,18 +68919,6 @@
       ],
       "firstDate": "2025-08-11",
       "lastDate": "2026-08-10",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-int-d-italia-u-16-trofeo-teodoro-soldati",
-      "label": "Int. D'Italia U 16 Trofeo Teodoro Soldati",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-235618",
-        "wagr-225632"
-      ],
-      "firstDate": "2023-08-29",
-      "lastDate": "2024-09-04",
       "editionsCount": 2
     },
     {
@@ -68806,42 +69099,6 @@
       ],
       "firstDate": "2025-06-13",
       "lastDate": "2026-06-12",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-campeonato-nacional-tour-elite-cc-manizales",
-      "label": "Campeonato Nacional Tour Elite CC Manizales",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-254811",
-        "wagr-252326"
-      ],
-      "firstDate": "2024-12-13",
-      "lastDate": "2025-12-04",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-guaymaral-junior-open",
-      "label": "Guaymaral Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-261025",
-        "wagr-253945"
-      ],
-      "firstDate": "2024-10-10",
-      "lastDate": "2025-06-12",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-campeonato-nacional-infantil-u16",
-      "label": "Campeonato Nacional Infantil (U16)",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-254263",
-        "wagr-254999"
-      ],
-      "firstDate": "2024-12-03",
-      "lastDate": "2025-12-17",
       "editionsCount": 2
     },
     {
@@ -69109,18 +69366,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-1er-torneo-nacional-de-menores-varones",
-      "label": "1er. Torneo Nacional de Menores - Varones",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256167",
-        "wagr-251559"
-      ],
-      "firstDate": "2024-03-08",
-      "lastDate": "2025-03-07",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-bangchak-champions-cup",
       "label": "Bangchak Champions Cup",
       "sourceId": "wagr",
@@ -69193,54 +69438,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-54-junior-tour-by-visit-trelleborg-4",
-      "label": "54 Junior Tour by Visit Trelleborg #4",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273396",
-        "wagr-263845"
-      ],
-      "firstDate": "2025-08-23",
-      "lastDate": "2026-09-12",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-svenska-juniortouren-div-1-4-stockholm",
-      "label": "Svenska Juniortouren Div 1 #4 Stockholm",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271088",
-        "wagr-259306"
-      ],
-      "firstDate": "2025-07-24",
-      "lastDate": "2026-07-30",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-54-junior-tour-by-visit-trelleborg-1",
-      "label": "54 Junior Tour by Visit Trelleborg #1",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273390",
-        "wagr-263839"
-      ],
-      "firstDate": "2025-04-12",
-      "lastDate": "2026-03-30",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-svartinge-junior-open",
-      "label": "Svartinge Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259128",
-        "wagr-252771"
-      ],
-      "firstDate": "2024-07-14",
-      "lastDate": "2025-07-28",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-54-junior-tour-by-visit-trelleborg-2",
       "label": "54 Junior Tour by Visit Trelleborg #2",
       "sourceId": "wagr",
@@ -69289,18 +69486,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-pan-arab-junior",
-      "label": "Pan Arab Junior",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272157",
-        "wagr-254299"
-      ],
-      "firstDate": "2024-09-23",
-      "lastDate": "2026-10-08",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-francine-saxton-trophy",
       "label": "Francine Saxton Trophy",
       "sourceId": "wagr",
@@ -69310,30 +69495,6 @@
       ],
       "firstDate": "2025-08-30",
       "lastDate": "2026-10-24",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-gira-junior-de-arrayanes-country-club",
-      "label": "Gira Junior de Arrayanes Country Club",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256719",
-        "wagr-232482"
-      ],
-      "firstDate": "2024-04-12",
-      "lastDate": "2025-06-06",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-gira-del-club-los-chillos",
-      "label": "Gira del Club Los Chillos",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-221990",
-        "wagr-73608"
-      ],
-      "firstDate": "2022-02-02",
-      "lastDate": "2023-10-20",
       "editionsCount": 2
     },
     {
@@ -69406,18 +69567,6 @@
       ],
       "firstDate": "2025-08-22",
       "lastDate": "2026-08-26",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-rak-amateur-world-junior-golf-championship",
-      "label": "RAK Amateur World Junior Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-230962",
-        "wagr-255035"
-      ],
-      "firstDate": "2024-12-13",
-      "lastDate": "2025-12-12",
       "editionsCount": 2
     },
     {
@@ -69541,42 +69690,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-cape-town-junior-championship",
-      "label": "Cape Town Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272239",
-        "wagr-260870"
-      ],
-      "firstDate": "2025-10-11",
-      "lastDate": "2026-10-03",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-nedbank-junior-challenge-championship",
-      "label": "Nedbank Junior Challenge Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269350",
-        "wagr-257075"
-      ],
-      "firstDate": "2025-07-21",
-      "lastDate": "2026-07-20",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-nomads-coastal-noom2-championship",
-      "label": "NOMADS Coastal NoOM2 Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270413",
-        "wagr-258482"
-      ],
-      "firstDate": "2025-06-30",
-      "lastDate": "2026-06-30",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-hes-rps-ranglistenturnier-jungen-1",
       "label": "HES/RPS-Ranglistenturnier Jungen 1",
       "sourceId": "wagr",
@@ -69610,54 +69723,6 @@
       ],
       "firstDate": "2025-07-10",
       "lastDate": "2026-07-10",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-nomads-south-african-boys-u17-stroke-play-championship",
-      "label": "NOMADS South African Boys U17 Stroke Play Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-258247",
-        "wagr-270224"
-      ],
-      "firstDate": "2025-07-09",
-      "lastDate": "2026-07-07",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-south-african-juniors-international",
-      "label": "South African Juniors International",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256131",
-        "wagr-231933"
-      ],
-      "firstDate": "2024-03-05",
-      "lastDate": "2025-03-04",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-dimension-data-unior-u19",
-      "label": "Dimension Data Unior U19",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-221764",
-        "wagr-236221"
-      ],
-      "firstDate": "2023-10-04",
-      "lastDate": "2024-09-25",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-junior-u19-inter-provincial",
-      "label": "Junior U19 Inter-Provincial",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-231007",
-        "wagr-221447"
-      ],
-      "firstDate": "2023-12-18",
-      "lastDate": "2024-12-16",
       "editionsCount": 2
     },
     {
@@ -69889,18 +69954,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-queensland-junior-amateur",
-      "label": "Queensland Junior Amateur",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-258445",
-        "wagr-234067"
-      ],
-      "firstDate": "2024-06-25",
-      "lastDate": "2025-07-01",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-jeju-governor-cup-junior-golf-championship",
       "label": "Jeju Governor Cup Junior Golf Championship",
       "sourceId": "wagr",
@@ -69910,18 +69963,6 @@
       ],
       "firstDate": "2023-08-08",
       "lastDate": "2025-08-05",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-campeonato-nacional-tour-elite-el-rodeo",
-      "label": "Campeonato Nacional Tour Elite El Rodeo",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256291",
-        "wagr-252314"
-      ],
-      "firstDate": "2024-03-15",
-      "lastDate": "2025-02-14",
       "editionsCount": 2
     },
     {
@@ -70102,18 +70143,6 @@
       ],
       "firstDate": "2023-08-14",
       "lastDate": "2024-08-20",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-5-austrian-juniors-golf-tour",
-      "label": "5 Austrian Juniors Golf Tour",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-228021",
-        "wagr-234486"
-      ],
-      "firstDate": "2023-07-08",
-      "lastDate": "2024-07-06",
       "editionsCount": 2
     },
     {
@@ -70438,18 +70467,6 @@
       ],
       "firstDate": "2024-12-16",
       "lastDate": "2025-12-08",
-      "editionsCount": 2
-    },
-    {
-      "id": "wagr-us-kids-united-arab-emirates-championship",
-      "label": "US Kids - United Arab Emirates Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255136",
-        "wagr-253685"
-      ],
-      "firstDate": "2024-12-17",
-      "lastDate": "2025-12-16",
       "editionsCount": 2
     },
     {
@@ -107776,6 +107793,897 @@
       "editionsCount": 1
     },
     {
+      "id": "wagr-faldo-junior-tour-australia-cromer-golf-club-concord-golf-club",
+      "label": "Faldo Junior Tour: Australia | Cromer Golf Club & Concord Golf Club",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-266496"
+      ],
+      "firstDate": "2026-12-14",
+      "lastDate": "2026-12-14",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-queensland-junior-boys-amateur",
+      "label": "Queensland Junior Boys Amateur",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270381"
+      ],
+      "firstDate": "2026-06-30",
+      "lastDate": "2026-06-30",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-a-c-t-week-of-golf",
+      "label": "A.C.T Week of Golf",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-255525"
+      ],
+      "firstDate": "2025-01-06",
+      "lastDate": "2025-01-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-uswing-sunglasses-junior-championship",
+      "label": "Uswing Sunglasses Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271108"
+      ],
+      "firstDate": "2026-07-26",
+      "lastDate": "2026-07-26",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-australian-junior-age-division-golf-championship",
+      "label": "Australian Junior Age Division Golf Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-274148"
+      ],
+      "firstDate": "2026-04-15",
+      "lastDate": "2026-04-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-shanghai-junior-golf-classic",
+      "label": "Shanghai Junior Golf Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-275262"
+      ],
+      "firstDate": "2026-12-12",
+      "lastDate": "2026-12-12",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-jiangsu-provincial-junior-golf-wagr-challenge-final",
+      "label": "Jiangsu Provincial Junior Golf WAGR Challenge Final",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-277210"
+      ],
+      "firstDate": "2026-12-05",
+      "lastDate": "2026-12-05",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-joan-harvey-memorial-championship",
+      "label": "Joan Harvey Memorial Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276106"
+      ],
+      "firstDate": "2026-10-02",
+      "lastDate": "2026-10-02",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-the-spin-sports-education-foundation-junior-championship",
+      "label": "The Spin Sports Education Foundation Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268232"
+      ],
+      "firstDate": "2026-07-27",
+      "lastDate": "2026-07-27",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-babygrande-california-classic",
+      "label": "Babygrande California Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273481"
+      ],
+      "firstDate": "2026-07-20",
+      "lastDate": "2026-07-20",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-k-j-choi-foundation-california-junior-championship",
+      "label": "K.J. Choi Foundation California Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270812"
+      ],
+      "firstDate": "2026-07-13",
+      "lastDate": "2026-07-13",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gjg-grand-final-by-gpa",
+      "label": "GJG Grand Final by GPA",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-266508"
+      ],
+      "firstDate": "2026-12-11",
+      "lastDate": "2026-12-11",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-svenska-juniortouren-div-1-6-skane",
+      "label": "Svenska Juniortouren Div 1 #6 Skane",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260413"
+      ],
+      "firstDate": "2025-09-06",
+      "lastDate": "2025-09-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-svenska-juniortouren-div-1-5-gastrike-halsinge",
+      "label": "Svenska Juniortouren Div 1 #5 Gastrike-Halsinge",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-259876"
+      ],
+      "firstDate": "2025-08-16",
+      "lastDate": "2025-08-16",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-svenska-juniortouren-div-1-3-v-rmland",
+      "label": "Svenska Juniortouren Div 1 #3 Värmland",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-258367"
+      ],
+      "firstDate": "2025-06-25",
+      "lastDate": "2025-06-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-svenska-juniortouren-div-1-1-blekinge",
+      "label": "Svenska Juniortouren Div 1 #1 Blekinge",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-257414"
+      ],
+      "firstDate": "2025-05-17",
+      "lastDate": "2025-05-17",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gjg-czech-juniors-classics",
+      "label": "GJG Czech Juniors Classics",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276281"
+      ],
+      "firstDate": "2026-08-25",
+      "lastDate": "2026-08-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-skga-junior-tour-iv",
+      "label": "SKGA Junior Tour IV",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-225737"
+      ],
+      "firstDate": "2023-10-07",
+      "lastDate": "2023-10-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-morava-cup-junior-wagr-championship-sponsored-by-generalist-capital",
+      "label": "Morava Cup  - Junior WAGR Championship sponsored by Generalist Capital",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-229430"
+      ],
+      "firstDate": "2023-07-30",
+      "lastDate": "2023-07-30",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-nxxt-faldo-img-academy-florida-challenge",
+      "label": "NXXT Faldo IMG Academy Florida Challenge",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-277325"
+      ],
+      "firstDate": "2026-12-11",
+      "lastDate": "2026-12-11",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-nxxt-faldo-florida-open-at-santa-lucia",
+      "label": "NXXT Faldo Florida Open at Santa Lucia",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276617"
+      ],
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-10-24",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-jordan-junior-open",
+      "label": "Jordan Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-251761"
+      ],
+      "firstDate": "2024-05-09",
+      "lastDate": "2024-05-09",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-vii-campeonato-nacional-copa-mariajo-uribe",
+      "label": "VII Campeonato Nacional Copa Mariajo Uribe",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271619"
+      ],
+      "firstDate": "2026-08-21",
+      "lastDate": "2026-08-21",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-juegos-suramericanos-de-la-juventud",
+      "label": "Juegos Suramericanos de la Juventud",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276167"
+      ],
+      "firstDate": "2026-04-21",
+      "lastDate": "2026-04-21",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-juegos-panamericanos-junior",
+      "label": "Juegos Panamericanos Junior",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265400"
+      ],
+      "firstDate": "2025-08-21",
+      "lastDate": "2025-08-21",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-copa-amistad-colombia-panama",
+      "label": "Copa Amistad Colombia Panama",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-263823"
+      ],
+      "firstDate": "2025-05-22",
+      "lastDate": "2025-05-22",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-campeonato-nacional-copa-costa-atlantica",
+      "label": "Campeonato Nacional Copa Costa Atlantica",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-263817"
+      ],
+      "firstDate": "2025-01-31",
+      "lastDate": "2025-01-31",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-copa-amistad-pr-panama-y-colombia",
+      "label": "Copa Amistad PR,Panama y Colombia",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-254469"
+      ],
+      "firstDate": "2024-10-17",
+      "lastDate": "2024-10-17",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-campeonato-sudamericano-pre-juvenil-de-golf",
+      "label": "Campeonato Sudamericano Pre-Juvenil de Golf",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-254170"
+      ],
+      "firstDate": "2024-09-25",
+      "lastDate": "2024-09-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-3a-etapa-gira-infantil-juvenil-agvm-26-27",
+      "label": "3a Etapa Gira Infantil Juvenil AGVM 26-27",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276631"
+      ],
+      "firstDate": "2026-12-11",
+      "lastDate": "2026-12-11",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-copa-san-luis-potosi",
+      "label": "Copa San Luis Potosi",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276671"
+      ],
+      "firstDate": "2026-11-20",
+      "lastDate": "2026-11-20",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-1a-etapa-gira-infantil-juvenil-agvm-26-27",
+      "label": "1a Etapa Gira Infantil Juvenil AGVM 26-27",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276629"
+      ],
+      "firstDate": "2026-10-09",
+      "lastDate": "2026-10-09",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-xvi-copa-centro",
+      "label": "XVI Copa Centro",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272064"
+      ],
+      "firstDate": "2026-09-25",
+      "lastDate": "2026-09-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-pacificlinks-korea-junior-championship",
+      "label": "PacificLinks Korea Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276473"
+      ],
+      "firstDate": "2026-08-25",
+      "lastDate": "2026-08-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-kevin-harvick-foundation-junior-championship-presented-by-uswing-sunglasses",
+      "label": "Kevin Harvick Foundation Junior Championship presented by Uswing Sunglasses",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271324"
+      ],
+      "firstDate": "2026-08-04",
+      "lastDate": "2026-08-04",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-copa-jose-de-jesus-rodriguez",
+      "label": "Copa Jose de Jesus Rodriguez",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-275745"
+      ],
+      "firstDate": "2026-05-15",
+      "lastDate": "2026-05-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-vi-copa-norte",
+      "label": "VI Copa Norte",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-263698"
+      ],
+      "firstDate": "2026-05-01",
+      "lastDate": "2026-05-01",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-lxv-campeonato-nacional-interzonas-lorena-ochoa",
+      "label": "LXV Campeonato Nacional Interzonas Lorena Ochoa",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-268939"
+      ],
+      "firstDate": "2026-03-30",
+      "lastDate": "2026-03-30",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-xviii-copa-yucatan-isabella-fierro",
+      "label": "XVIII Copa Yucatan Isabella Fierro",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273070"
+      ],
+      "firstDate": "2026-01-31",
+      "lastDate": "2026-01-31",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-copa-bobby-diaz",
+      "label": "Copa Bobby Diaz",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265257"
+      ],
+      "firstDate": "2025-11-21",
+      "lastDate": "2025-11-21",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-abraham-ancer-junior-open",
+      "label": "Abraham Ancer Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265699"
+      ],
+      "firstDate": "2025-11-07",
+      "lastDate": "2025-11-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-xv-copa-zona-centro",
+      "label": "XV Copa Zona Centro",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260653"
+      ],
+      "firstDate": "2025-09-26",
+      "lastDate": "2025-09-26",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-vaughn-taylor-championship",
+      "label": "Vaughn Taylor Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270071"
+      ],
+      "firstDate": "2026-06-15",
+      "lastDate": "2026-06-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-ajga-junior-at-the-mission-club",
+      "label": "AJGA Junior at The Mission Club",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-274370"
+      ],
+      "firstDate": "2026-04-23",
+      "lastDate": "2026-04-23",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-etapa-2-sur-campestre-cocoyoc",
+      "label": "Etapa 2 Sur Campestre Cocoyoc",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-261284"
+      ],
+      "firstDate": "2025-10-24",
+      "lastDate": "2025-10-24",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-ntt-data-unior-u19-championship",
+      "label": "NTT Data Unior U19 Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272126"
+      ],
+      "firstDate": "2026-09-28",
+      "lastDate": "2026-09-28",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-junior-u19-inter-provincial-tournament",
+      "label": "Junior U19 Inter-Provincial Tournament",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-255103"
+      ],
+      "firstDate": "2025-12-15",
+      "lastDate": "2025-12-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-dimension-data-unior-u19-championship",
+      "label": "Dimension Data Unior U19 Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260725"
+      ],
+      "firstDate": "2025-10-06",
+      "lastDate": "2025-10-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-r-a-junior-open",
+      "label": "R&A Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-237138"
+      ],
+      "firstDate": "2024-07-15",
+      "lastDate": "2024-07-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-esca-junior-open",
+      "label": "ESCA Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-276646"
+      ],
+      "firstDate": "2026-09-19",
+      "lastDate": "2026-09-19",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-iii-yacht-club-ajga-junior-invitational",
+      "label": "III Yacht Club AJGA Junior Invitational",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271274"
+      ],
+      "firstDate": "2026-08-28",
+      "lastDate": "2026-08-28",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-felipe-aguilar-open-ajga",
+      "label": "Felipe Aguilar Open (AJGA)",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-264112"
+      ],
+      "firstDate": "2025-10-30",
+      "lastDate": "2025-10-30",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-campeonato-argentino-de-juveniles",
+      "label": "Campeonato Argentino de Juveniles",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272207"
+      ],
+      "firstDate": "2026-10-30",
+      "lastDate": "2026-10-30",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-4to-torneo-nacional-de-juveniles",
+      "label": "4to Torneo Nacional de Juveniles",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271420"
+      ],
+      "firstDate": "2026-09-11",
+      "lastDate": "2026-09-11",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-3er-torneo-nacional-de-juveniles-y-prejuveniles",
+      "label": "3er Torneo Nacional de Juveniles y Prejuveniles",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-275676"
+      ],
+      "firstDate": "2026-08-07",
+      "lastDate": "2026-08-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-2do-torneo-nacional-de-juveniles-y-prejuveniles",
+      "label": "2do. Torneo Nacional de Juveniles y Prejuveniles",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273076"
+      ],
+      "firstDate": "2026-05-15",
+      "lastDate": "2026-05-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-viii-abierto-del-paraguay-juvenil-copa-jorge-murdoch",
+      "label": "VIII Abierto del Paraguay Juvenil - Copa Jorge Murdoch",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269435"
+      ],
+      "firstDate": "2026-04-30",
+      "lastDate": "2026-04-30",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gran-premio-de-menores-haras-santa-maria",
+      "label": "Gran Premio de Menores Haras Santa Maria",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-274994"
+      ],
+      "firstDate": "2026-03-20",
+      "lastDate": "2026-03-20",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-1er-torneo-nacional-de-juveniles-y-prejuveniles",
+      "label": "1er Torneo Nacional de Juveniles y Prejuveniles",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-274996"
+      ],
+      "firstDate": "2026-03-13",
+      "lastDate": "2026-03-13",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-xx-torneo-internacional-de-menores",
+      "label": "XX Torneo Internacional de Menores",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-274313"
+      ],
+      "firstDate": "2026-01-28",
+      "lastDate": "2026-01-28",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-campeonato-argentino-de-menores-de-15-anos",
+      "label": "Campeonato Argentino de Menores de 15 Anos",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-260922"
+      ],
+      "firstDate": "2025-10-03",
+      "lastDate": "2025-10-03",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-1er-torneo-nacional-de-menores-de-15-a-os",
+      "label": "1er. Torneo Nacional de Menores de 15 Años",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-263186"
+      ],
+      "firstDate": "2025-03-07",
+      "lastDate": "2025-03-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-copa-alianza-del-pacifico",
+      "label": "Copa Alianza del Pacifico",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-274315"
+      ],
+      "firstDate": "2026-02-03",
+      "lastDate": "2026-02-03",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-ii-torneo-yacht-golf-club-junior-invitational",
+      "label": "II TORNEO YACHT & GOLF CLUB JUNIOR INVITATIONAL",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-259554"
+      ],
+      "firstDate": "2025-08-29",
+      "lastDate": "2025-08-29",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-2do-torneo-nacional-de-menores",
+      "label": "2do. Torneo Nacional de Menores",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-263188"
+      ],
+      "firstDate": "2025-05-09",
+      "lastDate": "2025-05-09",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-copa-enrique-santos-cordova",
+      "label": "Copa Enrique Santos Cordova",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272484"
+      ],
+      "firstDate": "2026-10-22",
+      "lastDate": "2026-10-22",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-xv-campeonato-nacional-juvenil",
+      "label": "XV Campeonato Nacional Juvenil",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265972"
+      ],
+      "firstDate": "2026-01-16",
+      "lastDate": "2026-01-16",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-youth-national-championship",
+      "label": "Youth National Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-263985"
+      ],
+      "firstDate": "2025-02-14",
+      "lastDate": "2025-02-14",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gira-junior-del-guayaquil-country-club",
+      "label": "Gira Junior del Guayaquil Country Club",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-230788"
+      ],
+      "firstDate": "2024-11-15",
+      "lastDate": "2024-11-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gira-junior-del-club-los-chillos",
+      "label": "Gira Junior del Club Los Chillos",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-236476"
+      ],
+      "firstDate": "2024-10-11",
+      "lastDate": "2024-10-11",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gira-junior-del-quito-tenis-y-golf-club",
+      "label": "Gira Junior del Quito Tenis y Golf Club",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-231633"
+      ],
+      "firstDate": "2024-09-06",
+      "lastDate": "2024-09-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gira-junior-del-cuenca-tenis-y-golf-club-y-clasificatorio-al-sudamericano-prejuveni",
+      "label": "Gira Junior del Cuenca Tenis y Golf Club y Clasificatorio al Sudamericano Prejuveni",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-253150"
+      ],
+      "firstDate": "2024-06-07",
+      "lastDate": "2024-06-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gira-junior-de-montecristi-golf-resort-villas",
+      "label": "Gira Junior de Montecristi Golf Resort & Villas",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-252141"
+      ],
+      "firstDate": "2024-03-01",
+      "lastDate": "2024-03-01",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gira-junior-de-los-cerros-club-de-golf-y-clasificatorio-sudamericano-juvenil",
+      "label": "Gira Junior de Los Cerros Club de Golf y Clasificatorio Sudamericano Juvenil",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-235694"
+      ],
+      "firstDate": "2024-01-26",
+      "lastDate": "2024-01-26",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gira-del-guayaquil-country-club",
+      "label": "Gira del Guayaquil Country Club",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-227325"
+      ],
+      "firstDate": "2023-11-24",
+      "lastDate": "2023-11-24",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-jim-ferree-junior-championship",
+      "label": "Jim Ferree Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270826"
+      ],
+      "firstDate": "2026-07-06",
+      "lastDate": "2026-07-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-perth-international-junior-open",
+      "label": "Perth International Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-275576"
+      ],
+      "firstDate": "2026-12-07",
+      "lastDate": "2026-12-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-junior-tour-of-wa-araluen",
+      "label": "Junior Tour of WA - Araluen",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-267869"
+      ],
+      "firstDate": "2026-10-05",
+      "lastDate": "2026-10-05",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-royal-junior-stroke-play-championship",
+      "label": "Royal Junior Stroke Play Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-265975"
+      ],
+      "firstDate": "2026-12-07",
+      "lastDate": "2026-12-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-all-africa-junior-golf-team-championship-aajgtc",
+      "label": "All Africa Junior Golf Team Championship (AAJGTC)",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-275097"
+      ],
+      "firstDate": "2026-03-24",
+      "lastDate": "2026-03-24",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-mandiri-ciputra-golfpreneur-junior-world-championship",
+      "label": "Mandiri Ciputra Golfpreneur Junior World Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-257977"
+      ],
+      "firstDate": "2025-06-10",
+      "lastDate": "2025-06-10",
+      "editionsCount": 1
+    },
+    {
       "id": "wagr-sjdt-international-series-asian-junior-masters-qualifier",
       "label": "SJDT International Series  - Asian Junior Masters Qualifier",
       "sourceId": "wagr",
@@ -107864,61 +108772,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-jiangsu-provincial-junior-golf-wagr-challenge-final",
-      "label": "Jiangsu Provincial Junior Golf WAGR Challenge Final",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-277210"
-      ],
-      "firstDate": "2026-12-05",
-      "lastDate": "2026-12-05",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-joan-harvey-memorial-championship",
-      "label": "Joan Harvey Memorial Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-276106"
-      ],
-      "firstDate": "2026-10-02",
-      "lastDate": "2026-10-02",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-the-spin-sports-education-foundation-junior-championship",
-      "label": "The Spin Sports Education Foundation Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268232"
-      ],
-      "firstDate": "2026-07-27",
-      "lastDate": "2026-07-27",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-babygrande-california-classic",
-      "label": "Babygrande California Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273481"
-      ],
-      "firstDate": "2026-07-20",
-      "lastDate": "2026-07-20",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-k-j-choi-foundation-california-junior-championship",
-      "label": "K.J. Choi Foundation California Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270812"
-      ],
-      "firstDate": "2026-07-13",
-      "lastDate": "2026-07-13",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-dreamchasers-junior-challenge-iii",
       "label": "DreamChasers Junior Challenge III",
       "sourceId": "wagr",
@@ -107974,17 +108827,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-mandiri-ciputra-golfpreneur-junior-world-championship",
-      "label": "Mandiri Ciputra Golfpreneur Junior World Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-257977"
-      ],
-      "firstDate": "2025-06-10",
-      "lastDate": "2025-06-10",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-jat-nb3-elite-series-5",
       "label": "JAT-NB3 ELITE SERIES #5",
       "sourceId": "wagr",
@@ -108029,17 +108871,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-r-a-junior-open",
-      "label": "R&A Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-237138"
-      ],
-      "firstDate": "2024-07-15",
-      "lastDate": "2024-07-15",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-manitoba-junior-championship",
       "label": "Manitoba Junior Championship",
       "sourceId": "wagr",
@@ -108070,6 +108901,28 @@
       ],
       "firstDate": "2022-11-25",
       "lastDate": "2022-11-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-fjt-austria-championship",
+      "label": "FJT - Austria Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-262389"
+      ],
+      "firstDate": "2025-09-12",
+      "lastDate": "2025-09-12",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-triple-a-championship",
+      "label": "Triple A Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-230828"
+      ],
+      "firstDate": "2024-10-23",
+      "lastDate": "2024-10-23",
       "editionsCount": 1
     },
     {
@@ -108205,36 +109058,157 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-iii-yacht-club-ajga-junior-invitational",
-      "label": "III Yacht Club AJGA Junior Invitational",
+      "id": "wagr-ajga-x-tommy-fleetwood-international-pathway-series",
+      "label": "AJGA x Tommy Fleetwood International Pathway Series",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-271274"
+        "wagr-272421"
       ],
-      "firstDate": "2026-08-28",
-      "lastDate": "2026-08-28",
+      "firstDate": "2026-10-14",
+      "lastDate": "2026-10-14",
       "editionsCount": 1
     },
     {
-      "id": "wagr-juegos-suramericanos-de-la-juventud",
-      "label": "Juegos Suramericanos de la Juventud",
+      "id": "wagr-greens-to-glory-elite-tournament-2",
+      "label": "GREENS TO GLORY ELITE TOURNAMENT #2",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-276167"
+        "wagr-272900"
       ],
-      "firstDate": "2026-04-21",
-      "lastDate": "2026-04-21",
+      "firstDate": "2026-01-07",
+      "lastDate": "2026-01-07",
       "editionsCount": 1
     },
     {
-      "id": "wagr-felipe-aguilar-open-ajga",
-      "label": "Felipe Aguilar Open (AJGA)",
+      "id": "wagr-ncr-cup-21st-junior-golf-tournament",
+      "label": "NCR CUP - 21st Junior Golf Tournament",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-264112"
+        "wagr-264907"
       ],
-      "firstDate": "2025-10-30",
-      "lastDate": "2025-10-30",
+      "firstDate": "2025-08-06",
+      "lastDate": "2025-08-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-16th-faldo-series-asia-grand-final",
+      "label": "16th Faldo Series Asia Grand Final",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-256971"
+      ],
+      "firstDate": "2025-04-23",
+      "lastDate": "2025-04-23",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-4th-selangor-international-junior-championship",
+      "label": "4th Selangor International Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-263514"
+      ],
+      "firstDate": "2025-01-16",
+      "lastDate": "2025-01-16",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-greens-to-glory-elite-tournament-1",
+      "label": "GREENS TO GLORY ELITE TOURNAMENT #1",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-262875"
+      ],
+      "firstDate": "2025-01-08",
+      "lastDate": "2025-01-08",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-igu-western-india-junior-boys",
+      "label": "IGU Western India Junior Boys",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272374"
+      ],
+      "firstDate": "2026-10-06",
+      "lastDate": "2026-10-06",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-us-kids-indian-championship",
+      "label": "US Kids - Indian Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-255013"
+      ],
+      "firstDate": "2025-12-17",
+      "lastDate": "2025-12-17",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-visit-fresno-county-junior-championship",
+      "label": "Visit Fresno County Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270426"
+      ],
+      "firstDate": "2026-06-22",
+      "lastDate": "2026-06-22",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-shubhankar-sharma-all-india-junior-invitational-tour-championship",
+      "label": "Shubhankar Sharma All India Junior Invitational - Tour Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-254344"
+      ],
+      "firstDate": "2024-12-18",
+      "lastDate": "2024-12-18",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-junior-asian-tour-1",
+      "label": "Junior Asian Tour #1",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-272775"
+      ],
+      "firstDate": "2026-03-27",
+      "lastDate": "2026-03-27",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-gps-junior-tour-2",
+      "label": "GPS JUNIOR TOUR #2",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-273509"
+      ],
+      "firstDate": "2026-03-20",
+      "lastDate": "2026-03-20",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-coast-junior-open",
+      "label": "Coast Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-255266"
+      ],
+      "firstDate": "2025-04-25",
+      "lastDate": "2025-04-25",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-western-junior-open",
+      "label": "Western Junior Open",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-230916"
+      ],
+      "firstDate": "2024-11-29",
+      "lastDate": "2024-11-29",
       "editionsCount": 1
     },
     {
@@ -108246,39 +109220,6 @@
       ],
       "firstDate": "2026-06-08",
       "lastDate": "2026-06-08",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-copa-alianza-del-pacifico",
-      "label": "Copa Alianza del Pacifico",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-274315"
-      ],
-      "firstDate": "2026-02-03",
-      "lastDate": "2026-02-03",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-xx-torneo-internacional-de-menores",
-      "label": "XX Torneo Internacional de Menores",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-274313"
-      ],
-      "firstDate": "2026-01-28",
-      "lastDate": "2026-01-28",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-ii-torneo-yacht-golf-club-junior-invitational",
-      "label": "II TORNEO YACHT & GOLF CLUB JUNIOR INVITATIONAL",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259554"
-      ],
-      "firstDate": "2025-08-29",
-      "lastDate": "2025-08-29",
       "editionsCount": 1
     },
     {
@@ -108304,28 +109245,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-juegos-panamericanos-junior",
-      "label": "Juegos Panamericanos Junior",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-265400"
-      ],
-      "firstDate": "2025-08-21",
-      "lastDate": "2025-08-21",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-2do-torneo-nacional-de-menores",
-      "label": "2do. Torneo Nacional de Menores",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-263188"
-      ],
-      "firstDate": "2025-05-09",
-      "lastDate": "2025-05-09",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-campeonato-nacional-juvenil-y-pre-juvenil",
       "label": "Campeonato Nacional Juvenil Y Pre Juvenil",
       "sourceId": "wagr",
@@ -108345,28 +109264,6 @@
       ],
       "firstDate": "2026-06-05",
       "lastDate": "2026-06-05",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-copa-enrique-santos-cordova",
-      "label": "Copa Enrique Santos Cordova",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272484"
-      ],
-      "firstDate": "2026-10-22",
-      "lastDate": "2026-10-22",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-viii-abierto-del-paraguay-juvenil-copa-jorge-murdoch",
-      "label": "VIII Abierto del Paraguay Juvenil - Copa Jorge Murdoch",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269435"
-      ],
-      "firstDate": "2026-04-30",
-      "lastDate": "2026-04-30",
       "editionsCount": 1
     },
     {
@@ -108411,28 +109308,6 @@
       ],
       "firstDate": "2026-08-13",
       "lastDate": "2026-08-13",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-esca-junior-open",
-      "label": "ESCA Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-276646"
-      ],
-      "firstDate": "2026-09-19",
-      "lastDate": "2026-09-19",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-all-africa-junior-golf-team-championship-aajgtc",
-      "label": "All Africa Junior Golf Team Championship (AAJGTC)",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-275097"
-      ],
-      "firstDate": "2026-03-24",
-      "lastDate": "2026-03-24",
       "editionsCount": 1
     },
     {
@@ -108730,116 +109605,6 @@
       ],
       "firstDate": "2026-01-24",
       "lastDate": "2026-01-24",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-igu-western-india-junior-boys",
-      "label": "IGU Western India Junior Boys",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272374"
-      ],
-      "firstDate": "2026-10-06",
-      "lastDate": "2026-10-06",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-greens-to-glory-elite-tournament-2",
-      "label": "GREENS TO GLORY ELITE TOURNAMENT #2",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272900"
-      ],
-      "firstDate": "2026-01-07",
-      "lastDate": "2026-01-07",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-us-kids-indian-championship",
-      "label": "US Kids - Indian Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255013"
-      ],
-      "firstDate": "2025-12-17",
-      "lastDate": "2025-12-17",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-visit-fresno-county-junior-championship",
-      "label": "Visit Fresno County Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270426"
-      ],
-      "firstDate": "2026-06-22",
-      "lastDate": "2026-06-22",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-ncr-cup-21st-junior-golf-tournament",
-      "label": "NCR CUP - 21st Junior Golf Tournament",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-264907"
-      ],
-      "firstDate": "2025-08-06",
-      "lastDate": "2025-08-06",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-shubhankar-sharma-all-india-junior-invitational-tour-championship",
-      "label": "Shubhankar Sharma All India Junior Invitational - Tour Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-254344"
-      ],
-      "firstDate": "2024-12-18",
-      "lastDate": "2024-12-18",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-junior-asian-tour-1",
-      "label": "Junior Asian Tour #1",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272775"
-      ],
-      "firstDate": "2026-03-27",
-      "lastDate": "2026-03-27",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gps-junior-tour-2",
-      "label": "GPS JUNIOR TOUR #2",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273509"
-      ],
-      "firstDate": "2026-03-20",
-      "lastDate": "2026-03-20",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-coast-junior-open",
-      "label": "Coast Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255266"
-      ],
-      "firstDate": "2025-04-25",
-      "lastDate": "2025-04-25",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-western-junior-open",
-      "label": "Western Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-230916"
-      ],
-      "firstDate": "2024-11-29",
-      "lastDate": "2024-11-29",
       "editionsCount": 1
     },
     {
@@ -109756,17 +110521,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-fjt-austria-championship",
-      "label": "FJT - Austria Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-262389"
-      ],
-      "firstDate": "2025-09-12",
-      "lastDate": "2025-09-12",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-svenska-juniortouren-div-2-4-skane",
       "label": "Svenska Juniortouren Div 2 #4 Skane",
       "sourceId": "wagr",
@@ -109841,138 +110595,6 @@
       ],
       "firstDate": "2024-08-03",
       "lastDate": "2024-08-03",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-copa-san-luis-potosi",
-      "label": "Copa San Luis Potosi",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-276671"
-      ],
-      "firstDate": "2026-11-20",
-      "lastDate": "2026-11-20",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-1a-etapa-gira-infantil-juvenil-agvm-26-27",
-      "label": "1a Etapa Gira Infantil Juvenil AGVM 26-27",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-276629"
-      ],
-      "firstDate": "2026-10-09",
-      "lastDate": "2026-10-09",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-xvi-copa-centro",
-      "label": "XVI Copa Centro",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272064"
-      ],
-      "firstDate": "2026-09-25",
-      "lastDate": "2026-09-25",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-pacificlinks-korea-junior-championship",
-      "label": "PacificLinks Korea Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-276473"
-      ],
-      "firstDate": "2026-08-25",
-      "lastDate": "2026-08-25",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-kevin-harvick-foundation-junior-championship-presented-by-uswing-sunglasses",
-      "label": "Kevin Harvick Foundation Junior Championship presented by Uswing Sunglasses",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271324"
-      ],
-      "firstDate": "2026-08-04",
-      "lastDate": "2026-08-04",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-copa-jose-de-jesus-rodriguez",
-      "label": "Copa Jose de Jesus Rodriguez",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-275745"
-      ],
-      "firstDate": "2026-05-15",
-      "lastDate": "2026-05-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-vi-copa-norte",
-      "label": "VI Copa Norte",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-263698"
-      ],
-      "firstDate": "2026-05-01",
-      "lastDate": "2026-05-01",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-lxv-campeonato-nacional-interzonas-lorena-ochoa",
-      "label": "LXV Campeonato Nacional Interzonas Lorena Ochoa",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-268939"
-      ],
-      "firstDate": "2026-03-30",
-      "lastDate": "2026-03-30",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-xviii-copa-yucatan-isabella-fierro",
-      "label": "XVIII Copa Yucatan Isabella Fierro",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273070"
-      ],
-      "firstDate": "2026-01-31",
-      "lastDate": "2026-01-31",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-copa-bobby-diaz",
-      "label": "Copa Bobby Diaz",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-265257"
-      ],
-      "firstDate": "2025-11-21",
-      "lastDate": "2025-11-21",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-abraham-ancer-junior-open",
-      "label": "Abraham Ancer Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-265699"
-      ],
-      "firstDate": "2025-11-07",
-      "lastDate": "2025-11-07",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-xv-copa-zona-centro",
-      "label": "XV Copa Zona Centro",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260653"
-      ],
-      "firstDate": "2025-09-26",
-      "lastDate": "2025-09-26",
       "editionsCount": 1
     },
     {
@@ -110295,50 +110917,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-vaughn-taylor-championship",
-      "label": "Vaughn Taylor Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270071"
-      ],
-      "firstDate": "2026-06-15",
-      "lastDate": "2026-06-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-ajga-junior-at-the-mission-club",
-      "label": "AJGA Junior at The Mission Club",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-274370"
-      ],
-      "firstDate": "2026-04-23",
-      "lastDate": "2026-04-23",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-etapa-2-sur-campestre-cocoyoc",
-      "label": "Etapa 2 Sur Campestre Cocoyoc",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-261284"
-      ],
-      "firstDate": "2025-10-24",
-      "lastDate": "2025-10-24",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-jim-ferree-junior-championship",
-      "label": "Jim Ferree Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270826"
-      ],
-      "firstDate": "2026-07-06",
-      "lastDate": "2026-07-06",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-9zero-foundation-invitational",
       "label": "9Zero Foundation Invitational",
       "sourceId": "wagr",
@@ -110446,17 +111024,6 @@
       ],
       "firstDate": "2024-04-25",
       "lastDate": "2024-04-25",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-ajga-x-tommy-fleetwood-international-pathway-series",
-      "label": "AJGA x Tommy Fleetwood International Pathway Series",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272421"
-      ],
-      "firstDate": "2026-10-14",
-      "lastDate": "2026-10-14",
       "editionsCount": 1
     },
     {
@@ -110581,17 +111148,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-16th-faldo-series-asia-grand-final",
-      "label": "16th Faldo Series Asia Grand Final",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-256971"
-      ],
-      "firstDate": "2025-04-23",
-      "lastDate": "2025-04-23",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-vga-junior-tour-1st-leg",
       "label": "VGA Junior Tour 1st Leg",
       "sourceId": "wagr",
@@ -110611,17 +111167,6 @@
       ],
       "firstDate": "2025-02-15",
       "lastDate": "2025-02-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-4th-selangor-international-junior-championship",
-      "label": "4th Selangor International Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-263514"
-      ],
-      "firstDate": "2025-01-16",
-      "lastDate": "2025-01-16",
       "editionsCount": 1
     },
     {
@@ -110977,17 +111522,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-vii-campeonato-nacional-copa-mariajo-uribe",
-      "label": "VII Campeonato Nacional Copa Mariajo Uribe",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271619"
-      ],
-      "firstDate": "2026-08-21",
-      "lastDate": "2026-08-21",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-first-stop-of-the-elite-tour-junior-division",
       "label": "First Stop of the Elite Tour - Junior Division",
       "sourceId": "wagr",
@@ -111007,28 +111541,6 @@
       ],
       "firstDate": "2026-07-31",
       "lastDate": "2026-07-31",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-copa-amistad-colombia-panama",
-      "label": "Copa Amistad Colombia Panama",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-263823"
-      ],
-      "firstDate": "2025-05-22",
-      "lastDate": "2025-05-22",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-campeonato-nacional-copa-costa-atlantica",
-      "label": "Campeonato Nacional Copa Costa Atlantica",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-263817"
-      ],
-      "firstDate": "2025-01-31",
-      "lastDate": "2025-01-31",
       "editionsCount": 1
     },
     {
@@ -111351,17 +111863,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-copa-amistad-pr-panama-y-colombia",
-      "label": "Copa Amistad PR,Panama y Colombia",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-254469"
-      ],
-      "firstDate": "2024-10-17",
-      "lastDate": "2024-10-17",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-ijgt-wagr-1-championship",
       "label": "IJGT WAGR #1 Championship",
       "sourceId": "wagr",
@@ -111425,17 +111926,6 @@
       ],
       "firstDate": "2025-07-21",
       "lastDate": "2025-07-21",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-uswing-sunglasses-junior-championship",
-      "label": "Uswing Sunglasses Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271108"
-      ],
-      "firstDate": "2026-07-26",
-      "lastDate": "2026-07-26",
       "editionsCount": 1
     },
     {
@@ -111714,17 +112204,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-gjg-czech-juniors-classics",
-      "label": "GJG Czech Juniors Classics",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-276281"
-      ],
-      "firstDate": "2026-08-25",
-      "lastDate": "2026-08-25",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-faldo-junior-tour-austria-golf-club-dilly",
       "label": "Faldo Junior Tour: Austria - Golf Club Dilly",
       "sourceId": "wagr",
@@ -111733,94 +112212,6 @@
       ],
       "firstDate": "2026-09-18",
       "lastDate": "2026-09-18",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-campeonato-argentino-de-juveniles",
-      "label": "Campeonato Argentino de Juveniles",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272207"
-      ],
-      "firstDate": "2026-10-30",
-      "lastDate": "2026-10-30",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-4to-torneo-nacional-de-juveniles",
-      "label": "4to Torneo Nacional de Juveniles",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271420"
-      ],
-      "firstDate": "2026-09-11",
-      "lastDate": "2026-09-11",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-3er-torneo-nacional-de-juveniles-y-prejuveniles",
-      "label": "3er Torneo Nacional de Juveniles y Prejuveniles",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-275676"
-      ],
-      "firstDate": "2026-08-07",
-      "lastDate": "2026-08-07",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-2do-torneo-nacional-de-juveniles-y-prejuveniles",
-      "label": "2do. Torneo Nacional de Juveniles y Prejuveniles",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-273076"
-      ],
-      "firstDate": "2026-05-15",
-      "lastDate": "2026-05-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-1er-torneo-nacional-de-juveniles-y-prejuveniles",
-      "label": "1er Torneo Nacional de Juveniles y Prejuveniles",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-274996"
-      ],
-      "firstDate": "2026-03-13",
-      "lastDate": "2026-03-13",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gran-premio-de-menores-haras-santa-maria",
-      "label": "Gran Premio de Menores Haras Santa Maria",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-274994"
-      ],
-      "firstDate": "2026-03-20",
-      "lastDate": "2026-03-20",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-campeonato-argentino-de-menores-de-15-anos",
-      "label": "Campeonato Argentino de Menores de 15 Anos",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260922"
-      ],
-      "firstDate": "2025-10-03",
-      "lastDate": "2025-10-03",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-1er-torneo-nacional-de-menores-de-15-a-os",
-      "label": "1er. Torneo Nacional de Menores de 15 Años",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-263186"
-      ],
-      "firstDate": "2025-03-07",
-      "lastDate": "2025-03-07",
       "editionsCount": 1
     },
     {
@@ -112055,50 +112446,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-svenska-juniortouren-div-1-6-skane",
-      "label": "Svenska Juniortouren Div 1 #6 Skane",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260413"
-      ],
-      "firstDate": "2025-09-06",
-      "lastDate": "2025-09-06",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-svenska-juniortouren-div-1-5-gastrike-halsinge",
-      "label": "Svenska Juniortouren Div 1 #5 Gastrike-Halsinge",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259876"
-      ],
-      "firstDate": "2025-08-16",
-      "lastDate": "2025-08-16",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-svenska-juniortouren-div-1-3-v-rmland",
-      "label": "Svenska Juniortouren Div 1 #3 Värmland",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-258367"
-      ],
-      "firstDate": "2025-06-25",
-      "lastDate": "2025-06-25",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-svenska-juniortouren-div-1-1-blekinge",
-      "label": "Svenska Juniortouren Div 1 #1 Blekinge",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-257414"
-      ],
-      "firstDate": "2025-05-17",
-      "lastDate": "2025-05-17",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-svenska-juniortouren-div-1-4-goteborg",
       "label": "Svenska Juniortouren Div 1 #4 Goteborg",
       "sourceId": "wagr",
@@ -112154,17 +112501,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-nxxt-faldo-florida-open-at-santa-lucia",
-      "label": "NXXT Faldo Florida Open at Santa Lucia",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-276617"
-      ],
-      "firstDate": "2026-10-24",
-      "lastDate": "2026-10-24",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-nxxt-faldo-classic-at-img-golf-club",
       "label": "NXXT FALDO CLASSIC AT IMG GOLF CLUB",
       "sourceId": "wagr",
@@ -112184,17 +112520,6 @@
       ],
       "firstDate": "2026-09-26",
       "lastDate": "2026-09-26",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-jordan-junior-open",
-      "label": "Jordan Junior Open",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-251761"
-      ],
-      "firstDate": "2024-05-09",
-      "lastDate": "2024-05-09",
       "editionsCount": 1
     },
     {
@@ -112239,116 +112564,6 @@
       ],
       "firstDate": "2026-07-08",
       "lastDate": "2026-07-08",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-xv-campeonato-nacional-juvenil",
-      "label": "XV Campeonato Nacional Juvenil",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-265972"
-      ],
-      "firstDate": "2026-01-16",
-      "lastDate": "2026-01-16",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-youth-national-championship",
-      "label": "Youth National Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-263985"
-      ],
-      "firstDate": "2025-02-14",
-      "lastDate": "2025-02-14",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gira-junior-del-guayaquil-country-club",
-      "label": "Gira Junior del Guayaquil Country Club",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-230788"
-      ],
-      "firstDate": "2024-11-15",
-      "lastDate": "2024-11-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gira-junior-del-club-los-chillos",
-      "label": "Gira Junior del Club Los Chillos",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-236476"
-      ],
-      "firstDate": "2024-10-11",
-      "lastDate": "2024-10-11",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-campeonato-sudamericano-pre-juvenil-de-golf",
-      "label": "Campeonato Sudamericano Pre-Juvenil de Golf",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-254170"
-      ],
-      "firstDate": "2024-09-25",
-      "lastDate": "2024-09-25",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gira-junior-del-quito-tenis-y-golf-club",
-      "label": "Gira Junior del Quito Tenis y Golf Club",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-231633"
-      ],
-      "firstDate": "2024-09-06",
-      "lastDate": "2024-09-06",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gira-junior-del-cuenca-tenis-y-golf-club-y-clasificatorio-al-sudamericano-prejuveni",
-      "label": "Gira Junior del Cuenca Tenis y Golf Club y Clasificatorio al Sudamericano Prejuveni",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-253150"
-      ],
-      "firstDate": "2024-06-07",
-      "lastDate": "2024-06-07",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gira-junior-de-montecristi-golf-resort-villas",
-      "label": "Gira Junior de Montecristi Golf Resort & Villas",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-252141"
-      ],
-      "firstDate": "2024-03-01",
-      "lastDate": "2024-03-01",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gira-junior-de-los-cerros-club-de-golf-y-clasificatorio-sudamericano-juvenil",
-      "label": "Gira Junior de Los Cerros Club de Golf y Clasificatorio Sudamericano Juvenil",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-235694"
-      ],
-      "firstDate": "2024-01-26",
-      "lastDate": "2024-01-26",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-gira-del-guayaquil-country-club",
-      "label": "Gira del Guayaquil Country Club",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-227325"
-      ],
-      "firstDate": "2023-11-24",
-      "lastDate": "2023-11-24",
       "editionsCount": 1
     },
     {
@@ -112558,17 +112773,6 @@
       ],
       "firstDate": "2024-11-22",
       "lastDate": "2024-11-22",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-greens-to-glory-elite-tournament-1",
-      "label": "GREENS TO GLORY ELITE TOURNAMENT #1",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-262875"
-      ],
-      "firstDate": "2025-01-08",
-      "lastDate": "2025-01-08",
       "editionsCount": 1
     },
     {
@@ -112924,17 +113128,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-skga-junior-tour-iv",
-      "label": "SKGA Junior Tour IV",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-225737"
-      ],
-      "firstDate": "2023-10-07",
-      "lastDate": "2023-10-07",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-svenska-juniortouren-div-1-3-goteborg",
       "label": "Svenska Juniortouren Div 1 #3 Goteborg",
       "sourceId": "wagr",
@@ -113023,39 +113216,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-ntt-data-unior-u19-championship",
-      "label": "NTT Data Unior U19 Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-272126"
-      ],
-      "firstDate": "2026-09-28",
-      "lastDate": "2026-09-28",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-queensland-junior-boys-amateur",
-      "label": "Queensland Junior Boys Amateur",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270381"
-      ],
-      "firstDate": "2026-06-30",
-      "lastDate": "2026-06-30",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-australian-junior-age-division-golf-championship",
-      "label": "Australian Junior Age Division Golf Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-274148"
-      ],
-      "firstDate": "2026-04-15",
-      "lastDate": "2026-04-15",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-junior-ovga-cup-u19",
       "label": "Junior OVGA Cup (U19)",
       "sourceId": "wagr",
@@ -113064,17 +113224,6 @@
       ],
       "firstDate": "2026-09-05",
       "lastDate": "2026-09-05",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-junior-tour-of-wa-araluen",
-      "label": "Junior Tour of WA - Araluen",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-267869"
-      ],
-      "firstDate": "2026-10-05",
-      "lastDate": "2026-10-05",
       "editionsCount": 1
     },
     {
@@ -113185,28 +113334,6 @@
       ],
       "firstDate": "2023-02-18",
       "lastDate": "2023-02-18",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-dimension-data-unior-u19-championship",
-      "label": "Dimension Data Unior U19 Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-260725"
-      ],
-      "firstDate": "2025-10-06",
-      "lastDate": "2025-10-06",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-junior-u19-inter-provincial-tournament",
-      "label": "Junior U19 Inter-Provincial Tournament",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255103"
-      ],
-      "firstDate": "2025-12-15",
-      "lastDate": "2025-12-15",
       "editionsCount": 1
     },
     {
@@ -113702,17 +113829,6 @@
       ],
       "firstDate": "2026-04-18",
       "lastDate": "2026-04-18",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-a-c-t-week-of-golf",
-      "label": "A.C.T Week of Golf",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-255525"
-      ],
-      "firstDate": "2025-01-06",
-      "lastDate": "2025-01-06",
       "editionsCount": 1
     },
     {
@@ -114783,17 +114899,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-santa-clara-masters",
-      "label": "Santa Clara Masters",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-264952"
-      ],
-      "firstDate": "2025-12-06",
-      "lastDate": "2025-12-06",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-dreamchasers-junior-challenge-new-zealand-opening-event",
       "label": "DreamChasers Junior Challenge  New Zealand Opening Event",
       "sourceId": "wagr",
@@ -115099,17 +115204,6 @@
       ],
       "firstDate": "2026-05-06",
       "lastDate": "2026-05-06",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-triple-a-championship",
-      "label": "Triple A Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-230828"
-      ],
-      "firstDate": "2024-10-23",
-      "lastDate": "2024-10-23",
       "editionsCount": 1
     },
     {
@@ -117739,17 +117833,6 @@
       ],
       "firstDate": "2023-05-26",
       "lastDate": "2023-05-26",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-morava-cup-junior-wagr-championship-sponsored-by-generalist-capital",
-      "label": "Morava Cup  - Junior WAGR Championship sponsored by Generalist Capital",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-229430"
-      ],
-      "firstDate": "2023-07-30",
-      "lastDate": "2023-07-30",
       "editionsCount": 1
     },
     {
