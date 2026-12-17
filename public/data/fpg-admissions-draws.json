@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-16T14:59:59.977Z",
-  "total": 2029,
+  "scrapedAt": "2026-12-17T14:24:23.775Z",
+  "total": 2043,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -761027,11 +761027,11 @@
       "tcode": "10948",
       "name": "1º Torneio Circuito Portugal Golf_Morgado + 18 H",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado + 18 H",
         "date": "2027-01-09",
-        "totalInscritos": 1,
+        "totalInscritos": 2,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761047,6 +761047,16 @@
             "vacf": 68.6,
             "registo": "2026/12/14 16:33",
             "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "51352",
+            "nome": "Ion Orbu",
+            "clube": "Amendoeira",
+            "hcp": 4.6,
+            "vacf": 76.3,
+            "registo": "2026/12/15 11:49",
+            "status": "confirmed"
           }
         ]
       },
@@ -761057,17 +761067,28 @@
       "tcode": "10949",
       "name": "1º Torneio Circuito Portugal Golf_Morgado + 18 S",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado + 18 S",
         "date": "2027-01-09",
-        "totalInscritos": 0,
+        "totalInscritos": 1,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
         "tcode": "10949",
         "ccode": "000",
-        "players": []
+        "players": [
+          {
+            "pos": 1,
+            "fed": "4818",
+            "nome": "Rebeca Da Cunha Ferreira",
+            "clube": "Amendoeira",
+            "hcp": 5.8,
+            "vacf": 79,
+            "registo": "2026/12/15 11:42",
+            "status": "confirmed"
+          }
+        ]
       },
       "draws": {}
     },
@@ -761076,11 +761097,11 @@
       "tcode": "10950",
       "name": "1º Torneio Circuito Portugal Golf_Morgado Sub18 H",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub18 H",
         "date": "2027-01-09",
-        "totalInscritos": 2,
+        "totalInscritos": 3,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761089,6 +761110,16 @@
         "players": [
           {
             "pos": 1,
+            "fed": "44406",
+            "nome": "Matteo Balzer",
+            "clube": "Amendoeira",
+            "hcp": 0.6,
+            "vacf": 72.2,
+            "registo": "2026/12/15 17:58",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
             "fed": "46195",
             "nome": "Sebastiao Sardinha Saraiva",
             "clube": "Miramar",
@@ -761098,7 +761129,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 2,
+            "pos": 3,
             "fed": "48705",
             "nome": "Jorge Xavier Graça Silva",
             "clube": "Oporto",
@@ -761116,11 +761147,11 @@
       "tcode": "10951",
       "name": "1º Torneio Circuito Portugal Golf_Morgado Sub18 S",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub18 S",
         "date": "2027-01-09",
-        "totalInscritos": 1,
+        "totalInscritos": 2,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761136,6 +761167,16 @@
             "vacf": 71.5,
             "registo": "2026/12/14 14:28",
             "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "44607",
+            "nome": "Rita Melo",
+            "clube": "Vilamoura, C. G",
+            "hcp": 13.7,
+            "vacf": 84.8,
+            "registo": "2026/12/16 20:17",
+            "status": "confirmed"
           }
         ]
       },
@@ -761146,11 +761187,11 @@
       "tcode": "10952",
       "name": "1º Torneio Circuito Portugal Golf_Morgado Sub16 H",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub16 H",
         "date": "2027-01-09",
-        "totalInscritos": 10,
+        "totalInscritos": 14,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761209,6 +761250,36 @@
           },
           {
             "pos": 6,
+            "fed": "42374",
+            "nome": "Ethan Prybys Orton",
+            "clube": "Vila Sol",
+            "hcp": 2.4,
+            "vacf": 73.8,
+            "registo": "2026/12/16 13:29",
+            "status": "confirmed"
+          },
+          {
+            "pos": 7,
+            "fed": "49012",
+            "nome": "João Araújo",
+            "clube": "Citynorte",
+            "hcp": 2.5,
+            "vacf": 74,
+            "registo": "2026/12/15 20:26",
+            "status": "confirmed"
+          },
+          {
+            "pos": 8,
+            "fed": "46311",
+            "nome": "Tomás Rente",
+            "clube": "Miramar",
+            "hcp": 4.5,
+            "vacf": 76.3,
+            "registo": "2026/12/17 10:57",
+            "status": "confirmed"
+          },
+          {
+            "pos": 9,
             "fed": "56654",
             "nome": "Diogo Sequeira",
             "clube": "Quinta do Peru",
@@ -761218,7 +761289,17 @@
             "status": "confirmed"
           },
           {
-            "pos": 7,
+            "pos": 10,
+            "fed": "48791",
+            "nome": "Miguel Silva",
+            "clube": "Amendoeira",
+            "hcp": 6.4,
+            "vacf": 77.1,
+            "registo": "2026/12/16 23:30",
+            "status": "confirmed"
+          },
+          {
+            "pos": 11,
             "fed": "50919",
             "nome": "Clementy Tarasov",
             "clube": "Vila Sol",
@@ -761228,7 +761309,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 8,
+            "pos": 12,
             "fed": "49717",
             "nome": "Diogo Lima",
             "clube": "Citynorte",
@@ -761238,7 +761319,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 9,
+            "pos": 13,
             "fed": "40473",
             "nome": "André Von Hafe",
             "clube": "Estela",
@@ -761248,7 +761329,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 10,
+            "pos": 14,
             "fed": "55093",
             "nome": "Afonso Polery",
             "clube": "Estela",
@@ -761266,7 +761347,7 @@
       "tcode": "10953",
       "name": "1º Torneio Circuito Portugal Golf_Morgado Sub16 S",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub16 S",
         "date": "2027-01-09",
@@ -761346,11 +761427,11 @@
       "tcode": "10954",
       "name": "1º Torneio Circuito Portugal Golf_Morgado Sub14 H",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub14 H",
         "date": "2027-01-09",
-        "totalInscritos": 5,
+        "totalInscritos": 6,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761399,6 +761480,16 @@
           },
           {
             "pos": 5,
+            "fed": "46308",
+            "nome": "Marc Costa",
+            "clube": "Citynorte",
+            "hcp": 8.6,
+            "vacf": 82,
+            "registo": "2026/12/16 09:38",
+            "status": "confirmed"
+          },
+          {
+            "pos": 6,
             "fed": "48946",
             "nome": "Miguel Santos Pereira",
             "clube": "Vilamoura, C. G",
@@ -761416,7 +761507,7 @@
       "tcode": "10955",
       "name": "1º Torneio Circuito Portugal Golf_Morgado Sub14 S",
       "date": "2027-01-09",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub14 S",
         "date": "2027-01-09",
@@ -762363,13 +762454,24 @@
       "admissions": {
         "name": "1º Torneio Drive Tour Tejo- Montado Golf Resort",
         "date": "2027-01-17",
-        "totalInscritos": 0,
+        "totalInscritos": 1,
         "reservas": 0,
-        "status": "Inscrições ainda não abertas",
+        "status": "Inscrições em curso",
         "rounds": 1,
         "tcode": "10263",
         "ccode": "985",
-        "players": []
+        "players": [
+          {
+            "pos": 1,
+            "fed": "48297",
+            "nome": "João Rocha",
+            "clube": "Estoril",
+            "hcp": 2.3,
+            "vacf": 73.2,
+            "registo": "2026/12/17 09:46",
+            "status": "confirmed"
+          }
+        ]
       },
       "draws": {}
     },
@@ -765024,6 +765126,158 @@
       "draws": {}
     },
     {
+      "ccode": "000",
+      "tcode": "10984",
+      "name": "5º Torneio Circuito Portugal Golf_Penina + 18 H",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina + 18 H",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10984",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10985",
+      "name": "5º Torneio Circuito Portugal Golf_Penina + 18 S",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina + 18 S",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10985",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10986",
+      "name": "5º Torneio Circuito Portugal Golf_Penina Sub18 H",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina Sub18 H",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10986",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10987",
+      "name": "5º Torneio Circuito Portugal Golf_Penina Sub18 S",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina Sub18 S",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10987",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10988",
+      "name": "5º Torneio Circuito Portugal Golf_Penina Sub16 H",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina Sub16 H",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10988",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10989",
+      "name": "5º Torneio Circuito Portugal Golf_Penina Sub16 S",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina Sub16 S",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10989",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10990",
+      "name": "5º Torneio Circuito Portugal Golf_Penina Sub14 H",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina Sub14 H",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10990",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10991",
+      "name": "5º Torneio Circuito Portugal Golf_Penina Sub14 S",
+      "date": "2027-07-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio Circuito Portugal Golf_Penina Sub14 S",
+        "date": "2027-07-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10991",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
       "ccode": "985",
       "tcode": "10267",
       "name": "5º Torneio Drive Tour Tejo- Quinta do Peru",
@@ -765038,6 +765292,120 @@
         "rounds": 1,
         "tcode": "10267",
         "ccode": "985",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10992",
+      "name": "6º Torneio Circuito Portugal Golf_Belas + 18 H",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas + 18 H",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10992",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10993",
+      "name": "6º Torneio Circuito Portugal Golf_Belas + 18 S",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas + 18 S",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10993",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10994",
+      "name": "6º Torneio Circuito Portugal Golf_Belas Sub18 H",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas Sub18 H",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10994",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10995",
+      "name": "6º Torneio Circuito Portugal Golf_Belas Sub18 S",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas Sub18 S",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10995",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10996",
+      "name": "6º Torneio Circuito Portugal Golf_Belas Sub16 H",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas Sub16 H",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10996",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10997",
+      "name": "6º Torneio Circuito Portugal Golf_Belas Sub16 S",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas Sub16 S",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10997",
+        "ccode": "000",
         "players": []
       },
       "draws": {}
