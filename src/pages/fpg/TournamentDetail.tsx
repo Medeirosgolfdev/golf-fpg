@@ -55,7 +55,7 @@ import { crossApuradosInscritos } from "../../data/drive/driveCircuitData";
 import type { FpgAdmissions } from "../../data/nacional2026Loader";
 import ExtLink from "../../ui/ExternalLink";
 import TabRow from "../../ui/TabRow";
-import { useCampoTabs, manuelTeeNaProva, CampoDoCircuito, TeesDaProvaPills } from "./fpgCourseTab";
+import { useCampoTabs, manuelTeeNaProva, provaComInscritos, CampoDoCircuito, TeesDaProvaPills } from "./fpgCourseTab";
 import ScoutProva from "../../ui/circuit/ScoutProva";
 import { currentField } from "./repeatersModel";
 import { soma, somaDe } from "../../utils/mathUtils";
@@ -121,6 +121,10 @@ export interface TournamentDetailProps {
   /** As edições da prova (as da aba «Edições anteriores») — a coluna dos
    *  repetentes nas Inscrições (`AdmissionsTab`, 30/11/2026). */
   edicoes?: EdicoesDaProva;
+  /** As inscrições que a página mostra na SUA aba (as da divisão do CircuitShell), quando
+   *  não vêm dentro do torneio — para as abas do campo saberem quem está na prova (o tee
+   *  do Manuel, o field da Previsão). 17/12/2026. */
+  inscritos?: FpgAdmissions | null;
 }
 
 /** Colunas do Resumo numa prova de fora: sem ESC/FED/TEE (não há federados). */
@@ -134,7 +138,7 @@ const kidsAccName = (row: MultiRoundRow) => (
   <span className="tourn-pname inline-flex items-center">{row.countryFlag} {row.name}<KidsLink nome={row.name} /></span>
 );
 
-function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, playersDB: playersDBIn, extraTabs: extraTabsIn, leadingTabs, roundDraws, roundLabels, siLabel, options: optionsIn, accShowCols: accShowColsIn, accExtraColumns, accHeader, accExtra, renderAccName: renderAccNameIn, drawHideCols, hideHeader: hideHeaderIn, synthDraws: synthDrawsIn, tabParam = "tab", defaultTab, playerFilter, edicoes }: TournamentDetailProps) {
+function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, playersDB: playersDBIn, extraTabs: extraTabsIn, leadingTabs, roundDraws, roundLabels, siLabel, options: optionsIn, accShowCols: accShowColsIn, accExtraColumns, accHeader, accExtra, renderAccName: renderAccNameIn, drawHideCols, hideHeader: hideHeaderIn, synthDraws: synthDrawsIn, tabParam = "tab", defaultTab, playerFilter, edicoes, inscritos }: TournamentDetailProps) {
   // ── Prova DE FORA da federação = sem federados. Um só sítio para as regras:
   //   · sem o cabeçalho FPG (a página-mãe tem o seu);
   //   · sem prever o draw da volta seguinte (a regra de emparelhamento é da FPG);
@@ -160,10 +164,11 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
   const abaPropria = (k: string) => !!(extraTabsIn?.some(et => et.key === k) || leadingTabs?.some(et => et.key === k));
   const campoProprio = abaPropria("campo") || abaPropria("previsao");
   const campoDoCircuito = useContext(CampoDoCircuito);
-  const manuelTee = useMemo(() => manuelTeeNaProva(tournament), [tournament]);
+  const provaDoCampo = useMemo(() => provaComInscritos(tournament, inscritos), [tournament, inscritos]);
+  const manuelTee = useMemo(() => manuelTeeNaProva(provaDoCampo), [provaDoCampo]);
   // Provas de fora cujo campo não está na lista: as duas abas montam-se do cartão
   // da própria prova (11/11/2026). Nas da FPG vale só a lista de campos.
-  const campoTabs = useCampoTabs(campoProprio ? null : (tournament.campo?.trim() || campoDoCircuito), manuelTee, tournament, deFora && !campoProprio);
+  const campoTabs = useCampoTabs(campoProprio ? null : (tournament.campo?.trim() || campoDoCircuito), manuelTee, provaDoCampo, deFora && !campoProprio);
   const isMulti = (tournament.rounds || 1) > 1 && tournament.players.some(p => (p.roundScores?.length ?? 0) > 1);
   const nRounds = tournament.rounds || 1;
   const hasAnyRounds = (tournament.players?.length ?? 0) > 0;

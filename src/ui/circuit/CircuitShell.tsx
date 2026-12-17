@@ -915,6 +915,9 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
                       // Edições da prova → repetentes nas Inscrições: as da página
                       // quando ela as sabe (/FPG), senão as irmãs da `editionKey`.
                       edicoes={d?.edicoes ?? edicoesDaProva}
+                      // As inscrições da divisão (a aba é do shell): o detalhe precisa
+                      // delas para saber se o Manuel está na prova (O campo, Previsão).
+                      inscritos={curDiv.admissions}
                     />
                   );
                   return d?.intro ? <div>{d.intro}{detalhe}</div> : detalhe;

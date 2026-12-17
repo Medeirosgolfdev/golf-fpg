@@ -25,6 +25,7 @@ import { createContext, lazy, Suspense, useCallback, useContext, useEffect, useM
 import { useNavigate } from "react-router-dom";
 import type { Course, Tee } from "../../data/types";
 import type { Tournament } from "../../data/fpgTypes";
+import type { FpgAdmissions } from "../../data/nacional2026Loader";
 import { resolveCourseTee, type ResolvedCourse, type FieldTorneio as ProvaUskids } from "../../data/uskids/campoDoHistorico";
 import type { MHSlim } from "../../data/uskids/memberHistory";
 import type { JogadorNoTee } from "../kids/PrevisaoTab";
@@ -287,6 +288,16 @@ export function manuelTeeNaProva(t: Tournament | null | undefined): string | nul
   if (teeJogado) return teeJogado;
   if (!tournamentHasManuel(t)) return null;
   return teePeloEscalao(t);
+}
+
+/** A prova com as inscrições que a página mostra à parte — as da divisão do
+ *  CircuitShell (MAJOR, USKids, França…), que não vêm dentro do torneio. Sem elas
+ *  as abas do campo não sabiam quem está na prova: o Manuel só inscrito no WJGC
+ *  2027 aparecia como «não está nesta prova» (17/12/2026). As do próprio torneio
+ *  (/FPG) ganham sempre. */
+export function provaComInscritos(t: Tournament, inscritos?: FpgAdmissions | null): Tournament {
+  if (!inscritos?.players?.length || t._admissions?.players?.length) return t;
+  return { ...t, _admissions: inscritos };
 }
 
 /** O tee que caberia ao Manuel pelo escalão dele à data da prova (regulamento
