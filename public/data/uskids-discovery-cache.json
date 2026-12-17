@@ -1717,6 +1717,17 @@
       "type": 6
     },
     {
+      "t": 24066,
+      "name": "Club de Golf Las Araucarias (Tour Championship)",
+      "date_inicio": "2/24/2027",
+      "date_fim": "2/24/2027",
+      "rondas": 1,
+      "campo": "Club de Golf Las Araucarias",
+      "fee_18": "45.00",
+      "tour": "Santiago (CL) Tour",
+      "type": 6
+    },
+    {
       "t": 23772,
       "name": "Al Hamra Golf Club",
       "date_inicio": "2/28/2027",
@@ -1813,6 +1824,17 @@
       "campo": "Tobago Plantations Golf Club",
       "fee_18": "45.00",
       "tour": "Trinidad and Tobago (TT) Tour",
+      "type": 6
+    },
+    {
+      "t": 24072,
+      "name": "Club Campestre de Cartagena (Tour Championship)",
+      "date_inicio": "2/28/2027",
+      "date_fim": "2/28/2027",
+      "rondas": 1,
+      "campo": "Club Campestre de Cartagena ",
+      "fee_18": "45.00",
+      "tour": "Cartagena (CO) Tour",
       "type": 6
     },
     {
@@ -2135,8 +2157,8 @@
       "type": 3
     }
   ],
-  "gerado_em": "2026-12-16T03:45:03.006Z",
-  "varredura_max_t": 24060,
+  "gerado_em": "2026-12-17T16:58:17.894Z",
+  "varredura_max_t": 24072,
   "varredura": {
     "fim": "rate-limit",
     "pedidos": 1,
@@ -2145,11 +2167,11 @@
     "catalogo": 1655,
     "backfill_falta": 0
   },
-  "fronteira_max_t_visto": 24060,
-  "fronteira_avancou_em": "2026-12-16",
+  "fronteira_max_t_visto": 24072,
+  "fronteira_avancou_em": "2026-12-17",
   "dias_sem_descoberta": 2,
   "dias_sem_avanco": 2,
-  "ultima_descoberta": "2026-12-16",
+  "ultima_descoberta": "2026-12-17",
   "buracos_rever": [
     23161,
     23162,
