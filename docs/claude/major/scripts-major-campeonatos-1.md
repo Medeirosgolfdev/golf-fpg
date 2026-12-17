@@ -41,6 +41,11 @@ node scripts/scrape-golfgenius-node.js <url> --skip-scorecards     # só leaderb
 **Modo `--scope` (cron, 2026-07-23):** `--scope scripts/golfgenius-scope.json`
 corre uma lista de eventos (`{url|v2tids, slug, name, year, league, country,
 skipScorecards, profiles, disabled, rosterPage, stop}`); `--slug X` filtra a um.
+**Provas acabadas ficam de fora do cron** (17/12/2026, Mariana: «deixa de descarregar as
+antigas!»): com `year` no scope, se `{slug}_{year}.json` já tem classificação e o último dia
+foi há mais de 7 dias (`provaJaAcabada`), o run salta-a; `--slug X` corre-a na mesma. E o
+`mergeWithDisk` mantém o HCP (draw e jogador) que já estava em disco — o re-scrape do Evian
+JC 2026 a 17/12 tinha trazido os 83 HCP a null.
 `stop` (2026-08-06) = nº de etapa/fase para eventos multi-ficheiro por ano
 (Optimist Phase 1-3) — vai para o JobFile e dá ids `{source}:{ano}:{stop}`
 como o ejt. O `fetchRoster` aceita tanto "Handle|Home Club|Country" (England)

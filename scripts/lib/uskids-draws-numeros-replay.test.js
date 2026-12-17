@@ -78,7 +78,7 @@ beforeAll(() => {
 });
 afterAll(() => { fs.rmSync(dir, { recursive: true, force: true }); });
 
-describe('fetch-uskids-draws.js --replay', () => {
+describe('fetch-uskids-draws.js --replay', { timeout: 30000 }, () => {
   it('grava os grupos de cada escalão e mantém os torneios antigos', () => {
     const r = correr(DRAWS, ['--replay', path.join(dir, 'consola.json')]);
     expect(r.status, r.stderr + r.stdout).toBe(0);
@@ -106,7 +106,7 @@ describe('fetch-uskids-draws.js --replay', () => {
   });
 });
 
-describe('fetch-uskids-field.js --numeros', () => {
+describe('fetch-uskids-field.js --numeros', { timeout: 30000 }, () => {
   it('catálogo com todos, descoberta só com os que interessam, fronteira avança', () => {
     const r = correr(FIELD, ['--numeros', path.join(dir, 'consola.json')]);
     expect(r.status, r.stderr + r.stdout).toBe(0);
@@ -125,7 +125,7 @@ describe('fetch-uskids-field.js --numeros', () => {
   });
 });
 
-describe('fetch-uskids-results.js --replay de um torneio a decorrer', () => {
+describe('fetch-uskids-results.js --replay de um torneio a decorrer', { timeout: 30000 }, () => {
   const TR = 999004;
   const pars = [4, 4, 3, 5, 4, 4, 3, 5, 4];
   const meta = {

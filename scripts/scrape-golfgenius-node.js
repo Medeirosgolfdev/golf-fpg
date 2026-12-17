@@ -796,6 +796,29 @@ function mergeWithDisk(file, out) {
   return { kept, restored };
 }
 
+/** Dias depois do último dia da prova em que o cron ainda a vai buscar (resultados
+ *  corrigidos, cartões que chegam atrasados). */
+const DIAS_DEPOIS_DO_FIM = 7;
+
+/**
+ * A prova já acabou (último dia há mais de DIAS_DEPOIS_DO_FIM dias, em Lisboa) e o
+ * ficheiro em disco tem classificação? Então o cron não a volta a descarregar.
+ * Ficheiro em falta, ilegível, sem data ou sem voltas jogadas → false (corre).
+ */
+function provaJaAcabada(file, hoje = todayLisbon()) {
+  if (!file || !fs.existsSync(file)) return false;
+  let d;
+  try { d = JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return false; }
+  const fim = d.endDate || d.startDate;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(fim || '')) return false;
+  const temClassif = (d.divisions || []).some((dv) => (dv.players || []).some((p) => (p.rounds || []).length));
+  if (!temClassif) return false;
+  return (Date.parse(hoje) - Date.parse(fim)) / 86400000 > DIAS_DEPOIS_DO_FIM;
+}
+function todayLisbon() {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Lisbon' }).format(new Date());
+}
+
 /** Igualdade ignorando o carimbo `scrapedAt` (senão TODO o run "muda"). */
 function sameAsDisk(file, out) {
   if (!fs.existsSync(file)) return false;
@@ -1341,6 +1364,19 @@ async function main() {
         jardas: !!e.jardas,
       }));
     if (!jobs.length) { console.error(`Scope sem eventos a correr: ${scopeFile}`); process.exit(1); }
+    // Provas acabadas não se voltam a descarregar no cron (17/12/2026, Mariana: «deixa de
+    // descarregar as antigas!» — o re-scrape do Evian JC 2026 trouxe os HCP a null: depois da
+    // prova o GG só tira informação). Com --slug corre na mesma (re-scrape a pedido).
+    if (!only) {
+      const antes = jobs.length;
+      jobs = jobs.filter((j) => {
+        const file = j.slugOverride && j.yearOverride ? path.join(OUT, `${j.slugOverride}_${j.yearOverride}.json`) : null;
+        if (!provaJaAcabada(file)) return true;
+        console.log(`   ⏭ ${path.basename(file)}: acabou há mais de ${DIAS_DEPOIS_DO_FIM} dias e tem classificação — não se descarrega (usar --slug para forçar)`);
+        return false;
+      });
+      if (!jobs.length) { console.log(`\n🏁 Nada a correr — as ${antes} provas do scope já acabaram.`); process.exit(2); }
+    }
   } else if (pageUrl || v2Arg) {
     jobs = [{
       pageUrl, v2Arg, leagueOverride: getArg('--league'), nameOverride: getArg('--name'),
@@ -1376,4 +1412,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error('FATAL:', e.message); process.exit(1); });
-module.exports = { applyFpgFederados, applyOwnDivisionTee, birthFromAge, parsePlayerList, applyPlayerOverrides, discoverDivisions, isRoundOnlyLabel, runOne, jardasParaMetrosJob, fetchTeeSheets, parseTeeSheet, parseRoster, parsePlayerTees, splitByTee, cleanTeeName, applyTeeCards };
+module.exports = { provaJaAcabada, applyFpgFederados, applyOwnDivisionTee, birthFromAge, parsePlayerList, applyPlayerOverrides, discoverDivisions, isRoundOnlyLabel, runOne, jardasParaMetrosJob, fetchTeeSheets, parseTeeSheet, parseRoster, parsePlayerTees, splitByTee, cleanTeeName, applyTeeCards };

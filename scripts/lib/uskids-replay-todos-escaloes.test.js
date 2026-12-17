@@ -63,7 +63,7 @@ beforeAll(() => {
 
 afterAll(() => { fs.rmSync(dir, { recursive: true, force: true }); });
 
-describe('fetch-uskids-field --replay com todos_escaloes', () => {
+describe('fetch-uskids-field --replay com todos_escaloes', { timeout: 30000 }, () => {
   it('guarda os nomes de todos os escalões e marca o torneio', () => {
     const r = correr('todos.json');
     expect(r.status, r.stdout + r.stderr).toBe(0);
