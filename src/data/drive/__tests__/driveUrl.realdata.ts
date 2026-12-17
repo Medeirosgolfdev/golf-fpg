@@ -73,7 +73,9 @@ describe("deep-links com os dados reais (decisão A)", () => {
     const finais = src.filter(t => t.date === "2026-11-07" && /Final Drive Tour/i.test(t.name));
     expect(finais).toHaveLength(1);
     const fin = finais[0];
-    const ents = buildDriveEntries(filterDriveSource(src, { series: "tour", year: null, region: null }));
+    // Ano da própria Final: o ano por omissão passa a 2027 assim que a época nova tem
+    // inscritos (17/12/2026), e o deep-link muda o ano para o do torneio (DrivePage).
+    const ents = buildDriveEntries(filterDriveSource(src, { series: "tour", year: "2026", region: null }));
     const id = resolveDriveTkey(ents, `${fin.ccode}-${fin.tcode}`).id;
     expect(id).toBeDefined();
     for (const k of ["000-10947", "985-10246", "988-90800"]) expect(resolveDriveTkey(ents, k).id).toBe(id);
