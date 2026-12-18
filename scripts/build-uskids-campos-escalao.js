@@ -20,7 +20,16 @@ const { writeJsonGuarded } = require('./lib/shrink-guard');
 const DATA = path.join(__dirname, '..', 'public', 'data');
 const familia = (n) => String(n || '').replace(/\s+\d{4}\s*$/, '').trim();
 
-function construir(slim, field) {
+const arr = (a) => (Array.isArray(a) && a.length && a.every((v) => Number(v) > 0) ? a.map(Number) : null);
+
+/**
+ * @param slim    uskids-member-history-slim.json (só rapazes das gerações seguidas)
+ * @param field   uskids-field.json (a lista da /uskids)
+ * @param results uskids-results.json (opcional) — campo, par e jardas da 1.ª volta de
+ *                CADA escalão, raparigas incluídas: é a fonte dos Scorecards anteriores.
+ *                Preenche os escalões que o histórico não tem; o histórico não é substituído.
+ */
+function construir(slim, field, results = null) {
   const familias = new Set((field.torneios || []).map((t) => familia(t.name)).filter(Boolean));
   const torneios = {};
   for (const [tc, m] of Object.entries(slim.torneios || {})) {
@@ -31,6 +40,21 @@ function construir(slim, field) {
     }
     torneios[tc] = { name: m.name, startDate: m.startDate, holesPerRound: m.holesPerRound, par: null, byEscalao };
   }
+  for (const t of results?.resultados || []) {
+    if (!familias.has(familia(t.name))) continue;
+    for (const e of t.escaloes || []) {
+      const r = (e.rondas || [])[0];
+      const course = String(r?.campo || '').trim();
+      const par = arr(r?.par), yards = arr(r?.yards);
+      if (!e.nome || !course || !par || !yards || par.length !== yards.length) continue;
+      const tm = (torneios[t.t] ??= {
+        name: t.name, startDate: t.date_inicio, holesPerRound: par.length <= 9 ? 9 : 18, par: null, byEscalao: {},
+      });
+      const antes = tm.byEscalao[e.nome];
+      if (antes?.course) continue;
+      tm.byEscalao[e.nome] = antes?.par && antes?.yards ? { ...antes, course } : { course, par, yards };
+    }
+  }
   return { torneios, jogadores: {} };
 }
 
@@ -38,7 +62,7 @@ module.exports = { construir };
 
 if (require.main === module) {
   const ler = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8'));
-  const out = construir(ler('uskids-member-history-slim.json'), ler('uskids-field.json'));
+  const out = construir(ler('uskids-member-history-slim.json'), ler('uskids-field.json'), ler('uskids-results.json'));
   writeJsonGuarded(path.join(DATA, 'uskids-campos-escalao.json'), out,
     { spaces: 0, count: (d) => Object.keys(d.torneios).length, failOnRefuse: true });
   const n = Object.keys(out.torneios).length;
