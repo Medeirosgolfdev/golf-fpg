@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-18T21:09:51.482Z",
-  "total": 2068,
+  "scrapedAt": "2026-12-18T23:20:40.421Z",
+  "total": 2070,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -761043,7 +761043,7 @@
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado + 18 H",
         "date": "2027-01-09",
-        "totalInscritos": 2,
+        "totalInscritos": 3,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761052,6 +761052,16 @@
         "players": [
           {
             "pos": 1,
+            "fed": "37010",
+            "nome": "Gabriel Sardo",
+            "clube": "Quinta do Peru",
+            "hcp": -1.7,
+            "vacf": 68.5,
+            "registo": "2026/12/18 22:54",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
             "fed": "40452",
             "nome": "Afonso Rui Oliveira",
             "clube": "Aroeira",
@@ -761061,7 +761071,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 2,
+            "pos": 3,
             "fed": "51352",
             "nome": "Ion Orbu",
             "clube": "Amendoeira",
@@ -762192,7 +762202,7 @@
       "admissions": {
         "name": "1º Torneio Drive Challenge Sul - Laguna - Sub 14",
         "date": "2027-01-10",
-        "totalInscritos": 1,
+        "totalInscritos": 2,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -762201,6 +762211,16 @@
         "players": [
           {
             "pos": 1,
+            "fed": "53304",
+            "nome": "Francisca Ribeiro Fragoso",
+            "clube": "Vilamoura, C. G",
+            "hcp": 13.6,
+            "vacf": 84.3,
+            "registo": "2026/12/18 23:14",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
             "fed": "59439",
             "nome": "Benton Schroder",
             "clube": "Vilamoura, C. G",
@@ -764972,6 +764992,25 @@
       "draws": {}
     },
     {
+      "ccode": "000",
+      "tcode": "11018",
+      "name": "Campeonato Nacional de Clubes Sub 14 – Montado",
+      "date": "2027-03-23",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "Campeonato Nacional de Clubes Sub 14 – Montado",
+        "date": "2027-03-23",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11018",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
       "ccode": "029",
       "tcode": "94590",
       "name": "GJG Spring Junior Games 2027",
@@ -765062,6 +765101,25 @@
         "rounds": 1,
         "tcode": "10269",
         "ccode": "987",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11019",
+      "name": "Campeonato Nacional Mid-Amateur H - BPI - Qtª Peru",
+      "date": "2027-04-03",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "Campeonato Nacional Mid-Amateur H - BPI - Qtª Peru",
+        "date": "2027-04-03",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11019",
+        "ccode": "000",
         "players": []
       },
       "draws": {}
