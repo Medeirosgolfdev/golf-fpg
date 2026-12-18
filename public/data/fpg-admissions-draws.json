@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-17T14:24:23.775Z",
-  "total": 2043,
+  "scrapedAt": "2026-12-18T21:09:51.482Z",
+  "total": 2068,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -758164,6 +758164,18 @@
       "draws": {}
     },
     {
+      "ccode": "007",
+      "tcode": "11102",
+      "name": "One Million Dollars 2026",
+      "date": "2026-12-16",
+      "expectedYear": "2026",
+      "admissions": {
+        "error": "param-errors",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
       "ccode": "962",
       "tcode": "90912",
       "name": "Quinta do Lago Junior Open 2026 - U12",
@@ -761101,7 +761113,7 @@
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub18 H",
         "date": "2027-01-09",
-        "totalInscritos": 3,
+        "totalInscritos": 4,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761110,6 +761122,16 @@
         "players": [
           {
             "pos": 1,
+            "fed": "42205",
+            "nome": "Guilherme Grabner Moreira",
+            "clube": "Oporto",
+            "hcp": -2.1,
+            "vacf": 70,
+            "registo": "2026/12/17 15:58",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
             "fed": "44406",
             "nome": "Matteo Balzer",
             "clube": "Amendoeira",
@@ -761119,7 +761141,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 2,
+            "pos": 3,
             "fed": "46195",
             "nome": "Sebastiao Sardinha Saraiva",
             "clube": "Miramar",
@@ -761129,7 +761151,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 3,
+            "pos": 4,
             "fed": "48705",
             "nome": "Jorge Xavier Graça Silva",
             "clube": "Oporto",
@@ -761191,7 +761213,7 @@
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub16 H",
         "date": "2027-01-09",
-        "totalInscritos": 14,
+        "totalInscritos": 15,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761280,6 +761302,16 @@
           },
           {
             "pos": 9,
+            "fed": "46309",
+            "nome": "Afonso Silva Pinto",
+            "clube": "Miramar",
+            "hcp": 3.2,
+            "vacf": 76.8,
+            "registo": "2026/12/18 20:33",
+            "status": "confirmed"
+          },
+          {
+            "pos": 10,
             "fed": "56654",
             "nome": "Diogo Sequeira",
             "clube": "Quinta do Peru",
@@ -761289,7 +761321,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 10,
+            "pos": 11,
             "fed": "48791",
             "nome": "Miguel Silva",
             "clube": "Amendoeira",
@@ -761299,7 +761331,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 11,
+            "pos": 12,
             "fed": "50919",
             "nome": "Clementy Tarasov",
             "clube": "Vila Sol",
@@ -761309,7 +761341,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 12,
+            "pos": 13,
             "fed": "49717",
             "nome": "Diogo Lima",
             "clube": "Citynorte",
@@ -761319,7 +761351,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 13,
+            "pos": 14,
             "fed": "40473",
             "nome": "André Von Hafe",
             "clube": "Estela",
@@ -761329,7 +761361,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 14,
+            "pos": 15,
             "fed": "55093",
             "nome": "Afonso Polery",
             "clube": "Estela",
@@ -761431,7 +761463,7 @@
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub14 H",
         "date": "2027-01-09",
-        "totalInscritos": 6,
+        "totalInscritos": 8,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761480,6 +761512,16 @@
           },
           {
             "pos": 5,
+            "fed": "46480",
+            "nome": "Afonso de Sousa Pinto",
+            "clube": "Oporto",
+            "hcp": 6.5,
+            "vacf": 78.5,
+            "registo": "2026/12/18 00:51",
+            "status": "confirmed"
+          },
+          {
+            "pos": 6,
             "fed": "46308",
             "nome": "Marc Costa",
             "clube": "Citynorte",
@@ -761489,7 +761531,17 @@
             "status": "confirmed"
           },
           {
-            "pos": 6,
+            "pos": 7,
+            "fed": "45424",
+            "nome": "João Pedro Frade",
+            "clube": "Citynorte",
+            "hcp": 13.2,
+            "vacf": 84.5,
+            "registo": "2026/12/18 20:46",
+            "status": "confirmed"
+          },
+          {
+            "pos": 8,
             "fed": "48946",
             "nome": "Miguel Santos Pereira",
             "clube": "Vilamoura, C. G",
@@ -761511,7 +761563,7 @@
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub14 S",
         "date": "2027-01-09",
-        "totalInscritos": 1,
+        "totalInscritos": 2,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761526,6 +761578,16 @@
             "hcp": 3.8,
             "vacf": 75,
             "registo": "2026/12/14 19:15",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "46310",
+            "nome": "Margarida Silva Pinto",
+            "clube": "Miramar",
+            "hcp": 4.9,
+            "vacf": 78,
+            "registo": "2026/12/18 20:34",
             "status": "confirmed"
           }
         ]
@@ -762454,7 +762516,7 @@
       "admissions": {
         "name": "1º Torneio Drive Tour Tejo- Montado Golf Resort",
         "date": "2027-01-17",
-        "totalInscritos": 1,
+        "totalInscritos": 2,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -762469,6 +762531,56 @@
             "hcp": 2.3,
             "vacf": 73.2,
             "registo": "2026/12/17 09:46",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "49528",
+            "nome": "Ario Kiani",
+            "clube": "Qta. Marinha",
+            "hcp": 21,
+            "vacf": 97.8,
+            "registo": "2026/12/17 19:08",
+            "status": "confirmed"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "987",
+      "tcode": "10267",
+      "name": "1º Torneio Drive Tour Norte - Vale Pisão",
+      "date": "2027-01-17",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "1º Torneio Drive Tour Norte - Vale Pisão",
+        "date": "2027-01-17",
+        "totalInscritos": 2,
+        "reservas": 0,
+        "status": "",
+        "rounds": 1,
+        "tcode": "10267",
+        "ccode": "987",
+        "players": [
+          {
+            "pos": 1,
+            "fed": "40473",
+            "nome": "André Von Hafe",
+            "clube": "Estela",
+            "hcp": 6.5,
+            "vacf": 81,
+            "registo": "2026/12/18 18:15",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "46079",
+            "nome": "Afonso Poiarez",
+            "clube": "Estela",
+            "hcp": 11.4,
+            "vacf": 85.2,
+            "registo": "2026/12/18 18:14",
             "status": "confirmed"
           }
         ]
@@ -764727,6 +764839,82 @@
       "draws": {}
     },
     {
+      "ccode": "000",
+      "tcode": "11000",
+      "name": "2º T.do C. Mid-Amateur & Senior H-Montado",
+      "date": "2027-03-06",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "2º T.do C. Mid-Amateur & Senior H-Montado",
+        "date": "2027-03-06",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11000",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11001",
+      "name": "2º T.do C. Mid-Amateur & Senior S-Montado",
+      "date": "2027-03-06",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "2º T.do C. Mid-Amateur & Senior S-Montado",
+        "date": "2027-03-06",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11001",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11002",
+      "name": "2º Torneio Circuito Mid-Amateur & Senior H Montado",
+      "date": "2027-03-06",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "2º Torneio Circuito Mid-Amateur & Senior H Montado",
+        "date": "2027-03-06",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11002",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11003",
+      "name": "2º Torneio Circuito Mid-Amateur & Senior S Montado",
+      "date": "2027-03-06",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "2º Torneio Circuito Mid-Amateur & Senior S Montado",
+        "date": "2027-03-06",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11003",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
       "ccode": "985",
       "tcode": "10264",
       "name": "2º Torneio Drive Tour Tejo - Oeiras Green Valley",
@@ -764741,6 +764929,44 @@
         "rounds": 1,
         "tcode": "10264",
         "ccode": "985",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11016",
+      "name": "Camp. Nac.de Pares & Pares Seniores – Vale Pisão",
+      "date": "2027-03-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "Camp. Nac.de Pares & Pares Seniores – Vale Pisão",
+        "date": "2027-03-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11016",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11017",
+      "name": "Campeonato Nacional de Clubes Sub 18 – Montado",
+      "date": "2027-03-23",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "Campeonato Nacional de Clubes Sub 18 – Montado",
+        "date": "2027-03-23",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11017",
+        "ccode": "000",
         "players": []
       },
       "draws": {}
@@ -764784,6 +765010,25 @@
       "draws": {}
     },
     {
+      "ccode": "987",
+      "tcode": "10268",
+      "name": "2º Torneio Drive Tour Norte - Miramar",
+      "date": "2027-03-30",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "2º Torneio Drive Tour Norte - Miramar",
+        "date": "2027-03-30",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "",
+        "rounds": 1,
+        "tcode": "10268",
+        "ccode": "987",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
       "ccode": "985",
       "tcode": "10265",
       "name": "3º Torneio Drive Tour Tejo- Dolce Campo Real",
@@ -764798,6 +765043,25 @@
         "rounds": 1,
         "tcode": "10265",
         "ccode": "985",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "987",
+      "tcode": "10269",
+      "name": "3º Torneio Drive Tour Norte - Vidago Palace",
+      "date": "2027-04-03",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "3º Torneio Drive Tour Norte - Vidago Palace",
+        "date": "2027-04-03",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "",
+        "rounds": 1,
+        "tcode": "10269",
+        "ccode": "987",
         "players": []
       },
       "draws": {}
@@ -765107,6 +765371,82 @@
       "draws": {}
     },
     {
+      "ccode": "000",
+      "tcode": "11004",
+      "name": "3º T.do C. Mid-Amateur & Senior H-Oporto",
+      "date": "2027-05-22",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "3º T.do C. Mid-Amateur & Senior H-Oporto",
+        "date": "2027-05-22",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11004",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11005",
+      "name": "3º T.do C. Mid-Amateur & Senior S-Oporto",
+      "date": "2027-05-22",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "3º T.do C. Mid-Amateur & Senior S-Oporto",
+        "date": "2027-05-22",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11005",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11006",
+      "name": "3º Torneio Circuito Mid-Amateur & Senior H Oporto",
+      "date": "2027-05-22",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "3º Torneio Circuito Mid-Amateur & Senior H Oporto",
+        "date": "2027-05-22",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11006",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11007",
+      "name": "3º Torneio Circuito Mid-Amateur & Senior S Oporto",
+      "date": "2027-05-22",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "3º Torneio Circuito Mid-Amateur & Senior S Oporto",
+        "date": "2027-05-22",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11007",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
       "ccode": "985",
       "tcode": "10266",
       "name": "4 º Torneio Drive Tour Tejo- Oeiras Green Valley",
@@ -765121,6 +765461,25 @@
         "rounds": 1,
         "tcode": "10266",
         "ccode": "985",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "987",
+      "tcode": "10270",
+      "name": "4º Torneio Drive Tour Norte - Vale Pisão",
+      "date": "2027-06-25",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "4º Torneio Drive Tour Norte - Vale Pisão",
+        "date": "2027-06-25",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "",
+        "rounds": 1,
+        "tcode": "10270",
+        "ccode": "987",
         "players": []
       },
       "draws": {}
@@ -765298,6 +765657,158 @@
     },
     {
       "ccode": "000",
+      "tcode": "11008",
+      "name": "4º T. do C.Mid-Amateur & Senior H - Açores_Batalha",
+      "date": "2027-10-02",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "4º T. do C.Mid-Amateur & Senior H - Açores_Batalha",
+        "date": "2027-10-02",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11008",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11009",
+      "name": "4º T. do C.Mid-Amateur & Senior S - Açores_Batalha",
+      "date": "2027-10-02",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "4º T. do C.Mid-Amateur & Senior S - Açores_Batalha",
+        "date": "2027-10-02",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11009",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11010",
+      "name": "4º Torneio do Circuito Mid-Amateur & Senior H_Açor",
+      "date": "2027-10-02",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "4º Torneio do Circuito Mid-Amateur & Senior H_Açor",
+        "date": "2027-10-02",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11010",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11011",
+      "name": "4º Torneio do Circuito Mid-Amateur & Senior S_Açor",
+      "date": "2027-10-02",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "4º Torneio do Circuito Mid-Amateur & Senior S_Açor",
+        "date": "2027-10-02",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11011",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11012",
+      "name": "5º T. do C.Mid-Amateur & Senior H-West Cliffs",
+      "date": "2027-11-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º T. do C.Mid-Amateur & Senior H-West Cliffs",
+        "date": "2027-11-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11012",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11013",
+      "name": "5º T. do C.Mid-Amateur & Senior S-West Cliffs",
+      "date": "2027-11-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º T. do C.Mid-Amateur & Senior S-West Cliffs",
+        "date": "2027-11-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11013",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11014",
+      "name": "5º Torneio do Circuito Mid-Amateur & Senior H_West",
+      "date": "2027-11-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio do Circuito Mid-Amateur & Senior H_West",
+        "date": "2027-11-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11014",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "11015",
+      "name": "5º Torneio do Circuito Mid-Amateur & Senior S_West",
+      "date": "2027-11-13",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "5º Torneio do Circuito Mid-Amateur & Senior S_West",
+        "date": "2027-11-13",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "11015",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
       "tcode": "10992",
       "name": "6º Torneio Circuito Portugal Golf_Belas + 18 H",
       "date": "2027-11-20",
@@ -765405,6 +765916,44 @@
         "status": "Inscrições ainda não abertas",
         "rounds": 1,
         "tcode": "10997",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10998",
+      "name": "6º Torneio Circuito Portugal Golf_Belas Sub14 H",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas Sub14 H",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10998",
+        "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "000",
+      "tcode": "10999",
+      "name": "6º Torneio Circuito Portugal Golf_Belas Sub14 S",
+      "date": "2027-11-20",
+      "expectedYear": "2027",
+      "admissions": {
+        "name": "6º Torneio Circuito Portugal Golf_Belas Sub14 S",
+        "date": "2027-11-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10999",
         "ccode": "000",
         "players": []
       },
