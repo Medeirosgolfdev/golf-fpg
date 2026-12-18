@@ -11,7 +11,7 @@ import { useEffect, useState } from "react";
 import { compareNullsLast } from "../../hooks/useSort";
 import { isNoCardGross } from "../../data/intlCommon";
 import type { Tournament as FPGTournament, Player as FPGPlayer } from "../../data/fpgTypes";
-import { playerDob } from "../../data/fpgUtils";
+import { computeRoundSDs, playerDob } from "../../data/fpgUtils";
 import type { BirthInfo } from "../BirthCells";
 import { loadFedBirthdates } from "../InscricoesComponents";
 import type { CircuitDivision, CircuitEntry } from "./types";
@@ -69,6 +69,8 @@ export function editionFromTournament(
   for (const p of comCartao) {
     const rds: PlayerRound[] = [];
     let total = 0;
+    // SD de cada volta pela regra única (oficial → AGS com o HCP → pelo gross, sem Net Double Bogey).
+    const sds = computeRoundSDs(p, date);
     (p.roundScores || []).forEach((r, i) => {
       const strokes = (r.scores || []).slice(0, hpr);
       const gross = r.gross || somaDe(strokes, b => (b || 0));
@@ -80,6 +82,7 @@ export function editionFromTournament(
         birds: t9.birds, pars: t9.pars, bogeys: t9.bogeys, worse: t9.worse,
         out: somaDe(strokes.slice(0, 9), b => (b || 0)),
         inn: is9 ? 0 : somaDe(strokes.slice(9, 18), b => (b || 0)),
+        sd: sds[i] ?? null,
       });
       total += gross;
     });
@@ -117,6 +120,7 @@ export function editionFromTournament(
     nRoundsMax,
     fieldSize: completos.length,
     meters,
+    sdEstimate: t._sdEstimate,
     players: completos,
   };
 }

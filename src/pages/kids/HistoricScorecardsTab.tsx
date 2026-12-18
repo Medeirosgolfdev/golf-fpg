@@ -35,6 +35,8 @@ import { ScorecardLeaderboard, type ScorecardRow } from "../../ui/ScorecardLeade
 import ExtLink from "../../ui/ExternalLink";
 import { somaDe } from "../../utils/mathUtils";
 import { birthCells, idadeNaData, type BirthInfo } from "../../ui/BirthCells";
+import { SDPill } from "../../ui/tournamentPrimitives";
+import { MUTED } from "../../ui/tableCells";
 
 
 
@@ -49,6 +51,8 @@ export interface PlayerRound {
   worse: number;     // double bogey ou pior (qualquer +2 ou mais)
   out: number;       // soma front 9
   inn: number;       // soma back 9 (0 se torneio 9H)
+  /** SD da volta (computeRoundSDs: o oficial, senão AGS com o HCP, senão pelo gross). */
+  sd?: number | null;
 }
 export interface PlayerCard {
   memberId: string;
@@ -79,11 +83,19 @@ export interface Edition {
   fieldSize: number;
   /** Total em metros (somatório de metersPerHole). */
   meters?: number;
+  /** CR/Slope estimados (Tournament._sdEstimate) → o SD vai a vermelho com esta nota. */
+  sdEstimate?: string;
   players: PlayerCard[];
 }
 
 
-type SortKey = "pos" | "year" | "name" | "country" | "age" | "rnd" | "topar" | "gross" | "birds" | "pars" | "bogeys" | `h${number}`;
+type SortKey = "pos" | "year" | "name" | "country" | "age" | "rnd" | "topar" | "gross" | "birds" | "pars" | "bogeys" | "sd" | `h${number}`;
+
+/** Melhor (menor) SD de um jogador numa edição, ou null. */
+const melhorSD = (pl: PlayerCard): number | null => {
+  const v = pl.rounds.map(r => r.sd).filter((x): x is number => typeof x === "number");
+  return v.length ? Math.min(...v) : null;
+};
 
 /** A idade de um jogador nessa edição (null = não se sabe). */
 const idadeDe = (pl: PlayerCard, ed: Edition) => idadeNaData(pl.birth ?? {}, ed.date);
@@ -135,7 +147,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
     else {
       setSortKey(k);
       // Defaults sensatos: jogador/país/ano DESC para anos primeiro, gross/topar ASC
-      const ascByDefault = new Set(["topar", "gross", "name", "country", "age", "rnd"]);
+      const ascByDefault = new Set(["topar", "gross", "name", "country", "age", "rnd", "sd"]);
       if (k.startsWith("h")) { setSortDir("asc"); return; }
       setSortDir(ascByDefault.has(k) ? "asc" : "desc");
     }
@@ -155,6 +167,8 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
   const refTip = `Metros e par do tee da edição ${ref.year}${ref.course ? " (" + ref.course + ")" : ""} — anos anteriores podem ter ligeiras diferenças.`;
 
   const cols = colunasDeIdentidade(editions);
+  // Coluna SD só com alguma volta com SD (sem CR/Slope não há SD — ex.: o histórico do Kids 2).
+  const temSD = editions.some(ed => ed.players.some(pl => pl.rounds.some(r => r.sd != null)));
   const rows: ScorecardRow[] = groupMode ? groupedRows() : independentRows();
 
   function groupedRows(): ScorecardRow[] {
@@ -184,6 +198,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
         case "pars":    return somaDe(pl.rounds, r => r.pars);
         case "bogeys":  return somaDe(pl.rounds, r => r.bogeys);
         case "rnd":     return pl.rounds.length;
+        case "sd":      return melhorSD(pl);
         case "year":    return 0; // year sort ordena edições, não players
         case "pos":
         default:        return pl.officialPlace ?? null;
@@ -242,7 +257,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
                 <td className={"lb-tee fw-600 fs-10 c-muted " + bt}>R{r.rn}</td>
               </>
             ),
-            postScorecardCells: <StatCells r={r} bt={bt} />,
+            postScorecardCells: <StatCells r={r} bt={bt} ed={ed} temSD={temSD} />,
           });
         });
         idx++;
@@ -278,6 +293,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
         case "birds":   return (a.r.birds - b.r.birds) * dir;
         case "pars":    return (a.r.pars  - b.r.pars)  * dir;
         case "bogeys":  return (a.r.bogeys - b.r.bogeys) * dir;
+        case "sd":      return compareNullsLast(a.r.sd ?? null, b.r.sd ?? null, dir);
         case "pos":
         default: {
           // pos: fallback para ordem oficial (ano desc, place asc)
@@ -313,7 +329,7 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
             <td className={"lb-tee fw-600 fs-10 c-muted " + bt}>R{r.rn}</td>
           </>
         ),
-        postScorecardCells: <StatCells r={r} bt={bt} />,
+        postScorecardCells: <StatCells r={r} bt={bt} ed={ed} temSD={temSD} />,
       };
     });
   }
@@ -362,12 +378,13 @@ export function HistoricScorecardsView({ editions }: { editions: Edition[] }) {
             {hdr("rnd", "lb-tee fs-10 fw-600", "Rnd")}
           </>
         }
-        postScorecardColCount={3}
+        postScorecardColCount={3 + Number(temSD)}
         postScorecardHeaderCells={
           <>
             {hdr("birds", "lb-bird", "🐦")}
             {hdr("pars", "lb-par-stat", "Par")}
             {hdr("bogeys", "lb-bog", "■")}
+            {temSD && hdr("sd", "lb-tee fs-10 fw-600", "SD")}
           </>
         }
         {...ordenacaoDoCartao(toggleSort, sortKey, sortDir)}
@@ -442,12 +459,13 @@ function YearCell({ ed, bt, show, withMeters = true }: { ed: Edition; bt: string
   );
 }
 
-function StatCells({ r, bt }: { r: PlayerRound; bt: string }) {
+function StatCells({ r, bt, ed, temSD }: { r: PlayerRound; bt: string; ed: Edition; temSD: boolean }) {
   return (
     <>
       <td className={"lb-bird " + bt}>{r.birds || ""}</td>
       <td className={"lb-par-stat " + bt}>{r.pars || ""}</td>
       <td className={"lb-bog " + bt}>{r.bogeys || ""}</td>
+      {temSD && <td className={"lb-tee " + bt}>{r.sd != null ? <SDPill sd={r.sd} hcp={null} est={ed.sdEstimate} /> : MUTED}</td>}
     </>
   );
 }
