@@ -36,6 +36,7 @@ const { writeAtomic } = require("./lib/atomic-write");
 const path = require('path');
 const { chromium } = require('playwright');
 const { mergeTournamentMaps } = require('./lib/uskids-merge-guard');
+const { torneiosDoHistorico } = require('./lib/uskids-membro');
 const { anoDaData, associarPorOrdem, escaloesPelaOrdem, podeEntrar } = require('./lib/uskids-geracao');
 
 // ── Config ───────────────────────────────────
@@ -1231,38 +1232,7 @@ async function main() {
         const entradaExistente = cache.jogadores[midStr] || null;
         const torneiosExistentes = entradaExistente?.torneios || {};
 
-        const torneiosNovos = {};
-        for (const tid of tids) {
-          const t = data[tid];
-          const rounds = {};
-          for (const [rn, rd] of Object.entries(t.p_rounds || {})) {
-            rounds[rn] = {
-              strokes:   rd.strokes,
-              course:    rd.course_name,
-              startHole: rd.start_hole,
-              startTime: rd.start_time,
-              group:     rd.group_number,
-              gross:     rd.num_strokes,
-              holes:     rd.num_holes,
-            };
-          }
-          torneiosNovos[tid] = {
-            name:        t.t_name,
-            type:        t.t_type,
-            startDate:   t.t_start_date,
-            endDate:     t.t_end_date,
-            totalRounds: t.t_rounds,
-            holesPerRound: t.t_holes_per_round,
-            par:         t.t_pars,
-            yards:       t.t_yards,
-            ageGroup:    t.p_age_group,
-            status:      t.p_status,
-            place:       t.p_place,
-            totalStrokes: t.p_strokes,
-            points:      t.p_points,
-            rounds,
-          };
-        }
+        const torneiosNovos = torneiosDoHistorico(data);
 
         // Merge: a API devolve o histórico completo, mas às vezes com
         // entradas degradadas (par/yards vazios, place/strokes a 0). Um
