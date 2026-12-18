@@ -38,6 +38,9 @@ import { Fill } from "../ui/DataStyle";
 import { isPtCountry } from "../utils/flagUtils";
 import { temCartao, classificarPorTotal } from "../utils/classificacao";
 import { teesOficiaisDaSede } from "../data/uskidsVenues";
+import { useJson } from "../hooks/useJson";
+import type { MHSlim } from "../data/uskids/memberHistory";
+import { HistoricoUskids, historicoUskidsDe } from "./fpg/fpgCourseTab";
 
 
 
@@ -157,6 +160,12 @@ export default function USKidsFieldPage() {
   const paramTab = searchParams.get("tab") as Tab | null;
 
   const [fieldData,   setFieldData]   = useState<FieldData | null>(null);
+  const camposEscalao = useJson<MHSlim>("/data/uskids-campos-escalao.json").data;
+  // O campo de cada escalão para «⛳ O campo» e «🔮 Previsão» — o mesmo dos Scorecards
+  // anteriores (byEscalao → sede → edição anterior), não o 1.º campo do nome da prova.
+  const historicoUskids = useMemo(
+    () => (camposEscalao && fieldData ? historicoUskidsDe(camposEscalao, fieldData.torneios) : null),
+    [camposEscalao, fieldData]);
   const [resultsData, setResultsData] = useState<ResultsData | null>(null);
   const [drawsData,   setDrawsData]   = useState<UskidsDrawsData | null>(null);
   const [autoRivals,  setAutoRivals]  = useState<AutoRivalPlayer[]>([]);
@@ -835,6 +844,7 @@ export default function USKidsFieldPage() {
     <KidsLinkCtx.Provider value={kidsMap}>
     <KidsLinkFallbackCtx.Provider value={arMapCtxValue}>
     <DataSourcesProvider tournaments={[]}>
+    <HistoricoUskids.Provider value={historicoUskids}>
     <div className="tourn-layout">
 
       {/* Torneios e Resultados: o CircuitShell, como as outras páginas de
@@ -869,6 +879,7 @@ export default function USKidsFieldPage() {
 
     {/* ← fecha tourn-layout */}
     </div>
+    </HistoricoUskids.Provider>
     </DataSourcesProvider>
     </KidsLinkFallbackCtx.Provider>
     </KidsLinkCtx.Provider>

@@ -62,8 +62,8 @@ export const CampoDoCircuito = createContext<string | undefined>(undefined);
  *  escalão nem sempre traz estas duas coisas. */
 export const ProvaDoCircuito = createContext<{ id: string; escalao: string } | null>(null);
 
-/** O histórico USKids, quando a PÁGINA o tem carregado (são ~47 MB — hoje só o
- *  Kids 2). Com ele as abas do campo sabem o par e as jardas que cada escalão
+/** O histórico USKids, quando a PÁGINA o tem carregado: o Kids 2 o slim inteiro
+ *  (~47 MB); a /uskids só os torneios (`uskids-campos-escalao.json`, sem jogadores). Com ele as abas do campo sabem o par e as jardas que cada escalão
  *  jogou (também em provas por disputar, pela edição anterior) e a «🔮 Previsão»
  *  mostra como o field jogou cada buraco. `prova` = a prova e o escalão como o
  *  histórico os conhece, ou null se não for uma prova dele. */
@@ -72,6 +72,27 @@ export interface HistoricoUskidsValue {
   prova: (t: number, escalao: string) => { torneio: ProvaUskids; escalaoNome: string } | null;
 }
 export const HistoricoUskids = createContext<HistoricoUskidsValue | null>(null);
+
+/** O valor do HistoricoUskids a partir do histórico (o slim inteiro no Kids 2, ou só os
+ *  torneios — `uskids-campos-escalao.json` — na /uskids) e das provas da lista: a prova e o
+ *  escalão como o histórico os conhece (o nome do escalão na lista pode não ser o dos
+ *  resultados — «Boys 11-12» num JobFile → o igual, senão o `compativel`). Um só sítio
+ *  (18/12/2026, ela: «dentro de cada idade há um campo, e todas as abas dessa idade devem
+ *  se referir ao mesmo campo»). */
+export function historicoUskidsDe(
+  mh: MHSlim, torneios: readonly ProvaUskids[], compativel?: (pedido: string, nome: string) => boolean,
+): HistoricoUskidsValue {
+  return {
+    mh,
+    prova: (t, escalao) => {
+      const torneio = torneios.find(x => x.t === t);
+      if (!torneio) return null;
+      const com = torneio.escaloes.filter(e => ((e as { jogadores?: unknown[] }).jogadores?.length ?? 0) > 0);
+      const esc = com.find(e => e.nome === escalao) ?? (compativel ? com.find(e => compativel(escalao, e.nome)) : undefined);
+      return { torneio, escalaoNome: esc?.nome ?? escalao };
+    },
+  };
+}
 
 /** O nome inteiro e cada parte dele: as provas juntam muitas vezes o clube ao
  *  campo («Oeiras Green Valley / Academia Municipal de Golfe»). E «clube - nine-nine»,
