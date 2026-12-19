@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-18T23:20:41.449Z",
+  "lastUpdated": "2026-12-19T01:38:11.623Z",
   "generatedBy": "scripts/build-tournaments-tracking.js",
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "summary": {
     "total": 2522,
     "complete": 924,
     "in_progress": 1,
-    "future": 72,
+    "future": 73,
     "stale": 390,
-    "excluded": 1134,
+    "excluded": 1133,
     "missing_admissions": 0,
     "missing_classif": 0,
     "missing_scorecards": 1,
@@ -2273,7 +2273,7 @@
       "date": "2027-01-17",
       "rounds": 1,
       "has_admissions": true,
-      "admissions_count": 2,
+      "admissions_count": 3,
       "has_draws": false,
       "draws_rounds_with_data": 0,
       "draws_players_total": 0,
@@ -2284,9 +2284,8 @@
       "scorecards_source": null,
       "scorecards_ratio": 0,
       "full_scorecards_ratio": 0,
-      "has_manuel": false,
-      "status": "excluded",
-      "excluded_reason": "Drive sem Manuel — coberto pelo pipeline drive-data"
+      "has_manuel": true,
+      "status": "future"
     },
     {
       "ccode": "987",
