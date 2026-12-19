@@ -2232,8 +2232,8 @@
       "fee_18": "485.00",
       "tour": "Domestic Championships Tour",
       "type": 1,
-      "total_inscritos": 340,
-      "total_maximo": 346,
+      "total_inscritos": 339,
+      "total_maximo": 347,
       "escaloes": [
         {
           "age_group": 1,
@@ -2369,10 +2369,10 @@
           "holes": 9,
           "flight_id": 307480,
           "inscritos": 17,
-          "maximo": 17,
-          "vagas": 0,
-          "pct_cheio": 100,
-          "desistentes": 1,
+          "maximo": 18,
+          "vagas": 1,
+          "pct_cheio": 94,
+          "desistentes": 2,
           "jogadores": [
             {
               "nome": "Austin Jones",
@@ -2483,6 +2483,15 @@
               "regObs": true
             },
             {
+              "nome": "Michael Jr Santos",
+              "pais": "US",
+              "cidade": "Augusta, GA",
+              "pid": 1893781,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Raj Chimmani",
               "pais": "US",
               "cidade": "Lakewood Ranch, FL",
@@ -2496,15 +2505,6 @@
               "pais": "US",
               "cidade": "Taylorsville, GA",
               "pid": 1859703,
-              "firstSeen": "2026-11-18T14:17:19.658Z",
-              "regDia": "2026-11-18",
-              "regObs": true
-            },
-            {
-              "nome": "Slade  Middlebrook",
-              "pais": "US",
-              "cidade": "Granbury , TX",
-              "pid": 1856017,
               "firstSeen": "2026-11-18T14:17:19.658Z",
               "regDia": "2026-11-18",
               "regObs": true
@@ -2543,6 +2543,12 @@
             }
           ],
           "removed": [
+            {
+              "nome": "Slade  Middlebrook",
+              "removedAt": "2026-12-19T18:08:31.410Z",
+              "pais": "US",
+              "wd": true
+            },
             {
               "nome": "Gianluca Giudice",
               "removedAt": "2026-12-19T01:36:53.895Z",
@@ -5973,10 +5979,11 @@
           "genero": "Girls",
           "holes": 18,
           "flight_id": 307493,
-          "inscritos": 17,
+          "inscritos": 16,
           "maximo": 18,
-          "vagas": 1,
-          "pct_cheio": 94,
+          "vagas": 2,
+          "pct_cheio": 89,
+          "desistentes": 1,
           "jogadores": [
             {
               "nome": "Abigail Ollhoff",
@@ -6069,15 +6076,6 @@
               "regObs": true
             },
             {
-              "nome": "Maya Principe",
-              "pais": "US",
-              "cidade": "Jacksonville, FL",
-              "pid": 1890991,
-              "firstSeen": "2026-12-11T19:36:06.151Z",
-              "regDia": "2026-12-11",
-              "regObs": true
-            },
-            {
               "nome": "Mila  Auth",
               "pais": "US",
               "cidade": "Stuart, FL",
@@ -6135,7 +6133,7 @@
           "paises": [
             {
               "pais": "US",
-              "n": 15
+              "n": 14
             },
             {
               "pais": "GB-ENG",
@@ -6147,6 +6145,12 @@
             }
           ],
           "removed": [
+            {
+              "nome": "Maya Principe",
+              "removedAt": "2026-12-19T18:08:31.410Z",
+              "pais": "US",
+              "wd": true
+            },
             {
               "nome": "Madison Murphy",
               "removedAt": "2026-12-16T03:46:05.020Z",
@@ -6165,7 +6169,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:00.610Z",
+      "ultima_atualizacao": "2026-12-19T18:07:46.354Z",
       "seguido": true
     },
     {
@@ -31555,7 +31559,7 @@
       "fee_18": "45.00",
       "tour": "Cairo (EG) Tour",
       "type": 6,
-      "total_inscritos": 25,
+      "total_inscritos": 24,
       "total_maximo": 168,
       "escaloes": [
         {
@@ -31590,10 +31594,11 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 294240,
-          "inscritos": 2,
+          "inscritos": 1,
           "maximo": 12,
-          "vagas": 10,
-          "pct_cheio": 17,
+          "vagas": 11,
+          "pct_cheio": 8,
+          "desistentes": 1,
           "jogadores": null,
           "paises": null
         },
@@ -31889,7 +31894,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:08.387Z"
+      "ultima_atualizacao": "2026-12-19T18:07:54.060Z"
     },
     {
       "t": 23762,
@@ -32630,7 +32635,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:08.795Z"
+      "ultima_atualizacao": "2026-12-19T18:07:54.465Z"
     },
     {
       "t": 23695,
@@ -33353,7 +33358,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:09.207Z"
+      "ultima_atualizacao": "2026-12-19T18:07:54.870Z"
     },
     {
       "t": 23009,
@@ -34002,7 +34007,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:10.438Z"
+      "ultima_atualizacao": "2026-12-19T18:07:55.275Z"
     },
     {
       "t": 23088,
@@ -34276,7 +34281,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:10.847Z"
+      "ultima_atualizacao": "2026-12-19T18:07:55.680Z"
     },
     {
       "t": 23768,
@@ -34543,7 +34548,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:11.258Z"
+      "ultima_atualizacao": "2026-12-19T18:07:56.086Z"
     },
     {
       "t": 23891,
@@ -35129,7 +35134,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:11.667Z"
+      "ultima_atualizacao": "2026-12-19T18:07:56.494Z"
     },
     {
       "t": 23856,
@@ -35171,7 +35176,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:12.077Z"
+      "ultima_atualizacao": "2026-12-19T18:07:56.902Z"
     },
     {
       "t": 23817,
@@ -35183,7 +35188,7 @@
       "fee_18": "445.00",
       "tour": "Domestic Championships Tour",
       "type": 1,
-      "total_inscritos": 225,
+      "total_inscritos": 227,
       "total_maximo": 249,
       "escaloes": [
         {
@@ -35963,10 +35968,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 309500,
-          "inscritos": 26,
+          "inscritos": 27,
           "maximo": 27,
-          "vagas": 1,
-          "pct_cheio": 96,
+          "vagas": 0,
+          "pct_cheio": 100,
           "jogadores": [
             {
               "nome": "Aidan Caruso",
@@ -36149,6 +36154,15 @@
               "regObs": false
             },
             {
+              "nome": "Micah Rottcher",
+              "pais": "US",
+              "cidade": "Rogers, AR",
+              "pid": 1893802,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Nicholas  Nowak",
               "pais": "US",
               "cidade": "Dallas, TX",
@@ -36206,7 +36220,7 @@
           "paises": [
             {
               "pais": "US",
-              "n": 25
+              "n": 26
             },
             {
               "pais": "CH",
@@ -36252,10 +36266,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 309501,
-          "inscritos": 42,
+          "inscritos": 43,
           "maximo": 45,
-          "vagas": 3,
-          "pct_cheio": 93,
+          "vagas": 2,
+          "pct_cheio": 96,
           "jogadores": [
             {
               "nome": "Alec Dier",
@@ -36373,6 +36387,15 @@
               "firstSeen": "2026-10-14T12:50:47.846Z",
               "regDia": "2026-10-14",
               "regObs": false
+            },
+            {
+              "nome": "Fortner  Quincey",
+              "pais": "US",
+              "cidade": "Newton, AL",
+              "pid": 1893836,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
             },
             {
               "nome": "Gavin Grant",
@@ -36639,7 +36662,7 @@
           "paises": [
             {
               "pais": "US",
-              "n": 42
+              "n": 43
             }
           ],
           "removed": [
@@ -36812,7 +36835,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:14.534Z"
+      "ultima_atualizacao": "2026-12-19T18:07:59.344Z"
     },
     {
       "t": 23825,
@@ -37252,7 +37275,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:14.943Z"
+      "ultima_atualizacao": "2026-12-19T18:07:59.751Z"
     },
     {
       "t": 23899,
@@ -37517,7 +37540,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:15.351Z"
+      "ultima_atualizacao": "2026-12-19T18:08:00.157Z"
     },
     {
       "t": 23930,
@@ -38033,7 +38056,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:15.761Z"
+      "ultima_atualizacao": "2026-12-19T18:08:00.560Z"
     },
     {
       "t": 23950,
@@ -38045,7 +38068,7 @@
       "fee_18": "365.00",
       "tour": "State Invitationals Tour",
       "type": 7,
-      "total_inscritos": 130,
+      "total_inscritos": 131,
       "total_maximo": 135,
       "escaloes": [
         {
@@ -38067,10 +38090,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 311259,
-          "inscritos": 11,
+          "inscritos": 12,
           "maximo": 12,
-          "vagas": 1,
-          "pct_cheio": 92,
+          "vagas": 0,
+          "pct_cheio": 100,
           "jogadores": null,
           "paises": null
         },
@@ -38804,7 +38827,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:16.578Z"
+      "ultima_atualizacao": "2026-12-19T18:08:00.966Z"
     },
     {
       "t": 23803,
@@ -39002,7 +39025,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:16.989Z"
+      "ultima_atualizacao": "2026-12-19T18:08:01.371Z"
     },
     {
       "t": 23849,
@@ -39261,7 +39284,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:17.399Z"
+      "ultima_atualizacao": "2026-12-19T18:08:01.776Z"
     },
     {
       "t": 23900,
@@ -39498,7 +39521,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:17.806Z"
+      "ultima_atualizacao": "2026-12-19T18:08:02.182Z"
     },
     {
       "t": 23873,
@@ -39510,7 +39533,7 @@
       "fee_18": "0.00",
       "tour": "International Championships Tour",
       "type": 8,
-      "total_inscritos": 223,
+      "total_inscritos": 224,
       "total_maximo": 333,
       "escaloes": [
         {
@@ -40637,10 +40660,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 310235,
-          "inscritos": 19,
+          "inscritos": 20,
           "maximo": 30,
-          "vagas": 11,
-          "pct_cheio": 63,
+          "vagas": 10,
+          "pct_cheio": 67,
           "jogadores": null,
           "paises": null
         },
@@ -40723,7 +40746,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:19.035Z"
+      "ultima_atualizacao": "2026-12-19T18:08:02.585Z"
     },
     {
       "t": 23769,
@@ -40735,7 +40758,7 @@
       "fee_18": "87.00",
       "tour": "United Arab Emirates (UAE) Tour",
       "type": 5,
-      "total_inscritos": 53,
+      "total_inscritos": 54,
       "total_maximo": 90,
       "escaloes": [
         {
@@ -40783,10 +40806,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 308829,
-          "inscritos": 4,
+          "inscritos": 5,
           "maximo": 6,
-          "vagas": 2,
-          "pct_cheio": 67,
+          "vagas": 1,
+          "pct_cheio": 83,
           "jogadores": [
             {
               "nome": "Isaac Afiouni",
@@ -40816,6 +40839,15 @@
               "regObs": true
             },
             {
+              "nome": "Sebastian Chard",
+              "pais": "GB-ENG",
+              "cidade": "Preston, LAN",
+              "pid": 1893805,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Zayn Maktari",
               "pais": "AE",
               "cidade": "Dubai, DU",
@@ -40836,6 +40868,10 @@
             },
             {
               "pais": "NZ",
+              "n": 1
+            },
+            {
+              "pais": "GB-ENG",
               "n": 1
             }
           ]
@@ -41324,7 +41360,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:19.440Z"
+      "ultima_atualizacao": "2026-12-19T18:08:03.396Z"
     },
     {
       "t": 23885,
@@ -41722,7 +41758,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:19.850Z"
+      "ultima_atualizacao": "2026-12-19T18:08:03.800Z"
     },
     {
       "t": 23527,
@@ -42108,7 +42144,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:21.076Z"
+      "ultima_atualizacao": "2026-12-19T18:08:04.207Z"
     },
     {
       "t": 23511,
@@ -42814,7 +42850,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:21.897Z"
+      "ultima_atualizacao": "2026-12-19T18:08:04.613Z"
     },
     {
       "t": 23931,
@@ -43127,7 +43163,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:22.305Z"
+      "ultima_atualizacao": "2026-12-19T18:08:05.019Z"
     },
     {
       "t": 23809,
@@ -43325,7 +43361,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:23.947Z"
+      "ultima_atualizacao": "2026-12-19T18:08:05.829Z"
     },
     {
       "t": 23919,
@@ -43727,7 +43763,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:24.357Z"
+      "ultima_atualizacao": "2026-12-19T18:08:06.237Z"
     },
     {
       "t": 23864,
@@ -43880,7 +43916,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:24.768Z"
+      "ultima_atualizacao": "2026-12-19T18:08:06.643Z"
     },
     {
       "t": 23903,
@@ -44136,7 +44172,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:25.177Z"
+      "ultima_atualizacao": "2026-12-19T18:08:07.049Z"
     },
     {
       "t": 23871,
@@ -44148,7 +44184,7 @@
       "fee_18": "585.00",
       "tour": "Domestic Championships Tour",
       "type": 1,
-      "total_inscritos": 301,
+      "total_inscritos": 302,
       "total_maximo": 318,
       "escaloes": [
         {
@@ -45446,10 +45482,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 310208,
-          "inscritos": 44,
+          "inscritos": 45,
           "maximo": 45,
-          "vagas": 1,
-          "pct_cheio": 98,
+          "vagas": 0,
+          "pct_cheio": 100,
           "jogadores": [
             {
               "nome": "Andrew Hang",
@@ -45639,6 +45675,15 @@
               "firstSeen": "2026-11-04T15:15:28.121Z",
               "regDia": "2026-11-04",
               "regObs": false
+            },
+            {
+              "nome": "Julian Van Johnson",
+              "pais": "CA",
+              "cidade": "Gilbert, AZ",
+              "pid": 1893838,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
             },
             {
               "nome": "Justin Benedict",
@@ -45855,7 +45900,7 @@
             },
             {
               "pais": "CA",
-              "n": 2
+              "n": 3
             }
           ],
           "removed": [
@@ -45978,7 +46023,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:29.282Z"
+      "ultima_atualizacao": "2026-12-19T18:08:08.672Z"
     },
     {
       "t": 23929,
@@ -46176,7 +46221,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:29.694Z"
+      "ultima_atualizacao": "2026-12-19T18:08:09.078Z"
     },
     {
       "t": 23870,
@@ -46800,7 +46845,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:31.335Z"
+      "ultima_atualizacao": "2026-12-19T18:08:10.296Z"
     },
     {
       "t": 23912,
@@ -47013,7 +47058,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:31.747Z"
+      "ultima_atualizacao": "2026-12-19T18:08:10.699Z"
     },
     {
       "t": 23772,
@@ -47025,7 +47070,7 @@
       "fee_18": "87.00",
       "tour": "United Arab Emirates (UAE) Tour",
       "type": 5,
-      "total_inscritos": 41,
+      "total_inscritos": 42,
       "total_maximo": 90,
       "escaloes": [
         {
@@ -47073,10 +47118,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 308871,
-          "inscritos": 3,
+          "inscritos": 4,
           "maximo": 6,
-          "vagas": 3,
-          "pct_cheio": 50,
+          "vagas": 2,
+          "pct_cheio": 67,
           "jogadores": [
             {
               "nome": "Isaac Afiouni",
@@ -47097,6 +47142,15 @@
               "regObs": false
             },
             {
+              "nome": "Sebastian Chard",
+              "pais": "GB-ENG",
+              "cidade": "Preston, LAN",
+              "pid": 1893809,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Zayn Maktari",
               "pais": "AE",
               "cidade": "Dubai, DU",
@@ -47113,6 +47167,10 @@
             },
             {
               "pais": "LB",
+              "n": 1
+            },
+            {
+              "pais": "GB-ENG",
               "n": 1
             }
           ]
@@ -47544,7 +47602,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:33.801Z"
+      "ultima_atualizacao": "2026-12-19T18:08:12.734Z"
     },
     {
       "t": 23832,
@@ -47925,7 +47983,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:34.210Z"
+      "ultima_atualizacao": "2026-12-19T18:08:13.142Z"
     },
     {
       "t": 23855,
@@ -48171,7 +48229,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:34.623Z"
+      "ultima_atualizacao": "2026-12-19T18:08:13.550Z"
     },
     {
       "t": 23879,
@@ -48369,7 +48427,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:35.031Z"
+      "ultima_atualizacao": "2026-12-19T18:08:13.959Z"
     },
     {
       "t": 23898,
@@ -48630,7 +48688,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:35.443Z"
+      "ultima_atualizacao": "2026-12-19T18:08:14.363Z"
     },
     {
       "t": 23939,
@@ -48903,7 +48961,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:35.855Z"
+      "ultima_atualizacao": "2026-12-19T18:08:14.769Z"
     },
     {
       "t": 23816,
@@ -49131,7 +49189,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:38.309Z"
+      "ultima_atualizacao": "2026-12-19T18:08:17.202Z"
     },
     {
       "t": 23940,
@@ -49419,7 +49477,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:39.541Z"
+      "ultima_atualizacao": "2026-12-19T18:08:17.606Z"
     },
     {
       "t": 23714,
@@ -49617,7 +49675,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:39.953Z"
+      "ultima_atualizacao": "2026-12-19T18:08:18.009Z"
     },
     {
       "t": 23863,
@@ -49815,7 +49873,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:40.362Z"
+      "ultima_atualizacao": "2026-12-19T18:08:18.416Z"
     },
     {
       "t": 23956,
@@ -50013,7 +50071,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:40.772Z"
+      "ultima_atualizacao": "2026-12-19T18:08:18.821Z"
     },
     {
       "t": 23962,
@@ -50396,7 +50454,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:41.593Z"
+      "ultima_atualizacao": "2026-12-19T18:08:19.228Z"
     },
     {
       "t": 23608,
@@ -51478,7 +51536,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:43.646Z"
+      "ultima_atualizacao": "2026-12-19T18:08:20.448Z"
     },
     {
       "t": 23840,
@@ -51724,7 +51782,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:44.878Z"
+      "ultima_atualizacao": "2026-12-19T18:08:22.884Z"
     },
     {
       "t": 23948,
@@ -51952,7 +52010,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:45.289Z"
+      "ultima_atualizacao": "2026-12-19T18:08:23.294Z"
     },
     {
       "t": 23775,
@@ -51964,7 +52022,7 @@
       "fee_18": "87.00",
       "tour": "United Arab Emirates (UAE) Tour",
       "type": 6,
-      "total_inscritos": 42,
+      "total_inscritos": 43,
       "total_maximo": 90,
       "escaloes": [
         {
@@ -52012,10 +52070,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 308913,
-          "inscritos": 4,
+          "inscritos": 5,
           "maximo": 6,
-          "vagas": 2,
-          "pct_cheio": 67,
+          "vagas": 1,
+          "pct_cheio": 83,
           "jogadores": [
             {
               "nome": "Isaac Afiouni",
@@ -52045,6 +52103,15 @@
               "regObs": true
             },
             {
+              "nome": "Sebastian Chard",
+              "pais": "GB-ENG",
+              "cidade": "Preston, LAN",
+              "pid": 1893812,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Zayn Maktari",
               "pais": "AE",
               "cidade": "Dubai, DU",
@@ -52065,6 +52132,10 @@
             },
             {
               "pais": "NZ",
+              "n": 1
+            },
+            {
+              "pais": "GB-ENG",
               "n": 1
             }
           ]
@@ -52483,7 +52554,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:46.928Z"
+      "ultima_atualizacao": "2026-12-19T18:08:25.324Z"
     },
     {
       "t": 23715,
@@ -53400,7 +53471,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:48.160Z"
+      "ultima_atualizacao": "2026-12-19T18:08:26.137Z"
     },
     {
       "t": 23716,
@@ -53875,7 +53946,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:49.393Z"
+      "ultima_atualizacao": "2026-12-19T18:08:26.950Z"
     },
     {
       "t": 23857,
@@ -54102,7 +54173,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:51.436Z"
+      "ultima_atualizacao": "2026-12-19T18:08:28.574Z"
     },
     {
       "t": 23949,
@@ -54114,7 +54185,7 @@
       "fee_18": "585.00",
       "tour": "International Championships Tour",
       "type": 8,
-      "total_inscritos": 177,
+      "total_inscritos": 181,
       "total_maximo": 642,
       "todos_escaloes": true,
       "escaloes": [
@@ -54124,10 +54195,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 311243,
-          "inscritos": 9,
+          "inscritos": 10,
           "maximo": 54,
-          "vagas": 45,
-          "pct_cheio": 17,
+          "vagas": 44,
+          "pct_cheio": 19,
           "jogadores": [
             {
               "nome": "Arthur Realis-Luc",
@@ -54193,6 +54264,15 @@
               "regObs": true
             },
             {
+              "nome": "Matei Andrei David",
+              "pais": "RO",
+              "cidade": "Bucharest, B",
+              "pid": 1893832,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Max Everard-Pennell",
               "pais": "GB",
               "cidade": "Sevenoaks , KEN",
@@ -54226,6 +54306,10 @@
             },
             {
               "pais": "IT",
+              "n": 1
+            },
+            {
+              "pais": "RO",
               "n": 1
             }
           ]
@@ -54775,10 +54859,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 311246,
-          "inscritos": 21,
+          "inscritos": 23,
           "maximo": 60,
-          "vagas": 39,
-          "pct_cheio": 35,
+          "vagas": 37,
+          "pct_cheio": 38,
           "jogadores": [
             {
               "nome": "Aahil Patel",
@@ -54797,6 +54881,15 @@
               "firstSeen": "2026-12-15T03:02:41.874Z",
               "regDia": "2026-12-15",
               "regObs": false
+            },
+            {
+              "nome": "Benji Humble",
+              "pais": "GB",
+              "cidade": "Eccles, SLF",
+              "pid": 1893833,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
             },
             {
               "nome": "Christopher  Jez",
@@ -54925,6 +55018,15 @@
               "regObs": false
             },
             {
+              "nome": "Leopold Rummel",
+              "pais": "DE",
+              "cidade": "Grünwald, BY",
+              "pid": 1893839,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Oliver Pritchard",
               "pais": "GB-ENG",
               "cidade": "Leeds, NYK",
@@ -54977,7 +55079,7 @@
             },
             {
               "pais": "GB",
-              "n": 4
+              "n": 5
             },
             {
               "pais": "GB-ENG",
@@ -54993,6 +55095,10 @@
             },
             {
               "pais": "PT",
+              "n": 1
+            },
+            {
+              "pais": "DE",
               "n": 1
             }
           ]
@@ -55764,10 +55870,10 @@
           "genero": "Girls",
           "holes": 9,
           "flight_id": 311251,
-          "inscritos": 5,
+          "inscritos": 6,
           "maximo": 36,
-          "vagas": 31,
-          "pct_cheio": 14,
+          "vagas": 30,
+          "pct_cheio": 17,
           "jogadores": [
             {
               "nome": "Arabella  Offen",
@@ -55786,6 +55892,15 @@
               "firstSeen": "2026-12-15T03:19:03.948Z",
               "regDia": "2026-12-15",
               "regObs": false
+            },
+            {
+              "nome": "Harper Meyer",
+              "pais": "US",
+              "cidade": "Raleigh, NC",
+              "pid": 1893840,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
             },
             {
               "nome": "Isla Harper",
@@ -55817,11 +55932,11 @@
           ],
           "paises": [
             {
-              "pais": "GB",
-              "n": 2
+              "pais": "US",
+              "n": 3
             },
             {
-              "pais": "US",
+              "pais": "GB",
               "n": 2
             },
             {
@@ -56342,7 +56457,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:07.980Z"
+      "ultima_atualizacao": "2026-12-19T18:07:53.655Z"
     },
     {
       "t": 23970,
@@ -56354,7 +56469,7 @@
       "fee_18": "81.00",
       "tour": "San Antonio Tour",
       "type": 6,
-      "total_inscritos": 15,
+      "total_inscritos": 16,
       "total_maximo": 93,
       "escaloes": [
         {
@@ -56481,12 +56596,27 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 311533,
-          "inscritos": 0,
+          "inscritos": 1,
           "maximo": 9,
-          "vagas": 9,
-          "pct_cheio": 0,
-          "jogadores": null,
-          "paises": null
+          "vagas": 8,
+          "pct_cheio": 11,
+          "jogadores": [
+            {
+              "nome": "Callaway  Krug",
+              "pais": "US",
+              "cidade": "New Braunfels , TX",
+              "pid": 1893827,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            }
+          ],
+          "paises": [
+            {
+              "pais": "US",
+              "n": 1
+            }
+          ]
         },
         {
           "age_group": 341,
@@ -56630,7 +56760,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:36.264Z"
+      "ultima_atualizacao": "2026-12-19T18:08:15.580Z"
     },
     {
       "t": 23976,
@@ -56828,7 +56958,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:45.700Z"
+      "ultima_atualizacao": "2026-12-19T18:08:23.700Z"
     },
     {
       "t": 23983,
@@ -57116,7 +57246,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:32.569Z"
+      "ultima_atualizacao": "2026-12-19T18:08:11.106Z"
     },
     {
       "t": 23985,
@@ -57128,7 +57258,7 @@
       "fee_18": "225.00",
       "tour": "Teen Series Tour",
       "type": 2,
-      "total_inscritos": 67,
+      "total_inscritos": 68,
       "total_maximo": 90,
       "escaloes": [
         {
@@ -57347,15 +57477,15 @@
           "genero": "Girls",
           "holes": 18,
           "flight_id": 311741,
-          "inscritos": 20,
+          "inscritos": 21,
           "maximo": 33,
-          "vagas": 13,
-          "pct_cheio": 61,
+          "vagas": 12,
+          "pct_cheio": 64,
           "jogadores": null,
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:30.515Z"
+      "ultima_atualizacao": "2026-12-19T18:08:09.482Z"
     },
     {
       "t": 23986,
@@ -57676,7 +57806,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:30.927Z"
+      "ultima_atualizacao": "2026-12-19T18:08:09.892Z"
     },
     {
       "t": 23987,
@@ -58146,7 +58276,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:43.235Z"
+      "ultima_atualizacao": "2026-12-19T18:08:20.043Z"
     },
     {
       "t": 23984,
@@ -58158,7 +58288,7 @@
       "fee_18": "435.00",
       "tour": "Domestic Championships Tour",
       "type": 1,
-      "total_inscritos": 253,
+      "total_inscritos": 255,
       "total_maximo": 369,
       "escaloes": [
         {
@@ -58180,10 +58310,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 311725,
-          "inscritos": 9,
+          "inscritos": 10,
           "maximo": 15,
-          "vagas": 6,
-          "pct_cheio": 60,
+          "vagas": 5,
+          "pct_cheio": 67,
           "jogadores": null,
           "paises": null
         },
@@ -59433,10 +59563,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 311731,
-          "inscritos": 49,
+          "inscritos": 50,
           "maximo": 63,
-          "vagas": 14,
-          "pct_cheio": 78,
+          "vagas": 13,
+          "pct_cheio": 79,
           "jogadores": [
             {
               "nome": "Aiden  Tall",
@@ -59878,12 +60008,21 @@
               "firstSeen": "2026-12-16T03:46:05.020Z",
               "regDia": "2026-12-16",
               "regObs": true
+            },
+            {
+              "nome": "Zane Madison",
+              "pais": "US",
+              "cidade": "Evans, GA",
+              "pid": 1893828,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
             }
           ],
           "paises": [
             {
               "pais": "US",
-              "n": 48
+              "n": 49
             },
             {
               "pais": "CA",
@@ -59990,7 +60129,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:44.056Z"
+      "ultima_atualizacao": "2026-12-19T18:08:22.069Z"
     },
     {
       "t": 23996,
@@ -60524,7 +60663,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:32.980Z"
+      "ultima_atualizacao": "2026-12-19T18:08:11.513Z"
     },
     {
       "t": 23988,
@@ -60536,7 +60675,7 @@
       "fee_18": "335.00",
       "tour": "Teen Series Tour",
       "type": 2,
-      "total_inscritos": 4,
+      "total_inscritos": 5,
       "total_maximo": 69,
       "escaloes": [
         {
@@ -60545,10 +60684,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 311758,
-          "inscritos": 2,
+          "inscritos": 3,
           "maximo": 36,
-          "vagas": 34,
-          "pct_cheio": 6,
+          "vagas": 33,
+          "pct_cheio": 8,
           "jogadores": null,
           "paises": null
         },
@@ -60603,7 +60742,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:48.981Z"
+      "ultima_atualizacao": "2026-12-19T18:08:26.543Z"
     },
     {
       "t": 24005,
@@ -60615,7 +60754,7 @@
       "fee_18": "315.00",
       "tour": "Teen Series Tour",
       "type": 2,
-      "total_inscritos": 88,
+      "total_inscritos": 90,
       "total_maximo": 120,
       "escaloes": [
         {
@@ -60624,10 +60763,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 311969,
-          "inscritos": 34,
+          "inscritos": 35,
           "maximo": 48,
-          "vagas": 14,
-          "pct_cheio": 71,
+          "vagas": 13,
+          "pct_cheio": 73,
           "jogadores": null,
           "paises": null
         },
@@ -60919,15 +61058,15 @@
           "genero": "Girls",
           "holes": 18,
           "flight_id": 311970,
-          "inscritos": 26,
+          "inscritos": 27,
           "maximo": 32,
-          "vagas": 6,
-          "pct_cheio": 81,
+          "vagas": 5,
+          "pct_cheio": 84,
           "jogadores": null,
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:23.534Z"
+      "ultima_atualizacao": "2026-12-19T18:08:05.424Z"
     },
     {
       "t": 24001,
@@ -60939,7 +61078,7 @@
       "fee_18": "107.00",
       "tour": "West Palm Beach Tour",
       "type": 6,
-      "total_inscritos": 77,
+      "total_inscritos": 78,
       "total_maximo": 105,
       "escaloes": [
         {
@@ -61388,10 +61527,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 311912,
-          "inscritos": 0,
+          "inscritos": 1,
           "maximo": 6,
-          "vagas": 6,
-          "pct_cheio": 0,
+          "vagas": 5,
+          "pct_cheio": 17,
           "jogadores": null,
           "paises": null
         },
@@ -61474,7 +61613,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:46.518Z"
+      "ultima_atualizacao": "2026-12-19T18:08:24.515Z"
     },
     {
       "t": 24011,
@@ -61944,7 +62083,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:47.748Z"
+      "ultima_atualizacao": "2026-12-19T18:08:25.729Z"
     },
     {
       "t": 24025,
@@ -61956,7 +62095,7 @@
       "fee_18": "335.00",
       "tour": "State Invitationals Tour",
       "type": 7,
-      "total_inscritos": 58,
+      "total_inscritos": 62,
       "total_maximo": 96,
       "escaloes": [
         {
@@ -61965,10 +62104,10 @@
           "genero": "Boys",
           "holes": 9,
           "flight_id": 312227,
-          "inscritos": 1,
+          "inscritos": 2,
           "maximo": 6,
-          "vagas": 5,
-          "pct_cheio": 17,
+          "vagas": 4,
+          "pct_cheio": 33,
           "jogadores": null,
           "paises": null
         },
@@ -62059,10 +62198,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 312219,
-          "inscritos": 8,
+          "inscritos": 9,
           "maximo": 9,
-          "vagas": 1,
-          "pct_cheio": 89,
+          "vagas": 0,
+          "pct_cheio": 100,
           "jogadores": [
             {
               "nome": "BRODY TSUI",
@@ -62135,12 +62274,21 @@
               "firstSeen": "2026-12-19T01:36:53.895Z",
               "regDia": "2026-12-19",
               "regObs": true
+            },
+            {
+              "nome": "Rocco Rotola",
+              "pais": "US",
+              "cidade": "Wichita, KS",
+              "pid": 1893835,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
             }
           ],
           "paises": [
             {
               "pais": "US",
-              "n": 8
+              "n": 9
             }
           ]
         },
@@ -62422,10 +62570,10 @@
           "genero": "Girls",
           "holes": 18,
           "flight_id": 312225,
-          "inscritos": 6,
+          "inscritos": 8,
           "maximo": 9,
-          "vagas": 3,
-          "pct_cheio": 67,
+          "vagas": 1,
+          "pct_cheio": 89,
           "jogadores": null,
           "paises": null
         },
@@ -62443,7 +62591,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:50.619Z"
+      "ultima_atualizacao": "2026-12-19T18:08:27.762Z"
     },
     {
       "t": 24023,
@@ -62455,7 +62603,7 @@
       "fee_18": "79.00",
       "tour": "Phoenix Tour",
       "type": 6,
-      "total_inscritos": 88,
+      "total_inscritos": 89,
       "total_maximo": 186,
       "escaloes": [
         {
@@ -62759,10 +62907,10 @@
           "genero": "Boys",
           "holes": 18,
           "flight_id": 312203,
-          "inscritos": 21,
+          "inscritos": 22,
           "maximo": 24,
-          "vagas": 3,
-          "pct_cheio": 88,
+          "vagas": 2,
+          "pct_cheio": 92,
           "jogadores": [
             {
               "nome": "Brady Baron",
@@ -62909,6 +63057,15 @@
               "regObs": false
             },
             {
+              "nome": "Maxwell Gerlach",
+              "pais": "US",
+              "cidade": "Chandler, AZ",
+              "pid": 1893801,
+              "firstSeen": "2026-12-19T18:08:31.410Z",
+              "regDia": "2026-12-19",
+              "regObs": true
+            },
+            {
               "nome": "Oliver Wain",
               "pais": "US",
               "cidade": "85024, AZ",
@@ -62957,7 +63114,7 @@
           "paises": [
             {
               "pais": "US",
-              "n": 21
+              "n": 22
             }
           ]
         },
@@ -63040,7 +63197,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:52.255Z"
+      "ultima_atualizacao": "2026-12-19T18:08:29.791Z"
     },
     {
       "t": 24014,
@@ -63225,7 +63382,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:53.073Z"
+      "ultima_atualizacao": "2026-12-19T18:08:30.604Z"
     },
     {
       "t": 24024,
@@ -63319,7 +63476,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:53.485Z"
+      "ultima_atualizacao": "2026-12-19T18:08:31.007Z"
     },
     {
       "t": 24031,
@@ -63556,7 +63713,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:46.112Z"
+      "ultima_atualizacao": "2026-12-19T18:08:24.109Z"
     },
     {
       "t": 24038,
@@ -63754,7 +63911,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:42.003Z"
+      "ultima_atualizacao": "2026-12-19T18:08:19.634Z"
     },
     {
       "t": 24044,
@@ -63967,7 +64124,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:37.082Z"
+      "ultima_atualizacao": "2026-12-19T18:08:15.988Z"
     },
     {
       "t": 24045,
@@ -64127,7 +64284,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:51.028Z"
+      "ultima_atualizacao": "2026-12-19T18:08:28.168Z"
     },
     {
       "t": 24052,
@@ -64325,7 +64482,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:37.492Z"
+      "ultima_atualizacao": "2026-12-19T18:08:16.390Z"
     },
     {
       "t": 24060,
@@ -64523,7 +64680,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:44.467Z"
+      "ultima_atualizacao": "2026-12-19T18:08:22.476Z"
     },
     {
       "t": 24046,
@@ -64721,7 +64878,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:52.664Z"
+      "ultima_atualizacao": "2026-12-19T18:08:30.198Z"
     },
     {
       "t": 24066,
@@ -64919,7 +65076,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:33.391Z"
+      "ultima_atualizacao": "2026-12-19T18:08:11.922Z"
     },
     {
       "t": 24072,
@@ -65117,7 +65274,7 @@
           "paises": null
         }
       ],
-      "ultima_atualizacao": "2026-12-19T01:36:37.900Z"
+      "ultima_atualizacao": "2026-12-19T18:08:16.797Z"
     }
   ]
 }
