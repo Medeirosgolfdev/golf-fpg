@@ -349,16 +349,50 @@ export function zonaDaProva(p: Prova): ZonaId | null {
   if (/emirados|áfrica do sul|south africa/i.test(pais)) return "mundo";
   return "eur";
 }
+/** A zona de uma prova em Portugal (Mariana, 19/12/2026: «da mesma forma que no "lá fora" em países, em
+ *  Portugal podia ter zonas (sul, norte, centro e "outros")»). O Drive Tour traz a região da FPG (Norte,
+ *  Tejo, Sul — Tejo conta como Centro); nas outras lê-se o campo. «Outros» = Madeira e Açores. Campo que
+ *  não se reconhece → null (a página conta-o em «Outros»; o teste obriga a acrescentá-lo aqui). */
+export type ZonaPtId = "norte" | "centro" | "sul" | "outros";
+export const ZONAS_PT: readonly (readonly [ZonaPtId, string])[] = [["norte", "Norte"], ["centro", "Centro"], ["sul", "Sul"], ["outros", "Outros"]];
+const ZONA_PT_CAMPO: readonly (readonly [ZonaPtId, RegExp])[] = [
+  ["outros", /madeira|santo da serra|palheiro|porto santo|a[çc]ores|azores|terceira|s[ãa]o miguel|furnas|batalha golf/i],
+  ["sul", /algarve|vilamoura|laguna|millennium|pinhal|quinta do lago|vale do lobo|penina|morgado|[áa]lamos|palmares|boavista|quinta da ria|quinta de cima|castro marim|quinta do vale|amendoeira|faldo|salgados|pine cliffs|monte rei|benamor|dom pedro|gramacho|vale da pinta|espiche|vila sol|balaia/i],
+  ["norte", /oporto|\bporto\b|vidago|amarante|miramar|vale pis[ãa]o|estela|ponte de lima|braga|viana|axis/i],
+  ["centro", /lisbo|estoril|belas|oeiras|aroeira|quinta do peru|santo est[êe]v[ãa]o|campo real|el rey|[óo]bidos|west cliffs|bom sucesso|tr[óo]ia|comporta|montado|penha longa|quinta da marinha|beloura|ribagolfe|viseu|caramulo|montebelo|coimbra|leiria|santar[ée]m/i],
+];
+export function zonaPtDaProva(p: Prova): ZonaPtId | null {
+  if (ondeSeJoga(p) !== "pt") return null;
+  const r = (p.regiao || "").trim().toLowerCase();
+  if (r === "norte") return "norte";
+  if (r === "tejo" || r === "centro") return "centro";
+  if (r === "sul") return "sul";
+  if (r === "madeira" || r === "açores" || r === "acores") return "outros";
+  const txt = [p.local, p.campo, p.fora?.campoTexto].filter(Boolean).join(" ");
+  return (ZONA_PT_CAMPO.find(([, re]) => re.test(txt)) || [null])[0];
+}
+
 /** Circuitos que só têm provas lá fora: um `circ=` antigo com eles passa para o bloco «Lá fora». */
 const CIRC_SO_FORA = ["f-eu14", "f-u16", "f-usk", "f-usa", "egr"];
 
 /* ---------- filtro e ordem ---------- */
 /** `circs` filtra as de Portugal; `tipos` (circuito) e `zonas` (país) as de lá fora; `onde` mostra só um dos lados. */
-export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null; sexo?: Sexo | null; semData?: boolean; onde?: Onde | null; tipos?: string[]; zonas?: ZonaId[] }
+export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null; sexo?: Sexo | null; semData?: boolean; onde?: Onde | null; tipos?: string[]; zonas?: ZonaId[]; zonasPt?: ZonaPtId[] }
+/** O que se escolhe num lado SÓ mostra esse lado: escolher «Drive Tour» esconde as de fora, a não ser que
+ *  também se escolha algo lá fora (Mariana, 19/12/2026: «seleciono o drive tour e aparecem outras… wtf?»).
+ *  Sem nada escolhido em lado nenhum, aparecem todas. O lado escondido por `onde` não conta. */
+export function escolhasDosLados(f: Pick<Filtro, "circs" | "onde" | "tipos" | "zonas" | "zonasPt">): { pt: boolean; fora: boolean } {
+  return { pt: f.onde !== "fora" && (f.circs.length + (f.zonasPt?.length ?? 0)) > 0, fora: f.onde !== "pt" && ((f.tipos?.length ?? 0) + (f.zonas?.length ?? 0)) > 0 };
+}
 const passaOnde = (p: Prova, f: Filtro): boolean => {
   const o = ondeSeJoga(p);
   if (f.onde && o !== f.onde) return false;
-  if (o === "pt") return !f.circs.length || f.circs.includes(p.circ);
+  const tem = escolhasDosLados(f);
+  if (o === "pt") {
+    if (!tem.pt) return !tem.fora;
+    return (!f.circs.length || f.circs.includes(p.circ)) && (!f.zonasPt?.length || f.zonasPt.includes(zonaPtDaProva(p) ?? "outros"));
+  }
+  if (!tem.fora) return !tem.pt;
   const z = zonaDaProva(p);
   return (!f.tipos?.length || f.tipos.includes(p.circ)) && (!f.zonas?.length || (z != null && f.zonas.includes(z)));
 };
@@ -434,8 +468,8 @@ export function anoDasProximasProvas(provas: Prova[], hoje: string): number {
 }
 
 /* ---------- o endereço ---------- */
-export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null; semData?: boolean; onde?: Onde | null; tipo?: string[]; zona?: ZonaId[] }
-/** `?vista=&esc=&circ=&onde=pt|fora&tipo=&zona=&sexo=M|F&wagr=1&passadas=1&semdata=1&prova=&aba=&marca=` → estado
+export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null; semData?: boolean; onde?: Onde | null; tipo?: string[]; zona?: ZonaId[]; zonaPt?: ZonaPtId[] }
+/** `?vista=&esc=&circ=&zonapt=&onde=pt|fora&tipo=&zona=&sexo=M|F&wagr=1&passadas=1&semdata=1&prova=&aba=&marca=` → estado
  *  (`circ` = circuitos de Portugal, os mesmos nomes do PJA; `tipo`/`zona` = lá fora). Um `circ=` antigo com
  *  circuitos só de fora (ex.: `circ=f-usa`) passa para `tipo`, com `onde=fora` se não trouxer nenhum de Portugal. */
 export function lerEndereco(q: URLSearchParams): Endereco {
@@ -453,6 +487,7 @@ export function lerEndereco(q: URLSearchParams): Endereco {
     onde: ondeQ === "pt" || ondeQ === "fora" ? ondeQ : antigos.length && !circ.length ? "fora" : null,
     tipo,
     zona: (q.get("zona") || "").split(",").filter((x): x is ZonaId => (zonas as string[]).includes(x)),
+    zonaPt: (q.get("zonapt") || "").split(",").filter((x): x is ZonaPtId => ZONAS_PT.some(([k]) => k === x)),
     sexo: q.get("sexo") === "M" || q.get("sexo") === "F" ? (q.get("sexo") as Sexo) : null,
     wagr: q.get("wagr") === "1",
     passadas: q.get("passadas") === "1",
@@ -469,6 +504,7 @@ export function escreverEndereco(e: Endereco): URLSearchParams {
   if (e.esc.length) q.set("esc", ESC.filter((x) => e.esc.includes(x)).join(","));
   if (e.onde) q.set("onde", e.onde);
   if (e.circ.length && e.onde !== "fora") q.set("circ", e.circ.join(","));
+  if (e.zonaPt?.length && e.onde !== "fora") q.set("zonapt", e.zonaPt.join(","));
   if (e.tipo?.length && e.onde !== "pt") q.set("tipo", e.tipo.join(","));
   if (e.zona?.length && e.onde !== "pt") q.set("zona", e.zona.join(","));
   if (e.sexo) q.set("sexo", e.sexo);

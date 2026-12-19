@@ -20,7 +20,7 @@ import ErrorState from "../ui/ErrorState";
 import { todayIso } from "../utils/format";
 import {
   ANO_PROVAS, ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco, semData2027,
-  juntarInternacionais, juntarEgr, semCircuitosDeFora, ondeSeJoga, zonaDaProva, ZONAS, type Onde, type ZonaId, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
+  juntarInternacionais, juntarEgr, semCircuitosDeFora, ondeSeJoga, zonaDaProva, zonaPtDaProva, escolhasDosLados, ZONAS, ZONAS_PT, type ZonaPtId, type Onde, type ZonaId, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
 } from "../data/provas/provasModel";
 import { Comparar, Frequencia, Lista, Wagr } from "./provas/ProvasVistas";
 import CopiarLink from "./provas/CopiarLink";
@@ -60,7 +60,7 @@ export default function ProvasPage() {
 
   const hoje = todayIso();
   const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ.filter((k) => k in D.circuitos), wagr: e.wagr, passadas: e.passadas, aberta: e.prova, sexo: e.sexo, semData: e.semData,
-    onde: e.onde, tipos: (e.tipo || []).filter((k) => k in D.circuitos), zonas: e.zona }, hoje) : []), [D, e, hoje]);
+    onde: e.onde, tipos: (e.tipo || []).filter((k) => k in D.circuitos), zonas: e.zona, zonasPt: e.zonaPt }, hoje) : []), [D, e, hoje]);
 
   if ((loading || loadingI || loadingE) && !D) return <div className="pv-pagina"><LoadingState message="A carregar as provas…" /></div>;
   if (error || !D) return <div className="pv-pagina"><ErrorState message="Não foi possível carregar as provas." detail={error} /></div>;
@@ -71,6 +71,9 @@ export default function ProvasPage() {
   const circsDe = (xs: typeof D.provas) => Object.entries(D.circuitos).filter(([k]) => xs.some((p) => p.circ === k))
     .sort((a, b) => Number(b[0] === "pja") - Number(a[0] === "pja"))
     .map(([k, c]) => ({ key: k, label: `${c.nome} (${xs.filter((p) => p.circ === k).length})` }));
+  const tem = escolhasDosLados({ circs: e.circ, onde: e.onde, tipos: e.tipo, zonas: e.zona, zonasPt: e.zonaPt });
+  const zonasPt = ZONAS_PT.map(([k, nome]) => ({ key: k, label: nome, n: doLado.pt.filter((p) => (zonaPtDaProva(p) ?? "outros") === k).length }))
+    .filter((z) => z.n > 0).map((z) => ({ key: z.key, label: `${z.label} (${z.n})` }));
   const zonas = ZONAS.map(([k, nome]) => ({ key: k, label: nome, n: doLado.fora.filter((p) => zonaDaProva(p) === k).length }))
     .filter((z) => z.n > 0).map((z) => ({ key: z.key, label: `${z.label} (${z.n})` }));
   const calc = {
@@ -94,12 +97,13 @@ export default function ProvasPage() {
         items={[{ key: "pt", label: `🇵🇹 Em Portugal (${doLado.pt.length})` }, { key: "fora", label: `🌍 Lá fora (${doLado.fora.length})` }]}
         active={e.onde ? [e.onde] : []} onChange={(o) => mudar({ onde: o[0] ?? null })} />
       <div className="pv-filtros">
-        {e.onde !== "fora" && <div className="pv-filtro-bloco">
-          <SectionTitle size="sm" icon="🇵🇹">Em Portugal</SectionTitle>
+        {e.onde !== "fora" && <div className={"pv-filtro-bloco" + (tem.fora && !tem.pt ? " pv-filtro-off" : "")}>
+          <SectionTitle size="sm" icon="🇵🇹" sub={tem.fora && !tem.pt ? "não aparecem: escolheste provas lá fora" : undefined}>Em Portugal</SectionTitle>
           <FilterPillRow<string> label="Circuito:" items={circsDe(doLado.pt)} active={e.circ} onChange={(circ) => mudar({ circ })} />
+          <FilterPillRow<ZonaPtId> label="Zona:" title="Centro = Lisboa, Tejo e o Centro; Outros = Madeira e Açores" items={zonasPt} active={e.zonaPt || []} onChange={(zonaPt) => mudar({ zonaPt })} />
         </div>}
-        {e.onde !== "pt" && <div className="pv-filtro-bloco">
-          <SectionTitle size="sm" icon="🌍">Lá fora</SectionTitle>
+        {e.onde !== "pt" && <div className={"pv-filtro-bloco" + (tem.pt && !tem.fora ? " pv-filtro-off" : "")}>
+          <SectionTitle size="sm" icon="🌍" sub={tem.pt && !tem.fora ? "não aparecem: escolheste provas em Portugal" : undefined}>Lá fora</SectionTitle>
           <FilterPillRow<string> label="Tipo:" items={circsDe(doLado.fora)} active={e.tipo || []} onChange={(tipo) => mudar({ tipo })} />
           <FilterPillRow<ZonaId> label="País:" items={zonas} active={e.zona || []} onChange={(zona) => mudar({ zona })} />
         </div>}

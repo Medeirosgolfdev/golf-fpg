@@ -67,6 +67,84 @@ function mesmaProva(nomeEgr, x) {
   return comuns.length >= 2 || (a.size === 1 && curto.size === 1 && curto.has([...a][0]));
 }
 
+/** O país do EGR (em inglês, às vezes com gralhas: «Engalnd») em português, como nas outras provas da
+ *  /provas («Villa Padierna · Spain» ao lado de «· Espanha»). O que não está na lista fica como veio. */
+const PAIS_PT = {
+  portugal: "Portugal", spain: "Espanha", france: "França", italy: "Itália", switzerland: "Suíça", scotland: "Escócia",
+  austria: "Áustria", germany: "Alemanha", wales: "País de Gales", norway: "Noruega", belgium: "Bélgica", netherlands: "Países Baixos",
+  poland: "Polónia", finland: "Finlândia", england: "Inglaterra", engalnd: "Inglaterra", denmark: "Dinamarca", ireland: "Irlanda",
+  estonia: "Estónia", czech: "Chéquia", "czech republic": "Chéquia", greece: "Grécia", lithuania: "Lituânia", latvia: "Letónia",
+  sweden: "Suécia", bulgaria: "Bulgária", "northern ireland": "Irlanda do Norte",
+};
+const paisEmPortugues = (s) => (s && PAIS_PT[String(s).trim().toLowerCase()]) || s;
+
+/* ---- pelo campo (19/12/2026): «GJG Season Kick Off U15» ≠ «GJG Season Kickoff» no nome, mas é a mesma
+ *  prova no mesmo campo. Treze provas apareciam a dobrar na /provas (EGR + ficha dos internacionais). ---- */
+const VAZIAS_CAMPO = new Set(("golf club course resort country links royal the and des du de la le di del el gc cc golfclub golfklub "
+  + "golfklubi golfplatz hotel spa villas championship east west north south old new percurso recorrido campo indicado nao "
+  + "curso parcours real club").split(" "));
+const palavrasCampo = (s) => new Set(semAcentos(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").split(" ").filter((w) => w.length > 2 && !VAZIAS_CAMPO.has(w) && !/^\d+$/.test(w)));
+/** Palavras do nome para desempatar e confirmar (sem o ano; «Under 14» = «U14»). */
+const GENERICAS = new Set("junior juniors open championship championships golf the and int".split(" "));
+const palavrasNome = (s) => new Set(semAcentos(s).toLowerCase().replace(/\bunder[\s-]?(\d\d)\b/g, "u$1").replace(/[^a-z0-9]+/g, " ").split(" ")
+  .filter((w) => w.length > 2 && !GENERICAS.has(w) && !/^20\d\d$/.test(w)));
+const comuns = (a, b) => [...a].filter((w) => b.has(w));
+/** Os escalões de um nome como intervalos: «U14» → 14–14, «U10–U21» → 10–21. */
+const faixas = (s) => {
+  const t = semAcentos(s).toUpperCase().replace(/\bUNDER[\s-]?(\d\d)\b/g, "U$1");
+  const out = [...t.matchAll(/\bU ?(\d\d)\s*[–-]\s*U ?(\d\d)\b/g)].map((m) => [Number(m[1]), Number(m[2])]);
+  const resto = t.replace(/\bU ?\d\d\s*[–-]\s*U ?\d\d\b/g, " ");
+  for (const m of resto.matchAll(/\bU ?(\d\d)\b/g)) out.push([Number(m[1]), Number(m[1])]);
+  return out;
+};
+/** Escalões que se contradizem (Connacht U18 ≠ Connacht U14); sem escalão num dos nomes, não há conflito. */
+const escaloesBatem = (a, b) => { const fa = faixas(a), fb = faixas(b); return !fa.length || !fb.length || fa.some(([x, y]) => fb.some(([u, v]) => x <= v && u <= y)); };
+/** A prova que já está na /provas no mesmo campo, a ±10 dias: duas palavras do campo em comum (ou uma
+ *  palavra própria do campo, ≥ 6 letras, e duas do nome), pelo menos uma palavra do nome em comum e os
+ *  escalões a bater (o «SGF National Matchplay» em Castle Park não é o Munster U14, cujo texto fala de
+ *  «Lahinch Castle» e «Cahir Park»). Empates: mais palavras do nome, depois a data. */
+function mesmaPeloCampo(venue, nome, aprox, existentes, tol = 10) {
+  const v = palavrasCampo(venue), n = palavrasNome(nome);
+  const cands = existentes.map((x) => {
+    const c = comuns(v, palavrasCampo(x.local || "")), nn = comuns(n, palavrasNome(x.nome + " " + (x.completo || ""))).length;
+    const ok = nn >= 1 && escaloesBatem(nome, x.nome) && (c.length >= 2 || (c.length === 1 && c[0].length >= 6 && nn >= 2));
+    return { x, ok, c: c.length, nn, d: Math.abs(difDias(x.data, aprox)) };
+  }).filter((k) => k.ok && k.d <= tol).sort((a, b) => b.c - a.c || b.nn - a.nn || a.d - b.d);
+  return cands[0]?.x || null;
+}
+
+/* ---- a mesma prova do EGR em dois campos ou dois quadros (19/12/2026): rapazes num campo e raparigas
+ *  noutro, ou dois quadros que em 2027 se jogam juntos (Flogas Irish Boys' & Girls') — uma só prova. ---- */
+const nomeBase = (s) => semAcentos(s).toLowerCase().replace(/\b20\d\d\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+function eRepetida(p, q) {
+  if (p.ini || q.ini) {
+    if (p.ini !== q.ini) return false;
+    // O mesmo nome, ou o mesmo campo em 2027 (os escalões de uma federação em campos diferentes —
+    // DGV-Bayern AK14 Jungen em Pleiskirchen, Mädchen em Schloßberg — ficam provas à parte).
+    return nomeBase(p.nome) === nomeBase(q.nome) || (!!p.local && p.local === q.local);
+  }
+  return nomeBase(p.nome) === nomeBase(q.nome) && Math.abs(difDias(p.egr.ini, q.egr.ini)) <= 2;
+}
+const uniao = (a, b) => { const u = [...new Set([...(a || []), ...(b || [])])]; return u.length ? u : null; };
+function juntarRepetidas(provas) {
+  const out = [];
+  // Os rapazes primeiro: a prova que fica é a do quadro do Manuel (nome, id e fonte).
+  const temM = (p) => p.egr.quadros.some((q) => q.sexo === "M");
+  for (const p of provas.slice().sort((a, b) => Number(temM(b)) - Number(temM(a)))) {
+    const q = out.find((x) => eRepetida(p, x));
+    if (!q) { out.push(p); continue; }
+    // Fica o id sem o campo no fim (o de sempre: os links partilhados com `?prova=` continuam a abrir).
+    if (q.id.startsWith(p.id + "-")) q.id = p.id;
+    q.egr = { ...q.egr, quadros: [...q.egr.quadros, ...p.egr.quadros], fim: [q.egr.fim, p.egr.fim].filter(Boolean).sort().pop(),
+      campo: String(q.egr.campo).includes(p.egr.campo) ? q.egr.campo : q.egr.campo + " · " + p.egr.campo };
+    if (p.local && !q.local.includes(p.local)) q.local = q.local + " · " + p.local;
+    q.sexos = uniao(q.sexos, p.sexos);
+    q.escsEgr = uniao(q.escsEgr, p.escsEgr) || [];
+    q.links = [...(q.links || []), ...(p.links || []).filter((l) => !(q.links || []).some((m) => m.url === l.url))];
+  }
+  return out.sort((a, b) => (a.ini || a.dataAprox).localeCompare(b.ini || b.dataAprox));
+}
+
 /** Provas do EGR cujo nome só tem palavras comuns e por isso não se juntam sozinhas à que já está
  *  na /provas: escritas à mão (nome no EGR → id), e só valem com a data a ±10 dias. */
 const MESMAS = [[/^World Junior Golf Championship$/i, "intl-daily-mail-wjgc-bjgt"]];
@@ -79,8 +157,9 @@ function main() {
   const intl = lerJson("provas-intl-2027.json");
   // As que já estão na /provas: data de 2027 (certa ou provável) e nome.
   const existentes = [
-    ...pja.filter((p) => p.ini).map((p) => ({ id: p.id, data: p.ini, nome: p.nome })),
-    ...intl.provas.filter((p) => p.ini || p.dataAprox).map((p) => ({ id: p.id, data: p.ini || p.dataAprox, nome: p.nome, completo: p.fora?.nomeCompleto || "" })),
+    ...pja.filter((p) => p.ini).map((p) => ({ id: p.id, data: p.ini, nome: p.nome, local: p.local || "" })),
+    ...intl.provas.filter((p) => p.ini || p.dataAprox).map((p) => ({ id: p.id, data: p.ini || p.dataAprox, nome: p.nome, completo: p.fora?.nomeCompleto || "",
+      local: [p.local, p.fora?.campoTexto].filter(Boolean).join(" ") })),
   ];
 
   const grupos = new Map();
@@ -104,7 +183,8 @@ function main() {
     const egr = { ano: ANO, ini: e0.startDate, fim, campo: e0.venue, pais: e0.country, quadros };
     const aprox = addDias(e0.startDate, 364); // o mesmo dia da semana, um ano depois
     const aMao = (MESMAS.find(([re]) => re.test(nome)) || [])[1];
-    const igual = existentes.find((x) => Math.abs(difDias(x.data, aprox)) <= 10 && (aMao ? x.id === aMao : mesmaProva(nome, x)));
+    const igual = existentes.find((x) => Math.abs(difDias(x.data, aprox)) <= 10 && (aMao ? x.id === aMao : mesmaProva(nome, x)))
+      || (aMao ? null : mesmaPeloCampo(e0.venue, nome, aprox, existentes));
     const sexos = [...new Set(quadros.map((q) => q.sexo).filter(Boolean))];
     if (igual) {
       // A mesma prova em dois campos (o WJGC: Alferini e Flamingos): os quadros somam-se numa só entrada.
@@ -131,19 +211,35 @@ function main() {
     });
   }
   const idsVistos = new Set();
+  const juntarA = (id, egr, sexos) => {
+    const ja = juntar.find((j) => j.id === id);
+    if (!ja) { juntar.push({ id, egr, sexos: sexos?.length ? sexos : null }); return; }
+    ja.egr.quadros.push(...egr.quadros);
+    if (egr.campo && !String(ja.egr.campo).includes(egr.campo)) ja.egr.campo = ja.egr.campo + " · " + egr.campo;
+    ja.sexos = [...new Set([...(ja.sexos || []), ...(sexos || [])])];
+  };
   const out = {
     _gerado: "scripts/build-provas-egr.js",
     _fonte: "public/data/egr/egr-events-list.json (edições de " + ANO + ")",
     circuitos: { egr: { nome: "EGR" } },
     // A pesquisa de datas e links (scripts/provas-pesquisa-2027.json): com a data de 2027 lida numa
     // página, a prova entra no calendário; sem ela fica «sem data de 2027» (lista à parte).
-    provas: provas.sort((a, b) => a.dataAprox.localeCompare(b.dataAprox)).map((p) => {
-      // A mesma prova no mesmo dia em dois campos (rapazes num, raparigas noutro): o id tem de ser único.
+    provas: juntarRepetidas(provas.sort((a, b) => a.dataAprox.localeCompare(b.dataAprox)).map((p) => {
+      // A mesma prova no mesmo dia em dois campos (rapazes num, raparigas noutro): o id tem de ser único
+      // para a pesquisa; depois `juntarRepetidas` fá-las uma só.
       const base = p.id;
       if (idsVistos.has(base)) p = { ...p, id: base + "-" + slug(p.local) };
       idsVistos.add(p.id);
       return aplicarPesquisa(p, undefined, base);
-    }).filter(Boolean),
+    }).filter(Boolean))
+      // 2.ª passagem, com a data e o campo de 2027 que a pesquisa leu: as provas que mudam de campo todos
+      // os anos (Czech International: Kaskáda em 2026, Greensgate em 2027) só aqui se reconhecem.
+      .filter((p) => {
+        const x = p.ini ? mesmaPeloCampo(p.local, p.nome, p.ini, existentes, 3) : null;
+        if (x) juntarA(x.id, p.egr, p.sexos);
+        return !x;
+      })
+      .map((p) => ({ ...p, regiao: paisEmPortugues(p.regiao) })),
     juntar,
   };
   writeJsonGuarded(OUT_FILE, out);
@@ -154,4 +250,4 @@ function main() {
 if (require.main === module) {
   try { main(); } catch (e) { console.error("[provas-egr] " + e.message); process.exit(1); }
 }
-module.exports = { nomeComum, palavras, mesmaProva };
+module.exports = { nomeComum, palavras, mesmaProva, mesmaPeloCampo, escaloesBatem, paisEmPortugues };

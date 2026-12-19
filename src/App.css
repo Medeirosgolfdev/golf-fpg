@@ -5506,6 +5506,7 @@ table th.lb-sortable.is-sorted { color: var(--accent); font-weight: 700; }
 .pv-filtros { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space-8); margin: var(--space-4) 0 var(--space-8); }
 .pv-filtro-bloco { border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: var(--space-6) var(--space-10); background: var(--bg-card); }
 .pv-filtro-bloco .section-title { margin: 0 0 var(--space-4); }
+.pv-filtro-bloco.pv-filtro-off { opacity: 0.55; }
 .pv-mes { margin: var(--space-18) 0 var(--space-6); font-weight: 600; text-transform: capitalize; }
 .pv-prova { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-lg); margin: 0 0 var(--space-6); overflow: hidden; scroll-margin-top: var(--space-8); }
 .pv-prova.aberta { border-color: var(--accent); box-shadow: var(--shadow-sm); }

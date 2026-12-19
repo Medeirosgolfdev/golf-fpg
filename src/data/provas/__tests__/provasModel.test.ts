@@ -3,7 +3,7 @@ import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import {
   anoDasProximasProvas, escalaoNaData, marcasDoRapazNoCampo,
   atacarDefender, escreverEndereco, faltaAoGreen, filtrarProvas, fmtTP, lerEndereco, metrosDaMarca, precoCurto,
-  resultadosDaProva, resumoDistancias, semCircuitosDeFora, wagrPill, juntarInternacionais, juntarEgr, ondeSeJoga, zonaDaProva, type ProvasIntl, type ProvasEgr, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
+  resultadosDaProva, resumoDistancias, semCircuitosDeFora, wagrPill, juntarInternacionais, juntarEgr, ondeSeJoga, zonaDaProva, zonaPtDaProva, type ProvasIntl, type ProvasEgr, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
 
 describe("provasModel — contas", () => {
   it("precoCurto", () => {
@@ -70,10 +70,32 @@ describe("provasModel — Portugal e lá fora (19/12/2026)", () => {
     const gjgPt = filtrarProvas(D.provas, { ...f0, onde: "pt", circs: ["gjg"] }, "2026-12-01");
     expect(gjgPt.length).toBeGreaterThan(0);
     expect(gjgPt.every((p) => p.circ === "gjg" && ondeSeJoga(p) === "pt")).toBe(true);
-    expect(filtrarProvas(D.provas, { ...f0, circs: ["pja"] }, "2026-12-01").filter((p) => ondeSeJoga(p) === "fora").length).toBe(fora.length);
+    // Escolher um circuito em Portugal mostra SÓ esse (as de fora saem); escolher também lá fora junta as duas.
+    const dt = filtrarProvas(D.provas, { ...f0, circs: ["dt"] }, "2026-12-01");
+    expect(dt.length).toBeGreaterThan(0);
+    expect(dt.every((p) => p.circ === "dt")).toBe(true);
+    const dtUsk = filtrarProvas(D.provas, { ...f0, circs: ["dt"], tipos: ["f-usk"] }, "2026-12-01");
+    expect(new Set(dtUsk.map((p) => p.circ))).toEqual(new Set(["dt", "f-usk"]));
+    expect(filtrarProvas(D.provas, { ...f0, zonas: ["usa"] }, "2026-12-01").every((p) => zonaDaProva(p) === "usa")).toBe(true);
+    // O lado escondido por «onde» não conta: com onde=pt, um tipo de fora que ficou no endereço não esvazia a lista.
+    expect(filtrarProvas(D.provas, { ...f0, onde: "pt", tipos: ["egr"] }, "2026-12-01").length).toBe(pt.length);
     const esUsk = filtrarProvas(D.provas, { ...f0, onde: "fora", tipos: ["f-usk"], zonas: ["es"] }, "2026-12-01");
     expect(esUsk.length).toBeGreaterThan(0);
     expect(esUsk.every((p) => p.circ === "f-usk" && zonaDaProva(p) === "es")).toBe(true);
+  });
+  it("zonas de Portugal: toda a prova de cá tem zona; Santo da Serra é «Outros», o Drive Tour pela região", () => {
+    const semZona = D.provas.filter((p) => ondeSeJoga(p) === "pt" && zonaPtDaProva(p) == null).map((p) => p.id + " · " + p.local);
+    expect(semZona, "campo novo: acrescentá-lo a ZONA_PT_CAMPO (provasModel.ts)").toEqual([]);
+    for (const p of D.provas.filter((x) => x.circ === "dt" && x.regiao)) expect(zonaPtDaProva(p), p.id).toBe(({ norte: "norte", tejo: "centro", sul: "sul" } as Record<string, string>)[(p.regiao || "").toLowerCase()]);
+    for (const p of D.provas.filter((x) => /santo da serra|palheiro/i.test(x.local))) expect(zonaPtDaProva(p), p.id).toBe("outros");
+    const sul = filtrarProvas(D.provas, { ...f0, zonasPt: ["sul"] }, "2026-12-01");
+    expect(sul.length).toBeGreaterThan(0);
+    expect(sul.every((p) => ondeSeJoga(p) === "pt" && zonaPtDaProva(p) === "sul")).toBe(true);
+    // Circuito e zona juntam-se: Drive Tour no Norte.
+    const dtNorte = filtrarProvas(D.provas, { ...f0, circs: ["dt"], zonasPt: ["norte"] }, "2026-12-01");
+    expect(dtNorte.length).toBeGreaterThan(0);
+    expect(dtNorte.every((p) => p.circ === "dt" && zonaPtDaProva(p) === "norte")).toBe(true);
+    expect(escreverEndereco(lerEndereco(new URLSearchParams("zonapt=sul,xx&circ=dt"))).toString()).toBe("circ=dt&zonapt=sul");
   });
   it("endereço: onde/tipo/zona; o `circ=f-usa` antigo passa para lá fora", () => {
     expect(lerEndereco(new URLSearchParams("circ=f-usa"))).toMatchObject({ circ: [], tipo: ["f-usa"], onde: "fora" });
