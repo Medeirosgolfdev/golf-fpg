@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T03:09:44.654Z",
+  "generatedAt": "2026-12-19T03:45:19.736Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -2352,6 +2352,56 @@
       "editionsCount": 42
     },
     {
+      "id": "uskids-swenson-park-golf-club",
+      "label": "Swenson Park Golf Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-2038",
+        "uskids-2402",
+        "uskids-2404",
+        "uskids-2408",
+        "uskids-2785",
+        "uskids-2789",
+        "uskids-3097",
+        "uskids-3099",
+        "uskids-3908",
+        "uskids-6683",
+        "uskids-8253",
+        "uskids-9907",
+        "uskids-3315",
+        "uskids-4810",
+        "uskids-5494",
+        "uskids-9269",
+        "uskids-9656",
+        "uskids-9660",
+        "uskids-10743",
+        "uskids-11339",
+        "uskids-11661",
+        "uskids-13923",
+        "uskids-7821",
+        "uskids-8513",
+        "uskids-9905",
+        "uskids-12783",
+        "uskids-5041",
+        "uskids-20223",
+        "uskids-9266",
+        "uskids-15063",
+        "uskids-15750",
+        "uskids-13499",
+        "uskids-7112",
+        "uskids-18216",
+        "uskids-21590",
+        "uskids-16071",
+        "uskids-17700",
+        "uskids-18626",
+        "uskids-20946",
+        "uskids-22941"
+      ],
+      "firstDate": "2016-02-06",
+      "lastDate": "2026-11-21",
+      "editionsCount": 40
+    },
+    {
       "id": "uskids-los-robles-greens-golf-course",
       "label": "Los Robles Greens Golf Course",
       "sourceId": "uskids",
@@ -2500,55 +2550,6 @@
       "firstDate": "2025-04-05",
       "lastDate": "2026-10-17",
       "editionsCount": 40
-    },
-    {
-      "id": "uskids-swenson-park-golf-club",
-      "label": "Swenson Park Golf Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-2038",
-        "uskids-2402",
-        "uskids-2404",
-        "uskids-2408",
-        "uskids-2785",
-        "uskids-2789",
-        "uskids-3097",
-        "uskids-3099",
-        "uskids-3908",
-        "uskids-6683",
-        "uskids-8253",
-        "uskids-9907",
-        "uskids-3315",
-        "uskids-4810",
-        "uskids-5494",
-        "uskids-9269",
-        "uskids-9656",
-        "uskids-9660",
-        "uskids-10743",
-        "uskids-11339",
-        "uskids-11661",
-        "uskids-13923",
-        "uskids-7821",
-        "uskids-8513",
-        "uskids-9905",
-        "uskids-12783",
-        "uskids-5041",
-        "uskids-20223",
-        "uskids-9266",
-        "uskids-15063",
-        "uskids-15750",
-        "uskids-13499",
-        "uskids-7112",
-        "uskids-18216",
-        "uskids-21590",
-        "uskids-16071",
-        "uskids-17700",
-        "uskids-18626",
-        "uskids-20946"
-      ],
-      "firstDate": "2016-02-06",
-      "lastDate": "2026-03-21",
-      "editionsCount": 39
     },
     {
       "id": "uskids-westwood-golf-course",
@@ -3109,13 +3110,13 @@
         "uskids-14780",
         "uskids-22908",
         "uskids-18633",
+        "uskids-22388",
+        "uskids-23029",
         "uskids-15627",
         "uskids-18047",
         "uskids-20874",
         "uskids-13918",
-        "uskids-21532",
-        "uskids-23029",
-        "uskids-22388"
+        "uskids-21532"
       ],
       "firstDate": "2016-01-17",
       "lastDate": "2026-10-10",
@@ -4743,6 +4744,39 @@
       "editionsCount": 23
     },
     {
+      "id": "uskids-club-campestre-de-queretaro",
+      "label": "Club Campestre de Queretaro",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-10502",
+        "uskids-10505",
+        "uskids-10814",
+        "uskids-10818",
+        "uskids-11435",
+        "uskids-12311",
+        "uskids-12811",
+        "uskids-13443",
+        "uskids-14874",
+        "uskids-10504",
+        "uskids-15872",
+        "uskids-18700",
+        "uskids-18703",
+        "uskids-20100",
+        "uskids-20102",
+        "uskids-12809",
+        "uskids-22304",
+        "uskids-13448",
+        "uskids-14871",
+        "uskids-16920",
+        "uskids-17431",
+        "uskids-17428",
+        "uskids-22308"
+      ],
+      "firstDate": "2021-05-23",
+      "lastDate": "2026-06-27",
+      "editionsCount": 23
+    },
+    {
       "id": "uskids-lacosta-country-club",
       "label": "Lacosta Country Club",
       "sourceId": "uskids",
@@ -5063,38 +5097,6 @@
       ],
       "firstDate": "2022-03-13",
       "lastDate": "2026-11-21",
-      "editionsCount": 22
-    },
-    {
-      "id": "uskids-club-campestre-de-queretaro",
-      "label": "Club Campestre de Queretaro",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-10502",
-        "uskids-10505",
-        "uskids-10814",
-        "uskids-10818",
-        "uskids-11435",
-        "uskids-12311",
-        "uskids-12811",
-        "uskids-13443",
-        "uskids-14874",
-        "uskids-10504",
-        "uskids-15872",
-        "uskids-18700",
-        "uskids-18703",
-        "uskids-20100",
-        "uskids-20102",
-        "uskids-12809",
-        "uskids-22304",
-        "uskids-13448",
-        "uskids-14871",
-        "uskids-16920",
-        "uskids-17431",
-        "uskids-17428"
-      ],
-      "firstDate": "2021-05-23",
-      "lastDate": "2026-04-25",
       "editionsCount": 22
     },
     {
@@ -5499,6 +5501,37 @@
       ],
       "firstDate": "2016-03-20",
       "lastDate": "2025-12-07",
+      "editionsCount": 21
+    },
+    {
+      "id": "uskids-club-de-golf-san-gil",
+      "label": "Club de Golf San Gil",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-10501",
+        "uskids-10812",
+        "uskids-11434",
+        "uskids-12310",
+        "uskids-14872",
+        "uskids-11437",
+        "uskids-12308",
+        "uskids-11438",
+        "uskids-15871",
+        "uskids-15874",
+        "uskids-18699",
+        "uskids-10820",
+        "uskids-13446",
+        "uskids-13449",
+        "uskids-16921",
+        "uskids-16923",
+        "uskids-14869",
+        "uskids-20099",
+        "uskids-13445",
+        "uskids-12808",
+        "uskids-22305"
+      ],
+      "firstDate": "2021-05-16",
+      "lastDate": "2026-05-24",
       "editionsCount": 21
     },
     {
@@ -6044,36 +6077,6 @@
       "editionsCount": 20
     },
     {
-      "id": "uskids-club-de-golf-san-gil",
-      "label": "Club de Golf San Gil",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-10501",
-        "uskids-10812",
-        "uskids-11434",
-        "uskids-12310",
-        "uskids-14872",
-        "uskids-11437",
-        "uskids-12308",
-        "uskids-11438",
-        "uskids-15871",
-        "uskids-15874",
-        "uskids-18699",
-        "uskids-10820",
-        "uskids-13446",
-        "uskids-13449",
-        "uskids-16921",
-        "uskids-16923",
-        "uskids-14869",
-        "uskids-20099",
-        "uskids-13445",
-        "uskids-12808"
-      ],
-      "firstDate": "2021-05-16",
-      "lastDate": "2025-07-13",
-      "editionsCount": 20
-    },
-    {
       "id": "uskids-club-campestre-de-aguascalientes",
       "label": "Club Campestre de Aguascalientes",
       "sourceId": "uskids",
@@ -6278,6 +6281,35 @@
       ],
       "firstDate": "2020-06-13",
       "lastDate": "2026-10-31",
+      "editionsCount": 19
+    },
+    {
+      "id": "uskids-hillandale-golf-course",
+      "label": "Hillandale Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-2041",
+        "uskids-2581",
+        "uskids-429",
+        "uskids-5005",
+        "uskids-6666",
+        "uskids-8969",
+        "uskids-1490",
+        "uskids-3283",
+        "uskids-10392",
+        "uskids-14704",
+        "uskids-11371",
+        "uskids-13529",
+        "uskids-9668",
+        "uskids-12579",
+        "uskids-14067",
+        "uskids-19704",
+        "uskids-21075",
+        "uskids-22607",
+        "uskids-23865"
+      ],
+      "firstDate": "2014-05-18",
+      "lastDate": "2026-12-13",
       "editionsCount": 19
     },
     {
@@ -6712,34 +6744,6 @@
       "editionsCount": 18
     },
     {
-      "id": "uskids-hillandale-golf-course",
-      "label": "Hillandale Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-2041",
-        "uskids-2581",
-        "uskids-429",
-        "uskids-5005",
-        "uskids-6666",
-        "uskids-8969",
-        "uskids-1490",
-        "uskids-3283",
-        "uskids-10392",
-        "uskids-14704",
-        "uskids-11371",
-        "uskids-13529",
-        "uskids-9668",
-        "uskids-12579",
-        "uskids-14067",
-        "uskids-19704",
-        "uskids-21075",
-        "uskids-22607"
-      ],
-      "firstDate": "2014-05-18",
-      "lastDate": "2026-06-23",
-      "editionsCount": 18
-    },
-    {
       "id": "uskids-beatrice-country-club",
       "label": "Beatrice Country Club",
       "sourceId": "uskids",
@@ -7139,11 +7143,11 @@
         "uskids-22905",
         "uskids-22907",
         "uskids-18612",
-        "uskids-18613",
-        "uskids-21536",
         "uskids-21535",
+        "uskids-21536",
         "uskids-22389",
-        "uskids-22390"
+        "uskids-22390",
+        "uskids-18613"
       ],
       "firstDate": "2021-08-09",
       "lastDate": "2026-08-16",
@@ -7464,9 +7468,9 @@
         "uskids-15214",
         "uskids-16136",
         "uskids-17321",
+        "uskids-21231",
         "uskids-17322",
         "uskids-20085",
-        "uskids-21231",
         "uskids-20083"
       ],
       "firstDate": "2019-08-05",
@@ -8408,6 +8412,31 @@
       "editionsCount": 15
     },
     {
+      "id": "uskids-westridge-golf-course",
+      "label": "WestRidge Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-1656",
+        "uskids-8752",
+        "uskids-8757",
+        "uskids-9502",
+        "uskids-14340",
+        "uskids-15548",
+        "uskids-19427",
+        "uskids-21305",
+        "uskids-14342",
+        "uskids-21309",
+        "uskids-20054",
+        "uskids-16435",
+        "uskids-18134",
+        "uskids-22962",
+        "uskids-22964"
+      ],
+      "firstDate": "2015-06-11",
+      "lastDate": "2026-11-15",
+      "editionsCount": 15
+    },
+    {
       "id": "uskids-bing-maloney-golf-complex",
       "label": "Bing Maloney Golf Complex",
       "sourceId": "uskids",
@@ -8430,6 +8459,31 @@
       ],
       "firstDate": "2015-01-11",
       "lastDate": "2026-10-25",
+      "editionsCount": 15
+    },
+    {
+      "id": "uskids-del-monte-golf-course",
+      "label": "Del Monte Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-5324",
+        "uskids-6129",
+        "uskids-13440",
+        "uskids-3323",
+        "uskids-12404",
+        "uskids-14468",
+        "uskids-17712",
+        "uskids-17713",
+        "uskids-18794",
+        "uskids-20204",
+        "uskids-3804",
+        "uskids-4373",
+        "uskids-16360",
+        "uskids-21763",
+        "uskids-23757"
+      ],
+      "firstDate": "2016-12-18",
+      "lastDate": "2026-11-15",
       "editionsCount": 15
     },
     {
@@ -8797,11 +8851,11 @@
         "uskids-13950",
         "uskids-16138",
         "uskids-17324",
-        "uskids-20088",
-        "uskids-18968",
         "uskids-21229",
         "uskids-21233",
-        "uskids-22855"
+        "uskids-22855",
+        "uskids-20088",
+        "uskids-18968"
       ],
       "firstDate": "2020-08-10",
       "lastDate": "2026-11-28",
@@ -9248,30 +9302,6 @@
       "editionsCount": 14
     },
     {
-      "id": "uskids-westridge-golf-course",
-      "label": "WestRidge Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-1656",
-        "uskids-8752",
-        "uskids-8757",
-        "uskids-9502",
-        "uskids-14340",
-        "uskids-15548",
-        "uskids-19427",
-        "uskids-21305",
-        "uskids-14342",
-        "uskids-21309",
-        "uskids-20054",
-        "uskids-16435",
-        "uskids-18134",
-        "uskids-22962"
-      ],
-      "firstDate": "2015-06-11",
-      "lastDate": "2026-08-30",
-      "editionsCount": 14
-    },
-    {
       "id": "uskids-monterey-pines-golf-course",
       "label": "Monterey Pines Golf Course",
       "sourceId": "uskids",
@@ -9293,30 +9323,6 @@
       ],
       "firstDate": "2016-12-04",
       "lastDate": "2026-04-12",
-      "editionsCount": 14
-    },
-    {
-      "id": "uskids-del-monte-golf-course",
-      "label": "Del Monte Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-5324",
-        "uskids-6129",
-        "uskids-13440",
-        "uskids-3323",
-        "uskids-12404",
-        "uskids-14468",
-        "uskids-17712",
-        "uskids-17713",
-        "uskids-18794",
-        "uskids-20204",
-        "uskids-3804",
-        "uskids-4373",
-        "uskids-16360",
-        "uskids-21763"
-      ],
-      "firstDate": "2016-12-18",
-      "lastDate": "2026-03-22",
       "editionsCount": 14
     },
     {
@@ -9773,6 +9779,30 @@
       ],
       "firstDate": "2021-04-17",
       "lastDate": "2026-08-23",
+      "editionsCount": 14
+    },
+    {
+      "id": "uskids-amanali-country-club-nautica",
+      "label": "Amanali Country Club & Nautica",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-13430",
+        "uskids-15698",
+        "uskids-15699",
+        "uskids-16928",
+        "uskids-18922",
+        "uskids-18923",
+        "uskids-16927",
+        "uskids-16930",
+        "uskids-17616",
+        "uskids-20097",
+        "uskids-13429",
+        "uskids-22024",
+        "uskids-22029",
+        "uskids-23826"
+      ],
+      "firstDate": "2022-11-26",
+      "lastDate": "2026-11-15",
       "editionsCount": 14
     },
     {
@@ -10837,29 +10867,6 @@
       "editionsCount": 13
     },
     {
-      "id": "uskids-amanali-country-club-nautica",
-      "label": "Amanali Country Club & Nautica",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-13430",
-        "uskids-15698",
-        "uskids-15699",
-        "uskids-16928",
-        "uskids-18922",
-        "uskids-18923",
-        "uskids-16927",
-        "uskids-16930",
-        "uskids-17616",
-        "uskids-20097",
-        "uskids-13429",
-        "uskids-22024",
-        "uskids-22029"
-      ],
-      "firstDate": "2022-11-26",
-      "lastDate": "2026-06-14",
-      "editionsCount": 13
-    },
-    {
       "id": "uskids-azata-golf",
       "label": "Azata Golf",
       "sourceId": "uskids",
@@ -11857,6 +11864,28 @@
       "editionsCount": 12
     },
     {
+      "id": "uskids-club-campestre-de-celaya",
+      "label": "Club Campestre de Celaya",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-14425",
+        "uskids-14427",
+        "uskids-11573",
+        "uskids-12383",
+        "uskids-13519",
+        "uskids-19863",
+        "uskids-23874",
+        "uskids-19859",
+        "uskids-19861",
+        "uskids-22082",
+        "uskids-22084",
+        "uskids-22086"
+      ],
+      "firstDate": "2022-01-09",
+      "lastDate": "2026-11-29",
+      "editionsCount": 12
+    },
+    {
       "id": "uskids-windsor-golf-hotel-country-club",
       "label": "Windsor Golf Hotel & Country Club",
       "sourceId": "uskids",
@@ -11920,6 +11949,28 @@
       ],
       "firstDate": "2021-07-18",
       "lastDate": "2026-07-05",
+      "editionsCount": 12
+    },
+    {
+      "id": "uskids-bukit-kemuning-golf-country-resort",
+      "label": "Bukit Kemuning Golf & Country Resort",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-17842",
+        "uskids-17843",
+        "uskids-17846",
+        "uskids-17844",
+        "uskids-17845",
+        "uskids-20352",
+        "uskids-20353",
+        "uskids-20354",
+        "uskids-20350",
+        "uskids-20351",
+        "uskids-23094",
+        "uskids-23095"
+      ],
+      "firstDate": "2024-11-09",
+      "lastDate": "2026-12-06",
       "editionsCount": 12
     },
     {
@@ -12801,9 +12852,9 @@
         "uskids-20173",
         "uskids-19596",
         "uskids-22909",
-        "uskids-23031",
         "uskids-20873",
         "uskids-21537",
+        "uskids-23031",
         "uskids-23032"
       ],
       "firstDate": "2024-04-27",
@@ -13063,6 +13114,27 @@
       "editionsCount": 11
     },
     {
+      "id": "uskids-ascarate-municipal-golf-course",
+      "label": "Ascarate Municipal Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-4513",
+        "uskids-7983",
+        "uskids-9971",
+        "uskids-10903",
+        "uskids-11761",
+        "uskids-13109",
+        "uskids-14161",
+        "uskids-16339",
+        "uskids-5550",
+        "uskids-20674",
+        "uskids-23283"
+      ],
+      "firstDate": "2017-08-27",
+      "lastDate": "2026-09-27",
+      "editionsCount": 11
+    },
+    {
       "id": "uskids-fall-river-country-club",
       "label": "Fall River Country Club",
       "sourceId": "uskids",
@@ -13200,34 +13272,13 @@
         "uskids-17320",
         "uskids-12627",
         "uskids-12631",
-        "uskids-20084",
-        "uskids-18971",
         "uskids-22845",
-        "uskids-22848"
+        "uskids-22848",
+        "uskids-20084",
+        "uskids-18971"
       ],
       "firstDate": "2022-08-01",
       "lastDate": "2026-09-20",
-      "editionsCount": 11
-    },
-    {
-      "id": "uskids-club-campestre-de-celaya",
-      "label": "Club Campestre de Celaya",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-14425",
-        "uskids-14427",
-        "uskids-11573",
-        "uskids-12383",
-        "uskids-13519",
-        "uskids-19863",
-        "uskids-19859",
-        "uskids-19861",
-        "uskids-22082",
-        "uskids-22084",
-        "uskids-22086"
-      ],
-      "firstDate": "2022-01-09",
-      "lastDate": "2026-06-14",
       "editionsCount": 11
     },
     {
@@ -13282,9 +13333,9 @@
         "uskids-10550",
         "uskids-10630",
         "uskids-13903",
+        "uskids-13902",
         "uskids-22875",
         "uskids-21247",
-        "uskids-13902",
         "uskids-15069",
         "uskids-21240",
         "uskids-22773"
@@ -13312,27 +13363,6 @@
       ],
       "firstDate": "2023-01-29",
       "lastDate": "2026-08-23",
-      "editionsCount": 11
-    },
-    {
-      "id": "uskids-bukit-kemuning-golf-country-resort",
-      "label": "Bukit Kemuning Golf & Country Resort",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-17842",
-        "uskids-17843",
-        "uskids-17846",
-        "uskids-17844",
-        "uskids-17845",
-        "uskids-20352",
-        "uskids-20353",
-        "uskids-20354",
-        "uskids-20350",
-        "uskids-20351",
-        "uskids-23095"
-      ],
-      "firstDate": "2024-11-09",
-      "lastDate": "2026-12-06",
       "editionsCount": 11
     },
     {
@@ -14163,13 +14193,13 @@
       "sourceId": "uskids",
       "tournamentIds": [
         "uskids-5657",
-        "uskids-7537",
-        "uskids-8820",
         "uskids-8821",
-        "uskids-21576",
         "uskids-10657",
         "uskids-11625",
         "uskids-13591",
+        "uskids-7537",
+        "uskids-8820",
+        "uskids-21576",
         "uskids-16850",
         "uskids-18921"
       ],
@@ -14295,6 +14325,26 @@
       ],
       "firstDate": "2016-04-09",
       "lastDate": "2026-03-29",
+      "editionsCount": 10
+    },
+    {
+      "id": "uskids-the-gauntlet-golf-club",
+      "label": "The Gauntlet Golf Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-8549",
+        "uskids-10005",
+        "uskids-11676",
+        "uskids-9151",
+        "uskids-7558",
+        "uskids-14032",
+        "uskids-16160",
+        "uskids-18879",
+        "uskids-21341",
+        "uskids-22844"
+      ],
+      "firstDate": "2019-07-28",
+      "lastDate": "2026-11-15",
       "editionsCount": 10
     },
     {
@@ -14558,6 +14608,26 @@
       "editionsCount": 10
     },
     {
+      "id": "uskids-club-de-golf-los-encinos",
+      "label": "Club de Golf Los Encinos",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-11470",
+        "uskids-13428",
+        "uskids-13432",
+        "uskids-15700",
+        "uskids-17615",
+        "uskids-20096",
+        "uskids-15701",
+        "uskids-16926",
+        "uskids-20094",
+        "uskids-23827"
+      ],
+      "firstDate": "2022-02-19",
+      "lastDate": "2026-11-29",
+      "editionsCount": 10
+    },
+    {
       "id": "uskids-terre-dei-consoli-golf-club",
       "label": "Terre Dei Consoli Golf Club",
       "sourceId": "uskids",
@@ -14595,26 +14665,6 @@
       ],
       "firstDate": "2016-07-24",
       "lastDate": "2022-10-16",
-      "editionsCount": 10
-    },
-    {
-      "id": "uskids-ascarate-municipal-golf-course",
-      "label": "Ascarate Municipal Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-4513",
-        "uskids-7983",
-        "uskids-9971",
-        "uskids-10903",
-        "uskids-11761",
-        "uskids-13109",
-        "uskids-14161",
-        "uskids-16339",
-        "uskids-5550",
-        "uskids-20674"
-      ],
-      "firstDate": "2017-08-27",
-      "lastDate": "2025-11-09",
       "editionsCount": 10
     },
     {
@@ -16026,25 +16076,6 @@
       "editionsCount": 9
     },
     {
-      "id": "uskids-the-gauntlet-golf-club",
-      "label": "The Gauntlet Golf Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-8549",
-        "uskids-10005",
-        "uskids-11676",
-        "uskids-9151",
-        "uskids-7558",
-        "uskids-14032",
-        "uskids-16160",
-        "uskids-18879",
-        "uskids-21341"
-      ],
-      "firstDate": "2019-07-28",
-      "lastDate": "2026-04-12",
-      "editionsCount": 9
-    },
-    {
       "id": "uskids-rustic-canyon-golf-course-tour-championship",
       "label": "Rustic Canyon Golf Course (Tour Championship)",
       "sourceId": "uskids",
@@ -16406,25 +16437,6 @@
       "editionsCount": 9
     },
     {
-      "id": "uskids-club-de-golf-los-encinos",
-      "label": "Club de Golf Los Encinos",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-11470",
-        "uskids-13428",
-        "uskids-13432",
-        "uskids-15700",
-        "uskids-17615",
-        "uskids-20096",
-        "uskids-15701",
-        "uskids-16926",
-        "uskids-20094"
-      ],
-      "firstDate": "2022-02-19",
-      "lastDate": "2025-08-25",
-      "editionsCount": 9
-    },
-    {
       "id": "uskids-riverside-golf-course",
       "label": "Riverside Golf Course",
       "sourceId": "uskids",
@@ -16624,10 +16636,10 @@
         "uskids-15217",
         "uskids-16140",
         "uskids-12629",
-        "uskids-18966",
         "uskids-21230",
-        "uskids-20087",
-        "uskids-22850"
+        "uskids-22850",
+        "uskids-18966",
+        "uskids-20087"
       ],
       "firstDate": "2022-07-27",
       "lastDate": "2026-10-04",
@@ -16905,13 +16917,13 @@
       "sourceId": "uskids",
       "tournamentIds": [
         "uskids-16497",
-        "uskids-14307",
-        "uskids-22414",
-        "uskids-13364",
         "uskids-19412",
         "uskids-20811",
-        "uskids-15464",
+        "uskids-22414",
         "uskids-23740",
+        "uskids-14307",
+        "uskids-13364",
+        "uskids-15464",
         "uskids-14859"
       ],
       "firstDate": "2022-10-10",
@@ -16924,11 +16936,11 @@
       "sourceId": "uskids",
       "tournamentIds": [
         "uskids-16499",
-        "uskids-14308",
-        "uskids-22412",
         "uskids-18159",
         "uskids-19414",
         "uskids-20810",
+        "uskids-22412",
+        "uskids-14308",
         "uskids-14857",
         "uskids-15462",
         "uskids-13366"
@@ -18922,6 +18934,24 @@
       "editionsCount": 8
     },
     {
+      "id": "uskids-lake-caroline-golf-club",
+      "label": "Lake Caroline Golf Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-8989",
+        "uskids-4408",
+        "uskids-7506",
+        "uskids-12463",
+        "uskids-15247",
+        "uskids-13799",
+        "uskids-20216",
+        "uskids-23255"
+      ],
+      "firstDate": "2017-08-20",
+      "lastDate": "2026-11-15",
+      "editionsCount": 8
+    },
+    {
       "id": "uskids-canyon-springs-golf-club",
       "label": "Canyon Springs Golf Club",
       "sourceId": "uskids",
@@ -19405,6 +19435,24 @@
       ],
       "firstDate": "2022-01-25",
       "lastDate": "2026-06-02",
+      "editionsCount": 8
+    },
+    {
+      "id": "uskids-reading-country-club",
+      "label": "Reading Country Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-7331",
+        "uskids-15465",
+        "uskids-18163",
+        "uskids-20815",
+        "uskids-22416",
+        "uskids-13629",
+        "uskids-13363",
+        "uskids-22869"
+      ],
+      "firstDate": "2019-05-05",
+      "lastDate": "2026-09-13",
       "editionsCount": 8
     },
     {
@@ -21756,23 +21804,6 @@
       "editionsCount": 7
     },
     {
-      "id": "uskids-lake-caroline-golf-club",
-      "label": "Lake Caroline Golf Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-8989",
-        "uskids-4408",
-        "uskids-7506",
-        "uskids-12463",
-        "uskids-15247",
-        "uskids-13799",
-        "uskids-20216"
-      ],
-      "firstDate": "2017-08-20",
-      "lastDate": "2025-11-16",
-      "editionsCount": 7
-    },
-    {
       "id": "uskids-the-club-at-diamondhead-pine-course",
       "label": "The Club at Diamondhead - Pine Course",
       "sourceId": "uskids",
@@ -22130,23 +22161,6 @@
       "editionsCount": 7
     },
     {
-      "id": "uskids-reading-country-club",
-      "label": "Reading Country Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-7331",
-        "uskids-13629",
-        "uskids-18163",
-        "uskids-22416",
-        "uskids-13363",
-        "uskids-15465",
-        "uskids-22869"
-      ],
-      "firstDate": "2019-05-05",
-      "lastDate": "2026-09-13",
-      "editionsCount": 7
-    },
-    {
       "id": "uskids-guayaquil-country-club-tour-championship",
       "label": "Guayaquil Country Club (Tour Championship)",
       "sourceId": "uskids",
@@ -22314,6 +22328,23 @@
       ],
       "firstDate": "2023-07-09",
       "lastDate": "2026-09-27",
+      "editionsCount": 7
+    },
+    {
+      "id": "uskids-pumpkin-ridge-golf-club-ghost-creek",
+      "label": "Pumpkin Ridge Golf Club - Ghost Creek",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-13392",
+        "uskids-16135",
+        "uskids-12632",
+        "uskids-21232",
+        "uskids-18967",
+        "uskids-18969",
+        "uskids-22854"
+      ],
+      "firstDate": "2022-08-15",
+      "lastDate": "2026-11-15",
       "editionsCount": 7
     },
     {
@@ -22533,8 +22564,8 @@
         "fm-ftm_fm_2025",
         "fm-ftm_fm_2026"
       ],
-      "firstDate": "2019-06-23",
-      "lastDate": "2026-06-21",
+      "firstDate": "2019-06-22",
+      "lastDate": "2026-06-20",
       "editionsCount": 7
     },
     {
@@ -25060,10 +25091,10 @@
       "tournamentIds": [
         "uskids-7474",
         "uskids-16500",
-        "uskids-14448",
-        "uskids-8094",
         "uskids-19410",
-        "uskids-22415"
+        "uskids-22415",
+        "uskids-14448",
+        "uskids-8094"
       ],
       "firstDate": "2019-08-11",
       "lastDate": "2026-05-10",
@@ -25846,27 +25877,11 @@
         "uskids-20212",
         "uskids-23250",
         "uskids-15996",
-        "uskids-18595",
-        "uskids-21242"
+        "uskids-21242",
+        "uskids-18595"
       ],
       "firstDate": "2024-03-03",
       "lastDate": "2026-08-23",
-      "editionsCount": 6
-    },
-    {
-      "id": "uskids-pumpkin-ridge-golf-club-ghost-creek",
-      "label": "Pumpkin Ridge Golf Club - Ghost Creek",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-13392",
-        "uskids-16135",
-        "uskids-12632",
-        "uskids-18967",
-        "uskids-18969",
-        "uskids-21232"
-      ],
-      "firstDate": "2022-08-15",
-      "lastDate": "2026-03-21",
       "editionsCount": 6
     },
     {
@@ -25915,6 +25930,22 @@
       ],
       "firstDate": "2022-06-19",
       "lastDate": "2025-06-15",
+      "editionsCount": 6
+    },
+    {
+      "id": "uskids-glen-waverley-golf-course",
+      "label": "Glen Waverley Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-14732",
+        "uskids-18482",
+        "uskids-20556",
+        "uskids-23777",
+        "uskids-21632",
+        "uskids-23779"
+      ],
+      "firstDate": "2023-10-07",
+      "lastDate": "2026-11-15",
       "editionsCount": 6
     },
     {
@@ -26556,10 +26587,10 @@
       "sourceId": "uskids",
       "tournamentIds": [
         "uskids-1561",
+        "uskids-18160",
         "uskids-19413",
-        "uskids-23742",
         "uskids-20814",
-        "uskids-18160"
+        "uskids-23742"
       ],
       "firstDate": "2015-07-06",
       "lastDate": "2026-10-18",
@@ -26602,8 +26633,8 @@
       "tournamentIds": [
         "uskids-2827",
         "uskids-4720",
-        "uskids-14309",
         "uskids-19415",
+        "uskids-14309",
         "uskids-22417"
       ],
       "firstDate": "2016-08-21",
@@ -28516,6 +28547,21 @@
       "editionsCount": 5
     },
     {
+      "id": "uskids-butterfield-trail-golf-course",
+      "label": "Butterfield Trail Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-9973",
+        "uskids-10901",
+        "uskids-18620",
+        "uskids-20670",
+        "uskids-13108"
+      ],
+      "firstDate": "2021-05-23",
+      "lastDate": "2025-09-14",
+      "editionsCount": 5
+    },
+    {
       "id": "uskids-pretoria-country-club",
       "label": "Pretoria Country Club",
       "sourceId": "uskids",
@@ -29431,6 +29477,21 @@
       "editionsCount": 5
     },
     {
+      "id": "uskids-golden-oaks-golf-club",
+      "label": "Golden Oaks Golf Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-19411",
+        "uskids-20812",
+        "uskids-22413",
+        "uskids-23743",
+        "uskids-14861"
+      ],
+      "firstDate": "2023-07-24",
+      "lastDate": "2026-10-25",
+      "editionsCount": 5
+    },
+    {
       "id": "uskids-lake-shastina-golf-resort",
       "label": "Lake Shastina Golf Resort",
       "sourceId": "uskids",
@@ -29473,21 +29534,6 @@
       ],
       "firstDate": "2020-11-29",
       "lastDate": "2023-05-21",
-      "editionsCount": 5
-    },
-    {
-      "id": "uskids-golden-oaks-golf-club",
-      "label": "Golden Oaks Golf Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-22413",
-        "uskids-19411",
-        "uskids-20812",
-        "uskids-23743",
-        "uskids-14861"
-      ],
-      "firstDate": "2023-07-24",
-      "lastDate": "2026-10-25",
       "editionsCount": 5
     },
     {
@@ -29581,21 +29627,6 @@
       "editionsCount": 5
     },
     {
-      "id": "uskids-glen-waverley-golf-course",
-      "label": "Glen Waverley Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-14732",
-        "uskids-18482",
-        "uskids-20556",
-        "uskids-23777",
-        "uskids-21632"
-      ],
-      "firstDate": "2023-10-07",
-      "lastDate": "2026-10-25",
-      "editionsCount": 5
-    },
-    {
       "id": "uskids-club-de-golf-santa-margarita",
       "label": "Club de Golf Santa Margarita",
       "sourceId": "uskids",
@@ -29653,6 +29684,21 @@
       ],
       "firstDate": "2025-09-14",
       "lastDate": "2026-09-12",
+      "editionsCount": 5
+    },
+    {
+      "id": "uskids-settlers-run-golf-country-club",
+      "label": "Settlers Run Golf & Country Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-13660",
+        "uskids-15878",
+        "uskids-18483",
+        "uskids-17650",
+        "uskids-23778"
+      ],
+      "firstDate": "2023-03-05",
+      "lastDate": "2026-11-08",
       "editionsCount": 5
     },
     {
@@ -30982,8 +31028,8 @@
       "tournamentIds": [
         "wagr-260403",
         "wagr-271900",
-        "wagr-235865",
         "wagr-225888",
+        "wagr-235865",
         "wagr-219502"
       ],
       "firstDate": "2022-09-17",
@@ -31018,6 +31064,21 @@
       ],
       "firstDate": "2022-08-02",
       "lastDate": "2026-08-04",
+      "editionsCount": 5
+    },
+    {
+      "id": "wagr-georgia-junior-championship",
+      "label": "Georgia Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270174",
+        "wagr-258188",
+        "wagr-233854",
+        "wagr-223986",
+        "wagr-74879"
+      ],
+      "firstDate": "2022-06-20",
+      "lastDate": "2026-07-06",
       "editionsCount": 5
     },
     {
@@ -34363,20 +34424,6 @@
       "editionsCount": 4
     },
     {
-      "id": "uskids-butterfield-trail-golf-course",
-      "label": "Butterfield Trail Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-9973",
-        "uskids-10901",
-        "uskids-18620",
-        "uskids-20670"
-      ],
-      "firstDate": "2021-05-23",
-      "lastDate": "2025-09-14",
-      "editionsCount": 4
-    },
-    {
       "id": "uskids-cove-cay-country-club-tour-championship",
       "label": "Cove Cay Country Club (Tour Championship)",
       "sourceId": "uskids",
@@ -36071,6 +36118,20 @@
       "editionsCount": 4
     },
     {
+      "id": "uskids-schuylkill-country-club",
+      "label": "Schuylkill Country Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-15466",
+        "uskids-18162",
+        "uskids-14306",
+        "uskids-13365"
+      ],
+      "firstDate": "2022-10-16",
+      "lastDate": "2024-10-27",
+      "editionsCount": 4
+    },
+    {
       "id": "uskids-willow-brook-golf-club",
       "label": "Willow Brook Golf Club",
       "sourceId": "uskids",
@@ -36082,20 +36143,6 @@
       ],
       "firstDate": "2024-06-18",
       "lastDate": "2026-08-04",
-      "editionsCount": 4
-    },
-    {
-      "id": "uskids-schuylkill-country-club",
-      "label": "Schuylkill Country Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-14306",
-        "uskids-13365",
-        "uskids-15466",
-        "uskids-18162"
-      ],
-      "firstDate": "2022-10-16",
-      "lastDate": "2024-10-27",
       "editionsCount": 4
     },
     {
@@ -36491,20 +36538,6 @@
       "editionsCount": 4
     },
     {
-      "id": "uskids-settlers-run-golf-country-club",
-      "label": "Settlers Run Golf & Country Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-13660",
-        "uskids-15878",
-        "uskids-18483",
-        "uskids-17650"
-      ],
-      "firstDate": "2023-03-05",
-      "lastDate": "2025-03-02",
-      "editionsCount": 4
-    },
-    {
       "id": "uskids-southern-golf-club",
       "label": "Southern Golf Club",
       "sourceId": "uskids",
@@ -36516,6 +36549,20 @@
       ],
       "firstDate": "2023-03-26",
       "lastDate": "2026-03-08",
+      "editionsCount": 4
+    },
+    {
+      "id": "uskids-mount-martha-public-golf-course",
+      "label": "Mount Martha Public Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-20557",
+        "uskids-17648",
+        "uskids-16914",
+        "uskids-23781"
+      ],
+      "firstDate": "2024-05-19",
+      "lastDate": "2026-11-29",
       "editionsCount": 4
     },
     {
@@ -36575,6 +36622,20 @@
       "editionsCount": 4
     },
     {
+      "id": "uskids-keilor-public-golf-course",
+      "label": "Keilor Public Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-14729",
+        "uskids-12123",
+        "uskids-21636",
+        "uskids-23780"
+      ],
+      "firstDate": "2022-04-03",
+      "lastDate": "2026-11-22",
+      "editionsCount": 4
+    },
+    {
       "id": "uskids-centenary-park-golf-course",
       "label": "Centenary Park Golf Course",
       "sourceId": "uskids",
@@ -36628,6 +36689,20 @@
       ],
       "firstDate": "2023-07-16",
       "lastDate": "2025-07-20",
+      "editionsCount": 4
+    },
+    {
+      "id": "uskids-golf-de-la-grande-bastide",
+      "label": "Golf de la Grande Bastide",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-21154",
+        "uskids-20868",
+        "uskids-23681",
+        "uskids-23683"
+      ],
+      "firstDate": "2025-11-09",
+      "lastDate": "2026-12-05",
       "editionsCount": 4
     },
     {
@@ -36908,6 +36983,20 @@
       ],
       "firstDate": "2025-09-14",
       "lastDate": "2026-04-03",
+      "editionsCount": 4
+    },
+    {
+      "id": "uskids-diamonds-leisure-beach-golf-resort",
+      "label": "Diamonds Leisure Beach & Golf Resort",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-19867",
+        "uskids-19869",
+        "uskids-23151",
+        "uskids-23153"
+      ],
+      "firstDate": "2025-09-28",
+      "lastDate": "2026-11-15",
       "editionsCount": 4
     },
     {
@@ -38157,20 +38246,6 @@
       "editionsCount": 4
     },
     {
-      "id": "wagr-georgia-junior-championship",
-      "label": "Georgia Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270174",
-        "wagr-258188",
-        "wagr-233854",
-        "wagr-223986"
-      ],
-      "firstDate": "2023-06-19",
-      "lastDate": "2026-07-06",
-      "editionsCount": 4
-    },
-    {
       "id": "wagr-under-armour-jordan-spieth-championship",
       "label": "Under Armour / Jordan Spieth Championship",
       "sourceId": "wagr",
@@ -38546,20 +38621,6 @@
       ],
       "firstDate": "2022-06-06",
       "lastDate": "2026-06-01",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-cga-dogwood-state-junior-boys-championship",
-      "label": "CGA Dogwood State Junior Boys Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271132",
-        "wagr-259377",
-        "wagr-234649",
-        "wagr-224807"
-      ],
-      "firstDate": "2023-07-18",
-      "lastDate": "2026-07-27",
       "editionsCount": 4
     },
     {
@@ -44549,8 +44610,8 @@
       "sourceId": "uskids",
       "tournamentIds": [
         "uskids-16501",
-        "uskids-14310",
-        "uskids-18161"
+        "uskids-18161",
+        "uskids-14310"
       ],
       "firstDate": "2023-04-08",
       "lastDate": "2024-10-26",
@@ -45363,6 +45424,19 @@
       "editionsCount": 3
     },
     {
+      "id": "uskids-berkleigh-country-club",
+      "label": "Berkleigh Country Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-20813",
+        "uskids-23739",
+        "uskids-13362"
+      ],
+      "firstDate": "2022-09-24",
+      "lastDate": "2026-09-27",
+      "editionsCount": 3
+    },
+    {
       "id": "uskids-atlas-valley-country-club",
       "label": "Atlas Valley Country Club",
       "sourceId": "uskids",
@@ -45672,19 +45746,6 @@
       ],
       "firstDate": "2022-04-24",
       "lastDate": "2024-05-18",
-      "editionsCount": 3
-    },
-    {
-      "id": "uskids-berkleigh-country-club",
-      "label": "Berkleigh Country Club",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-13362",
-        "uskids-20813",
-        "uskids-23739"
-      ],
-      "firstDate": "2022-09-24",
-      "lastDate": "2026-09-27",
       "editionsCount": 3
     },
     {
@@ -46039,19 +46100,6 @@
       "editionsCount": 3
     },
     {
-      "id": "uskids-mount-martha-public-golf-course",
-      "label": "Mount Martha Public Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-20557",
-        "uskids-17648",
-        "uskids-16914"
-      ],
-      "firstDate": "2024-05-19",
-      "lastDate": "2025-09-21",
-      "editionsCount": 3
-    },
-    {
       "id": "uskids-golf-la-roca",
       "label": "Golf La Roca",
       "sourceId": "uskids",
@@ -46286,19 +46334,6 @@
       "editionsCount": 3
     },
     {
-      "id": "uskids-keilor-public-golf-course",
-      "label": "Keilor Public Golf Course",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-14729",
-        "uskids-12123",
-        "uskids-21636"
-      ],
-      "firstDate": "2022-04-03",
-      "lastDate": "2026-05-03",
-      "editionsCount": 3
-    },
-    {
       "id": "uskids-club-campestre-de-cali",
       "label": "Club Campestre de Cali",
       "sourceId": "uskids",
@@ -46361,19 +46396,6 @@
       ],
       "firstDate": "2023-09-22",
       "lastDate": "2023-09-24",
-      "editionsCount": 3
-    },
-    {
-      "id": "uskids-golf-de-la-grande-bastide",
-      "label": "Golf de la Grande Bastide",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-21154",
-        "uskids-20868",
-        "uskids-23681"
-      ],
-      "firstDate": "2025-11-09",
-      "lastDate": "2026-11-01",
       "editionsCount": 3
     },
     {
@@ -46738,6 +46760,32 @@
       ],
       "firstDate": "2025-09-20",
       "lastDate": "2025-10-01",
+      "editionsCount": 3
+    },
+    {
+      "id": "uskids-vipingo-ridge-golf-resort",
+      "label": "Vipingo Ridge Golf Resort",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-19866",
+        "uskids-19870",
+        "uskids-23149"
+      ],
+      "firstDate": "2025-09-14",
+      "lastDate": "2026-09-27",
+      "editionsCount": 3
+    },
+    {
+      "id": "uskids-nyali-golf-country-club",
+      "label": "Nyali Golf & Country Club",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-19868",
+        "uskids-23150",
+        "uskids-23152"
+      ],
+      "firstDate": "2025-10-05",
+      "lastDate": "2026-11-01",
       "editionsCount": 3
     },
     {
@@ -48834,19 +48882,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-visit-owensboro-junior-championship",
-      "label": "Visit Owensboro Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269461",
-        "wagr-257236",
-        "wagr-251444"
-      ],
-      "firstDate": "2024-05-03",
-      "lastDate": "2026-04-30",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-sacramento-junior-championship-presented-by-morton-golf-foundation",
       "label": "Sacramento Junior Championship presented by Morton Golf Foundation",
       "sourceId": "wagr",
@@ -49445,16 +49480,16 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-north-carolina-junior-boys-championship",
-      "label": "North Carolina Junior Boys Championship",
+      "id": "wagr-cga-dogwood-state-junior-boys-championship",
+      "label": "CGA Dogwood State Junior Boys Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-258192",
-        "wagr-233861",
-        "wagr-270178"
+        "wagr-271132",
+        "wagr-234649",
+        "wagr-224807"
       ],
-      "firstDate": "2024-06-19",
-      "lastDate": "2026-06-23",
+      "firstDate": "2023-07-18",
+      "lastDate": "2026-07-27",
       "editionsCount": 3
     },
     {
@@ -50160,19 +50195,6 @@
       "editionsCount": 3
     },
     {
-      "id": "wagr-ochsner-health-ajga-new-orleans-classic",
-      "label": "Ochsner Health / AJGA New Orleans Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-269997",
-        "wagr-257942",
-        "wagr-251448"
-      ],
-      "firstDate": "2024-06-04",
-      "lastDate": "2026-05-26",
-      "editionsCount": 3
-    },
-    {
       "id": "wagr-italian-u18-team-championship-qualifying",
       "label": "Italian U18 Team Championship Qualifying",
       "sourceId": "wagr",
@@ -50404,6 +50426,19 @@
       ],
       "firstDate": "2022-07-13",
       "lastDate": "2024-07-08",
+      "editionsCount": 3
+    },
+    {
+      "id": "wagr-ochsner-health-ajga-new-orleans-classic",
+      "label": "Ochsner Health / AJGA New Orleans Classic",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269997",
+        "wagr-257942",
+        "wagr-251448"
+      ],
+      "firstDate": "2024-06-04",
+      "lastDate": "2026-05-26",
       "editionsCount": 3
     },
     {
@@ -55798,6 +55833,18 @@
       "editionsCount": 2
     },
     {
+      "id": "uskids-sonoma-ranch-golf-course-tour-championship",
+      "label": "Sonoma Ranch Golf Course (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-6995",
+        "uskids-21730"
+      ],
+      "firstDate": "2019-06-02",
+      "lastDate": "2026-05-31",
+      "editionsCount": 2
+    },
+    {
       "id": "uskids-new-mexico-state-university-golf-course-tour-championship",
       "label": "New Mexico State University Golf Course (Tour Championship)",
       "sourceId": "uskids",
@@ -59110,6 +59157,18 @@
       "editionsCount": 2
     },
     {
+      "id": "uskids-manor-golf-club-tour-championship",
+      "label": "Manor Golf Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-18164",
+        "uskids-15467"
+      ],
+      "firstDate": "2023-10-29",
+      "lastDate": "2024-11-03",
+      "editionsCount": 2
+    },
+    {
       "id": "uskids-teen-series-at-brattleboro-vt",
       "label": "Teen Series at Brattleboro (VT)",
       "sourceId": "uskids",
@@ -59827,18 +59886,6 @@
       ],
       "firstDate": "2023-03-21",
       "lastDate": "2023-05-28",
-      "editionsCount": 2
-    },
-    {
-      "id": "uskids-manor-golf-club-tour-championship",
-      "label": "Manor Golf Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-18164",
-        "uskids-15467"
-      ],
-      "firstDate": "2023-10-29",
-      "lastDate": "2024-11-03",
       "editionsCount": 2
     },
     {
@@ -60598,6 +60645,18 @@
       "editionsCount": 2
     },
     {
+      "id": "uskids-pumpkin-ridge-golf-club-ghost-creek-tour-championship",
+      "label": "Pumpkin Ridge Golf Club - Ghost Creek (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-21236",
+        "uskids-22857"
+      ],
+      "firstDate": "2026-05-17",
+      "lastDate": "2026-11-29",
+      "editionsCount": 2
+    },
+    {
       "id": "uskids-sugartree-golf-club",
       "label": "SugarTree Golf Club",
       "sourceId": "uskids",
@@ -60814,6 +60873,18 @@
       "editionsCount": 2
     },
     {
+      "id": "uskids-sandpines-golf-links",
+      "label": "Sandpines Golf Links",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-20126",
+        "uskids-21467"
+      ],
+      "firstDate": "2025-09-06",
+      "lastDate": "2026-05-30",
+      "editionsCount": 2
+    },
+    {
       "id": "uskids-marco-simone-invitational-parent-child",
       "label": "Marco Simone Invitational Parent/Child",
       "sourceId": "uskids",
@@ -60859,18 +60930,6 @@
       ],
       "firstDate": "2025-09-21",
       "lastDate": "2025-10-19",
-      "editionsCount": 2
-    },
-    {
-      "id": "uskids-pumpkin-ridge-golf-club-ghost-creek-tour-championship",
-      "label": "Pumpkin Ridge Golf Club - Ghost Creek (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-21236",
-        "uskids-22857"
-      ],
-      "firstDate": "2026-05-17",
-      "lastDate": "2026-11-29",
       "editionsCount": 2
     },
     {
@@ -61291,6 +61350,18 @@
       ],
       "firstDate": "2025-02-23",
       "lastDate": "2025-03-22",
+      "editionsCount": 2
+    },
+    {
+      "id": "uskids-golf-club-d-aix-marseille",
+      "label": "Golf Club d'Aix Marseille",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-21156",
+        "uskids-23682"
+      ],
+      "firstDate": "2026-01-17",
+      "lastDate": "2026-11-22",
       "editionsCount": 2
     },
     {
@@ -67582,6 +67653,18 @@
       "editionsCount": 2
     },
     {
+      "id": "wagr-vaughn-taylor-championship",
+      "label": "Vaughn Taylor Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270071",
+        "wagr-77024"
+      ],
+      "firstDate": "2022-06-14",
+      "lastDate": "2026-06-15",
+      "editionsCount": 2
+    },
+    {
       "id": "wagr-ajga-junior-at-rayburn-resort-presented-by-city-of-jasper",
       "label": "AJGA Junior at Rayburn Resort presented by City of Jasper",
       "sourceId": "wagr",
@@ -69250,15 +69333,15 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-jimmy-anderson-junior-boys",
-      "label": "Jimmy Anderson Junior Boys",
+      "id": "wagr-north-carolina-junior-boys-championship",
+      "label": "North Carolina Junior Boys Championship",
       "sourceId": "wagr",
       "tournamentIds": [
-        "wagr-261130",
-        "wagr-236605"
+        "wagr-258192",
+        "wagr-270178"
       ],
-      "firstDate": "2024-10-19",
-      "lastDate": "2025-10-25",
+      "firstDate": "2025-06-17",
+      "lastDate": "2026-06-23",
       "editionsCount": 2
     },
     {
@@ -71467,6 +71550,18 @@
       ],
       "firstDate": "2022-07-13",
       "lastDate": "2023-07-11",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-tennessee-junior-amateur",
+      "label": "Tennessee Junior Amateur",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234076",
+        "wagr-224241"
+      ],
+      "firstDate": "2023-06-27",
+      "lastDate": "2024-06-24",
       "editionsCount": 2
     },
     {
@@ -80393,17 +80488,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-sonoma-ranch-golf-course-tour-championship",
-      "label": "Sonoma Ranch Golf Course (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-6995"
-      ],
-      "firstDate": "2019-06-02",
-      "lastDate": "2019-06-02",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-el-paso-country-club-tour-championship",
       "label": "El Paso Country Club (Tour Championship)",
       "sourceId": "uskids",
@@ -87136,6 +87220,39 @@
       "editionsCount": 1
     },
     {
+      "id": "uskids-berkshire-country-club-tour-championship",
+      "label": "Berkshire Country Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-20816"
+      ],
+      "firstDate": "2025-11-01",
+      "lastDate": "2025-11-01",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-the-club-at-twin-lakes",
+      "label": "The Club at Twin Lakes",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23741"
+      ],
+      "firstDate": "2026-10-17",
+      "lastDate": "2026-10-17",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-linfield-national-golf-club-tour-championship",
+      "label": "Linfield National Golf Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23744"
+      ],
+      "firstDate": "2026-10-31",
+      "lastDate": "2026-10-31",
+      "editionsCount": 1
+    },
+    {
       "id": "uskids-trull-brook-golf-course",
       "label": "Trull Brook Golf Course",
       "sourceId": "uskids",
@@ -88962,17 +89079,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-berkshire-country-club-tour-championship",
-      "label": "Berkshire Country Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-20816"
-      ],
-      "firstDate": "2025-11-01",
-      "lastDate": "2025-11-01",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-menaggio-cadenabbia-golf-club",
       "label": "Menaggio & Cadenabbia Golf Club",
       "sourceId": "uskids",
@@ -89974,28 +90080,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-the-club-at-twin-lakes",
-      "label": "The Club at Twin Lakes",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-23741"
-      ],
-      "firstDate": "2026-10-17",
-      "lastDate": "2026-10-17",
-      "editionsCount": 1
-    },
-    {
-      "id": "uskids-linfield-national-golf-club-tour-championship",
-      "label": "Linfield National Golf Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-23744"
-      ],
-      "firstDate": "2026-10-31",
-      "lastDate": "2026-10-31",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-pearland-golf-club",
       "label": "Pearland Golf Club",
       "sourceId": "uskids",
@@ -90975,6 +91059,28 @@
       "editionsCount": 1
     },
     {
+      "id": "uskids-las-positas-golf-course-tour-championship",
+      "label": "Las Positas Golf Course (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-22942"
+      ],
+      "firstDate": "2026-11-22",
+      "lastDate": "2026-11-22",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-lewis-river-golf-course",
+      "label": "Lewis River Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-22853"
+      ],
+      "firstDate": "2026-11-14",
+      "lastDate": "2026-11-14",
+      "editionsCount": 1
+    },
+    {
       "id": "uskids-bear-creek-golf-club",
       "label": "Bear Creek Golf Club",
       "sourceId": "uskids",
@@ -91390,17 +91496,6 @@
       ],
       "firstDate": "2025-05-17",
       "lastDate": "2025-05-17",
-      "editionsCount": 1
-    },
-    {
-      "id": "uskids-sandpines-golf-links",
-      "label": "Sandpines Golf Links",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-20126"
-      ],
-      "firstDate": "2025-09-06",
-      "lastDate": "2025-09-06",
       "editionsCount": 1
     },
     {
@@ -92526,17 +92621,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-golf-club-d-aix-marseille",
-      "label": "Golf Club d'Aix Marseille",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-21156"
-      ],
-      "firstDate": "2026-01-17",
-      "lastDate": "2026-01-17",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-golf-de-roquebrune-tour-championship",
       "label": "Golf de Roquebrune (Tour Championship)",
       "sourceId": "uskids",
@@ -93128,6 +93212,17 @@
       ],
       "firstDate": "2023-09-15",
       "lastDate": "2023-09-15",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-teen-series-at-emerald-valley-or",
+      "label": "Teen Series at Emerald Valley (OR)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23050"
+      ],
+      "firstDate": "2026-11-14",
+      "lastDate": "2026-11-14",
       "editionsCount": 1
     },
     {
@@ -93813,6 +93908,17 @@
       "editionsCount": 1
     },
     {
+      "id": "uskids-winston-lake-golf-course",
+      "label": "Winston Lake Golf Course",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23014"
+      ],
+      "firstDate": "2026-11-14",
+      "lastDate": "2026-11-14",
+      "editionsCount": 1
+    },
+    {
       "id": "uskids-drift-golf-club-tour-championship",
       "label": "Drift Golf Club (Tour Championship)",
       "sourceId": "uskids",
@@ -93887,6 +93993,17 @@
       ],
       "firstDate": "2026-01-24",
       "lastDate": "2026-01-24",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-hamlet-willow-creek-golf-and-country-club-tour-championship",
+      "label": "Hamlet Willow Creek Golf and Country Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23663"
+      ],
+      "firstDate": "2026-11-07",
+      "lastDate": "2026-11-07",
       "editionsCount": 1
     },
     {
@@ -94041,6 +94158,17 @@
       ],
       "firstDate": "2025-09-07",
       "lastDate": "2025-09-07",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-yering-meadows-golf-club-tour-championship",
+      "label": "Yering Meadows Golf Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23782"
+      ],
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
       "editionsCount": 1
     },
     {
@@ -95034,6 +95162,17 @@
       "editionsCount": 1
     },
     {
+      "id": "uskids-altozano-colima",
+      "label": "Altozano Colima",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-20008"
+      ],
+      "firstDate": "2025-07-19",
+      "lastDate": "2025-07-19",
+      "editionsCount": 1
+    },
+    {
       "id": "uskids-la-reserva-cardales-resort-and-country-club-tour-championship",
       "label": "La Reserva Cardales Resort and Country Club (Tour Championship)",
       "sourceId": "uskids",
@@ -95075,6 +95214,28 @@
       ],
       "firstDate": "2026-10-18",
       "lastDate": "2026-10-18",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-nyali-golf-country-club-tour-championship",
+      "label": "Nyali Golf & Country Club (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-19871"
+      ],
+      "firstDate": "2025-11-16",
+      "lastDate": "2025-11-16",
+      "editionsCount": 1
+    },
+    {
+      "id": "uskids-vipingo-ridge-golf-resort-tour-championship",
+      "label": "Vipingo Ridge Golf Resort (Tour Championship)",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-23154"
+      ],
+      "firstDate": "2026-11-22",
+      "lastDate": "2026-11-22",
       "editionsCount": 1
     },
     {
@@ -95188,17 +95349,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-yering-meadows-golf-club-tour-championship",
-      "label": "Yering Meadows Golf Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-23782"
-      ],
-      "firstDate": "2026-12-06",
-      "lastDate": "2026-12-06",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-circolo-golf-degli-ulivi-sanremo-tour-championship",
       "label": "Circolo Golf Degli Ulivi Sanremo (Tour Championship)",
       "sourceId": "uskids",
@@ -95218,17 +95368,6 @@
       ],
       "firstDate": "2026-11-29",
       "lastDate": "2026-11-29",
-      "editionsCount": 1
-    },
-    {
-      "id": "uskids-vipingo-ridge-golf-resort-tour-championship",
-      "label": "Vipingo Ridge Golf Resort (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-23154"
-      ],
-      "firstDate": null,
-      "lastDate": null,
       "editionsCount": 1
     },
     {
@@ -95265,17 +95404,6 @@
       "editionsCount": 1
     },
     {
-      "id": "uskids-las-positas-golf-course-tour-championship",
-      "label": "Las Positas Golf Course (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-22942"
-      ],
-      "firstDate": "2026-11-22",
-      "lastDate": "2026-11-22",
-      "editionsCount": 1
-    },
-    {
       "id": "uskids-wedgewood-public-golf-course-tour-championship",
       "label": "Wedgewood Public Golf Course (Tour Championship)",
       "sourceId": "uskids",
@@ -95306,17 +95434,6 @@
       ],
       "firstDate": "2026-11-15",
       "lastDate": "2026-11-15",
-      "editionsCount": 1
-    },
-    {
-      "id": "uskids-teen-series-at-emerald-valley-or",
-      "label": "Teen Series at Emerald Valley (OR)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-23050"
-      ],
-      "firstDate": "2026-11-14",
-      "lastDate": "2026-11-14",
       "editionsCount": 1
     },
     {
@@ -95372,17 +95489,6 @@
       ],
       "firstDate": "2026-11-08",
       "lastDate": "2026-11-08",
-      "editionsCount": 1
-    },
-    {
-      "id": "uskids-hamlet-willow-creek-golf-and-country-club-tour-championship",
-      "label": "Hamlet Willow Creek Golf and Country Club (Tour Championship)",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-23663"
-      ],
-      "firstDate": "2026-11-07",
-      "lastDate": "2026-11-07",
       "editionsCount": 1
     },
     {
@@ -108377,17 +108483,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-vaughn-taylor-championship",
-      "label": "Vaughn Taylor Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270071"
-      ],
-      "firstDate": "2026-06-15",
-      "lastDate": "2026-06-15",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-ajga-junior-at-the-mission-club",
       "label": "AJGA Junior at The Mission Club",
       "sourceId": "wagr",
@@ -110046,6 +110141,17 @@
       ],
       "firstDate": "2026-08-03",
       "lastDate": "2026-08-03",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-visit-owensboro-junior-championship",
+      "label": "Visit Owensboro Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-269461"
+      ],
+      "firstDate": "2026-04-30",
+      "lastDate": "2026-04-30",
       "editionsCount": 1
     },
     {
@@ -111927,6 +112033,17 @@
       ],
       "firstDate": "2026-03-19",
       "lastDate": "2026-03-19",
+      "editionsCount": 1
+    },
+    {
+      "id": "wagr-jimmy-anderson-junior-boys",
+      "label": "Jimmy Anderson Junior Boys",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-261130"
+      ],
+      "firstDate": "2025-10-25",
+      "lastDate": "2025-10-25",
       "editionsCount": 1
     },
     {
@@ -115040,17 +115157,6 @@
       ],
       "firstDate": "2024-08-30",
       "lastDate": "2024-08-30",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-haskins-junior-invitational",
-      "label": "Haskins Junior Invitational",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-259106"
-      ],
-      "firstDate": "2025-07-15",
-      "lastDate": "2025-07-15",
       "editionsCount": 1
     },
     {
@@ -120254,17 +120360,6 @@
       ],
       "firstDate": "2022-05-14",
       "lastDate": "2022-05-14",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-tennessee-junior-amateur",
-      "label": "Tennessee Junior Amateur",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-234076"
-      ],
-      "firstDate": "2024-06-24",
-      "lastDate": "2024-06-24",
       "editionsCount": 1
     },
     {
