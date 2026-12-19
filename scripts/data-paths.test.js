@@ -32,6 +32,7 @@ function caminhos() {
 /** Gerados no predev/prebuild (fora do git): numa cópia acabada de clonar ainda
  *  não existem. Verifica-se antes que o gerador corre no prebuild. */
 const GERADOS_NO_BUILD = {
+  "/data/uskids-campos-escalao.json": "build-uskids-campos-escalao.js",
   "/data/fpg-files-index.json": "build-fpg-files-index.js",
   "/data/ffg-list-index.json": "build-ffg-list-index.js",
   "/data/federados-lite.json": "build-federados-lite.js",
