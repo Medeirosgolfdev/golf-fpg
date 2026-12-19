@@ -256,8 +256,8 @@ export const EVENTS: CalEvent[] = [
   ev("drive_chall_cont", "1º Torneio Drive Challenge Norte",   new Date(2027,1,8),  "CG Miramar",    "Strokeplay e Medal"),
   ev("drive_chall_cont", "2º Torneio Drive Challenge Norte",   new Date(2027,2,21), "Vidago Palace", "Strokeplay e Medal"),
   ev("drive_chall_cont", "3º Torneio Drive Challenge Norte",   new Date(2027,3,11), "Estela GC (TBC)", "Strokeplay e Medal"),
-  ev("drive_chall_cont", "4º Torneio Drive Challenge Norte",   new Date(2027,4,22), "Vale Pisão",    "Strokeplay e Medal"),
-  ev("drive_chall_cont", "5º Torneio Drive Challenge Norte",   new Date(2027,3,24), "Quinta da Barca", "Strokeplay e Medal", new Date(2027,3,25)),
+  ev("drive_chall_cont", "5º Torneio Drive Challenge Norte",   new Date(2027,4,22), "Vale Pisão",    "Strokeplay e Medal"),  // 4.º/5.º pela ordem da FPG (páginas e Calendário Geral 17/12/2026)
+  ev("drive_chall_cont", "4º Torneio Drive Challenge Norte",   new Date(2027,3,24), "Quinta da Barca", "Strokeplay e Medal", new Date(2027,3,25)),
   ev("drive_chall_cont", "6º Torneio Drive Challenge Norte",   new Date(2027,5,26), "City Golfe",    "Strokeplay e Medal", new Date(2027,5,27)),
   ev("drive_chall_cont", "Final Regional Drive Challenge Norte", new Date(2027,8,5), "Oporto GC",    "Strokeplay e Medal"),
   // Tejo
@@ -380,7 +380,7 @@ export const EVENTS: CalEvent[] = [
   // internacionais de adultos (Amadores de Senhoras e de Homens, Senior Ladies,
   // European Senior Ladies, Hotel Planner Tour, Mid-Amateur) saíram a pedido
   // dela (30/11/2026: «estas podes mesmo apagar»).
-  ev("fpg_intl", "65º Open de Portugal",        new Date(2027,4,13), "Oitavos Dunes", "Strokeplay", new Date(2027,4,16)),
+  ev("fpg_intl", "Lisboa Open at PGA Aroeira (65º Open de Portugal)", new Date(2027,8,23), "PGA Aroeira", "Strokeplay", new Date(2027,8,26)),  // em 2027 o Open chama-se Lisboa Open: página da FPG, 19/12/2026
 
   /* ══════════════════════════════════════
      FPG — Circuito Mid-Amateur & Sénior (2027)
