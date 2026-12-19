@@ -45,6 +45,7 @@ jobs:
         env:
           FPG_ADMISSIONS_COOKIES: ${{ secrets.FPG_ADMISSIONS_COOKIES }}
         run: |
+          mkdir -p data-archive
           node scripts/scrape-fpg-admissions-draws-node.js --tcodes 987:10267,985:10263 || [ $? -eq 2 ]
 
       - name: O Manuel continua nas duas?
