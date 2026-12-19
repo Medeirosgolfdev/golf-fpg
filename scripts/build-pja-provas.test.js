@@ -198,12 +198,12 @@ describe("pja-provas-2027.config — WAGR", () => {
   it("Kendall e Estoril não (sem asterisco no regulamento)", () => {
     for (const n of ["Taça Kendall", "Aberto do Estoril"]) expect(conta(PROVAS.find((p) => p.nome === n))).toBeFalsy();
   });
-  it("todas as do GJG e do PJT (15–23); no Drive Tour só os três 4.ºs (Calendário Geral de 09/12/2026)", () => {
+  it("todas as do GJG e do PJT (15–23); no Drive Tour só os três 4.ºs (Calendário Geral de 09/12 ou 17/12/2026)", () => {
     for (const p of PROVAS.filter((x) => x.circ === "gjg" || x.circ === "pjt")) expect(conta(p)).toBe("15–23");
     for (const p of PROVAS.filter((x) => ["dc", "cpg"].includes(x.circ))) expect(conta(p) || p.wagr2026).toBeFalsy();
     const dtWagr = PROVAS.filter((x) => x.circ === "dt" && conta(x));
     expect(dtWagr.map((p) => p.nome).sort()).toEqual(["4.º Torneio Drive Tour Norte", "4.º Torneio Drive Tour Sul", "4.º Torneio Drive Tour Tejo"]);
-    for (const p of dtWagr) expect(p.wagrFonte).toMatch(/09\/12\/2026/);
+    for (const p of dtWagr) expect(p.wagrFonte).toMatch(/(09|17)\/12\/2026/);
   });
   it("as que contaram em 2026 dizem-no à parte", () => {
     for (const n of ["Campeonato Nacional Absoluto", "Campeonato Nacional de Jovens", "Miramar Junior Open"])

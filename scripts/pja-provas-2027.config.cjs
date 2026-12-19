@@ -27,6 +27,8 @@ const CPG_REG = { url: UP + "2026/12/Regulamento-do-Circuito-Portugal_Golf_2027.
 // provas que ainda não têm página na FPG.
 const CAL_0912 = UP + "2026/12/Calendario-Geral-Oficial_09_12_26.pdf";
 const CAL_0912_ROTULO = "Calendário Geral FPG 2027 (09/12/2026) — a página da prova ainda não existe";
+const CAL_1712 = UP + "2026/07/Calendario-Geral-Oficial_17_12_26.pdf";
+const CAL_1712_ROTULO = "Calendário Geral FPG 2027 (17/12/2026) — a página da prova ainda não existe";
 const WAGR_0912 = "Calendário Geral FPG 2027 (actualizado a 09/12/2026): torneio assinalado «*WAGR»";
 
 /** Níveis do Ranking Nacional BPI 2027 (regulamento de 03/12/2026): a linha que vai nas regras de cada prova. */
@@ -231,11 +233,12 @@ const PROVAS = [
   // ainda sem página (o link é o calendário). Sem data nesse calendário: 6.º Sul (Amendoeira, TBC),
   // os 4 da Madeira e os 4 da Terceira — ficam de fora até terem data. Os três 4.ºs (04–06/06) estão
   // marcados «*WAGR» no calendário.
-  { circ: "dt", nome: "1.º Torneio Drive Tour Sul", ini: "2027-01-16", fim: "2027-01-16", campo: null, local: "Vilamoura (campo por confirmar)", regiao: "Sul", link: CAL_0912, linkRotulo: CAL_0912_ROTULO,
-    aviso: "Só no Calendário Geral da FPG de 09/12/2026, como «Vilamoura (TBC)»: Vilamoura tem vários campos e a página da prova ainda não existe." },
+  { circ: "dt", nome: "1.º Torneio Drive Tour Sul", ini: "2027-01-16", fim: "2027-01-16", campo: "vilamoura-millennium", local: "Vilamoura Millennium", regiao: "Sul", link: FPG + "1o-torneio-drive-tour-sul-millenium/",
+    inscricao: "Na FPG, de 18 de Dezembro de 2026 a 11 de Janeiro de 2027, às 12:00." },
   { circ: "dt", nome: "1.º Torneio Drive Tour Tejo", ini: "2027-01-17", fim: "2027-01-17", campo: "montado", local: "Montado Golf Resort", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-montado-golf-resort/" },
-  { circ: "dt", nome: "1.º Torneio Drive Tour Norte", ini: "2027-01-17", fim: "2027-01-17", campo: "oporto", local: "Oporto GC (a confirmar)", regiao: "Norte", link: CAL_0912, linkRotulo: CAL_0912_ROTULO,
-    aviso: "Só no Calendário Geral da FPG de 09/12/2026, com o campo «Oporto GC (TBC)»; a página da prova ainda não existe." },
+  { circ: "dt", nome: "1.º Torneio Drive Tour Norte", ini: "2027-01-17", fim: "2027-01-17", campo: "vale-pisao", local: "Vale Pisão", regiao: "Norte", link: FPG + "1o-torneio-drive-tour-norte-vale-pisao/",
+    inscricao: "Na FPG, de 18 de Dezembro de 2026 a 11 de Janeiro de 2027, às 12:00.",
+    aviso: "Mudou de campo: o Calendário Geral de 09/12/2026 dava «Oporto GC (TBC)»; a página da prova (18/12/2026) diz Vale Pisão." },
   { circ: "dt", nome: "2.º Torneio Drive Tour Sul", ini: "2027-02-06", fim: "2027-02-06", campo: "quinta-do-vale", local: "Quinta do Vale", regiao: "Sul", link: FPG + "2o-torneio-drive-tour-sul-quinta-do-vale/" },
   { circ: "dt", nome: "2.º Torneio Drive Tour Tejo", ini: "2027-03-07", fim: "2027-03-07", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "1o-torneio-drive-tour-tejo-oeiras-green-valley/" },
   { circ: "dt", nome: "3.º Torneio Drive Tour Sul", ini: "2027-03-27", fim: "2027-03-27", campo: "penina-resort-course", local: "Penina Resort Course", regiao: "Sul", link: FPG + "1o-torneio-drive-tour-tejo-penina-resort-course/" },
@@ -245,8 +248,8 @@ const PROVAS = [
   { circ: "dt", nome: "4.º Torneio Drive Tour Sul", ini: "2027-06-04", fim: "2027-06-06", campo: null, local: "Vilamoura (campo por confirmar)", regiao: "Sul", link: CAL_0912, linkRotulo: CAL_0912_ROTULO, wagr: true, wagrFonte: WAGR_0912,
     aviso: "Só no Calendário Geral da FPG de 09/12/2026, como «Vilamoura (TBC)»: Vilamoura tem vários campos e a página da prova ainda não existe." },
   { circ: "dt", nome: "4.º Torneio Drive Tour Tejo", ini: "2027-06-04", fim: "2027-06-06", campo: "ncourse-105-1", local: "Oeiras Green Valley", regiao: "Tejo", link: FPG + "4o-torneio-drive-tour-tejo-oeiras-green-valley/", wagr: true, wagrFonte: WAGR_0912 },
-  { circ: "dt", nome: "4.º Torneio Drive Tour Norte", ini: "2027-06-04", fim: "2027-06-06", campo: "vale-pisao", local: "Vale Pisão (a confirmar)", regiao: "Norte", link: CAL_0912, linkRotulo: CAL_0912_ROTULO, wagr: true, wagrFonte: WAGR_0912,
-    aviso: "Só no Calendário Geral da FPG de 09/12/2026, com o campo «Vale Pisão (TBC)»; a página da prova ainda não existe." },
+  { circ: "dt", nome: "4.º Torneio Drive Tour Norte", ini: "2027-06-25", fim: "2027-06-27", campo: "vale-pisao", local: "Vale Pisão", regiao: "Norte", link: CAL_1712, linkRotulo: CAL_1712_ROTULO, wagr: true, wagrFonte: "Calendário Geral FPG 2027 (actualizado a 17/12/2026): torneio assinalado «*WAGR»",
+    aviso: "Mudou de data no Calendário Geral de 17/12/2026: era 4–6 de Junho, passou a 25–27 de Junho (Vale Pisão deixou de estar «a confirmar»). A página da prova ainda não existe." },
   { circ: "dt", nome: "5.º Torneio Drive Tour Sul", ini: "2027-08-04", fim: "2027-08-05", campo: "boavista", local: "Boavista", regiao: "Sul", link: FPG + "5o-torneio-drive-tour-boavista/" },
   { circ: "dt", nome: "5.º Torneio Drive Tour Tejo", ini: "2027-09-03", fim: "2027-09-04", campo: "quinta-do-peru", local: "Quinta do Peru", regiao: "Tejo", link: FPG + "5o-torneio-drive-tour-tejo-quinta-do-peru/" },
   { circ: "dt", nome: "5.º Torneio Drive Tour Norte", ini: "2027-09-25", fim: "2027-09-26", campo: "amarante", local: "Amarante (a confirmar)", regiao: "Norte", link: CAL_0912, linkRotulo: CAL_0912_ROTULO,
@@ -317,7 +320,7 @@ const PROVAS = [
     precoCurto: "20 € (2026)",
     inscricao: "Em 2026: na secretaria do Lisbon Sports Club (geral@lisbonclub.com · 214 310 077) ou no site do clube, até às 17:00 de 6 de Maio (3 dias antes).",
     marcas: TODOS("Brancas", "Vermelhas"), marcasFonte: "Termos de Competição 2026", marcasFonteCurta: "Marcas do regulamento 2026" },
-  { circ: "rn", nivel: "B", nome: "Aberto do Estoril", ini: "2027-05-29", fim: "2027-05-30", campo: "estoril", local: "Clube de Golf do Estoril", link: FPG + "torneio-aberto-do-estoril-2/", anterior: "estoril",
+  { circ: "rn", nivel: "B", nome: "Aberto do Estoril", ini: "2027-05-21", fim: "2027-05-23", campo: "estoril", local: "Clube de Golf do Estoril", link: FPG + "torneio-aberto-do-estoril-2/", anterior: "estoril",
     links: [{ url: UP + "2024/03/2024_Torn.-Aberto-do-Estoril.pdf", rotulo: "Regulamento de 2024 (o último que a FPG tem)" }] },
   { circ: "rn", nivel: "B", nome: "Taça RS Yeatman", wagr: true, wagrFonte: "Regulamento do Ranking Nacional BPI 2027: torneio elegível para o WAGR (assinalado com *)", ini: "2027-06-18", fim: "2027-06-20", campo: "miramar", local: "CG Miramar", link: FPG + "taca-rs-yeatman-miramar-3/", anterior: "yeatman",
     links: [{ url: UP + "2024/03/regtaca-r-s-yeatman2024_1204.pdf", rotulo: "Termos de Competição de 2024 (os últimos que a FPG tem)" }],

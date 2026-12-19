@@ -297,9 +297,9 @@ export const EVENTS: CalEvent[] = [
   // 5.º Norte e a Final; campos «TBC» ditos assim). Os três 4.ºs estão marcados «*WAGR».
   // Ainda sem data: 6.º Sul (Amendoeira, TBC) e os 4 da Madeira e da Terceira. Títulos como na
   // FPG (os slugs de alguns dizem outra região — vale o título).
-  ev("drive_tour", "1º Torneio Drive Tour Sul",   new Date(2027,0,16), "Vilamoura (TBC)",     "Strokeplay e Medal"),
+  ev("drive_tour", "1º Torneio Drive Tour Sul",   new Date(2027,0,16), "Vilamoura Millennium", "Strokeplay e Medal"),  // página da FPG, 18/12/2026
   ev("drive_tour", "1º Torneio Drive Tour Tejo",  new Date(2027,0,17), "Montado Golf Resort", "Strokeplay e Medal"),
-  ev("drive_tour", "1º Torneio Drive Tour Norte", new Date(2027,0,17), "Oporto GC (TBC)",     "Strokeplay e Medal"),
+  ev("drive_tour", "1º Torneio Drive Tour Norte", new Date(2027,0,17), "Vale Pisão",          "Strokeplay e Medal"),  // página da FPG, 18/12/2026 (era Oporto GC TBC)
   ev("drive_tour", "2º Torneio Drive Tour Sul",   new Date(2027,1,6),  "Quinta do Vale",      "Strokeplay e Medal"),
   ev("drive_tour", "2º Torneio Drive Tour Tejo",  new Date(2027,2,7),  "Oeiras Green Valley", "Strokeplay e Medal"),
   ev("drive_tour", "3º Torneio Drive Tour Sul",   new Date(2027,2,27), "Penina Resort Course", "Strokeplay e Medal"),
@@ -308,7 +308,7 @@ export const EVENTS: CalEvent[] = [
   ev("drive_tour", "3º Torneio Drive Tour Norte", new Date(2027,3,3),  "Vidago Palace",       "Strokeplay e Medal", new Date(2027,3,4)),
   ev("drive_tour", "4º Torneio Drive Tour Sul",   new Date(2027,5,4),  "Vilamoura (TBC)",     "Strokeplay e Medal · WAGR", new Date(2027,5,6)),
   ev("drive_tour", "4º Torneio Drive Tour Tejo",  new Date(2027,5,4),  "Oeiras Green Valley", "Strokeplay e Medal · WAGR", new Date(2027,5,6)),
-  ev("drive_tour", "4º Torneio Drive Tour Norte", new Date(2027,5,4),  "Vale Pisão (TBC)",    "Strokeplay e Medal · WAGR", new Date(2027,5,6)),
+  ev("drive_tour", "4º Torneio Drive Tour Norte", new Date(2027,5,25), "Vale Pisão",          "Strokeplay e Medal · WAGR", new Date(2027,5,27)),  // Calendário Geral 17/12/2026 (era 4–6/06)
   ev("drive_tour", "5º Torneio Drive Tour Sul",   new Date(2027,7,4),  "Boavista",            "Strokeplay e Medal", new Date(2027,7,5)),
   ev("drive_tour", "5º Torneio Drive Tour Tejo",  new Date(2027,8,3),  "Quinta do Peru",      "Strokeplay e Medal", new Date(2027,8,4)),
   ev("drive_tour", "5º Torneio Drive Tour Norte", new Date(2027,8,25), "Amarante (TBC)",      "Strokeplay e Medal", new Date(2027,8,26)),
@@ -350,7 +350,7 @@ export const EVENTS: CalEvent[] = [
   // 2027 — Calendário Geral FPG 2027; a Kendall e a Mendes D'Almeida com as datas que a FPG mudou na página da prova a 04/12/2026.
   ev("fpg_torneios", "Taça Kendall",            new Date(2027,3,23), "Oporto GC",     "Strokeplay", new Date(2027,3,25)),
   ev("fpg_torneios", "Lisbon Cup",              new Date(2027,4,14), "Lisbon SC",     "Strokeplay · WAGR", new Date(2027,4,16)),
-  ev("fpg_torneios", "Aberto do Estoril",       new Date(2027,4,29), "CG Estoril",    "Strokeplay", new Date(2027,4,30)),
+  ev("fpg_torneios", "Aberto do Estoril",       new Date(2027,4,21), "CG Estoril",    "Strokeplay", new Date(2027,4,23)),  // página da FPG e Calendário Geral 17/12/2026
   ev("fpg_torneios", "Taça RS Yeatman",         new Date(2027,5,18), "CG Miramar",    "Strokeplay · WAGR", new Date(2027,5,20)),
   ev("fpg_torneios", "Taça Mendes D'Almeida",   new Date(2027,7,13), "Vidago Palace", "Strokeplay · WAGR", new Date(2027,7,14)),
 
