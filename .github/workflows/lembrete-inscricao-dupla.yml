@@ -1,0 +1,78 @@
+# Lembrete por email (issue) antes do fecho das inscrições, se o Manuel continuar
+# inscrito em duas provas no mesmo dia. Pedido da Mariana (19/12/2026): «quero que me
+# avises antes de ter de cancelar uma das inscrições» — 1.º Drive Tour Norte (Vale
+# Pisão, 987/10267) e 1.º Drive Tour Tejo (Montado, 985/10263), ambos a 17/01/2027;
+# inscrições fecham a 11/01/2027 às 12:00.
+# Corre de 6 a 11 de Janeiro às 09:00 UTC; lê as inscrições na FPG e só avisa se ele
+# ainda estiver nas DUAS (um email por dia até cancelar uma). Não grava nada.
+# Depois de 11/01/2027 este ficheiro pode apagar-se.
+
+name: Lembrete inscrição dupla (Drive Tour 17/01)
+
+on:
+  schedule:
+    - cron: '0 9 6-11 1 *'
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: 'Só verificar, sem enviar email'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  lembrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            scripts
+            lib
+            src
+            public/data/fpg-admissions-draws.json
+            public/data/fpg-eventos.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Ler as inscrições das duas provas
+        env:
+          FPG_ADMISSIONS_COOKIES: ${{ secrets.FPG_ADMISSIONS_COOKIES }}
+        run: |
+          node scripts/scrape-fpg-admissions-draws-node.js --tcodes 987:10267,985:10263 || [ $? -eq 2 ]
+
+      - name: O Manuel continua nas duas?
+        id: ver
+        run: |
+          node -e '
+            const a = require("./public/data/fpg-admissions-draws.json");
+            const nas = ["987/10267", "985/10263"].filter(k => {
+              const t = a.tournaments.find(t => t.ccode + "/" + t.tcode === k);
+              if (!t) throw new Error("prova " + k + " não encontrada");
+              return (t.admissions?.players || []).some(p => String(p.fed) === "52884" && p.status !== "desistente");
+            });
+            console.log("Manuel inscrito em:", nas.join(", ") || "nenhuma");
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, "duas=" + (nas.length === 2 ? 1 : 0) + "\n");'
+
+      - name: Avisar
+        if: steps.ver.outputs.duas == '1' && github.event.inputs.teste != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat > corpo.md <<EOF
+          @${{ github.repository_owner }} — o Manuel continua inscrito nas **duas** provas de **domingo, 17/01/2027**, e só pode jogar uma:
+
+          - [1.º Drive Tour Norte — Vale Pisão](https://competicoes.fpg.pt/evento/1o-torneio-drive-tour-norte-vale-pisao/)
+          - [1.º Drive Tour Tejo — Montado](https://competicoes.fpg.pt/evento/1o-torneio-drive-tour-tejo-montado-golf-resort/)
+
+          ⏰ As inscrições fecham a **11/01/2027 às 12:00** — cancelar a outra até lá (pela FPG ou para campeonatos@fpg.pt). Faltar sem justificação pode impedir a participação em torneios seguintes do circuito.
+
+          (Lembrete diário de 6 a 11/01 enquanto estiver nas duas.)
+          EOF
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "⏰ Cancelar uma inscrição: Drive Tour Norte ou Tejo (17/01) — prazo 11/01 12:00" --body-file corpo.md
