@@ -24,6 +24,10 @@ describe("tamanhoDoField", () => {
   it("o mesmo jogador repetido nos resultados conta uma vez", () => {
     expect(tamanhoDoField([], [{ playerSourceKey: "uskids:1" }, { playerSourceKey: "uskids:1" }, { playerSourceKey: "uskids:2" }])).toBe(2);
   });
+  it("nunca menor do que o lugar mais alto conhecido (Collins Hill 2026 Boys 12: 3 seguidos, um em 7.º)", () => {
+    const r = res(3).map((x, i) => ({ ...x, pos: [1, 4, 7][i] }));
+    expect(tamanhoDoField([], r)).toBe(7);
+  });
   it("sem inscritos nem resultados → null", () => {
     expect(tamanhoDoField([], [])).toBe(null);
   });

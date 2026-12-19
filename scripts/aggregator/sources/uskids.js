@@ -69,7 +69,10 @@ function correlacaoComPar(results, par) {
 function tamanhoDoField(inscritos, results) {
   // No adapter o jogador é o `playerSourceKey` (o juniorId só aparece depois do identity-matcher)
   const ids = new Set((results || []).map((r) => r.playerSourceKey ?? r.juniorId ?? r.playerName).filter(Boolean));
-  const n = Math.max(0, ...inscritos.filter((x) => Number.isFinite(x)), ids.size);
+  // Quem ficou em 7.º jogou num field de 7 ou mais (19/12/2026: Collins Hill 2026 Boys 12
+  // tinha só 3 seguidos e nenhuns inscritos guardados — «#7 · field 3 · top 233%»).
+  const ultimoLugar = Math.max(0, ...(results || []).map((r) => r.pos).filter((x) => Number.isFinite(x)));
+  const n = Math.max(0, ...inscritos.filter((x) => Number.isFinite(x)), ids.size, ultimoLugar);
   return n > 0 ? n : null;
 }
 

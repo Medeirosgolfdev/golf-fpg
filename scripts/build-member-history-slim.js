@@ -23,6 +23,7 @@
 
 const fs   = require('fs');
 const path = require('path');
+const { voltaCorrigida } = require('./lib/uskids-membro');
 
 // ── Configuração ──────────────────────────────────────────────────
 const ARCHIVE_DIR = path.join(__dirname, '..', 'data-archive');
@@ -159,10 +160,12 @@ for (const filename of allFiles) {
       // ── Rounds slim (só gross + strokes sem zeros no fim) ──
       const roundsSlim = {};
       for (const [rn, rnd] of Object.entries(tourn.rounds || {})) {
-        if (!rnd.gross && (!rnd.strokes || !rnd.strokes.some(v => v > 0))) continue;
+        // Gross das voltas de 9 buracos com −1 nos não jogados (ver voltaCorrigida)
+        const v = voltaCorrigida(rnd.gross, rnd.strokes);
+        if (!v.gross && (!v.strokes || !v.strokes.some(x => x > 0))) continue;
         roundsSlim[rn] = {};
-        if (rnd.gross)   roundsSlim[rn].gross   = rnd.gross;
-        if (rnd.strokes) roundsSlim[rn].strokes = trimTrailingZeros(rnd.strokes);
+        if (v.gross)   roundsSlim[rn].gross   = v.gross;
+        if (v.strokes) roundsSlim[rn].strokes = trimTrailingZeros(v.strokes);
       }
       if (Object.keys(roundsSlim).length === 0) continue;
 
