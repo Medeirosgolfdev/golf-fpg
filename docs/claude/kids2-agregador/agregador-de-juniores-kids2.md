@@ -81,6 +81,22 @@ até 30 % · Sólido até 55 % · Em Dev. até 80 % · Iniciante o resto. As vit
 - Substituiu o índice antigo (top-5 de posições × estrelas × field × distância, com o tecto
   pelo ±par): acerta quem faz menos pancadas numa volta futura em 70% dos pares, contra 64%.
 - O Scout prevê quem não tem provas em comum pela diferença de nível para o Manuel.
+- **Testado e recusado (19/12/2026):** pesar a distância pela fórmula de comprimento da USGA
+  (0,55 pancadas/100 m) e ancorar a dificuldade no CR/Slope oficial (FPG pela base de campos,
+  USKids pelo `TEES_LOOKUP`) — 6 versões, todas com o mesmo acerto (70,9% de 5,4 M pares); o CR
+  oficial dá os campos de Portugal como mais fáceis do que se jogam (medido pelos jogadores que
+  jogam nos dois lados: FPG +0,6 acima do CR, USKids −1,0), e piorava o Nível de quem joga cá.
+
+### A Forma — do mesmo modelo, últimos 3 meses (19/12/2026)
+
+`calcularNiveis` devolve também `forma`/`formaVoltas`: as voltas dos últimos 90 dias
+(`diasForma`), cada uma contra a dificuldade dessa volta (a mesma do Nível, com o efeito do tee
+e o corte de ±10), encolhidas para o nível do jogador com o peso de 1 volta (`LAMBDA_FORMA`).
+Mesma escala do Nível: abaixo dele = em boa forma. O agregador grava-a no `f` do
+`juniors-scout.json` (`[forma, voltas]`); a coluna «Forma» das Inscrições (`AdmissionsTab`) e a
+ordem/dica dos «Últimos torneios» do Scout lêem-na por `formaDe` (`scoutModel.ts`). Era a média
+crua do ±par dos últimos 5 torneios (`formaMedia`, apagada), que não via campo, distância nem
+field: acertava 67,6% dos pares contra 69,6% (+7,2 do Manuel no Holiday 2026 → +12,4).
 
 ### Distância do tee — `metros` (05/11/2026)
 

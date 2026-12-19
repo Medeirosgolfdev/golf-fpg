@@ -14,6 +14,10 @@
  *     a dificuldade das voltas (quem as jogou), nunca o jogador;
  *   - formatos de equipa (Parent/Child, scramble, foursomes…) não contam;
  *   - nível mais baixo = melhor (pancadas acima do par num campo médio do escalão).
+ * A FORMA (19/12/2026, «quero que melhores essas métricas») sai do mesmo modelo: as voltas dos
+ * últimos 3 meses, cada uma medida contra a dificuldade dessa volta, encolhidas para o nível do
+ * jogador — na mesma escala do Nível (abaixo dele = em boa forma). Acerta quem faz menos
+ * pancadas em 69,6% dos pares, contra 67,6% da média crua do ±par dos últimos torneios.
  * Validado contra o índice antigo (posições × estrelas): acerta quem faz menos pancadas em
  * 70% dos pares de jogadores numa mesma volta futura, contra 64%.
  *
@@ -41,6 +45,11 @@ export interface NivelJogador {
   peso: number;
   /** Nº de voltas do último ano (as de 9 buracos contam meia). */
   voltas: number;
+  /** Forma: as voltas dos últimos `diasForma` dias medidas como o Nível (a dificuldade de cada
+   *  volta), encolhidas para o nível — mesma escala. Sem voltas nesse prazo não há. */
+  forma?: number;
+  /** Nº de voltas da forma (as de 9 buracos contam meia). */
+  formaVoltas?: number;
 }
 
 export interface NivelOpcoes {
@@ -57,6 +66,8 @@ export interface NivelOpcoes {
   ligacao?: number;
   /** Uma volta não puxa mais do que isto (pancadas) para fora do esperado. */
   corte?: number;
+  /** Janela das voltas da FORMA (dias). */
+  diasForma?: number;
 }
 
 const DIA = 864e5;
@@ -67,6 +78,10 @@ const LAMBDA_VOLTA = 1.5;
 /** Uma volta não puxa mais do que 10 pancadas para fora do esperado (robustez). */
 const CORTE = 10;
 const ITERACOES = 50;
+/** A forma vale-se de 3 meses de voltas… */
+const DIAS_FORMA = 90;
+/** …encolhidas para o nível do jogador com o peso de uma volta (quem tem 1 volta fica a meio caminho). */
+const LAMBDA_FORMA = 1;
 /** Ver `NivelOpcoes.ligacao`. */
 const LIGACAO = 5;
 
@@ -299,13 +314,24 @@ export function calcularNiveis(
   }
   for (let it = 0; it < 10; it++) ajustarJogadores(recentes);
 
+  const diasF = op.diasForma ?? DIAS_FORMA;
   const out = new Map<string, NivelJogador>();
   for (const [p, xs] of recentes) {
-    out.set(p, {
-      nivel: Math.round(a.get(p)! * 10) / 10,
+    const cur = a.get(p)!;
+    const o: NivelJogador = {
+      nivel: Math.round(cur * 10) / 10,
       peso: Math.round(xs.reduce((s, x) => s + x.w, 0) * 10) / 10,
       voltas: xs.reduce((s, x) => s + x.w9, 0),
-    });
+    };
+    // Forma: cada volta recente contra a dificuldade dessa volta (sem a meia-vida do Nível)
+    let s = LAMBDA_FORMA * cur, w = LAMBDA_FORMA, nv = 0;
+    for (const x of xs) {
+      if (x.idade > diasF) continue;
+      const wx = x.w9 * x.lig;
+      s += wx * corta(x.y - d[x.u] - bTee * x.dm, cur); w += wx; nv += x.w9;
+    }
+    if (nv) { o.forma = Math.round((s / w) * 10) / 10; o.formaVoltas = nv; }
+    out.set(p, o);
   }
   return out;
 }

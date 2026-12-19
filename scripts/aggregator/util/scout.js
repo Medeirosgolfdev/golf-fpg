@@ -25,6 +25,8 @@
  *                     mf?: confrontos no mesmo flight,
  *                     r?: ranking da geração pelo NÍVEL EM PANCADAS (nivelPancadas.ts, só o último ano) — RankingRow:
  *                         [ano de nascimento, sexo, posição, nível (pancadas acima do par), peso das voltas],
+ *                     f?: [forma, voltas] — a FORMA: as voltas dos últimos 3 meses medidas como o Nível (pela
+ *                         dificuldade de cada volta, nivelPancadas.ts), na mesma escala (19/12/2026),
  *                     hh?: [[data, hcp], …] — HCP com data (até 6, o mais recente primeiro; util/scout.js),
  *                     y?: ano de nascimento CERTO sem data (Federgolf, GolfBox — junior.birthYear; sem `d`),
  *                     ne?: [ano, ano] — nascimento ESTIMADO pelos escalões USKids (sem `d` nem `y`; util/nascimento-uskids.js),
@@ -188,6 +190,9 @@ function buildScout(juniors, tournaments, generatedAt) {
     if (tier) o.t = tier;
     const rk = ranking.get(j.id);
     if (rk) o.r = encodeRankingEntry(rk);
+    // Forma (19/12/2026): as voltas dos últimos 3 meses pela dificuldade de cada volta, na escala do Nível.
+    const nivelJ = niveis.get(j.id);
+    if (nivelJ?.forma != null) o.f = [nivelJ.forma, nivelJ.formaVoltas];
     const w = countWins(j, tById);
     if (w) o.w = w;
     const t3 = countTop3(j, tById);

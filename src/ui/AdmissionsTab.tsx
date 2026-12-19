@@ -33,7 +33,7 @@ import { KidsLinkCtx } from "./KidsLink";
 import { useJson } from "../hooks/useJson";
 import { makeKidsDobLookup, kidsDobLida, kidsAcrescento } from "../data/kidsDob";
 import { fichaDoKids } from "../data/kidsFicha";
-import { formaMedia, nivelPoucoSeguro, type ScoutFile, type JuniorScout } from "./circuit/scoutModel";
+import { formaDe, nivelPoucoSeguro, type ScoutFile, type JuniorScout } from "./circuit/scoutModel";
 import { getTierLabel, type TierKey } from "../pages/kids2/juniorCalc";
 import ExtLink from "./ExternalLink";
 import { MUTED } from "./tableCells";
@@ -243,9 +243,9 @@ export default function AdmissionsTab({
           sort: (p) => sc(p)?.n ?? null, cell: (p) => sc(p)?.n ?? sem },
         { key: "k2w", label: "Vit.", title: "Vitórias na carreira (Kids 2)", dir: "desc",
           sort: (p) => sc(p)?.w ?? null, cell: (p) => sc(p) ? (sc(p)!.w ?? 0) : sem },
-        { key: "k2forma", label: "Forma", title: "±par médio por 18 buracos nos últimos torneios (Kids 2 e provas de clube FPG)",
-          sort: (p) => formaMedia(sc(p)?.u),
-          cell: (p) => { const f = formaMedia(sc(p)?.u); return f == null ? sem : f === 0 ? "E" : fmtSignTipo(f); } },
+        { key: "k2forma", label: "Forma", title: "Forma no Kids 2: as voltas dos últimos 3 meses medidas pela dificuldade de cada volta, na escala do Nível (pancadas acima do par numa volta média do escalão; mais baixo = melhor)",
+          sort: (p) => formaDe(sc(p)),
+          cell: (p) => { const f = formaDe(sc(p)); return f == null ? sem : f === 0 ? "E" : fmtSignTipo(f); } },
       );
     }
     return cols;

@@ -130,3 +130,34 @@ describe("calcularNiveis (Nível em pancadas)", () => {
     expect(sem.get("A")).toBeUndefined();
   });
 });
+
+describe("calcularNiveis — a Forma (últimos 3 meses, na escala do Nível)", () => {
+  it("um dia difícil para todos não estraga a forma: conta a comparação com os outros", () => {
+    const ts = [
+      prova("t1", "2026-06-01", [["A", 74], ["B", 80], ["C", 86]]), // fora dos 3 meses: só o Nível
+      prova("t2", "2026-10-01", [["A", 84], ["B", 90], ["C", 96]]), // 10 pancadas mais difícil para todos
+    ];
+    const n = calcularNiveis(ts, geracao, "2026-11-05", { ligacao: 0 });
+    for (const p of ["A", "B", "C"]) expect(Math.abs(n.get(p)!.forma! - n.get(p)!.nivel)).toBeLessThan(2);
+    expect(n.get("A")!.forma!).toBeLessThan(n.get("B")!.forma!);
+    expect(n.get("A")!.formaVoltas).toBe(1);
+  });
+
+  it("quem melhorou nos últimos 3 meses tem a forma abaixo do nível", () => {
+    const ts = [
+      prova("t1", "2026-03-01", [["A", 80], ["B", 80], ["C", 86]]),
+      prova("t2", "2026-04-01", [["A", 80], ["B", 80], ["C", 86]]),
+      prova("t3", "2026-10-15", [["A", 74], ["B", 80], ["C", 86]]),
+    ];
+    const n = calcularNiveis(ts, geracao, "2026-11-05", { ligacao: 0 });
+    expect(n.get("A")!.forma!).toBeLessThan(n.get("A")!.nivel - 1);
+    expect(n.get("A")!.forma!).toBeLessThan(n.get("B")!.forma!);
+  });
+
+  it("sem voltas nos últimos 3 meses não há forma (o Nível fica)", () => {
+    const n = calcularNiveis([prova("t1", "2026-06-01", [["A", 74], ["B", 80]])], geracao, "2026-11-05", { ligacao: 0 });
+    expect(n.get("A")!.nivel).toBeDefined();
+    expect(n.get("A")!.forma).toBeUndefined();
+    expect(n.get("A")!.formaVoltas).toBeUndefined();
+  });
+});

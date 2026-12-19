@@ -47,7 +47,7 @@ import { compareEscalao } from "../../data/model/escalao";
 import { buildRepeaters, fieldIsManuel, type FieldPlayer, type RepeaterRow } from "./repeaters";
 import type { PastEdition } from "./PastEditionsTable";
 import {
-  computeThreat, formaMedia, idade, N_FORMA, THREAT_LABEL, porVolta, ultimoLugar, ultimosTorneios,
+  computeThreat, formaDe, idade, N_FORMA, THREAT_LABEL, porVolta, ultimoLugar, ultimosTorneios,
   previsaoRival, fraseConfrontos, voltasGanhas, fraseVoltas, escalaoDaProva, FONTE_PREVISAO_LABEL, escalaPorComparacoes,
   worldChampionship, nomeCurtoProva, coberturaMinima,
   type JuniorScout, type ScoutComManuel, type ScoutFile, type ScoutTorneio, type ThreatInfo, type Previsao,
@@ -328,7 +328,7 @@ export default function Scout({
         case "pod": return l.sc?.a?.[2] ?? null;
         case "media": return l.sc?.v ? l.sc.v[3] ?? l.sc.v[1] : null; // sem par oficial: pelas pancadas, depois dos outros (semPar)
         case "melhor": return l.sc?.v ? l.sc.v[4] ?? l.sc.v[2] : null; // pelo ±par; sem par oficial: idem
-        case "forma": return formaMedia(l.sc?.u);
+        case "forma": return formaDe(l.sc);
         case "ult": return l.ult[0]?.data ?? null;
         case "n": return l.rep?.n ?? null;
         case "best": return l.rep?.bestPos ?? null;
@@ -538,7 +538,7 @@ export default function Scout({
               {tem.pod && hdr("pod", "Pódios", "Pódios (1.º a 3.º) nos últimos 12 meses", sepAno.pod)}
               {tem.voltas && hdr("media", "Média", "Média por volta de 18 buracos no último ano: ±par (quando há o par oficial) e as pancadas; quantas voltas no tooltip", sepAno.voltas)}
               {tem.voltas && hdr("melhor", "Melhor", "Melhor volta de 18 buracos no último ano — a de melhor ±par (Kids 2 e provas de clube FPG)")}
-              {tem.forma && hdr("forma", "Últimos torneios", `Os últimos ${N_FORMA} torneios (Kids 2 e provas de clube FPG), o mais recente à esquerda: lugar / jogadores, ou o ±par nas provas de clube, que não têm classificação. O torneio, as pancadas e o SD no tooltip; tudo no detalhe (clicar na linha). Ordena pelo ±par médio.`, sepAno.forma)}
+              {tem.forma && hdr("forma", "Últimos torneios", `Os últimos ${N_FORMA} torneios (Kids 2 e provas de clube FPG), o mais recente à esquerda: lugar / jogadores, ou o ±par nas provas de clube, que não têm classificação. O torneio, as pancadas e o SD no tooltip; tudo no detalhe (clicar na linha). Ordena pela Forma: as voltas dos últimos 3 meses medidas pela dificuldade de cada volta, na escala do Nível (mais baixo = melhor).`, sepAno.forma)}
               {nResumoProva > 0 && hdr("n", "Vezes", "Quantas edições anteriores desta prova jogou", true)}
               {nResumoProva > 0 && hdr("best", "Melhor", "Melhor lugar numa edição anterior desta prova")}
               {eds.map((e, i) => (
@@ -561,7 +561,7 @@ export default function Scout({
               // Clube sem a bandeira do início (quando o «clube» é só a bandeira, fica vazio).
               const clube = (l.club || "").replace(/^[\u{1F1E6}-\u{1F1FF}\u{1F3F4}][\u{1F1E6}-\u{1F1FF}\u{E0000}-\u{E007F}]*\s*/u, "").trim();
               const mostraClube = clube && !/^[A-Z]{2,3}(-[A-Z]{2,4})?$/.test(clube);
-              const fmd = formaMedia(l.sc?.u);
+              const fmd = formaDe(l.sc);
               const ultimos = l.ult.slice(0, N_FORMA);
               const detExtra = detalheExtra?.(l.name, l.fed) ?? null;
               const temDetalhe = !!(l.ult.length || l.sc?.m?.length || l.proximas.length || detExtra);
@@ -635,7 +635,7 @@ export default function Scout({
                     {tem.forma && (
                       <td className={sepAno.forma ? "scout-sep" : undefined}>
                         {ultimos.length
-                          ? <span className="scout-forma" title={fmd != null ? `±par médio por 18 buracos nestes torneios: ${fmtToPar(fmd)}` : undefined}>
+                          ? <span className="scout-forma" title={fmd != null ? `Forma (voltas dos últimos 3 meses, na escala do Nível): ${fmtToPar(fmd)}` : undefined}>
                               {ultimos.map((x, i) => <React.Fragment key={i}>{caixaTorneio(x)}</React.Fragment>)}
                             </span>
                           : <span className="scout-sem">–</span>}

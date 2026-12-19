@@ -11,7 +11,7 @@
 import { getTierLabel, getTournWeight, nivelIncerto, type TierKey, type RankingRow } from "../../pages/kids2/juniorCalc";
 
 import { fmtOrd, shortTournamentName } from "../../utils/format";
-import { round1, somaDe } from "../../utils/mathUtils";
+import { round1 } from "../../utils/mathUtils";
 /** Um dos últimos torneios (`u` do juniors-scout.json, 02/11/2026 — Kids 2 +
  *  as provas de clube dos cartões FPG): [data, índice do nome em `tn`, lugar
  *  (ou "WD"/"DQ"/"DNS"; null nas provas de clube, sem classificação), field,
@@ -100,6 +100,8 @@ export interface JuniorScout {
   /** Ranking da geração (ano × sexo) pelo nível em pancadas, compacto — `decodeRanking` do juniorCalc:
    *  [ano, sexo, posição, nível, peso das voltas]. */
   r?: RankingRow;
+  /** A Forma: [forma, voltas] — as voltas dos últimos 3 meses medidas como o Nível (ver `formaDe`). */
+  f?: [number, number];
   /** Os últimos torneios (os nomes em `ScoutFile.tn`). */
   u?: ScoutTorneioRaw[];
   /** O `h` é o hándicap OFICIAL actual da RFEG: [hcp, "AAAA-MM-DD" da última actualização]. */
@@ -112,14 +114,14 @@ export function nivelPoucoSeguro(sc: JuniorScout | null | undefined): boolean {
   return nivelIncerto({ peso: sc?.r?.[4] });
 }
 
+/** Quantos dos últimos torneios se mostram (a coluna «Últimos torneios» do Scout). */
 export const N_FORMA = 5;
-/** ±par médio por 18 buracos nos últimos torneios acabados (9 buracos contam
- *  metade). Torneios com menos de 9 buracos ficam de fora: levados a 18
- *  explodiam (+248 numa volta de 1 buraco, 20/10/2026). */
-export function formaMedia(u: readonly ScoutTorneioRaw[] | undefined): number | null {
-  const r = (u ?? []).filter((x) => x[6] != null && x[7] >= 9).slice(0, N_FORMA);
-  if (!r.length) return null;
-  return Math.round((somaDe(r, x => (x[6]! * 18) / x[7]) / r.length) * 10) / 10;
+/** A Forma (`f` do juniors-scout.json, 19/12/2026): as voltas dos últimos 3 meses medidas como o
+ *  Nível — pela dificuldade de cada volta —, na mesma escala (mais baixo = melhor; abaixo do Nível =
+ *  em boa forma). Era a média crua do ±par dos últimos 5 torneios, que não via o campo, a distância
+ *  nem o field: acertava menos (67,6% dos pares contra 69,6%). */
+export function formaDe(sc: JuniorScout | null | undefined): number | null {
+  return sc?.f?.[0] ?? null;
 }
 /** O lugar mais recente conhecido (as provas de clube não têm classificação). */
 export function ultimoLugar(u: readonly ScoutTorneioRaw[] | undefined): number | null {
