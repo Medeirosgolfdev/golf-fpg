@@ -4,7 +4,10 @@
 // já» — o Silas Kirkbride (European 2027 Boys 13) aparecia no Kids 2 sem torneios nem ficha USKids:
 // os 6 torneios dele eram provas locais fora da lista do histórico, parado desde 07/11.)
 //
-// Para cada torneio onde o Manuel está inscrito (uskids-field.json da app):
+// Desde 19/12/2026 vai buscar só quem ainda NÃO temos (uskids-membros-conhecidos.json, gerado no
+// build) e, depois dos torneios do Manuel, os outros torneios da lista no escalão da idade dele (os que
+// trazem mais miúdos novos primeiro), até MAX_FICHAS fichas por volta — aos poucos.
+// Para cada torneio (uskids-field.json da app):
 //   1. GetMeta (inscritos por escalão, pela ordem) + GetTournamentPlayers (os números de membro do
 //      torneio inteiro, escalão a escalão nessa ordem) → o bloco de números do escalão dele.
 //   2. As listas do escalão (GetPlayerTeeTimes) → nomes; liga-se número ↔ nome pela ordem da USKids
@@ -21,6 +24,8 @@
 (async () => {
   const APP = "https://golf-fpg.vercel.app/data";
   const PAUSA_MS = 3000;
+  // Fichas novas por volta (~3 s cada → ~6 min). Corre-se outra vez e continua de onde ficou.
+  const MAX_FICHAS = 120;
   const MANUEL_MIDS = ["630106", "605933"];
   const dormir = (ms) => new Promise(r => setTimeout(r, ms));
   const eManuel = (nome) => /manuel.*medeiros/i.test(String(nome || ""));
@@ -75,13 +80,42 @@
     return { mapa, motivo: null };
   }
 
-  // ── Torneios do Manuel e o escalão dele ──
+  // ── Quem já temos guardado (números e nomes) ──
+  let conhecidos = null, nomesConhecidos = new Set();
+  try {
+    const c = await fetch(`${APP}/uskids-membros-conhecidos.json`, { cache: "no-store" }).then(r => (r.ok ? r.json() : null));
+    if (c?.ids?.length) { conhecidos = new Set(c.ids.map(String)); nomesConhecidos = new Set(c.nomes || []); }
+  } catch { /* sem a lista: pedem-se todos */ }
+
+  // ── Torneios: os do Manuel primeiro, depois os outros da lista, no escalão da IDADE dele ──
+  // (19/12/2026, ela: «quero aos poucos ir buscar mais miúdos relevantes para nós… da mesma idade».)
+  // Idade USKids = a idade na data da prova (a de escalaoManuelParaData, src/constants/manuel.ts).
+  const idadeEm = (data) => {
+    const [mm, dd, yy] = String(data || "").split("/").map(Number);
+    if (!yy) return null;
+    return yy - 2014 - (mm < 4 || (mm === 4 && dd < 29) ? 1 : 0);
+  };
+  const cabe = (nomeEsc, idade) => {
+    const m = /^Boys\s+(\d+)(?:\s*-\s*(\d+))?$/.exec(String(nomeEsc).trim());
+    return !!m && idade >= +m[1] && idade <= +(m[2] || m[1]);
+  };
   const field = await fetch(`${APP}/uskids-field.json`, { cache: "no-store" }).then(r => r.json());
-  const alvos = [];
-  for (const t of field.torneios) for (const e of t.escaloes || []) {
-    if ((e.jogadores || []).some(j => eManuel(j.nome))) alvos.push({ t: t.t, nome: t.name, escalao: e.nome });
+  const doManuel = [], outros = [];
+  for (const t of field.torneios) {
+    const comManuel = (t.escaloes || []).find(e => (e.jogadores || []).some(j => eManuel(j.nome)));
+    const idade = idadeEm(t.date_inicio);
+    const e = comManuel || (t.escaloes || []).find(x => cabe(x.nome, idade) && (x.jogadores || []).length);
+    if (!e) continue;
+    const faltam = (e.jogadores || []).filter(j => !nomesConhecidos.has(normNome(j.nome))).length;
+    const al = { t: t.t, nome: t.name, escalao: e.nome, faltam, data: t.date_inicio };
+    if (comManuel) doManuel.push(al);
+    else if (faltam) outros.push(al); // escalão onde já temos toda a gente: nem se liga
   }
-  console.log(`📋 Torneios do Manuel: ${alvos.map(a => `${a.nome} (${a.escalao})`).join(" · ")}`);
+  // Os outros: os que trazem mais miúdos novos primeiro.
+  outros.sort((a, b) => b.faltam - a.faltam);
+  const alvos = [...doManuel, ...outros];
+  console.log(`📋 Torneios do Manuel: ${doManuel.map(a => `${a.nome} (${a.escalao})`).join(" · ")}`);
+  console.log(`📋 Outros com miúdos da idade dele por guardar: ${outros.length} (${outros.reduce((s, a) => s + a.faltam, 0)} nomes) — até ${MAX_FICHAS} fichas nesta volta.`);
 
   let pedidos = 0, recusa = null;
   async function pedir(op, extra, metodo) {
@@ -117,8 +151,10 @@
 
   // ── 1 e 2: números ↔ nomes ──
   const fila = []; // { mid, name, country, place, t, escalao }
+  const porPedir = () => fila.filter(f => !conhecidos || !conhecidos.has(f.mid)).length;
   for (const al of alvos) {
     if (recusa) break;
+    if (porPedir() >= MAX_FICHAS) { console.log(`⏸ Já há ${porPedir()} fichas novas para esta volta — os outros torneios ficam para a próxima.`); break; }
     const meta = await pedir("GetMeta", `t=${al.t}`);
     const flights = Object.entries(meta?.flights || {});
     if (!flights.length) { torneiosFeitos.push({ ...al, motivo: "sem GetMeta" }); continue; }
@@ -152,9 +188,12 @@
     const conhecido = (mid) => (MANUEL_MIDS.includes(mid) && temManuel ? nomeDe(temManuel) : null);
     const { mapa, motivo } = associarPorOrdem(idsDoEscalao, blocos, conhecido);
     const manuelOk = !temManuel || MANUEL_MIDS.some(m => mapa[m] && eManuel(mapa[m].name));
-    if (motivo || !manuelOk) {
-      torneiosFeitos.push({ ...al, motivo: motivo || "o Manuel não caiu no número dele" });
-      console.warn(`⚠️ ${al.nome} ${al.escalao}: ${motivo || "o Manuel não caiu no número dele"} — não se liga`);
+    // Prova sem o Manuel: os números que já conhecemos têm de cair em nomes que conhecemos.
+    const trocados = conhecidos ? Object.entries(mapa).filter(([mid, inf]) => conhecidos.has(mid) && !nomesConhecidos.has(normNome(inf.name))).length : 0;
+    const falha = motivo || (!manuelOk ? "o Manuel não caiu no número dele" : trocados ? `${trocados} número(s) já conhecido(s) caíram noutro nome` : null);
+    if (falha) {
+      torneiosFeitos.push({ ...al, motivo: falha });
+      console.warn(`⚠️ ${al.nome} ${al.escalao}: ${falha} — não se liga`);
       continue;
     }
     const ligados = Object.keys(mapa).length;
@@ -163,7 +202,11 @@
     for (const [mid, info] of Object.entries(mapa)) if (!fila.some(f => f.mid === mid)) fila.push({ mid, ...info, t: al.t, escalao: al.escalao });
   }
 
-  // ── 3: a carreira de cada um ──
+  // ── 3: a carreira de cada um — só de quem ainda não a temos guardada ──
+  const novos = (conhecidos ? fila.filter(f => !conhecidos.has(f.mid)) : fila).slice(0, MAX_FICHAS);
+  if (conhecidos) console.log(`📚 Já guardados: ${fila.filter(f => conhecidos.has(f.mid)).length} de ${fila.length} — não se voltam a pedir.`);
+  else console.warn("⚠️ Sem a lista dos já guardados — peço as fichas de todos (até " + MAX_FICHAS + ").");
+  fila.length = 0; fila.push(...novos);
   console.log(`🔎 Fichas a pedir: ${fila.length} (~${Math.ceil(fila.length * PAUSA_MS / 60000)} min)`);
   for (const [k, f] of fila.entries()) {
     if (recusa) break;

@@ -18,6 +18,8 @@ const path = require('path');
 const { writeJsonGuarded } = require('./lib/shrink-guard');
 
 const DATA = path.join(__dirname, '..', 'public', 'data');
+/** O mesmo `normNome` da consola dos membros (e de lib/uskids-geracao.js). */
+const normNome = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const familia = (n) => String(n || '').replace(/\s+\d{4}\s*$/, '').trim();
 
 const arr = (a) => (Array.isArray(a) && a.length && a.every((v) => Number(v) > 0) ? a.map(Number) : null);
@@ -65,6 +67,18 @@ if (require.main === module) {
   const out = construir(ler('uskids-member-history-slim.json'), ler('uskids-field.json'), ler('uskids-results.json'));
   writeJsonGuarded(path.join(DATA, 'uskids-campos-escalao.json'), out,
     { spaces: 0, count: (d) => Object.keys(d.torneios).length, failOnRefuse: true });
+
+  // Os números de membro de quem já tem a carreira guardada (19/12/2026): a consola dos
+  // membros (uskids-consola-membros-manuel.js) salta-os e só pede as fichas dos novos —
+  // ela: repetir os 71 do dia anterior não serve para nada.
+  const { loadCache } = require('./fetch-uskids-member-history');
+  const jogs = loadCache().jogadores || {};
+  const ids = Object.keys(jogs).sort();
+  // Os nomes também: um escalão em que já temos toda a gente nem se liga (poupa pedidos).
+  const nomes = [...new Set(Object.values(jogs).map((j) => normNome(j?.name)).filter(Boolean))].sort();
+  writeJsonGuarded(path.join(DATA, 'uskids-membros-conhecidos.json'), { gerado_em: new Date().toISOString(), ids, nomes },
+    { spaces: 0, count: (d) => d.ids.length, failOnRefuse: true });
+  console.log(`[uskids-membros-conhecidos] ${ids.length} números de membro`);
   const n = Object.keys(out.torneios).length;
   console.log(`[uskids-campos-escalao] ${n} torneios · ${(JSON.stringify(out).length / 1024).toFixed(0)} KB`);
 }
