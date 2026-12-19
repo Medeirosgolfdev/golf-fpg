@@ -13,6 +13,16 @@ describe("build-provas-intl", () => {
     expect(lerDatas("Por publicar. Aproximação: 3–5 Ago 2027")).toBeNull();
     expect(lerDatas(null)).toBeNull();
   });
+  it("o grupo bate com o país da prova (WJGC de Villa Padierna estava em «Nos EUA», 19/12/2026)", () => {
+    for (const f of fichasComMeta()) {
+      const pais = String(f.pais || "");
+      if (f.grupo === "usa") expect(pais, f.nome).toBe("EUA");
+      if (f.grupo === "pt") expect(pais, f.nome).toMatch(/^Portugal/);
+      if (f.grupo === "eu14" || f.grupo === "u16") expect(pais, f.nome).not.toMatch(/EUA|Portugal/);
+    }
+    const wjgc = fichasComMeta().find((f) => /WJGC/.test(f.nome));
+    expect(wjgc).toMatchObject({ grupo: "eu14", pais: "Espanha" });
+  });
   it("o nome para juntar ignora o ano, o «GJG» e os parênteses", () => {
     expect(chaveNome("GJG Madeira Juniors International 2027")).toBe(chaveNome("GJG Madeira Juniors International"));
   });

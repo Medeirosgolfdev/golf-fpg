@@ -2426,7 +2426,7 @@
     },
     {
       "id": "intl-daily-mail-wjgc-bjgt",
-      "circ": "f-usa",
+      "circ": "f-eu14",
       "nome": "Daily Mail WJGC (BJGT)",
       "wagr": false,
       "wagrFonte": null,
@@ -2517,7 +2517,7 @@
       "datasVarias": false,
       "inscritos": null,
       "fora": {
-        "grupo": "usa",
+        "grupo": "eu14",
         "pais": "Espanha",
         "nomeCompleto": "Daily Mail World Junior Golf Championship (WJGC) — British Junior Golf Tour",
         "datasTexto": "24–26 Fev 2027 (dias de torneio; o post do BJGT fala em 22–26 Fev, incluindo chegada/treinos)",
@@ -16991,8 +16991,19 @@
     }
   ],
   "inscritosPt": {
+    "dt-2027-01-17-1-torneio-drive-tour-norte": {
+      "total": 3,
+      "quadros": [
+        {
+          "nome": "1º Torneio Drive Tour Norte - Vale Pisão",
+          "tkey": "987-10267",
+          "data": "2027-01-17",
+          "n": 3
+        }
+      ]
+    },
     "gjg-2027-01-03-gjg-algarve-season-opener-2027": {
-      "total": 22,
+      "total": 23,
       "quadros": [
         {
           "nome": "GJG Algarve Season Opener 2027 - Raparigas",
@@ -17004,7 +17015,7 @@
           "nome": "GJG Algarve Season Opener 2027 - Rapazes",
           "tkey": "000-94271",
           "data": "2027-01-03",
-          "n": 19
+          "n": 20
         }
       ]
     },
@@ -17031,19 +17042,19 @@
       ]
     },
     "gjg-2027-02-09-gjg-portuguese-juniors-international-2027": {
-      "total": 30,
+      "total": 35,
       "quadros": [
         {
           "nome": "GJG Portuguese Juniors International 2027 - Raparigas",
           "tkey": "177-94362",
           "data": "2027-02-09",
-          "n": 4
+          "n": 7
         },
         {
           "nome": "GJG Portuguese Juniors International 2027 - Rapazes",
           "tkey": "177-94361",
           "data": "2027-02-09",
-          "n": 26
+          "n": 28
         }
       ]
     },
@@ -17082,13 +17093,13 @@
       ]
     },
     "gjg-2027-02-26-gjg-madeira-juniors-international-2027": {
-      "total": 9,
+      "total": 10,
       "quadros": [
         {
           "nome": "GJG Madeira Juniors International 2027 - Raparigas",
           "tkey": "059-94572",
           "data": "2027-02-26",
-          "n": 2
+          "n": 3
         },
         {
           "nome": "GJG Madeira Juniors International 2027 - Rapazes",

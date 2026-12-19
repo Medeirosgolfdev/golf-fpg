@@ -24,5 +24,5 @@ describe.skipIf(!temBash)("push-generated.sh", () => {
     const out = (r.stdout || "") + (r.stderr || "");
     expect(out, out).toMatch(/RESULTADO: \d+ passaram, 0 falharam/);
     expect(r.status, out).toBe(0);
-  }, 120_000);
+  }, 300_000); // cenários de git em bash: sob a carga do npm test chegou aos 147 s (19/12/2026)
 });

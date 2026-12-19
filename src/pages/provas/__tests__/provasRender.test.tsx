@@ -5,6 +5,7 @@ import { MemoryRouter } from "react-router-dom";
 import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import { filtrarProvas, manuelNaProva, nosMesmosDias, juntarEgr, juntarInternacionais, type AbaCampo, type AoVivo, type ProvasData, type ProvasEgr, type ProvasIntl } from "../../../data/provas/provasModel";
 import { Comparar, Frequencia, Lista, Wagr } from "../ProvasVistas";
+import { linkDoTorneioFpg } from "../../../utils/format";
 
 // As de Portugal com os internacionais (fase 2) e as do EGR, como a página as mostra.
 const D = juntarEgr(
@@ -32,10 +33,11 @@ describe("/provas — desenho com os dados reais", () => {
       expect(h, p.id).toContain("pv-analise");
       if (p.fora) expect(h, p.id).toContain("Da pesquisa dos internacionais");
       if (p.egr) expect(h, p.id).toContain("/egr/evt/" + p.egr.quadros[0].id);
-      if (p.inscritos) expect(h, p.id).toContain("/FPG/torneio/" + p.inscritos.quadros[0].tkey);
+      // O mesmo link da página: o Drive vai para /FPG/drive/torneio/…, o resto para /FPG/torneio/…
+      if (p.inscritos) expect(h, p.id).toContain(linkDoTorneioFpg(p.inscritos.quadros[0].tkey, p.inscritos.quadros[0].nome));
       if (p.campo && aba === "buracos" && D.campos[p.campo].tees.length) expect(h, p.id).toContain("Depois do drive");
     }
-  }, 60_000); // ~270 desenhos: sob a carga do npm test passa dos 5 s
+  }, 180_000); // ~270 desenhos: sob a carga do npm test passa dos 5 s (63 s a 19/12/2026)
   it("os internacionais entram no calendário, com o escalão do Manuel", () => {
     const intl = ps.filter((p) => p.id.startsWith("intl-"));
     expect(intl.length).toBeGreaterThan(70);

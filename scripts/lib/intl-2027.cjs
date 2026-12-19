@@ -29,7 +29,8 @@ const META = [
   [/Venice/, "usk", "2027-08-13", false, "US Kids Venice Open", "Boys 13"],
   [/Spanish Open/, "usk", "2027-11-20", false, "US Kids Spanish Open", "Boys 13-14"],
   [/Paris/, "usk", "2027-07-04", false, "US Kids Paris Invitational", "Boys 13-14"],
-  [/World Junior Golf Championship \(WJGC\)/, "usa", "2027-02-24", true, "Daily Mail WJGC (BJGT)", "Boys 12-13"],
+  // WJGC joga-se em Villa Padierna (Marbella, Espanha) — nunca no grupo «Nos EUA» (19/12/2026)
+  [/World Junior Golf Championship \(WJGC\)/, "eu14", "2027-02-24", true, "Daily Mail WJGC (BJGT)", "Boys 12-13"],
   [/^Optimist/, "usa", "2027-07-11", true, "Optimist International", "Boys 12-13"],
   [/Orange Bowl/, "usa", "2027-01-02", false, "Junior Orange Bowl", "— (só sub-19)", "Não tem escalão sub-14: é por convite, um só escalão de rapazes até 18 anos."],
   [/Doral/, "usa", "2027-12-18", false, "First Tee Miami Doral Jr. Classic", "Boys 12-13"],
