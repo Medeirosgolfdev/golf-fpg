@@ -323,14 +323,51 @@ export function ordenar<T>(rows: T[], key: keyof T | string, dir: "asc" | "desc"
   return rows.slice().sort((a, b) => compareValuesNullsLast(val(a), val(b), d));
 }
 
+/* ---------- onde se joga: Portugal ou lá fora (19/12/2026) ---------- */
+// Mariana, 19/12/2026: «esses filtros não estão muito óbvios… faz uma parte p/ Portugal e fora; e depois
+// em cada um deles filtros lógicos». Em Portugal filtra-se pelo circuito; lá fora pelo tipo de prova e
+// pelo país. O país vem da ficha da pesquisa (`fora.pais`, em português) ou do EGR (`egr.pais`, em inglês).
+export type Onde = "pt" | "fora";
+export const paisDaProva = (p: Prova): string | null => p.fora?.pais || p.egr?.pais || null;
+export const ondeSeJoga = (p: Prova): Onde => { const pais = paisDaProva(p); return !pais || /^portugal/i.test(pais) ? "pt" : "fora"; };
+export type ZonaId = "es" | "fr" | "uk" | "de" | "it" | "eur" | "usa" | "mundo";
+export const ZONAS: readonly (readonly [ZonaId, string])[] = [
+  ["es", "Espanha"], ["fr", "França"], ["uk", "Reino Unido e Irlanda"], ["de", "Alemanha"], ["it", "Itália"],
+  ["eur", "Resto da Europa"], ["usa", "EUA"], ["mundo", "Fora da Europa"],
+];
+/** A zona de uma prova lá fora (as de Portugal → null). Várias países na ficha («Polónia / Chéquia») → resto da Europa. */
+export function zonaDaProva(p: Prova): ZonaId | null {
+  const pais = paisDaProva(p);
+  if (!pais || ondeSeJoga(p) === "pt") return null;
+  if (pais.includes("/")) return "eur";
+  if (/espanha|spain|canárias/i.test(pais)) return "es";
+  if (/frança|france/i.test(pais)) return "fr";
+  if (/inglaterra|england|engalnd|escócia|scotland|gales|wales|irlanda|ireland|reino unido/i.test(pais)) return "uk";
+  if (/alemanha|germany/i.test(pais)) return "de";
+  if (/itália|italy/i.test(pais)) return "it";
+  if (/^eua$|usa|estados unidos/i.test(pais)) return "usa";
+  if (/emirados|áfrica do sul|south africa/i.test(pais)) return "mundo";
+  return "eur";
+}
+/** Circuitos que só têm provas lá fora: um `circ=` antigo com eles passa para o bloco «Lá fora». */
+const CIRC_SO_FORA = ["f-eu14", "f-u16", "f-usk", "f-usa", "egr"];
+
 /* ---------- filtro e ordem ---------- */
-export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null; sexo?: Sexo | null; semData?: boolean }
+/** `circs` filtra as de Portugal; `tipos` (circuito) e `zonas` (país) as de lá fora; `onde` mostra só um dos lados. */
+export interface Filtro { escs: EscId[]; circs: string[]; wagr: boolean; passadas: boolean; aberta: string | null; sexo?: Sexo | null; semData?: boolean; onde?: Onde | null; tipos?: string[]; zonas?: ZonaId[] }
+const passaOnde = (p: Prova, f: Filtro): boolean => {
+  const o = ondeSeJoga(p);
+  if (f.onde && o !== f.onde) return false;
+  if (o === "pt") return !f.circs.length || f.circs.includes(p.circ);
+  const z = zonaDaProva(p);
+  return (!f.tipos?.length || f.tipos.includes(p.circ)) && (!f.zonas?.length || (z != null && f.zonas.includes(z)));
+};
 /** A prova joga-se neste sexo (sem sexos conhecidos, joga-se nos dois). */
 export const jogaSexo = (p: Prova, sx: Sexo | null | undefined) => !sx || !p.sexos?.length || p.sexos.includes(sx);
 /** As provas do filtro, por data. As sem data de 2027 só entram com `semData` (no fim, pela data de 2026). A aberta por link fica sempre. */
 export function filtrarProvas(provas: Prova[], f: Filtro, hoje: string): Prova[] {
   return provas
-    .filter((p) => (!f.circs.length || f.circs.includes(p.circ)) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (escaloesDaProva(p, f.escs).length > 0 || p.id === f.aberta) && (f.semData || !semData2027(p) || p.id === f.aberta) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
+    .filter((p) => passaOnde(p, f) && (!f.wagr || contaWAGR(p)) && jogaSexo(p, f.sexo) && (escaloesDaProva(p, f.escs).length > 0 || p.id === f.aberta) && (f.semData || !semData2027(p) || p.id === f.aberta) && (f.passadas || !jaDecorreu(p, hoje) || p.id === f.aberta))
     .slice()
     .sort((a, b) => chaveData(a).localeCompare(chaveData(b)) || a.nome.localeCompare(b.nome, "pt"));
 }
@@ -397,15 +434,25 @@ export function anoDasProximasProvas(provas: Prova[], hoje: string): number {
 }
 
 /* ---------- o endereço ---------- */
-export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null; semData?: boolean }
-/** `?vista=&esc=&circ=&sexo=M|F&wagr=1&passadas=1&semdata=1&prova=&aba=&marca=` → estado (os mesmos nomes do PJA). */
+export interface Endereco { vista: Vista; esc: EscId[]; circ: string[]; wagr: boolean; passadas: boolean; prova: string | null; aba: AbaCampo | null; marca: string | null; sexo?: Sexo | null; semData?: boolean; onde?: Onde | null; tipo?: string[]; zona?: ZonaId[] }
+/** `?vista=&esc=&circ=&onde=pt|fora&tipo=&zona=&sexo=M|F&wagr=1&passadas=1&semdata=1&prova=&aba=&marca=` → estado
+ *  (`circ` = circuitos de Portugal, os mesmos nomes do PJA; `tipo`/`zona` = lá fora). Um `circ=` antigo com
+ *  circuitos só de fora (ex.: `circ=f-usa`) passa para `tipo`, com `onde=fora` se não trouxer nenhum de Portugal. */
 export function lerEndereco(q: URLSearchParams): Endereco {
   const v = q.get("vista");
   const aba = q.get("aba");
+  const circ0 = (q.get("circ") || "").split(",").filter(Boolean);
+  const circ = circ0.filter((c) => !CIRC_SO_FORA.includes(c)), antigos = circ0.filter((c) => CIRC_SO_FORA.includes(c));
+  const tipo = [...new Set([...(q.get("tipo") || "").split(",").filter(Boolean), ...antigos])];
+  const zonas = ZONAS.map(([k]) => k);
+  const ondeQ = q.get("onde");
   return {
     vista: v === "comparar" || v === "frequencia" || v === "wagr" ? v : "lista",
     esc: (q.get("esc") || "").split(",").filter((x): x is EscId => (ESC as string[]).includes(x)),
-    circ: (q.get("circ") || "").split(",").filter(Boolean),
+    circ,
+    onde: ondeQ === "pt" || ondeQ === "fora" ? ondeQ : antigos.length && !circ.length ? "fora" : null,
+    tipo,
+    zona: (q.get("zona") || "").split(",").filter((x): x is ZonaId => (zonas as string[]).includes(x)),
     sexo: q.get("sexo") === "M" || q.get("sexo") === "F" ? (q.get("sexo") as Sexo) : null,
     wagr: q.get("wagr") === "1",
     passadas: q.get("passadas") === "1",
@@ -420,7 +467,10 @@ export function escreverEndereco(e: Endereco): URLSearchParams {
   const q = new URLSearchParams();
   if (e.vista !== "lista") q.set("vista", e.vista);
   if (e.esc.length) q.set("esc", ESC.filter((x) => e.esc.includes(x)).join(","));
-  if (e.circ.length) q.set("circ", e.circ.join(","));
+  if (e.onde) q.set("onde", e.onde);
+  if (e.circ.length && e.onde !== "fora") q.set("circ", e.circ.join(","));
+  if (e.tipo?.length && e.onde !== "pt") q.set("tipo", e.tipo.join(","));
+  if (e.zona?.length && e.onde !== "pt") q.set("zona", e.zona.join(","));
   if (e.sexo) q.set("sexo", e.sexo);
   if (e.wagr) q.set("wagr", "1");
   if (e.passadas) q.set("passadas", "1");

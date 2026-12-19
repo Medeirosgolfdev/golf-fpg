@@ -14,12 +14,13 @@ import { useJson } from "../hooks/useJson";
 import TabRow from "../ui/TabRow";
 import FilterPillRow from "../ui/FilterPillRow";
 import { ToggleChip } from "../ui/FilterField";
+import SectionTitle from "../ui/SectionTitle";
 import LoadingState from "../ui/LoadingState";
 import ErrorState from "../ui/ErrorState";
 import { todayIso } from "../utils/format";
 import {
   ANO_PROVAS, ESC, ESC_NOME, contaWAGR, escreverEndereco, filtrarProvas, jaDecorreu, lerEndereco, semData2027,
-  juntarInternacionais, juntarEgr, semCircuitosDeFora, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
+  juntarInternacionais, juntarEgr, semCircuitosDeFora, ondeSeJoga, zonaDaProva, ZONAS, type Onde, type ZonaId, type AbaCampo, type ProvasEgr, type Sexo, type AoVivo, type EscId, type Endereco, type ProvasData, type ProvasIntl, type Vista,
 } from "../data/provas/provasModel";
 import { Comparar, Frequencia, Lista, Wagr } from "./provas/ProvasVistas";
 import CopiarLink from "./provas/CopiarLink";
@@ -58,13 +59,20 @@ export default function ProvasPage() {
   const setEscs = (escs: EscId[]) => { setGuard((g) => ({ ...g, escs })); mudar({ esc: escs, marca: null }); };
 
   const hoje = todayIso();
-  const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ.filter((k) => k in D.circuitos), wagr: e.wagr, passadas: e.passadas, aberta: e.prova, sexo: e.sexo, semData: e.semData }, hoje) : []), [D, e, hoje]);
+  const ps = useMemo(() => (D ? filtrarProvas(D.provas, { escs: e.esc, circs: e.circ.filter((k) => k in D.circuitos), wagr: e.wagr, passadas: e.passadas, aberta: e.prova, sexo: e.sexo, semData: e.semData,
+    onde: e.onde, tipos: (e.tipo || []).filter((k) => k in D.circuitos), zonas: e.zona }, hoje) : []), [D, e, hoje]);
 
   if ((loading || loadingI || loadingE) && !D) return <div className="pv-pagina"><LoadingState message="A carregar as provas…" /></div>;
   if (error || !D) return <div className="pv-pagina"><ErrorState message="Não foi possível carregar as provas." detail={error} /></div>;
 
-  // O PJA primeiro, depois os outros circuitos pela ordem do ficheiro.
-  const circs = Object.entries(D.circuitos).filter(([k]) => D.provas.some((p) => p.circ === k)).sort((a, b) => Number(b[0] === "pja") - Number(a[0] === "pja"));
+  // Dois lados: em Portugal escolhe-se o circuito; lá fora o tipo de prova e o país. O PJA primeiro,
+  // depois os outros circuitos pela ordem do ficheiro; cada um com o número de provas desse lado.
+  const doLado = { pt: D.provas.filter((p) => ondeSeJoga(p) === "pt"), fora: D.provas.filter((p) => ondeSeJoga(p) === "fora") };
+  const circsDe = (xs: typeof D.provas) => Object.entries(D.circuitos).filter(([k]) => xs.some((p) => p.circ === k))
+    .sort((a, b) => Number(b[0] === "pja") - Number(a[0] === "pja"))
+    .map(([k, c]) => ({ key: k, label: `${c.nome} (${xs.filter((p) => p.circ === k).length})` }));
+  const zonas = ZONAS.map(([k, nome]) => ({ key: k, label: nome, n: doLado.fora.filter((p) => zonaDaProva(p) === k).length }))
+    .filter((z) => z.n > 0).map((z) => ({ key: z.key, label: `${z.label} (${z.n})` }));
   const calc = {
     drive: guard.drive || "", segunda: guard.segunda || "",
     setDrive: (v: string) => setGuard((g) => ({ ...g, drive: v })), setSegunda: (v: string) => setGuard((g) => ({ ...g, segunda: v })),
@@ -82,8 +90,21 @@ export default function ProvasPage() {
         Manuel em {ANO} (nas do EGR, os quadros de 2026), as distâncias e o histórico das edições anteriores e os portugueses que lá jogaram. Onde o regulamento de {ANO} ainda não saiu,
         indica-se de que ano é a informação. O calendário só mostra provas com a data de {ANO} publicada pelo organizador (a fonte está em cada prova);
         as que ainda não a têm ficam numa lista à parte, com a data de 2026 dita como tal.</p>
+      <FilterPillRow<Onde> label="Onde:" allLabel="Em todo o lado" single
+        items={[{ key: "pt", label: `🇵🇹 Em Portugal (${doLado.pt.length})` }, { key: "fora", label: `🌍 Lá fora (${doLado.fora.length})` }]}
+        active={e.onde ? [e.onde] : []} onChange={(o) => mudar({ onde: o[0] ?? null })} />
+      <div className="pv-filtros">
+        {e.onde !== "fora" && <div className="pv-filtro-bloco">
+          <SectionTitle size="sm" icon="🇵🇹">Em Portugal</SectionTitle>
+          <FilterPillRow<string> label="Circuito:" items={circsDe(doLado.pt)} active={e.circ} onChange={(circ) => mudar({ circ })} />
+        </div>}
+        {e.onde !== "pt" && <div className="pv-filtro-bloco">
+          <SectionTitle size="sm" icon="🌍">Lá fora</SectionTitle>
+          <FilterPillRow<string> label="Tipo:" items={circsDe(doLado.fora)} active={e.tipo || []} onChange={(tipo) => mudar({ tipo })} />
+          <FilterPillRow<ZonaId> label="País:" items={zonas} active={e.zona || []} onChange={(zona) => mudar({ zona })} />
+        </div>}
+      </div>
       <FilterPillRow<EscId> label="Escalão:" items={ESC.map((k) => ({ key: k, label: ESC_NOME[k] }))} active={e.esc} onChange={setEscs} />
-      <FilterPillRow<string> label="Provas:" allLabel="Todas" items={circs.map(([k, c]) => ({ key: k, label: c.nome }))} active={e.circ} onChange={(circ) => mudar({ circ })} />
       <FilterPillRow<Sexo> label="Sexo:" allLabel="Os dois" single items={[{ key: "M", label: "Rapazes" }, { key: "F", label: "Raparigas" }]}
         active={e.sexo ? [e.sexo] : []} onChange={(sx) => mudar({ sexo: sx[0] ?? null })} />
       <div className="filter-pill-row">

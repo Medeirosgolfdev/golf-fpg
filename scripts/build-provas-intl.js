@@ -34,7 +34,7 @@ const GRUPOS = {
   eu14: "Sub-14 na Europa",
   u16: "Sub-16/18 na Europa",
   usk: "US Kids",
-  usa: "Nos EUA",
+  usa: "Mundiais nos EUA",
   pt: "Internacionais em Portugal",
   gjg: "Global Junior Golf", // o mesmo circuito «gjg» das provas de Portugal
 };

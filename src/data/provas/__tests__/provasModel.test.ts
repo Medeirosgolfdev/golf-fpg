@@ -3,7 +3,7 @@ import { lerDadoPublico } from "../../../../scripts/lib/dados-publicos.js";
 import {
   anoDasProximasProvas, escalaoNaData, marcasDoRapazNoCampo,
   atacarDefender, escreverEndereco, faltaAoGreen, filtrarProvas, fmtTP, lerEndereco, metrosDaMarca, precoCurto,
-  resultadosDaProva, resumoDistancias, semCircuitosDeFora, wagrPill, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
+  resultadosDaProva, resumoDistancias, semCircuitosDeFora, wagrPill, juntarInternacionais, juntarEgr, ondeSeJoga, zonaDaProva, type ProvasIntl, type ProvasEgr, type AoVivo, type Prova, type ProvasData, quadroDeInscricao } from "../provasModel";
 
 describe("provasModel — contas", () => {
   it("precoCurto", () => {
@@ -40,6 +40,48 @@ describe("provasModel — contas", () => {
     expect(quadroDeInscricao("2nd Castro Marim Portuguese Int. U14 Championship")).toBe("Geral");
     expect(lerEndereco(new URLSearchParams("sexo=x")).sexo).toBeNull();
     expect(escreverEndereco({ ...e, sexo: "M" }).get("sexo")).toBe("M");
+  });
+});
+
+describe("provasModel — Portugal e lá fora (19/12/2026)", () => {
+  const D = semCircuitosDeFora(juntarEgr(juntarInternacionais(JSON.parse(lerDadoPublico("pja-provas-2027.json")) as ProvasData,
+    JSON.parse(lerDadoPublico("provas-intl-2027.json")) as ProvasIntl), JSON.parse(lerDadoPublico("provas-egr-2027.json")) as ProvasEgr));
+  const f0 = { escs: [], circs: [], wagr: false, passadas: true, aberta: null, semData: true };
+  it("cada prova tem um lado; as de fora têm zona; o WJGC de Villa Padierna é Espanha", () => {
+    for (const p of D.provas) {
+      if (["dt", "cpg", "rn", "nac", "pjt", "f-pt"].includes(p.circ)) expect(ondeSeJoga(p), p.id).toBe("pt");
+      if (["f-eu14", "f-u16", "f-usa", "egr"].includes(p.circ)) expect(ondeSeJoga(p), p.id).toBe("fora");
+      if (ondeSeJoga(p) === "fora") expect(zonaDaProva(p), p.id).not.toBeNull();
+    }
+    const wjgc = D.provas.find((p) => p.id === "intl-daily-mail-wjgc-bjgt")!;
+    expect([ondeSeJoga(wjgc), zonaDaProva(wjgc)]).toEqual(["fora", "es"]);
+    for (const p of D.provas.filter((x) => x.circ === "f-usa")) expect(zonaDaProva(p), p.id).toBe("usa");
+    // O GJG tem provas dos dois lados.
+    const gjg = D.provas.filter((p) => p.circ === "gjg");
+    expect(gjg.some((p) => ondeSeJoga(p) === "pt") && gjg.some((p) => ondeSeJoga(p) === "fora")).toBe(true);
+  });
+  it("filtrar: onde, circuito de Portugal, tipo e país de fora", () => {
+    const todas = filtrarProvas(D.provas, f0, "2026-12-01");
+    const pt = filtrarProvas(D.provas, { ...f0, onde: "pt" }, "2026-12-01");
+    const fora = filtrarProvas(D.provas, { ...f0, onde: "fora" }, "2026-12-01");
+    expect(pt.length + fora.length).toBe(todas.length);
+    expect(pt.every((p) => ondeSeJoga(p) === "pt")).toBe(true);
+    // GJG em Portugal só traz as de cá; o circuito de Portugal não mexe nas de fora.
+    const gjgPt = filtrarProvas(D.provas, { ...f0, onde: "pt", circs: ["gjg"] }, "2026-12-01");
+    expect(gjgPt.length).toBeGreaterThan(0);
+    expect(gjgPt.every((p) => p.circ === "gjg" && ondeSeJoga(p) === "pt")).toBe(true);
+    expect(filtrarProvas(D.provas, { ...f0, circs: ["pja"] }, "2026-12-01").filter((p) => ondeSeJoga(p) === "fora").length).toBe(fora.length);
+    const esUsk = filtrarProvas(D.provas, { ...f0, onde: "fora", tipos: ["f-usk"], zonas: ["es"] }, "2026-12-01");
+    expect(esUsk.length).toBeGreaterThan(0);
+    expect(esUsk.every((p) => p.circ === "f-usk" && zonaDaProva(p) === "es")).toBe(true);
+  });
+  it("endereço: onde/tipo/zona; o `circ=f-usa` antigo passa para lá fora", () => {
+    expect(lerEndereco(new URLSearchParams("circ=f-usa"))).toMatchObject({ circ: [], tipo: ["f-usa"], onde: "fora" });
+    expect(lerEndereco(new URLSearchParams("circ=pja,f-usk"))).toMatchObject({ circ: ["pja"], tipo: ["f-usk"], onde: null });
+    const e = lerEndereco(new URLSearchParams("onde=fora&tipo=egr&zona=es,xx&circ=pja"));
+    expect(e).toMatchObject({ onde: "fora", tipo: ["egr"], zona: ["es"], circ: ["pja"] });
+    // Com «lá fora», o circuito de Portugal não vai para o endereço.
+    expect(escreverEndereco(e).toString()).toBe("onde=fora&tipo=egr&zona=es");
   });
 });
 
