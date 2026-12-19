@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-19T02:17:43.881Z",
-  "total": 2070,
+  "scrapedAt": "2026-12-19T15:12:41.584Z",
+  "total": 2071,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -761223,7 +761223,7 @@
       "admissions": {
         "name": "1º Torneio Circuito Portugal Golf_Morgado Sub16 H",
         "date": "2027-01-09",
-        "totalInscritos": 15,
+        "totalInscritos": 16,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -761362,6 +761362,16 @@
           },
           {
             "pos": 14,
+            "fed": "52168",
+            "nome": "Pedro Luís Fernandes",
+            "clube": "Citynorte",
+            "hcp": 9.4,
+            "vacf": 80.9,
+            "registo": "2026/12/19 14:55",
+            "status": "confirmed"
+          },
+          {
+            "pos": 15,
             "fed": "40473",
             "nome": "André Von Hafe",
             "clube": "Estela",
@@ -761371,7 +761381,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 15,
+            "pos": 16,
             "fed": "55093",
             "nome": "Afonso Polery",
             "clube": "Estela",
@@ -762528,6 +762538,96 @@
       "draws": {}
     },
     {
+      "ccode": "988",
+      "tcode": "10330",
+      "name": "1º Torneio Drive Tour Sul - Millenium",
+      "date": "2027-01-16",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "1º Torneio Drive Tour Sul - Millenium",
+        "date": "2027-01-16",
+        "totalInscritos": 7,
+        "reservas": 0,
+        "status": "Inscrições em curso",
+        "rounds": 1,
+        "tcode": "10330",
+        "ccode": "988",
+        "players": [
+          {
+            "pos": 1,
+            "fed": "42374",
+            "nome": "Ethan Prybys Orton",
+            "clube": "Vila Sol",
+            "hcp": 2.4,
+            "vacf": 73.8,
+            "registo": "2026/12/18 15:27",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
+            "fed": "51804",
+            "nome": "Joe Short",
+            "clube": "Vila Sol",
+            "hcp": 7.7,
+            "vacf": 78,
+            "registo": "2026/12/18 15:55",
+            "status": "confirmed"
+          },
+          {
+            "pos": 3,
+            "fed": "50247",
+            "nome": "Beau Delfortrie",
+            "clube": "Vila Sol",
+            "hcp": 8.3,
+            "vacf": 78.5,
+            "registo": "2026/12/18 16:56",
+            "status": "confirmed"
+          },
+          {
+            "pos": 4,
+            "fed": "54264",
+            "nome": "Harry Seabrook",
+            "clube": "Assoc. Qta.Lago",
+            "hcp": 6.5,
+            "vacf": 82.3,
+            "registo": "2026/12/18 13:28",
+            "status": "confirmed"
+          },
+          {
+            "pos": 5,
+            "fed": "53304",
+            "nome": "Francisca Ribeiro Fragoso",
+            "clube": "Vilamoura, C. G",
+            "hcp": 13.6,
+            "vacf": 84.3,
+            "registo": "2026/12/18 23:16",
+            "status": "confirmed"
+          },
+          {
+            "pos": 6,
+            "fed": "56491",
+            "nome": "Luke Samanek",
+            "clube": "Vila Sol",
+            "hcp": 14.5,
+            "vacf": 86.3,
+            "registo": "2026/12/18 15:42",
+            "status": "confirmed"
+          },
+          {
+            "pos": 7,
+            "fed": "51803",
+            "nome": "Thea Jensen",
+            "clube": "Vila Sol",
+            "hcp": 25.2,
+            "vacf": 96.4,
+            "registo": "2026/12/18 15:33",
+            "status": "confirmed"
+          }
+        ]
+      },
+      "draws": {}
+    },
+    {
       "ccode": "985",
       "tcode": "10263",
       "name": "1º Torneio Drive Tour Tejo- Montado Golf Resort",
@@ -762582,11 +762682,11 @@
       "tcode": "10267",
       "name": "1º Torneio Drive Tour Norte - Vale Pisão",
       "date": "2027-01-17",
-      "expectedYear": 2026,
+      "expectedYear": 2027,
       "admissions": {
         "name": "1º Torneio Drive Tour Norte - Vale Pisão",
         "date": "2027-01-17",
-        "totalInscritos": 3,
+        "totalInscritos": 4,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -762595,6 +762695,16 @@
         "players": [
           {
             "pos": 1,
+            "fed": "52856",
+            "nome": "Francisco Vilardell Carvalho",
+            "clube": "Vale Pisão",
+            "hcp": 5,
+            "vacf": 76.8,
+            "registo": "2026/12/19 09:37",
+            "status": "confirmed"
+          },
+          {
+            "pos": 2,
             "fed": "52884",
             "nome": "Manuel Goulartt Medeiros",
             "clube": "Santo da Serra",
@@ -762604,7 +762714,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 2,
+            "pos": 3,
             "fed": "40473",
             "nome": "André Von Hafe",
             "clube": "Estela",
@@ -762614,7 +762724,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 3,
+            "pos": 4,
             "fed": "46079",
             "nome": "Afonso Poiarez",
             "clube": "Estela",
