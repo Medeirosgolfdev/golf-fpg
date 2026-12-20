@@ -46,7 +46,6 @@ const KIDS2NextTournaments = lazy(() => import("./pages/kids2/NextTournaments"))
 const KIDS2NextTournamentsGlobal = lazy(() => import("./pages/kids2/NextTournamentsGlobal"));
 const KIDS2RankingPage = lazy(() => import("./pages/kids2/RankingPage"));
 const KIDS2ListasPage = lazy(() => import("./pages/kids2/ListasPage"));
-const DrivePage = lazy(() => import("./pages/DrivePage"));
 const USKIDSPage = lazy(() => import("./pages/USKIDSPage"));
 const FPGPage = lazy(() => import("./pages/FPGPage"));
 const MajorPage = lazy(() => import("./pages/MajorPage"));
@@ -221,10 +220,9 @@ export default function App() {
                     filter === "torneio" (caso contrário seria capturado por /FPG/:filter). */}
                 <Route path="/FPG/torneio/:tkey" element={<FPGPage />} />
                 {/* Série «Drive» da /FPG (Drive Tour, Drive Challenge, Circuito Portugal
-                    Golf): página própria, que só carrega os dados do Drive quando se abre.
-                    Deep-link: /FPG/drive/torneio/{ccode}-{tcode}. */}
-                <Route path="/FPG/drive" element={<DrivePage />} />
-                <Route path="/FPG/drive/torneio/:tkey" element={<DrivePage />} />
+                    Golf), dentro da FPGPage desde 20/12/2026: a lista em /FPG/drive (pelo
+                    /FPG/:filter) e o torneio aberto na série em /FPG/drive/torneio/{ccode}-{tcode}. */}
+                <Route path="/FPG/drive/torneio/:tkey" element={<FPGPage />} />
                 <Route path="/FPG/:filter" element={<FPGPage />} />
                 <Route path="/FPG/:filter/:sub" element={<FPGPage />} />
                 {/* Compat: URLs antigas continuam a funcionar (redirect) */}

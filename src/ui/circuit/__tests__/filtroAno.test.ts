@@ -1,27 +1,43 @@
 import { describe, it, expect } from "vitest";
-import { passaFiltroAno } from "../filtroAno";
+import { passaFiltroAno, passaJanelaFuturos } from "../filtroAno";
+import { fimDoMesSeguinte } from "../../../utils/dias";
 import { FPG_CONFIG } from "../../../pages/fpg/fpgCircuitData";
 
 describe("passaFiltroAno", () => {
-  it("«todos» com hideFutureYears: o ano seguinte fica escondido, o actual e os anteriores não", () => {
-    expect(passaFiltroAno(2027, "all", null, true, 2026)).toBe(false);
-    expect(passaFiltroAno(2026, "all", null, true, 2026)).toBe(true);
-    expect(passaFiltroAno(2024, "all", null, true, 2026)).toBe(true);
-    expect(passaFiltroAno(null, "all", null, true, 2026)).toBe(true);
+  it("«todos» deixa passar todos os anos, também os futuros (a janela é à parte)", () => {
+    expect(passaFiltroAno(2027, "all", null)).toBe(true);
+    expect(passaFiltroAno(2024, "all", null)).toBe(true);
+    expect(passaFiltroAno(null, "all", null)).toBe(true);
   });
   it("escolhendo 2027 no filtro, as de 2027 aparecem", () => {
-    expect(passaFiltroAno(2027, "2027", null, true, 2026)).toBe(true);
-    expect(passaFiltroAno(2026, "2027", null, true, 2026)).toBe(false);
-  });
-  it("sem hideFutureYears fica como sempre", () => {
-    expect(passaFiltroAno(2027, "all", null, false, 2026)).toBe(true);
+    expect(passaFiltroAno(2027, "2027", null)).toBe(true);
+    expect(passaFiltroAno(2026, "2027", null)).toBe(false);
   });
   it("agrupador dos anos antigos", () => {
-    expect(passaFiltroAno(2021, "__old__", 2022, false, 2026)).toBe(true);
-    expect(passaFiltroAno(2022, "__old__", 2022, false, 2026)).toBe(false);
-    expect(passaFiltroAno(null, "__old__", 2022, false, 2026)).toBe(false);
+    expect(passaFiltroAno(2021, "__old__", 2022)).toBe(true);
+    expect(passaFiltroAno(2022, "__old__", 2022)).toBe(false);
+    expect(passaFiltroAno(null, "__old__", 2022)).toBe(false);
   });
-  it("a /FPG esconde os anos futuros", () => {
-    expect(FPG_CONFIG.filters?.hideFutureYears).toBe(true);
+});
+
+describe("janela das futuras (até ao fim do mês seguinte)", () => {
+  it("o limite é o último dia do mês seguinte", () => {
+    expect(fimDoMesSeguinte("2026-12-20")).toBe("2027-01-31");
+    expect(fimDoMesSeguinte("2027-01-01")).toBe("2027-02-28");
+    expect(fimDoMesSeguinte("2027-01-31")).toBe("2027-02-28");
+    expect(fimDoMesSeguinte("2028-01-15")).toBe("2028-02-29");
+    expect(fimDoMesSeguinte("2026-11-30")).toBe("2026-12-31");
+  });
+  it("a 20/12/2026 vê-se até 31/01/2027; depois não, até carregar no botão (limite null)", () => {
+    const limite = fimDoMesSeguinte("2026-12-20");
+    expect(passaJanelaFuturos("2027-01-10", limite)).toBe(true);
+    expect(passaJanelaFuturos("2027-01-31", limite)).toBe(true);
+    expect(passaJanelaFuturos("2027-02-01", limite)).toBe(false);
+    expect(passaJanelaFuturos("2024-05-01", limite)).toBe(true);
+    expect(passaJanelaFuturos(undefined, limite)).toBe(true);
+    expect(passaJanelaFuturos("2027-09-03", null)).toBe(true);
+  });
+  it("a /FPG usa a janela", () => {
+    expect(FPG_CONFIG.filters?.futurosAteFimDoMesSeguinte).toBe(true);
   });
 });

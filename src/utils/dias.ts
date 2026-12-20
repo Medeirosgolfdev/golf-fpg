@@ -69,6 +69,15 @@ export function addMonthsIso(iso: string, n: number): string {
   return d.toISOString().slice(0, 10);
 }
 
+/** Último dia do mês SEGUINTE ao de `iso` («2026-12-20» → «2027-01-31»; «2027-01-31» →
+ *  «2027-02-28»). Data ilegível → devolve-a como veio. */
+export function fimDoMesSeguinte(iso: string): string {
+  const t = diaUtc(iso);
+  if (t == null) return iso;
+  const d = new Date(t);
+  return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 2, 0)).toISOString().slice(0, 10);
+}
+
 /** Dias do calendário de `de` até `ate` (negativo se `ate` é antes); null se
  *  alguma das duas não é uma data ISO. */
 export function diasEntre(de: string | null | undefined, ate: string | null | undefined): number | null {

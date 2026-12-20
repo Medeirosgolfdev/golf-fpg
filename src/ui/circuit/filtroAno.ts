@@ -1,21 +1,29 @@
 /**
- * Filtro «Ano» do CircuitShell, numa função só (03/12/2026).
+ * Filtro «Ano» do CircuitShell e a janela das provas futuras, em funções só.
  *
- * - `fYear` "all" → todos os anos; com `esconderFuturos` (config `hideFutureYears`),
- *   menos os anos depois do actual — esses só aparecem escolhendo-os no filtro
- *   (Mariana, /FPG: «as provas de 2027… coloca-as só visíveis quando selecionar o
- *   ano de 2027»). Entradas sem ano passam sempre.
+ * - `fYear` "all" → todos os anos. Entradas sem ano passam sempre.
  * - `fYear` "__old__" → os anos antes do `oldCutoff` (o agrupador «<ANO»).
- * - `fYear` "AAAA" → só esse ano.
+ * - `fYear` "AAAA" → só esse ano (o ano inteiro, também as provas mais à frente).
+ *
+ * Janela das futuras (config `futurosAteFimDoMesSeguinte`; 20/12/2026 — substitui o
+ * «anos futuros só escolhendo o ano», de 03/12): com todos os anos, as provas depois do
+ * FIM DO MÊS SEGUINTE ficam escondidas, até carregar no botão «📅 Todas as futuras»
+ * (Mariana, /FPG: «só mostra por default as provas até o final do mês seguinte (final de
+ * janeiro, depois final de fevereiro…) mas tem de haver um botão para ver todas»).
  */
 export function passaFiltroAno(
   year: number | null | undefined,
   fYear: string,
   oldCutoff: number | null,
-  esconderFuturos: boolean,
-  anoActual: number,
 ): boolean {
-  if (fYear === "all") return !(esconderFuturos && year != null && year > anoActual);
+  if (fYear === "all") return true;
   if (fYear === "__old__") return year != null && oldCutoff != null && year < oldCutoff;
   return String(year) === fYear;
+}
+
+/** A prova cabe na janela (até `limite`, o `fimDoMesSeguinte` de hoje — `utils/dias`)?
+ *  Sem data passa sempre; `limite` null = sem janela. */
+export function passaJanelaFuturos(dateStart: string | null | undefined, limite: string | null): boolean {
+  if (!limite || !dateStart) return true;
+  return dateStart.slice(0, 10) <= limite;
 }

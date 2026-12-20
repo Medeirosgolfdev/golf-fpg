@@ -398,11 +398,11 @@ export interface CircuitConfig {
      * continua a abrir.
      */
     defaultYear?: "current" | string;
-    /** Com «todos os anos», as provas de anos DEPOIS do actual ficam escondidas — só
-     *  aparecem escolhendo esse ano no filtro (Mariana, 03/12/2026, /FPG: «as provas de
-     *  2027… coloca-as só visíveis quando selecionar o ano de 2027»). No ano novo passam
-     *  a ser do ano actual e aparecem sozinhas. */
-    hideFutureYears?: boolean;
+    /** Com «todos os anos», as provas depois do FIM DO MÊS SEGUINTE ficam escondidas
+     *  até se carregar em «📅 Todas as futuras» (Mariana, 20/12/2026, /FPG: «só mostra
+     *  por default as provas até o final do mês seguinte… mas tem de haver um botão para
+     *  ver todas»). Escolhendo um ano, vê-se o ano inteiro. Ver `filtroAno.ts`. */
+    futurosAteFimDoMesSeguinte?: boolean;
   };
 
   /** Limiar de "muitos torneios" para o toggle Veteranos (default 3). */

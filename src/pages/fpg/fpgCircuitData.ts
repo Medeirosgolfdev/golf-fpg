@@ -208,8 +208,9 @@ export const FPG_CONFIG: CircuitConfig = {
     escalao: true,
     sex: true,
     toggles: ["manuel", "pt", "top10"],
-    // Provas do ano seguinte só com esse ano escolhido no filtro (03/12/2026).
-    hideFutureYears: true,
+    // Provas futuras: só até ao fim do mês seguinte, com o botão «📅 Todas as futuras»
+    // (20/12/2026; antes, 03/12: o ano seguinte só escolhendo-o no filtro).
+    futurosAteFimDoMesSeguinte: true,
   },
 };
 

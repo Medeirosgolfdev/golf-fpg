@@ -53,7 +53,7 @@ import { entryManuelState, entryPtState, entryHasAce } from "./entryState";
 import EmptyState from "../EmptyState";
 import { normName, vetKey } from "../../utils/normName";
 import { classificarPorTotal, voltasComCartao } from "../../utils/classificacao";
-import { monthLabel, fmtDateRangePt, todayIso } from "../../utils/format";
+import { monthLabel, fmtDateRangePt, fmtDatePt, todayIso } from "../../utils/format";
 import { textOnColor } from "../../utils/teeColors";
 import SidebarCard from "../SidebarCard";
 import type { Tournament as FPGTournament } from "../../data/fpgTypes";
@@ -69,7 +69,8 @@ import SexSelect from "../SexSelect";
 import Select from "../Select";
 import { ToggleChip } from "../FilterField";
 import { SoQuemJogaCtx, naoVaiJogar } from "./soQuemJoga";
-import { passaFiltroAno } from "./filtroAno";
+import { passaFiltroAno, passaJanelaFuturos } from "./filtroAno";
+import { fimDoMesSeguinte } from "../../utils/dias";
 import { toggleSet, soma, somaDe } from "../../utils/mathUtils";
 import { Tint } from "../DataStyle";
 import WagrPill from "../WagrPill";
@@ -219,7 +220,7 @@ export interface CircuitShellProps {
   loading?: boolean;
   /**
    * Pool COMPLETO (não filtrado) para calcular as edições irmãs da tab "Edições
-   * anteriores". Quando a página filtra `entries` (ex: a DrivePage mostra só um
+   * anteriores". Quando a página filtra `entries` (ex: a série Drive mostra só um
    * ano/série/região de cada vez), as irmãs de outros anos/etapas ficariam de
    * fora. Passando aqui o conjunto integral, a tab compara todas as edições —
    * incl. as etapas que se repetem no MESMO ano (Drive) e os anos anteriores.
@@ -270,6 +271,8 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
   const [fIntl, setFIntl] = useState(false);
   /** «✓ Só quem joga»: as Inscrições sem lista de espera nem desinscritos (02/12/2026). */
   const [soQuemJoga, setSoQuemJoga] = useState(false);
+  /** «📅 Todas as futuras»: sem a janela «até ao fim do mês seguinte» (20/12/2026). */
+  const [verFuturas, setVerFuturas] = useState(false);
   const [toggles, setToggles] = useState<Set<CircuitToggle>>(
     () => new Set(config.filters?.defaultToggles ?? []),
   );
@@ -342,12 +345,22 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
     [entries],
   );
 
+  // ── Janela das futuras (filtroAno.ts): com todos os anos, só até ao fim do mês
+  // seguinte; o botão «📅 Todas as futuras» tira-a. Escolhido um ano, vê-se ele inteiro.
+  const janelaAtiva = !!flt.futurosAteFimDoMesSeguinte && fYear === "all";
+  const limiteFuturas = janelaAtiva && !verFuturas ? fimDoMesSeguinte(todayIso()) : null;
+  const futurasForaDaJanela = useMemo(() => {
+    if (!janelaAtiva) return 0;
+    const limite = fimDoMesSeguinte(todayIso());
+    return entries.filter(e => !passaJanelaFuturos(e.dateStart, limite)).length;
+  }, [entries, janelaAtiva]);
+
   // ── Entries visíveis (após filtros de torneio) ──────────────────────
   const visible = useMemo(() => {
     const q = normName(search);
-    const anoActual = Number(todayIso().slice(0, 4));
     return entries.filter(e => {
-      if (flt.year && !passaFiltroAno(e.year, fYear, oldCutoff, !!flt.hideFutureYears, anoActual)) return false;
+      if (flt.year && !passaFiltroAno(e.year, fYear, oldCutoff)) return false;
+      if (!passaJanelaFuturos(e.dateStart, limiteFuturas)) return false;
       if (flt.source && fSource !== "all" && e.source !== fSource) return false;
       if (flt.liga && fLiga !== "all" && !entryLigas(e).includes(fLiga)) return false;
       if (flt.intl && fIntl && !e.intl) return false;
@@ -364,7 +377,7 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
       }
       return true;
     });
-  }, [entries, search, fYear, fEsc, fSex, fSource, fLiga, fIntl, oldCutoff, toggles, flt, config.escalaoSource]);
+  }, [entries, search, fYear, fEsc, fSex, fSource, fLiga, fIntl, oldCutoff, limiteFuturas, toggles, flt, config.escalaoSource]);
 
   // ── Selecção do torneio activo ──────────────────────────────────────
   const [localId, setLocalId] = useState<string | null>(null);
@@ -465,10 +478,10 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
 
   const hasActiveFilters =
     !!search || fYear !== "all" || fEsc !== "all" || fSex !== "all" || fSource !== "all"
-    || fLiga !== "all" || fIntl || toggles.size > 0 || soQuemJoga;
+    || fLiga !== "all" || fIntl || toggles.size > 0 || soQuemJoga || verFuturas;
   const clearFilters = () => {
     setSearch(""); setFYear("all"); setFEsc("all"); setFSex("all"); setFSource("all");
-    setFLiga("all"); setFIntl(false); setToggles(new Set()); setSoQuemJoga(false);
+    setFLiga("all"); setFIntl(false); setToggles(new Set()); setSoQuemJoga(false); setVerFuturas(false);
   };
 
   // ── UM SÓ CAMINHO (02/11/2026): todas as divisões passam pelo TournamentDetail
@@ -676,6 +689,10 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
                   ...recentYears.map((y) => ({ key: String(y), label: y })),
                   ...(oldCutoff != null ? [{ key: "__old__", label: `<${oldCutoff}`, title: `Anteriores a ${oldCutoff}` }] : []),
                 ]} />
+              {futurasForaDaJanela > 0 && (
+                <ToggleChip checked={verFuturas} onChange={setVerFuturas} label="📅 Todas as futuras" className="u-ws-nowrap"
+                  title={`Por omissão só se vêem as provas até ${fmtDatePt(fimDoMesSeguinte(todayIso()))}; isto mostra também as ${futurasForaDaJanela} que vêm depois`} />
+              )}
               <ToolbarSep />
             </>
           )}

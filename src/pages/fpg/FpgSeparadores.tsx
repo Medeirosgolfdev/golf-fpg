@@ -1,14 +1,11 @@
 /**
  * src/pages/fpg/FpgSeparadores.tsx — os separadores do topo da /FPG: Vista
  * (Torneios · Inscrições abertas · Classificações) e, nos Torneios, Série (Todos ·
- * Jovens · Clubes · STO · PJA · Drive). Uma só peça para a FPGPage e para a série
- * Drive (DrivePage, /FPG/drive), que é página à parte para só carregar os dados do
- * Drive quando se abre — as duas mostram a mesma barra (10/12/2026). Cada página
- * diz o que acontece ao clicar.
+ * Jovens · Clubes · STO · PJA · Drive). A página diz o que acontece ao clicar.
  */
 import TabRow from "../../ui/TabRow";
 import { ToolbarSep } from "../../ui/Toolbar";
-import { NAV_TO_URL, SERIES_DA_BARRA, urlDaSerie, type FpgNavMode, type SerieDaBarra } from "./routes";
+import { NAV_TO_URL, SERIES_DA_BARRA, urlDaSerie, type FpgNavMode, type SeriesKey } from "./routes";
 
 const VISTAS: { key: FpgNavMode; label: string }[] = [
   { key: "torneios",           label: "Torneios" },
@@ -18,9 +15,9 @@ const VISTAS: { key: FpgNavMode; label: string }[] = [
 
 export default function FpgSeparadores({ vista, serie, onVista, onSerie }: {
   vista: FpgNavMode;
-  serie: SerieDaBarra;
+  serie: SeriesKey;
   onVista: (v: FpgNavMode) => void;
-  onSerie: (s: SerieDaBarra) => void;
+  onSerie: (s: SeriesKey) => void;
 }) {
   return (<>
     <ToolbarSep />

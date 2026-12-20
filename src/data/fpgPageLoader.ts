@@ -321,7 +321,7 @@ export function featuredClubeSynthetics(existing: Tournament[], admIdx: Map<stri
  *  1) dedup por ccode/tcode (o primeiro ganha) + inscrições/draws quando há registo
  *  2) torneios em destaque (FEATURED_TOURNAMENTS — Nacional 2026 Aroeira,
  *     Amendoeira 2026, …) como sintéticos, se ainda não existirem e houver scrape.
- *     Entradas de séries Drive (tour/challenge/aquapor) são da DrivePage.
+ *     Entradas de séries Drive (tour/challenge/aquapor) são da série Drive (driveSource).
  *  3) outros torneios jovens só com inscrições (detectados pelo nome) — aparecem
  *     em /FPG/jovens logo que tenham inscrições scrapadas.
  */
@@ -338,7 +338,7 @@ export function mergeJovensWithAdmissions(rows: Tournament[], admIdx: Map<string
     seen.set(key, t);
   }
   for (const ft of FEATURED_TOURNAMENTS) {
-    if ((ft.series ?? "jovens") !== "jovens") continue;  // Drive → DrivePage
+    if ((ft.series ?? "jovens") !== "jovens") continue;  // Drive → série Drive
     const key = ft.ccode + "/" + ft.tcode;
     if (seen.has(key)) continue;
     let ad = admIdx.get(`${ft.ccode}-${ft.tcode}`);
