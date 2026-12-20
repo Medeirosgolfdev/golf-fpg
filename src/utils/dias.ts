@@ -29,6 +29,25 @@ export function isoDeData(d: Date): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
+/** A data de uma fonte em «AAAA-MM-DD», para as idades à data da prova (Draw, Resumo):
+ *  ISO fica; «D/M/AAAA» (ou com «-»/«.») é dia e mês à portuguesa, a não ser que o 2.º
+ *  número passe de 12 — aí é à americana (a USKids dá «12/21/2026»); outro texto que o
+ *  `Date` leia passa a ISO; ilegível ou vazia → null. */
+export function isoDaFonte(s: string | null | undefined): string | null {
+  if (!s) return null;
+  const t = s.trim();
+  const dois = (n: number) => String(n).padStart(2, "0");
+  const iso = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(t);
+  if (iso) return `${iso[1]}-${dois(+iso[2])}-${dois(+iso[3])}`;
+  const dmy = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})/.exec(t);
+  if (dmy) {
+    const [dia, mes] = +dmy[2] > 12 ? [+dmy[2], +dmy[1]] : [+dmy[1], +dmy[2]];
+    return mes >= 1 && mes <= 12 && dia >= 1 && dia <= 31 ? `${dmy[3]}-${dois(mes)}-${dois(dia)}` : null;
+  }
+  const d = new Date(t);
+  return isNaN(+d) ? null : isoDeData(d);
+}
+
 /** `iso` + n dias(«2026-12-30» + 3 → «2027-01-02»). Data ilegível → devolve-a como veio. */
 export function addDaysIso(iso: string, n: number): string {
   const t = diaUtc(iso);

@@ -83,6 +83,9 @@ html, body, #root {
 .sc-lb.sc-lb-dense th { padding: var(--space-3) var(--space-6); font-size: var(--fs-10); }
 /* Draw e Inscrições: nomes sem negrito e do tamanho da Época / Edições anteriores. */
 :is(.draw-tab, .adm-tab) .sc-lb .lb-name .tourn-pname { font-weight: 400; font-size: var(--fs-11); }
+/* Inscrições e Draw à largura toda, como as outras tabelas (20/12/2026: o draw da USKids, com
+   poucas colunas, ficava encolhido a meio — «o aspecto deste draw está estranho»). */
+:is(.draw-tab, .adm-tab) .sc-lb { width: calc(100% - var(--space-inner)); } /* a folga da caixa (margin-left da tabela) */
 /* ═══════════════ Simulador de Rondas (RoundSimulator) ═══════════════ */
 /* Cabeçalho de secção: rótulo + régua até ao fim */
 .rsim-sec { display: flex; align-items: center; gap: var(--space-10); margin: var(--space-20) 0 var(--space-8); font-size: var(--fs-11); font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); }

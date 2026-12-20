@@ -198,11 +198,12 @@ function uskidsRoundResults(e: EscalaoResult | null, ronda: number): Map<string,
   return m;
 }
 
-// Os escalões da USKids são por idade, por isso ESC./Nasc. ficam de fora. O HCP fica
+// Os escalões da USKids são por idade, por isso o ESC. fica de fora. Nasc./Idade ficam, como
+// nas Inscrições (20/12/2026 — vêm da ficha do Kids 2; saem sozinhas sem ninguém). O HCP fica
 // (18/11/2026, Mariana: «o HCP é importante aparecer»): a USKids não o dá, vem da ficha
 // do Kids 2 (DrawTab → hcpAt); a coluna só aparece quando alguém o tem. O TEE fica: sem
 // cor, leva a distância do escalão (20/12/2026) — e sai sozinho quando não há nem isso.
-const DRAW_HIDE = { esc: true, fed: true, nasc: true };
+const DRAW_HIDE = { esc: true, fed: true };
 
 /** Draws de um escalão como DADOS (o shell/TournamentDetail desenham o DrawTab). */
 export function roundDrawsOf(drawsData: UskidsDrawsData | null | undefined, t: number, ageGroup: number, e: EscalaoResult | null, date: string): CircuitRoundDraw[] | undefined {

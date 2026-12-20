@@ -8,7 +8,7 @@ import { RowsFilterBar, filterRows, buildSexByName } from "./PlayerFilterBar";
 import { flag as flagOf, nomePais, normCountry } from "../utils/flagUtils";
 import { semBandeira, clubeEhPais } from "../utils/clubePais";
 import { useSort, compareNullsLast, compareTextNullsLast, compareValuesNullsLast } from "../hooks/useSort";
-import { isoDeData } from "../utils/dias";
+import { isoDaFonte } from "../utils/dias";
 import WdBadge from "../ui/WdBadge";
 import EmptyState from "../ui/EmptyState";
 import SortableHdr from "../ui/SortableHdr";
@@ -180,12 +180,7 @@ export function MultiRoundLeaderboard({
     birthYearOf(dobOf(r)) ?? r.birthYear ?? r.birthYearEst ?? null, [dobOf]);
   const hasAnyDob  = useMemo(() => rows.some(r => anoOf(r) != null), [rows, anoOf]);
   /** Data do torneio em ISO para as idades — a USKids dá «8/13/2026» (formato americano). */
-  const refIso = useMemo(() => {
-    if (!tournamentDate) return null;
-    if (/^\d{4}-\d{2}-\d{2}/.test(tournamentDate)) return tournamentDate.slice(0, 10);
-    const d = new Date(tournamentDate);
-    return isNaN(+d) ? null : isoDeData(d);
-  }, [tournamentDate]);
+  const refIso = useMemo(() => isoDaFonte(tournamentDate), [tournamentDate]);
 
   const showEsc = wantEsc && hasAnyEsc;
   const showFed = wantFed && hasAnyFed;

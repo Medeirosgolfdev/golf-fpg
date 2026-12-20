@@ -23,6 +23,7 @@ import { useFedBirthdates, useFedHcp } from "./InscricoesComponents";
 import { useKidsDob } from "../hooks/useKidsDob";
 import { kidsAcrescento, kidsDobLida } from "../data/kidsDob";
 import { norm, fmtHcp, ageAtDate, escalaoAtDate, fmtDatePt, fmtToPar } from "../utils/format";
+import { isoDaFonte } from "../utils/dias";
 import { toneClass } from "../utils/scoreDisplay";
 import { teeNameFor } from "../utils/teeRegulation";
 import { formatPlayerName } from "../utils/playerUtils";
@@ -177,7 +178,8 @@ export default function DrawTab({
   const [omFilter, setOmFilter] = useState<string | null>(null); // categoria OM a filtrar (null = todas)
   // Filtros do scorecard (pesquisa · escalões · tees · clube · M/F · Nasc.) — a MESMA barra.
   const [pFilter, setPFilter] = useState<PlayerFilter>(EMPTY_FILTER);
-  const effDate = tournamentDate || draw.date || null;
+  // Em ISO para as idades (a USKids dá a data à americana, «12/21/2026»).
+  const effDate = isoDaFonte(tournamentDate || draw.date);
   const fedBirthdates = useFedBirthdates();
   const fedHcp = useFedHcp();
   // Nascimento do Kids 2 para quem o draw não identifica (internacionais sem federado).
@@ -601,6 +603,8 @@ export default function DrawTab({
   // TEE: fora quando a página o esconde, ou quando não há tee nenhum (nem nas linhas, nem
   // pelo regulamento, nem o da divisão com a distância).
   const semTee = !!hc.tee || (!teeName && !campoProva?.tee && !flat.some((p) => p.tee));
+  // Nasc./Idade: fora quando a página as esconde ou ninguém tem nascimento (nem estimado).
+  const semNasc = !!hc.nasc || !flat.some((p) => p.dob || p.dobYear != null || p.birthYearEst != null || p.idadeLida);
   // HCP: escondido pela página ou sem um único valor (como nas Inscrições) — uma coluna só de «–» não diz nada.
   const hideHcp = !!hc.hcp || !flat.some((p) => p.hcp != null);
   const rows: ScorecardRow[] = useMemo(() => {
@@ -681,7 +685,7 @@ export default function DrawTab({
                 {p.escHist ? <EscPill esc={p.escHist} /> : MUTED}
               </td>
             )}
-            {!hc.nasc && (() => {
+            {!semNasc && (() => {
               // Nasc. + Idade: o mesmo componente do scorecard (BirthCells) —
               // pílulas neutras; estimativas a vermelho.
               const bc = birthCells({ dob: p.dob ?? (p.dobShown ? p.dobShown.split("/").reverse().join("-") : null),
@@ -728,7 +732,7 @@ export default function DrawTab({
         ),
       };
     });
-  }, [visibleSorted, playersDB, teeName, effDate, sortKey, hc.esc, hc.fed, hc.clube, hideHcp, semTee, hc.nasc, showHole, prevVisiveis]);
+  }, [visibleSorted, playersDB, teeName, effDate, sortKey, hc.esc, hc.fed, hc.clube, hideHcp, semTee, semNasc, showHole, prevVisiveis]);
 
   if (draw.error) {
     return <div className="detail-toolbar u-p-16px">
@@ -758,8 +762,8 @@ export default function DrawTab({
       {showOm && <SortableHdr k="om" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="u-p-7px-8px" title="Categoria na Ordem de Mérito CGSS">OM</SortableHdr>}
       {/* Ordem e aspecto das colunas = Resumo: ESC. · Nasc. · Idade · FED · Clube · HCP · TEE */}
       {!hc.esc && <SortableHdr k="esc"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">ESC.</SortableHdr>}
-      {!hc.nasc && <SortableHdr k="nasc"  sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Nasc.</SortableHdr>}
-      {!hc.nasc && <SortableHdr k="idade" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Idade</SortableHdr>}
+      {!semNasc && <SortableHdr k="nasc"  sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Nasc.</SortableHdr>}
+      {!semNasc && <SortableHdr k="idade" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Idade</SortableHdr>}
       {!hc.fed && <SortableHdr k="fed"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-fed">FED</SortableHdr>}
       {!hc.clube && <SortableHdr k="clube" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-club">{clubLabel ? clubLabel.charAt(0) + clubLabel.slice(1).toLowerCase() : "Clube"}</SortableHdr>}
       {!hideHcp && <SortableHdr k="hcp"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-hcp">HCP</SortableHdr>}
