@@ -48,6 +48,12 @@
 - **Scorecard:** eagle âmbar, birdie vermelho, par branco, bogey azul de cantos rectos.
 - **Tee físico:** um tee é cor + distância; M e F são só ratings diferentes do
   mesmo tee — contar e listar com `physicalTeeGroups`/`physicalTeeKey`.
+- **Distância do tee SEMPRE ao lado do quadradinho** (20/12/2026, ela: «no draw e no resumo também… sempre»):
+  o `TeeDot` mostra os metros em todas as tabelas do torneio (Inscrições, Draw, voltas, Resumo). O campo é
+  o que o `TournamentDetail` encontra para «⛳ O campo» (`useCampoTabs`), dado por contexto
+  (`ui/campoDaProva.ts`: `CampoDaProvaCtx`, `useMetrosDoTee`, `metrosDoTee`, `teeDoCampo`); nas voltas
+  ganham os metros do próprio cartão. 9 buracos → a volta pelo buraco de saída; sem ele, sem metros.
+  USKids: a distância do escalão (o tee montado das jardas). Nada de contas de metros por tabela.
 - **Detalhe de torneio: um só componente, `TournamentDetail`**
   (`src/pages/fpg/TournamentDetail.tsx`) — FPG, Drive, MAJOR, França, Espanha,
   Global Junior, USKids (cada escalão) e a análise BJGT. Tem tudo (Inscrições,
