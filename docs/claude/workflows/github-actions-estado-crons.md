@@ -55,6 +55,7 @@ continuam autenticadas.
 | **`draw-inbox-email.yml`** | ⚠ secrets por criar | `scripts/draw-mail-inbox.js` | De hora a hora (:23) | Secrets: `DRAW_MAIL_USER` + `DRAW_MAIL_PASS` — **não existem** (21/10/2026): sem eles fica vermelho no run das 07 UTC e em runs manuais, aviso nos outros. |
 | **`ci.yml`** | ✅ Novo 2026-10-21 | `npm ci && npm test && npm run build` | push/PR que mexa em código | Ver «CI» abaixo. |
 | **`build-major-catalog.yml`** | ✅ | `scripts/build-major-catalog.js` | push nos ficheiros MAJOR | Ver "Catálogo + lazy load". |
+| **`build-pairings.yml`** | ✅ Novo 2026-12-20 | `scripts/pairings-build.js` | push em `uskids-draws.json`, `manuel-draws-overrides.json`, `cgss-draws-manual.json`, `pja-draws-manual.json` | Draws do Manuel (e dos seguidos) logo que chega um draw da consola USKids — antes só entravam na corrida seguinte da FPG. Publica por `push-generated.sh -f pairings`. |
 | **`scrape-miramar.yml`** | ✅ | `scripts/scrape-classif-node.js` (+ `enrich-intl-players.js`, `validate-data.js`) | só manual | Secret `DATAGOLF_SCORING_COOKIES` só de fallback. |
 
 ### ⚠ FCG (catgolf.com) — guarda anti-overwrite do scope (2026-08-17)
