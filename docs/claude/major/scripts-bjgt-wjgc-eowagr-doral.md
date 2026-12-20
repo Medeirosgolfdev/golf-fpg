@@ -40,6 +40,12 @@ inscritos com `juniorId` + `juniorIdNota` (a prova) — ex. Bogdanovs → `u6348
 `contest/{n}/contestant` de cada escalão (números no doc 04 da base, `bluegolf.md`). As Girls 14-15
 (#77) mostram a MESMA lista das Girls 16-18 (#69): no ficheiro ficam só em Girls 16-18. Quem sair
 fica, marcado como desistente (regra das listas copiadas à mão). Depois: `node scripts/build-major-catalog.js`.
+20/12/2026 (193 → 197): o browser da app recebe «Let's confirm you are human» (não se passa) — usar o Claude in
+Chrome no **Chrome Beta** («Browser 1»). Mais rápido que abrir cada escalão: na `contest/0`, o link «cartão» de cada
+linha traz o número do concurso (`contest/{n}/contestant/{id}/scorecard.htm`) e, com a coluna Division, dá o escalão —
+5 Boys 8-9, 9 Boys 12-13, 21 Girls 10-11, 29 Girls 8-9, 37 Girls 7&U, 53 Boys 14-15 e 16-18, 57 Boys 10-11,
+65 Girls 14-18 (→ Girls 16-18 no ficheiro), 73 Boys 7&U, 133 Girls 12-13. A saída do `javascript_tool` é cortada aos
+1 000 caracteres: comparar dentro da página (com a lista do ficheiro colada) e devolver só as diferenças.
 
 **Pill «WAGR» (08/12/2026, `395e153f`)** — `WAGR_DO_CATALOGO` no `build-major-catalog.js` liga
 À MÃO cada prova do catálogo aos eventos do `public/data/wagr/wagr-events-list.json` (a ligação
