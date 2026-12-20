@@ -20,7 +20,7 @@ import { MANUEL_FED } from "../constants/manuel";
 import { TournPName, TeeDot } from "./tournamentPrimitives";
 import type { PlayersDB } from "./tournamentPrimitives";
 import { EscPill, Pill } from "./PillBadge";
-import { birthCells, escDoAno, birthSortValue, compareBirth } from "./BirthCells";
+import { birthCells, escDoAno, birthSortValue, compareBirth, IdadeDoEscalaoCtx } from "./BirthCells";
 import { useFedCountries, useFedBirthdates, useFedGenders, useFedHcp } from "./InscricoesComponents";
 import { parseSubNumber, teeNameFor, type TeeRule } from "../utils/teeRegulation";
 import { ScorecardLeaderboard, type ScorecardRow } from "./ScorecardLeaderboard";
@@ -268,6 +268,8 @@ export default function AdmissionsTab({
   // cada um (20/12/2026, ela: «quero que apareça aqui as distâncias»). Com um tee único da
   // divisão (USKids: as jardas do escalão) a coluna aparece mesmo sem nome de tee.
   const campoProva = useContext(CampoDaProvaCtx);
+  // Escalão de uma só idade (USKids «Boys 12»): sem a coluna Idade.
+  const semIdade = useContext(IdadeDoEscalaoCtx) != null;
   const metrosDoTee = useMetrosDoTee();
   const teeDaDivisao = corDoTeeDaDivisao(campoProva);
 
@@ -489,7 +491,7 @@ export default function AdmissionsTab({
             {/* Nasc. + Idade como no Draw e no Resumo (BirthCells, colunas próprias). */}
             {!hide.nasc && <>
             <td className="lb-esc" title={nasc.tip}>{nasc.nasc}</td>
-            <td className="lb-esc" title={nasc.tip}>{nasc.idade}</td>
+            {!semIdade && <td className="lb-esc" title={nasc.tip}>{nasc.idade}</td>}
             </>}
             {/* Chaves virtuais (`kids:`/`intl:`) sao ids internos derivados do
                 nome — mostrar "–", que e a informacao verdadeira: sem federado.
@@ -586,7 +588,7 @@ export default function AdmissionsTab({
       {!hide.esc && <SortableHdr k="esc"    sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">ESC.</SortableHdr>}
       {!hide.nasc && <>
       <SortableHdr k="nasc"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Nasc.</SortableHdr>
-      <SortableHdr k="idade"  sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Idade</SortableHdr>
+      {!semIdade && <SortableHdr k="idade"  sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Idade</SortableHdr>}
       </>}
       {!hide.fed && <SortableHdr k="fed"    sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-fed">FED</SortableHdr>}
       <SortableHdr k="clube"  sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-club">Clube</SortableHdr>

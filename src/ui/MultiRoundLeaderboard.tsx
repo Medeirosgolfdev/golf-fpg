@@ -2,7 +2,7 @@
 import { MultiRoundRow, PlayerFilter, EMPTY_FILTER, ExtraColumn } from "./multiRoundTypes";
 import { useCompareSelection } from "./useCompareSelection";
 import { fmtHcp, medal, birthYearOf, ageAtDate, todayIso } from "../utils/format";
-import { birthCells, birthFieldsOf, pillDoAno } from "./BirthCells";
+import { birthCells, birthFieldsOf, pillDoAno, IdadeDoEscalaoCtx } from "./BirthCells";
 import BirthPill from "./BirthPill";
 import { RowsFilterBar, filterRows, buildSexByName } from "./PlayerFilterBar";
 import { flag as flagOf, nomePais, normCountry } from "../utils/flagUtils";
@@ -46,7 +46,7 @@ import SortableHdr from "../ui/SortableHdr";
  * Colunas extra (evolução, etc.) via `extraColumns` render prop.
  * Datas nas rondas via `roundDates`.
  */
-import React, { useState, useMemo } from "react";
+import React, { useContext, useState, useMemo } from "react";
 import {
   fmtTP,
   TeeDot,
@@ -188,7 +188,9 @@ export function MultiRoundLeaderboard({
   const showHcp = wantHcp && hasAnyHcp;
   const showTee = wantTee && hasAnyTee;
   const showBirthYear = wantBirthYear && hasAnyDob;
-  const showAge = wantAge && hasAnyDob;
+  // Escalão de uma só idade (USKids «Boys 12»): a Idade seria a mesma em todas as linhas.
+  const idadeDoEscalao = useContext(IdadeDoEscalaoCtx);
+  const showAge = wantAge && hasAnyDob && idadeDoEscalao == null;
   const showRoundStats = wantRoundStats && (hasAnySD || hasAnyRoundHoleStats);
   // ±Par só quando alguém o tem (fontes sem par — WAGR — não mostram uma coluna de traços).
   const showToPar = wantToPar && rows.some(r => r.toPar != null);

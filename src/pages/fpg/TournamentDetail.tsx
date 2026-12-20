@@ -55,7 +55,9 @@ import { crossApuradosInscritos } from "../../data/drive/driveCircuitData";
 import type { FpgAdmissions } from "../../data/nacional2026Loader";
 import ExtLink from "../../ui/ExternalLink";
 import TabRow from "../../ui/TabRow";
-import { useCampoTabs, manuelTeeNaProva, provaComInscritos, CampoDoCircuito, TeesDaProvaPills } from "./fpgCourseTab";
+import { useCampoTabs, manuelTeeNaProva, provaComInscritos, CampoDoCircuito, TeesDaProvaPills, ProvaDoCircuito } from "./fpgCourseTab";
+import { IdadeDoEscalaoCtx } from "../../ui/BirthCells";
+import { idadeDoEscalao } from "../../data/model/escalao";
 import { CampoDaProvaCtx, type CampoDaProva } from "../../ui/campoDaProva";
 import ScoutProva from "../../ui/circuit/ScoutProva";
 import { currentField } from "./repeatersModel";
@@ -177,6 +179,9 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
   const buracosDaProva = tournament.holes ?? (tournament.series === "challenge" ? 9 : null);
   const campoDaProvaCtx = useMemo((): CampoDaProva | null =>
     (campoAchado ? { ...campoAchado, buracos: buracosDaProva } : null), [campoAchado, buracosDaProva]);
+  // Escalão de uma só idade (USKids «Boys 12»): as tabelas não mostram a coluna Idade.
+  const provaDoCircuito = useContext(ProvaDoCircuito);
+  const idadeUnica = idadeDoEscalao(tournament.escalao || provaDoCircuito?.escalao);
   const isMulti = (tournament.rounds || 1) > 1 && tournament.players.some(p => (p.roundScores?.length ?? 0) > 1);
   const nRounds = tournament.rounds || 1;
   const hasAnyRounds = (tournament.players?.length ?? 0) > 0;
@@ -540,6 +545,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
 
   return (
     <CampoDaProvaCtx.Provider value={campoDaProvaCtx}>
+    <IdadeDoEscalaoCtx.Provider value={idadeUnica}>
     <div>
       {/* Cabeçalho — escondido quando o parent já desenha um header próprio
           (ex: o CircuitShell da página MAJOR, que mostra o nome do torneio +
@@ -820,6 +826,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
         return null;
       })()}
     </div>
+    </IdadeDoEscalaoCtx.Provider>
     </CampoDaProvaCtx.Provider>
   );
 }

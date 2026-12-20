@@ -11,7 +11,7 @@
  * Usa `useSort` + `SortableHdr` nas colunas custom.
  */
 
-import { birthCells, pillDoAno, birthSortValue, compareBirth } from "./BirthCells";
+import { birthCells, pillDoAno, birthSortValue, compareBirth, IdadeDoEscalaoCtx } from "./BirthCells";
 import { Fragment, useContext, useMemo, useState } from "react";
 import type { FpgDraw, FpgAdmissions } from "../data/nacional2026Loader";
 import { isManuel } from "../constants/manuel";
@@ -187,6 +187,8 @@ export default function DrawTab({
   // Sem tee pelo regulamento, o tee único da divisão (USKids: o do escalão), que dá a
   // distância a todo o draw (20/12/2026).
   const campoProva = useContext(CampoDaProvaCtx);
+  // Escalão de uma só idade (USKids «Boys 12»): sem a coluna Idade.
+  const semIdade = useContext(IdadeDoEscalaoCtx) != null;
   const teeName = teeNameFor(tournamentEscalao, tournamentSex) ?? corDoTeeDaDivisao(campoProva);
   const { sortKey, sortDir, toggleSort } = useSort<SortKey>("pos", "asc", { om: "desc" });
 
@@ -694,7 +696,7 @@ export default function DrawTab({
                 ...("birthYearEstMax" in p ? { birthYearEstMax: p.birthYearEstMax } : {}), estNote: p.estNote, idadeLida: p.idadeLida }, effDate);
               return <>
                 <td className={"lb-esc" + bt} title={bc.tip}>{bc.nasc}</td>
-                <td className={"lb-esc" + bt} title={bc.tip}>{age != null && !p.dob && p.dobShown == null ? <BirthPill {...pillDoAno(p.dobYear, effDate)}>~{age}a</BirthPill> : bc.idade}</td>
+                {!semIdade && <td className={"lb-esc" + bt} title={bc.tip}>{age != null && !p.dob && p.dobShown == null ? <BirthPill {...pillDoAno(p.dobYear, effDate)}>~{age}a</BirthPill> : bc.idade}</td>}
               </>;
             })()}
             {!hc.fed && <td className={"lb-fed" + bt}>{displayFed(p.fed) || "–"}</td>}
@@ -732,7 +734,7 @@ export default function DrawTab({
         ),
       };
     });
-  }, [visibleSorted, playersDB, teeName, effDate, sortKey, hc.esc, hc.fed, hc.clube, hideHcp, semTee, semNasc, showHole, prevVisiveis]);
+  }, [visibleSorted, playersDB, teeName, effDate, sortKey, hc.esc, hc.fed, hc.clube, hideHcp, semTee, semNasc, semIdade, showHole, prevVisiveis]);
 
   if (draw.error) {
     return <div className="detail-toolbar u-p-16px">
@@ -763,7 +765,7 @@ export default function DrawTab({
       {/* Ordem e aspecto das colunas = Resumo: ESC. · Nasc. · Idade · FED · Clube · HCP · TEE */}
       {!hc.esc && <SortableHdr k="esc"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">ESC.</SortableHdr>}
       {!semNasc && <SortableHdr k="nasc"  sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Nasc.</SortableHdr>}
-      {!semNasc && <SortableHdr k="idade" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Idade</SortableHdr>}
+      {!semNasc && !semIdade && <SortableHdr k="idade" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-esc">Idade</SortableHdr>}
       {!hc.fed && <SortableHdr k="fed"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-fed">FED</SortableHdr>}
       {!hc.clube && <SortableHdr k="clube" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-club">{clubLabel ? clubLabel.charAt(0) + clubLabel.slice(1).toLowerCase() : "Clube"}</SortableHdr>}
       {!hideHcp && <SortableHdr k="hcp"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-hcp">HCP</SortableHdr>}

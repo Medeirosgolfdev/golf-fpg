@@ -7,10 +7,14 @@
  * Valor lido → pílula com a cor do escalão à data da prova (BirthPill, 02/11/2026).
  * Estimativa → itálico vermelho (.est-value), com a nota no tooltip.
  */
-import type { ReactNode } from "react";
+import { createContext, type ReactNode } from "react";
 import BirthPill from "./BirthPill";
 import { ageAtDate, anoEscalao, dateParts, escalaoAtDate, fmtDatePt } from "../utils/format";
 import { MUTED } from "./tableCells";
+
+/** A idade que o escalão aberto já diz (`idadeDoEscalao`; USKids «Boys 12» → 12), dada pelo
+ *  TournamentDetail. Com ela as tabelas da prova não mostram a coluna Idade (o Nasc. fica). */
+export const IdadeDoEscalaoCtx = createContext<number | null>(null);
 
 export interface BirthInfo {
   /** Data de nascimento ISO (ou só o ano em `birthYear`). */

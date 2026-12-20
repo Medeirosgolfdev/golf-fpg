@@ -171,3 +171,12 @@ export function sortEscaloes(list: string[]): string[] {
 export function escalaoFilterOptions(names: readonly (string | null | undefined)[], source?: EscalaoSource): string[] {
   return sortEscaloes([...new Set(names.flatMap((n) => escaloesCanon(n, source)))]);
 }
+
+/** A idade que o NOME do escalão já diz — os escalões de uma só idade da USKids («Boys 12»,
+ *  «Girls 9», «12 Years»); null nos de várias («Boys 13-14», «6 & Under») e nos «Sub N» da
+ *  FPG. Com ela a coluna Idade sai das tabelas da prova: seria 12 em todas as linhas
+ *  (20/12/2026, ela: «num escalão que se chama 12 years é só estúpido ter a idade deles»). */
+export function idadeDoEscalao(nome: string | null | undefined): number | null {
+  const m = /^(?:boys|girls)?\s*(\d{1,2})\s*(?:years?(?:\s*old)?|anos)?$/i.exec((nome ?? "").trim());
+  return m ? +m[1] : null;
+}

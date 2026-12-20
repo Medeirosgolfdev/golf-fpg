@@ -6,8 +6,8 @@
  *
  * Columns: ESC · FED · CLUBE · HCP · TEE · Tot · ± · SD · 🐦 · Par · ■
  */
-import { birthCells } from "./BirthCells";
-import { useState, useMemo } from "react";
+import { birthCells, IdadeDoEscalaoCtx } from "./BirthCells";
+import { useContext, useState, useMemo } from "react";
 import { normLoose } from "../utils/normName";
 import type { EscLookup } from "../utils/playerUtils";
 import type { Player, Tournament, ScorecardOptions, PlayerFilter, SDResult } from "../data/fpgTypes";
@@ -124,7 +124,9 @@ export function ScorecardLB({
   // (leitura partilhada com o Resumo — utils/clubePais)
   const clubesSaoPaises = clubesDaProvaSaoPaises(tournament.players);
   const hideClub_ = (options?.hideClub ?? false) || !temOutros((p) => !!p.club) || clubesSaoPaises;
-  const showAge_ = options?.showAge ?? false;
+  // Escalão de uma só idade (USKids «Boys 12»): sem a coluna Idade, que seria igual em todas.
+  const idadeDoEscalao = useContext(IdadeDoEscalaoCtx);
+  const showAge_ = (options?.showAge ?? false) && idadeDoEscalao == null;
   const showClass_ = options?.showClass ?? false;
   // Idade do jogador — o mesmo componente do Draw e das Inscrições (BirthCells).
   // Nas voltas não há coluna Nasc. (a idade chega — 16/10/2026); a data fica no tooltip.
