@@ -760553,14 +760553,14 @@
       "date": "2027-01-04",
       "campo": "Vilamoura - Millennium",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 24 jogadores (17 rapazes, 7 raparigas) + 10 reservados «PJT». Entram Casey Coombes (Ireland, 4.3), Oliver Newman (United Kingdom, 0.3) e Sebastião Sardinha Saraiva (46195, Miramar, 2010, 3.8 = FPG). Saem Oliver Gorbunov (28.6) e Sandra Liis Ränk (37.4) — os dois acima do HI máximo dos Termos (18,0), por isso ficam em `admissions.saidos` e não como desinscritos (o PJT não diz porquê; a Lumia Saat 18.3 e a Gloria Veskimeister 21.3, também acima, continuam na lista). Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 25 jogadores (18 rapazes, 7 raparigas) + 10 reservados «PJT». Entra José Miguel Franco de Sousa (40112, Estoril, 2006, +1.8 = FPG); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 28 linhas = 27 jogadores (20 rapazes, 7 raparigas) + 10 reservados «PJT» — o Hugo Erik Pääsuke está duas vezes («Estonia» e «Estonian», 12.3) e fica uma vez só. Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5; a FPG não lhe dá handicap — o mesmo federado do Morgado de 04/12) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7 na lista, a FPG não lhe dá handicap; único com este nome na federação, britânico e do clube de Vilamoura, como na lista); ninguém saiu. Relida a 19/12/2026: 23. Entram Gabriel Beaudet (France, -3.6); Guilherme Grabner Moreira (Portugal, -2.1, 42205 Oporto); Rafael Amiel (France, -3.5).",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-millennium-junior-classic), actualizado a 02/12/2026 10:53:27 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Millennium_International_Junior_Classic_Entry_List.pdf): 23 jogadores (15 rapazes, 8 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Millennium Vilamoura Golf Course, 4–6/01/2027 (treino a 3/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 rapazes + 37 raparigas) + 10 wild cards, por handicap; inscrições até 15/12 às 18:00. Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Acima de 18,0 (o HI máximo mais alto dos Termos) a 02/12: Oliver Gorbunov 28,6; raparigas Lumia Saat 18,3, Gloria Veskimeister 21,3 e Sandra Liis Ränk 37,4. O mesmo PDF descarregado às 10:50:55 tinha a mesma lista. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 24 jogadores (17 rapazes, 7 raparigas) + 10 reservados «PJT». Entram Casey Coombes (Ireland, 4.3), Oliver Newman (United Kingdom, 0.3) e Sebastião Sardinha Saraiva (46195, Miramar, 2010, 3.8 = FPG). Saem Oliver Gorbunov (28.6) e Sandra Liis Ränk (37.4) — os dois acima do HI máximo dos Termos (18,0), por isso ficam em `admissions.saidos` e não como desinscritos (o PJT não diz porquê; a Lumia Saat 18.3 e a Gloria Veskimeister 21.3, também acima, continuam na lista). Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 25 jogadores (18 rapazes, 7 raparigas) + 10 reservados «PJT». Entra José Miguel Franco de Sousa (40112, Estoril, 2006, +1.8 = FPG); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 28 linhas = 27 jogadores (20 rapazes, 7 raparigas) + 10 reservados «PJT» — o Hugo Erik Pääsuke está duas vezes («Estonia» e «Estonian», 12.3) e fica uma vez só. Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5; a FPG não lhe dá handicap — o mesmo federado do Morgado de 04/12) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7 na lista, a FPG não lhe dá handicap; único com este nome na federação, britânico e do clube de Vilamoura, como na lista); ninguém saiu. Relida a 19/12/2026: 23. Entram Gabriel Beaudet (France, -3.6); Guilherme Grabner Moreira (Portugal, -2.1, 42205 Oporto); Rafael Amiel (France, -3.5). Relida a 20/12/2026 (lista gerada às 04:08 UTC): 25. Entram Afonso Oliveira (Portugal, -2.4 = plus 2,4; 40452 Afonso Rui Oliveira, Aroeira, 2007 — o mesmo do Quinta do Lago Junior Open) e Francisco Reis (Portugal, 0.6; 40534, Vilamoura, 2010; a FPG dá 0,9 — fica o da lista); ninguém saiu.",
       "admissions": {
         "name": "Millennium International Junior Classic 2027 - Rapazes",
         "date": "2027-01-04",
         "status": "Entry List do Portugal Junior Tour de 19/12/2026 · 32 jogadores + 10 lugares reservados · inscrições até 15/12 às 18:00",
-        "totalInscritos": 23,
+        "totalInscritos": 25,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 19/12/2026 15:08 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 20/12/2026 04:08 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
@@ -760843,6 +760843,32 @@
             "status": "confirmed",
             "country": "France",
             "sex": "M"
+          },
+          {
+            "pos": 24,
+            "fed": "40452",
+            "nome": "Afonso Oliveira",
+            "clube": "Aroeira",
+            "hcp": -2.4,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Portugal",
+            "dob": "2007-03-30",
+            "sex": "M"
+          },
+          {
+            "pos": 25,
+            "fed": "40534",
+            "nome": "Francisco Reis",
+            "clube": "Vilamoura, C. G",
+            "hcp": 0.6,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Portugal",
+            "dob": "2010-06-16",
+            "sex": "M"
           }
         ],
         "saidos": [
@@ -761008,14 +761034,14 @@
       "date": "2027-01-09",
       "campo": "Vilamoura - Laguna",
       "_manual": true,
-      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 12 jogadores (10 rapazes, 2 raparigas) + 10 reservados «PJT»; entra Casey Coombes (Ireland, 4.3) — inscrição tardia (o prazo era 01/12); ninguém saiu. Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 14 jogadores (11 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Gabriel Costa (53838, Amendoeira, 2015, 12.0 = FPG) e Nora Linda Pääsuke (Estonia, 17.8) — inscrições tardias (o prazo era 01/12); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 17 jogadores (14 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5), Kristofers Ventinieks (Latvia, 3.6; já no Millennium) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7) — inscrições tardias (o prazo era 01/12); ninguém saiu. Relida a 15/12/2026 pela função do site do PJT (lista gerada às 02:57 UTC): os mesmos 14 + 3; corrigido o HCP do Hart Oskar Aoveer (3.9 → plus 3,9: a lista dá -3.9, como no Millennium).",
+      "_note": "tcode PROVISÓRIO: prova do Portugal Junior Tour (Series 2 — January), não da FPG; clube 966 = o código que a FPG dá às provas PTTOUR (Morgado Open, Palmares Open I-III, Vilamoura Pinhal Open, Millennium Open, Optilink Tour Championship). Lido do PDF «Entry List» do PJT (portugaljuniortour.pt/events/international-laguna-junior-classic), actualizado a 02/12/2026 10:51:35 (Lisboa), que a Mariana descarregou a 02/12/2026 (OneDrive/Golfe/Arquivo_GOLF/2027/2026-12-02_Laguna_International_Junior_Classic_Entry_List.pdf): 11 jogadores (9 rapazes, 2 raparigas) + 10 lugares reservados «PJT» sem nome. O PDF só traz nome, HCP e país, por sexo («+» = plus, gravado negativo); sem categorias por idade. País = o do PDF («Estonian» → Estonia, «Latvian» → Latvia). Federados FPG ligados por nome + handicap. Sem regra de tees (os Termos não dizem as marcas). Actualizar = reler o PDF novo e regravar `admissions.players`; quem sai fica com `status: \"desistente\"` e `desinscritoEm` (regra das listas manuais) — menos quem sair por passar o HI máximo dos Termos, que não é desinscrição. Termos (página do PJT, lidos a 02/12/2026): Laguna Vilamoura Golf Course, 9–11/01/2027 (treino a 8/01), WAGR, 54 buracos (3 × 18) sem cut; até 23 anos — Overall dos 15 aos 23 (WAGR, HI máx. 10,0) e Sub-14 à parte (só EGR, HI máx. 18,0, pode jogar-se em Maximum Score); prémios: vencedor Overall e 1.º/2.º Sub-23, Sub-18, Sub-16 e Sub-14, por sexo; campo de 84 (37 + 37) + 10 wild cards, por handicap; inscrições até 01/12 às 18:00 (as tardias só com aprovação da Comissão, sem tirar o lugar a quem já está). Só o Isaac Chin é federado (58534, Vilamoura, 2011, 2,8 = FPG). Neste PDF o Kaur-Mattias Kuuskme (0.6) e o Hart Oskar Aoveer (3.9) vêm SEM «+», e no do Millennium do mesmo dia vêm com «+» (+0.6, +3.9) — fica o que cada PDF diz. Actualizada a 09/12/2026 pela Entry List da página da prova no PJT (gerada às 18:45, os mesmos dados do PDF): 12 jogadores (10 rapazes, 2 raparigas) + 10 reservados «PJT»; entra Casey Coombes (Ireland, 4.3) — inscrição tardia (o prazo era 01/12); ninguém saiu. Actualizada a 10/12/2026 (Entry List da página da prova, gerada às 11:43): 14 jogadores (11 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Gabriel Costa (53838, Amendoeira, 2015, 12.0 = FPG) e Nora Linda Pääsuke (Estonia, 17.8) — inscrições tardias (o prazo era 01/12); ninguém saiu. Actualizada a 11/12/2026 (Entry List da página da prova, gerada às 20:29): 17 jogadores (14 rapazes, 3 raparigas) + 10 reservados «PJT». Entram Domeniks Tralmaks (61264, Espiche, Letónia, 2009-11-21; -0.5 na lista = plus 0,5), Kristofers Ventinieks (Latvia, 3.6; já no Millennium) e Hunter Armstrong (61361, Vilamoura, United Kingdom, 2012-04-23; 5.7) — inscrições tardias (o prazo era 01/12); ninguém saiu. Relida a 15/12/2026 pela função do site do PJT (lista gerada às 02:57 UTC): os mesmos 14 + 3; corrigido o HCP do Hart Oskar Aoveer (3.9 → plus 3,9: a lista dá -3.9, como no Millennium). Relida a 20/12/2026 (lista gerada às 04:08 UTC): 16. Entram Martim Pinto Johansen (a lista escreve «Martin»; Portugal, -1.7 = plus 1,7 = FPG; 40115, Vilamoura, 2010 — o mesmo do Morgado de 04/12) e Sebastian Aigner (Austria, -2.4 = plus 2,4; sem federado; ficha do Kids 2 gE77995933); ninguém saiu.",
       "admissions": {
         "name": "Laguna International Junior Classic 2027 - Rapazes",
         "date": "2027-01-09",
         "status": "Entry List do Portugal Junior Tour de 19/12/2026 · 17 jogadores + 10 lugares reservados · inscrições até 01/12 às 18:00",
-        "totalInscritos": 14,
+        "totalInscritos": 16,
         "reservas": 0,
-        "_source": "Entry List do Portugal Junior Tour, 19/12/2026 15:08 (lida na página da prova; manual)",
+        "_source": "Entry List do Portugal Junior Tour, 20/12/2026 04:08 (lida na página da prova; manual)",
         "players": [
           {
             "pos": 1,
@@ -761187,6 +761213,31 @@
             "dataInscricao": null,
             "status": "confirmed",
             "country": "Estonia",
+            "sex": "M"
+          },
+          {
+            "pos": 15,
+            "fed": "40115",
+            "nome": "Martim Pinto Johansen",
+            "clube": "Vilamoura, C. G",
+            "hcp": -1.7,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Portugal",
+            "dob": "2010-05-23",
+            "sex": "M"
+          },
+          {
+            "pos": 16,
+            "fed": null,
+            "nome": "Sebastian Aigner",
+            "clube": null,
+            "hcp": -2.4,
+            "vac": null,
+            "dataInscricao": null,
+            "status": "confirmed",
+            "country": "Austria",
             "sex": "M"
           }
         ]
