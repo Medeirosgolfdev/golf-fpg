@@ -41,6 +41,7 @@ import { useRepetentes } from "../hooks/useRepetentes";
 import { SoQuemJogaCtx, naoVaiJogar } from "./circuit/soQuemJoga";
 import { somaDe } from "../utils/mathUtils";
 import { CampoDaProvaCtx, useMetrosDoTee, corDoTeeDaDivisao } from "./campoDaProva";
+import { RatingDoCampo } from "./InfoLine";
 import type { EdicoesDaProva, FichaDoJogador, Participacao } from "./circuit/repetentes";
 
 interface Props {
@@ -581,6 +582,8 @@ export default function AdmissionsTab({
   const recentes = players.filter(p => p.status !== "desistente" && isNovo(p));
   const nRepetentes = players.filter(p => p.status !== "desistente" && partsOf.has(scoutKey(p))).length;
   const nPost = hidePostCols ? 0 : 3 - (hide.vac ? 1 : 0) - (hide.registo ? 1 : 0);
+  // Os tees de quem joga (para o CR/Slope da linha de resumo).
+  const teesDasLinhas = enriched.filter(p => p.status !== "desistente").map(p => ({ teeName: p._teeDot, sexo: p._sex }));
 
   const prefixHeaderCells = (
     <>
@@ -621,6 +624,7 @@ export default function AdmissionsTab({
           ? <span>{filtered.length !== players.length ? `${filtered.length}/${players.length}` : players.length} convocados · {confirmedCount} inscritos{reservasCount > 0 && ` · ${reservasCount} por inscrever`}{desistentesCount > 0 && ` · ${desistentesCount} desinscreveram-se`}</span>
           : <span>{filtered.length !== players.length ? `${filtered.length}/${players.length}` : players.length} jog · {confirmedCount} confirmados{reservasCount > 0 && (reservaLabel ? ` · ${reservasCount} em ${reservaLabel}` : ` · ${reservasCount} pendentes`)}{desistentesCount > 0 && ` · ${desistentesCount} desinscreveram-se`}</span>}
         {effDate && <span>· início {fmtDatePt(effDate)}</span>}
+        <RatingDoCampo sep tees={teesDasLinhas} />
         {nRepetentes > 0 && <span title="Inscritos (sem os que se desinscreveram) que já jogaram uma edição anterior desta prova, em qualquer escalão — coluna «Edições ant.»">· {nRepetentes} {nRepetentes === 1 ? "já jogou uma edição anterior" : "já jogaram edições anteriores"}</span>}
         {admissions.status && <span className={`chip${/fechad/i.test(admissions.status) ? " chip-fechado" : ""}`} title="Estado FPG">{admissions.status}</span>}
         {infoExtra}

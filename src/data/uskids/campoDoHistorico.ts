@@ -274,7 +274,14 @@ function buildCourseTee(
     sex: matchedTee?.sex ?? "U",
     teeName,
     scorecardMeta: matchedTee?.scorecardMeta,
-    ratings: { holes18: { par: parTotal || null, slopeRating: slope, courseRating: cr } },
+    // CR/Slope não publicados ficam marcados «estimado» (20/12/2026: o tee montado perdia a
+    // marca do tee USKids da lista — ratingsEstimados.ts — e o «⛳ O campo» dava-os por oficiais).
+    ratings: { holes18: {
+      par: parTotal || null, slopeRating: slope, courseRating: cr,
+      ...(ratingApprox
+        ? { estimado: "interpolados pela distância entre os tees do campo com rating oficial; a USKids não publicou o rating" }
+        : matchedTee?.ratings?.holes18?.estimado ? { estimado: matchedTee.ratings.holes18.estimado } : {}),
+    } },
     holes,
     distances: {
       total: totalDist > 0 ? totalDist : null,

@@ -10,8 +10,9 @@
  *     («123 classif.», «Par 144», «Média 184,0 (+40,0)»);
  *   <TeeDistances> a distância por tee, com o quadradinho da cor do tee.
  */
-import React from "react";
+import React, { useContext } from "react";
 import TeeSwatch from "./TeeSwatch";
+import { CampoDaProvaCtx, ratingsDaProva } from "./campoDaProva";
 
 export function InfoItem({ v, l, pre, title, muted }: {
   /** Valor (a carregado). */
@@ -72,5 +73,39 @@ export function RatingFontes({ list }: { list?: { fonte: string; cr: string; slo
     <InfoGroup>
       {list.map((f) => <InfoItem key={f.fonte} pre={f.fonte} v={f.slope ? `${f.cr} / ${f.slope}` : f.cr} title={f.title} />)}
     </InfoGroup>
+  );
+}
+
+/** Par, CR e Slope do campo da prova aberta (CampoDaProvaCtx), na linha de resumo das
+ *  Inscrições e do Draw — as voltas já os têm no cabeçalho (20/12/2026, Mariana: «onde
+ *  estão o CR e o Slope do campo?»). Um tee → «Par 72 · CR 67.5 · Slope 118»; vários →
+ *  por tee, com a cor. Não publicados → «(estimados)», com a origem no title. */
+export function RatingDoCampo({ tees, sep }: { tees: { teeName?: string | null; sexo?: string | null }[]; sep?: boolean }) {
+  const lista = ratingsDaProva(useContext(CampoDaProvaCtx), tees);
+  if (!lista.length) return null;
+  const est = lista.find((r) => r.estimado)?.estimado;
+  const estL = est ? "(estimados)" : undefined;
+  const estT = est ? `Estimados — ${est}` : undefined;
+  return (
+    <>
+      {sep && <span className="info-sep">·</span>}
+      {lista.length === 1 ? (
+        <InfoGroup>
+          {lista[0].par != null && <InfoItem pre="Par" v={lista[0].par} />}
+          <InfoItem pre="CR" v={lista[0].cr.toFixed(1)} />
+          <InfoItem pre="Slope" v={lista[0].slope} l={estL} title={estT} />
+        </InfoGroup>
+      ) : (
+        <InfoGroup>
+          {lista.map((r) => (
+            <span key={`${r.tee}|${r.cr}|${r.slope}`} className="info-it u-gap-3px" title={r.tee ?? undefined}>
+              {r.tee && <TeeSwatch tee={r.tee} />}<span className="info-l">CR</span><b className="info-v">{r.cr.toFixed(1)}</b>
+              <span className="info-l">Slope</span><b className="info-v">{r.slope}</b>
+            </span>
+          ))}
+          {estL && <InfoItem l={estL} title={estT} />}
+        </InfoGroup>
+      )}
+    </>
   );
 }

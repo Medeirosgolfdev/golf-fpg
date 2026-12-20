@@ -65,3 +65,40 @@ export function useMetrosDoTee(): MetrosDoTee {
     return metrosDoTee(teeDoCampo(c.course, teeName, sx), buracos ?? c.buracos, inicio);
   }, [c]);
 }
+
+/** CR, Slope e par de um tee da prova (o que a linha de informação das tabelas mostra). */
+export interface RatingDaProva { tee: string | null; cr: number; slope: number; par: number | null; estimado?: string }
+
+/** O rating dos tees jogados na prova aberta (20/12/2026, Mariana: «onde estão o CR e o
+ *  Slope do campo? … a USKids não partilhou ainda, por isso mesmo os do campo»): o tee da
+ *  divisão, ou os tees que aparecem nas linhas (nome + sexo), sem repetir. Só com CR e
+ *  Slope; um tee sem rating fica de fora. Voltas de 9 sem tee da divisão → nada (cada
+ *  jogador pode ter saído de um nove diferente). */
+export function ratingsDaProva(c: CampoDaProva | null, tees: { teeName?: string | null; sexo?: string | null }[]): RatingDaProva[] {
+  if (!c) return [];
+  const doTee = (t: Tee | null | undefined, nome: string | null): RatingDaProva | null => {
+    const r = t?.ratings?.holes18;
+    if (!r || r.courseRating == null || r.slopeRating == null) return null;
+    return { tee: nome, cr: r.courseRating, slope: r.slopeRating, par: r.par ?? null, ...(r.estimado ? { estimado: r.estimado } : {}) };
+  };
+  if (c.tee) {
+    const r = doTee(c.tee, corDoTeeDaDivisao(c) ?? null);
+    return r ? [r] : [];
+  }
+  if (c.buracos === 9) return [];
+  const vistos = new Map<string, RatingDaProva>();
+  for (const { teeName, sexo } of tees) {
+    if (!teeName) continue;
+    const sx = sexo === "M" || sexo === "F" ? sexo : null;
+    // Sem o sexo, um tee com ratings diferentes para M e F não se adivinha (fica de fora).
+    if (!sx) {
+      const doNome = c.course.master.tees.filter((x) => norm(x.teeName) === norm(teeName));
+      if (new Set(doNome.map((x) => `${x.ratings?.holes18?.courseRating}|${x.ratings?.holes18?.slopeRating}`)).size > 1) continue;
+    }
+    const r = doTee(teeDoCampo(c.course, teeName, sx), teeName);
+    if (!r) continue;
+    const k = `${norm(teeName)}|${r.cr}|${r.slope}`;
+    if (!vistos.has(k)) vistos.set(k, r);
+  }
+  return [...vistos.values()];
+}

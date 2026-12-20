@@ -19,7 +19,7 @@ import { TournPName, TeeDot } from "./tournamentPrimitives";
 import type { PlayersDB } from "./tournamentPrimitives";
 import { EscPill } from "./PillBadge";
 import BirthPill from "./BirthPill";
-import { useFedBirthdates, useFedHcp } from "./InscricoesComponents";
+import { useFedBirthdates, useFedGenders, useFedHcp } from "./InscricoesComponents";
 import { useKidsDob } from "../hooks/useKidsDob";
 import { kidsAcrescento, kidsDobLida } from "../data/kidsDob";
 import { norm, fmtHcp, ageAtDate, escalaoAtDate, fmtDatePt, fmtToPar } from "../utils/format";
@@ -41,6 +41,7 @@ import ExtLink from "./ExternalLink";
 import TabRow from "./TabRow";
 import { MUTED } from "./tableCells";
 import { CampoDaProvaCtx, corDoTeeDaDivisao } from "./campoDaProva";
+import { RatingDoCampo } from "./InfoLine";
 import { somaDe } from "../utils/mathUtils";
 
 interface Props {
@@ -190,6 +191,7 @@ export default function DrawTab({
   // Escalão de uma só idade (USKids «Boys 12»): sem a coluna Idade.
   const semIdade = useContext(IdadeDoEscalaoCtx) != null;
   const teeName = teeNameFor(tournamentEscalao, tournamentSex) ?? corDoTeeDaDivisao(campoProva);
+  const fedGenders = useFedGenders();
   const { sortKey, sortDir, toggleSort } = useSort<SortKey>("pos", "asc", { om: "desc" });
 
   // Snapshot temporal de HCP — HCP do evento, capturado das admissões.
@@ -794,12 +796,18 @@ export default function DrawTab({
   // mesmo com groups populados. Mostra-se um banner de aviso antes da tabela e
   // marca-se " (estimado)" no título da toolbar.
   const isEstimated = !!draw.note && (draw.groups?.length ?? 0) > 0;
+  // Os tees de quem joga, com o sexo (o CR/Slope de um tee muda de M para F).
+  const teesDasLinhas = flat.filter((p) => !p.otherDivision).map((p) => ({
+    teeName: p.tee || teeName,
+    sexo: tournamentSex ?? (p.fed ? fedGenders.get(p.fed) ?? (playersDB?.[p.fed] as { sex?: string } | undefined)?.sex : undefined),
+  }));
   const filterBar = (
     <>
       {/* Linha de resumo no formato do scorecard: «N jog · N grupos · data». */}
       <div className="lb-info-line flex-wrap u-d-flex u-gap-4px u-ai-baseline">
         <span>{visibleOwn !== total ? `${visibleOwn}/${total}` : total} jog{nOther ? ` (+${nOther} de outro escalão)` : ""} · {(draw.groups || []).length} grupos{roundNum ? ` · R${roundNum}` : ""}{isEstimated ? " (estimado)" : ""}</span>
         {draw.date && <span>· {fmtDatePt(draw.date)}</span>}
+        <RatingDoCampo sep tees={teesDasLinhas} />
         {fpgUrl && (
           <ExtLink href={fpgUrl}
             className="ml-auto fs-11 u-c-chart-2 u-ml-auto">
