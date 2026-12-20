@@ -27,3 +27,15 @@ export function passaJanelaFuturos(dateStart: string | null | undefined, limite:
   if (!limite || !dateStart) return true;
   return dateStart.slice(0, 10) <= limite;
 }
+
+/** O próximo a jogar (`abrirPorOmissao: "proximo"`): numa lista do mais recente para o
+ *  mais antigo, o último cuja data (`chave`: o fim, senão o início, AAAAMMDD) ainda não
+ *  passou — a decorrer ou o mais próximo por jogar. Nenhum → undefined. */
+export function proximoAJogar<T>(desc: T[], hoje: string, chave: (e: T) => string): T | undefined {
+  let prox: T | undefined;
+  for (const e of desc) {
+    if (chave(e) >= hoje) prox = e;
+    else break;
+  }
+  return prox;
+}

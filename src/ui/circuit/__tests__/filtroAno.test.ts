@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { passaFiltroAno, passaJanelaFuturos } from "../filtroAno";
+import { passaFiltroAno, passaJanelaFuturos, proximoAJogar } from "../filtroAno";
 import { fimDoMesSeguinte } from "../../../utils/dias";
 import { FPG_CONFIG } from "../../../pages/fpg/fpgCircuitData";
 
@@ -39,5 +39,24 @@ describe("janela das futuras (até ao fim do mês seguinte)", () => {
   });
   it("a /FPG usa a janela", () => {
     expect(FPG_CONFIG.filters?.futurosAteFimDoMesSeguinte).toBe(true);
+  });
+});
+
+describe("proximoAJogar (a /FPG abre o próximo a jogar)", () => {
+  const k = (e: { d: string }) => e.d;
+  // do mais recente para o mais antigo, como a barra lateral
+  const lista = [{ d: "20270127" }, { d: "20261228" }, { d: "20261227" }, { d: "20261212" }];
+  it("o mais próximo que ainda não passou", () => {
+    expect(proximoAJogar(lista, "20261220", k)?.d).toBe("20261227");
+  });
+  it("o que acaba hoje ainda conta (a decorrer)", () => {
+    expect(proximoAJogar(lista, "20261227", k)?.d).toBe("20261227");
+    expect(proximoAJogar(lista, "20261228", k)?.d).toBe("20261228");
+  });
+  it("sem nenhum por jogar → undefined (o shell abre o mais recente)", () => {
+    expect(proximoAJogar(lista, "20270201", k)).toBeUndefined();
+  });
+  it("a /FPG usa-o", () => {
+    expect(FPG_CONFIG.abrirPorOmissao).toBe("proximo");
   });
 });

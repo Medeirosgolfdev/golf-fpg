@@ -69,7 +69,7 @@ import SexSelect from "../SexSelect";
 import Select from "../Select";
 import { ToggleChip } from "../FilterField";
 import { SoQuemJogaCtx, naoVaiJogar } from "./soQuemJoga";
-import { passaFiltroAno, passaJanelaFuturos } from "./filtroAno";
+import { passaFiltroAno, passaJanelaFuturos, proximoAJogar } from "./filtroAno";
 import { fimDoMesSeguinte } from "../../utils/dias";
 import { toggleSet, soma, somaDe } from "../../utils/mathUtils";
 import { Tint } from "../DataStyle";
@@ -390,8 +390,12 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
     // primeiro na ordem crua de entries", que podia aterrar num torneio antigo
     // qualquer conforme a ordem de build das fontes.
     const sorted = visible.filter(e => !config.foraDoDefault?.(e)).sort(entriesByDateDesc);
+    if (config.abrirPorOmissao === "proximo") {
+      const prox = proximoAJogar(sorted, todayIso().replace(/-/g, ""), entryDateKey);
+      if (prox) return prox;
+    }
     return (config.sidebarOrder === "asc" ? sorted[sorted.length - 1] : sorted[0]) ?? null;
-  }, [wantId, visible, entries, config.sidebarOrder, config.foraDoDefault]);
+  }, [wantId, visible, entries, config.sidebarOrder, config.foraDoDefault, config.abrirPorOmissao]);
 
   // Deep-link automático do torneio seleccionado por default. Ao aterrar na página
   // base (ex: /rfeg sem id), o `cur` cai no default mas o URL ficava em /rfeg — sem

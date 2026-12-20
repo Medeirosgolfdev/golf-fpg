@@ -466,6 +466,11 @@ export interface CircuitConfig {
   /** Ordem da barra lateral: "desc" (mais recente primeiro, default) ou "asc"
    *  (o mais próximo primeiro — torneios por disputar). */
   sidebarOrder?: "asc" | "desc";
+  /** O que se abre ao aterrar sem torneio no URL: "recente" (o do topo da barra, por
+   *  omissão) ou "proximo" — o próximo a jogar (o primeiro que ainda não acabou: a
+   *  decorrer ou por jogar); sem nenhum, o mais recente. Na /FPG (20/12/2026, ela:
+   *  «abre o próximo a jogar»). */
+  abrirPorOmissao?: "recente" | "proximo";
   /** Entradas que o shell nunca abre por omissão (ao aterrar sem torneio no URL).
    *  No «Todos» da /FPG, as provas do Drive: abrem no separador Drive, e abrir uma
    *  por ser a mais recente levava a /FPG para lá sozinha (10/12/2026). */

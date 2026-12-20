@@ -212,6 +212,8 @@ export const FPG_CONFIG: CircuitConfig = {
     // (20/12/2026; antes, 03/12: o ano seguinte só escolhendo-o no filtro).
     futurosAteFimDoMesSeguinte: true,
   },
+  // Ao entrar abre o próximo a jogar, não o último da lista (20/12/2026).
+  abrirPorOmissao: "proximo",
 };
 
 /** Config do CircuitShell na vista Clubes: agrupada por ano da edição e com o
