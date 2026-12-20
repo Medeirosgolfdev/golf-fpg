@@ -1,0 +1,63 @@
+name: Build pairings (Draws do Manuel)
+
+# Regenera os Draws da ficha (public/data/manuel-pairings.json + public/data/pairings/)
+# sempre que chega um draw ou uma correcção manual. Até 20/12/2026 o pairings-build só
+# corria nos workflows da FPG (inscrições/draws, CGSS, FFG): os draws USKids que chegam
+# pela consola do browser (tarefa «USKids - aplicar ficheiro da consola», que publica só os
+# public/data/uskids-*) ficavam fora dos Draws do Manuel até à corrida seguinte da FPG —
+# o draw da R1 do Holiday Classic 2026 chegou às 02:03 e só entrou às 21:06.
+# O push da tarefa da consola vem do PC (não do GITHUB_TOKEN), por isso dispara este.
+
+permissions:
+  contents: write
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/data/uskids-draws.json'
+      - 'public/data/manuel-draws-overrides.json'
+      - 'public/data/cgss-draws-manual.json'
+      - 'public/data/pja-draws-manual.json'
+      - 'scripts/pairings-build.js'
+      - '.github/workflows/build-pairings.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: build-pairings
+      cancel-in-progress: false
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+
+      - name: Build pairings
+        run: node scripts/pairings-build.js
+
+      - name: Detect changes
+        id: diff
+        run: |
+          if [ -z "$(git status --porcelain -- public/data/manuel-pairings.json public/data/pairings)" ]; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "Pairings inalterados"
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            git status --short -- public/data/manuel-pairings.json public/data/pairings | head -20
+          fi
+
+      - name: Commit pairings
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          bash scripts/ci/push-generated.sh -m "build: rebuild pairings (Draws do Manuel)" -f pairings --
