@@ -168,7 +168,8 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
   const manuelTee = useMemo(() => manuelTeeNaProva(provaDoCampo), [provaDoCampo]);
   // Provas de fora cujo campo não está na lista: as duas abas montam-se do cartão
   // da própria prova (11/11/2026). Nas da FPG vale só a lista de campos.
-  const campoTabs = useCampoTabs(campoProprio ? null : (tournament.campo?.trim() || campoDoCircuito), manuelTee, provaDoCampo, deFora && !campoProprio);
+  const campoDaProva = tournament.campo?.trim() || campoDoCircuito;
+  const campoTabs = useCampoTabs(campoProprio ? null : campoDaProva, manuelTee, provaDoCampo, deFora && !campoProprio);
   const isMulti = (tournament.rounds || 1) > 1 && tournament.players.some(p => (p.roundScores?.length ?? 0) > 1);
   const nRounds = tournament.rounds || 1;
   const hasAnyRounds = (tournament.players?.length ?? 0) > 0;
@@ -756,6 +757,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
               tournamentEscalao={tournament.escalao || undefined}
               tournamentSex={sexoDaProva(tournament._tabLabel, tournament.escalao, tournament.name)}
               teeRule={teeRuleFor(tournament.ccode, tournament.tcode)}
+              campo={campoDaProva}
             />
           </>;
         if (isDrawTab && customDraw.has(drawRoundNum))

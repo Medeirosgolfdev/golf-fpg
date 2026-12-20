@@ -104,15 +104,53 @@ function nomesCandidatos(campo: string): string[] {
   return [...new Set([nome, ...combo, ...partes])];
 }
 
-/** O campo da lista com este nome (aliases, nome do master, ou uma das partes). */
+/** O nome sem as palavras que variam entre fontes («Golf», «Clube», «Resort», «Course»). */
+const nucleoDoNome = (s: string) => ckey(s).replace(/\b(golf|golfe|club|clube|resort|course|cc|gc)\b/g, " ").replace(/\s+/g, " ").trim();
+
+/** O campo da lista com este nome (aliases, nome do master, ou uma das partes). Por
+ *  fim, pelo núcleo do nome, só quando UM campo da lista casa (20/12/2026: as provas
+ *  por disputar do Circuito Portugal Golf só dizem «Morgado» = «Morgado Golf»). */
 export function findCourseByName(courses: readonly Course[], campo: string): Course | null {
-  for (const nome of nomesCandidatos(campo)) {
+  const nomes = nomesCandidatos(campo);
+  for (const nome of nomes) {
     const key = resolveCourseKeyByName(nome);
     const c = (key && courses.find((x) => x.courseKey === key))
       || courses.find((x) => ckey(x.master.name) === ckey(nome));
     if (c) return c;
   }
+  for (const nome of nomes) {
+    const k = nucleoDoNome(nome);
+    if (!k) continue;
+    const hits = courses.filter((x) => nucleoDoNome(x.master.name) === k);
+    if (hits.length === 1) return hits[0];
+  }
   return null;
+}
+
+/** O tee do campo com este nome, no sexo pedido (sem esse sexo, o que houver) — de onde
+ *  saem os metros, o CR e o Slope de um tee da prova. */
+export function teeDoCampo(course: Course | null | undefined, tee: string | null | undefined, sexo?: "M" | "F" | null): Tee | undefined {
+  if (!course || !tee) return undefined;
+  const doNome = course.master.tees.filter((x) => norm(x.teeName) === norm(tee));
+  return doNome.find((y) => y.sex === sexo) ?? doNome[0];
+}
+
+/** O campo da lista com este nome: `undefined` enquanto se procura, `null` se não está
+ *  (ou sem nome). Carrega só os campos (o mesmo `loadCourses` das abas do campo). */
+export function useCampoDaLista(campo: string | null | undefined): Course | null | undefined {
+  const nome = campo?.trim() || "";
+  const [found, setFound] = useState<{ q: string; c: Course | null } | null>(null);
+  useEffect(() => {
+    if (!nome) return;
+    let alive = true;
+    import("../../data/courses")
+      .then((m) => m.loadCourses())
+      .then(({ simCourses }) => { if (alive) setFound({ q: nome, c: findCourseByName(simCourses, nome) }); })
+      .catch(() => { if (alive) setFound({ q: nome, c: null }); });
+    return () => { alive = false; };
+  }, [nome]);
+  if (!nome) return null;
+  return found?.q === nome ? found.c : undefined;
 }
 
 /** A ficha de um campo no tee da prova — a MESMA venha o campo de onde vier (da
@@ -244,28 +282,15 @@ export function useTeesDaProva(t: Tournament, sexo: "M" | "F" | undefined): TeeD
     }
     return [...out.values()];
   }, [regra, t, sexo]);
-  const [tees, setTees] = useState<{ q: string; v: TeeDaProva[] } | null>(null);
-  const q = `${campo}|${pedidos.map((p) => `${p.sexo}${p.tee}`).join(",")}`;
-  useEffect(() => {
-    if (!pedidos.length) return;
-    let alive = true;
-    import("../../data/courses")
-      .then((m) => m.loadCourses())
-      .then(({ simCourses }) => {
-        if (!alive) return;
-        const course = campo ? findCourseByName(simCourses, campo) : null;
-        const v = pedidos.map(({ tee, sexo: sx }): TeeDaProva => {
-          const doNome = course ? course.master.tees.filter((x) => norm(x.teeName) === norm(tee)) : [];
-          const x = doNome.find((y) => y.sex === sx) ?? doNome[0];
-          const r = x?.ratings.holes18;
-          return { tee, sexo: sx, metros: x?.distances.total || null, cr: r?.courseRating ?? null, slope: r?.slopeRating ?? null };
-        });
-        setTees({ q, v: v.sort((a, b) => (b.metros ?? 0) - (a.metros ?? 0)) });
-      })
-      .catch(() => { if (alive) setTees({ q, v: pedidos.map((p) => ({ ...p, metros: null, cr: null, slope: null })) }); });
-    return () => { alive = false; };
-  }, [q, pedidos, campo]);
-  return pedidos.length && tees?.q === q ? tees.v : [];
+  const course = useCampoDaLista(campo);
+  return useMemo(() => {
+    if (!pedidos.length || course === undefined) return [];
+    return pedidos.map(({ tee, sexo: sx }): TeeDaProva => {
+      const x = teeDoCampo(course, tee, sx);
+      const r = x?.ratings.holes18;
+      return { tee, sexo: sx, metros: x?.distances.total || null, cr: r?.courseRating ?? null, slope: r?.slopeRating ?? null };
+    }).sort((a, b) => (b.metros ?? 0) - (a.metros ?? 0));
+  }, [pedidos, course]);
 }
 
 /** Pill do cabeçalho da prova: o tee (cor) e a distância de cada tee de que se joga

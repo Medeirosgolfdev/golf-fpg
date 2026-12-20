@@ -357,7 +357,10 @@ export function buildDriveEntries(tournaments: FPGTournament[]): CircuitEntry[] 
       tcode: g.tcode,
       series: nomeDaSerieDrive(seriesKey, yearOfDate(g.date)),
       liga: g.entries[0]?.region || undefined,
-      course: g.campo || undefined,
+      // Prova por disputar: a FPG ainda não deu o campo, mas o nome diz-o
+      // («…Portugal Golf_Morgado» → «Morgado») — o mesmo das «Edições anteriores»;
+      // com ele há «⛳ O campo» e os metros dos tees nas Inscrições (20/12/2026).
+      course: g.campo || campoDoNome(g.label || g.entries[0]?.name) || undefined,
       dateStart: g.date,
       escalao: g.escalao || undefined,
       // Jogadores ÚNICOS: as Senhoras do AQUAPOR também estão no torneio principal.

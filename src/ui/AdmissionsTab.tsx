@@ -40,6 +40,7 @@ import { MUTED } from "./tableCells";
 import { useRepetentes } from "../hooks/useRepetentes";
 import { SoQuemJogaCtx, naoVaiJogar } from "./circuit/soQuemJoga";
 import { somaDe } from "../utils/mathUtils";
+import { useCampoDaLista, teeDoCampo } from "../pages/fpg/fpgCourseTab";
 import type { EdicoesDaProva, FichaDoJogador, Participacao } from "./circuit/repetentes";
 
 interface Props {
@@ -84,6 +85,10 @@ interface Props {
    *  quem já jogou uma edição anterior, em qualquer escalão (30/11/2026). Sem
    *  repetentes a coluna não aparece. */
   edicoes?: EdicoesDaProva;
+  /** O campo da prova (nome). Com ele, a coluna TEE mostra também a distância desse
+   *  tee no campo, pelo sexo de cada jogador (20/12/2026, ela: «quero que apareça aqui
+   *  as distâncias»). */
+  campo?: string | null;
 }
 
 /** Pancadas face ao par: «(+2)», «(−1)», «(E)»; sem par, nada. */
@@ -138,7 +143,7 @@ function fmtRegisto(s: string | null | undefined): string {
   return `${m[3]}/${m[2]}${ano}${m[4] ? ` ${m[4]}` : ""}`;
 }
 
-type SortKey = "pos" | "nome" | "esc" | "fed" | "clube" | "hcp" | "nasc" | "idade" | "pts" | "vac" | "registo" | "status" | `x:${string}`;
+type SortKey = "pos" | "nome" | "esc" | "fed" | "clube" | "hcp" | "tee" | "nasc" | "idade" | "pts" | "vac" | "registo" | "status" | `x:${string}`;
 
 /** Último lugar ocupado pelos confirmados — a lista de espera numera-se a seguir.
  *  Normalmente é o nº de confirmados; numa lista com lugares por atribuir (ex.:
@@ -165,7 +170,7 @@ export default function AdmissionsTab({
   admissions, playersDB, date, fpgUrl,
   tournamentEscalao, tournamentSex, hidePostCols, teeRule,
   extraCols: extraColsProp = NO_COLS, hideCols = NO_HIDE, recentHours = 48, removidos = NO_NAMES, infoExtra, reservaLabel, posContent,
-  hcpActual = false, kidsCols = false, edicoes,
+  hcpActual = false, kidsCols = false, edicoes, campo,
 }: Props) {
   // A MESMA barra de filtros do scorecard e do draw (13/10/2026 — «tudo igual»).
   const [pFilter, setPFilter] = useState<PlayerFilter>(EMPTY_FILTER);
@@ -263,6 +268,8 @@ export default function AdmissionsTab({
   // Lista de convocados de uma final Drive: «inscritos» / «por inscrever».
   const convocados = !!admissions._apurados;
   const teeName = teeNameFor(tournamentEscalao, tournamentSex);
+  // O campo da prova na lista de campos — os metros de cada tee (null/undefined = sem metros).
+  const course = useCampoDaLista(campo);
 
   // Enriquecer clube a partir de playersDB (scraper nem sempre captura)
   const enriched = useMemo(() => players.map(p => {
@@ -312,8 +319,15 @@ export default function AdmissionsTab({
       _est: kidsEst,
       _escHist: escHist,
       _ruleTee: ruleTee,
+      // O quadradinho do TEE: o do regulamento; sem ele, o da tabela FPG pelo escalão da
+      // prova — menos quando a fonte já escreve o tee (NextCaddy: «5498 m»).
+      _teeDot: ruleTee ?? (p.teeName ? undefined : teeName),
+      _sex: sex,
     };
-  }), [players, playersDB, fedBirthdates, fedGenders, date, teeRule, tournamentSex, kidsDobOf, kidsMap]);
+  }), [players, playersDB, fedBirthdates, fedGenders, date, teeRule, tournamentSex, kidsDobOf, kidsMap, teeName]);
+  // Metros do tee de cada um no campo da prova (o tee pelo nome e pelo sexo do jogador).
+  const metrosDe = useCallback((p: (typeof enriched)[number]): number | null =>
+    teeDoCampo(course, p._teeDot, p._sex)?.distances.total || null, [course]);
 
   // Colunas sem nada para mostrar escondem-se sozinhas; o ESC. também quando
   // todos são do mesmo escalão (USKids: a divisão já é o escalão, 30/10/2026).
@@ -377,6 +391,8 @@ export default function AdmissionsTab({
         case "fed":     return compareTextNullsLast(a.fed, b.fed, mult);
         case "clube":   return compareTextNullsLast(a._clube, b._clube, mult);
         case "hcp":     return compareNullsLast(a.hcp, b.hcp, mult);
+        // Pela distância (a do campo, ou a que a fonte escreve — «5498 m»).
+        case "tee":     return compareNullsLast(metrosDe(a) ?? (parseFloat(a.teeName ?? "") || null), metrosDe(b) ?? (parseFloat(b.teeName ?? "") || null), mult);
         // Nasc. e Idade têm cada uma a sua chave (10/11/2026); pela data inteira, não só o ano.
         case "nasc":
         case "idade":   return compareBirth(sortKey, birthSortValue(a._dob, a._dobYear ?? a._est?.birthYearEst), birthSortValue(b._dob, b._dobYear ?? b._est?.birthYearEst), mult);
@@ -391,7 +407,7 @@ export default function AdmissionsTab({
       }
       return mult * v;
     });
-  }, [filtered, enriched, sortKey, sortDir, extraCols]);
+  }, [filtered, enriched, sortKey, sortDir, extraCols, metrosDe]);
 
   const rows: ScorecardRow[] = useMemo(() => {
     // Posição contínua: confirmed 1..N, reservas N+1..N+M. Mostra números únicos
@@ -486,9 +502,10 @@ export default function AdmissionsTab({
               // 1) tee do regulamento (escalão+sexo) → quadradinho de cor;
               // 2) teeName explícito (ex.: NextCaddy = distância "5498 m") → texto;
               // 3) fallback: tee genérico do escalão global → quadradinho.
-              p._ruleTee ? <TeeDot teeName={p._ruleTee} />
+              // Com o campo da prova, o quadradinho leva os metros desse tee.
+              p._teeDot ? <TeeDot teeName={p._teeDot} metros={metrosDe(p)} />
                 : p.teeName ? <span className="fs-11 u-ws-nowrap">{p.teeName}</span>
-                : <TeeDot teeName={teeName} />
+                : MUTED
             }</td>}
             {hasPts && (
               <td title={p.ptsInfo || ""} className="u-ta-center u-ws-nowrap">
@@ -526,7 +543,7 @@ export default function AdmissionsTab({
         ),
       };
     });
-  }, [sorted, playersDB, fedCountries, teeName, date, hidePostCols, hasPts, convocados, extraCols, hide, recentHours, reservaLabel, posContent]);
+  }, [sorted, playersDB, fedCountries, date, hidePostCols, hasPts, convocados, extraCols, hide, recentHours, reservaLabel, posContent, metrosDe]);
 
   if (admissions.error) {
     return <div className="detail-toolbar u-p-16px">
@@ -574,7 +591,8 @@ export default function AdmissionsTab({
       {!hide.fed && <SortableHdr k="fed"    sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-fed">FED</SortableHdr>}
       <SortableHdr k="clube"  sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-club">Clube</SortableHdr>
       {!hide.hcp && <SortableHdr k="hcp"    sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-hcp">HCP</SortableHdr>}
-      {!hide.tee && <th className="lb-tee">TEE</th>}
+      {!hide.tee && <SortableHdr k="tee" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-tee"
+        title="Tee de cada jogador e, quando o campo da prova está na lista de campos, a distância desse tee">TEE</SortableHdr>}
       {hasPts && (
         <SortableHdr k="pts" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)}
           className="u-ta-center" title="Pontos no ranking que o apurou (e a posição nesse ranking)">PTS</SortableHdr>

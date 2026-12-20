@@ -57,11 +57,16 @@ export function tpColor(v: number | null | undefined): string | undefined {
 }
 
 /* ─── Tee dot ─── */
-export function TeeDot({ teeName }: { teeName?: string }) {
+export function TeeDot({ teeName, metros }: {
+  teeName?: string;
+  /** Distância do tee no campo da prova (metros), ao lado do quadradinho (20/12/2026). */
+  metros?: number | null;
+}) {
   if (!teeName) return MUTED;
   return (
-    <span title={teeName} className="u-d-inline-flex u-ai-center u-gap-4px u-ws-nowrap u-cur-default">
+    <span title={metros ? `${teeName} — ${metros} m` : teeName} className="u-d-inline-flex u-ai-center u-gap-4px u-ws-nowrap u-cur-default">
       <TeeSwatch tee={teeName} size="md" />
+      {metros ? <span className="fs-11 u-tnum">{metros} m</span> : null}
     </span>
   );
 }
