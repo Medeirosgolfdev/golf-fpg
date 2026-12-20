@@ -43,6 +43,7 @@ import { fichaDoKids } from "../data/kidsFicha";
 import PlayerLink from "./PlayerLink";
 import { MUTED } from "./tableCells";
 import TeeSwatch from "./TeeSwatch";
+import { useMetrosDoTee } from "./campoDaProva";
 export { _MANUEL_FED as MANUEL_FED, isManuel };
 
 /* ─── Formatação to-par ─── */
@@ -57,16 +58,21 @@ export function tpColor(v: number | null | undefined): string | undefined {
 }
 
 /* ─── Tee dot ─── */
-export function TeeDot({ teeName, metros }: {
-  teeName?: string;
-  /** Distância do tee no campo da prova (metros), ao lado do quadradinho (20/12/2026). */
-  metros?: number | null;
+/** O quadradinho da cor do tee e, ao lado, a distância (20/12/2026, ela: «quero que
+ *  apareça aqui as distâncias… no draw e no resumo também… sempre»). Os metros: os dados
+ *  em `metros`, senão os do tee no campo da prova (`ui/campoDaProva`, dado pelo
+ *  TournamentDetail), pelo sexo e pelos buracos jogados. Sem cor mas com metros (o tee de
+ *  um escalão USKids que não está na lista de campos), só os metros. */
+export function TeeDot({ teeName, metros, sexo, buracos, inicio }: {
+  teeName?: string | null; metros?: number | null; sexo?: string | null; buracos?: number | null; inicio?: number | null;
 }) {
-  if (!teeName) return MUTED;
+  const doCampo = useMetrosDoTee();
+  const m = metros ?? doCampo(teeName, sexo, buracos, inicio);
+  if (!teeName && !m) return MUTED;
   return (
-    <span title={metros ? `${teeName} — ${metros} m` : teeName} className="u-d-inline-flex u-ai-center u-gap-4px u-ws-nowrap u-cur-default">
-      <TeeSwatch tee={teeName} size="md" />
-      {metros ? <span className="fs-11 u-tnum">{metros} m</span> : null}
+    <span title={teeName ? (m ? `${teeName} — ${m} m` : teeName) : `${m} m`} className="u-d-inline-flex u-ai-center u-gap-4px u-ws-nowrap u-cur-default">
+      {teeName ? <TeeSwatch tee={teeName} size="md" /> : null}
+      {m ? <span className="fs-11 u-tnum">{m} m</span> : null}
     </span>
   );
 }

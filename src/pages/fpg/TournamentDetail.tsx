@@ -56,6 +56,7 @@ import type { FpgAdmissions } from "../../data/nacional2026Loader";
 import ExtLink from "../../ui/ExternalLink";
 import TabRow from "../../ui/TabRow";
 import { useCampoTabs, manuelTeeNaProva, provaComInscritos, CampoDoCircuito, TeesDaProvaPills } from "./fpgCourseTab";
+import { CampoDaProvaCtx, type CampoDaProva } from "../../ui/campoDaProva";
 import ScoutProva from "../../ui/circuit/ScoutProva";
 import { currentField } from "./repeatersModel";
 import { soma, somaDe } from "../../utils/mathUtils";
@@ -169,7 +170,13 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
   // Provas de fora cujo campo não está na lista: as duas abas montam-se do cartão
   // da própria prova (11/11/2026). Nas da FPG vale só a lista de campos.
   const campoDaProva = tournament.campo?.trim() || campoDoCircuito;
-  const campoTabs = useCampoTabs(campoProprio ? null : campoDaProva, manuelTee, provaDoCampo, deFora && !campoProprio);
+  const { abas: campoTabs, campo: campoAchado } = useCampoTabs(campoProprio ? null : campoDaProva, manuelTee, provaDoCampo, deFora && !campoProprio);
+  // O campo encontrado vai por contexto para as tabelas (Inscrições, Draw, voltas, Resumo):
+  // a distância do tee de cada jogador (20/12/2026, ela: «no draw e no resumo também…
+  // sempre»). Buracos: os da prova; sem resultados, o Drive Challenge joga-se a 9.
+  const buracosDaProva = tournament.holes ?? (tournament.series === "challenge" ? 9 : null);
+  const campoDaProvaCtx = useMemo((): CampoDaProva | null =>
+    (campoAchado ? { ...campoAchado, buracos: buracosDaProva } : null), [campoAchado, buracosDaProva]);
   const isMulti = (tournament.rounds || 1) > 1 && tournament.players.some(p => (p.roundScores?.length ?? 0) > 1);
   const nRounds = tournament.rounds || 1;
   const hasAnyRounds = (tournament.players?.length ?? 0) > 0;
@@ -532,6 +539,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
   );
 
   return (
+    <CampoDaProvaCtx.Provider value={campoDaProvaCtx}>
     <div>
       {/* Cabeçalho — escondido quando o parent já desenha um header próprio
           (ex: o CircuitShell da página MAJOR, que mostra o nome do torneio +
@@ -757,7 +765,6 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
               tournamentEscalao={tournament.escalao || undefined}
               tournamentSex={sexoDaProva(tournament._tabLabel, tournament.escalao, tournament.name)}
               teeRule={teeRuleFor(tournament.ccode, tournament.tcode)}
-              campo={campoDaProva}
             />
           </>;
         if (isDrawTab && customDraw.has(drawRoundNum))
@@ -813,6 +820,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
         return null;
       })()}
     </div>
+    </CampoDaProvaCtx.Provider>
   );
 }
 

@@ -47,6 +47,7 @@ import Select from "../../ui/Select";
 import { Tint } from "../../ui/DataStyle";
 import { getTeeHex, textOnColor, teeBorder } from "../../utils/teeColors";
 import { campoDoCartao, teeInicial } from "../../data/campoDoCartao";
+import { teeDoCampo, type CampoDaProva as CampoResolvido } from "../../ui/campoDaProva";
 
 const CourseComoJogou = lazy(() => import("../CamposPage").then((m) => ({ default: m.CourseComoJogou })));
 const PrevisaoTab = lazy(() => import("../kids/PrevisaoTab"));
@@ -125,14 +126,6 @@ export function findCourseByName(courses: readonly Course[], campo: string): Cou
     if (hits.length === 1) return hits[0];
   }
   return null;
-}
-
-/** O tee do campo com este nome, no sexo pedido (sem esse sexo, o que houver) — de onde
- *  saem os metros, o CR e o Slope de um tee da prova. */
-export function teeDoCampo(course: Course | null | undefined, tee: string | null | undefined, sexo?: "M" | "F" | null): Tee | undefined {
-  if (!course || !tee) return undefined;
-  const doNome = course.master.tees.filter((x) => norm(x.teeName) === norm(tee));
-  return doNome.find((y) => y.sex === sexo) ?? doNome[0];
 }
 
 /** O campo da lista com este nome: `undefined` enquanto se procura, `null` se não está
@@ -478,7 +471,10 @@ type Aba = { key: string; label: string; content: React.ReactNode };
  *  da prova. Nas provas da FPG nunca — aí os cartões podem ser os dos clubes. */
 const SEM_NOMES: string[] = [];
 
-export function useCampoTabs(campo: string | null | undefined, manuelTee: string | null | undefined, tournament: Tournament, doCartao = false): Aba[] {
+/** As abas do campo e o campo que se encontrou — este vai, pelo TournamentDetail, para as
+ *  tabelas da prova (os metros do tee de cada jogador: `ui/campoDaProva.ts`). `buracos`
+ *  fica por conta de quem dá o contexto. */
+export function useCampoTabs(campo: string | null | undefined, manuelTee: string | null | undefined, tournament: Tournament, doCartao = false): { abas: Aba[]; campo: Omit<CampoResolvido, "buracos"> | null } {
   const nome = campo?.trim() || "";
   // Sem o tee do Manuel na prova: o que o escalão em análise jogou (02/12/2026, ela:
   // «deveria mostrar do escalão em análise» — o Drive de 9 buracos mostrava as Vermelhas
@@ -487,7 +483,9 @@ export function useCampoTabs(campo: string | null | undefined, manuelTee: string
   const teeEsc = teeProva ? "" : (teeMaisJogado(tournament) ?? teePeloEscalao(tournament) ?? "");
   const tee = teeProva || teeEsc;
   const fonte: TeeFonte = teeProva ? "prova" : teeEsc ? "escalao" : "nenhum";
-  const [found, setFound] = useState<{ q: string; key: string | null; teeId: string | null; exacto?: boolean; notaSede?: string; hist?: ResolvedCourse } | null>(null);
+  const [found, setFound] = useState<{ q: string; key: string | null; teeId: string | null; exacto?: boolean; notaSede?: string; hist?: ResolvedCourse;
+    /** O campo da lista (ou da sede) e, numa sede, o tee do escalão. */
+    course?: Course | null; teeDivisao?: Tee | null } | null>(null);
   // Prova USKids numa página com o histórico carregado: o campo e o tee do
   // escalão saem dele (par e jardas que o escalão jogou → sede → edição anterior).
   const prova = useContext(ProvaDoCircuito);
@@ -512,13 +510,13 @@ export function useCampoTabs(campo: string | null | undefined, manuelTee: string
         if (!nome) { setFound({ q, key: null, teeId: null, exacto: false }); return; }
         const sede = tcodeN && escalaoProva ? teeDaSede(tcodeN, escalaoProva, simCourses) : null;
         if (sede) {
-          setFound({ q, key: sede.course.courseKey, teeId: (sede.tee as Tee).teeId, exacto: true, notaSede: sede.nota });
+          setFound({ q, key: sede.course.courseKey, teeId: (sede.tee as Tee).teeId, exacto: true, notaSede: sede.nota, course: sede.course, teeDivisao: sede.tee as Tee });
           return;
         }
         const c = findCourseByName(simCourses, nome);
         // O tee pedido; sem ele no campo, o 1.º tee de homens (escolhe-se na caixa).
         const t0 = (c && tee && findTee(c, tee)) || c?.master.tees.find((x) => x.sex !== "F") || c?.master.tees[0] || null;
-        setFound({ q, key: c?.courseKey ?? null, teeId: t0?.teeId ?? null, exacto: !!(c && tee && findTee(c, tee)) });
+        setFound({ q, key: c?.courseKey ?? null, teeId: t0?.teeId ?? null, exacto: !!(c && tee && findTee(c, tee)), course: c });
       })
       .catch(() => { if (alive) setFound({ q, key: null, teeId: null, exacto: false }); });
     return () => { alive = false; };
@@ -585,5 +583,14 @@ export function useCampoTabs(campo: string | null | undefined, manuelTee: string
     });
     return abas;
   }, [key, teeId, tournament, tee, fonteFinal, notaSede, doCartaoCourse, teeProva, doHistorico, alvo, hist]);
-  return useMemo(() => (abaDificuldade ? [...abas, abaDificuldade] : abas), [abas, abaDificuldade]);
+  const todas = useMemo(() => (abaDificuldade ? [...abas, abaDificuldade] : abas), [abas, abaDificuldade]);
+  // O campo para as tabelas: o do histórico USKids (tee do escalão), o da lista ou da sede,
+  // ou o montado do cartão da prova.
+  const campoAchado = useMemo((): Omit<CampoResolvido, "buracos"> | null => {
+    if (doHistorico) return { course: doHistorico.course, tee: doHistorico.tee };
+    if (cur?.course) return { course: cur.course, tee: cur.teeDivisao ?? null };
+    if (doCartaoCourse) return { course: doCartaoCourse, tee: null };
+    return null;
+  }, [doHistorico, cur, doCartaoCourse]);
+  return useMemo(() => ({ abas: todas, campo: campoAchado }), [todas, campoAchado]);
 }

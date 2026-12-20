@@ -40,7 +40,7 @@ import { MUTED } from "./tableCells";
 import { useRepetentes } from "../hooks/useRepetentes";
 import { SoQuemJogaCtx, naoVaiJogar } from "./circuit/soQuemJoga";
 import { somaDe } from "../utils/mathUtils";
-import { useCampoDaLista, teeDoCampo } from "../pages/fpg/fpgCourseTab";
+import { CampoDaProvaCtx, useMetrosDoTee, corDoTeeDaDivisao } from "./campoDaProva";
 import type { EdicoesDaProva, FichaDoJogador, Participacao } from "./circuit/repetentes";
 
 interface Props {
@@ -85,10 +85,6 @@ interface Props {
    *  quem já jogou uma edição anterior, em qualquer escalão (30/11/2026). Sem
    *  repetentes a coluna não aparece. */
   edicoes?: EdicoesDaProva;
-  /** O campo da prova (nome). Com ele, a coluna TEE mostra também a distância desse
-   *  tee no campo, pelo sexo de cada jogador (20/12/2026, ela: «quero que apareça aqui
-   *  as distâncias»). */
-  campo?: string | null;
 }
 
 /** Pancadas face ao par: «(+2)», «(−1)», «(E)»; sem par, nada. */
@@ -170,7 +166,7 @@ export default function AdmissionsTab({
   admissions, playersDB, date, fpgUrl,
   tournamentEscalao, tournamentSex, hidePostCols, teeRule,
   extraCols: extraColsProp = NO_COLS, hideCols = NO_HIDE, recentHours = 48, removidos = NO_NAMES, infoExtra, reservaLabel, posContent,
-  hcpActual = false, kidsCols = false, edicoes, campo,
+  hcpActual = false, kidsCols = false, edicoes,
 }: Props) {
   // A MESMA barra de filtros do scorecard e do draw (13/10/2026 — «tudo igual»).
   const [pFilter, setPFilter] = useState<PlayerFilter>(EMPTY_FILTER);
@@ -268,8 +264,12 @@ export default function AdmissionsTab({
   // Lista de convocados de uma final Drive: «inscritos» / «por inscrever».
   const convocados = !!admissions._apurados;
   const teeName = teeNameFor(tournamentEscalao, tournamentSex);
-  // O campo da prova na lista de campos — os metros de cada tee (null/undefined = sem metros).
-  const course = useCampoDaLista(campo);
+  // O campo da prova (dado pelo TournamentDetail): a coluna TEE leva a distância do tee de
+  // cada um (20/12/2026, ela: «quero que apareça aqui as distâncias»). Com um tee único da
+  // divisão (USKids: as jardas do escalão) a coluna aparece mesmo sem nome de tee.
+  const campoProva = useContext(CampoDaProvaCtx);
+  const metrosDoTee = useMetrosDoTee();
+  const teeDaDivisao = corDoTeeDaDivisao(campoProva);
 
   // Enriquecer clube a partir de playersDB (scraper nem sempre captura)
   const enriched = useMemo(() => players.map(p => {
@@ -321,13 +321,13 @@ export default function AdmissionsTab({
       _ruleTee: ruleTee,
       // O quadradinho do TEE: o do regulamento; sem ele, o da tabela FPG pelo escalão da
       // prova — menos quando a fonte já escreve o tee (NextCaddy: «5498 m»).
-      _teeDot: ruleTee ?? (p.teeName ? undefined : teeName),
+      _teeDot: ruleTee ?? (p.teeName ? undefined : teeName ?? teeDaDivisao),
       _sex: sex,
     };
-  }), [players, playersDB, fedBirthdates, fedGenders, date, teeRule, tournamentSex, kidsDobOf, kidsMap, teeName]);
+  }), [players, playersDB, fedBirthdates, fedGenders, date, teeRule, tournamentSex, kidsDobOf, kidsMap, teeName, teeDaDivisao]);
   // Metros do tee de cada um no campo da prova (o tee pelo nome e pelo sexo do jogador).
   const metrosDe = useCallback((p: (typeof enriched)[number]): number | null =>
-    teeDoCampo(course, p._teeDot, p._sex)?.distances.total || null, [course]);
+    metrosDoTee(p._teeDot, p._sex), [metrosDoTee]);
 
   // Colunas sem nada para mostrar escondem-se sozinhas; o ESC. também quando
   // todos são do mesmo escalão (USKids: a divisão já é o escalão, 30/10/2026).
@@ -339,9 +339,9 @@ export default function AdmissionsTab({
       nasc: hideCols.nasc || !enriched.some(p => p._dobYear != null || p._est),
       fed: hideCols.fed || !enriched.some(p => displayFed(p.fed)),
       hcp: !enriched.some(p => p.hcp != null),
-      tee: hideCols.tee || (!teeName && !enriched.some(p => p._ruleTee || p.teeName)),
+      tee: hideCols.tee || (!teeName && !enriched.some(p => p._ruleTee || p.teeName || metrosDe(p))),
     };
-  }, [hideCols, enriched, teeName]);
+  }, [hideCols, enriched, teeName, metrosDe]);
 
   // Cada inscrito na forma das linhas do scorecard, para a barra de filtros comum.
   const asRow = (p: (typeof enriched)[number], i: number): MultiRoundRow => ({
@@ -505,7 +505,7 @@ export default function AdmissionsTab({
               // Com o campo da prova, o quadradinho leva os metros desse tee.
               p._teeDot ? <TeeDot teeName={p._teeDot} metros={metrosDe(p)} />
                 : p.teeName ? <span className="fs-11 u-ws-nowrap">{p.teeName}</span>
-                : MUTED
+                : <TeeDot metros={metrosDe(p)} />
             }</td>}
             {hasPts && (
               <td title={p.ptsInfo || ""} className="u-ta-center u-ws-nowrap">

@@ -220,6 +220,13 @@ export function ScorecardLB({
     const off = nh === 9 && m.length >= 18 && startHole_ === 10 ? 9 : 0;
     return somaDe(m.slice(off, off + nh), b => (b || 0));
   };
+  // Metros do tee de cada um: os do próprio cartão (buracos jogados); sem eles, o TeeDot vai
+  // ao campo da prova (ui/campoDaProva).
+  const metrosDoJogador = (p: { meters?: number[]; roundScores?: { meters?: number[] }[] }): number | null => {
+    const prs = p.roundScores?.[0];
+    const m = prs?.meters?.length ? prs.meters : p.meters;
+    return m?.length && m.length >= nh ? playedMeters(m) || null : null;
+  };
 
   // Colectar CR/Slope distintos por tee (para metaLine multi-tee)
   const teeCrSlopeMap = new Map<string, { cr: number; slope: number }>();
@@ -705,7 +712,7 @@ export function ScorecardLB({
           )}
           {!hideTee && (
             <td className="lb-tee">
-              <TeeDot teeName={p.teeName} />
+              <TeeDot teeName={p.teeName} metros={metrosDoJogador(p)} sexo={p.sex} buracos={nh} inicio={startHole_} />
             </td>
           )}
           {/* Valor na modalidade escolhida, ao lado do ± e do Tot (que ficam em pancadas). */}

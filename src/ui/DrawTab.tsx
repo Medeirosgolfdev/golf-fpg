@@ -12,7 +12,7 @@
  */
 
 import { birthCells, pillDoAno, birthSortValue, compareBirth } from "./BirthCells";
-import { Fragment, useMemo, useState } from "react";
+import { Fragment, useContext, useMemo, useState } from "react";
 import type { FpgDraw, FpgAdmissions } from "../data/nacional2026Loader";
 import { isManuel } from "../constants/manuel";
 import { TournPName, TeeDot } from "./tournamentPrimitives";
@@ -39,6 +39,7 @@ import { EMPTY_FILTER, type PlayerFilter, type MultiRoundRow } from "./multiRoun
 import ExtLink from "./ExternalLink";
 import TabRow from "./TabRow";
 import { MUTED } from "./tableCells";
+import { CampoDaProvaCtx, corDoTeeDaDivisao } from "./campoDaProva";
 import { somaDe } from "../utils/mathUtils";
 
 interface Props {
@@ -181,7 +182,10 @@ export default function DrawTab({
   const fedHcp = useFedHcp();
   // Nascimento do Kids 2 para quem o draw não identifica (internacionais sem federado).
   const kidsDob = useKidsDob((draw.groups || []).some(g => (g.players || []).some(p => !(p as { dob?: string | null }).dob && !(p as { fed?: string | null }).fed)));
-  const teeName = teeNameFor(tournamentEscalao, tournamentSex);
+  // Sem tee pelo regulamento, o tee único da divisão (USKids: o do escalão), que dá a
+  // distância a todo o draw (20/12/2026).
+  const campoProva = useContext(CampoDaProvaCtx);
+  const teeName = teeNameFor(tournamentEscalao, tournamentSex) ?? corDoTeeDaDivisao(campoProva);
   const { sortKey, sortDir, toggleSort } = useSort<SortKey>("pos", "asc", { om: "desc" });
 
   // Snapshot temporal de HCP — HCP do evento, capturado das admissões.
@@ -594,6 +598,9 @@ export default function DrawTab({
 
   // Buraco de saída: só interessa quando há saídas fora do 1 (shotgun / tee 10).
   const showHole = flat.some((p) => p.startHole != null && p.startHole !== 1);
+  // TEE: fora quando a página o esconde, ou quando não há tee nenhum (nem nas linhas, nem
+  // pelo regulamento, nem o da divisão com a distância).
+  const semTee = !!hc.tee || (!teeName && !campoProva?.tee && !flat.some((p) => p.tee));
   // HCP: escondido pela página ou sem um único valor (como nas Inscrições) — uma coluna só de «–» não diz nada.
   const hideHcp = !!hc.hcp || !flat.some((p) => p.hcp != null);
   const rows: ScorecardRow[] = useMemo(() => {
@@ -696,7 +703,7 @@ export default function DrawTab({
                 {p.hcpCurrent ? <span className="u-c-color-danger u-fw-700">*</span> : null}{p.hcp != null ? (p.hcpEstimated ? <span className="est-value">{fmtHcp(p.hcp)}</span> : fmtHcp(p.hcp)) : "–"}
               </td>
             )}
-            {!hc.tee && <td className={"lb-tee" + bt}><TeeDot teeName={p.tee || teeName} /></td>}
+            {!semTee && <td className={"lb-tee" + bt}><TeeDot teeName={p.tee || teeName} inicio={p.startHole} /></td>}
             {/* As voltas anteriores com as MESMAS colunas «± / Tot» da volta do dia (lb-topar/lb-gross). */}
             {prevVisiveis.map(({ i, round }) => {
               const r = p.prev[i];
@@ -721,7 +728,7 @@ export default function DrawTab({
         ),
       };
     });
-  }, [visibleSorted, playersDB, teeName, effDate, sortKey, hc.esc, hc.fed, hc.clube, hideHcp, hc.tee, hc.nasc, showHole, prevVisiveis]);
+  }, [visibleSorted, playersDB, teeName, effDate, sortKey, hc.esc, hc.fed, hc.clube, hideHcp, semTee, hc.nasc, showHole, prevVisiveis]);
 
   if (draw.error) {
     return <div className="detail-toolbar u-p-16px">
@@ -756,7 +763,7 @@ export default function DrawTab({
       {!hc.fed && <SortableHdr k="fed"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-fed">FED</SortableHdr>}
       {!hc.clube && <SortableHdr k="clube" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-club">{clubLabel ? clubLabel.charAt(0) + clubLabel.slice(1).toLowerCase() : "Clube"}</SortableHdr>}
       {!hideHcp && <SortableHdr k="hcp"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-hcp">HCP</SortableHdr>}
-      {!hc.tee && <SortableHdr k="tee"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-tee">TEE</SortableHdr>}
+      {!semTee && <SortableHdr k="tee"   sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-tee">TEE</SortableHdr>}
       {prevVisiveis.map(({ i, round }) => (
         <Fragment key={`prev${round}`}>
           <th className="lb-topar" title={`±par na volta ${round}`}>±</th>

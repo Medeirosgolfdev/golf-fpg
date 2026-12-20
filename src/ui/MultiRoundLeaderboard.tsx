@@ -571,7 +571,7 @@ export function MultiRoundLeaderboard({
                     return <td className="lb-club">{club || "–"}</td>;
                   })()}
                   {showHcp && <td className="lb-hcp">{fmtHcp(row.hcp)}</td>}
-                  {showTee && <td className="lb-tee"><TeeDot teeName={row.teeName} /></td>}
+                  {showTee && <td className="lb-tee"><TeeDot teeName={row.teeName} sexo={row.sex} /></td>}
 
                   {/* ±Par ANTES de Total */}
                   {showToPar && <td className={`lb-topar ${tpTone}${(isInc || isWD) ? " u-op-0_5" : isCut ? " u-op-0_85" : ""}`}>{fmtTP(tp)}</td>}
