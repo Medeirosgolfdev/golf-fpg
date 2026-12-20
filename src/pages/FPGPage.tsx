@@ -577,7 +577,9 @@ function Content() {
           const tk = parseTournKey(driveDivTkey(driveRepDivision(entry)));
           const torneios = (entry.divisions ?? []).map(d => d.results).filter((t): t is Tournament => !!t);
           const g: EventGroup = { key: entry.id, date: entry.dateStart ?? "", campo: entry.course ?? "", ccode: torneios[0]?.ccode ?? "", name: entry.name, entries: torneios };
-          return renderSidebarItem(g, { onClick: onSelect, href: tournHref(tk?.ccode, tk?.tcode), isActive: active, playerCount: entry.playerCount });
+          // Por jogar: o nº de inscritos (os quadros do Circuito somam-se: cada um tem os seus).
+          const inscritos = somaDe(torneios, t => t._admissions?.totalInscritos ?? t._admissions?.players?.length ?? 0);
+          return renderSidebarItem(g, { onClick: onSelect, href: tournHref(tk?.ccode, tk?.tcode), isActive: active, playerCount: entry.playerCount || inscritos });
         }
         const g = shellGroups.find(gr => gr.key === entry.id);
         if (!g) return null;
