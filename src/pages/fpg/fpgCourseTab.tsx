@@ -43,6 +43,9 @@ import { teeDaSede } from "../../data/uskidsVenues";
 import { useDificuldadeDoCampo, DificuldadeNaProva } from "../campos/DificuldadeRealView";
 import LoadingState from "../../ui/LoadingState";
 import CourseHeroCard from "../../ui/CourseHeroCard";
+import TeeBars from "../../ui/TeeBars";
+import ExtLink from "../../ui/ExternalLink";
+import SectionTitle from "../../ui/SectionTitle";
 import Select from "../../ui/Select";
 import { Tint } from "../../ui/DataStyle";
 import { getTeeHex, textOnColor, teeBorder } from "../../utils/teeColors";
@@ -154,10 +157,26 @@ function FichaDoCampo({ course, tee, nota }: { course: Course; tee: Tee | null; 
   const { simCourses } = useCourses();
   const navigate = useNavigate();
   const naLista = useMemo(() => simCourses.find((c) => c.courseKey === course.courseKey) ?? null, [simCourses, course.courseKey]);
+  // CR/Slope do tee da prova ESTIMADOS → os tees do clube com rating OFICIAL, de onde saem
+  // (20/12/2026, Mariana: «mas e os do campo? onde foste buscar para estimar?»).
+  const oficiais = useMemo(() => (tee?.ratings?.holes18?.estimado && naLista
+    ? naLista.master.tees.filter((t) => { const r = t.ratings?.holes18; return r?.courseRating != null && r.slopeRating != null && !r.estimado; })
+    : []), [tee, naLista]);
   return (
     <div className="mt-8">
       {nota && <div className="muted fs-11 mb-8 u-p-6px-10px u-bg-bg-muted u-bd-qpvg4 u-br-radius">⚠ {nota}</div>}
       {tee && <div className="mb-8"><CourseHeroCard course={course} tee={tee} /></div>}
+      {oficiais.length > 0 && (
+        <div className="mb-8">
+          <SectionTitle size="sm" sub={`Os do tee da prova não estão publicados: ${tee?.ratings?.holes18?.estimado}.`}>
+            Ratings oficiais dos tees do campo
+          </SectionTitle>
+          <TeeBars tees={oficiais} />
+          {naLista?.master.links.extra?.filter((l) => l.url.includes("ncrdb.usga.org")).map((l) => (
+            <div key={l.url} className="fs-11 mt-8"><ExtLink href={l.url}>{l.label} ↗</ExtLink></div>
+          ))}
+        </div>
+      )}
       {naLista && (
         <>
           <div className="muted fs-11 mb-8">

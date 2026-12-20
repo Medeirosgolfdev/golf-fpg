@@ -2408,6 +2408,10 @@ const theAltoClub: Course = {
 
 const yd2m = jardasParaMetrosPorBuraco;
 
+/** Página dos ratings oficiais de um campo na base da USGA (NCRDB) — o «⛳ O campo» mostra-a
+ *  junto dos «Ratings oficiais dos tees do campo» (20/12/2026). */
+export const ncrdbLink = (courseId: number) => ({ label: "USGA — Course Rating e Slope oficiais", url: `https://ncrdb.usga.org/courseTeeInfo?CourseID=${courseId}` });
+
 const HOLIDAY_CLASSIC_2025_LINKS = [
   {
     label: "US Kids Holiday Classic 2025 - Yardages",
@@ -2507,7 +2511,7 @@ const pgaNationalPalmer: Course = {
     courseId: "away-pga-national-golf-club-palmer",
     name: "PGA National Golf Club - Palmer",
     country: "EUA",
-    links: { fpg: null, scorecards: null, extra: HOLIDAY_CLASSIC_2025_LINKS },
+    links: { fpg: null, scorecards: null, extra: [...HOLIDAY_CLASSIC_2025_LINKS, ncrdbLink(14406)] },
     tees: [
       pgaTee18("pga-palmer-uk-b1314", "M", "USKids Boys 13-14", null, pgaPalmerPar, pgaPalmerB1314, pgaPalmerSIM, HOLIDAY25.palmerBoys1314), // Tee 7
       pgaTee18("pga-palmer-uk-g1314", "F", "USKids Girls 13-14", "#111827", pgaPalmerPar, pgaPalmerG1314, pgaPalmerSIF, HOLIDAY25.palmerGirls1314), // Tee 6
@@ -2524,7 +2528,7 @@ const pgaNationalMatch: Course = {
     courseId: "away-pga-national-golf-club-match",
     name: "PGA National Golf Club - Match",
     country: "EUA",
-    links: { fpg: null, scorecards: null, extra: HOLIDAY_CLASSIC_2025_LINKS },
+    links: { fpg: null, scorecards: null, extra: [...HOLIDAY_CLASSIC_2025_LINKS, ncrdbLink(35501)] },
     tees: [
       pgaTee18("pga-match-uk-tee4", "M", "USKids Boys 10", "#ef4444", pgaMatchPar, pgaMatchTee4, pgaMatchSIM, HOLIDAY25.matchBoys10), // Tee 4
       pgaTee18("pga-match-uk-tee4-f", "F", "USKids Girls 11", "#ef4444", pgaMatchPar, pgaMatchTee4, pgaMatchSIM, HOLIDAY25.matchGirls11), // Tee 4
@@ -2541,7 +2545,7 @@ const pgaNationalFazio: Course = {
     courseId: "away-pga-national-golf-club-fazio",
     name: "PGA National Golf Club - Fazio",
     country: "EUA",
-    links: { fpg: null, scorecards: null, extra: HOLIDAY_CLASSIC_2025_LINKS },
+    links: { fpg: null, scorecards: null, extra: [...HOLIDAY_CLASSIC_2025_LINKS, ncrdbLink(34555)] },
     tees: [
       pgaTee18("pga-fazio-uk-b12", "M", "USKids Boys 12", "#111827", pgaFazioPar, pgaFazioB12, pgaFazioSIM, HOLIDAY25.fazioBoys12), // Tee 6
       pgaTee18("pga-fazio-uk-b11", "M", "USKids Boys 11", "#ffffff", pgaFazioPar, pgaFazioB11, pgaFazioSIM, HOLIDAY25.fazioBoys11), // Tee 5
@@ -2573,6 +2577,62 @@ const pgaNationalFazio: Course = {
         distances: vDist(pgaFazioF9RS),
       },
       ...pgaFazioUsgaTees,
+    ],
+  },
+};
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Palm Beach National Golf & Country Club (Lake Worth, Florida, EUA) — campo de
+   treino perto do Holiday Classic (20/12/2026, pedido da Mariana: «cria esta entrada
+   deste campo… para calcular uma ronda de treino que SD iria dar»).
+   CR/Slope: USGA NCRDB, CourseID 34755 (lida a 20/12/2026 no browser) — 4 tees × 2
+   sexos, todos par 72. O tee «Black» (73.0/132) e o Gold de 5622 jd que andam noutros
+   sites são de um rating antigo: já não estão na USGA.
+   Cartão (jardas, par, SI): TheGrint e noon.golf, iguais buraco a buraco, e os
+   ratings deles batem com a USGA nos 8 tees; o BlueGolf não se lê (pede teste
+   anti-robô). O cartão do Greenskeeper é o antigo (outras jardas e outro SI).
+   Senhoras: par igual ao dos homens; SI de senhoras do noon.golf.
+   ───────────────────────────────────────────────────────────────────────── */
+
+const pbnPar = [5,4,3,4,4,4,5,3,4, 4,3,4,4,5,4,4,4,4]; // 72
+const pbnSIM = [18,11,15,12,1,6,16,13,10, 3,8,9,2,17,4,14,7,5];
+const pbnSIF = [17,4,18,13,5,9,14,16,10, 6,11,7,1,12,2,15,3,8];
+const pbnBlueYd  = [504,378,158,399,411,412,492,174,361, 404,154,361,413,501,378,384,349,343]; // 6576 jd
+const pbnWhiteYd = [483,349,141,353,405,398,465,155,339, 370,145,348,385,472,356,353,332,311]; // 6160 jd
+const pbnGoldYd  = [391,314,123,310,367,318,438,137,300, 339,136,329,350,403,311,296,313,294]; // 5469 jd
+const pbnRedYd   = [374,286,91,272,298,280,396,120,275, 308,127,287,328,388,308,259,300,271];  // 4968 jd
+
+function pbnTee(cor: string, hex: string, sex: "M" | "F", yd: number[], cr: number, slope: number): Tee {
+  const dist = yd2m(yd);
+  return {
+    teeId: `pbn-${cor.toLowerCase()}-${sex.toLowerCase()}`, sex, teeName: cor,
+    scorecardMeta: { teeColor: hex },
+    ratings: { holes18: { par: 72, courseRating: cr, slopeRating: slope } },
+    holes: vHoles(pbnPar, dist, sex === "F" ? pbnSIF : pbnSIM),
+    distances: vDist(dist),
+  };
+}
+
+const palmBeachNational: Course = {
+  courseKey: "away-palm-beach-national-golf-country-club",
+  master: {
+    courseId: "away-palm-beach-national-golf-country-club",
+    name: "Palm Beach National Golf & Country Club",
+    country: "EUA",
+    links: {
+      fpg: null,
+      scorecards: "https://thegrint.com/golf-courses/us/florida/palm-beach-national-golf-course/palm-beach-national-golf-course",
+      extra: [{ label: "Palm Beach National — site do clube", url: "https://www.palmbeachnational.com/golf" }, ncrdbLink(34755)],
+    },
+    tees: [
+      pbnTee("Blue", "#3b82f6", "M", pbnBlueYd, 71.6, 128),
+      pbnTee("White", "#ffffff", "M", pbnWhiteYd, 69.9, 125),
+      pbnTee("Gold", "#daa520", "M", pbnGoldYd, 66.5, 115),
+      pbnTee("Red", "#ef4444", "M", pbnRedYd, 64.2, 110),
+      pbnTee("Blue", "#3b82f6", "F", pbnBlueYd, 77.6, 138),
+      pbnTee("White", "#ffffff", "F", pbnWhiteYd, 75.9, 134),
+      pbnTee("Gold", "#daa520", "F", pbnGoldYd, 72.1, 126),
+      pbnTee("Red", "#ef4444", "F", pbnRedYd, 69.1, 122),
     ],
   },
 };
@@ -2933,6 +2993,7 @@ export function getExtraCourses(): Course[] {
     pgaNationalPalmer,
     pgaNationalMatch,
     pgaNationalFazio,
+    palmBeachNational,
     slieveRussellMain,
     slieveRussellIrlanda,
     paradorMalagaDelGolf,
