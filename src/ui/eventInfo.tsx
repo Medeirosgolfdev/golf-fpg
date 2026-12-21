@@ -8,7 +8,7 @@
  */
 import { fpgScoringUrl } from "../utils/format";
 import { isTcodeIntlFpg, useProvaFora } from "../data/provasFora";
-import { PillBadge } from "./PillBadge";
+import { PillBadge, isIntlPill } from "./PillBadge";
 import ExtLink from "./ExternalLink";
 
 /** Retorna a pill efectiva: usa _pill dos dados ou auto-detecta INTL/REGIONAL/NACIONAL */
@@ -25,10 +25,26 @@ export function effectivePill(round: { _pill?: string; course?: string; scoreOri
   return "";
 }
 
+/* ─── Explicação da pílula «🌍 INTL» das voltas (21/12/2026) ───
+ * Origem «Intern» da FPG: 1043 cartões em 207 jogadores, todos com o campo e o
+ * buraco a buraco; ~4 % são provas internacionais em Portugal (Faldo Madeira,
+ * Justin Rose Telegraph, Super Bock Ladies Open). A pílula também aparece nas
+ * voltas que acrescentamos antes de chegarem à FPG — aí não se diz «na FPG». */
+const INTL_TITLE = "Prova internacional. Quase sempre no estrangeiro; algumas são em Portugal (ex.: Faldo Madeira).";
+export function intlPillTitle(origin?: string): string {
+  return (origin || "").trim().toUpperCase() === "INTERN"
+    ? `${INTL_TITLE} Registada na FPG com o campo e o cartão buraco a buraco.`
+    : INTL_TITLE;
+}
+
 /* ─── Origin Pill (EDS / Treino / Extra / Import / Indiv) ─── */
-const ORIGIN_MAP: Record<string, { label: string; cls: string }> = {
+const ORIGIN_MAP: Record<string, { label: string; cls: string; title?: string }> = {
   EDS:     { label: "EDS",     cls: "p p-sm p-origin p-eds" },
-  IMPORT:  { label: "IMPORT",  cls: "p p-sm p-origin p-import" },
+  // Origem «Import» da FPG: 734 cartões, todos com o total e o CR/Slope, nenhum
+  // com o buraco a buraco nem o campo («NONE»). Os nomes genéricos («Registo de
+  // hcp EUA», «Resultado no estrangeiro») podem ser voltas fora de torneio.
+  IMPORT:  { label: "IMPORT",  cls: "p p-sm p-origin p-import",
+             title: "Volta trazida do registo de handicap de outra federação: a FPG tem o total e o SD, mas não o cartão buraco a buraco nem o campo. Pode não ter sido num torneio." },
   INDIV:   { label: "INDIV",   cls: "p p-sm p-origin p-indiv" },
   TREINO:  { label: "TREINO",  cls: "p p-sm p-origin p-treino" },
   EXTRA:   { label: "EXTRA",   cls: "p p-sm p-origin p-extra" },
@@ -40,7 +56,7 @@ export function OriginPill({ origin }: { origin?: string }) {
   if (!key || key === "TORN" || key === "INTERN") return null;
   const entry = ORIGIN_MAP[key];
   if (!entry) return null;
-  return <span className={entry.cls}>{entry.label}</span>;
+  return <span className={entry.cls} title={entry.title}>{entry.label}</span>;
 }
 
 /* ─── External Links (classificação, etc.) ─── */
@@ -178,7 +194,7 @@ export function EventInfo({ name, origin, pill, links, fed, tcode, ccode, course
     <span className="u-d-inline-flex u-fwr-wrap u-ai-center u-gap-6px">
       {nameNode}
       <OriginPill origin={origin} />
-      <PillBadge pill={pill} />
+      <PillBadge pill={pill} title={isIntlPill(pill) ? intlPillTitle(origin) : undefined} />
       <LinkBtns links={links} />
       {showFallbackIcon && (
         <ExtLink

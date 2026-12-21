@@ -206,6 +206,10 @@ function normalizePill(raw: string): string {
   if (["AWAY","AWAY INTL","INTERNACIONAL","INTERN"].includes(p)) return "INTL";
   return p;
 }
+/** A pílula que o `PillBadge` desenha para este valor é a «🌍 INTL»? */
+export function isIntlPill(pill?: string): boolean {
+  return !!pill && normalizePill(pill) === "INTL";
+}
 export function PillBadge({ pill, title }: { pill?: string; title?: string }) {
   if (!pill) return null;
   const normalized = normalizePill(pill);

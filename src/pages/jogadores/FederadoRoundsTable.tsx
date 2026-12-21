@@ -14,9 +14,9 @@ import ListaTabela, { type ListaColuna } from "../../ui/ListaTabela";
 import { HoleBadge, GrossCell, MUTED } from "../../ui/tableCells";
 import TeePill from "../../ui/TeePill";
 import TeeDate from "../../ui/TeeDate";
-import { PillBadge } from "../../ui/PillBadge";
+import { PillBadge, isIntlPill } from "../../ui/PillBadge";
 import { CourseLink } from "../../ui/jogadoresHelpers";
-import { OriginPill, effectivePill } from "../../ui/eventInfo";
+import { OriginPill, effectivePill, intlPillTitle } from "../../ui/eventInfo";
 import { isoToDmy } from "../../utils/format";
 
 /** Info extra de cada ronda extraída do ScoreCard (tee, gross, CR, slope). */
@@ -91,15 +91,18 @@ export default function FederadoRoundsTable({ rounds, hcpRef, onOpenScorecard, e
     { key: "course", label: "Campo", width: "150px", sortable: true, render: r => <CourseLink name={r.course_description} /> },
     {
       key: "event", label: "Prova", sortable: true,
-      render: r => (
-        <>
-          <span className="muted">{r.tournament_description}</span>
-          <OriginPill origin={r.score_origin} />
-          {/* effectivePill partilhado com a ByDateView: INTL (origem INTERN) ou
-              REGIONAL/NACIONAL pelo nome da prova. */}
-          <PillBadge pill={effectivePill({ scoreOrigin: r.score_origin, eventName: r.tournament_description })} />
-        </>
-      ),
+      render: r => {
+        // effectivePill partilhado com a ByDateView: INTL (origem INTERN) ou
+        // REGIONAL/NACIONAL pelo nome da prova.
+        const pill = effectivePill({ scoreOrigin: r.score_origin, eventName: r.tournament_description });
+        return (
+          <>
+            <span className="muted">{r.tournament_description}</span>
+            <OriginPill origin={r.score_origin} />
+            <PillBadge pill={pill} title={isIntlPill(pill) ? intlPillTitle(r.score_origin) : undefined} />
+          </>
+        );
+      },
     },
     { key: "holes", label: "Bur.", width: "44px", align: "right", sortable: true, render: r => <HoleBadge hc={r.hole_count} /> },
     { key: "hcp", label: "HCP", width: "46px", align: "right", sortable: true, render: r => r.calc_hcp_index ?? r.calculated_exact_hcp ?? "" },
@@ -126,7 +129,7 @@ export default function FederadoRoundsTable({ rounds, hcpRef, onOpenScorecard, e
       key: "origin", label: "Tipo", width: "96px", sortable: true,
       render: r => {
         const originKey = (r.score_origin || "").trim().toUpperCase();
-        if (originKey === "INTERN") return <PillBadge pill="INTL" />;
+        if (originKey === "INTERN") return <PillBadge pill="INTL" title={intlPillTitle(r.score_origin)} />;
         if (!originKey || originKey === "TORN") return <span className="muted fs-10">Torneio</span>;
         // EDS / INDIV / TREINO / EXTRA / IMPORT → pill documentado (OriginPill)
         return <OriginPill origin={r.score_origin} />;
