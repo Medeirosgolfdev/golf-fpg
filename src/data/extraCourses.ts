@@ -2460,22 +2460,35 @@ function pgaTee18(teeId: string, sex: "M" | "F" | "U", teeName: string, teeColor
   };
 }
 
+// Jardas por buraco dos tees do clube: cartão do TheGrint (20/12/2026) — totais, CR e Slope
+// iguais aos da USGA nos 15 tees; par e SI iguais aos do PDF USKids. SI de senhoras não
+// publicado: os tees F ficam sem SI.
+const pgaFazioYd: Record<string, number[]> = {"1":[500,354,367,534,152,350,191,412,380,362,392,502,161,392,341,207,519,435],"2":[482,325,344,519,138,341,177,388,361,344,360,490,141,370,320,185,502,400],"3":[433,294,318,467,125,310,131,332,346,320,328,456,122,343,282,149,460,358],"4":[399,275,301,428,111,291,124,291,305,278,308,413,107,305,275,139,420,347],"5":[326,229,227,347,111,236,124,207,240,224,217,312,107,232,201,139,324,251],"23":[482,325,318,467,138,341,131,388,361,344,360,456,141,343,320,149,502,400],"34":[433,294,318,467,125,291,131,332,305,320,308,456,122,305,282,139,420,347],"haig":[515,380,398,575,158,406,211,428,391,388,427,515,183,413,355,234,536,464]};
+function fazioTee(teeId: string, sex: "M" | "F", teeName: string, yd: number[], cr: number, slope: number): Tee {
+  const dist = yd2m(yd);
+  return {
+    teeId, sex, teeName,
+    ratings: { holes18: { par: 72, courseRating: cr, slopeRating: slope } },
+    holes: vHoles(pgaFazioPar, dist, sex === "M" ? pgaFazioSIM : undefined),
+    distances: vDist(dist),
+  };
+}
 const pgaFazioUsgaTees: Tee[] = [
-  ncrdbTee("pgaFazio-haig-m", "M", "Haig", pgaFazioPar, 72, 73.9, 130, 6977),
-  ncrdbTee("pgaFazio-1-m", "M", "Tee 1", pgaFazioPar, 72, 71.9, 127, 6551),
-  ncrdbTee("pgaFazio-2-m", "M", "Tee 2", pgaFazioPar, 72, 70, 125, 6187),
-  ncrdbTee("pgaFazio-23-m", "M", "Tee 2/3", pgaFazioPar, 72, 68.5, 122, 5966),
-  ncrdbTee("pgaFazio-3-m", "M", "Tee 3", pgaFazioPar, 72, 67.2, 117, 5574),
-  ncrdbTee("pgaFazio-34-m", "M", "Tee 3/4", pgaFazioPar, 72, 66.3, 114, 5395),
-  ncrdbTee("pgaFazio-4-m", "M", "Tee 4", pgaFazioPar, 72, 65.2, 112, 5117),
-  ncrdbTee("pgaFazio-5-m", "M", "Tee 5", pgaFazioPar, 72, 60.7, 103, 4054),
-  ncrdbTee("pgaFazio-1-f", "F", "Tee 1", pgaFazioPar, 72, 77.5, 137, 6551),
-  ncrdbTee("pgaFazio-2-f", "F", "Tee 2", pgaFazioPar, 72, 76.1, 134, 6187),
-  ncrdbTee("pgaFazio-23-f", "F", "Tee 2/3", pgaFazioPar, 72, 74.3, 130, 5966),
-  ncrdbTee("pgaFazio-3-f", "F", "Tee 3", pgaFazioPar, 72, 72.8, 126, 5574),
-  ncrdbTee("pgaFazio-34-f", "F", "Tee 3/4", pgaFazioPar, 72, 71.5, 124, 5395),
-  ncrdbTee("pgaFazio-4-f", "F", "Tee 4", pgaFazioPar, 72, 70.1, 121, 5117),
-  ncrdbTee("pgaFazio-5-f", "F", "Tee 5", pgaFazioPar, 72, 64.4, 106, 4054),
+  fazioTee("pgaFazio-haig-m", "M", "Haig", pgaFazioYd["haig"], 73.9, 130),
+  fazioTee("pgaFazio-1-m", "M", "Tee 1", pgaFazioYd["1"], 71.9, 127),
+  fazioTee("pgaFazio-2-m", "M", "Tee 2", pgaFazioYd["2"], 70, 125),
+  fazioTee("pgaFazio-23-m", "M", "Tee 2/3", pgaFazioYd["23"], 68.5, 122),
+  fazioTee("pgaFazio-3-m", "M", "Tee 3", pgaFazioYd["3"], 67.2, 117),
+  fazioTee("pgaFazio-34-m", "M", "Tee 3/4", pgaFazioYd["34"], 66.3, 114),
+  fazioTee("pgaFazio-4-m", "M", "Tee 4", pgaFazioYd["4"], 65.2, 112),
+  fazioTee("pgaFazio-5-m", "M", "Tee 5", pgaFazioYd["5"], 60.7, 103),
+  fazioTee("pgaFazio-1-f", "F", "Tee 1", pgaFazioYd["1"], 77.5, 137),
+  fazioTee("pgaFazio-2-f", "F", "Tee 2", pgaFazioYd["2"], 76.1, 134),
+  fazioTee("pgaFazio-23-f", "F", "Tee 2/3", pgaFazioYd["23"], 74.3, 130),
+  fazioTee("pgaFazio-3-f", "F", "Tee 3", pgaFazioYd["3"], 72.8, 126),
+  fazioTee("pgaFazio-34-f", "F", "Tee 3/4", pgaFazioYd["34"], 71.5, 124),
+  fazioTee("pgaFazio-4-f", "F", "Tee 4", pgaFazioYd["4"], 70.1, 121),
+  fazioTee("pgaFazio-5-f", "F", "Tee 5", pgaFazioYd["5"], 64.4, 106),
 ];
 const pgaPalmerUsgaTees: Tee[] = [
   ncrdbTee("pgaPalmer-king-m", "M", "King", pgaPalmerPar, 72, 74.7, 142, 7077),
