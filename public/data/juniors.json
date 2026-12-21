@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T13:34:50.343Z",
+  "generatedAt": "2026-12-21T14:46:00.794Z",
   "juniors": [
     {
       "id": "u391389",
@@ -559698,7 +559698,13 @@
             "PJA"
           ],
           "primary": true
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "francisco saraiva|PT"
+          }
+        ]
       },
       "tournamentIds": [
         "fpg-000-10825-20250414-sub_14",
@@ -559712,7 +559718,8 @@
         "fpg-000-10939-20260430-sub_14",
         "fpg-003-10477-20240826-all",
         "fpg-003-10564-20250819-all",
-        "fpg-003-10652-20260819-all"
+        "fpg-003-10652-20260819-all",
+        "egr-egr13033"
       ],
       "hcpHistory": [
         {
@@ -560428,10 +560435,12 @@
         "confidence": "strong",
         "evidence": [
           "fpg:39097",
+          "egr:francisco saraiva|PT",
           "dob:2012-04-20"
         ],
         "mergedFromSources": [
-          "fpg"
+          "fpg",
+          "egr"
         ]
       }
     },
@@ -576392,7 +576401,13 @@
             "PJA"
           ],
           "primary": true
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "tomas lima pinto|PT"
+          }
+        ]
       },
       "tournamentIds": [
         "fpg-189-10097-20240412-all",
@@ -576414,7 +576429,8 @@
         "fpg-000-10770-20240624-sub_12",
         "fpg-000-10869-20250424-sub_14",
         "fpg-029-10543-20260424-all",
-        "fpg-192-10019-20251129-all"
+        "fpg-192-10019-20251129-all",
+        "egr-egr13033"
       ],
       "hcpHistory": [
         {
@@ -576926,10 +576942,12 @@
         "confidence": "strong",
         "evidence": [
           "fpg:46037",
+          "egr:tomas lima pinto|PT",
           "dob:2012-04-18"
         ],
         "mergedFromSources": [
-          "fpg"
+          "fpg",
+          "egr"
         ]
       },
       "rfegOficial": {
@@ -596911,7 +596929,8 @@
         "fpg-192-10019-20251129-all",
         "fpg-003-10652-20260819-all",
         "fpg-987-10204-20250523-all",
-        "wjgc-brjgt2537_boys_12-13"
+        "wjgc-brjgt2537_boys_12-13",
+        "egr-egr13033"
       ],
       "hcpHistory": [
         {
@@ -1888250,6 +1888269,7 @@
         "wjgc-bjgtcl2627_farleigh_boys_13-14",
         "wjgc-bjgtcl264_ely-city_12-13",
         "faldo-faldo1_2026",
+        "egr-egr13033",
         "egr-egr12428",
         "scottishgolf-57816"
       ],
@@ -2440334,6 +2440354,254 @@
       }
     },
     {
+      "id": "xf58c7bf7d1",
+      "canonicalName": "Finn Gordon",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "NL",
+      "country": "NL",
+      "region": null,
+      "club": "Rozenstein/Wassenaar",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "finn gordon|NL"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "egr-egr13033",
+        "egr-egr6710"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "egr:finn gordon|NL"
+        ],
+        "mergedFromSources": [
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "x20b233b897",
+      "canonicalName": "Harry Seabrook",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "Not Available",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "harry seabrook|GB"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "egr-egr13033"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "egr:harry seabrook|GB"
+        ],
+        "mergedFromSources": [
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "x33a9ea7041",
+      "canonicalName": "Miguel Ferreira",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "PT",
+      "country": "PT",
+      "region": null,
+      "club": "Not Available",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "miguel ferreira|PT"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "egr-egr13033"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-11-06",
+          "hcpExact": 15.4,
+          "source": "entry-list",
+          "label": "Entry List Castro Marim U14 — Rapazes (FPG, 06/11/2026)"
+        },
+        {
+          "date": "2026-11-05",
+          "hcpExact": 15.4,
+          "source": "entry-list",
+          "label": "Entry List Castro Marim U14 — Rapazes (FPG, 05/11/2026)"
+        },
+        {
+          "date": "2026-11-04",
+          "hcpExact": 15.4,
+          "source": "entry-list",
+          "label": "Entry List Castro Marim U14 — Rapazes (FPG, 04/11/2026)"
+        },
+        {
+          "date": "2026-11-02",
+          "hcpExact": 16.4,
+          "source": "entry-list",
+          "label": "Entry List Castro Marim U14 — Rapazes (FPG, 02/11/2026)"
+        },
+        {
+          "date": "2026-10-28",
+          "hcpExact": 16.4,
+          "source": "entry-list",
+          "label": "Entry List Castro Marim U14 — Rapazes (FPG, 28/10/2026)"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "egr:miguel ferreira|PT"
+        ],
+        "mergedFromSources": [
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "x5d2335fd2d",
+      "canonicalName": "Mario Moura",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "PT",
+      "country": "PT",
+      "region": null,
+      "club": "Not Available",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "mario moura|PT"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "egr-egr13033"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "egr:mario moura|PT"
+        ],
+        "mergedFromSources": [
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "x0d661f8e53",
+      "canonicalName": "Jonas Breitenbaum",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "AT",
+      "country": "AT",
+      "region": null,
+      "club": "Schloss Schönborn",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "jonas breitenbaum|AT"
+          },
+          {
+            "sourceId": "oegv",
+            "key": "jonas breitenbaum|AT"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "egr-egr13033",
+        "oegv-17002838",
+        "oegv-17002880",
+        "oegv-17002885"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-07-11",
+          "hcpExact": 15.9,
+          "source": "oegv",
+          "label": "5. Austrian Juniors Golf Tour presented by Bernd Wiesberger U14, U16, U18"
+        },
+        {
+          "date": "2026-05-23",
+          "hcpExact": 21.6,
+          "source": "oegv",
+          "label": "3. Austrian Juniors Golf Tour presented by Bernd Wiesberger U14, U16, U18"
+        },
+        {
+          "date": "2026-04-11",
+          "hcpExact": 24.8,
+          "source": "oegv",
+          "label": "1. Austrian Juniors Golf Tour presented by Bernd Wiesberger"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "egr:jonas breitenbaum|AT",
+          "oegv:jonas breitenbaum|AT"
+        ],
+        "mergedFromSources": [
+          "egr",
+          "oegv"
+        ]
+      }
+    },
+    {
+      "id": "x00dc472c9e",
+      "canonicalName": "Benton Schroeder",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "NL",
+      "country": "NL",
+      "region": null,
+      "club": "Not Available",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "egr",
+            "key": "benton schroeder|NL"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "egr-egr13033"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "egr:benton schroeder|NL"
+        ],
+        "mergedFromSources": [
+          "egr"
+        ]
+      }
+    },
+    {
       "id": "xd095a0621e",
       "canonicalName": "Joshua Haylock",
       "aliases": [],
@@ -2577247,65 +2577515,6 @@
       }
     },
     {
-      "id": "x0d661f8e53",
-      "canonicalName": "Jonas Breitenbaum",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "AT",
-      "country": "AT",
-      "region": null,
-      "club": "Schloss Schönborn",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "jonas breitenbaum|AT"
-          },
-          {
-            "sourceId": "oegv",
-            "key": "jonas breitenbaum|AT"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "oegv-17002838",
-        "oegv-17002880",
-        "oegv-17002885"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-07-11",
-          "hcpExact": 15.9,
-          "source": "oegv",
-          "label": "5. Austrian Juniors Golf Tour presented by Bernd Wiesberger U14, U16, U18"
-        },
-        {
-          "date": "2026-05-23",
-          "hcpExact": 21.6,
-          "source": "oegv",
-          "label": "3. Austrian Juniors Golf Tour presented by Bernd Wiesberger U14, U16, U18"
-        },
-        {
-          "date": "2026-04-11",
-          "hcpExact": 24.8,
-          "source": "oegv",
-          "label": "1. Austrian Juniors Golf Tour presented by Bernd Wiesberger"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "egr:jonas breitenbaum|AT",
-          "oegv:jonas breitenbaum|AT"
-        ],
-        "mergedFromSources": [
-          "egr",
-          "oegv"
-        ]
-      }
-    },
-    {
       "id": "x039a3d923c",
       "canonicalName": "Nico Banaschewski",
       "aliases": [],
@@ -2634082,37 +2634291,6 @@
         "confidence": "strong",
         "evidence": [
           "egr:andrew settle|"
-        ],
-        "mergedFromSources": [
-          "egr"
-        ]
-      }
-    },
-    {
-      "id": "xf58c7bf7d1",
-      "canonicalName": "Finn Gordon",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "NL",
-      "country": "NL",
-      "region": null,
-      "club": "Rozenstein/Wassenaar",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "finn gordon|NL"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr6710"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "egr:finn gordon|NL"
         ],
         "mergedFromSources": [
           "egr"
@@ -3121171,13 +3121349,13 @@
     }
   ],
   "stats": {
-    "total": 44043,
+    "total": 44047,
     "droppedNoTourn": 36025,
-    "strong": 37491,
+    "strong": 37495,
     "probable": 6552,
     "manual": 0,
     "strongMerges": 20086,
-    "probableMerges": 24799,
+    "probableMerges": 24801,
     "manualMerges": 783,
     "collisionMerges": 272,
     "collisionSplits": 93,
