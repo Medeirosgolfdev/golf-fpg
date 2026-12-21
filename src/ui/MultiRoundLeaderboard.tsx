@@ -1,7 +1,8 @@
 ﻿// @refresh reset
 import { MultiRoundRow, PlayerFilter, EMPTY_FILTER, ExtraColumn } from "./multiRoundTypes";
 import { useCompareSelection } from "./useCompareSelection";
-import { fmtHcp, medal, birthYearOf, ageAtDate, todayIso } from "../utils/format";
+import { fmtHcp, birthYearOf, ageAtDate, todayIso } from "../utils/format";
+import { lugaresEmpatados, rotuloLugar } from "../utils/classificacao";
 import { birthCells, birthFieldsOf, pillDoAno, IdadeDoEscalaoCtx } from "./BirthCells";
 import BirthPill from "./BirthPill";
 import { RowsFilterBar, filterRows, buildSexByName } from "./PlayerFilterBar";
@@ -377,6 +378,7 @@ export function MultiRoundLeaderboard({
   const compareSel = useCompareSelection<string | number>();
   const compareKey = (row: MultiRoundRow) => row.key || row.name;
   const visibleSorted = compareSel.filter(sorted, compareKey);
+  const empatados = lugaresEmpatados(withPos.map(r => r._pos));
 
   // Só depois de TODOS os hooks (10/11/2026): com o `return` lá em cima, uma
   // tabela que passasse de vazia a preenchida (ou o contrário) rebentava o React.
@@ -476,12 +478,8 @@ export function MultiRoundLeaderboard({
               const isCut = !!row.isCut && !row.isWD;       // eliminado no cut
               const dp = row._pos;
               const tpTone = (!isInc && !isWD && !isCut) ? toneClass(tp) : "";
-              const mdl = !isInc && !isWD && !isCut && dp != null ? medal(dp) : null;
-              const showPos = !isInc && !isWD && !isCut && (
-                sortable && sortKey === "pos"
-                  ? (idx === 0 || dp !== visibleSorted[idx - 1]._pos)
-                  : true
-              );
+              // Empatados todos com «T17», como no livescoring (rotuloLugar, utils/classificacao).
+              const lugar = !isInc && !isWD && !isCut && dp != null ? rotuloLugar(dp, empatados) : "";
               // Fundo/opacidade da linha e das colunas fixas (o Manuel fica com o da .row-manuel).
               const rowBg = row.isHighlighted ? "u-bg-bg-success-subtle"
                 : (isWD || isInc) ? "u-bg-bg-hover"
@@ -505,7 +503,7 @@ export function MultiRoundLeaderboard({
                         ? ""
                         : isInc
                           ? ""
-                          : showPos ? (mdl || dp) : ""}
+                          : lugar}
                   </td>
                   <td className={"lb-name sticky-col-1" + stickyBg}>
                     {/* Uma só bandeira: com o TournPName (playersDB) o país do «clube» vai-lhe por

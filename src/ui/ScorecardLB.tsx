@@ -16,7 +16,8 @@ import { useSort, compareNullsLast, compareValuesNullsLast } from "../hooks/useS
 import { isNoCardGross } from "../data/intlCommon";
 import { temCartao } from "../utils/classificacao";
 import { resumoJogado } from "../utils/parJogado";
-import { fmtHcp, ageAtDate, fmtDobPt, medal as medalOf } from "../utils/format";
+import { fmtHcp, ageAtDate, fmtDobPt } from "../utils/format";
+import { lugaresEmpatados, rotuloLugar } from "../utils/classificacao";
 import { distFromRound } from "../utils/analysisStats";
 import { medalNet, stablefordNet, sdNormalizado9, sdFaceAoHi, WHS_9H_EXPECTED_FROM } from "../utils/whsCalc";
 import { fmtSignTipo } from "../utils/format";
@@ -561,16 +562,15 @@ export function ScorecardLB({
   // Agora é seguro fazer early return — todos os hooks já foram chamados
   if (!rawPlayers.length) return <EmptyState size="sm" message="Scorecards não disponíveis." />;
 
+  // Empatados todos com «T17», como no livescoring (rotuloLugar, utils/classificacao).
+  const empatados = lugaresEmpatados(rawPlayers.filter((p) => !semCartao(p)).map(posOf).filter((n) => n < 9998));
   const rows: ScorecardRow[] = sorted.map((p, idx) => {
     const isWDPlayer = semCartao(p);
     const gross = isWDPlayer ? 0 : numGross(p);
     const dp = posOf(p);
-    const showPos = idx === 0 || dp !== posOf(sorted[idx - 1]);
-    const medalEmoji = medalOf(dp);
     const vModo = valorModo(p);
     const semModo = modoAtivo !== "stroke" && vModo == null;
-    const posDisplay =
-      isWDPlayer ? "WD" : semModo ? "–" : sortKey === "pos" || sortKey === "modo" ? (showPos ? medalEmoji ?? dp : "") : medalEmoji ?? dp;
+    const posDisplay = isWDPlayer ? "WD" : semModo ? "–" : rotuloLugar(dp, empatados);
     const esc = resolveEsc(p, escLookup, { tournamentDate: tournament.date, playersDB, fedBirthdates }) || tournament.escalao || "";
     const { sd } = sdOf(p);
     // Manuel e conterrâneo (`_isPortuguese`, marcado pelo construtor das provas de fora).

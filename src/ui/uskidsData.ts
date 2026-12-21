@@ -165,7 +165,7 @@ const bkc26Tees: Record<number, TeeInfo> = {
 
 // Holiday Classic 2025 – PGA National (t=20878) — CR/Slope ESTIMADOS a partir dos
 // tees da USGA (ratingsEstimados.ts, HOLIDAY25). Chaves = age_group dos results
-// deste torneio (só traz Boys 9–12). O de 2026 (t=23670) entra quando houver results.
+// deste torneio (só traz Boys 9–12).
 const PGA_FAZIO = "PGA National Golf Club - Fazio";
 const PGA_MATCH = "PGA National Golf Club - Match";
 const holiday25Tees: Record<number, TeeInfo> = {
@@ -174,10 +174,27 @@ const holiday25Tees: Record<number, TeeInfo> = {
   5: est(PGA_MATCH, "Boys 10 (Tee 4)", HOLIDAY25.matchBoys10),
   4: est(PGA_MATCH, "Boys 9 (Tee 3)", HOLIDAY25.matchBoys9),
 };
+// Holiday Classic 2026 (t=23670) — os mesmos tees de 2025 (jardas iguais buraco a buraco,
+// conferidas a 21/12/2026), agora com todos os escalões de 18 buracos; os de 9 ficam sem
+// rating (SD «—»). Chaves = age_group deste torneio (outra numeração da de 2025).
+const PGA_PALMER = "PGA National Golf Club - Palmer";
+const holiday26Tees: Record<number, TeeInfo> = {
+  7: est(PGA_FAZIO, "Boys 12 (Tee 6)", HOLIDAY25.fazioBoys12),
+  6: est(PGA_FAZIO, "Boys 11 (Tee 5)", HOLIDAY25.fazioBoys11),
+  5: est(PGA_MATCH, "Boys 10 (Tee 4)", HOLIDAY25.matchBoys10),
+  4: est(PGA_MATCH, "Boys 9 (Tee 3)", HOLIDAY25.matchBoys9),
+  8: est(PGA_PALMER, "Boys 13-14", HOLIDAY25.palmerBoys1314),
+  12: est(PGA_MATCH, "Girls 10", HOLIDAY25.matchGirls10),
+  13: est(PGA_MATCH, "Girls 11", HOLIDAY25.matchGirls11),
+  14: est(PGA_PALMER, "Girls 12", HOLIDAY25.palmerGirls12),
+  15: est(PGA_PALMER, "Girls 13-14", HOLIDAY25.palmerGirls1314),
+};
 
 export const TEES_LOOKUP: Record<number, Record<number, TeeInfo>> = {
   // ── Holiday Classic 2025 – PGA National (ESTIMADOS) ──
   20878: holiday25Tees,
+  // ── Holiday Classic 2026 – PGA National (ESTIMADOS) ──
+  23670: holiday26Tees,
   // ── British Kids Championship 2026 – The Vale (ESTIMADOS) ──
   22885: bkc26Tees,
   // ── Paris Invitational 2026 & 2025 – Golf Paris Val d'Europe (RED/BLUE) ──

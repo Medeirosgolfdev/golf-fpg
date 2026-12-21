@@ -396,7 +396,13 @@ export default function USKidsFieldPage() {
             acc.set(chave, a);
           }
         }
-        const { ordenados, pos } = classificarPorTotal([...acc.values()], a => a.n, a => a.total);
+        // Pelo ±par quando todos o têm (21/12/2026): numa volta a decorrer quem ainda vai a
+        // meio tem um gross mais baixo e passava à frente (o Manuel aparecia 25.º e era T18);
+        // o ±par dos buracos jogados é o que o livescoring ordena. Sem ±par, o total.
+        // (+500: o classificarPorTotal só aceita «totais» de cartão, entre 1 e 899.)
+        const vals = [...acc.values()];
+        const porPar = vals.length > 0 && vals.every(a => a.toPar != null);
+        const { ordenados, pos } = classificarPorTotal(vals, a => a.n, a => (porPar ? (a.toPar as number) + 500 : a.total));
         const eu = ordenados.find(a => a.manuel);
         if (eu) {
           manuelPos = pos.get(eu) ?? null;

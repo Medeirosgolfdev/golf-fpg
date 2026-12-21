@@ -8,6 +8,7 @@
  * Usar SEMPRE estas funções quando se ordena ou numera uma classificação.
  */
 import { isNoCardGross } from "../data/intlCommon";
+import { medal } from "./format";
 
 type VoltaLike = number | null | undefined | { gross?: number | null };
 
@@ -28,6 +29,22 @@ export function parsePos(pos: unknown): number | null {
   if (typeof pos === "number") return Number.isFinite(pos) && pos > 0 ? pos : null;
   const m = /^\s*T?\s*(\d+)\s*$/i.exec(String(pos ?? ""));
   return m ? parseInt(m[1], 10) : null;
+}
+
+/** Os lugares que aparecem mais de uma vez numa lista (os empatados). */
+export function lugaresEmpatados(posicoes: readonly (number | null | undefined)[]): Set<number> {
+  const vistos = new Set<number>(), empatados = new Set<number>();
+  for (const p of posicoes) {
+    if (p == null) continue;
+    if (vistos.has(p)) empatados.add(p); else vistos.add(p);
+  }
+  return empatados;
+}
+
+/** O lugar como no livescoring (21/12/2026, Mariana: «os empatados devem estar todos com a mesma
+ *  posição»): empatados TODOS com «T17»; sozinho, a medalha (1.º–3.º) ou o número. */
+export function rotuloLugar(pos: number, empatados: ReadonlySet<number>): string {
+  return empatados.has(pos) ? `T${pos}` : (medal(pos) ?? String(pos));
 }
 
 /** Lugares com empates sobre uma lista JÁ ordenada: 1, 2, 2, 4… */

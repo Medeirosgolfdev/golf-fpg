@@ -12,7 +12,8 @@ import type { Player, Tournament, ScorecardOptions } from "../data/fpgTypes";
 import { resolveEsc, computeSD, isRoundInProgress, playerDob } from "../data/fpgUtils";
 import { birthCells, birthFieldsOf } from "./BirthCells";
 import { ToggleChip } from "./FilterField";
-import { fmtHcp, medal, fmtDobPt } from "../utils/format";
+import { fmtHcp, fmtDobPt } from "../utils/format";
+import { lugaresEmpatados, rotuloLugar } from "../utils/classificacao";
 import { clubesSaoPaises } from "../utils/clubePais";
 import SortableHdr from "./SortableHdr";
 import EmptyState from "./EmptyState";
@@ -121,7 +122,8 @@ export function AllRoundsScorecardLB({
     player: Player; age: number | null; dob: string | null; teeName?: string;
     hcp: number | null; hcpEst?: boolean; isWD: boolean; pos: number | null;
   };
-  const posStr = (r: Line) => (r.isWD ? "WD" : r.pos != null ? medal(r.pos) ?? String(r.pos) : "–");
+  // Empatados todos com «T17», como no livescoring (rotuloLugar, utils/classificacao).
+  const posStr = (r: Line, empatados: ReadonlySet<number>) => (r.isWD ? "WD" : r.pos != null ? rotuloLugar(r.pos, empatados) : "–");
   // O nome com a peça da volta (bandeira, ficha, seta do Kids 2, sexo) — escrito aqui à mão ficava
   // sem bandeira (04/12/2026, ela: «aqui nos scorecards não está a mostrar a bandeira junto ao nome»).
   const nameOf = (r: Line) => nomeNaTabela(r.player, { playersDB, clubesSaoPaises: clubesPaises, noPlayerLink, nameDecorator });
@@ -173,8 +175,8 @@ export function AllRoundsScorecardLB({
   const rows: ScorecardRow[] = useMemo(() => {
     if (groupMode) {
       // ── Agrupado: as voltas de cada jogador seguidas, a 1ª com o nome ──
+      const empG = lugaresEmpatados(gDisplayedTodos.filter((r) => !r.isWD).map((r) => r.pos));
       return gDisplayed.flatMap((row, playerIdx) => {
-        const showPos = playerIdx === 0 || row.pos !== gDisplayed[playerIdx - 1].pos || row.isWD;
         const playerBg = playerIdx % 2 === 0 ? undefined : "var(--bg-muted)";
         const firstRi = row.rds.findIndex((r) => r != null);
         return row.rds.flatMap((rd, ri): ScorecardRow[] => {
@@ -187,7 +189,7 @@ export function AllRoundsScorecardLB({
             key: `${row.key}:${ri}`, fedCode: row.fed,
             // Manuel e portugueses destacados em todas as voltas do jogador, como na volta.
             ...destaqueDaLinha(row.player),
-            pos: first && showPos ? posStr(row) : "",
+            pos: first ? posStr(row, empG) : "",
             gross: rd.gross, toPar: rd.toPar, scores: rd.scores,
             holePars: rd.holePars.length ? rd.holePars : par,
             rowBg: bg, stickyBg: bg, groupSep: sep,
@@ -199,14 +201,14 @@ export function AllRoundsScorecardLB({
       });
     }
     // ── Independente: uma linha por volta ──
+    const empI = lugaresEmpatados(displayedTodos.filter((r) => !r.isWD).map((r) => r.pos));
     return displayed.map((row, idx): ScorecardRow => {
-      const showPos = idx === 0 || row.pos !== displayed[idx - 1].pos || row.isWD;
       const bg = idx % 2 === 0 ? undefined : "var(--bg-muted)";
       const sep = idx > 0 ? "light" as const : undefined;
       return {
         key: row.key, fedCode: row.fed,
         ...destaqueDaLinha(row.player),
-        pos: showPos ? posStr(row) : "",
+        pos: posStr(row, empI),
         gross: row.rd.gross, toPar: row.rd.toPar, scores: row.rd.scores,
         holePars: row.rd.holePars.length ? row.rd.holePars : par,
         rowBg: bg, stickyBg: bg, groupSep: sep,
