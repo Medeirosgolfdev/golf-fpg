@@ -332,12 +332,37 @@ function doralDist18(dist: number[]): { total: number; front9: number; back9: nu
    30/10/2026 pelo browser; sem data de rating): CR/Slope por tee e sexo e o comprimento
    total (jardas × 0,9144). Sem metros por buraco nem SI oficiais — par por buraco do
    cartão já usado nos tees USKids quando é o mesmo desenho; sem ele, par só no total. */
+/* Cartões por buraco dos tees da USGA (jardas, par, SI dos homens): TheGrint, lido a
+ * 21/12/2026. Só entram quando a soma das jardas dá o comprimento da USGA (ncrdbTee confere):
+ * nos tees em que o TheGrint tem outra medição (Doral: Golden Palm Black/Gold/Blue/White,
+ * Silver Fox Black, Blue Monster Black/Gold/Blue/White/Red) fica só o total. SI das
+ * senhoras só no Palmer (do PDF USKids); nos outros não é publicado. */
+interface CartaoNcrdb { par?: number[]; siM?: number[]; siF?: number[]; yd: Record<string, number[]> }
+const CARTOES_NCRDB: Record<string, () => CartaoNcrdb> = {
+  pgaPalmer: () => ({ siM: pgaPalmerSIM, siF: pgaPalmerSIF, yd: {"1":[421,171,385,518,198,403,370,546,393,183,386,487,150,340,351,408,406,574],"2":[376,141,355,499,153,387,337,467,362,171,358,469,128,308,330,374,375,537],"3":[328,109,341,437,120,374,275,438,347,161,346,425,107,292,289,348,299,482],"4":[268,94,306,391,90,316,233,416,285,119,296,396,90,239,229,318,262,418],"5":[234,94,231,360,90,240,221,340,220,119,232,326,90,220,229,238,227,333],"12":[376,141,355,518,153,387,370,546,362,171,358,487,128,340,351,374,375,537],"23":[328,141,341,437,153,374,337,438,362,161,358,469,128,308,289,374,375,482],"34":[328,109,306,437,120,316,275,438,285,119,296,425,107,292,289,318,299,418],"king":[454,177,409,546,235,418,378,561,421,202,415,502,159,358,374,435,432,601]} }),
+  pgaMatch: () => ({ par: [4,3,4,3,5,3,4,4,4,4,3,4,3,4,4,4,4,3], siM: pgaMatchSIM, yd: {"anchor":[430,160,447,166,487,187,424,416,404,419,170,317,142,326,442,270,394,188],"sailboat":[368,121,354,128,400,156,370,345,364,377,147,281,131,262,377,230,322,156],"helm":[302,120,255,115,349,132,294,290,326,290,122,210,116,178,311,184,257,129]} }),
+  doralRT: () => ({ par: [5,3,5,4,5,3,4,3,4,5,3,5,4,3,4,3,4,5], siM: [3,13,9,5,1,17,7,15,11,4,16,2,12,18,8,10,14,6], yd: {"black":[608,231,487,296,487,207,370,151,401,535,185,485,359,173,394,199,301,526],"gold":[551,201,474,283,437,166,358,144,377,474,178,449,348,165,364,181,279,489],"blue":[535,190,468,271,425,155,346,128,360,468,159,434,321,141,354,170,268,467],"white":[511,160,422,244,389,121,334,120,335,393,140,420,293,129,344,160,257,457],"red":[473,150,375,210,341,114,282,112,271,386,86,353,268,92,251,117,217,427]} }),
+  doralGP: () => ({ siM: [11,7,9,1,3,13,15,5,17,10,2,18,12,4,16,6,14,8], yd: {"black":[496,585,430,539,389,415,222,425,242,330,597,150,343,429,217,533,201,469],"gold":[414,494,418,476,377,407,208,415,179,313,561,136,306,401,146,502,182,389],"blue":[402,475,397,468,338,386,184,395,153,303,540,126,300,379,137,485,174,360],"white":[387,456,387,442,324,377,170,372,139,289,500,114,275,367,124,469,162,299],"red":[301,386,354,350,250,357,144,295,117,239,465,105,268,331,84,418,152,242]} }),
+  doralSF: () => ({ siM: [10,12,14,8,18,2,4,6,16,5,3,1,15,11,13,17,7,9], yd: {"black":[459,385,567,254,369,474,183,429,409,463,515,489,433,312,175,522,179,389],"gold":[442,361,535,201,344,391,153,363,381,421,462,459,400,305,170,468,166,376],"blue":[363,340,508,170,320,347,146,340,355,379,446,443,393,284,137,425,132,333],"white":[351,315,498,142,308,317,131,320,335,343,430,408,372,278,107,393,101,313],"red":[215,237,421,105,274,274,112,268,274,287,382,328,307,248,81,346,61,258]} }),
+  doralBM: () => ({ siM: [5,17,3,13,15,7,1,9,11,4,16,8,10,6,18,14,12,2], yd: {"black":[578,446,440,227,419,430,472,550,216,608,428,600,245,475,183,370,430,473],"gold":[559,381,404,196,402,416,442,528,207,572,344,589,230,439,157,325,410,433],"blue":[543,364,393,176,378,402,435,497,185,560,326,573,210,418,133,313,386,406],"white":[528,348,361,159,354,382,420,469,180,509,310,557,197,398,126,280,370,386],"red":[433,325,297,135,314,348,390,414,143,418,285,490,172,305,117,252,289,336]} }),
+};
 function ncrdbTee(teeId: string, sex: "M" | "F", teeName: string, par: number[] | null, parTotal: number, cr: number, slope: number, yards: number, teeColor?: string): Tee {
-  return {
+  const m = /^(.+)-([^-]+)-[mf]$/.exec(teeId);
+  const c = m ? CARTOES_NCRDB[m[1]]?.() : undefined;
+  const yd = m ? c?.yd[m[2]] : undefined;
+  const parB = c?.par ?? par;
+  const base = {
     teeId, sex, teeName,
     ...(teeColor ? { scorecardMeta: { teeColor } } : {}),
     ratings: { holes18: { par: parTotal, courseRating: cr, slopeRating: slope } },
-    holes: par ? par.map((p, i) => ({ hole: i + 1, par: p, si: null, distance: null })) : [],
+  };
+  if (yd && parB && yd.length === 18 && soma(yd) === yards && soma(parB) === parTotal) {
+    const dist = jardasParaMetrosPorBuraco(yd);
+    return { ...base, holes: vHoles(parB, dist, sex === "M" ? c?.siM : c?.siF), distances: vDist(dist) };
+  }
+  return {
+    ...base,
+    holes: parB ? parB.map((p, i) => ({ hole: i + 1, par: p, si: null, distance: null })) : [],
     distances: { total: jardasParaMetros(yards), front9: null, back9: null, holesCount: 18, complete18: false },
   };
 }
