@@ -1,12 +1,12 @@
 {
-  "geradoEm": "2026-12-21T05:22:57.899Z",
+  "geradoEm": "2026-12-21T23:21:46.797Z",
   "fed": "52884",
   "uskidsIds": [
     "630106",
     "605933"
   ],
-  "totalRondas": 174,
-  "totalCompanheirosUnicos": 207,
+  "totalRondas": 175,
+  "totalCompanheirosUnicos": 209,
   "cobertura": {
     "fpg": {
       "rondasJogadas": 146,
@@ -679,8 +679,8 @@
       ]
     },
     "uskids": {
-      "rondasJogadas": 21,
-      "rondasComDraw": 21,
+      "rondasJogadas": 22,
+      "rondasComDraw": 22,
       "torneiosJogados": 9,
       "torneiosComDraw": 9,
       "torneiosSemDrawDetalhe": []
@@ -702,17 +702,53 @@
       "teeTime": "11:02",
       "startHole": 1,
       "campo": "PGA National Golf Club - Fazio, PGA National Golf Club - Match, PGA National Golf Club - Palmer",
-      "jogadorScore": null,
+      "jogadorScore": {
+        "gross": 74,
+        "toPar": 2
+      },
       "companheiros": [
         {
           "nome": "Brian Kelley",
           "fed": null,
           "clube": null,
           "pais": "US",
-          "score": null
+          "score": {
+            "gross": 73,
+            "toPar": 1
+          }
         },
         {
           "nome": "Tom Wells",
+          "fed": null,
+          "clube": null,
+          "pais": "US",
+          "score": {
+            "gross": 72,
+            "toPar": 0
+          }
+        }
+      ]
+    },
+    {
+      "circuito": "USKids",
+      "torneioId": "usk-23670",
+      "torneioNome": "Holiday Classic 2026",
+      "data": "2026-12-21",
+      "ronda": 2,
+      "teeTime": "11:20",
+      "startHole": 1,
+      "campo": "PGA National Golf Club - Fazio, PGA National Golf Club - Match, PGA National Golf Club - Palmer",
+      "jogadorScore": null,
+      "companheiros": [
+        {
+          "nome": "Henry Fowler",
+          "fed": null,
+          "clube": null,
+          "pais": "US",
+          "score": null
+        },
+        {
+          "nome": "Tripp West",
           "fed": null,
           "clube": null,
           "pais": "US",
