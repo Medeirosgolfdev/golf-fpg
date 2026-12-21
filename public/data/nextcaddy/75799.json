@@ -1,7 +1,7 @@
 {
   "tourId": 75799,
   "url": "https://www.nextcaddy.com/tour/75799",
-  "scrapedAt": "2026-12-14T20:35:18.041Z",
+  "scrapedAt": "2026-12-21T11:41:14.848Z",
   "meta": {
     "name": "TORNEO FEMENINO OFICIAL DE NAVIDAD APROA-CJANGAN 15/12/2026",
     "organizer": null,
@@ -20,10 +20,874 @@
     "dateIso": "2026-12-15",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 30,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap 3A Categoria Liguilla Damas",
+      "expectedJugadores": 3,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Maria Isabel Carmona Priego",
+          "licencia": "AM06417565",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464368
+        },
+        {
+          "pos": 2,
+          "name": "Estrella Dominguez De La Concha-Castañeda",
+          "licencia": "AM06985113",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2465407
+        },
+        {
+          "pos": null,
+          "name": "Maria Dolores Moreno Martinez",
+          "licencia": "AMC4792373",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2467000
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap 2A Categoria Liguilla Damas",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Silvia Delgado-Brackenbury Ferrer",
+          "licencia": "AM06799715",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2464258
+        },
+        {
+          "pos": 2,
+          "name": "Esther Castro Palma",
+          "licencia": "AM06929261",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2469434
+        },
+        {
+          "pos": 3,
+          "name": "Eulalia Ruiz Rodriguez",
+          "licencia": "AM06897540",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2469432
+        },
+        {
+          "pos": 4,
+          "name": "Belen Garcia De Vinuesa Castro",
+          "licencia": "AM06988241",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469433
+        },
+        {
+          "pos": 5,
+          "name": "Lourdes Muñoz Alarcon",
+          "licencia": "AM06262699",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464259
+        },
+        {
+          "pos": 6,
+          "name": "Maria Pilar Perez Navero",
+          "licencia": "AM06885414",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2469431
+        },
+        {
+          "pos": 7,
+          "name": "Maria Del Mar Ribes Bautista",
+          "licencia": "AM06965342",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2469435
+        },
+        {
+          "pos": 8,
+          "name": "Concepcion Lopez-Cepero De Tena",
+          "licencia": "AM06189199",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2465365
+        },
+        {
+          "pos": 9,
+          "name": "Mª Antonia Ramirez Ramirez",
+          "licencia": "AM06189198",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2466227
+        },
+        {
+          "pos": 10,
+          "name": "Belen Ceular Villamandos",
+          "licencia": "AMC8076815",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2469437
+        },
+        {
+          "pos": 11,
+          "name": "Eva Baena Santos",
+          "licencia": "AM60483194",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2466225
+        },
+        {
+          "pos": 12,
+          "name": "Maria Reyes Ezquerra Jimenez",
+          "licencia": "AM06310827",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2465364
+        },
+        {
+          "pos": 13,
+          "name": "M. Angeles Martinez-Sagrera Martin",
+          "licencia": "AM06818685",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2466236
+        }
+      ]
+    },
+    {
+      "category": 3,
+      "categoryName": "Handicap 1A Categoria Liguilla Damas",
+      "expectedJugadores": 16,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Concepcion Rodriguez Herrero",
+          "licencia": "AM06959143",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2461796
+        },
+        {
+          "pos": 2,
+          "name": "Rocio Garcia-Aranda Pez",
+          "licencia": "AM06114520",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2469436
+        },
+        {
+          "pos": 3,
+          "name": "Pilar Fernandez Gomez",
+          "licencia": "AM06031929",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2466228
+        },
+        {
+          "pos": 4,
+          "name": "Asuncion Moreno Galiano",
+          "licencia": "AM06221523",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464216
+        },
+        {
+          "pos": 5,
+          "name": "M Carmen Lopez Del Campo",
+          "licencia": "AM06923151",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464403
+        },
+        {
+          "pos": 6,
+          "name": "Susana De La Guerra Irazu",
+          "licencia": "AM06358643",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2465247
+        },
+        {
+          "pos": 7,
+          "name": "Maria Carrere Lovera",
+          "licencia": "AM06310821",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464035
+        },
+        {
+          "pos": 8,
+          "name": "M. Angeles De La Torre Moran",
+          "licencia": "AM06323165",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2462576
+        },
+        {
+          "pos": 9,
+          "name": "Carmen Dominguez Ares",
+          "licencia": "AM17615191",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2466224
+        },
+        {
+          "pos": 10,
+          "name": "Maria Dolores Ruiz Gimenez",
+          "licencia": "AM06089117",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2466999
+        },
+        {
+          "pos": 11,
+          "name": "Maria Del Carmen Carmona Chacon",
+          "licencia": "AM06209278",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2462577
+        },
+        {
+          "pos": 12,
+          "name": "Ana Urbano Cuesta",
+          "licencia": "AM06204569",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2464257
+        },
+        {
+          "pos": 13,
+          "name": "Concepcion Sebastian Bueno",
+          "licencia": "AM06044763",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464404
+        },
+        {
+          "pos": 14,
+          "name": "Maria Del Mar Romero Garcia",
+          "licencia": "AM06050625",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 24,
+          "inscribedId": 2464391
+        },
+        {
+          "pos": null,
+          "name": "Beatriz Martinez-Sagrera Martin",
+          "licencia": "AM06343773",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2466998
+        },
+        {
+          "pos": null,
+          "name": "Olga Brinkmann Morales",
+          "licencia": "AM06990073",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2466226
+        }
+      ]
+    },
+    {
+      "category": 4,
+      "categoryName": "Handicap General",
+      "expectedJugadores": 32,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Concepcion Rodriguez Herrero",
+          "licencia": "AM06959143",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2461796
+        },
+        {
+          "pos": 2,
+          "name": "Silvia Delgado-Brackenbury Ferrer",
+          "licencia": "AM06799715",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2464258
+        },
+        {
+          "pos": 3,
+          "name": "Rocio Garcia-Aranda Pez",
+          "licencia": "AM06114520",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2469436
+        },
+        {
+          "pos": 4,
+          "name": "Pilar Fernandez Gomez",
+          "licencia": "AM06031929",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2466228
+        },
+        {
+          "pos": 5,
+          "name": "Asuncion Moreno Galiano",
+          "licencia": "AM06221523",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464216
+        },
+        {
+          "pos": 6,
+          "name": "M Carmen Lopez Del Campo",
+          "licencia": "AM06923151",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2464403
+        },
+        {
+          "pos": 7,
+          "name": "Susana De La Guerra Irazu",
+          "licencia": "AM06358643",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2465247
+        },
+        {
+          "pos": 8,
+          "name": "Esther Castro Palma",
+          "licencia": "AM06929261",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2469434
+        },
+        {
+          "pos": 9,
+          "name": "Eulalia Ruiz Rodriguez",
+          "licencia": "AM06897540",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2469432
+        },
+        {
+          "pos": 10,
+          "name": "Belen Garcia De Vinuesa Castro",
+          "licencia": "AM06988241",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469433
+        },
+        {
+          "pos": 11,
+          "name": "Maria Carrere Lovera",
+          "licencia": "AM06310821",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464035
+        },
+        {
+          "pos": 12,
+          "name": "M. Angeles De La Torre Moran",
+          "licencia": "AM06323165",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2462576
+        },
+        {
+          "pos": 13,
+          "name": "Lourdes Muñoz Alarcon",
+          "licencia": "AM06262699",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2464259
+        },
+        {
+          "pos": 14,
+          "name": "Carmen Dominguez Ares",
+          "licencia": "AM17615191",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2466224
+        },
+        {
+          "pos": 15,
+          "name": "Maria Pilar Perez Navero",
+          "licencia": "AM06885414",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2469431
+        },
+        {
+          "pos": 16,
+          "name": "Maria Isabel Carmona Priego",
+          "licencia": "AM06417565",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2464368
+        },
+        {
+          "pos": 17,
+          "name": "Maria Dolores Ruiz Gimenez",
+          "licencia": "AM06089117",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2466999
+        },
+        {
+          "pos": 18,
+          "name": "Maria Del Carmen Carmona Chacon",
+          "licencia": "AM06209278",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2462577
+        },
+        {
+          "pos": 19,
+          "name": "Ana Urbano Cuesta",
+          "licencia": "AM06204569",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2464257
+        },
+        {
+          "pos": 20,
+          "name": "Maria Del Mar Ribes Bautista",
+          "licencia": "AM06965342",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2469435
+        },
+        {
+          "pos": 21,
+          "name": "Estrella Dominguez De La Concha-Castañeda",
+          "licencia": "AM06985113",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2465407
+        },
+        {
+          "pos": 22,
+          "name": "Concepcion Lopez-Cepero De Tena",
+          "licencia": "AM06189199",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2465365
+        },
+        {
+          "pos": 23,
+          "name": "Concepcion Sebastian Bueno",
+          "licencia": "AM06044763",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2464404
+        },
+        {
+          "pos": 24,
+          "name": "Mª Antonia Ramirez Ramirez",
+          "licencia": "AM06189198",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2466227
+        },
+        {
+          "pos": 25,
+          "name": "Belen Ceular Villamandos",
+          "licencia": "AMC8076815",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2469437
+        },
+        {
+          "pos": 26,
+          "name": "Eva Baena Santos",
+          "licencia": "AM60483194",
+          "hcp": null,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2466225
+        },
+        {
+          "pos": 27,
+          "name": "Maria Reyes Ezquerra Jimenez",
+          "licencia": "AM06310827",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2465364
+        },
+        {
+          "pos": 28,
+          "name": "M. Angeles Martinez-Sagrera Martin",
+          "licencia": "AM06818685",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 19,
+          "inscribedId": 2466236
+        },
+        {
+          "pos": 29,
+          "name": "Maria Del Mar Romero Garcia",
+          "licencia": "AM06050625",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 24,
+          "inscribedId": 2464391
+        },
+        {
+          "pos": null,
+          "name": "Beatriz Martinez-Sagrera Martin",
+          "licencia": "AM06343773",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2466998
+        },
+        {
+          "pos": null,
+          "name": "Olga Brinkmann Morales",
+          "licencia": "AM06990073",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2466226
+        },
+        {
+          "pos": null,
+          "name": "Maria Dolores Moreno Martinez",
+          "licencia": "AMC4792373",
+          "hcp": null,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2467000
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap 3A Categoria Liguilla Damas",
+      "jugadores": 3
+    },
+    "2": {
+      "name": "Handicap 2A Categoria Liguilla Damas",
+      "jugadores": 13
+    },
+    "3": {
+      "name": "Handicap 1A Categoria Liguilla Damas",
+      "jugadores": 16
+    },
+    "4": {
+      "name": "Handicap General",
+      "jugadores": 32
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -546,13 +1410,370 @@
     }
   ],
   "estadisticas": {
-    "0": {},
-    "1": {},
-    "2": {},
-    "3": {},
-    "4": {},
-    "5": {},
-    "6": {}
+    "0": {
+      "p": {
+        "id": 162864,
+        "datos": [
+          [
+            "Tipo",
+            "Total"
+          ],
+          [
+            "Par",
+            32
+          ],
+          [
+            "Birdie",
+            3
+          ],
+          [
+            "Eagle",
+            0
+          ],
+          [
+            "Bogey",
+            121
+          ],
+          [
+            "Peor",
+            269
+          ]
+        ]
+      },
+      "bvg": {
+        "id": 162865,
+        "datos": [
+          [
+            "Hoyo",
+            "Sobrepar"
+          ],
+          [
+            "1",
+            44
+          ],
+          [
+            "2",
+            17
+          ],
+          [
+            "3",
+            35
+          ],
+          [
+            "4",
+            66
+          ],
+          [
+            "5",
+            39
+          ],
+          [
+            "6",
+            50
+          ],
+          [
+            "7",
+            52
+          ],
+          [
+            "8",
+            32
+          ],
+          [
+            "9",
+            40
+          ],
+          [
+            "10",
+            40
+          ],
+          [
+            "11",
+            36
+          ],
+          [
+            "12",
+            64
+          ],
+          [
+            "13",
+            47
+          ],
+          [
+            "14",
+            31
+          ],
+          [
+            "15",
+            46
+          ],
+          [
+            "16",
+            48
+          ],
+          [
+            "17",
+            58
+          ],
+          [
+            "18",
+            39
+          ]
+        ]
+      }
+    },
+    "1": {
+      "lxy": {
+        "id": 162866,
+        "datos": [
+          [
+            "Hoyo",
+            "CONCEPCION RODRIGUEZ HERRERO",
+            "SILVIA DELGADO-BRACKENBURY FERRER",
+            "PILAR FERNANDEZ GOMEZ"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 2",
+            0,
+            -2,
+            -1
+          ],
+          [
+            "Hoyo 3",
+            0,
+            -2,
+            -1
+          ],
+          [
+            "Hoyo 4",
+            -1,
+            -3,
+            0
+          ],
+          [
+            "Hoyo 5",
+            0,
+            -2,
+            2
+          ],
+          [
+            "Hoyo 6",
+            0,
+            -3,
+            2
+          ],
+          [
+            "Hoyo 7",
+            -1,
+            -5,
+            2
+          ],
+          [
+            "Hoyo 8",
+            -1,
+            -3,
+            2
+          ],
+          [
+            "Hoyo 9",
+            -1,
+            -3,
+            4
+          ],
+          [
+            "Hoyo 10",
+            0,
+            -1,
+            3
+          ],
+          [
+            "Hoyo 11",
+            0,
+            -1,
+            3
+          ],
+          [
+            "Hoyo 12",
+            1,
+            -1,
+            2
+          ],
+          [
+            "Hoyo 13",
+            1,
+            0,
+            2
+          ],
+          [
+            "Hoyo 14",
+            2,
+            -1,
+            2
+          ],
+          [
+            "Hoyo 15",
+            1,
+            -1,
+            2
+          ],
+          [
+            "Hoyo 16",
+            0,
+            0,
+            2
+          ],
+          [
+            "Hoyo 17",
+            0,
+            0,
+            2
+          ],
+          [
+            "Hoyo 18",
+            -1,
+            -1,
+            2
+          ]
+        ]
+      },
+      "hvg": {
+        "id": 162867,
+        "datos": [
+          [
+            "Hoyo",
+            "CONCEPCION RODRIGUEZ HERRERO",
+            "SILVIA DELGADO-BRACKENBURY FERRER",
+            "PILAR FERNANDEZ GOMEZ"
+          ],
+          [
+            "Hoyo 0",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 1",
+            0,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 2",
+            0,
+            -1,
+            -1
+          ],
+          [
+            "Hoyo 3",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 4",
+            -1,
+            -1,
+            1
+          ],
+          [
+            "Hoyo 5",
+            1,
+            1,
+            2
+          ],
+          [
+            "Hoyo 6",
+            0,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 7",
+            -1,
+            -2,
+            0
+          ],
+          [
+            "Hoyo 8",
+            0,
+            2,
+            0
+          ],
+          [
+            "Hoyo 9",
+            0,
+            0,
+            2
+          ],
+          [
+            "Hoyo 10",
+            1,
+            2,
+            -1
+          ],
+          [
+            "Hoyo 11",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 12",
+            1,
+            0,
+            -1
+          ],
+          [
+            "Hoyo 13",
+            0,
+            1,
+            0
+          ],
+          [
+            "Hoyo 14",
+            1,
+            -1,
+            0
+          ],
+          [
+            "Hoyo 15",
+            -1,
+            0,
+            0
+          ],
+          [
+            "Hoyo 16",
+            -1,
+            1,
+            0
+          ],
+          [
+            "Hoyo 17",
+            0,
+            0,
+            0
+          ],
+          [
+            "Hoyo 18",
+            -1,
+            -1,
+            0
+          ]
+        ]
+      }
+    }
   },
   "roundIds": [
     {
@@ -560,7 +1781,31 @@
       "roundId": 81297
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Carmona Chacon, Maria Del Carmen",
+          "holeNumber": 2,
+          "createdAt": "15/12/26 15:22:15",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Guerra Irazu, Susana De La",
+          "holeNumber": 18,
+          "createdAt": "15/12/26 15:22:18",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ruiz Rodriguez, Eulalia",
+          "holeNumber": 2,
+          "createdAt": "15/12/26 15:22:20",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
   ]

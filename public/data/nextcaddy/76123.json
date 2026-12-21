@@ -1,7 +1,7 @@
 {
   "tourId": 76123,
   "url": "https://www.nextcaddy.com/tour/76123",
-  "scrapedAt": "2026-12-14T20:35:18.194Z",
+  "scrapedAt": "2026-12-21T11:41:16.547Z",
   "meta": {
     "name": "LIG. DAMAS JORNADA 4 15/12/26",
     "organizer": null,
@@ -20,10 +20,828 @@
     "dateIso": "2026-12-15",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 28,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "3ª Categoria",
+      "expectedJugadores": 23,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Magdalena Valor Piechotta",
+          "licencia": "AME7990334",
+          "hcp": 38.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 39,
+          "toPar": -3,
+          "inscribedId": 2468993
+        },
+        {
+          "pos": 2,
+          "name": "Maria Del Carmen Vaca Viaña",
+          "licencia": "AM95104013",
+          "hcp": 30,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2468986
+        },
+        {
+          "pos": 3,
+          "name": "Ana Pedrazo Montero",
+          "licencia": "AM95168944",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2468977
+        },
+        {
+          "pos": 4,
+          "name": "Carmen Fernandez Garcia",
+          "licencia": "AM95983624",
+          "hcp": 41.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2468998
+        },
+        {
+          "pos": 5,
+          "name": "Josefa Alonso Boafe",
+          "licencia": "AME7205853",
+          "hcp": 29.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2468975
+        },
+        {
+          "pos": 6,
+          "name": "Maria Rosario Chaza Chimeno",
+          "licencia": "AM95925588",
+          "hcp": 29.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469015
+        },
+        {
+          "pos": 7,
+          "name": "Carmen Osorno Garrido",
+          "licencia": "AMG3995631",
+          "hcp": 37.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2468980
+        },
+        {
+          "pos": 8,
+          "name": "Isabel Alonso Colorado",
+          "licencia": "AM95965200",
+          "hcp": 41,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469008
+        },
+        {
+          "pos": 9,
+          "name": "Mª Angeles Jimenez Gonzalez",
+          "licencia": "AMC9605535",
+          "hcp": 32.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2468981
+        },
+        {
+          "pos": 10,
+          "name": "Carmen Poblador Blazquez",
+          "licencia": "AM95905274",
+          "hcp": 38.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2468995
+        },
+        {
+          "pos": 11,
+          "name": "Manuela Lopez Gil",
+          "licencia": "AM95156979",
+          "hcp": 41.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2468974
+        },
+        {
+          "pos": 12,
+          "name": "Cristina Chaza Chimeno",
+          "licencia": "AM95745689",
+          "hcp": 27.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2469013
+        },
+        {
+          "pos": 13,
+          "name": "Amaya Fernandez Echeverria",
+          "licencia": "AM95990117",
+          "hcp": 28,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2469025
+        },
+        {
+          "pos": 14,
+          "name": "Isabel Gaton Lasheras",
+          "licencia": "AM95349036",
+          "hcp": 31.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2468979
+        },
+        {
+          "pos": 15,
+          "name": "Susan Carolyn Schuett Toczek",
+          "licencia": "AM95500180",
+          "hcp": 37.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2469010
+        },
+        {
+          "pos": 16,
+          "name": "Covadonga Cermeño Monge",
+          "licencia": "AM95606442",
+          "hcp": 30.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2469016
+        },
+        {
+          "pos": 17,
+          "name": "Rosa Loza Vazquez",
+          "licencia": "AMG3955270",
+          "hcp": 30.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2469022
+        },
+        {
+          "pos": 18,
+          "name": "Mª Dolores Navas Moreno",
+          "licencia": "AM95203415",
+          "hcp": 32.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2468999
+        },
+        {
+          "pos": 19,
+          "name": "Dolores Sosa Cabrera",
+          "licencia": "AM96072046",
+          "hcp": 27.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2468989
+        },
+        {
+          "pos": 20,
+          "name": "Maria Teresa Fernandez Gallego",
+          "licencia": "AM95764795",
+          "hcp": 31.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2468967
+        },
+        {
+          "pos": 21,
+          "name": "Mª Del Carmen Vazquez Calle",
+          "licencia": "AM25600571",
+          "hcp": 36.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": 18,
+          "inscribedId": 2468988
+        },
+        {
+          "pos": 22,
+          "name": "Maria Jose Fernandez-Almagro Duran",
+          "licencia": "AM95602189",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 22,
+          "inscribedId": 2469001
+        },
+        {
+          "pos": null,
+          "name": "Cecilia Chamorro Cesar",
+          "licencia": "AM95307784",
+          "hcp": 32.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2468992
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "2ª Categoria",
+      "expectedJugadores": 20,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "M. Jose Toledo Diaz",
+          "licencia": "AM95222164",
+          "hcp": 22,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 39,
+          "toPar": -3,
+          "inscribedId": 2469005
+        },
+        {
+          "pos": 2,
+          "name": "Auxiliadora Espinar Garcia",
+          "licencia": "AM25600570",
+          "hcp": 22.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2468966
+        },
+        {
+          "pos": 3,
+          "name": "Margarita Cueto Perez",
+          "licencia": "AM91110558",
+          "hcp": 21.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2468968
+        },
+        {
+          "pos": 4,
+          "name": "Pilar Fernandez Martinez",
+          "licencia": "AMF7701261",
+          "hcp": 25,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2468982
+        },
+        {
+          "pos": 5,
+          "name": "Trinidad Galan Sanchez",
+          "licencia": "AM95265125",
+          "hcp": 24.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2469027
+        },
+        {
+          "pos": 6,
+          "name": "Maribel Jimenez Ramos",
+          "licencia": "AM95128311",
+          "hcp": 26.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2469003
+        },
+        {
+          "pos": 7,
+          "name": "Nieves Zamudio Lobato",
+          "licencia": "AM00778813",
+          "hcp": 24.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2468970
+        },
+        {
+          "pos": 8,
+          "name": "Marta Martinez Fuentes",
+          "licencia": "AM71759473",
+          "hcp": 25.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2468983
+        },
+        {
+          "pos": 9,
+          "name": "Carmen Fernandez Anguis",
+          "licencia": "AM95349881",
+          "hcp": 22.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2468969
+        },
+        {
+          "pos": 10,
+          "name": "Elena Rodriguez Moreno",
+          "licencia": "AM95320817",
+          "hcp": 28,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2469024
+        },
+        {
+          "pos": 11,
+          "name": "Maria Del Carmen Alberola Morejon",
+          "licencia": "AM95133334",
+          "hcp": 27.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2468996
+        },
+        {
+          "pos": 12,
+          "name": "Belen Vazquez Barbajero",
+          "licencia": "AM95350207",
+          "hcp": 22.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2469007
+        },
+        {
+          "pos": 13,
+          "name": "Josephine Rich Delgado",
+          "licencia": "AM95908595",
+          "hcp": 22.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2468997
+        },
+        {
+          "pos": 14,
+          "name": "Manuela Delgado Vazquez",
+          "licencia": "AM95349777",
+          "hcp": 24.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2469004
+        },
+        {
+          "pos": 15,
+          "name": "Carmen Cuesta Toro",
+          "licencia": "AM95132767",
+          "hcp": 23,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2468978
+        },
+        {
+          "pos": 16,
+          "name": "Encarna Carrasco Moguel",
+          "licencia": "AM95192113",
+          "hcp": 27.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2468987
+        },
+        {
+          "pos": null,
+          "name": "Pilar La Calle Bardaji",
+          "licencia": "AM95129224",
+          "hcp": 25.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2468985
+        },
+        {
+          "pos": null,
+          "name": "Carmen Samper Rodriguez",
+          "licencia": "AM95222163",
+          "hcp": 27.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2469012
+        },
+        {
+          "pos": null,
+          "name": "Pilar Gomez-Pando Gonzalez",
+          "licencia": "AM95261341",
+          "hcp": 27.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2469018
+        },
+        {
+          "pos": null,
+          "name": "Gabriela Molina De La Escalera",
+          "licencia": "AM85093127",
+          "hcp": 25.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2468971
+        }
+      ]
+    },
+    {
+      "category": 3,
+      "categoryName": "1ª Categoria",
+      "expectedJugadores": 19,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Ana Capote Canovas",
+          "licencia": "AM95346601",
+          "hcp": 20.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 38,
+          "toPar": -2,
+          "inscribedId": 2469020
+        },
+        {
+          "pos": 2,
+          "name": "Frederique Adnot",
+          "licencia": "AM71156965",
+          "hcp": 16.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2469028
+        },
+        {
+          "pos": 3,
+          "name": "Lourdes Canivell Rodriguez",
+          "licencia": "AM95282533",
+          "hcp": 11.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2468991
+        },
+        {
+          "pos": 4,
+          "name": "Yolanda Arauz Ojanguren",
+          "licencia": "AM95769149",
+          "hcp": 15.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2469019
+        },
+        {
+          "pos": 5,
+          "name": "Laura Rey Barbosa",
+          "licencia": "AM95633768",
+          "hcp": 15.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2468972
+        },
+        {
+          "pos": 6,
+          "name": "Magdalena Agudo Romero",
+          "licencia": "AM95284620",
+          "hcp": 12.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2469002
+        },
+        {
+          "pos": 7,
+          "name": "Soraya Gonzalez Mendez",
+          "licencia": "AM95350201",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2469006
+        },
+        {
+          "pos": 8,
+          "name": "Cecile Rousseau Vincent",
+          "licencia": "AM95129222",
+          "hcp": 14.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2469017
+        },
+        {
+          "pos": 9,
+          "name": "Miriam Sofia Cantillo Coll",
+          "licencia": "AM95618718",
+          "hcp": 20.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2468973
+        },
+        {
+          "pos": 10,
+          "name": "Manuela Pachon Montero",
+          "licencia": "AM95132764",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469009
+        },
+        {
+          "pos": 11,
+          "name": "Carla Godino Triano",
+          "licencia": "AM95347469",
+          "hcp": 20.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469021
+        },
+        {
+          "pos": 12,
+          "name": "Milagros Echeverria Fernandez",
+          "licencia": "AM95150877",
+          "hcp": 19.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2468990
+        },
+        {
+          "pos": 13,
+          "name": "Patricia Garcia Suardiaz",
+          "licencia": "AM95743575",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2469014
+        },
+        {
+          "pos": 14,
+          "name": "Carmen Cantalapiedra Fernandez",
+          "licencia": "AM95133965",
+          "hcp": 20.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2469011
+        },
+        {
+          "pos": 15,
+          "name": "Dina Matarredona Mas",
+          "licencia": "AM95157461",
+          "hcp": 18.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2469029
+        },
+        {
+          "pos": 16,
+          "name": "Nerea Echeverria Berdejo",
+          "licencia": "AM71150880",
+          "hcp": 15.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2469026
+        },
+        {
+          "pos": 17,
+          "name": "Elena Sicre Valeiras",
+          "licencia": "AM95605508",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2469023
+        },
+        {
+          "pos": null,
+          "name": "Patricia Dasca Panades",
+          "licencia": "AM95202258",
+          "hcp": 12.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2468984
+        },
+        {
+          "pos": null,
+          "name": "Maria Luisa Carrere Lovera",
+          "licencia": "AM95236657",
+          "hcp": 15.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2468994
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "3ª Categoria",
+      "jugadores": 23
+    },
+    "2": {
+      "name": "2ª Categoria",
+      "jugadores": 20
+    },
+    "3": {
+      "name": "1ª Categoria",
+      "jugadores": 19
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -1040,7 +1858,25 @@
       "roundId": 81643
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Loza Vazquez, Rosa",
+          "holeNumber": 16,
+          "createdAt": "15/12/26 17:05:56",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Matarredona Mas, Dina",
+          "holeNumber": 18,
+          "createdAt": "15/12/26 14:06:53",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/pdf/2873768260_reglas_locales_invierno_posiciones_de_banderas_a.pdf"

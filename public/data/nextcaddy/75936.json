@@ -1,7 +1,7 @@
 {
   "tourId": 75936,
   "url": "https://www.nextcaddy.com/tour/75936",
-  "scrapedAt": "2026-12-14T20:35:26.453Z",
+  "scrapedAt": "2026-12-21T11:41:28.028Z",
   "meta": {
     "name": "COMPETICION SEMANAL 19/12",
     "organizer": null,
@@ -21,10 +21,316 @@
     "dateIso": "2026-12-19",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 28,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 23,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Djamel Derguini",
+          "licencia": "AM24345010",
+          "hcp": 18.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 42,
+          "toPar": -6,
+          "inscribedId": 2467763
+        },
+        {
+          "pos": 2,
+          "name": "Steve Barnes",
+          "licencia": "AM83371794",
+          "hcp": 9.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 41,
+          "toPar": -5,
+          "inscribedId": 2467758
+        },
+        {
+          "pos": 3,
+          "name": "Niklas Johan Jakobsson",
+          "licencia": "AM83052328",
+          "hcp": 9.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2467754
+        },
+        {
+          "pos": 4,
+          "name": "WILLIAM DERGUINI",
+          "licencia": "TAM9879487",
+          "hcp": 33.8,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 34,
+          "toPar": 2,
+          "inscribedId": 2467764
+        },
+        {
+          "pos": 5,
+          "name": "Jaime Castilla Jimenez",
+          "licencia": "AM58067921",
+          "hcp": 5.5,
+          "nivel": "J",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2468501
+        },
+        {
+          "pos": 6,
+          "name": "Rhys Wheeler",
+          "licencia": "AM83167387",
+          "hcp": 6.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2467759
+        },
+        {
+          "pos": 7,
+          "name": "Ruud Vermeer Wilhelmus Henricus",
+          "licencia": "AM22155749",
+          "hcp": 9.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2467760
+        },
+        {
+          "pos": 8,
+          "name": "Gordon Millar",
+          "licencia": "AM83072078",
+          "hcp": 10.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2467753
+        },
+        {
+          "pos": 9,
+          "name": "Kerry Holden",
+          "licencia": "AM83523452",
+          "hcp": 14.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2467773
+        },
+        {
+          "pos": 10,
+          "name": "Denis Thibault",
+          "licencia": "AM83745299",
+          "hcp": 22.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2467766
+        },
+        {
+          "pos": 11,
+          "name": "Fernando Ferruz Guerrero",
+          "licencia": "AM04923299",
+          "hcp": 3.1,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2467765
+        },
+        {
+          "pos": 12,
+          "name": "Kari Tapani Sairo",
+          "licencia": "AM83928742",
+          "hcp": 6.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2467757
+        },
+        {
+          "pos": 13,
+          "name": "Rudy Clerkx",
+          "licencia": "AM22519265",
+          "hcp": 0.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2467752
+        },
+        {
+          "pos": 14,
+          "name": "Alistair Marshall",
+          "licencia": "AM83888581",
+          "hcp": 11.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2467748
+        },
+        {
+          "pos": 15,
+          "name": "Henry Andrew Bourne",
+          "licencia": "AM83898968",
+          "hcp": 14.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2467775
+        },
+        {
+          "pos": 16,
+          "name": "Rasmus Sparholt Hansen",
+          "licencia": "AMD7010796",
+          "hcp": 9.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2472434
+        },
+        {
+          "pos": 17,
+          "name": "Carlos Alberto Suarez Guerra",
+          "licencia": "AM15465860",
+          "hcp": 23.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2472437
+        },
+        {
+          "pos": 18,
+          "name": "Yury Tabolich",
+          "licencia": "AM83995173",
+          "hcp": 11,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2467756
+        },
+        {
+          "pos": 19,
+          "name": "Carlos Jonathan Borras Estevez",
+          "licencia": "AM15343496",
+          "hcp": 9.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2472432
+        },
+        {
+          "pos": 20,
+          "name": "Leena Sairo",
+          "licencia": "AM83929969",
+          "hcp": 11.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2467772
+        },
+        {
+          "pos": 21,
+          "name": "Antonio Garcia Rios",
+          "licencia": "AM83981327",
+          "hcp": 17.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2467769
+        },
+        {
+          "pos": 22,
+          "name": "Brian Javier Suarez Sejas",
+          "licencia": "AM15465861",
+          "hcp": 21.3,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2472436
+        },
+        {
+          "pos": 23,
+          "name": "Jose Maria Borras Rodriguez",
+          "licencia": "AM15126754",
+          "hcp": 26.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2472430
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 23
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -35,129 +341,87 @@
     },
     {
       "orden": 2,
-      "name": "George Gourlay",
-      "licencia": "AM83991001",
-      "hcp": 8.5,
-      "nivel": "S"
-    },
-    {
-      "orden": 3,
-      "name": "William Echikson",
-      "licencia": "AM61418532",
-      "hcp": 10.6,
-      "nivel": "S"
-    },
-    {
-      "orden": 4,
-      "name": "Jose Sandino Egea",
-      "licencia": "AM83058773",
-      "hcp": 6.3,
-      "nivel": "S"
-    },
-    {
-      "orden": 5,
       "name": "Rudy Clerkx",
       "licencia": "AM22519265",
       "hcp": 0.9,
       "nivel": "Mid"
     },
     {
-      "orden": 6,
+      "orden": 3,
       "name": "Gordon Millar",
       "licencia": "AM83072078",
       "hcp": 10.9,
       "nivel": "S"
     },
     {
-      "orden": 7,
+      "orden": 4,
       "name": "Niklas Johan Jakobsson",
       "licencia": "AM83052328",
       "hcp": 9.9,
       "nivel": "S"
     },
     {
-      "orden": 8,
-      "name": "Rainer Suehling",
-      "licencia": "AM76161167",
-      "hcp": 7.4,
-      "nivel": "S"
-    },
-    {
-      "orden": 9,
+      "orden": 5,
       "name": "Yury Tabolich",
       "licencia": "AM83995173",
       "hcp": 11,
       "nivel": "Mid"
     },
     {
-      "orden": 10,
+      "orden": 6,
       "name": "Kari Tapani Sairo",
       "licencia": "AM83928742",
       "hcp": 6.8,
       "nivel": "S"
     },
     {
-      "orden": 11,
+      "orden": 7,
       "name": "Steve Barnes",
       "licencia": "AM83371794",
       "hcp": 9.2,
       "nivel": "S"
     },
     {
-      "orden": 12,
+      "orden": 8,
       "name": "Rhys Wheeler",
       "licencia": "AM83167387",
       "hcp": 6.4,
       "nivel": "S"
     },
     {
-      "orden": 13,
+      "orden": 9,
       "name": "Ruud Vermeer Wilhelmus Henricus",
       "licencia": "AM22155749",
       "hcp": 9.5,
       "nivel": "S"
     },
     {
-      "orden": 14,
-      "name": "Alvaro Martinez Navarro",
-      "licencia": "AM83701334",
-      "hcp": 3.7,
-      "nivel": "Mid"
-    },
-    {
-      "orden": 15,
+      "orden": 10,
       "name": "Fernando Ferruz Guerrero",
       "licencia": "AM04923299",
       "hcp": 3.1,
       "nivel": "Mid"
     },
     {
-      "orden": 16,
+      "orden": 11,
       "name": "Henry Andrew Bourne",
       "licencia": "AM83898968",
       "hcp": 14.5,
       "nivel": "S"
     },
     {
-      "orden": 1,
-      "name": "Josiane Derguini",
-      "licencia": "AM24345040",
-      "hcp": 19.4,
-      "nivel": "S"
+      "orden": 12,
+      "name": "Jaime Castilla Jimenez",
+      "licencia": "AM58067921",
+      "hcp": 5.5,
+      "nivel": "J"
     },
     {
-      "orden": 2,
-      "name": "Angela Wheeler",
-      "licencia": "AM83905571",
-      "hcp": 15,
-      "nivel": "S"
-    },
-    {
-      "orden": 3,
-      "name": "Leena Sairo",
-      "licencia": "AM83929969",
-      "hcp": 11.3,
-      "nivel": "S"
+      "orden": 13,
+      "name": "Rasmus Sparholt Hansen",
+      "licencia": "AMD7010796",
+      "hcp": 9.4,
+      "nivel": "Mid"
     },
     {
       "orden": 1,
@@ -170,7 +434,7 @@
       "orden": 2,
       "name": "WILLIAM DERGUINI",
       "licencia": "TAM9879487",
-      "hcp": 54,
+      "hcp": 33.8,
       "nivel": "Mid"
     },
     {
@@ -196,13 +460,254 @@
     },
     {
       "orden": 6,
-      "name": "Jaime Castilla Jimenez",
-      "licencia": "AM58067921",
-      "hcp": 5.5,
-      "nivel": "J"
+      "name": "Jose Maria Borras Rodriguez",
+      "licencia": "AM15126754",
+      "hcp": 26.5,
+      "nivel": "S"
+    },
+    {
+      "orden": 7,
+      "name": "Carlos Jonathan Borras Estevez",
+      "licencia": "AM15343496",
+      "hcp": 9.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 8,
+      "name": "Brian Javier Suarez Sejas",
+      "licencia": "AM15465861",
+      "hcp": 21.3,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 9,
+      "name": "Carlos Alberto Suarez Guerra",
+      "licencia": "AM15465860",
+      "hcp": 23.4,
+      "nivel": "S"
+    },
+    {
+      "orden": 1,
+      "name": "Leena Sairo",
+      "licencia": "AM83929969",
+      "hcp": 11.3,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "08:45",
+          "tee": 1,
+          "name": "Rudy Clerkx",
+          "hcp": 0.9,
+          "ins": "2467752",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "08:45",
+          "tee": 1,
+          "name": "Rhys Wheeler",
+          "hcp": 6.4,
+          "ins": "2467759",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "08:54",
+          "tee": 1,
+          "name": "Kari Tapani Sairo",
+          "hcp": 6.8,
+          "ins": "2467757",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "08:54",
+          "tee": 1,
+          "name": "Steve Barnes",
+          "hcp": 9.2,
+          "ins": "2467758",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:03",
+          "tee": 1,
+          "name": "Ruud Vermeer Wilhelmus Henricus",
+          "hcp": 9.5,
+          "ins": "2467760",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:03",
+          "tee": 1,
+          "name": "Henry Andrew Bourne",
+          "hcp": 14.5,
+          "ins": "2467775",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:03",
+          "tee": 1,
+          "name": "Niklas Johan Jakobsson",
+          "hcp": 9.9,
+          "ins": "2467754",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:12",
+          "tee": 1,
+          "name": "Gordon Millar",
+          "hcp": 10.9,
+          "ins": "2467753",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:12",
+          "tee": 1,
+          "name": "Yury Tabolich",
+          "hcp": 11,
+          "ins": "2467756",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "09:12",
+          "tee": 1,
+          "name": "Alistair Marshall",
+          "hcp": 11.7,
+          "ins": "2467748",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:21",
+          "tee": 1,
+          "name": "Fernando Ferruz Guerrero",
+          "hcp": 3.1,
+          "ins": "2467765",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "09:21",
+          "tee": 1,
+          "name": "Jaime Castilla Jimenez",
+          "hcp": 5.5,
+          "ins": "2468501",
+          "jid": "81437",
+          "nivel": "J"
+        },
+        {
+          "time": "09:21",
+          "tee": 1,
+          "name": "Rasmus Sparholt Hansen",
+          "hcp": 9.4,
+          "ins": "2472434",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Kerry Holden",
+          "hcp": 14.9,
+          "ins": "2467773",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "Djamel Derguini",
+          "hcp": 18.5,
+          "ins": "2467763",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:30",
+          "tee": 1,
+          "name": "WILLIAM DERGUINI",
+          "hcp": 33.8,
+          "ins": "2467764",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "09:39",
+          "tee": 1,
+          "name": "Leena Sairo",
+          "hcp": 11.3,
+          "ins": "2467772",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:39",
+          "tee": 1,
+          "name": "Antonio Garcia Rios",
+          "hcp": 17.8,
+          "ins": "2467769",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:39",
+          "tee": 1,
+          "name": "Denis Thibault",
+          "hcp": 22.5,
+          "ins": "2467766",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:48",
+          "tee": 1,
+          "name": "Carlos Jonathan Borras Estevez",
+          "hcp": 9.7,
+          "ins": "2472432",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "09:48",
+          "tee": 1,
+          "name": "Carlos Alberto Suarez Guerra",
+          "hcp": 23.4,
+          "ins": "2472437",
+          "jid": "81437",
+          "nivel": "S"
+        },
+        {
+          "time": "09:48",
+          "tee": 1,
+          "name": "Brian Javier Suarez Sejas",
+          "hcp": 21.3,
+          "ins": "2472436",
+          "jid": "81437",
+          "nivel": "M"
+        },
+        {
+          "time": "09:48",
+          "tee": 1,
+          "name": "Jose Maria Borras Rodriguez",
+          "hcp": 26.5,
+          "ins": "2472430",
+          "jid": "81437",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -218,10 +723,141 @@
       "roundId": 81437
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Sairo, Kari Tapani",
+          "holeNumber": 2,
+          "createdAt": "19/12/26 09:12:30",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Millar, Gordon",
+          "holeNumber": 2,
+          "createdAt": "19/12/26 09:26:47",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Marshall, Alistair",
+          "holeNumber": 3,
+          "createdAt": "19/12/26 09:43:19",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Tabolich, Yury",
+          "holeNumber": 4,
+          "createdAt": "19/12/26 09:56:48",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vermeer Wilhelmus Henricus, Ruud",
+          "holeNumber": 5,
+          "createdAt": "19/12/26 10:06:59",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sairo, Kari Tapani",
+          "holeNumber": 5,
+          "createdAt": "19/12/26 10:07:16",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Thibault, Denis",
+          "holeNumber": 3,
+          "createdAt": "19/12/26 10:12:23",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Clerkx, Rudy",
+          "holeNumber": 2,
+          "createdAt": "19/12/26 10:51:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Clerkx, Rudy",
+          "holeNumber": 4,
+          "createdAt": "19/12/26 10:51:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sparholt  Hansen, Rasmus",
+          "holeNumber": 7,
+          "createdAt": "19/12/26 11:02:48",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Wheeler, Rhys",
+          "holeNumber": 11,
+          "createdAt": "19/12/26 11:34:38",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ferruz Guerrero, Fernando",
+          "holeNumber": 10,
+          "createdAt": "19/12/26 11:47:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ferruz Guerrero, Fernando",
+          "holeNumber": 11,
+          "createdAt": "19/12/26 11:54:55",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vermeer Wilhelmus Henricus, Ruud",
+          "holeNumber": 15,
+          "createdAt": "19/12/26 12:39:34",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Clerkx, Rudy",
+          "holeNumber": 8,
+          "createdAt": "19/12/26 13:08:04",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Barnes, Steve",
+          "holeNumber": 17,
+          "createdAt": "19/12/26 13:08:15",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Derguini, Djamel",
+          "holeNumber": 15,
+          "createdAt": "19/12/26 13:08:40",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ferruz Guerrero, Fernando",
+          "holeNumber": 16,
+          "createdAt": "19/12/26 13:15:27",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Vermeer Wilhelmus Henricus, Ruud",
+          "holeNumber": 17,
+          "createdAt": "19/12/26 13:16:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Holden, Kerry",
+          "holeNumber": 15,
+          "createdAt": "19/12/26 14:00:53",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Borras Estevez, Carlos Jonathan",
+          "holeNumber": 17,
+          "createdAt": "19/12/26 14:45:05",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/2478230275_75936-competicion-semanal-19-12.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-14T20:36:21.807Z"
+  ]
 }

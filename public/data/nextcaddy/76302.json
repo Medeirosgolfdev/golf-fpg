@@ -1,0 +1,438 @@
+{
+  "tourId": 76302,
+  "url": "https://www.nextcaddy.com/tour/76302",
+  "scrapedAt": "2026-12-21T11:44:56.536Z",
+  "meta": {
+    "name": "Escuela Infantil Navidad",
+    "organizer": null,
+    "course": "Club de Golf Pozoblanco",
+    "courseCode": "AM10",
+    "dateStart": "2026-12-20",
+    "dateEnd": null,
+    "format": "Stableford (Handicap)  Caballeros  Señor",
+    "categories": [
+      "Infantil",
+      "Caballeros",
+      "Señoras",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-12-20",
+    "year": 2026
+  },
+  "course": {
+    "par": [
+      5,
+      4,
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      3
+    ],
+    "si": [
+      7,
+      5,
+      3,
+      17,
+      9,
+      13,
+      1,
+      15,
+      11,
+      8,
+      6,
+      4,
+      18,
+      10,
+      14,
+      2,
+      16,
+      12
+    ],
+    "meters": [
+      401,
+      291,
+      355,
+      258,
+      425,
+      316,
+      170,
+      259,
+      143,
+      401,
+      291,
+      355,
+      258,
+      425,
+      316,
+      170,
+      259,
+      143
+    ],
+    "parTotal": 72
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 4,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Rocio Fernandez Olmos",
+          "licencia": "AM10938375",
+          "hcp": 50.4,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": -9,
+          "inscribedId": 2472631,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                6,
+                7,
+                5,
+                6,
+                5,
+                7,
+                5,
+                6,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                401,
+                291,
+                355,
+                258,
+                425,
+                316,
+                170,
+                259,
+                143,
+                401,
+                291,
+                355,
+                258,
+                425,
+                316,
+                170,
+                259,
+                143
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 2,
+          "name": "Jose Miguel Fernandez Cabrera",
+          "licencia": "AM10953249",
+          "hcp": 48,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2472628,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                9,
+                6,
+                5,
+                8,
+                null,
+                6,
+                null,
+                6,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                469,
+                330,
+                391,
+                305,
+                492,
+                335,
+                200,
+                279,
+                171,
+                469,
+                330,
+                391,
+                305,
+                492,
+                335,
+                200,
+                279,
+                171
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 3,
+          "name": "David Encinas Galan",
+          "licencia": "AM10066951",
+          "hcp": 35.4,
+          "nivel": "I",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2472630,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                6,
+                null,
+                null,
+                null,
+                7,
+                5,
+                7,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                469,
+                330,
+                391,
+                305,
+                492,
+                335,
+                200,
+                279,
+                171,
+                469,
+                330,
+                391,
+                305,
+                492,
+                335,
+                200,
+                279,
+                171
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 4,
+          "name": "Antonio Luis Cabrera Fernandez",
+          "licencia": "AM10953363",
+          "hcp": 16.2,
+          "nivel": "A",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 10,
+          "toPar": 8,
+          "inscribedId": 2472629,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                7,
+                6,
+                5,
+                null,
+                6,
+                5,
+                4,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                469,
+                330,
+                391,
+                305,
+                492,
+                335,
+                200,
+                279,
+                171,
+                469,
+                330,
+                391,
+                305,
+                492,
+                335,
+                200,
+                279,
+                171
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 4
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Jose Miguel Fernandez Cabrera",
+      "licencia": "AM10953249",
+      "hcp": 48,
+      "nivel": "A"
+    },
+    {
+      "orden": 2,
+      "name": "Antonio Luis Cabrera Fernandez",
+      "licencia": "AM10953363",
+      "hcp": 16.2,
+      "nivel": "A"
+    },
+    {
+      "orden": 3,
+      "name": "David Encinas Galan",
+      "licencia": "AM10066951",
+      "hcp": 35.4,
+      "nivel": "I"
+    },
+    {
+      "orden": 1,
+      "name": "Rocio Fernandez Olmos",
+      "licencia": "AM10938375",
+      "hcp": 50.4,
+      "nivel": "I"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "15:00",
+          "tee": 1,
+          "name": "Antonio Luis Cabrera Fernandez",
+          "hcp": 16.2,
+          "ins": "2472629",
+          "jid": "81837",
+          "nivel": "A"
+        },
+        {
+          "time": "15:00",
+          "tee": 1,
+          "name": "Jose Miguel Fernandez Cabrera",
+          "hcp": 48,
+          "ins": "2472628",
+          "jid": "81837",
+          "nivel": "A"
+        },
+        {
+          "time": "15:12",
+          "tee": 2,
+          "name": "Rocio Fernandez Olmos",
+          "hcp": 50.4,
+          "ins": "2472631",
+          "jid": "81837",
+          "nivel": "I"
+        },
+        {
+          "time": "15:12",
+          "tee": 2,
+          "name": "David Encinas Galan",
+          "hcp": 35.4,
+          "ins": "2472630",
+          "jid": "81837",
+          "nivel": "I"
+        }
+      ]
+    }
+  ],
+  "estadisticas": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81837
+    }
+  ],
+  "scoreTypes": null,
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/"
+  ]
+}

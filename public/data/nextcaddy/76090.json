@@ -1,7 +1,7 @@
 {
   "tourId": 76090,
   "url": "https://www.nextcaddy.com/tour/76090",
-  "scrapedAt": "2026-12-14T20:35:18.068Z",
+  "scrapedAt": "2026-12-21T11:41:15.250Z",
   "meta": {
     "name": "KILLER´S DICIEMBRE 2026",
     "organizer": null,
@@ -22,9 +22,175 @@
     "year": 2026
   },
   "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "2ª Categoría",
+      "expectedJugadores": 5,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Juan Carlos Gutierrez Alemany",
+          "licencia": "AMG3783254",
+          "hcp": 29.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": -4,
+          "inscribedId": 2468344
+        },
+        {
+          "pos": 2,
+          "name": "Angel Sanchez Garcia",
+          "licencia": "AMF7907412",
+          "hcp": 21.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2468339
+        },
+        {
+          "pos": 3,
+          "name": "Pedro A. Fernandez De Alarcon",
+          "licencia": "AMG3781030",
+          "hcp": 33.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2468350
+        },
+        {
+          "pos": 4,
+          "name": "Manuel Jesus Quesada Ocete",
+          "licencia": "AMG3764660",
+          "hcp": 21.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2468345
+        },
+        {
+          "pos": 5,
+          "name": "Jose Valencia Perez",
+          "licencia": "AMG3801156",
+          "hcp": 26.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2468348
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "1ª Categoría",
+      "expectedJugadores": 5,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Jose Antonio Lillo Guerra",
+          "licencia": "7723901203",
+          "hcp": 14.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": -3,
+          "inscribedId": 2468346
+        },
+        {
+          "pos": 2,
+          "name": "Antonio Liñan Checa",
+          "licencia": "AMF7064448",
+          "hcp": 16,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2468347
+        },
+        {
+          "pos": 3,
+          "name": "Jose Luis Molina Bermejo",
+          "licencia": "AMF7817050",
+          "hcp": 13,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2468340
+        },
+        {
+          "pos": 4,
+          "name": "Ricardo Molina Chaves",
+          "licencia": "AMG3951212",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2468341
+        },
+        {
+          "pos": 5,
+          "name": "Sergio Camacho Medel",
+          "licencia": "AMG3618860",
+          "hcp": 8.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 13,
+          "toPar": 5,
+          "inscribedId": 2468349
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "2ª Categoría",
+      "jugadores": 5
+    },
+    "2": {
+      "name": "1ª Categoría",
+      "jugadores": 5
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -49,55 +215,48 @@
     },
     {
       "orden": 4,
-      "name": "Juan Carlos Martin Jurado",
-      "licencia": "AMG3281533",
-      "hcp": 14.8,
-      "nivel": "S"
-    },
-    {
-      "orden": 5,
       "name": "Juan Carlos Gutierrez Alemany",
       "licencia": "AMG3783254",
       "hcp": 29.2,
       "nivel": "S"
     },
     {
-      "orden": 6,
+      "orden": 5,
       "name": "Manuel Jesus Quesada Ocete",
       "licencia": "AMG3764660",
       "hcp": 21.3,
       "nivel": "S"
     },
     {
-      "orden": 7,
+      "orden": 6,
       "name": "Jose Antonio Lillo Guerra",
       "licencia": "7723901203",
       "hcp": 14.1,
       "nivel": "S"
     },
     {
-      "orden": 8,
+      "orden": 7,
       "name": "Antonio Liñan Checa",
       "licencia": "AMF7064448",
       "hcp": 16,
       "nivel": "S"
     },
     {
-      "orden": 9,
+      "orden": 8,
       "name": "Jose Valencia Perez",
       "licencia": "AMG3801156",
       "hcp": 26.1,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 9,
       "name": "Sergio Camacho Medel",
       "licencia": "AMG3618860",
       "hcp": 8.8,
       "nivel": "S"
     },
     {
-      "orden": 11,
+      "orden": 10,
       "name": "Pedro A. Fernandez De Alarcon",
       "licencia": "AMG3781030",
       "hcp": 33.9,
@@ -114,15 +273,6 @@
           "name": "Angel Sanchez Garcia",
           "hcp": 21.2,
           "ins": "2468339",
-          "jid": "81610",
-          "nivel": "S"
-        },
-        {
-          "time": "15:50",
-          "tee": 1,
-          "name": "Juan Carlos Martin Jurado",
-          "hcp": 16.7,
-          "ins": "2468342",
           "jid": "81610",
           "nivel": "S"
         },
@@ -225,7 +375,67 @@
       "roundId": 81610
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Lillo Guerra, Jose Antonio",
+          "holeNumber": 3,
+          "createdAt": "15/12/26 16:28:17",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gutierrez Alemany, Juan Carlos",
+          "holeNumber": 4,
+          "createdAt": "15/12/26 16:44:58",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gutierrez Alemany, Juan Carlos",
+          "holeNumber": 5,
+          "createdAt": "15/12/26 16:52:39",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sanchez Garcia, Angel",
+          "holeNumber": 6,
+          "createdAt": "15/12/26 16:54:28",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Molina Bermejo, Jose Luis",
+          "holeNumber": 6,
+          "createdAt": "15/12/26 16:54:52",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Molina Bermejo, Jose Luis",
+          "holeNumber": 7,
+          "createdAt": "15/12/26 17:08:36",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Liñan Checa, Antonio",
+          "holeNumber": 6,
+          "createdAt": "15/12/26 17:13:19",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Valencia Perez, Jose",
+          "holeNumber": 6,
+          "createdAt": "15/12/26 17:13:37",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Molina Chaves, Ricardo",
+          "holeNumber": 9,
+          "createdAt": "15/12/26 17:30:59",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/558847648_76090-killer-s-diciembre-2026.pdf"

@@ -1,7 +1,7 @@
 {
   "tourId": 76131,
   "url": "https://www.nextcaddy.com/tour/76131",
-  "scrapedAt": "2026-12-14T20:35:20.209Z",
+  "scrapedAt": "2026-12-21T11:41:16.919Z",
   "meta": {
     "name": "DAMAS IND STB 18H NORTE 15.12",
     "organizer": null,
@@ -20,10 +20,124 @@
     "dateIso": "2026-12-15",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 30,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 7,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Macarena Benitez Barba",
+          "licencia": "AMC2312785",
+          "hcp": 21.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2469135
+        },
+        {
+          "pos": 2,
+          "name": "M-. Paloma Coello Sanchez",
+          "licencia": "CM52134789",
+          "hcp": 28.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2469137
+        },
+        {
+          "pos": 3,
+          "name": "Anne Okeeffe",
+          "licencia": "AM51353677",
+          "hcp": 22.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2469141
+        },
+        {
+          "pos": 4,
+          "name": "Helen Cosgrove",
+          "licencia": "AM51945042",
+          "hcp": 23,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469140
+        },
+        {
+          "pos": 5,
+          "name": "Marie Fahey",
+          "licencia": "AM51064684",
+          "hcp": 23.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469142
+        },
+        {
+          "pos": 6,
+          "name": "Juana Moreno Quiros",
+          "licencia": "AM51617094",
+          "hcp": 33.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2469138
+        },
+        {
+          "pos": 7,
+          "name": "Maria Eugenia Urra Huarte",
+          "licencia": "AM51058147",
+          "hcp": 27.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2469136
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 7
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -36,7 +150,7 @@
       "orden": 2,
       "name": "Maria Eugenia Urra Huarte",
       "licencia": "AM51058147",
-      "hcp": 28.4,
+      "hcp": 27.5,
       "nivel": "S"
     },
     {
@@ -160,7 +274,19 @@
       "roundId": 81651
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Benitez Barba, Macarena",
+          "holeNumber": 14,
+          "createdAt": "15/12/26 12:57:29",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/2210492452_76131-damas-ind-stb-18h-norte-15-12.pdf"

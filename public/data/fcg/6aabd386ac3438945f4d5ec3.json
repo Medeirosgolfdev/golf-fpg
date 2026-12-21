@@ -1,11 +1,11 @@
 {
   "gameId": "6aabd386ac3438945f4d5ec3",
-  "fetchedAt": "2026-12-14T20:39:17.890Z",
+  "fetchedAt": "2026-12-21T11:45:34.016Z",
   "game": {
     "_id": "6aabd386ac3438945f4d5ec3",
     "name": "CAMPEONATO ABSOLUTO JUVENIL - GOLF ALTORREAL",
     "status": "scheduled",
-    "scheduleStartDate": "2026-12-19T07:00:19.918Z",
+    "scheduleStartDate": "2026-12-19T07:30:19.918Z",
     "scheduleEndDate": null,
     "federation": "ESP",
     "lap": "lap18",
@@ -34,13 +34,13 @@
     "teesMale": [
       {
         "gender": "M",
-        "color": "white",
+        "color": "yellow",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 72.9,
-        "slope": 128,
+        "rating": 71.6,
+        "slope": 127,
         "par": 72,
-        "_id": "6aabd386ac3438945f4d6a38"
+        "_id": "6aabd386ac3438945f4d6a4b"
       },
       {
         "gender": "M",
@@ -54,16 +54,6 @@
       },
       {
         "gender": "M",
-        "color": "yellow",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 71.6,
-        "slope": 127,
-        "par": 72,
-        "_id": "6aabd386ac3438945f4d6a4b"
-      },
-      {
-        "gender": "M",
         "color": "red",
         "displayNumber": null,
         "lap": "lap18",
@@ -71,6 +61,16 @@
         "slope": 115,
         "par": 72,
         "_id": "6aabd386ac3438945f4d6a97"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.9,
+        "slope": 128,
+        "par": 72,
+        "_id": "6aabd386ac3438945f4d6a38"
       }
     ],
     "teesFemale": [

@@ -1,7 +1,7 @@
 {
   "tourId": 76156,
   "url": "https://www.nextcaddy.com/tour/76156",
-  "scrapedAt": "2026-12-14T20:35:21.842Z",
+  "scrapedAt": "2026-12-21T11:41:19.044Z",
   "meta": {
     "name": "Montthly Stableford 16/12/2026",
     "organizer": null,
@@ -21,10 +21,374 @@
     "dateIso": "2026-12-16",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 38,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Karin Lawrenz",
+          "licencia": "AM68888955",
+          "hcp": 21.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 43,
+          "toPar": -7,
+          "inscribedId": 2469554
+        },
+        {
+          "pos": 2,
+          "name": "Robert Fulcher",
+          "licencia": "AM86915230",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2469546
+        },
+        {
+          "pos": 3,
+          "name": "William Lutton",
+          "licencia": "AM86888469",
+          "hcp": 7.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2469534
+        },
+        {
+          "pos": 4,
+          "name": "David A. Robinson",
+          "licencia": "AM86973433",
+          "hcp": 12.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469538
+        },
+        {
+          "pos": 5,
+          "name": "Sheelagh Fulcher",
+          "licencia": "AM86913503",
+          "hcp": 13.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2470206
+        },
+        {
+          "pos": 6,
+          "name": "Liz Boyle",
+          "licencia": "AM24700376",
+          "hcp": 15,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2469539
+        },
+        {
+          "pos": 7,
+          "name": "Ernst Husa",
+          "licencia": "AM86348124",
+          "hcp": 15.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2469543
+        },
+        {
+          "pos": 8,
+          "name": "Neil Duncan",
+          "licencia": "AM86961736",
+          "hcp": 15.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2469537
+        },
+        {
+          "pos": 9,
+          "name": "Stephen Boyle",
+          "licencia": "AM24816812",
+          "hcp": 8.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2469536
+        },
+        {
+          "pos": 10,
+          "name": "Yuri Blyumin",
+          "licencia": "AM86893229",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2469552
+        },
+        {
+          "pos": 11,
+          "name": "Laila Mennad",
+          "licencia": "AM86063931",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2469555
+        },
+        {
+          "pos": 12,
+          "name": "Katrin Zacher",
+          "licencia": "AM86973397",
+          "hcp": 15.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2469544
+        },
+        {
+          "pos": 13,
+          "name": "Eugene Christopher Suffredini",
+          "licencia": "AM86353823",
+          "hcp": 16.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2469545
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Karin Lawrenz",
+          "licencia": "AM68888955",
+          "hcp": 21.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 43,
+          "toPar": -7,
+          "inscribedId": 2469554
+        },
+        {
+          "pos": 2,
+          "name": "Robert Fulcher",
+          "licencia": "AM86915230",
+          "hcp": 18.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 37,
+          "toPar": -1,
+          "inscribedId": 2469546
+        },
+        {
+          "pos": 3,
+          "name": "William Lutton",
+          "licencia": "AM86888469",
+          "hcp": 7.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 36,
+          "toPar": null,
+          "inscribedId": 2469534
+        },
+        {
+          "pos": 4,
+          "name": "David A. Robinson",
+          "licencia": "AM86973433",
+          "hcp": 12.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2469538
+        },
+        {
+          "pos": 5,
+          "name": "Sheelagh Fulcher",
+          "licencia": "AM86913503",
+          "hcp": 13.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2470206
+        },
+        {
+          "pos": 6,
+          "name": "Liz Boyle",
+          "licencia": "AM24700376",
+          "hcp": 15,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2469539
+        },
+        {
+          "pos": 7,
+          "name": "Ernst Husa",
+          "licencia": "AM86348124",
+          "hcp": 15.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2469543
+        },
+        {
+          "pos": 8,
+          "name": "Neil Duncan",
+          "licencia": "AM86961736",
+          "hcp": 15.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2469537
+        },
+        {
+          "pos": 9,
+          "name": "Stephen Boyle",
+          "licencia": "AM24816812",
+          "hcp": 8.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2469536
+        },
+        {
+          "pos": 10,
+          "name": "Yuri Blyumin",
+          "licencia": "AM86893229",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2469552
+        },
+        {
+          "pos": 11,
+          "name": "Laila Mennad",
+          "licencia": "AM86063931",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2469555
+        },
+        {
+          "pos": 12,
+          "name": "Katrin Zacher",
+          "licencia": "AM86973397",
+          "hcp": 15.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2469544
+        },
+        {
+          "pos": 13,
+          "name": "Eugene Christopher Suffredini",
+          "licencia": "AM86353823",
+          "hcp": 16.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2469545
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 13
+    },
+    "2": {
+      "name": "Handicap Individual",
+      "jugadores": 13
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -37,7 +401,7 @@
       "orden": 2,
       "name": "Stephen Boyle",
       "licencia": "AM24816812",
-      "hcp": 8.5,
+      "hcp": 8.9,
       "nivel": "S"
     },
     {
@@ -84,9 +448,9 @@
     },
     {
       "orden": 9,
-      "name": "Paul Parkins",
-      "licencia": "AM86486539",
-      "hcp": 21.4,
+      "name": "Oystein Heldal",
+      "licencia": "AM86998238",
+      "hcp": 15.8,
       "nivel": "S"
     },
     {
@@ -115,6 +479,13 @@
       "name": "Laila Mennad",
       "licencia": "AM86063931",
       "hcp": 26.3,
+      "nivel": "S"
+    },
+    {
+      "orden": 5,
+      "name": "Sheelagh Fulcher",
+      "licencia": "AM86913503",
+      "hcp": 13.4,
       "nivel": "S"
     }
   ],
@@ -257,7 +628,49 @@
       "roundId": 81676
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Boyle, Stephen",
+          "holeNumber": 1,
+          "createdAt": "16/12/26 12:25:33",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lutton, William",
+          "holeNumber": 11,
+          "createdAt": "16/12/26 12:26:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Boyle, Liz",
+          "holeNumber": 15,
+          "createdAt": "16/12/26 12:49:34",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lawrenz, Karin",
+          "holeNumber": 5,
+          "createdAt": "16/12/26 13:45:57",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Fulcher, Robert",
+          "holeNumber": 12,
+          "createdAt": "16/12/26 13:46:37",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Zacher, Katrin",
+          "holeNumber": 7,
+          "createdAt": "16/12/26 13:47:51",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/3541254600_76156-montthly-stableford-16-12-2026.pdf"

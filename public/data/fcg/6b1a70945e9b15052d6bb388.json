@@ -1,6 +1,6 @@
 {
   "gameId": "6b1a70945e9b15052d6bb388",
-  "fetchedAt": "2026-12-14T20:39:25.287Z",
+  "fetchedAt": "2026-12-21T11:45:48.088Z",
   "game": {
     "_id": "6b1a70945e9b15052d6bb388",
     "name": "MENSUAL JUVENIL - ALHAMA SIGNATURE GOLF",
@@ -34,6 +34,26 @@
     "teesMale": [
       {
         "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 70.8,
+        "slope": 131,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb47b"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.1,
+        "slope": 135,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb4ad"
+      },
+      {
+        "gender": "M",
         "color": "blue",
         "displayNumber": null,
         "lap": "lap18",
@@ -61,48 +81,18 @@
         "slope": 135,
         "par": 72,
         "_id": "6b1a70945e9b15052d6bb543"
-      },
-      {
-        "gender": "M",
-        "color": "yellow",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 70.8,
-        "slope": 131,
-        "par": 72,
-        "_id": "6b1a70945e9b15052d6bb47b"
-      },
-      {
-        "gender": "M",
-        "color": "white",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 72.1,
-        "slope": 135,
-        "par": 72,
-        "_id": "6b1a70945e9b15052d6bb4ad"
       }
     ],
     "teesFemale": [
       {
         "gender": "F",
-        "color": "yellow",
+        "color": "blue",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 77.6,
-        "slope": 140,
+        "rating": 75.2,
+        "slope": 138,
         "par": 72,
-        "_id": "6b1a70945e9b15052d6bb511"
-      },
-      {
-        "gender": "F",
-        "color": "white",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 79.4,
-        "slope": 141,
-        "par": 72,
-        "_id": "6b1a70945e9b15052d6bb55c"
+        "_id": "6b1a70945e9b15052d6bb494"
       },
       {
         "gender": "F",
@@ -116,6 +106,16 @@
       },
       {
         "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 77.6,
+        "slope": 140,
+        "par": 72,
+        "_id": "6b1a70945e9b15052d6bb511"
+      },
+      {
+        "gender": "F",
         "color": "black",
         "displayNumber": null,
         "lap": "lap18",
@@ -126,13 +126,13 @@
       },
       {
         "gender": "F",
-        "color": "blue",
+        "color": "white",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 75.2,
-        "slope": 138,
+        "rating": 79.4,
+        "slope": 141,
         "par": 72,
-        "_id": "6b1a70945e9b15052d6bb494"
+        "_id": "6b1a70945e9b15052d6bb55c"
       }
     ]
   },

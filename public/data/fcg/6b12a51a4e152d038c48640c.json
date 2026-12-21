@@ -1,6 +1,6 @@
 {
   "gameId": "6b12a51a4e152d038c48640c",
-  "fetchedAt": "2026-12-14T20:39:20.076Z",
+  "fetchedAt": "2026-12-21T11:45:43.870Z",
   "game": {
     "_id": "6b12a51a4e152d038c48640c",
     "name": "MENSUAL JUVENIL - RODA GOLF COURSE",
@@ -34,6 +34,26 @@
     "teesMale": [
       {
         "gender": "M",
+        "color": "orange",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 63.7,
+        "slope": 105,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c4865f9"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 66.2,
+        "slope": 111,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c486595"
+      },
+      {
+        "gender": "M",
         "color": "white",
         "displayNumber": null,
         "lap": "lap18",
@@ -54,16 +74,6 @@
       },
       {
         "gender": "M",
-        "color": "red",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 66.2,
-        "slope": 111,
-        "par": 72,
-        "_id": "6b12a51a4e152d038c486595"
-      },
-      {
-        "gender": "M",
         "color": "blue",
         "displayNumber": null,
         "lap": "lap18",
@@ -71,29 +81,9 @@
         "slope": 126,
         "par": 72,
         "_id": "6b12a51a4e152d038c4865c7"
-      },
-      {
-        "gender": "M",
-        "color": "orange",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 63.7,
-        "slope": 105,
-        "par": 72,
-        "_id": "6b12a51a4e152d038c4865f9"
       }
     ],
     "teesFemale": [
-      {
-        "gender": "F",
-        "color": "red",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 71.7,
-        "slope": 130,
-        "par": 72,
-        "_id": "6b12a51a4e152d038c48657c"
-      },
       {
         "gender": "F",
         "color": "blue",
@@ -106,16 +96,6 @@
       },
       {
         "gender": "F",
-        "color": "orange",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 68.5,
-        "slope": 120,
-        "par": 72,
-        "_id": "6b12a51a4e152d038c4865e0"
-      },
-      {
-        "gender": "F",
         "color": "white",
         "displayNumber": null,
         "lap": "lap18",
@@ -123,6 +103,26 @@
         "slope": 135,
         "par": 72,
         "_id": "6b12a51a4e152d038c486612"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.7,
+        "slope": 130,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c48657c"
+      },
+      {
+        "gender": "F",
+        "color": "orange",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.5,
+        "slope": 120,
+        "par": 72,
+        "_id": "6b12a51a4e152d038c4865e0"
       },
       {
         "gender": "F",

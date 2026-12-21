@@ -1,7 +1,7 @@
 {
   "tourId": 75630,
   "url": "https://www.nextcaddy.com/tour/75630",
-  "scrapedAt": "2026-12-14T20:35:30.466Z",
+  "scrapedAt": "2026-12-21T11:44:54.401Z",
   "meta": {
     "name": "3º TORNEO INFANTIL (9 Hoyos P&P)",
     "organizer": null,
@@ -22,12 +22,771 @@
     "dateIso": "2026-12-20",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
-  "inscritos": [],
-  "horarios": [],
+  "course": {
+    "par": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "si": [
+      8,
+      4,
+      14,
+      10,
+      12,
+      18,
+      2,
+      6,
+      16,
+      1,
+      7,
+      13,
+      17,
+      15,
+      3,
+      11,
+      9,
+      5
+    ],
+    "meters": [
+      113,
+      112,
+      64,
+      62,
+      92,
+      64,
+      114,
+      65,
+      82,
+      113,
+      112,
+      64,
+      62,
+      92,
+      64,
+      114,
+      65,
+      82
+    ],
+    "parTotal": 54
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 9,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Bosco Perez Gutierrez-Alviz",
+          "licencia": "AM02486569",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2472246,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                5,
+                5,
+                4,
+                5,
+                4,
+                5,
+                3,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 2,
+          "name": "Alfonso Escalante Caballero",
+          "licencia": "AM02517966",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2472287,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                8,
+                4,
+                4,
+                2,
+                5,
+                13,
+                6,
+                3,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 3,
+          "name": "Paulino Vico Sanchez",
+          "licencia": "AM02415485",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 13,
+          "toPar": 5,
+          "inscribedId": 2472309,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                4,
+                5,
+                4,
+                4,
+                5,
+                4,
+                7,
+                4,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 4,
+          "name": "Maria Ruiz-Cabello Galobart",
+          "licencia": "AM02467957",
+          "hcp": 51,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2472291,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                5,
+                4,
+                6,
+                8,
+                3,
+                6,
+                4,
+                4,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 5,
+          "name": "Maria De La Lastra Romero",
+          "licencia": "AM02474797",
+          "hcp": 52,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 10,
+          "toPar": 8,
+          "inscribedId": 2472186,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                6,
+                7,
+                4,
+                5,
+                6,
+                3,
+                8,
+                6,
+                3,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 6,
+          "name": "Gonzalo Osborne Duque",
+          "licencia": "AM02517851",
+          "hcp": 52.5,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 9,
+          "inscribedId": 2472180,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                4,
+                6,
+                6,
+                4,
+                5,
+                4,
+                6,
+                8,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": 7,
+          "name": "Javier Gross Sanchez",
+          "licencia": "AM02507382",
+          "hcp": 54,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 4,
+          "toPar": 14,
+          "inscribedId": 2472284,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                7,
+                6,
+                6,
+                6,
+                11,
+                5,
+                6,
+                5,
+                5,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": null,
+          "name": "Ignacio Valdenebro Olavarria",
+          "licencia": "AM02466882",
+          "hcp": 52,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2472225,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "pos": null,
+          "name": "Alfonso Marin Cruz",
+          "licencia": "AM02517964",
+          "hcp": 53.5,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2472300,
+          "roundScores": [
+            {
+              "round": 1,
+              "scores": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "total": null,
+              "meters": [
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82,
+                113,
+                112,
+                64,
+                62,
+                92,
+                64,
+                114,
+                65,
+                82
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 9
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Gonzalo Osborne Duque",
+      "licencia": "AM02517851",
+      "hcp": 52.5,
+      "nivel": "B"
+    },
+    {
+      "orden": 2,
+      "name": "Ignacio Valdenebro Olavarria",
+      "licencia": "AM02466882",
+      "hcp": 52,
+      "nivel": "B"
+    },
+    {
+      "orden": 3,
+      "name": "Bosco Perez Gutierrez-Alviz",
+      "licencia": "AM02486569",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 4,
+      "name": "Javier Gross Sanchez",
+      "licencia": "AM02507382",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 5,
+      "name": "Alfonso Escalante Caballero",
+      "licencia": "AM02517966",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 6,
+      "name": "Alfonso Marin Cruz",
+      "licencia": "AM02517964",
+      "hcp": 53.5,
+      "nivel": "B"
+    },
+    {
+      "orden": 7,
+      "name": "Paulino Vico Sanchez",
+      "licencia": "AM02415485",
+      "hcp": 54,
+      "nivel": "B"
+    },
+    {
+      "orden": 1,
+      "name": "Maria De La Lastra Romero",
+      "licencia": "AM02474797",
+      "hcp": 52,
+      "nivel": "B"
+    },
+    {
+      "orden": 2,
+      "name": "Maria Ruiz-Cabello Galobart",
+      "licencia": "AM02467957",
+      "hcp": 51,
+      "nivel": "B"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "11:20",
+          "tee": 1,
+          "name": "Maria Ruiz-Cabello Galobart",
+          "hcp": 51,
+          "ins": "2472291",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:20",
+          "tee": 1,
+          "name": "Maria De La Lastra Romero",
+          "hcp": 52,
+          "ins": "2472186",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:20",
+          "tee": 1,
+          "name": "Ignacio Valdenebro Olavarria",
+          "hcp": 52,
+          "ins": "2472225",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:30",
+          "tee": 1,
+          "name": "Gonzalo Osborne Duque",
+          "hcp": 52.5,
+          "ins": "2472180",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:30",
+          "tee": 1,
+          "name": "Alfonso Marin Cruz",
+          "hcp": 53.5,
+          "ins": "2472300",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:30",
+          "tee": 1,
+          "name": "Bosco Perez Gutierrez-Alviz",
+          "hcp": 54,
+          "ins": "2472246",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Javier Gross Sanchez",
+          "hcp": 54,
+          "ins": "2472284",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Alfonso Escalante Caballero",
+          "hcp": 54,
+          "ins": "2472287",
+          "jid": "81107",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Paulino Vico Sanchez",
+          "hcp": 54,
+          "ins": "2472309",
+          "jid": "81107",
+          "nivel": "B"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -43,10 +802,21 @@
       "roundId": 81107
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Escalante Caballero, Alfonso",
+          "holeNumber": 4,
+          "createdAt": "20/12/26 14:00:52",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/4063621317_75630-3-torneo-infantil-9-hoyos-p-p.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-14T20:36:20.312Z"
+  ]
 }

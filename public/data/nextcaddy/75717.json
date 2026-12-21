@@ -1,7 +1,7 @@
 {
   "tourId": 75717,
   "url": "https://www.nextcaddy.com/tour/75717",
-  "scrapedAt": "2026-12-14T20:35:24.467Z",
+  "scrapedAt": "2026-12-21T11:41:25.882Z",
   "meta": {
     "name": "IV TORNEO ACADEMIA INFANTIL 2026-2027 - 1ª Categoría",
     "organizer": null,
@@ -40,45 +40,80 @@
     },
     {
       "orden": 2,
-      "name": "Luca Aguilera Cordero",
-      "licencia": "AMI5488550",
-      "hcp": 14.7,
-      "nivel": "I"
-    },
-    {
-      "orden": 3,
       "name": "Jose Harras Diaz",
       "licencia": "AMI5517647",
       "hcp": 19.1,
       "nivel": "A"
     },
     {
-      "orden": 4,
+      "orden": 3,
       "name": "Alejandro Labrot-Moreno Sanchez",
       "licencia": "AMI5066739",
       "hcp": 17.7,
       "nivel": "A"
     },
     {
-      "orden": 5,
+      "orden": 4,
       "name": "Ignacio Ballesteros Lopez De Los Mozos",
       "licencia": "AMI5987995",
       "hcp": 34.2,
       "nivel": "A"
     },
     {
-      "orden": 6,
+      "orden": 5,
       "name": "Carlos Jimenez Pachon",
       "licencia": "AMI5968707",
       "hcp": 40.7,
       "nivel": "I"
     },
     {
-      "orden": 7,
+      "orden": 6,
       "name": "Victor Sanabria De Borja",
       "licencia": "AMI5991948",
       "hcp": 26.8,
       "nivel": "I"
+    },
+    {
+      "orden": 7,
+      "name": "Dominiks Smirnovs",
+      "licencia": "AM53021597",
+      "hcp": 19.2,
+      "nivel": "C"
+    },
+    {
+      "orden": 8,
+      "name": "Peel Dechaux Leo",
+      "licencia": "AMD7029357",
+      "hcp": 54,
+      "nivel": "A"
+    },
+    {
+      "orden": 9,
+      "name": "Tomas Toro Caparros",
+      "licencia": "AM11943518",
+      "hcp": 44.6,
+      "nivel": "I"
+    },
+    {
+      "orden": 10,
+      "name": "Diego Hafian Naranjo",
+      "licencia": "AM24968020",
+      "hcp": 15.1,
+      "nivel": "I"
+    },
+    {
+      "orden": 11,
+      "name": "Hector Gonzalez Ortega",
+      "licencia": "AM04983718",
+      "hcp": 16.5,
+      "nivel": "A"
+    },
+    {
+      "orden": 12,
+      "name": "Javier Del Cid Gomez",
+      "licencia": "AM15091431",
+      "hcp": 17.9,
+      "nivel": "B"
     },
     {
       "orden": 1,
@@ -88,54 +123,146 @@
       "nivel": "A"
     },
     {
-      "orden": 900,
-      "name": "Los jugadores por debajo de esta línea se encuentran en lista de espera Al estar cubierto el máximo de inscritos, la participación de los jugadores en lista de espera estará pendiente de posibles bajas de otros jugadores. En caso de no ser incluidos en la lista final de participantes se les devolverá el importe de la inscripción por el mismo medio empleado para su pago \">",
-      "hcp": null
-    },
-    {
-      "orden": 1009,
+      "orden": 2,
       "name": "Anais Castañeda Supiot",
       "licencia": "AM55028493",
       "hcp": 46.6,
-      "nivel": null
-    },
-    {
-      "orden": 1010,
-      "name": "Dominiks Smirnovs",
-      "licencia": "AM53021597",
-      "hcp": 19.2,
-      "nivel": null
-    },
-    {
-      "orden": 1011,
-      "name": "Peel Dechaux Leo",
-      "licencia": "AMD7029357",
-      "hcp": 54,
-      "nivel": null
-    },
-    {
-      "orden": 1012,
-      "name": "Tomas Toro Caparros",
-      "licencia": "AM11943518",
-      "hcp": 44.6,
-      "nivel": null
-    },
-    {
-      "orden": 1013,
-      "name": "Diego Hafian Naranjo",
-      "licencia": "AM24968020",
-      "hcp": 15.1,
-      "nivel": null
-    },
-    {
-      "orden": 1014,
-      "name": "Hector Gonzalez Ortega",
-      "licencia": "AM04983718",
-      "hcp": 16.6,
-      "nivel": null
+      "nivel": "I"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "13:30",
+          "tee": 1,
+          "name": "Juan Jose Rodriguez Lopez",
+          "hcp": 11,
+          "ins": "2461949",
+          "jid": "81209",
+          "nivel": "A"
+        },
+        {
+          "time": "13:30",
+          "tee": 1,
+          "name": "Diego Hafian Naranjo",
+          "hcp": 15.1,
+          "ins": "2468343",
+          "jid": "81209",
+          "nivel": "I"
+        },
+        {
+          "time": "13:30",
+          "tee": 1,
+          "name": "Hector Gonzalez Ortega",
+          "hcp": 16.5,
+          "ins": "2469239",
+          "jid": "81209",
+          "nivel": "A"
+        },
+        {
+          "time": "13:30",
+          "tee": 1,
+          "name": "Alejandro Labrot-Moreno Sanchez",
+          "hcp": 17.7,
+          "ins": "2469097",
+          "jid": "81209",
+          "nivel": "A"
+        },
+        {
+          "time": "13:40",
+          "tee": 1,
+          "name": "Javier Del Cid Gomez",
+          "hcp": 17.9,
+          "ins": "2469672",
+          "jid": "81209",
+          "nivel": "B"
+        },
+        {
+          "time": "13:40",
+          "tee": 1,
+          "name": "Jose Harras Diaz",
+          "hcp": 19.1,
+          "ins": "2468830",
+          "jid": "81209",
+          "nivel": "A"
+        },
+        {
+          "time": "13:40",
+          "tee": 1,
+          "name": "Dominiks Smirnovs",
+          "hcp": 19.2,
+          "ins": "2464224",
+          "jid": "81209",
+          "nivel": "C"
+        },
+        {
+          "time": "13:40",
+          "tee": 1,
+          "name": "Victor Sanabria De Borja",
+          "hcp": 26.8,
+          "ins": "2469622",
+          "jid": "81209",
+          "nivel": "I"
+        },
+        {
+          "time": "13:50",
+          "tee": 1,
+          "name": "Ignacio Ballesteros Lopez De Los Mozos",
+          "hcp": 34.2,
+          "ins": "2469105",
+          "jid": "81209",
+          "nivel": "A"
+        },
+        {
+          "time": "13:50",
+          "tee": 1,
+          "name": "Carlos Jimenez Pachon",
+          "hcp": 40.7,
+          "ins": "2469617",
+          "jid": "81209",
+          "nivel": "I"
+        },
+        {
+          "time": "13:50",
+          "tee": 1,
+          "name": "Tomas Toro Caparros",
+          "hcp": 44.6,
+          "ins": "2466080",
+          "jid": "81209",
+          "nivel": "I"
+        },
+        {
+          "time": "14:00",
+          "tee": 1,
+          "name": "Anais Castañeda Supiot",
+          "hcp": 46.6,
+          "ins": "2462825",
+          "jid": "81209",
+          "nivel": "I"
+        },
+        {
+          "time": "14:00",
+          "tee": 1,
+          "name": "Daniela Mena Gutierrez",
+          "hcp": 53.8,
+          "ins": "2469254",
+          "jid": "81209",
+          "nivel": "A"
+        },
+        {
+          "time": "14:00",
+          "tee": 1,
+          "name": "Peel Dechaux Leo",
+          "hcp": 54,
+          "ins": "2466011",
+          "jid": "81209",
+          "nivel": "A"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -151,9 +278,85 @@
       "roundId": 81209
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Rodriguez Lopez, Juan Jose",
+          "holeNumber": 1,
+          "createdAt": "19/12/26 16:49:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rodriguez Lopez, Juan Jose",
+          "holeNumber": 10,
+          "createdAt": "19/12/26 16:49:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rodriguez Lopez, Juan Jose",
+          "holeNumber": 13,
+          "createdAt": "19/12/26 16:49:31",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Smirnovs, Dominiks",
+          "holeNumber": 10,
+          "createdAt": "19/12/26 16:49:58",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Harras Diaz, Jose",
+          "holeNumber": 4,
+          "createdAt": "19/12/26 16:28:16",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Labrot-Moreno Sanchez, Alejandro",
+          "holeNumber": 10,
+          "createdAt": "19/12/26 16:49:03",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Ballesteros Lopez De Los Mozos, Ignacio",
+          "holeNumber": 9,
+          "createdAt": "19/12/26 16:57:11",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Ortega, Hector",
+          "holeNumber": 12,
+          "createdAt": "19/12/26 16:28:55",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gonzalez Ortega, Hector",
+          "holeNumber": 18,
+          "createdAt": "19/12/26 16:28:55",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sanabria De Borja, Victor",
+          "holeNumber": 11,
+          "createdAt": "19/12/26 16:52:02",
+          "roundNumber": 1
+        }
+      ]
+    },
+    "hole_in_one": {
+      "scoreTypeKey": "hole_in_one",
+      "players": [
+        {
+          "playerName": "Labrot-Moreno Sanchez, Alejandro",
+          "holeNumber": 6,
+          "createdAt": "19/12/26 16:49:03",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/"
-  ],
-  "horariosScrapedAt": "2026-12-14T20:36:21.027Z"
+  ]
 }

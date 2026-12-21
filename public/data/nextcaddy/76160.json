@@ -1,9 +1,9 @@
 {
   "tourId": 76160,
   "url": "https://www.nextcaddy.com/tour/76160",
-  "scrapedAt": "2026-12-14T20:35:15.716Z",
+  "scrapedAt": "2026-12-21T11:41:14.627Z",
   "meta": {
-    "name": "EMPLEADOS NAVIDAD 2026",
+    "name": "EMPLEADOS NAVIDAD 18 HOYOS 2026",
     "organizer": null,
     "course": "Golf Río Real",
     "courseCode": "AM52",
@@ -69,6 +69,69 @@
       "nivel": "S"
     },
     {
+      "orden": 7,
+      "name": "Adrian Grosso Anaya",
+      "licencia": "AM00888698",
+      "hcp": 9.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 8,
+      "name": "Juan Jose Pacheco Gonzalez",
+      "licencia": "AMB5327140",
+      "hcp": 9.7,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "Fcº Jose Galeas Marin",
+      "licencia": "AMB5607483",
+      "hcp": 20.1,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 10,
+      "name": "Jesus Millan",
+      "licencia": "EXX1913114",
+      "hcp": 28,
+      "nivel": "M"
+    },
+    {
+      "orden": 11,
+      "name": "Juan Cantos Parra",
+      "licencia": "AM52264510",
+      "hcp": 19.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 12,
+      "name": "Diego Carrasco Martin",
+      "licencia": "AM52959891",
+      "hcp": 13.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 13,
+      "name": "Jose Jesus Espinosa Valadez",
+      "licencia": "EXX1913120",
+      "hcp": 18.3,
+      "nivel": "M"
+    },
+    {
+      "orden": 14,
+      "name": "Jose Angel Sanchez Alcala",
+      "licencia": "AM52600745",
+      "hcp": 8.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 15,
+      "name": "Francisco Garcia Sanchez",
+      "licencia": "AM74610529",
+      "hcp": 18.3,
+      "nivel": "S"
+    },
+    {
       "orden": 1,
       "name": "Anastasiya Humenna Poberezhna",
       "licencia": "AM52478416",
@@ -92,10 +155,52 @@
       "roundId": 81680
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Pacheco Gonzalez, Juan Jose",
+          "holeNumber": 6,
+          "createdAt": "17/12/26 15:40:24",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Alvarez-Garmon Von Gromann, Maximo",
+          "holeNumber": 17,
+          "createdAt": "18/12/26 14:31:09",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Blanco Blanco, Benito",
+          "holeNumber": 1,
+          "createdAt": "18/12/26 14:31:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Blanco Blanco, Benito",
+          "holeNumber": 17,
+          "createdAt": "18/12/26 14:31:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Lopez Garcia, Fernando",
+          "holeNumber": 4,
+          "createdAt": "18/12/26 14:33:36",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Garcia Sanchez, Francisco",
+          "holeNumber": 12,
+          "createdAt": "18/12/26 14:41:32",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/1173514101_76160-empleados-navidad.pdf"
   ],
-  "horariosScrapedAt": "2026-12-14T20:36:22.997Z"
+  "horariosScrapedAt": "2026-12-21T11:42:28.350Z"
 }

@@ -1,7 +1,7 @@
 {
   "tourId": 76130,
   "url": "https://www.nextcaddy.com/tour/76130",
-  "scrapedAt": "2026-12-14T20:35:20.088Z",
+  "scrapedAt": "2026-12-21T11:41:16.715Z",
   "meta": {
     "name": "DAMAS MEDAL NORTE 15.12.26",
     "organizer": null,
@@ -20,10 +20,254 @@
     "dateIso": "2026-12-15",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 72,
+    "parInferred": true,
+    "parConfidence": "total-high",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Scratch Individual",
+      "expectedJugadores": 8,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Maria Jose Hidalgo Navarro",
+          "licencia": "AM51315894",
+          "hcp": 17.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 85,
+          "toPar": 13,
+          "inscribedId": 2469087
+        },
+        {
+          "pos": 2,
+          "name": "Antonia Silva Diaz",
+          "licencia": "AM51393961",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 87,
+          "toPar": 15,
+          "inscribedId": 2469091
+        },
+        {
+          "pos": 3,
+          "name": "Aurora Hidalgo Navarro",
+          "licencia": "AM51262248",
+          "hcp": 11.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 87,
+          "toPar": 15,
+          "inscribedId": 2469086
+        },
+        {
+          "pos": 4,
+          "name": "Lorena Ricondo Mestre",
+          "licencia": "AM51111722",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 92,
+          "toPar": 20,
+          "inscribedId": 2469092
+        },
+        {
+          "pos": 5,
+          "name": "Rosa Maria Sanchez Gonzalo",
+          "licencia": "AM51262246",
+          "hcp": 17.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 93,
+          "toPar": 21,
+          "inscribedId": 2469088
+        },
+        {
+          "pos": 6,
+          "name": "Ana Maria Garcia Ibañez",
+          "licencia": "AM51057354",
+          "hcp": 14.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 97,
+          "toPar": 25,
+          "inscribedId": 2469090
+        },
+        {
+          "pos": 7,
+          "name": "Maria Torres Trillo",
+          "licencia": "AM51813080",
+          "hcp": 18,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 98,
+          "toPar": 26,
+          "inscribedId": 2469089
+        },
+        {
+          "pos": 8,
+          "name": "Gari Escavias De Carvajal Pereda",
+          "licencia": "CM52034995",
+          "hcp": 19.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 102,
+          "toPar": 30,
+          "inscribedId": 2469093
+        }
+      ]
+    },
+    {
+      "category": 2,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 8,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Maria Jose Hidalgo Navarro",
+          "licencia": "AM51315894",
+          "hcp": 17.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 68,
+          "toPar": -4,
+          "inscribedId": 2469087
+        },
+        {
+          "pos": 2,
+          "name": "Antonia Silva Diaz",
+          "licencia": "AM51393961",
+          "hcp": 16.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 71,
+          "toPar": -1,
+          "inscribedId": 2469091
+        },
+        {
+          "pos": 3,
+          "name": "Lorena Ricondo Mestre",
+          "licencia": "AM51111722",
+          "hcp": 18.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 74,
+          "toPar": 2,
+          "inscribedId": 2469092
+        },
+        {
+          "pos": 4,
+          "name": "Rosa Maria Sanchez Gonzalo",
+          "licencia": "AM51262246",
+          "hcp": 17.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 76,
+          "toPar": 4,
+          "inscribedId": 2469088
+        },
+        {
+          "pos": 5,
+          "name": "Aurora Hidalgo Navarro",
+          "licencia": "AM51262248",
+          "hcp": 11.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 77,
+          "toPar": 5,
+          "inscribedId": 2469086
+        },
+        {
+          "pos": 6,
+          "name": "Maria Torres Trillo",
+          "licencia": "AM51813080",
+          "hcp": 18,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 81,
+          "toPar": 9,
+          "inscribedId": 2469089
+        },
+        {
+          "pos": 7,
+          "name": "Gari Escavias De Carvajal Pereda",
+          "licencia": "CM52034995",
+          "hcp": 19.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 83,
+          "toPar": 11,
+          "inscribedId": 2469093
+        },
+        {
+          "pos": 8,
+          "name": "Ana Maria Garcia Ibañez",
+          "licencia": "AM51057354",
+          "hcp": 14.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 84,
+          "toPar": 12,
+          "inscribedId": 2469090
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Scratch Individual",
+      "jugadores": 8
+    },
+    "2": {
+      "name": "Handicap Individual",
+      "jugadores": 8
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -176,7 +420,19 @@
       "roundId": 81650
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Hidalgo Navarro, Aurora",
+          "holeNumber": 7,
+          "createdAt": "15/12/26 10:20:59",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/3911184196_76130-damas-medal-norte-15-12-26.pdf"
