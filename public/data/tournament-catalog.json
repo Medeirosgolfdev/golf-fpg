@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:24:15.289Z",
+  "generatedAt": "2026-12-22T03:48:08.681Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -23827,6 +23827,22 @@
       "editionsCount": 6
     },
     {
+      "id": "uskids-indian-championship",
+      "label": "Indian Championship",
+      "sourceId": "uskids",
+      "tournamentIds": [
+        "uskids-8295",
+        "uskids-15176",
+        "uskids-12985",
+        "uskids-17894",
+        "uskids-20676",
+        "uskids-23009"
+      ],
+      "firstDate": "2020-01-29",
+      "lastDate": "2026-12-22",
+      "editionsCount": 6
+    },
+    {
       "id": "uskids-edgewood-country-club-tour-championship",
       "label": "Edgewood Country Club (Tour Championship)",
       "sourceId": "uskids",
@@ -27252,21 +27268,6 @@
       ],
       "firstDate": "2023-06-25",
       "lastDate": "2026-09-12",
-      "editionsCount": 5
-    },
-    {
-      "id": "uskids-indian-championship",
-      "label": "Indian Championship",
-      "sourceId": "uskids",
-      "tournamentIds": [
-        "uskids-8295",
-        "uskids-15176",
-        "uskids-12985",
-        "uskids-17894",
-        "uskids-20676"
-      ],
-      "firstDate": "2020-01-29",
-      "lastDate": "2025-12-17",
       "editionsCount": 5
     },
     {
