@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-20T21:06:13.991Z",
-  "total": 2078,
+  "scrapedAt": "2026-12-22T04:33:34.160Z",
+  "total": 2086,
   "source": "scrape-fpg-admissions-draws-node.js (linkpage cross-domain)",
   "tournaments": [
     {
@@ -4141,102 +4141,6 @@
       "ccode": "107",
       "tcode": "11080",
       "name": "Torneio 11080",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10243",
-      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 18",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10244",
-      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 14",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10245",
-      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 12",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10246",
-      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 10",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10247",
-      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub18",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10248",
-      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub14",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10249",
-      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub12",
-      "date": null,
-      "expectedYear": 2026,
-      "admissions": {
-        "error": "param-errors",
-        "players": []
-      },
-      "draws": {}
-    },
-    {
-      "ccode": "982",
-      "tcode": "10250",
-      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub10",
       "date": null,
       "expectedYear": 2026,
       "admissions": {
@@ -762616,7 +762520,7 @@
       "admissions": {
         "name": "1º Torneio Drive Challenge Sul - Laguna - Sub 12",
         "date": "2027-01-10",
-        "totalInscritos": 6,
+        "totalInscritos": 7,
         "reservas": 0,
         "status": "Inscrições em curso",
         "rounds": 1,
@@ -762635,6 +762539,16 @@
           },
           {
             "pos": 2,
+            "fed": "59128",
+            "nome": "Thiago Gonzalez Bernases",
+            "clube": "RIO",
+            "hcp": 11.7,
+            "vacf": 84.8,
+            "registo": "2026/12/21 15:04",
+            "status": "confirmed"
+          },
+          {
+            "pos": 3,
             "fed": "55498",
             "nome": "Zeyn Lababedi",
             "clube": "Vila Sol",
@@ -762644,7 +762558,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 3,
+            "pos": 4,
             "fed": "51803",
             "nome": "Thea Jensen",
             "clube": "Vila Sol",
@@ -762654,7 +762568,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 4,
+            "pos": 5,
             "fed": "55579",
             "nome": "Thomas Starreveld",
             "clube": "Assoc. Qta.Lago",
@@ -762664,7 +762578,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 5,
+            "pos": 6,
             "fed": "52546",
             "nome": "Harry Rowat",
             "clube": "Vila Sol",
@@ -762674,7 +762588,7 @@
             "status": "confirmed"
           },
           {
-            "pos": 6,
+            "pos": 7,
             "fed": "54204",
             "nome": "Daniel David Roque",
             "clube": "ACP Golfe",
@@ -763276,6 +763190,82 @@
             "sex": "F"
           }
         ]
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10243",
+      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 18",
+      "date": "2027-01-23",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 18",
+        "date": "2027-01-23",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10243",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10244",
+      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 14",
+      "date": "2027-01-23",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 14",
+        "date": "2027-01-23",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10244",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10245",
+      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 12",
+      "date": "2027-01-23",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 12",
+        "date": "2027-01-23",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10245",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10246",
+      "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 10",
+      "date": "2027-01-23",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "1º Torneio Drive Challenge Madeira-Palheiro-Sub 10",
+        "date": "2027-01-23",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10246",
+        "ccode": "982",
+        "players": []
       },
       "draws": {}
     },
@@ -765543,6 +765533,82 @@
       "draws": {}
     },
     {
+      "ccode": "982",
+      "tcode": "10247",
+      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub18",
+      "date": "2027-02-27",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub18",
+        "date": "2027-02-27",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10247",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10248",
+      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub14",
+      "date": "2027-02-27",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub14",
+        "date": "2027-02-27",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10248",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10249",
+      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub12",
+      "date": "2027-02-27",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub12",
+        "date": "2027-02-27",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10249",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10250",
+      "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub10",
+      "date": "2027-02-27",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "2º Torneio Drive Chall. Madeira-Stº da Serra-Sub10",
+        "date": "2027-02-27",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10250",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
       "ccode": "985",
       "tcode": "10259",
       "name": "2º Torneio Drive Challenge Tejo - Montado - Sub 18",
@@ -765728,6 +765794,82 @@
         "rounds": 1,
         "tcode": "11016",
         "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10251",
+      "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub18",
+      "date": "2027-03-20",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub18",
+        "date": "2027-03-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10251",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10252",
+      "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub14",
+      "date": "2027-03-20",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub14",
+        "date": "2027-03-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10252",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10253",
+      "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub12",
+      "date": "2027-03-20",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub12",
+        "date": "2027-03-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10253",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10254",
+      "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub10",
+      "date": "2027-03-20",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "3º Torneio Drive Chall. Madeira-Stº da Serra-Sub10",
+        "date": "2027-03-20",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10254",
+        "ccode": "982",
         "players": []
       },
       "draws": {}
@@ -766057,6 +766199,82 @@
         "rounds": 1,
         "tcode": "10975",
         "ccode": "000",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10255",
+      "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub18",
+      "date": "2027-04-24",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub18",
+        "date": "2027-04-24",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10255",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10256",
+      "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub14",
+      "date": "2027-04-24",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub14",
+        "date": "2027-04-24",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10256",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10257",
+      "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub12",
+      "date": "2027-04-24",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub12",
+        "date": "2027-04-24",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10257",
+        "ccode": "982",
+        "players": []
+      },
+      "draws": {}
+    },
+    {
+      "ccode": "982",
+      "tcode": "10258",
+      "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub10",
+      "date": "2027-04-24",
+      "expectedYear": 2027,
+      "admissions": {
+        "name": "4º Torneio Drive Chall. Madeira-Porto Santo-Sub10",
+        "date": "2027-04-24",
+        "totalInscritos": 0,
+        "reservas": 0,
+        "status": "Inscrições ainda não abertas",
+        "rounds": 1,
+        "tcode": "10258",
+        "ccode": "982",
         "players": []
       },
       "draws": {}
