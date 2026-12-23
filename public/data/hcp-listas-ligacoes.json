@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:36:09.136Z",
+  "generatedAt": "2026-12-23T13:10:58.611Z",
   "listas": [
     {
       "id": "fpg-entry-list-girls-2026-10-01",
@@ -735,7 +735,7 @@
           "name": "Catarina Sousa Conceição",
           "club": "Vilamoura, C. G",
           "dob": "2012-08-11",
-          "hcp": 5,
+          "hcp": 5.5,
           "juniorId": "f48794",
           "inscrito": {
             "lista": "entry",
@@ -878,7 +878,7 @@
           "name": "Carolina Paiva",
           "club": "Citynorte",
           "dob": "2014-11-11",
-          "hcp": 20.9,
+          "hcp": 21.1,
           "juniorId": "f46314",
           "inscrito": null,
           "anterior": null
@@ -2707,7 +2707,7 @@
           "name": "João Balixa",
           "club": "Miramar",
           "dob": "2012-08-10",
-          "hcp": 4.4,
+          "hcp": 3.4,
           "juniorId": "f46038",
           "inscrito": {
             "lista": "waiting",
@@ -2780,7 +2780,7 @@
           "name": "Manuel Goulartt Medeiros",
           "club": "Santo da Serra",
           "dob": "2014-04-29",
-          "hcp": 6.4,
+          "hcp": 6.2,
           "juniorId": "u630106",
           "inscrito": {
             "lista": "waiting",
@@ -2791,17 +2791,6 @@
         },
         {
           "rank": 13,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 6.5,
-          "juniorId": "f40473",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -2816,13 +2805,24 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 14,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
           "dob": "2012-02-21",
           "hcp": 6.9,
           "juniorId": "f53646",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.9,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
@@ -2854,6 +2854,17 @@
         },
         {
           "rank": 18,
+          "fed": "46308",
+          "name": "Marc Costa",
+          "club": "Citynorte",
+          "dob": "2013-02-20",
+          "hcp": 7.3,
+          "juniorId": "f46308",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 19,
           "fed": "54845",
           "name": "José Silva",
           "club": "Amendoeira",
@@ -2864,24 +2875,13 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "46037",
           "name": "Tomás Lima Pinto",
           "club": "Vilamoura, C. G",
           "dob": "2012-04-18",
-          "hcp": 7.5,
-          "juniorId": "f46037",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "49717",
-          "name": "Diogo Lima",
-          "club": "Citynorte",
-          "dob": "2012-09-25",
           "hcp": 7.6,
-          "juniorId": "f49717",
+          "juniorId": "f46037",
           "inscrito": null,
           "anterior": null
         }
@@ -16495,7 +16495,7 @@
           "name": "João Balixa",
           "club": "Miramar",
           "dob": "2012-08-10",
-          "hcp": 4.4,
+          "hcp": 3.4,
           "juniorId": "f46038",
           "inscrito": {
             "lista": "waiting",
@@ -16572,7 +16572,7 @@
           "name": "Manuel Goulartt Medeiros",
           "club": "Santo da Serra",
           "dob": "2014-04-29",
-          "hcp": 6.4,
+          "hcp": 6.2,
           "juniorId": "u630106",
           "inscrito": {
             "lista": "waiting",
@@ -16583,17 +16583,6 @@
         },
         {
           "rank": 13,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 6.5,
-          "juniorId": "f40473",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -16608,13 +16597,24 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 14,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
           "dob": "2012-02-21",
           "hcp": 6.9,
           "juniorId": "f53646",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.9,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
@@ -16650,6 +16650,17 @@
         },
         {
           "rank": 18,
+          "fed": "46308",
+          "name": "Marc Costa",
+          "club": "Citynorte",
+          "dob": "2013-02-20",
+          "hcp": 7.3,
+          "juniorId": "f46308",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 19,
           "fed": "54845",
           "name": "José Silva",
           "club": "Amendoeira",
@@ -16660,24 +16671,13 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "46037",
           "name": "Tomás Lima Pinto",
           "club": "Vilamoura, C. G",
           "dob": "2012-04-18",
-          "hcp": 7.5,
-          "juniorId": "f46037",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "49717",
-          "name": "Diogo Lima",
-          "club": "Citynorte",
-          "dob": "2012-09-25",
           "hcp": 7.6,
-          "juniorId": "f49717",
+          "juniorId": "f46037",
           "inscrito": null,
           "anterior": null
         }
@@ -19207,7 +19207,7 @@
           "name": "João Balixa",
           "club": "Miramar",
           "dob": "2012-08-10",
-          "hcp": 4.4,
+          "hcp": 3.4,
           "juniorId": "f46038",
           "inscrito": {
             "lista": "waiting",
@@ -19284,7 +19284,7 @@
           "name": "Manuel Goulartt Medeiros",
           "club": "Santo da Serra",
           "dob": "2014-04-29",
-          "hcp": 6.4,
+          "hcp": 6.2,
           "juniorId": "u630106",
           "inscrito": {
             "lista": "waiting",
@@ -19295,17 +19295,6 @@
         },
         {
           "rank": 13,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 6.5,
-          "juniorId": "f40473",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -19320,13 +19309,24 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 14,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
           "dob": "2012-02-21",
           "hcp": 6.9,
           "juniorId": "f53646",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.9,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
@@ -19362,6 +19362,17 @@
         },
         {
           "rank": 18,
+          "fed": "46308",
+          "name": "Marc Costa",
+          "club": "Citynorte",
+          "dob": "2013-02-20",
+          "hcp": 7.3,
+          "juniorId": "f46308",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 19,
           "fed": "54845",
           "name": "José Silva",
           "club": "Amendoeira",
@@ -19372,29 +19383,18 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "46037",
           "name": "Tomás Lima Pinto",
           "club": "Vilamoura, C. G",
           "dob": "2012-04-18",
-          "hcp": 7.5,
+          "hcp": 7.6,
           "juniorId": "f46037",
           "inscrito": {
             "lista": "waiting",
             "pos": 63,
             "hcp": 8.5
           },
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "49717",
-          "name": "Diogo Lima",
-          "club": "Citynorte",
-          "dob": "2012-09-25",
-          "hcp": 7.6,
-          "juniorId": "f49717",
-          "inscrito": null,
           "anterior": null
         }
       ]
@@ -20697,7 +20697,7 @@
           "name": "Catarina Sousa Conceição",
           "club": "Vilamoura, C. G",
           "dob": "2012-08-11",
-          "hcp": 5,
+          "hcp": 5.5,
           "juniorId": "f48794",
           "inscrito": {
             "lista": "waiting",
@@ -20840,7 +20840,7 @@
           "name": "Carolina Paiva",
           "club": "Citynorte",
           "dob": "2014-11-11",
-          "hcp": 20.9,
+          "hcp": 21.1,
           "juniorId": "f46314",
           "inscrito": null,
           "anterior": null
@@ -23470,7 +23470,7 @@
           "name": "João Balixa",
           "club": "Miramar",
           "dob": "2012-08-10",
-          "hcp": 4.4,
+          "hcp": 3.4,
           "juniorId": "f46038",
           "inscrito": {
             "lista": "waiting",
@@ -23547,7 +23547,7 @@
           "name": "Manuel Goulartt Medeiros",
           "club": "Santo da Serra",
           "dob": "2014-04-29",
-          "hcp": 6.4,
+          "hcp": 6.2,
           "juniorId": "u630106",
           "inscrito": {
             "lista": "waiting",
@@ -23558,17 +23558,6 @@
         },
         {
           "rank": 13,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 6.5,
-          "juniorId": "f40473",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -23583,13 +23572,24 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 14,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
           "dob": "2012-02-21",
           "hcp": 6.9,
           "juniorId": "f53646",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.9,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
@@ -23625,6 +23625,17 @@
         },
         {
           "rank": 18,
+          "fed": "46308",
+          "name": "Marc Costa",
+          "club": "Citynorte",
+          "dob": "2013-02-20",
+          "hcp": 7.3,
+          "juniorId": "f46308",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 19,
           "fed": "54845",
           "name": "José Silva",
           "club": "Amendoeira",
@@ -23635,29 +23646,18 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "46037",
           "name": "Tomás Lima Pinto",
           "club": "Vilamoura, C. G",
           "dob": "2012-04-18",
-          "hcp": 7.5,
+          "hcp": 7.6,
           "juniorId": "f46037",
           "inscrito": {
             "lista": "waiting",
             "pos": 64,
             "hcp": 8.5
           },
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "49717",
-          "name": "Diogo Lima",
-          "club": "Citynorte",
-          "dob": "2012-09-25",
-          "hcp": 7.6,
-          "juniorId": "f49717",
-          "inscrito": null,
           "anterior": null
         }
       ]
@@ -24960,7 +24960,7 @@
           "name": "Catarina Sousa Conceição",
           "club": "Vilamoura, C. G",
           "dob": "2012-08-11",
-          "hcp": 5,
+          "hcp": 5.5,
           "juniorId": "f48794",
           "inscrito": {
             "lista": "waiting",
@@ -25103,7 +25103,7 @@
           "name": "Carolina Paiva",
           "club": "Citynorte",
           "dob": "2014-11-11",
-          "hcp": 20.9,
+          "hcp": 21.1,
           "juniorId": "f46314",
           "inscrito": null,
           "anterior": null
@@ -27707,7 +27707,7 @@
           "name": "João Balixa",
           "club": "Miramar",
           "dob": "2012-08-10",
-          "hcp": 4.4,
+          "hcp": 3.4,
           "juniorId": "f46038",
           "inscrito": {
             "lista": "entry",
@@ -27784,7 +27784,7 @@
           "name": "Manuel Goulartt Medeiros",
           "club": "Santo da Serra",
           "dob": "2014-04-29",
-          "hcp": 6.4,
+          "hcp": 6.2,
           "juniorId": "u630106",
           "inscrito": {
             "lista": "waiting",
@@ -27795,17 +27795,6 @@
         },
         {
           "rank": 13,
-          "fed": "40473",
-          "name": "André Von Hafe",
-          "club": "Estela",
-          "dob": "2012-03-06",
-          "hcp": 6.5,
-          "juniorId": "f40473",
-          "inscrito": null,
-          "anterior": null
-        },
-        {
-          "rank": 14,
           "fed": "46480",
           "name": "Afonso de Sousa Pinto",
           "club": "Oporto",
@@ -27820,13 +27809,24 @@
           "anterior": null
         },
         {
-          "rank": 15,
+          "rank": 14,
           "fed": "53646",
           "name": "Henrique Pereira",
           "club": "Miramar",
           "dob": "2012-02-21",
           "hcp": 6.9,
           "juniorId": "f53646",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 15,
+          "fed": "40473",
+          "name": "André Von Hafe",
+          "club": "Estela",
+          "dob": "2012-03-06",
+          "hcp": 6.9,
+          "juniorId": "f40473",
           "inscrito": null,
           "anterior": null
         },
@@ -27862,6 +27862,17 @@
         },
         {
           "rank": 18,
+          "fed": "46308",
+          "name": "Marc Costa",
+          "club": "Citynorte",
+          "dob": "2013-02-20",
+          "hcp": 7.3,
+          "juniorId": "f46308",
+          "inscrito": null,
+          "anterior": null
+        },
+        {
+          "rank": 19,
           "fed": "54845",
           "name": "José Silva",
           "club": "Amendoeira",
@@ -27872,29 +27883,18 @@
           "anterior": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "fed": "46037",
           "name": "Tomás Lima Pinto",
           "club": "Vilamoura, C. G",
           "dob": "2012-04-18",
-          "hcp": 7.5,
+          "hcp": 7.6,
           "juniorId": "f46037",
           "inscrito": {
             "lista": "waiting",
             "pos": 52,
             "hcp": 8.5
           },
-          "anterior": null
-        },
-        {
-          "rank": 20,
-          "fed": "49717",
-          "name": "Diogo Lima",
-          "club": "Citynorte",
-          "dob": "2012-09-25",
-          "hcp": 7.6,
-          "juniorId": "f49717",
-          "inscrito": null,
           "anterior": null
         }
       ]
@@ -71336,9 +71336,9 @@
     },
     {
       "id": "intelligentgolf-2026-12",
-      "label": "Opens de juniores ingleses (intelligentgolf, HI de 16/12/2026)",
+      "label": "Opens de juniores ingleses (intelligentgolf, HI de 23/12/2026)",
       "torneio": "Opens de juniores dos clubes ingleses (vários)",
-      "data": "2026-12-16",
+      "data": "2026-12-23",
       "sexo": null,
       "nascidosDesde": 2008,
       "wildcardsFpg": null,
@@ -71383,7 +71383,7 @@
           "lista": "entry",
           "name": "Naish Styring",
           "country": "GB",
-          "hcp": 13.7,
+          "hcp": 13.5,
           "junior": {
             "id": "x7e370b3f58",
             "name": "Naish Styring",
@@ -72758,7 +72758,7 @@
           "lista": "entry",
           "name": "Kaden Bennington",
           "country": "GB",
-          "hcp": 13.9,
+          "hcp": 13.5,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -72921,7 +72921,7 @@
           "lista": "entry",
           "name": "Barney Boden",
           "country": "GB",
-          "hcp": 10.7,
+          "hcp": 10.3,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -73019,7 +73019,7 @@
           "lista": "entry",
           "name": "Elliot Bennett",
           "country": "GB",
-          "hcp": 13.2,
+          "hcp": 12.7,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -73104,7 +73104,7 @@
           "lista": "entry",
           "name": "Greg McAndrew",
           "country": "GB",
-          "hcp": 8.5,
+          "hcp": 7.9,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -73202,7 +73202,7 @@
           "lista": "entry",
           "name": "Liam Meyer",
           "country": "GB",
-          "hcp": 12.2,
+          "hcp": 11.9,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -73319,7 +73319,7 @@
           "lista": "entry",
           "name": "Phil Boden",
           "country": "GB",
-          "hcp": 16.1,
+          "hcp": 16,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -73378,7 +73378,7 @@
           "lista": "entry",
           "name": "Saahir Kapoor",
           "country": "GB",
-          "hcp": 5.3,
+          "hcp": 5,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -73456,7 +73456,7 @@
           "lista": "entry",
           "name": "Thomas Bushnell",
           "country": "GB",
-          "hcp": 11.6,
+          "hcp": 11.1,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -73841,7 +73841,7 @@
           "lista": "entry",
           "name": "George Jennings",
           "country": "GB",
-          "hcp": 10.5,
+          "hcp": 10.1,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -74225,7 +74225,7 @@
           "lista": "entry",
           "name": "Nigel Ash",
           "country": "GB",
-          "hcp": 9.7,
+          "hcp": 10.4,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -74258,7 +74258,7 @@
           "lista": "entry",
           "name": "Oscar Ilsley",
           "country": "GB",
-          "hcp": 29.5,
+          "hcp": 29.6,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -74776,7 +74776,7 @@
           "lista": "entry",
           "name": "Max Locke-Wheaton",
           "country": "GB",
-          "hcp": 10.6,
+          "hcp": 10.1,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -76632,7 +76632,7 @@
           "lista": "entry",
           "name": "Elijah Morris",
           "country": "GB",
-          "hcp": 15.3,
+          "hcp": 14.4,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -76671,7 +76671,7 @@
           "lista": "entry",
           "name": "Toby Edmunds",
           "country": "GB",
-          "hcp": 6.7,
+          "hcp": 6.6,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -76717,7 +76717,7 @@
           "lista": "entry",
           "name": "Benedict Butterfield",
           "country": "GB",
-          "hcp": 8.8,
+          "hcp": 9.3,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -76743,7 +76743,7 @@
           "lista": "entry",
           "name": "Freddie Gowar",
           "country": "GB",
-          "hcp": 12.8,
+          "hcp": 12.6,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -76789,7 +76789,7 @@
           "lista": "entry",
           "name": "Indi Dazeley",
           "country": "GB",
-          "hcp": 6.3,
+          "hcp": 5.4,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -77448,7 +77448,7 @@
           "lista": "entry",
           "name": "Miles Davis",
           "country": "GB",
-          "hcp": 10.2,
+          "hcp": 9.5,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -77835,7 +77835,7 @@
           "lista": "entry",
           "name": "Riley Howard",
           "country": "GB",
-          "hcp": 12,
+          "hcp": 12.2,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -78549,7 +78549,7 @@
           "lista": "entry",
           "name": "Arian Kotecha",
           "country": "GB",
-          "hcp": 2.6,
+          "hcp": 2.8,
           "junior": {
             "id": "x9824ba19d8",
             "name": "Arian Kotecha",
@@ -78687,7 +78687,7 @@
           "lista": "entry",
           "name": "Jacob Clough",
           "country": "GB",
-          "hcp": 6.8,
+          "hcp": 7.3,
           "junior": {
             "id": "x79c7812a9d",
             "name": "Jacob Clough",
@@ -78707,7 +78707,7 @@
           "lista": "entry",
           "name": "Leo Edwards",
           "country": "GB",
-          "hcp": 21.4,
+          "hcp": 20.4,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -78930,7 +78930,7 @@
           "lista": "entry",
           "name": "Hector Dawson",
           "country": "GB",
-          "hcp": 2,
+          "hcp": 1.1,
           "junior": {
             "id": "x820342b72b",
             "name": "Hector Dawson",
@@ -79035,7 +79035,7 @@
           "lista": "entry",
           "name": "Seb King",
           "country": "GB",
-          "hcp": 4.6,
+          "hcp": 4.5,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -79100,7 +79100,7 @@
           "lista": "entry",
           "name": "Wilf Walters",
           "country": "GB",
-          "hcp": 7.6,
+          "hcp": 7.4,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -80376,7 +80376,7 @@
           "lista": "entry",
           "name": "Jake Smith",
           "country": "GB",
-          "hcp": 8.2,
+          "hcp": 8.4,
           "junior": {
             "id": "u567036",
             "name": "Jake  Smith",
@@ -82322,7 +82322,7 @@
           "lista": "entry",
           "name": "Adrian Areington",
           "country": "GB",
-          "hcp": 24.1,
+          "hcp": 23.9,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -82447,7 +82447,7 @@
           "lista": "entry",
           "name": "Max Slater",
           "country": "GB",
-          "hcp": 6.7,
+          "hcp": 6.6,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -82493,7 +82493,7 @@
           "lista": "entry",
           "name": "William Malkin",
           "country": "GB",
-          "hcp": 6.7,
+          "hcp": 7,
           "junior": {
             "id": "x342d7e269e",
             "name": "William Malkin",
@@ -82820,7 +82820,7 @@
           "lista": "entry",
           "name": "Jason O'Donnell",
           "country": "GB",
-          "hcp": 13.4,
+          "hcp": 13.2,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -82898,7 +82898,7 @@
           "lista": "entry",
           "name": "Louie O'Donnell",
           "country": "GB",
-          "hcp": 17.2,
+          "hcp": 17.1,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -83119,7 +83119,7 @@
           "lista": "entry",
           "name": "Alexander Tansley",
           "country": "GB",
-          "hcp": 28.2,
+          "hcp": 27.7,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -83132,7 +83132,7 @@
           "lista": "entry",
           "name": "Alfie Brinklow",
           "country": "GB",
-          "hcp": 21.1,
+          "hcp": 20.5,
           "junior": {
             "id": "x1c6cb9eae2",
             "name": "Alfie Brinklow",
@@ -83723,9 +83723,9 @@
           "ordem": 834,
           "pos": 834,
           "lista": "entry",
-          "name": "Alexander Harrison",
+          "name": "Spencer Cooper",
           "country": "GB",
-          "hcp": -0.7,
+          "hcp": 17.6,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -83736,9 +83736,9 @@
           "ordem": 835,
           "pos": 835,
           "lista": "entry",
-          "name": "Argyle Cunningham",
+          "name": "Alexander Harrison",
           "country": "GB",
-          "hcp": 10.9,
+          "hcp": -0.7,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -83748,6 +83748,19 @@
         {
           "ordem": 836,
           "pos": 836,
+          "lista": "entry",
+          "name": "Argyle Cunningham",
+          "country": "GB",
+          "hcp": 11.8,
+          "junior": null,
+          "ambiguo": null,
+          "duplicadoDe": null,
+          "anterior": null,
+          "hcpAtual": null
+        },
+        {
+          "ordem": 837,
+          "pos": 837,
           "lista": "entry",
           "name": "Daniel Pratt",
           "country": "GB",
@@ -83759,8 +83772,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 837,
-          "pos": 837,
+          "ordem": 838,
+          "pos": 838,
           "lista": "entry",
           "name": "George Taylor",
           "country": "GB",
@@ -83772,8 +83785,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 838,
-          "pos": 838,
+          "ordem": 839,
+          "pos": 839,
           "lista": "entry",
           "name": "Guy Dobson",
           "country": "GB",
@@ -83785,8 +83798,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 839,
-          "pos": 839,
+          "ordem": 840,
+          "pos": 840,
           "lista": "entry",
           "name": "Harry Rogers",
           "country": "GB",
@@ -83798,8 +83811,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 840,
-          "pos": 840,
+          "ordem": 841,
+          "pos": 841,
           "lista": "entry",
           "name": "Jack Hollingsworth",
           "country": "GB",
@@ -83818,8 +83831,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 841,
-          "pos": 841,
+          "ordem": 842,
+          "pos": 842,
           "lista": "entry",
           "name": "Louis Wilkinson",
           "country": "GB",
@@ -83838,8 +83851,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 842,
-          "pos": 842,
+          "ordem": 843,
+          "pos": 843,
           "lista": "entry",
           "name": "Molly Cartwright-Tickle",
           "country": "GB",
@@ -83851,8 +83864,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 843,
-          "pos": 843,
+          "ordem": 844,
+          "pos": 844,
           "lista": "entry",
           "name": "Ollie Cocks",
           "country": "GB",
@@ -83864,8 +83877,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 844,
-          "pos": 844,
+          "ordem": 845,
+          "pos": 845,
           "lista": "entry",
           "name": "Rocco Toll",
           "country": "GB",
@@ -83877,8 +83890,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 845,
-          "pos": 845,
+          "ordem": 846,
+          "pos": 846,
           "lista": "entry",
           "name": "Samuel Stratman",
           "country": "GB",
@@ -83890,8 +83903,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 846,
-          "pos": 846,
+          "ordem": 847,
+          "pos": 847,
           "lista": "entry",
           "name": "Sayuri Chigwa",
           "country": "GB",
@@ -83910,8 +83923,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 847,
-          "pos": 847,
+          "ordem": 848,
+          "pos": 848,
           "lista": "entry",
           "name": "Ethan Kinski",
           "country": "GB",
@@ -83930,12 +83943,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 848,
-          "pos": 848,
+          "ordem": 849,
+          "pos": 849,
           "lista": "entry",
           "name": "James Bristow",
           "country": "GB",
-          "hcp": 15.2,
+          "hcp": 14.6,
           "junior": {
             "id": "x431528758c",
             "name": "James Bristow",
@@ -83950,8 +83963,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 849,
-          "pos": 849,
+          "ordem": 850,
+          "pos": 850,
           "lista": "entry",
           "name": "Toby Bristow",
           "country": "GB",
@@ -83970,8 +83983,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 850,
-          "pos": 850,
+          "ordem": 851,
+          "pos": 851,
           "lista": "entry",
           "name": "Alex Smith",
           "country": "GB",
@@ -83990,8 +84003,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 851,
-          "pos": 851,
+          "ordem": 852,
+          "pos": 852,
           "lista": "entry",
           "name": "Ethan McLoughlin",
           "country": "GB",
@@ -84003,8 +84016,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 852,
-          "pos": 852,
+          "ordem": 853,
+          "pos": 853,
           "lista": "entry",
           "name": "Harry Sampson",
           "country": "GB",
@@ -84016,8 +84029,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 853,
-          "pos": 853,
+          "ordem": 854,
+          "pos": 854,
           "lista": "entry",
           "name": "James Martin",
           "country": "GB",
@@ -84029,12 +84042,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 854,
-          "pos": 854,
+          "ordem": 855,
+          "pos": 855,
           "lista": "entry",
           "name": "Jesse Saward",
           "country": "GB",
-          "hcp": 14,
+          "hcp": 14.7,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -84042,8 +84055,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 855,
-          "pos": 855,
+          "ordem": 856,
+          "pos": 856,
           "lista": "entry",
           "name": "Matty Millman",
           "country": "GB",
@@ -84055,8 +84068,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 856,
-          "pos": 856,
+          "ordem": 857,
+          "pos": 857,
           "lista": "entry",
           "name": "Nicholas Ciobanu",
           "country": "GB",
@@ -84068,8 +84081,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 857,
-          "pos": 857,
+          "ordem": 858,
+          "pos": 858,
           "lista": "entry",
           "name": "Sam Agran",
           "country": "GB",
@@ -84088,8 +84101,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 858,
-          "pos": 858,
+          "ordem": 859,
+          "pos": 859,
           "lista": "entry",
           "name": "Zach Spillman",
           "country": "GB",
@@ -84101,8 +84114,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 859,
-          "pos": 859,
+          "ordem": 860,
+          "pos": 860,
           "lista": "entry",
           "name": "Annabelle Lewis",
           "country": "GB",
@@ -84114,8 +84127,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 860,
-          "pos": 860,
+          "ordem": 861,
+          "pos": 861,
           "lista": "entry",
           "name": "Devan Patel",
           "country": "GB",
@@ -84127,8 +84140,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 861,
-          "pos": 861,
+          "ordem": 862,
+          "pos": 862,
           "lista": "entry",
           "name": "Dylan Jones",
           "country": "GB",
@@ -84147,8 +84160,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 862,
-          "pos": 862,
+          "ordem": 863,
+          "pos": 863,
           "lista": "entry",
           "name": "Evan Barlow",
           "country": "GB",
@@ -84160,8 +84173,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 863,
-          "pos": 863,
+          "ordem": 864,
+          "pos": 864,
           "lista": "entry",
           "name": "Flynn Lambly",
           "country": "GB",
@@ -84180,8 +84193,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 864,
-          "pos": 864,
+          "ordem": 865,
+          "pos": 865,
           "lista": "entry",
           "name": "Gethin Lewis",
           "country": "GB",
@@ -84200,8 +84213,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 865,
-          "pos": 865,
+          "ordem": 866,
+          "pos": 866,
           "lista": "entry",
           "name": "Gethin M Lewis",
           "country": "GB",
@@ -84213,8 +84226,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 866,
-          "pos": 866,
+          "ordem": 867,
+          "pos": 867,
           "lista": "entry",
           "name": "Harri Rummings",
           "country": "GB",
@@ -84226,8 +84239,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 867,
-          "pos": 867,
+          "ordem": 868,
+          "pos": 868,
           "lista": "entry",
           "name": "Idris Hughes",
           "country": "GB",
@@ -84239,8 +84252,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 868,
-          "pos": 868,
+          "ordem": 869,
+          "pos": 869,
           "lista": "entry",
           "name": "Jack Ledger",
           "country": "GB",
@@ -84259,8 +84272,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 869,
-          "pos": 869,
+          "ordem": 870,
+          "pos": 870,
           "lista": "entry",
           "name": "Joseph Lewis",
           "country": "GB",
@@ -84272,8 +84285,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 870,
-          "pos": 870,
+          "ordem": 871,
+          "pos": 871,
           "lista": "entry",
           "name": "Joshua Smith",
           "country": "GB",
@@ -84285,8 +84298,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 871,
-          "pos": 871,
+          "ordem": 872,
+          "pos": 872,
           "lista": "entry",
           "name": "Laurence Shand",
           "country": "GB",
@@ -84298,8 +84311,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 872,
-          "pos": 872,
+          "ordem": 873,
+          "pos": 873,
           "lista": "entry",
           "name": "Lewis Howell",
           "country": "GB",
@@ -84311,8 +84324,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 873,
-          "pos": 873,
+          "ordem": 874,
+          "pos": 874,
           "lista": "entry",
           "name": "Lloyd Howell",
           "country": "GB",
@@ -84324,8 +84337,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 874,
-          "pos": 874,
+          "ordem": 875,
+          "pos": 875,
           "lista": "entry",
           "name": "Macey O'Neill",
           "country": "GB",
@@ -84337,8 +84350,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 875,
-          "pos": 875,
+          "ordem": 876,
+          "pos": 876,
           "lista": "entry",
           "name": "Mason Churcher",
           "country": "GB",
@@ -84350,8 +84363,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 876,
-          "pos": 876,
+          "ordem": 877,
+          "pos": 877,
           "lista": "entry",
           "name": "Matilda Tomczyk",
           "country": "GB",
@@ -84363,8 +84376,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 877,
-          "pos": 877,
+          "ordem": 878,
+          "pos": 878,
           "lista": "entry",
           "name": "Oliver Aiston",
           "country": "GB",
@@ -84376,8 +84389,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 878,
-          "pos": 878,
+          "ordem": 879,
+          "pos": 879,
           "lista": "entry",
           "name": "Olly-Rocco Johnson",
           "country": "GB",
@@ -84396,8 +84409,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 879,
-          "pos": 879,
+          "ordem": 880,
+          "pos": 880,
           "lista": "entry",
           "name": "Rhodri Parry",
           "country": "GB",
@@ -84409,8 +84422,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 880,
-          "pos": 880,
+          "ordem": 881,
+          "pos": 881,
           "lista": "entry",
           "name": "Sebastian Pinkerton",
           "country": "GB",
@@ -84422,8 +84435,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 881,
-          "pos": 881,
+          "ordem": 882,
+          "pos": 882,
           "lista": "entry",
           "name": "Tomi Williams",
           "country": "GB",
@@ -84442,8 +84455,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 882,
-          "pos": 882,
+          "ordem": 883,
+          "pos": 883,
           "lista": "entry",
           "name": "Twm Roberts",
           "country": "GB",
@@ -84455,8 +84468,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 883,
-          "pos": 883,
+          "ordem": 884,
+          "pos": 884,
           "lista": "entry",
           "name": "William Holland",
           "country": "GB",
@@ -84468,8 +84481,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 884,
-          "pos": 884,
+          "ordem": 885,
+          "pos": 885,
           "lista": "entry",
           "name": "Ashton Black",
           "country": "GB",
@@ -84481,8 +84494,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 885,
-          "pos": 885,
+          "ordem": 886,
+          "pos": 886,
           "lista": "entry",
           "name": "Dominic Jurevics",
           "country": "GB",
@@ -84494,8 +84507,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 886,
-          "pos": 886,
+          "ordem": 887,
+          "pos": 887,
           "lista": "entry",
           "name": "Ethan Crooks",
           "country": "GB",
@@ -84507,8 +84520,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 887,
-          "pos": 887,
+          "ordem": 888,
+          "pos": 888,
           "lista": "entry",
           "name": "Franky Coley",
           "country": "GB",
@@ -84520,8 +84533,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 888,
-          "pos": 888,
+          "ordem": 889,
+          "pos": 889,
           "lista": "entry",
           "name": "Grayson King",
           "country": "GB",
@@ -84533,8 +84546,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 889,
-          "pos": 889,
+          "ordem": 890,
+          "pos": 890,
           "lista": "entry",
           "name": "Isaac Day",
           "country": "GB",
@@ -84553,8 +84566,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 890,
-          "pos": 890,
+          "ordem": 891,
+          "pos": 891,
           "lista": "entry",
           "name": "James Unwin",
           "country": "GB",
@@ -84566,8 +84579,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 891,
-          "pos": 891,
+          "ordem": 892,
+          "pos": 892,
           "lista": "entry",
           "name": "Samuel Knowles",
           "country": "GB",
@@ -84579,8 +84592,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 892,
-          "pos": 892,
+          "ordem": 893,
+          "pos": 893,
           "lista": "entry",
           "name": "Albie Lee",
           "country": "GB",
@@ -84592,8 +84605,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 893,
-          "pos": 893,
+          "ordem": 894,
+          "pos": 894,
           "lista": "entry",
           "name": "Connie Lai",
           "country": "GB",
@@ -84612,12 +84625,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 894,
-          "pos": 894,
+          "ordem": 895,
+          "pos": 895,
           "lista": "entry",
           "name": "Indie Rees",
           "country": "GB",
-          "hcp": 11.5,
+          "hcp": 11.4,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -84625,8 +84638,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 895,
-          "pos": 895,
+          "ordem": 896,
+          "pos": 896,
           "lista": "entry",
           "name": "Isaac Haunstrup",
           "country": "GB",
@@ -84638,8 +84651,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 896,
-          "pos": 896,
+          "ordem": 897,
+          "pos": 897,
           "lista": "entry",
           "name": "Jack Turnbull",
           "country": "GB",
@@ -84651,8 +84664,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 897,
-          "pos": 897,
+          "ordem": 898,
+          "pos": 898,
           "lista": "entry",
           "name": "Jayden Cole",
           "country": "GB",
@@ -84664,8 +84677,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 898,
-          "pos": 898,
+          "ordem": 899,
+          "pos": 899,
           "lista": "entry",
           "name": "Jonty Lomas",
           "country": "GB",
@@ -84677,8 +84690,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 899,
-          "pos": 899,
+          "ordem": 900,
+          "pos": 900,
           "lista": "entry",
           "name": "Lennon Yoxall",
           "country": "GB",
@@ -84690,8 +84703,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 900,
-          "pos": 900,
+          "ordem": 901,
+          "pos": 901,
           "lista": "entry",
           "name": "Ollie Pope",
           "country": "GB",
@@ -84703,8 +84716,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 901,
-          "pos": 901,
+          "ordem": 902,
+          "pos": 902,
           "lista": "entry",
           "name": "Travis Vandy",
           "country": "GB",
@@ -84716,8 +84729,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 902,
-          "pos": 902,
+          "ordem": 903,
+          "pos": 903,
           "lista": "entry",
           "name": "Tristan Oliver",
           "country": "GB",
@@ -84729,8 +84742,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 903,
-          "pos": 903,
+          "ordem": 904,
+          "pos": 904,
           "lista": "entry",
           "name": "Aaron Bello",
           "country": "GB",
@@ -84742,8 +84755,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 904,
-          "pos": 904,
+          "ordem": 905,
+          "pos": 905,
           "lista": "entry",
           "name": "Daniel Moss",
           "country": "GB",
@@ -84755,12 +84768,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 905,
-          "pos": 905,
+          "ordem": 906,
+          "pos": 906,
           "lista": "entry",
           "name": "Edward Burrows",
           "country": "GB",
-          "hcp": 4.8,
+          "hcp": 5.1,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -84768,8 +84781,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 906,
-          "pos": 906,
+          "ordem": 907,
+          "pos": 907,
           "lista": "entry",
           "name": "Harry Burgess",
           "country": "GB",
@@ -84783,8 +84796,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 907,
-          "pos": 907,
+          "ordem": 908,
+          "pos": 908,
           "lista": "entry",
           "name": "Jack Bartlett",
           "country": "GB",
@@ -84796,8 +84809,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 908,
-          "pos": 908,
+          "ordem": 909,
+          "pos": 909,
           "lista": "entry",
           "name": "Oscar Richardson",
           "country": "GB",
@@ -84809,8 +84822,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 909,
-          "pos": 909,
+          "ordem": 910,
+          "pos": 910,
           "lista": "entry",
           "name": "Albert Phelan",
           "country": "GB",
@@ -84822,12 +84835,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 910,
-          "pos": 910,
+          "ordem": 911,
+          "pos": 911,
           "lista": "entry",
           "name": "Elliot Hurd",
           "country": "GB",
-          "hcp": 10.9,
+          "hcp": 9.9,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -84835,8 +84848,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 911,
-          "pos": 911,
+          "ordem": 912,
+          "pos": 912,
           "lista": "entry",
           "name": "Michael Whittaker",
           "country": "GB",
@@ -84855,8 +84868,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 912,
-          "pos": 912,
+          "ordem": 913,
+          "pos": 913,
           "lista": "entry",
           "name": "Oliver Clayton",
           "country": "GB",
@@ -84868,8 +84881,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 913,
-          "pos": 913,
+          "ordem": 914,
+          "pos": 914,
           "lista": "entry",
           "name": "Owen Holyoak",
           "country": "GB",
@@ -84881,8 +84894,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 914,
-          "pos": 914,
+          "ordem": 915,
+          "pos": 915,
           "lista": "entry",
           "name": "Thomas McKee",
           "country": "GB",
@@ -84894,8 +84907,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 915,
-          "pos": 915,
+          "ordem": 916,
+          "pos": 916,
           "lista": "entry",
           "name": "Zachary Hollick",
           "country": "GB",
@@ -84907,8 +84920,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 916,
-          "pos": 916,
+          "ordem": 917,
+          "pos": 917,
           "lista": "entry",
           "name": "Zane Ward",
           "country": "GB",
@@ -84927,8 +84940,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 917,
-          "pos": 917,
+          "ordem": 918,
+          "pos": 918,
           "lista": "entry",
           "name": "Benjamin Greaves",
           "country": "GB",
@@ -84940,8 +84953,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 918,
-          "pos": 918,
+          "ordem": 919,
+          "pos": 919,
           "lista": "entry",
           "name": "Gabriel Watt",
           "country": "GB",
@@ -84953,8 +84966,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 919,
-          "pos": 919,
+          "ordem": 920,
+          "pos": 920,
           "lista": "entry",
           "name": "Harry Breland",
           "country": "GB",
@@ -84966,8 +84979,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 920,
-          "pos": 920,
+          "ordem": 921,
+          "pos": 921,
           "lista": "entry",
           "name": "Jack Roche",
           "country": "GB",
@@ -84986,8 +84999,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 921,
-          "pos": 921,
+          "ordem": 922,
+          "pos": 922,
           "lista": "entry",
           "name": "James Clark",
           "country": "GB",
@@ -85002,8 +85015,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 922,
-          "pos": 922,
+          "ordem": 923,
+          "pos": 923,
           "lista": "entry",
           "name": "Jensen Winstanley",
           "country": "GB",
@@ -85015,8 +85028,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 923,
-          "pos": 923,
+          "ordem": 924,
+          "pos": 924,
           "lista": "entry",
           "name": "Leo Murphy",
           "country": "GB",
@@ -85035,8 +85048,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 924,
-          "pos": 924,
+          "ordem": 925,
+          "pos": 925,
           "lista": "entry",
           "name": "Luke Doran",
           "country": "GB",
@@ -85055,8 +85068,34 @@
           "hcpAtual": null
         },
         {
-          "ordem": 925,
-          "pos": 925,
+          "ordem": 926,
+          "pos": 926,
+          "lista": "entry",
+          "name": "Oliver Ho",
+          "country": "GB",
+          "hcp": 27.2,
+          "junior": null,
+          "ambiguo": null,
+          "duplicadoDe": null,
+          "anterior": null,
+          "hcpAtual": null
+        },
+        {
+          "ordem": 927,
+          "pos": 927,
+          "lista": "entry",
+          "name": "Oscar Ho",
+          "country": "GB",
+          "hcp": 18.5,
+          "junior": null,
+          "ambiguo": null,
+          "duplicadoDe": null,
+          "anterior": null,
+          "hcpAtual": null
+        },
+        {
+          "ordem": 928,
+          "pos": 928,
           "lista": "entry",
           "name": "Thomas Hazlehurst",
           "country": "GB",
@@ -85068,8 +85107,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 926,
-          "pos": 926,
+          "ordem": 929,
+          "pos": 929,
           "lista": "entry",
           "name": "Alecia Ibekwem",
           "country": "GB",
@@ -85088,8 +85127,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 927,
-          "pos": 927,
+          "ordem": 930,
+          "pos": 930,
           "lista": "entry",
           "name": "Aryan Kapoor",
           "country": "GB",
@@ -85108,8 +85147,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 928,
-          "pos": 928,
+          "ordem": 931,
+          "pos": 931,
           "lista": "entry",
           "name": "George Lancaster",
           "country": "GB",
@@ -85128,8 +85167,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 929,
-          "pos": 929,
+          "ordem": 932,
+          "pos": 932,
           "lista": "entry",
           "name": "Halle Mallon",
           "country": "GB",
@@ -85141,8 +85180,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 930,
-          "pos": 930,
+          "ordem": 933,
+          "pos": 933,
           "lista": "entry",
           "name": "Lennon Martin",
           "country": "GB",
@@ -85154,8 +85193,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 931,
-          "pos": 931,
+          "ordem": 934,
+          "pos": 934,
           "lista": "entry",
           "name": "Ollie Grafton",
           "country": "GB",
@@ -85174,8 +85213,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 932,
-          "pos": 932,
+          "ordem": 935,
+          "pos": 935,
           "lista": "entry",
           "name": "Ryan Amin",
           "country": "GB",
@@ -85187,8 +85226,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 933,
-          "pos": 933,
+          "ordem": 936,
+          "pos": 936,
           "lista": "entry",
           "name": "Shayan Shah",
           "country": "GB",
@@ -85207,8 +85246,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 934,
-          "pos": 934,
+          "ordem": 937,
+          "pos": 937,
           "lista": "entry",
           "name": "Bailey Tearle",
           "country": "GB",
@@ -85220,8 +85259,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 935,
-          "pos": 935,
+          "ordem": 938,
+          "pos": 938,
           "lista": "entry",
           "name": "Harry Johnston",
           "country": "GB",
@@ -85233,8 +85272,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 936,
-          "pos": 936,
+          "ordem": 939,
+          "pos": 939,
           "lista": "entry",
           "name": "Harvey Bartrop",
           "country": "GB",
@@ -85246,8 +85285,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 937,
-          "pos": 937,
+          "ordem": 940,
+          "pos": 940,
           "lista": "entry",
           "name": "Oliver Stewart",
           "country": "GB",
@@ -85259,8 +85298,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 938,
-          "pos": 938,
+          "ordem": 941,
+          "pos": 941,
           "lista": "entry",
           "name": "Olivia Wilson",
           "country": "GB",
@@ -85272,8 +85311,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 939,
-          "pos": 939,
+          "ordem": 942,
+          "pos": 942,
           "lista": "entry",
           "name": "Owen Cooper",
           "country": "GB",
@@ -85292,8 +85331,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 940,
-          "pos": 940,
+          "ordem": 943,
+          "pos": 943,
           "lista": "entry",
           "name": "Benjamin Ward",
           "country": "GB",
@@ -85305,8 +85344,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 941,
-          "pos": 941,
+          "ordem": 944,
+          "pos": 944,
           "lista": "entry",
           "name": "Billy Stott",
           "country": "GB",
@@ -85325,8 +85364,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 942,
-          "pos": 942,
+          "ordem": 945,
+          "pos": 945,
           "lista": "entry",
           "name": "Charlie Alder",
           "country": "GB",
@@ -85338,8 +85377,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 943,
-          "pos": 943,
+          "ordem": 946,
+          "pos": 946,
           "lista": "entry",
           "name": "Daniel Lennon",
           "country": "GB",
@@ -85351,8 +85390,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 944,
-          "pos": 944,
+          "ordem": 947,
+          "pos": 947,
           "lista": "entry",
           "name": "Dexter Green",
           "country": "GB",
@@ -85364,8 +85403,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 945,
-          "pos": 945,
+          "ordem": 948,
+          "pos": 948,
           "lista": "entry",
           "name": "Dylan Astbury",
           "country": "GB",
@@ -85377,8 +85416,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 946,
-          "pos": 946,
+          "ordem": 949,
+          "pos": 949,
           "lista": "entry",
           "name": "Emil Gazala",
           "country": "GB",
@@ -85390,8 +85429,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 947,
-          "pos": 947,
+          "ordem": 950,
+          "pos": 950,
           "lista": "entry",
           "name": "Ethan Cooke",
           "country": "GB",
@@ -85403,8 +85442,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 948,
-          "pos": 948,
+          "ordem": 951,
+          "pos": 951,
           "lista": "entry",
           "name": "Gabriel Elias",
           "country": "GB",
@@ -85416,8 +85455,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 949,
-          "pos": 949,
+          "ordem": 952,
+          "pos": 952,
           "lista": "entry",
           "name": "George Brooker",
           "country": "GB",
@@ -85429,8 +85468,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 950,
-          "pos": 950,
+          "ordem": 953,
+          "pos": 953,
           "lista": "entry",
           "name": "George Mann",
           "country": "GB",
@@ -85442,8 +85481,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 951,
-          "pos": 951,
+          "ordem": 954,
+          "pos": 954,
           "lista": "entry",
           "name": "Harley Moir",
           "country": "GB",
@@ -85455,8 +85494,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 952,
-          "pos": 952,
+          "ordem": 955,
+          "pos": 955,
           "lista": "entry",
           "name": "Harrison Fudge",
           "country": "GB",
@@ -85468,8 +85507,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 953,
-          "pos": 953,
+          "ordem": 956,
+          "pos": 956,
           "lista": "entry",
           "name": "Isaac Zarghani",
           "country": "GB",
@@ -85481,8 +85520,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 954,
-          "pos": 954,
+          "ordem": 957,
+          "pos": 957,
           "lista": "entry",
           "name": "Jack Marley Hourigan",
           "country": "GB",
@@ -85494,12 +85533,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 955,
-          "pos": 955,
+          "ordem": 958,
+          "pos": 958,
           "lista": "entry",
           "name": "Lucas Mcneill",
           "country": "GB",
-          "hcp": 14,
+          "hcp": 14.1,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -85507,8 +85546,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 956,
-          "pos": 956,
+          "ordem": 959,
+          "pos": 959,
           "lista": "entry",
           "name": "Max Menzies",
           "country": "GB",
@@ -85520,8 +85559,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 957,
-          "pos": 957,
+          "ordem": 960,
+          "pos": 960,
           "lista": "entry",
           "name": "Riley Meaghan",
           "country": "GB",
@@ -85533,8 +85572,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 958,
-          "pos": 958,
+          "ordem": 961,
+          "pos": 961,
           "lista": "entry",
           "name": "Sam Lewis",
           "country": "GB",
@@ -85553,8 +85592,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 959,
-          "pos": 959,
+          "ordem": 962,
+          "pos": 962,
           "lista": "entry",
           "name": "Douglas Kennard",
           "country": "GB",
@@ -85566,12 +85605,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 960,
-          "pos": 960,
+          "ordem": 963,
+          "pos": 963,
           "lista": "entry",
           "name": "Harry Vetori",
           "country": "GB",
-          "hcp": 23,
+          "hcp": 22.7,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -85579,8 +85618,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 961,
-          "pos": 961,
+          "ordem": 964,
+          "pos": 964,
           "lista": "entry",
           "name": "Matthew Warren",
           "country": "GB",
@@ -85599,8 +85638,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 962,
-          "pos": 962,
+          "ordem": 965,
+          "pos": 965,
           "lista": "entry",
           "name": "Oban Robinson",
           "country": "GB",
@@ -85619,8 +85658,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 963,
-          "pos": 963,
+          "ordem": 966,
+          "pos": 966,
           "lista": "entry",
           "name": "Oliver Hanton",
           "country": "GB",
@@ -85639,8 +85678,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 964,
-          "pos": 964,
+          "ordem": 967,
+          "pos": 967,
           "lista": "entry",
           "name": "Samuel Hanton",
           "country": "GB",
@@ -85652,8 +85691,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 965,
-          "pos": 965,
+          "ordem": 968,
+          "pos": 968,
           "lista": "entry",
           "name": "Will Dingle",
           "country": "GB",
@@ -85672,8 +85711,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 966,
-          "pos": 966,
+          "ordem": 969,
+          "pos": 969,
           "lista": "entry",
           "name": "Archie Norris",
           "country": "GB",
@@ -85685,8 +85724,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 967,
-          "pos": 967,
+          "ordem": 970,
+          "pos": 970,
           "lista": "entry",
           "name": "Daisy Cormack",
           "country": "GB",
@@ -85705,8 +85744,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 968,
-          "pos": 968,
+          "ordem": 971,
+          "pos": 971,
           "lista": "entry",
           "name": "Edith Seal",
           "country": "GB",
@@ -85718,8 +85757,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 969,
-          "pos": 969,
+          "ordem": 972,
+          "pos": 972,
           "lista": "entry",
           "name": "Harry Dring",
           "country": "GB",
@@ -85738,8 +85777,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 970,
-          "pos": 970,
+          "ordem": 973,
+          "pos": 973,
           "lista": "entry",
           "name": "Jack Kemp-Jones",
           "country": "GB",
@@ -85758,12 +85797,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 971,
-          "pos": 971,
+          "ordem": 974,
+          "pos": 974,
           "lista": "entry",
           "name": "Josh Hassan",
           "country": "GB",
-          "hcp": 13.6,
+          "hcp": 12.9,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -85771,12 +85810,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 972,
-          "pos": 972,
+          "ordem": 975,
+          "pos": 975,
           "lista": "entry",
           "name": "Joshua Searle",
           "country": "GB",
-          "hcp": 2.3,
+          "hcp": 2.7,
           "junior": {
             "id": "xad9f6c9a1c",
             "name": "Joshua Searle",
@@ -85791,8 +85830,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 973,
-          "pos": 973,
+          "ordem": 976,
+          "pos": 976,
           "lista": "entry",
           "name": "Kitty Mahoney",
           "country": "GB",
@@ -85804,8 +85843,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 974,
-          "pos": 974,
+          "ordem": 977,
+          "pos": 977,
           "lista": "entry",
           "name": "Logan Abbott",
           "country": "GB",
@@ -85817,8 +85856,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 975,
-          "pos": 975,
+          "ordem": 978,
+          "pos": 978,
           "lista": "entry",
           "name": "Luke J McCarthy",
           "country": "GB",
@@ -85830,8 +85869,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 976,
-          "pos": 976,
+          "ordem": 979,
+          "pos": 979,
           "lista": "entry",
           "name": "Luke Rowe",
           "country": "GB",
@@ -85843,8 +85882,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 977,
-          "pos": 977,
+          "ordem": 980,
+          "pos": 980,
           "lista": "entry",
           "name": "Oliver Graham",
           "country": "GB",
@@ -85856,8 +85895,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 978,
-          "pos": 978,
+          "ordem": 981,
+          "pos": 981,
           "lista": "entry",
           "name": "Percy Newman",
           "country": "GB",
@@ -85869,8 +85908,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 979,
-          "pos": 979,
+          "ordem": 982,
+          "pos": 982,
           "lista": "entry",
           "name": "Poppy Cormack",
           "country": "GB",
@@ -85882,8 +85921,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 980,
-          "pos": 980,
+          "ordem": 983,
+          "pos": 983,
           "lista": "entry",
           "name": "Ruairi Carey",
           "country": "GB",
@@ -85895,8 +85934,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 981,
-          "pos": 981,
+          "ordem": 984,
+          "pos": 984,
           "lista": "entry",
           "name": "Sadie Mahoney",
           "country": "GB",
@@ -85908,8 +85947,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 982,
-          "pos": 982,
+          "ordem": 985,
+          "pos": 985,
           "lista": "entry",
           "name": "Sidney Scerri",
           "country": "GB",
@@ -85928,8 +85967,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 983,
-          "pos": 983,
+          "ordem": 986,
+          "pos": 986,
           "lista": "entry",
           "name": "Truc Nguyen",
           "country": "GB",
@@ -85948,8 +85987,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 984,
-          "pos": 984,
+          "ordem": 987,
+          "pos": 987,
           "lista": "entry",
           "name": "Albert Emms",
           "country": "GB",
@@ -85961,8 +86000,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 985,
-          "pos": 985,
+          "ordem": 988,
+          "pos": 988,
           "lista": "entry",
           "name": "Amelia Sambrook",
           "country": "GB",
@@ -85974,8 +86013,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 986,
-          "pos": 986,
+          "ordem": 989,
+          "pos": 989,
           "lista": "entry",
           "name": "Archie Sollis",
           "country": "GB",
@@ -85994,8 +86033,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 987,
-          "pos": 987,
+          "ordem": 990,
+          "pos": 990,
           "lista": "entry",
           "name": "Christian Boswell",
           "country": "GB",
@@ -86007,8 +86046,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 988,
-          "pos": 988,
+          "ordem": 991,
+          "pos": 991,
           "lista": "entry",
           "name": "Cohen Stubbs",
           "country": "GB",
@@ -86020,8 +86059,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 989,
-          "pos": 989,
+          "ordem": 992,
+          "pos": 992,
           "lista": "entry",
           "name": "Coltrane Katz",
           "country": "GB",
@@ -86033,8 +86072,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 990,
-          "pos": 990,
+          "ordem": 993,
+          "pos": 993,
           "lista": "entry",
           "name": "Felix Booker",
           "country": "GB",
@@ -86046,8 +86085,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 991,
-          "pos": 991,
+          "ordem": 994,
+          "pos": 994,
           "lista": "entry",
           "name": "Freddie Wheeler",
           "country": "GB",
@@ -86059,8 +86098,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 992,
-          "pos": 992,
+          "ordem": 995,
+          "pos": 995,
           "lista": "entry",
           "name": "Gabriel Fox",
           "country": "GB",
@@ -86079,8 +86118,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 993,
-          "pos": 993,
+          "ordem": 996,
+          "pos": 996,
           "lista": "entry",
           "name": "Isabelle Tate-Davies",
           "country": "GB",
@@ -86092,8 +86131,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 994,
-          "pos": 994,
+          "ordem": 997,
+          "pos": 997,
           "lista": "entry",
           "name": "Joshua Brown",
           "country": "GB",
@@ -86105,8 +86144,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 995,
-          "pos": 995,
+          "ordem": 998,
+          "pos": 998,
           "lista": "entry",
           "name": "Nickolas Jelf",
           "country": "GB",
@@ -86118,8 +86157,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 996,
-          "pos": 996,
+          "ordem": 999,
+          "pos": 999,
           "lista": "entry",
           "name": "Oliver Andrews",
           "country": "GB",
@@ -86131,8 +86170,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 997,
-          "pos": 997,
+          "ordem": 1000,
+          "pos": 1000,
           "lista": "entry",
           "name": "Oliver Gill",
           "country": "GB",
@@ -86151,8 +86190,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 998,
-          "pos": 998,
+          "ordem": 1001,
+          "pos": 1001,
           "lista": "entry",
           "name": "Philip Cornelis Elias",
           "country": "GB",
@@ -86164,8 +86203,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 999,
-          "pos": 999,
+          "ordem": 1002,
+          "pos": 1002,
           "lista": "entry",
           "name": "Phoebe Simons",
           "country": "GB",
@@ -86184,8 +86223,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1000,
-          "pos": 1000,
+          "ordem": 1003,
+          "pos": 1003,
           "lista": "entry",
           "name": "Robin Crossland",
           "country": "GB",
@@ -86197,8 +86236,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1001,
-          "pos": 1001,
+          "ordem": 1004,
+          "pos": 1004,
           "lista": "entry",
           "name": "Rory Miller",
           "country": "GB",
@@ -86210,8 +86249,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1002,
-          "pos": 1002,
+          "ordem": 1005,
+          "pos": 1005,
           "lista": "entry",
           "name": "Rupert Arthur Wilkinson",
           "country": "GB",
@@ -86223,8 +86262,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1003,
-          "pos": 1003,
+          "ordem": 1006,
+          "pos": 1006,
           "lista": "entry",
           "name": "Samuel Martin",
           "country": "GB",
@@ -86236,8 +86275,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1004,
-          "pos": 1004,
+          "ordem": 1007,
+          "pos": 1007,
           "lista": "entry",
           "name": "Seb Harden",
           "country": "GB",
@@ -86249,8 +86288,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1005,
-          "pos": 1005,
+          "ordem": 1008,
+          "pos": 1008,
           "lista": "entry",
           "name": "Theo Tuohy",
           "country": "GB",
@@ -86262,8 +86301,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1006,
-          "pos": 1006,
+          "ordem": 1009,
+          "pos": 1009,
           "lista": "entry",
           "name": "Thomas Dickinson",
           "country": "GB",
@@ -86275,8 +86314,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1007,
-          "pos": 1007,
+          "ordem": 1010,
+          "pos": 1010,
           "lista": "entry",
           "name": "Thomas Gill",
           "country": "GB",
@@ -86288,8 +86327,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1008,
-          "pos": 1008,
+          "ordem": 1011,
+          "pos": 1011,
           "lista": "entry",
           "name": "Alexandra Simmons",
           "country": "GB",
@@ -86308,8 +86347,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1009,
-          "pos": 1009,
+          "ordem": 1012,
+          "pos": 1012,
           "lista": "entry",
           "name": "Ellie Richard",
           "country": "GB",
@@ -86328,8 +86367,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1010,
-          "pos": 1010,
+          "ordem": 1013,
+          "pos": 1013,
           "lista": "entry",
           "name": "Keir Hull",
           "country": "GB",
@@ -86341,8 +86380,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1011,
-          "pos": 1011,
+          "ordem": 1014,
+          "pos": 1014,
           "lista": "entry",
           "name": "Rose Stephens",
           "country": "GB",
@@ -86354,8 +86393,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1012,
-          "pos": 1012,
+          "ordem": 1015,
+          "pos": 1015,
           "lista": "entry",
           "name": "Sam O'Mahony",
           "country": "GB",
@@ -86367,8 +86406,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1013,
-          "pos": 1013,
+          "ordem": 1016,
+          "pos": 1016,
           "lista": "entry",
           "name": "Sean O'Mahony",
           "country": "GB",
@@ -86380,8 +86419,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1014,
-          "pos": 1014,
+          "ordem": 1017,
+          "pos": 1017,
           "lista": "entry",
           "name": "Tiernan Wallwork",
           "country": "GB",
@@ -86400,8 +86439,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1015,
-          "pos": 1015,
+          "ordem": 1018,
+          "pos": 1018,
           "lista": "entry",
           "name": "Aidan Clarke",
           "country": "GB",
@@ -86413,12 +86452,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1016,
-          "pos": 1016,
+          "ordem": 1019,
+          "pos": 1019,
           "lista": "entry",
           "name": "Arthur Scott",
           "country": "GB",
-          "hcp": 5.2,
+          "hcp": 4.5,
           "junior": {
             "id": "x9220a5cedc",
             "name": "Arthur Scott",
@@ -86433,8 +86472,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1017,
-          "pos": 1017,
+          "ordem": 1020,
+          "pos": 1020,
           "lista": "entry",
           "name": "Ben Gibson",
           "country": "GB",
@@ -86453,8 +86492,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1018,
-          "pos": 1018,
+          "ordem": 1021,
+          "pos": 1021,
           "lista": "entry",
           "name": "Benjamin Loar",
           "country": "GB",
@@ -86466,8 +86505,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1019,
-          "pos": 1019,
+          "ordem": 1022,
+          "pos": 1022,
           "lista": "entry",
           "name": "Evan Weatherall",
           "country": "GB",
@@ -86486,8 +86525,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1020,
-          "pos": 1020,
+          "ordem": 1023,
+          "pos": 1023,
           "lista": "entry",
           "name": "Joe Gibson",
           "country": "GB",
@@ -86506,8 +86545,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1021,
-          "pos": 1021,
+          "ordem": 1024,
+          "pos": 1024,
           "lista": "entry",
           "name": "Johnny Jackson",
           "country": "GB",
@@ -86526,8 +86565,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1022,
-          "pos": 1022,
+          "ordem": 1025,
+          "pos": 1025,
           "lista": "entry",
           "name": "Joshua Church",
           "country": "GB",
@@ -86539,8 +86578,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1023,
-          "pos": 1023,
+          "ordem": 1026,
+          "pos": 1026,
           "lista": "entry",
           "name": "Jude Lambourne",
           "country": "GB",
@@ -86559,8 +86598,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1024,
-          "pos": 1024,
+          "ordem": 1027,
+          "pos": 1027,
           "lista": "entry",
           "name": "Luca Fernandes Ferreira",
           "country": "GB",
@@ -86572,12 +86611,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1025,
-          "pos": 1025,
+          "ordem": 1028,
+          "pos": 1028,
           "lista": "entry",
           "name": "Thomas Coddington",
           "country": "GB",
-          "hcp": 22.1,
+          "hcp": 21.5,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -86585,8 +86624,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1026,
-          "pos": 1026,
+          "ordem": 1029,
+          "pos": 1029,
           "lista": "entry",
           "name": "Albie Kendrick (JNR )",
           "country": "GB",
@@ -86598,8 +86637,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1027,
-          "pos": 1027,
+          "ordem": 1030,
+          "pos": 1030,
           "lista": "entry",
           "name": "Ben Turney",
           "country": "GB",
@@ -86611,8 +86650,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1028,
-          "pos": 1028,
+          "ordem": 1031,
+          "pos": 1031,
           "lista": "entry",
           "name": "Casper Hughes",
           "country": "GB",
@@ -86624,8 +86663,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1029,
-          "pos": 1029,
+          "ordem": 1032,
+          "pos": 1032,
           "lista": "entry",
           "name": "Hugo Forrest",
           "country": "GB",
@@ -86644,8 +86683,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1030,
-          "pos": 1030,
+          "ordem": 1033,
+          "pos": 1033,
           "lista": "entry",
           "name": "James Robinson",
           "country": "GB",
@@ -86657,7 +86696,7 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1031,
+          "ordem": 1034,
           "pos": 1027,
           "lista": "entry",
           "name": "Jasper Hughes",
@@ -86677,8 +86716,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1032,
-          "pos": 1032,
+          "ordem": 1035,
+          "pos": 1035,
           "lista": "entry",
           "name": "Jasper Hughes - Junior Captain",
           "country": "GB",
@@ -86690,8 +86729,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1033,
-          "pos": 1033,
+          "ordem": 1036,
+          "pos": 1036,
           "lista": "entry",
           "name": "Nancy Hodgson",
           "country": "GB",
@@ -86703,8 +86742,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1034,
-          "pos": 1034,
+          "ordem": 1037,
+          "pos": 1037,
           "lista": "entry",
           "name": "Oliver Murtagh",
           "country": "GB",
@@ -86716,8 +86755,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1035,
-          "pos": 1035,
+          "ordem": 1038,
+          "pos": 1038,
           "lista": "entry",
           "name": "Oliver Walsh",
           "country": "GB",
@@ -86736,8 +86775,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1036,
-          "pos": 1036,
+          "ordem": 1039,
+          "pos": 1039,
           "lista": "entry",
           "name": "Phoebe Henderson",
           "country": "GB",
@@ -86749,8 +86788,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1037,
-          "pos": 1037,
+          "ordem": 1040,
+          "pos": 1040,
           "lista": "entry",
           "name": "Wilfred Simcock",
           "country": "GB",
@@ -86769,8 +86808,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1038,
-          "pos": 1038,
+          "ordem": 1041,
+          "pos": 1041,
           "lista": "entry",
           "name": "Will Davey",
           "country": "GB",
@@ -86782,8 +86821,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1039,
-          "pos": 1039,
+          "ordem": 1042,
+          "pos": 1042,
           "lista": "entry",
           "name": "William Murtagh",
           "country": "GB",
@@ -86802,8 +86841,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1040,
-          "pos": 1040,
+          "ordem": 1043,
+          "pos": 1043,
           "lista": "entry",
           "name": "Cameron Tilly",
           "country": "GB",
@@ -86822,8 +86861,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1041,
-          "pos": 1041,
+          "ordem": 1044,
+          "pos": 1044,
           "lista": "entry",
           "name": "Harry King",
           "country": "GB",
@@ -86842,8 +86881,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1042,
-          "pos": 1042,
+          "ordem": 1045,
+          "pos": 1045,
           "lista": "entry",
           "name": "Joshua Challicom",
           "country": "GB",
@@ -86855,8 +86894,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1043,
-          "pos": 1043,
+          "ordem": 1046,
+          "pos": 1046,
           "lista": "entry",
           "name": "Roman Ashby",
           "country": "GB",
@@ -86868,8 +86907,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1044,
-          "pos": 1044,
+          "ordem": 1047,
+          "pos": 1047,
           "lista": "entry",
           "name": "Alfie Panter",
           "country": "GB",
@@ -86888,8 +86927,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1045,
-          "pos": 1045,
+          "ordem": 1048,
+          "pos": 1048,
           "lista": "entry",
           "name": "Ben Smith",
           "country": "GB",
@@ -86903,8 +86942,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1046,
-          "pos": 1046,
+          "ordem": 1049,
+          "pos": 1049,
           "lista": "entry",
           "name": "Callum Yardley",
           "country": "GB",
@@ -86916,8 +86955,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1047,
-          "pos": 1047,
+          "ordem": 1050,
+          "pos": 1050,
           "lista": "entry",
           "name": "Charlie Berner",
           "country": "GB",
@@ -86929,8 +86968,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1048,
-          "pos": 1048,
+          "ordem": 1051,
+          "pos": 1051,
           "lista": "entry",
           "name": "Freddie Smith",
           "country": "GB",
@@ -86942,8 +86981,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1049,
-          "pos": 1049,
+          "ordem": 1052,
+          "pos": 1052,
           "lista": "entry",
           "name": "Harry Gozna",
           "country": "GB",
@@ -86955,8 +86994,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1050,
-          "pos": 1050,
+          "ordem": 1053,
+          "pos": 1053,
           "lista": "entry",
           "name": "Jack Panter",
           "country": "GB",
@@ -86975,8 +87014,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1051,
-          "pos": 1051,
+          "ordem": 1054,
+          "pos": 1054,
           "lista": "entry",
           "name": "Joseph Ackland",
           "country": "GB",
@@ -86995,8 +87034,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1052,
-          "pos": 1052,
+          "ordem": 1055,
+          "pos": 1055,
           "lista": "entry",
           "name": "Louis Andrews",
           "country": "GB",
@@ -87008,8 +87047,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1053,
-          "pos": 1053,
+          "ordem": 1056,
+          "pos": 1056,
           "lista": "entry",
           "name": "Marley Harris",
           "country": "GB",
@@ -87021,8 +87060,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1054,
-          "pos": 1054,
+          "ordem": 1057,
+          "pos": 1057,
           "lista": "entry",
           "name": "Oliver Gozna",
           "country": "GB",
@@ -87034,8 +87073,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1055,
-          "pos": 1055,
+          "ordem": 1058,
+          "pos": 1058,
           "lista": "entry",
           "name": "Oliver Guest",
           "country": "GB",
@@ -87047,8 +87086,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1056,
-          "pos": 1056,
+          "ordem": 1059,
+          "pos": 1059,
           "lista": "entry",
           "name": "Owen Phillips",
           "country": "GB",
@@ -87060,8 +87099,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1057,
-          "pos": 1057,
+          "ordem": 1060,
+          "pos": 1060,
           "lista": "entry",
           "name": "Reuben Seddon-Davey",
           "country": "GB",
@@ -87073,8 +87112,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1058,
-          "pos": 1058,
+          "ordem": 1061,
+          "pos": 1061,
           "lista": "entry",
           "name": "Shye Goff",
           "country": "GB",
@@ -87086,8 +87125,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1059,
-          "pos": 1059,
+          "ordem": 1062,
+          "pos": 1062,
           "lista": "entry",
           "name": "Ted Horrell",
           "country": "GB",
@@ -87099,8 +87138,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1060,
-          "pos": 1060,
+          "ordem": 1063,
+          "pos": 1063,
           "lista": "entry",
           "name": "William Coles",
           "country": "GB",
@@ -87112,8 +87151,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1061,
-          "pos": 1061,
+          "ordem": 1064,
+          "pos": 1064,
           "lista": "entry",
           "name": "William Harrison",
           "country": "GB",
@@ -87132,8 +87171,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1062,
-          "pos": 1062,
+          "ordem": 1065,
+          "pos": 1065,
           "lista": "entry",
           "name": "Zach Rickford",
           "country": "GB",
@@ -87152,12 +87191,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1063,
-          "pos": 1063,
+          "ordem": 1066,
+          "pos": 1066,
           "lista": "entry",
           "name": "Alex Smalldon",
           "country": "GB",
-          "hcp": 15.3,
+          "hcp": 15.2,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -87165,8 +87204,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1064,
-          "pos": 1064,
+          "ordem": 1067,
+          "pos": 1067,
           "lista": "entry",
           "name": "Bella Sheppard",
           "country": "GB",
@@ -87185,8 +87224,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1065,
-          "pos": 1065,
+          "ordem": 1068,
+          "pos": 1068,
           "lista": "entry",
           "name": "Billy Penny",
           "country": "GB",
@@ -87198,8 +87237,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1066,
-          "pos": 1066,
+          "ordem": 1069,
+          "pos": 1069,
           "lista": "entry",
           "name": "Charlie Hitt",
           "country": "GB",
@@ -87211,8 +87250,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1067,
-          "pos": 1067,
+          "ordem": 1070,
+          "pos": 1070,
           "lista": "entry",
           "name": "Dylan Pugh",
           "country": "GB",
@@ -87231,8 +87270,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1068,
-          "pos": 1068,
+          "ordem": 1071,
+          "pos": 1071,
           "lista": "entry",
           "name": "Eddy Sperring-Trendl",
           "country": "GB",
@@ -87251,8 +87290,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1069,
-          "pos": 1069,
+          "ordem": 1072,
+          "pos": 1072,
           "lista": "entry",
           "name": "Edward Smith",
           "country": "GB",
@@ -87264,8 +87303,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1070,
-          "pos": 1070,
+          "ordem": 1073,
+          "pos": 1073,
           "lista": "entry",
           "name": "Ella Dankova",
           "country": "GB",
@@ -87284,8 +87323,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1071,
-          "pos": 1071,
+          "ordem": 1074,
+          "pos": 1074,
           "lista": "entry",
           "name": "Florence Sheppard",
           "country": "GB",
@@ -87304,8 +87343,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1072,
-          "pos": 1072,
+          "ordem": 1075,
+          "pos": 1075,
           "lista": "entry",
           "name": "Freya Keirl",
           "country": "GB",
@@ -87324,8 +87363,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1073,
-          "pos": 1073,
+          "ordem": 1076,
+          "pos": 1076,
           "lista": "entry",
           "name": "Georgie Powell",
           "country": "GB",
@@ -87344,8 +87383,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1074,
-          "pos": 1074,
+          "ordem": 1077,
+          "pos": 1077,
           "lista": "entry",
           "name": "Henry Lewer",
           "country": "GB",
@@ -87364,8 +87403,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1075,
-          "pos": 1075,
+          "ordem": 1078,
+          "pos": 1078,
           "lista": "entry",
           "name": "Jack Smith",
           "country": "GB",
@@ -87377,8 +87416,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1076,
-          "pos": 1076,
+          "ordem": 1079,
+          "pos": 1079,
           "lista": "entry",
           "name": "Jamie Webster",
           "country": "GB",
@@ -87390,8 +87429,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1077,
-          "pos": 1077,
+          "ordem": 1080,
+          "pos": 1080,
           "lista": "entry",
           "name": "Lilia President",
           "country": "GB",
@@ -87403,8 +87442,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1078,
-          "pos": 1078,
+          "ordem": 1081,
+          "pos": 1081,
           "lista": "entry",
           "name": "Reece Tucker",
           "country": "GB",
@@ -87423,8 +87462,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1079,
-          "pos": 1079,
+          "ordem": 1082,
+          "pos": 1082,
           "lista": "entry",
           "name": "Rhys Pugh",
           "country": "GB",
@@ -87443,8 +87482,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1080,
-          "pos": 1080,
+          "ordem": 1083,
+          "pos": 1083,
           "lista": "entry",
           "name": "Ruby Spencer",
           "country": "GB",
@@ -87456,12 +87495,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1081,
-          "pos": 1081,
+          "ordem": 1084,
+          "pos": 1084,
           "lista": "entry",
           "name": "Stanley Dash",
           "country": "GB",
-          "hcp": 14,
+          "hcp": 12.9,
           "junior": {
             "id": "x9c58b19a37",
             "name": "Stanley Dash",
@@ -87476,8 +87515,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1082,
-          "pos": 1082,
+          "ordem": 1085,
+          "pos": 1085,
           "lista": "entry",
           "name": "William Hambleton",
           "country": "GB",
@@ -87496,8 +87535,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1083,
-          "pos": 1083,
+          "ordem": 1086,
+          "pos": 1086,
           "lista": "entry",
           "name": "Benjamin Kennedy",
           "country": "GB",
@@ -87509,8 +87548,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1084,
-          "pos": 1084,
+          "ordem": 1087,
+          "pos": 1087,
           "lista": "entry",
           "name": "Foster Ly",
           "country": "GB",
@@ -87522,8 +87561,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1085,
-          "pos": 1085,
+          "ordem": 1088,
+          "pos": 1088,
           "lista": "entry",
           "name": "James Edward Taylor",
           "country": "GB",
@@ -87535,8 +87574,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1086,
-          "pos": 1086,
+          "ordem": 1089,
+          "pos": 1089,
           "lista": "entry",
           "name": "Max Carter",
           "country": "GB",
@@ -87555,12 +87594,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1087,
-          "pos": 1087,
+          "ordem": 1090,
+          "pos": 1090,
           "lista": "entry",
           "name": "Noah Gustafsson-Nichols",
           "country": "GB",
-          "hcp": 2.1,
+          "hcp": 1.7,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -87568,8 +87607,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1088,
-          "pos": 1088,
+          "ordem": 1091,
+          "pos": 1091,
           "lista": "entry",
           "name": "Patrick Hall",
           "country": "GB",
@@ -87581,8 +87620,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1089,
-          "pos": 1089,
+          "ordem": 1092,
+          "pos": 1092,
           "lista": "entry",
           "name": "Tim Khamidov",
           "country": "GB",
@@ -87594,12 +87633,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1090,
-          "pos": 1090,
+          "ordem": 1093,
+          "pos": 1093,
           "lista": "entry",
           "name": "William Smith",
           "country": "GB",
-          "hcp": 9.3,
+          "hcp": 8.9,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -87607,8 +87646,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1091,
-          "pos": 1091,
+          "ordem": 1094,
+          "pos": 1094,
           "lista": "entry",
           "name": "Cameron Davies",
           "country": "GB",
@@ -87620,8 +87659,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1092,
-          "pos": 1092,
+          "ordem": 1095,
+          "pos": 1095,
           "lista": "entry",
           "name": "Freddie Arnold",
           "country": "GB",
@@ -87633,8 +87672,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1093,
-          "pos": 1093,
+          "ordem": 1096,
+          "pos": 1096,
           "lista": "entry",
           "name": "Harry Masters",
           "country": "GB",
@@ -87646,8 +87685,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1094,
-          "pos": 1094,
+          "ordem": 1097,
+          "pos": 1097,
           "lista": "entry",
           "name": "Jasmine Davies",
           "country": "GB",
@@ -87659,8 +87698,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1095,
-          "pos": 1095,
+          "ordem": 1098,
+          "pos": 1098,
           "lista": "entry",
           "name": "Joseph Kimpton",
           "country": "GB",
@@ -87672,8 +87711,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1096,
-          "pos": 1096,
+          "ordem": 1099,
+          "pos": 1099,
           "lista": "entry",
           "name": "Lali Marler",
           "country": "GB",
@@ -87685,8 +87724,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1097,
-          "pos": 1097,
+          "ordem": 1100,
+          "pos": 1100,
           "lista": "entry",
           "name": "Leo King",
           "country": "GB",
@@ -87698,8 +87737,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1098,
-          "pos": 1098,
+          "ordem": 1101,
+          "pos": 1101,
           "lista": "entry",
           "name": "Lewis Simmonds",
           "country": "GB",
@@ -87711,8 +87750,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1099,
-          "pos": 1099,
+          "ordem": 1102,
+          "pos": 1102,
           "lista": "entry",
           "name": "Matthew Rogers",
           "country": "GB",
@@ -87724,8 +87763,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1100,
-          "pos": 1100,
+          "ordem": 1103,
+          "pos": 1103,
           "lista": "entry",
           "name": "Ollie Robinson",
           "country": "GB",
@@ -87737,8 +87776,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1101,
-          "pos": 1101,
+          "ordem": 1104,
+          "pos": 1104,
           "lista": "entry",
           "name": "Rudi Salas",
           "country": "GB",
@@ -87750,8 +87789,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1102,
-          "pos": 1102,
+          "ordem": 1105,
+          "pos": 1105,
           "lista": "entry",
           "name": "Timothy Bartholomew",
           "country": "GB",
@@ -87770,8 +87809,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1103,
-          "pos": 1103,
+          "ordem": 1106,
+          "pos": 1106,
           "lista": "entry",
           "name": "Toby Rowan",
           "country": "GB",
@@ -87783,8 +87822,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1104,
-          "pos": 1104,
+          "ordem": 1107,
+          "pos": 1107,
           "lista": "entry",
           "name": "Tristan Evans",
           "country": "GB",
@@ -87803,8 +87842,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1105,
-          "pos": 1105,
+          "ordem": 1108,
+          "pos": 1108,
           "lista": "entry",
           "name": "Callum Swan",
           "country": "GB",
@@ -87816,8 +87855,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1106,
-          "pos": 1106,
+          "ordem": 1109,
+          "pos": 1109,
           "lista": "entry",
           "name": "Harry Ralph",
           "country": "GB",
@@ -87829,8 +87868,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1107,
-          "pos": 1107,
+          "ordem": 1110,
+          "pos": 1110,
           "lista": "entry",
           "name": "Herbie Forrest",
           "country": "GB",
@@ -87842,12 +87881,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1108,
-          "pos": 1108,
+          "ordem": 1111,
+          "pos": 1111,
           "lista": "entry",
           "name": "Mateo Basoglu",
           "country": "GB",
-          "hcp": 11,
+          "hcp": 10.8,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -87855,8 +87894,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1109,
-          "pos": 1109,
+          "ordem": 1112,
+          "pos": 1112,
           "lista": "entry",
           "name": "Toby Proctor",
           "country": "GB",
@@ -87868,8 +87907,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1110,
-          "pos": 1110,
+          "ordem": 1113,
+          "pos": 1113,
           "lista": "entry",
           "name": "Dara Shanmugananthan",
           "country": "GB",
@@ -87881,8 +87920,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1111,
-          "pos": 1111,
+          "ordem": 1114,
+          "pos": 1114,
           "lista": "entry",
           "name": "Esme Medd",
           "country": "GB",
@@ -87901,8 +87940,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1112,
-          "pos": 1112,
+          "ordem": 1115,
+          "pos": 1115,
           "lista": "entry",
           "name": "Ethan Withey",
           "country": "GB",
@@ -87914,8 +87953,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1113,
-          "pos": 1113,
+          "ordem": 1116,
+          "pos": 1116,
           "lista": "entry",
           "name": "Isaiah Varghese",
           "country": "GB",
@@ -87927,8 +87966,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1114,
-          "pos": 1114,
+          "ordem": 1117,
+          "pos": 1117,
           "lista": "entry",
           "name": "James Norris",
           "country": "GB",
@@ -87940,8 +87979,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1115,
-          "pos": 1115,
+          "ordem": 1118,
+          "pos": 1118,
           "lista": "entry",
           "name": "Jonathan Corstorphine",
           "country": "GB",
@@ -87953,8 +87992,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1116,
-          "pos": 1116,
+          "ordem": 1119,
+          "pos": 1119,
           "lista": "entry",
           "name": "Kaya Remzi",
           "country": "GB",
@@ -87966,8 +88005,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1117,
-          "pos": 1117,
+          "ordem": 1120,
+          "pos": 1120,
           "lista": "entry",
           "name": "Leopold Cartellieri",
           "country": "GB",
@@ -87979,8 +88018,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1118,
-          "pos": 1118,
+          "ordem": 1121,
+          "pos": 1121,
           "lista": "entry",
           "name": "Memphis Greenwood",
           "country": "GB",
@@ -87999,8 +88038,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1119,
-          "pos": 1119,
+          "ordem": 1122,
+          "pos": 1122,
           "lista": "entry",
           "name": "Milo Moran",
           "country": "GB",
@@ -88012,8 +88051,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1120,
-          "pos": 1120,
+          "ordem": 1123,
+          "pos": 1123,
           "lista": "entry",
           "name": "Oscar Day-Duran",
           "country": "GB",
@@ -88025,8 +88064,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1121,
-          "pos": 1121,
+          "ordem": 1124,
+          "pos": 1124,
           "lista": "entry",
           "name": "Phoebe Bright",
           "country": "GB",
@@ -88045,8 +88084,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1122,
-          "pos": 1122,
+          "ordem": 1125,
+          "pos": 1125,
           "lista": "entry",
           "name": "Sebastian Bullock",
           "country": "GB",
@@ -88065,8 +88104,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1123,
-          "pos": 1123,
+          "ordem": 1126,
+          "pos": 1126,
           "lista": "entry",
           "name": "David Coffey",
           "country": "GB",
@@ -88078,8 +88117,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1124,
-          "pos": 1124,
+          "ordem": 1127,
+          "pos": 1127,
           "lista": "entry",
           "name": "Patrick Coffey",
           "country": "GB",
@@ -88098,8 +88137,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1125,
-          "pos": 1125,
+          "ordem": 1128,
+          "pos": 1128,
           "lista": "entry",
           "name": "Sam Pruden",
           "country": "GB",
@@ -88111,8 +88150,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1126,
-          "pos": 1126,
+          "ordem": 1129,
+          "pos": 1129,
           "lista": "entry",
           "name": "Seth Peters",
           "country": "GB",
@@ -88124,8 +88163,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1127,
-          "pos": 1127,
+          "ordem": 1130,
+          "pos": 1130,
           "lista": "entry",
           "name": "Carter Burns",
           "country": "GB",
@@ -88137,8 +88176,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1128,
-          "pos": 1128,
+          "ordem": 1131,
+          "pos": 1131,
           "lista": "entry",
           "name": "Ellis Reynolds-Reavill",
           "country": "GB",
@@ -88150,8 +88189,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1129,
-          "pos": 1129,
+          "ordem": 1132,
+          "pos": 1132,
           "lista": "entry",
           "name": "Emma Bonehill",
           "country": "GB",
@@ -88163,12 +88202,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1130,
-          "pos": 1130,
+          "ordem": 1133,
+          "pos": 1133,
           "lista": "entry",
           "name": "George Emmerson",
           "country": "GB",
-          "hcp": -1.1,
+          "hcp": -1.4,
           "junior": {
             "id": "x851b7972f8",
             "name": "George Emmerson",
@@ -88183,8 +88222,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1131,
-          "pos": 1131,
+          "ordem": 1134,
+          "pos": 1134,
           "lista": "entry",
           "name": "George Naylor",
           "country": "GB",
@@ -88198,8 +88237,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1132,
-          "pos": 1132,
+          "ordem": 1135,
+          "pos": 1135,
           "lista": "entry",
           "name": "Isobelle Harriyanto",
           "country": "GB",
@@ -88218,8 +88257,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1133,
-          "pos": 1133,
+          "ordem": 1136,
+          "pos": 1136,
           "lista": "entry",
           "name": "Lincoln Burns",
           "country": "GB",
@@ -88231,12 +88270,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1134,
-          "pos": 1134,
+          "ordem": 1137,
+          "pos": 1137,
           "lista": "entry",
           "name": "Megan Bussell",
           "country": "GB",
-          "hcp": 14.5,
+          "hcp": 14.3,
           "junior": {
             "id": "xc8db2993c1",
             "name": "Megan Bussell",
@@ -88251,8 +88290,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1135,
-          "pos": 1135,
+          "ordem": 1138,
+          "pos": 1138,
           "lista": "entry",
           "name": "Mikey Bunn",
           "country": "GB",
@@ -88271,8 +88310,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1136,
-          "pos": 1136,
+          "ordem": 1139,
+          "pos": 1139,
           "lista": "entry",
           "name": "Sienna Shear",
           "country": "GB",
@@ -88291,8 +88330,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1137,
-          "pos": 1137,
+          "ordem": 1140,
+          "pos": 1140,
           "lista": "entry",
           "name": "Teddy Carr",
           "country": "GB",
@@ -88304,12 +88343,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1138,
-          "pos": 1138,
+          "ordem": 1141,
+          "pos": 1141,
           "lista": "entry",
           "name": "Wilf Trestrail",
           "country": "GB",
-          "hcp": -0.2,
+          "hcp": -0.3,
           "junior": {
             "id": "xb96f4a3cf8",
             "name": "Wilf Trestrail",
@@ -88324,8 +88363,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1139,
-          "pos": 1139,
+          "ordem": 1142,
+          "pos": 1142,
           "lista": "entry",
           "name": "Will Needham",
           "country": "GB",
@@ -88337,8 +88376,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1140,
-          "pos": 1140,
+          "ordem": 1143,
+          "pos": 1143,
           "lista": "entry",
           "name": "Zoey Van De Merwe",
           "country": "GB",
@@ -88357,8 +88396,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1141,
-          "pos": 1141,
+          "ordem": 1144,
+          "pos": 1144,
           "lista": "entry",
           "name": "Charlie Evans",
           "country": "GB",
@@ -88370,8 +88409,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1142,
-          "pos": 1142,
+          "ordem": 1145,
+          "pos": 1145,
           "lista": "entry",
           "name": "Dougie Rothery",
           "country": "GB",
@@ -88383,8 +88422,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1143,
-          "pos": 1143,
+          "ordem": 1146,
+          "pos": 1146,
           "lista": "entry",
           "name": "Harriet Kendall",
           "country": "GB",
@@ -88396,8 +88435,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1144,
-          "pos": 1144,
+          "ordem": 1147,
+          "pos": 1147,
           "lista": "entry",
           "name": "Isaac Rowlands",
           "country": "GB",
@@ -88409,8 +88448,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1145,
-          "pos": 1145,
+          "ordem": 1148,
+          "pos": 1148,
           "lista": "entry",
           "name": "Maximus Keeling",
           "country": "GB",
@@ -88422,8 +88461,21 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1146,
-          "pos": 1146,
+          "ordem": 1149,
+          "pos": 1149,
+          "lista": "entry",
+          "name": "Aiden Howell",
+          "country": "GB",
+          "hcp": 24,
+          "junior": null,
+          "ambiguo": null,
+          "duplicadoDe": null,
+          "anterior": null,
+          "hcpAtual": null
+        },
+        {
+          "ordem": 1150,
+          "pos": 1150,
           "lista": "entry",
           "name": "Andrew Livingstone",
           "country": "GB",
@@ -88435,8 +88487,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1147,
-          "pos": 1147,
+          "ordem": 1151,
+          "pos": 1151,
           "lista": "entry",
           "name": "Ava Floyd",
           "country": "GB",
@@ -88448,8 +88500,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1148,
-          "pos": 1148,
+          "ordem": 1152,
+          "pos": 1152,
           "lista": "entry",
           "name": "Bobby Keen",
           "country": "GB",
@@ -88461,8 +88513,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1149,
-          "pos": 1149,
+          "ordem": 1153,
+          "pos": 1153,
           "lista": "entry",
           "name": "Brian Drane",
           "country": "GB",
@@ -88474,8 +88526,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1150,
-          "pos": 1150,
+          "ordem": 1154,
+          "pos": 1154,
           "lista": "entry",
           "name": "Charlie Bourne",
           "country": "GB",
@@ -88487,8 +88539,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1151,
-          "pos": 1151,
+          "ordem": 1155,
+          "pos": 1155,
           "lista": "entry",
           "name": "Charlie Gantlett",
           "country": "GB",
@@ -88507,8 +88559,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1152,
-          "pos": 1152,
+          "ordem": 1156,
+          "pos": 1156,
           "lista": "entry",
           "name": "Connor Taylor",
           "country": "GB",
@@ -88520,8 +88572,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1153,
-          "pos": 1153,
+          "ordem": 1157,
+          "pos": 1157,
           "lista": "entry",
           "name": "Dean Miles",
           "country": "GB",
@@ -88533,8 +88585,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1154,
-          "pos": 1154,
+          "ordem": 1158,
+          "pos": 1158,
           "lista": "entry",
           "name": "Ellie Webster",
           "country": "GB",
@@ -88553,7 +88605,7 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1155,
+          "ordem": 1159,
           "pos": 1155,
           "lista": "entry",
           "name": "Gareth Jones",
@@ -88566,8 +88618,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1156,
-          "pos": 1156,
+          "ordem": 1160,
+          "pos": 1160,
           "lista": "entry",
           "name": "Gareth Williams",
           "country": "GB",
@@ -88579,8 +88631,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1157,
-          "pos": 1157,
+          "ordem": 1161,
+          "pos": 1161,
           "lista": "entry",
           "name": "George Hatcher",
           "country": "GB",
@@ -88592,8 +88644,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1158,
-          "pos": 1158,
+          "ordem": 1162,
+          "pos": 1162,
           "lista": "entry",
           "name": "Harry Williams",
           "country": "GB",
@@ -88605,8 +88657,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1159,
-          "pos": 1159,
+          "ordem": 1163,
+          "pos": 1163,
           "lista": "entry",
           "name": "Imogen Miles",
           "country": "GB",
@@ -88618,8 +88670,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1160,
-          "pos": 1160,
+          "ordem": 1164,
+          "pos": 1164,
           "lista": "entry",
           "name": "Ittai Sibanda",
           "country": "GB",
@@ -88631,8 +88683,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1161,
-          "pos": 1161,
+          "ordem": 1165,
+          "pos": 1165,
           "lista": "entry",
           "name": "Jacob Hutton",
           "country": "GB",
@@ -88644,8 +88696,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1162,
-          "pos": 1162,
+          "ordem": 1166,
+          "pos": 1166,
           "lista": "entry",
           "name": "James Tweed",
           "country": "GB",
@@ -88657,12 +88709,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1163,
-          "pos": 1163,
+          "ordem": 1167,
+          "pos": 1167,
           "lista": "entry",
           "name": "Jason Pollitt",
           "country": "GB",
-          "hcp": 8.4,
+          "hcp": 8.2,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -88670,7 +88722,7 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1164,
+          "ordem": 1168,
           "pos": 1158,
           "lista": "entry",
           "name": "John Barter",
@@ -88683,8 +88735,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1165,
-          "pos": 1165,
+          "ordem": 1169,
+          "pos": 1169,
           "lista": "entry",
           "name": "John Paul Tushingham",
           "country": "GB",
@@ -88696,8 +88748,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1166,
-          "pos": 1166,
+          "ordem": 1170,
+          "pos": 1170,
           "lista": "entry",
           "name": "Keith Hutton",
           "country": "GB",
@@ -88709,8 +88761,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1167,
-          "pos": 1167,
+          "ordem": 1171,
+          "pos": 1171,
           "lista": "entry",
           "name": "Lee Thrush",
           "country": "GB",
@@ -88722,12 +88774,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1168,
-          "pos": 1168,
+          "ordem": 1172,
+          "pos": 1172,
           "lista": "entry",
           "name": "Liberty Sibanda",
           "country": "GB",
-          "hcp": 10,
+          "hcp": 10.1,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -88735,8 +88787,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1169,
-          "pos": 1169,
+          "ordem": 1173,
+          "pos": 1173,
           "lista": "entry",
           "name": "Lina Hutton",
           "country": "GB",
@@ -88748,8 +88800,21 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1170,
-          "pos": 1170,
+          "ordem": 1174,
+          "pos": 1174,
+          "lista": "entry",
+          "name": "Logan Hicks",
+          "country": "GB",
+          "hcp": 18.4,
+          "junior": null,
+          "ambiguo": null,
+          "duplicadoDe": null,
+          "anterior": null,
+          "hcpAtual": null
+        },
+        {
+          "ordem": 1175,
+          "pos": 1175,
           "lista": "entry",
           "name": "Logan Webster",
           "country": "GB",
@@ -88761,8 +88826,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1171,
-          "pos": 1171,
+          "ordem": 1176,
+          "pos": 1176,
           "lista": "entry",
           "name": "Lucas Sawyer",
           "country": "GB",
@@ -88774,8 +88839,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1172,
-          "pos": 1172,
+          "ordem": 1177,
+          "pos": 1177,
           "lista": "entry",
           "name": "Marc Taylor",
           "country": "GB",
@@ -88787,8 +88852,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1173,
-          "pos": 1173,
+          "ordem": 1178,
+          "pos": 1178,
           "lista": "entry",
           "name": "Matt Bourne",
           "country": "GB",
@@ -88800,8 +88865,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1174,
-          "pos": 1174,
+          "ordem": 1179,
+          "pos": 1179,
           "lista": "entry",
           "name": "Matthew Keen",
           "country": "GB",
@@ -88813,8 +88878,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1175,
-          "pos": 1175,
+          "ordem": 1180,
+          "pos": 1180,
           "lista": "entry",
           "name": "Merv Gibbs",
           "country": "GB",
@@ -88826,12 +88891,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1176,
-          "pos": 1176,
+          "ordem": 1181,
+          "pos": 1181,
           "lista": "entry",
           "name": "Newman Floyd",
           "country": "GB",
-          "hcp": 5.2,
+          "hcp": 5.3,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -88839,8 +88904,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1177,
-          "pos": 1177,
+          "ordem": 1182,
+          "pos": 1182,
           "lista": "entry",
           "name": "Nick Bale",
           "country": "GB",
@@ -88852,12 +88917,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1178,
-          "pos": 1178,
+          "ordem": 1183,
+          "pos": 1183,
           "lista": "entry",
           "name": "Nick Floyd",
           "country": "GB",
-          "hcp": 8.9,
+          "hcp": 9.4,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
@@ -88865,8 +88930,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1179,
-          "pos": 1179,
+          "ordem": 1184,
+          "pos": 1184,
           "lista": "entry",
           "name": "Noah Ridsdale",
           "country": "GB",
@@ -88878,8 +88943,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1180,
-          "pos": 1180,
+          "ordem": 1185,
+          "pos": 1185,
           "lista": "entry",
           "name": "Reece Brewer",
           "country": "GB",
@@ -88891,8 +88956,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1181,
-          "pos": 1181,
+          "ordem": 1186,
+          "pos": 1186,
           "lista": "entry",
           "name": "Richard Manners",
           "country": "GB",
@@ -88904,8 +88969,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1182,
-          "pos": 1182,
+          "ordem": 1187,
+          "pos": 1187,
           "lista": "entry",
           "name": "Ruben Chauhan-Drane",
           "country": "GB",
@@ -88917,8 +88982,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1183,
-          "pos": 1183,
+          "ordem": 1188,
+          "pos": 1188,
           "lista": "entry",
           "name": "Sebastian Whalley",
           "country": "GB",
@@ -88930,8 +88995,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1184,
-          "pos": 1184,
+          "ordem": 1189,
+          "pos": 1189,
           "lista": "entry",
           "name": "Simon Perry",
           "country": "GB",
@@ -88943,8 +89008,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1185,
-          "pos": 1185,
+          "ordem": 1190,
+          "pos": 1190,
           "lista": "entry",
           "name": "Stanley Perry",
           "country": "GB",
@@ -88956,8 +89021,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1186,
-          "pos": 1186,
+          "ordem": 1191,
+          "pos": 1191,
           "lista": "entry",
           "name": "Ted Perry",
           "country": "GB",
@@ -88969,8 +89034,21 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1187,
-          "pos": 1187,
+          "ordem": 1192,
+          "pos": 1192,
+          "lista": "entry",
+          "name": "Theo Dennington",
+          "country": "GB",
+          "hcp": 10.8,
+          "junior": null,
+          "ambiguo": null,
+          "duplicadoDe": null,
+          "anterior": null,
+          "hcpAtual": null
+        },
+        {
+          "ordem": 1193,
+          "pos": 1193,
           "lista": "entry",
           "name": "Thomas Hutton",
           "country": "GB",
@@ -88982,8 +89060,8 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1188,
-          "pos": 1188,
+          "ordem": 1194,
+          "pos": 1194,
           "lista": "entry",
           "name": "Toby Hopes",
           "country": "GB",
@@ -88995,12 +89073,12 @@
           "hcpAtual": null
         },
         {
-          "ordem": 1189,
-          "pos": 1189,
+          "ordem": 1195,
+          "pos": 1195,
           "lista": "entry",
           "name": "Tyler Quirk",
           "country": "GB",
-          "hcp": 22.9,
+          "hcp": 22,
           "junior": null,
           "ambiguo": null,
           "duplicadoDe": null,
