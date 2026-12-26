@@ -111,6 +111,8 @@ jobs:
         # faz todas as noites. O Playwright punha os 36 rapazes do Junior Invitational
         # na divisão das raparigas e numerava pela linha da tabela quem não tem lugar,
         # e isso ficava à vista até à noite. Onde o fetch falha, fica o do Playwright.
+        # Desde 26/12/2026 nenhuma das rotas relê provas acabadas há mais de 3 dias
+        # (scripts/lib/ffgolf-prova-fechada.js), nem com --force.
         # Exit code 2 = nada novo (não é erro).
         run: |
           ARGS="--force"

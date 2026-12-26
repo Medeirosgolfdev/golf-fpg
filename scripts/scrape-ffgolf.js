@@ -36,6 +36,7 @@
 const { chromium } = require("playwright");
 const fs = require("fs");
 const { writeJsonGuarded } = require("./lib/shrink-guard");
+const { ficheiroFechado, contarCartoes } = require("./lib/ffgolf-prova-fechada.js");
 const path = require("path");
 const { applyCourseOverride } = require("./lib/ffgolf-course-overrides.js");
 const { preserveTeesheet } = require("./lib/ffgolf-teesheet-preserve.js");
@@ -1362,10 +1363,17 @@ function parseArgs(argv) {
     console.error("❌ Nenhum torneio para processar");
     process.exit(1);
   }
+  const outDir = path.resolve(__dirname, "../public/data/ffgolf");
+  // Provas acabadas não se relêem (só pedindo-as por --slug ou --gg-page).
+  if (!args.slug && !args.ggPage) {
+    const n = tournaments.length;
+    tournaments = tournaments.filter((t) => !ficheiroFechado(path.join(outDir, `${t.year}_${t.slug}.json`)));
+    if (n > tournaments.length) console.log(`   ${n - tournaments.length} prova(s) acabada(s) — não se relêem`);
+    if (!tournaments.length) { console.log("ℹ Nada por ler."); process.exit(2); }
+  }
   console.log(`🇫🇷 FFGolf scraper — ${tournaments.length} torneios`);
 
   const browser = await chromium.launch({ headless: args.headless });
-  const outDir = path.resolve(__dirname, "../public/data/ffgolf");
   if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
 
   let ok = 0,
@@ -1451,6 +1459,15 @@ function parseArgs(argv) {
         }
         // Escrita atómica (fsync) + guarda anti-encolhimento: um leaderboard com
         // muito menos jogadores do que o do disco não o substitui (--force grava).
+        // E nunca trocar cartões por vazio (24/12/2026).
+        if (fs.existsSync(outPath)) {
+          let antes = 0;
+          try { antes = contarCartoes(JSON.parse(fs.readFileSync(outPath, "utf-8"))); } catch { /* ilegível → grava */ }
+          if (contarCartoes(result) < antes * 0.7) {
+            console.error(`   ❌ ${t.slug}: ${antes} jogadores com cartão em disco → ${contarCartoes(result)} novos — não gravado`);
+            fail++; continue;
+          }
+        }
         const g = writeJsonGuarded(outPath, result, { count: (d) => (d.players || []).length, maxDrop: 0.3, label: path.basename(outPath) });
         if (!g.written) { fail++; continue; }
         console.log("   gravado " + outPath + " (" + result.players.length + " jogadores, " + (hasMeters ? "metros OK" : "sem metros") + ")");

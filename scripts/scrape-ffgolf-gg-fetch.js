@@ -22,12 +22,14 @@
  *   node scripts/scrape-ffgolf-gg-fetch.js --year 2026
  *   node scripts/scrape-ffgolf-gg-fetch.js --slug internationaux-de-france-u14-garcons-challenge-alexis-godillot
  *   node scripts/scrape-ffgolf-gg-fetch.js --force                # re-fetch mesmo com ficheiro já preenchido
+ *     (provas acabadas há mais de 3 dias nunca se relêem, nem com --force; só pedindo-as por --slug)
  *   node scripts/scrape-ffgolf-gg-fetch.js --skip-scorecards      # rápido (só leaderboard)
  *
  * Exit codes: 0 = gravou algo, 2 = nada novo, 1 = erro.
  */
 const fs = require("fs");
-const { writeAtomic } = require("./lib/atomic-write");
+const { writeJsonGuarded } = require("./lib/shrink-guard");
+const { ficheiroFechado, contarCartoes } = require("./lib/ffgolf-prova-fechada.js");
 const path = require("path");
 const { scrapeEdition, GG } = require("./scrape-fsga.js");
 const { discoverDivisions } = require("./scrape-golfgenius-node.js");
@@ -228,6 +230,7 @@ async function pickEventByName(t, lid) {
 }
 
 function needsFetch(outPath) {
+  if (!slugArg && ficheiroFechado(outPath)) return false; // prova acabada: o que está gravado fica
   if (force) return true;
   if (!fs.existsSync(outPath)) return true;
   try { return (JSON.parse(fs.readFileSync(outPath, "utf8")).players || []).length === 0; }
@@ -276,9 +279,14 @@ function needsFetch(outPath) {
       // re-fetch do leaderboard não os traz e apagava-os (caso CFJ U12 2026).
       const kept = preserveTeesheet(outPath, ffg);
       if (kept.draws || kept.hcps) console.log(`     tee sheet preservado: ${kept.draws} ronda(s) de draw, ${kept.hcps} hcp(s)`);
-      const tmp = outPath + ".tmp";
-      writeAtomic(tmp, JSON.stringify(ffg, null, 2), "utf8");
-      fs.renameSync(tmp, outPath);
+      // O GolfGenius às vezes responde sem cartões (24/12/2026): nunca trocar cartões por vazio,
+      // nem com --force (que aqui só quer dizer «reler»).
+      if (!skipScorecards || contarCartoes(ffg)) {
+        const g = writeJsonGuarded(outPath, ffg, { count: contarCartoes, maxDrop: 0.3, force: false, label: `${path.basename(outPath)} (cartões)` });
+        if (!g.written) { errors++; continue; }
+      } else if (fs.existsSync(outPath)) {
+        console.log(`   skip ${t.slug}: --skip-scorecards não substitui um ficheiro que já existe`); skipped++; continue;
+      } else writeJsonGuarded(outPath, ffg, { force: true });
       saved++;
       console.log(`   💾 ${t.year}_${t.slug}: ${ffg.players.length} jogadores${ffg.course.par.length ? " (par OK)" : ""}`);
     } catch (e) {
@@ -288,5 +296,6 @@ function needsFetch(outPath) {
   }
 
   console.log(`\n✅ Gravados: ${saved} · Já OK/saltados: ${skipped} · Sem jogadores: ${empty} · Erros: ${errors}`);
-  process.exit(saved > 0 ? 0 : 2);
+  // Falhas sem nada gravado = erro (antes saía 2 e o workflow ficava verde).
+  process.exit(saved > 0 ? 0 : errors > 0 ? 1 : 2);
 })().catch((e) => { console.error("❌", e); process.exit(1); });

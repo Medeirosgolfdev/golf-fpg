@@ -252,3 +252,4 @@ Até 02/11 só os inscritos do site da RFEG contavam: as provas das outras
 fontes ficavam sem marca e o filtro deixava-as todas passar. O NextCaddy não
 traz o país de ninguém → nunca entra no filtro PT.
 
+**Provas acabadas não se relêem** (26/12/2026, Mariana: «as provas fechadas não deviam voltar a ser scrapeadas»): `scripts/lib/ffgolf-prova-fechada.js`, usado pelo `scrape-ffgolf-gg-fetch.js` e pelo `scrape-ffgolf.js`. Fechada = tem jogadores e o último dia (voltas ou draws) foi há mais de 3 dias; nem o `--force` a relê, só pedindo-a por `--slug`. E um ficheiro com cartões nunca é trocado por um com menos 30% de cartões. Porquê: a 24/12/2026 o GolfGenius passou a responder **204 vazio** em `/tournaments2/details/{id}?player_stats_for_portal=true` e a rotina diária, que relia o ano todo com `--force`, apagou os cartões de 15 provas (repostos da versão de 23/12, `3ef41497bd`).
