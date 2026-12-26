@@ -51,6 +51,10 @@ do PDF (sem ele a regra de tees recebia «sem escalão» e dava o tee dos mais v
 vazio, com o texto na marca (o mesmo PDF usa «+» para os plus). Tees:
 `QDL_JUNIOR_OPEN_TEE_RULE` (o «Silver» dos Termos é o «Brancas» do scoring). Actualizar a
 lista = reler o PDF e regravar `admissions.players` (quem sair vai para `saidos`).
+**26/12/2026:** a FPG abriu a prova (links na página do clube): `10086` (U21 + U16), `10087` (U14), `10088` (U12) →
+`tcodeReal` + scope com o `ack`. O auto-extend não a apanhava: a `TournamentsLST` só traz provas até hoje e a sondagem
+de códigos só cobre os clubes Drive — **prova de clube futura = pôr o código real no scope à mão**. Os resultados do
+real passam para as abas por escalão no `separarPeloTcodeReal`.
 
 **Morgado International Junior Classic 2026 (2026-11-23) — prova do Portugal Junior Tour, não da FPG:**
 4-6/12/2026, NAU Morgado (clube 966, o das «NAU Morgado Open»), WAGR, 3 voltas. Pedido dela: primeiro na /major,

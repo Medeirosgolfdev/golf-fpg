@@ -218,6 +218,9 @@ export function porSexo(t: Tournament, sexo: "M" | "F"): Tournament {
  * jogador (`sex`), senão quem está na lista da provisória (`naLista`) —, com o lugar
  * contado dentro do sexo (`soComEstes`), e as inscrições e o draw que já eram dela.
  * O real deixa de aparecer sozinho (seria a mesma prova uma terceira vez).
+ * Provisórias por ESCALÃO (Quinta do Lago Junior Open 2026: U16 e U21 no 962/10086;
+ * U14 e U12 com um real só delas, 26/12/2026): a que tem o real só para si fica com
+ * todos os jogadores dele; as que o partilham, com quem está na lista de cada uma.
  */
 export function separarPeloTcodeReal(list: Tournament[]): Tournament[] {
   const chave = (ccode: string | undefined, tcode: unknown) => `${ccode ?? ""}/${String(tcode ?? "")}`;
@@ -237,10 +240,11 @@ export function separarPeloTcodeReal(list: Tournament[]): Tournament[] {
       if (!provisorias.includes(t)) return t;
       const real = reais.get(chave(t.ccode, t._tcodeFpg));
       const sexo = sexoDaProva(t._tabLabel, t.escalao, t.name);
-      if (!real?.players?.length || !sexo) return t;
+      if (!real?.players?.length) return t;
       const lista = t._admissions?.players ?? [];
-      const doGrupo = real.players.filter((p) =>
-        p.sex ? p.sex === sexo : naLista({ nome: p.name, fed: p.fed ?? p.fedCode ?? null }, lista));
+      const realSoDesta = provisorias.filter((x) => chave(x.ccode, x._tcodeFpg) === chave(t.ccode, t._tcodeFpg)).length === 1;
+      const doGrupo = !sexo && realSoDesta ? real.players : real.players.filter((p) =>
+        sexo && p.sex ? p.sex === sexo : naLista({ nome: p.name, fed: p.fed ?? p.fedCode ?? null }, lista));
       const parte = soComEstes(real, doGrupo, doGrupo);
       return {
         ...parte,

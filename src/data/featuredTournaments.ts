@@ -390,12 +390,10 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
   // loja do clube até 18/12 ou 85 jogadores.
   // Os inscritos são os da Entry List em PDF do clube (12/11/2026: 47; relida a 16/11: 47, às 15:38: 55; a 18/11: 60; a 23/11: 60; a 25/11: 65; a 27/11: 79; a 07/12: 86), curados à
   // mão (`_manual` em fpg-admissions-draws.json) em tcodes PROVISÓRIOS — «909» +
-  // escalão: 90912, 90914, 90916, 90921. A 12/11/2026 a FPG ainda não tinha a
-  // prova no scoring (as edições anteriores foram 962/10067-10070 e 10078-10081,
-  // com U21 e U16 juntos num só código).
-  // Quando a FPG a abrir: trocar os tcodes aqui, no JSON e na regra de tees
-  // (`QDL_JUNIOR_OPEN_TEE_RULE` em utils/teeRegulation.ts) — ou `tcodeReal`, se
-  // o scoring só tiver parte dos inscritos (ver Castro Marim, acima).
+  // escalão: 90912, 90914, 90916, 90921. A FPG abriu-a no scoring a 24-26/12/2026
+  // (`tcodeReal`): 10086 = U21 e U16 juntos, 10087 = U14, 10088 = U12. O draw e os
+  // resultados vêm desses códigos e o 10086 separa-se pela lista de cada escalão
+  // (`drawsDaLista`, `separarPeloTcodeReal`) — por isso os provisórios ficam.
   ...(["U12", "U14", "U16", "U21"] as const).map((cat): FeaturedTournament => ({
     ccode: "962",
     tcode: `909${cat.slice(1)}`,
@@ -404,6 +402,7 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     date: "2026-12-27",
     campo: "Quinta do Lago Laranjal",
     rounds: 3,
+    tcodeReal: { U12: "10088", U14: "10087", U16: "10086", U21: "10086" }[cat],
     extraLinks: [
       { label: "página do torneio (Quinta do Lago)", url: "https://www.quintadolago.com/en/events/quinta-do-lago-junior-open/", icon: "🏌️" },
       { label: "Termos PDF", url: "https://cdn.shopify.com/s/files/1/0562/8926/3793/files/The_Junior_Open_2026_-_Terms_of_Competition_EN.pdf?v=1790331679", icon: "📋" },

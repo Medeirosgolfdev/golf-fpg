@@ -366,4 +366,22 @@ describe("separarPeloTcodeReal — Castro Marim U14 2026 (provisórias por sexo,
     expect(out[0]._admissions).toBe(rapazes._admissions);
     expect(out[1]._draws).toBe(raparigas._draws);
   });
+
+  it("provisórias por escalão (Quinta do Lago 2026): o real partilhado separa-se pelas listas; o que é só de uma vai inteiro", () => {
+    const esc = (tcode: string, real: string, escalao: string, nomes: string[]) => ({
+      ...prov(tcode, "", nomes), ccode: "962", name: `Quinta do Lago Junior Open 2026 - U${escalao.slice(4)}`, escalao, _tabLabel: undefined, _tcodeFpg: real,
+    } as unknown as Tournament);
+    const comJogadores = (tcode: string, players: unknown[]) =>
+      ({ ...t("962", tcode, "Quinta do Lago Junior Open 2026", "2026-12-27"), players } as unknown as Tournament);
+    const out = separarPeloTcodeReal([
+      esc("90916", "10086", "Sub 16", ["Dan Rowley", "Elena Leblond"]), esc("90921", "10086", "Sub 21", ["Oscar Lent"]),
+      esc("90912", "10088", "Sub 12", ["Brodie Landsburgh"]),
+      comJogadores("10086", [jog("Oscar Lent", 1, 70, "M"), jog("Elena Leblond", 2, 71, "F"), jog("Dan Rowley", 3, 72, "M")]),
+      comJogadores("10088", [jog("Brodie Landsburgh", 1, 75, "M"), jog("Fora da Lista", 2, 80, "M")]),
+    ]);
+    expect(out.map((x) => x.tcode)).toEqual(["90916", "90921", "90912"]);
+    expect(out.map((x) => x.players.map((p) => `${p.pos}.${p.name}`))).toEqual([
+      ["1.Elena Leblond", "2.Dan Rowley"], ["1.Oscar Lent"], ["1.Brodie Landsburgh", "2.Fora da Lista"],
+    ]);
+  });
 });

@@ -141,7 +141,7 @@ const TEE_RULES_BY_TOURNAMENT: Record<string, TeeRule> = {
   "966-96601": MORGADO_PJT_TEE_RULE, // Rapazes (U23 Brancas, U14 Azuis)
   "966-96602": MORGADO_PJT_TEE_RULE, // Raparigas (Azuis)
   // Quinta do Lago Junior Open 2026 — tcodes PROVISÓRIOS da Entry List em PDF
-  // (featuredTournaments.ts); trocar pelos reais quando a FPG abrir a prova.
+  // (featuredTournaments.ts, com os reais da FPG em `tcodeReal`).
   // Uma divisão por escalão: o tee é sempre o do escalão da divisão ou acima.
   "962-90912": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 12), // U12
   "962-90914": naDivisao(QDL_JUNIOR_OPEN_TEE_RULE, 14), // U14
