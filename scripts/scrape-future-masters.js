@@ -515,11 +515,12 @@ async function fetchPlayerScorecard(pageId, detailId) {
   const url = `${GG_BASE}/tournaments2/details/${detailId}?player_stats_for_portal=true`;
   const r   = await fetch(url, {
     headers: commonHeaders({
+      'X-Requested-With': 'XMLHttpRequest', // sem isto: 204 vazio desde 24/12/2026
       Accept:  'text/html,application/xhtml+xml',
       Referer: pageId ? `${GG_BASE}/pages/${pageId}` : `${GG_BASE}/`,
     }),
   });
-  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  if (!r.ok || r.status === 204) throw new Error(`HTTP ${r.status}`);
   return parseScorecard(await r.text());
 }
 

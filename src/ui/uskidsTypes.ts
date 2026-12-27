@@ -172,6 +172,8 @@ export interface TorneioResult {
   url_resultados?: string;
   escaloes: EscalaoResult[];
   ultima_atualizacao: string;
+  /** Aviso visível em todos os escalões (ex.: volta cancelada pela chuva) — vem do uskidsResultsLoader. */
+  _aviso?: string;
 }
 
 export interface ResultsData {

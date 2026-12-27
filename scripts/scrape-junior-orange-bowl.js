@@ -163,7 +163,7 @@ async function fetchDivision(page, base, tid) {
 /* ─── Scorecard por buraco (best-effort) ─── */
 async function fetchScorecard(base, detailId, pageRef) {
   const url = `${base}/tournaments2/details/${detailId}?round_index=&player_stats_for_portal=true`;
-  const res = await fetch(url, { headers: { "User-Agent": UA, "Accept": "text/html", "Referer": pageRef } });
+  const res = await fetch(url, { headers: { "User-Agent": UA, "Accept": "text/html", "X-Requested-With": "XMLHttpRequest", "Referer": pageRef } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return parseScorecard(await res.text());
 }

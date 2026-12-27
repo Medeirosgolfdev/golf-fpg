@@ -142,6 +142,7 @@ async function fetchScorecard(base, pageId, playerId, nineHoleOnly, startingHole
   // O HTML bruto já contém as 2 rondas — fetch Node.js directo, sem browser
   const res = await fetch(url, {
     headers: {
+      "X-Requested-With": "XMLHttpRequest",
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",
       "Accept": "text/html,application/xhtml+xml",
       "Referer": `${base}/pages/${pageId}`,

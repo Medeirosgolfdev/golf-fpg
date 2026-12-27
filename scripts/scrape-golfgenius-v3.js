@@ -203,6 +203,7 @@ async function fetchScorecard(context, host, pageId, playerId, nineHoleOnly, sta
   const url = `https://${host}/tournaments2/details/${playerId}?round_index=&player_stats_for_portal=true`;
   const res = await context.request.get(url, {
     headers: {
+      "X-Requested-With": "XMLHttpRequest",
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",
       "Accept": "text/html,application/xhtml+xml",
       "Referer": `https://${host}/pages/${pageId}`,

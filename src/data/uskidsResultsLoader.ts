@@ -116,6 +116,7 @@ function carregar(): Promise<ResultsData> {
     const merged = [...historicosResultados, ...autoExtras];
     applyResultOverrides(merged);
     fixShortenedRounds(merged);
+    aplicarVoltasCanceladas(merged);
 
     return { gerado_em: auto.gerado_em, resultados: merged };
   });
@@ -156,6 +157,26 @@ function fixShortenedRounds(resultados: TorneioResult[]): void {
     r.buracos = keep.length;
     r.total_par = soma(r.par);
     for (const j of lb) if (Array.isArray(j.strokes) && j.strokes.length === parLen) j.strokes = keep.map((i) => j.strokes[i]);
+  }
+}
+
+// ── Voltas canceladas ──
+// A USKids deixa a volta cancelada no torneio, vazia: a prova parecia por acabar e
+// os jogadores/países (contados na última volta) davam zero.
+const VOLTAS_CANCELADAS: { t: number; ronda: number; aviso: string }[] = [
+  { t: 23670, ronda: 2, aviso: "2.ª volta (22/12) cancelada por causa da chuva: a prova ficou com uma volta." },
+];
+
+/** Tira a volta cancelada (só se vier mesmo vazia em todos os escalões) e deixa o aviso. */
+export function aplicarVoltasCanceladas(resultados: TorneioResult[]): void {
+  for (const c of VOLTAS_CANCELADAS) {
+    const t = resultados.find(r => r.t === c.t);
+    if (!t) continue;
+    const jogada = t.escaloes.some(e => e.rondas.some(r => r.ronda === c.ronda && (r.leaderboard ?? r.jogadores ?? []).length > 0));
+    if (jogada) continue;
+    for (const e of t.escaloes) e.rondas = e.rondas.filter(r => r.ronda !== c.ronda);
+    t.rondas_total = Math.max(...t.escaloes.map(e => e.rondas.length));
+    t._aviso = c.aviso;
   }
 }
 

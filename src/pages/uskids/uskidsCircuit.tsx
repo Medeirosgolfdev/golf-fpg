@@ -44,6 +44,7 @@ function UskidsIntro({ escalao: e, torneio: t }: { escalao: EscalaoResult; torne
   return (
     <>
       {actualizado && <div className="muted fs-11 u-m-2px-0-6px">Resultados actualizados {actualizado}</div>}
+      {t._aviso && <div className="notice u-m-2px-0-6pxx u-p-4px-10px">⚠️ {t._aviso}</div>}
       {notas.map(j => (
         <div key={j.nome + j._nota} className="notice u-m-2px-0-6pxx u-p-4px-10px">
           ⚠️ <strong>{displayName(j.nome)}</strong> — {j._nota}

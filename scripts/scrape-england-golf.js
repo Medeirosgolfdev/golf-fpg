@@ -912,8 +912,9 @@ async function fetchScorecards(page, players, batchSize = 10) {
           try {
             const r = await fetch(
               `/tournaments2/details/${id}?round_index=&player_stats_for_portal=true`,
-              { credentials: "include" }
+              { credentials: "include", headers: { "X-Requested-With": "XMLHttpRequest" } } // sem isto: 204 vazio desde 24/12/2026
             );
+            if (!r.ok || r.status === 204) throw new Error(`HTTP ${r.status}`);
             const html = await r.text();
             return { id, rounds: parseSc(html) };
           } catch (e) {

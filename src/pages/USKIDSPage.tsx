@@ -429,7 +429,7 @@ export default function USKidsFieldPage() {
         if (manuelJogou) { entry.manuelJogou = true; entry.manuelPos = manuelPos; entry.manuelScore = manuelScore; }
         if (!entry.dateFim && t.date_fim) entry.dateFim = t.date_fim;
         if (ended) entry.terminado = true;
-        if (!entry.rondas) entry.rondas = rondasTotal;
+        if (!entry.rondas || t._aviso) entry.rondas = rondasTotal; // volta cancelada: contam as jogadas
         if (!entry.campo && t.campo) entry.campo = t.campo;
         if (entry.tipo == null || EUROPEU.test(t.name)) entry.tipo = tipoDe(t.name, entry.tipo);
         if (totalJogadores > 0) entry.totalInscritos = totalJogadores;

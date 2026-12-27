@@ -46,6 +46,12 @@ antigas!»): com `year` no scope, se `{slug}_{year}.json` já tem classificaçã
 foi há mais de 7 dias (`provaJaAcabada`), o run salta-a; `--slug X` corre-a na mesma. E o
 `mergeWithDisk` mantém o HCP (draw e jogador) que já estava em disco — o re-scrape do Evian
 JC 2026 a 17/12 tinha trazido os 83 HCP a null.
+⚠ **Toda a prova activa do scope leva `year`** (sem ele a regra não se aplica) e **os cartões
+pedem-se como AJAX** (26/12/2026): desde 24/12 o GolfGenius responde 204 vazio às rotas
+`/tournaments2/` (cartão do jogador e do tee) sem `X-Requested-With: XMLHttpRequest`. O `ggGet`
+põe-no sozinho e trata o 204 como erro; se todos os cartões de uma divisão falharem, a prova não se
+grava. Coc, Reid Trophy, UA Worlds e UAJT 2026 (sem `year`) perderam o par e o cartão a 24/12 —
+repostos. Trava: `scripts/scrape-golfgenius-ajax.test.js`.
 `stop` (2026-08-06) = nº de etapa/fase para eventos multi-ficheiro por ano
 (Optimist Phase 1-3) — vai para o JobFile e dá ids `{source}:{ano}:{stop}`
 como o ejt. O `fetchRoster` aceita tanto "Handle|Home Club|Country" (England)

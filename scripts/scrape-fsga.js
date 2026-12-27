@@ -65,10 +65,14 @@ async function warm() {
   const sc = r.headers.get('set-cookie') || '';
   _cookie = sc.split(/,(?=\s*\w+=)/).map((c) => c.split(';')[0].trim()).filter(Boolean).join('; ');
 }
+// ⚠ Desde 24/12/2026 as rotas /tournaments2/ (cartão do jogador, cartão do tee)
+// só respondem a pedidos AJAX, como os da própria página: sem o cabeçalho
+// X-Requested-With devolvem 204 vazio (e as rotinas gravavam «sem cartões»).
+const AJAX = { 'X-Requested-With': 'XMLHttpRequest' };
 async function ggGet(url, accept = 'text/html,application/xhtml+xml') {
   await warm();
-  const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept, ...(_cookie ? { Cookie: _cookie } : {}) } });
-  if (!r.ok) throw new Error(`HTTP ${r.status} GET ${url}`);
+  const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept, ...(url.includes('/tournaments2/') ? AJAX : {}), ...(_cookie ? { Cookie: _cookie } : {}) } });
+  if (!r.ok || r.status === 204) throw new Error(`HTTP ${r.status}${r.status === 204 ? ' (vazio)' : ''} GET ${url}`);
   return accept.includes('json') ? r.json() : r.text();
 }
 
@@ -253,9 +257,10 @@ async function fetchScorecard(detailId) {
   // Nacionalidade real: o detail page mostra a bandeira do jogador como
   // `flag-icon-{cc}` (ISO alpha-2, ex: gb, pt, es). Serve para corrigir o
   // fallback "US" do inferCountry (afiliação só com clube, sem país) — caso
-  // Faldo (GolfGenius só expõe o clube). Ignora o genérico 'xx'/'un'.
+  // Faldo (GolfGenius só expõe o clube). Ignora o genérico 'xx'/'un' e o 'ig'
+  // (bandeira da Golf Ireland, que não é código de país).
   const fc = (html.match(/flag-icon-([a-z]{2})\b/) || [])[1] || null;
-  const flagCountry = fc && fc !== 'xx' && fc !== 'un' ? fc.toUpperCase() : null;
+  const flagCountry = fc && fc !== 'xx' && fc !== 'un' && fc !== 'ig' ? fc.toUpperCase() : null;
   // Idade do jogador (painel «Czechia · 14 AGE» por cima do cartão) — a idade
   // NO DIA da leitura; quem a usa grava também a data (`ageDate`).
   const plain = html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
@@ -349,7 +354,7 @@ async function scrapeDivision(v2tid, label, opts = {}) {
 
   // Scorecards
   if (!skipScorecards) {
-    let done = 0;
+    let done = 0, falhas = 0, erro = '';
     for (let i = 0; i < lb.players.length; i++) {
       const p = lb.players[i];
       if (!p.detailId) { p.rounds = []; continue; }
@@ -372,11 +377,14 @@ async function scrapeDivision(v2tid, label, opts = {}) {
           }));
           done++;
         } else { p.rounds = []; }
-      } catch { p.rounds = []; }
+      } catch (e) { p.rounds = []; falhas++; erro = e.message; }
       await sleep(DELAY_MS);
     }
     process.stdout.write('\n');
     console.log(`     ✓ ${done}/${lb.players.length} scorecards`);
+    if (falhas) console.log(`     ⚠ ${falhas} pedido(s) de cartão falharam — ${erro}`);
+    // Todos os pedidos falharam = o GolfGenius mudou ou está em baixo, não é «prova sem cartões».
+    if (falhas >= 3 && falhas === lb.players.filter((p) => p.detailId).length) throw new Error(`nenhum cartão lido (${falhas} falhas): ${erro}`);
   }
 
   // Enriquecimento por ficha de jogador (DOB/clube) — só quando pedido e há
