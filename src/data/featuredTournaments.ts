@@ -477,12 +477,12 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
     ["96608", "Raparigas", "Vilamoura International Junior Championship 2027", "2027-01-14", "Vilamoura - Pinhal", "portuguese-international-u16-championship", "vilamoura-international-junior-championship", CAMPO_DOM_PEDRO],
     ["96609", "Rapazes", "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic", "palmares-international-junior-classic", CAMPO_PALMARES],
     ["96610", "Raparigas", "Palmares International Junior Classic 2027", "2027-01-22", "Palmares Ocean Living & Golf", "international-palmares-junior-classic", "palmares-international-junior-classic", CAMPO_PALMARES],
-    ["96611", "Rapazes", "Palmares International Junior Classic II 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii", "palmares-international-junior-classic-ii", CAMPO_PALMARES],
+    ["96611", "Rapazes", "Lagos International Junior Championship 2027", "2027-01-27", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-ii", "palmares-international-junior-classic-ii", CAMPO_PALMARES],
     ["96613", "Rapazes", "Morgado International Junior Classic II 2027", "2027-02-05", "Morgado Golf", "international-morgado-junior-classic-ii", "morgado-international-junior-classic-ii", CAMPO_NAU_MORGADO],
-    ["96615", "Rapazes", "Palmares International Junior Classic III 2027", "2027-02-10", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-iii", "palmares-international-junior-classic-iii", CAMPO_PALMARES],
+    ["96615", "Rapazes", "Palmares International Junior Classic II 2027", "2027-02-10", "Palmares Ocean Living & Golf", "international-palmares-junior-classic-iii", "palmares-international-junior-classic-iii", CAMPO_PALMARES],
     // A página da FPG do Morgado III é a «…-classic-ii-2» (a FPG chama-lhe «II»; as datas são as do III).
     ["96617", "Rapazes", "Morgado International Junior Classic III 2027", "2027-02-17", "Morgado Golf", "international-morgado-junior-classic-iii", "morgado-international-junior-classic-ii-2", CAMPO_NAU_MORGADO],
-    ["96619", "Rapazes", "Álamos International Junior Classic II 2027", "2027-02-22", "Álamos Golf", "international-alamos-junior-classic-ii", "alamos-international-junior-classic", CAMPO_NAU_ALAMOS],
+    ["96619", "Rapazes", "Álamos International Junior Classic 2027", "2027-02-22", "Álamos Golf", "international-alamos-junior-classic-ii", "alamos-international-junior-classic", CAMPO_NAU_ALAMOS],
   ] as const).map(([tcode, sexo, nome, date, campo, slug, fpg, site]): FeaturedTournament => ({
     ccode: "966",
     tcode,

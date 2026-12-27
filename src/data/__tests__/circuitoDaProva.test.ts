@@ -14,7 +14,7 @@ describe("circuitoDaProva", () => {
   });
   it("as provas do Portugal Junior Tour", () => {
     expect(circuitoDaProva({ ccode: "966", tcode: "96601", name: "Morgado International Junior Classic 2026 - Rapazes" })).toBe("PJT");
-    expect(circuitoDaProva({ ccode: "966", tcode: "96611", name: "Palmares International Junior Classic II 2027 - Rapazes" })).toBe("PJT");
+    expect(circuitoDaProva({ ccode: "966", tcode: "96611", name: "Lagos International Junior Championship 2027 - Rapazes" })).toBe("PJT");
   });
   it("as provas só da FPG ficam de fora", () => {
     expect(circuitoDaProva({ ccode: "007", tcode: "11084", name: "TAÇA PRESIDENTE CGSS 2026" })).toBeNull();

@@ -493,7 +493,7 @@ export const EVENTS: CalEvent[] = [
 
   /* ══════════════════════════════════════
      Portugal Junior Tour 2026/27 (portugaljuniortour.pt/schedule, lido a
-     30/11/2026): 13 provas WAGR em 7 séries, U14 a U23. Cada uma tem a
+     30/11/2026; nomes de 27/12/2026): 13 provas WAGR em 7 séries, U14 a U23. Cada uma tem a
      volta de treino na véspera; aqui ficam os dias de torneio.
      ══════════════════════════════════════ */
   ev("dest_pjt", "Morgado International Junior Classic",        new Date(2026,11,4), "NAU Morgado",          "3R Strokeplay · WAGR · treino 3/12", new Date(2026,11,6)),
@@ -501,11 +501,11 @@ export const EVENTS: CalEvent[] = [
   ev("dest_pjt", "Laguna International Junior Classic",         new Date(2027,0,9),  "Laguna Vilamoura",     "Strokeplay · WAGR · treino 8/01",    new Date(2027,0,11)),
   ev("dest_pjt", "Vilamoura International Junior Championship", new Date(2027,0,14), "Pinhal Vilamoura",     "Strokeplay · WAGR · treino 13/01",   new Date(2027,0,16)),
   ev("dest_pjt", "Palmares International Junior Classic",       new Date(2027,0,22), "Palmares",             "Strokeplay · WAGR · treino 21/01",   new Date(2027,0,24)),
-  ev("dest_pjt", "Palmares International Junior Classic II",    new Date(2027,0,27), "Palmares",             "Strokeplay · WAGR · treino 26/01",   new Date(2027,0,29)),
+  ev("dest_pjt", "Lagos International Junior Championship",     new Date(2027,0,27), "Palmares",             "Strokeplay · WAGR · treino 26/01",   new Date(2027,0,29)),
   ev("dest_pjt", "Morgado International Junior Classic II",     new Date(2027,1,5),  "NAU Morgado",          "Strokeplay · WAGR · treino 4/02",    new Date(2027,1,7)),
-  ev("dest_pjt", "Palmares International Junior Classic III",   new Date(2027,1,10), "Palmares",             "Strokeplay · WAGR · treino 9/02",    new Date(2027,1,12)),
+  ev("dest_pjt", "Palmares International Junior Classic II",    new Date(2027,1,10), "Palmares",             "Strokeplay · WAGR · treino 9/02",    new Date(2027,1,12)),
   ev("dest_pjt", "Morgado International Junior Classic III",    new Date(2027,1,17), "NAU Morgado",          "Strokeplay · WAGR · treino 16/02",   new Date(2027,1,19)),
-  ev("dest_pjt", "Álamos International Junior Classic II",      new Date(2027,1,22), "NAU Álamos",           "Strokeplay · WAGR · treino 21/02",   new Date(2027,1,24)),
+  ev("dest_pjt", "Álamos International Junior Classic",         new Date(2027,1,22), "NAU Álamos",           "Strokeplay · WAGR · treino 21/02",   new Date(2027,1,24)),
   ev("dest_pjt", "Óbidos International Junior Championship",    new Date(2027,2,5),  "Guardian Bom Sucesso", "Strokeplay · WAGR · treino 4/03",    new Date(2027,2,7)),
   ev("dest_pjt", "Palmares International Junior Classic IV",    new Date(2027,2,21), "Palmares",             "Strokeplay · WAGR · treino 20/03",   new Date(2027,2,23)),
   ev("dest_pjt", "Lagos International Junior Championship / PJT Grand Final", new Date(2027,2,26), "Palmares", "Strokeplay · WAGR · treino 25/03", new Date(2027,2,28)),
