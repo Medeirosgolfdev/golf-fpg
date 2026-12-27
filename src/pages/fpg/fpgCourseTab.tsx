@@ -275,7 +275,7 @@ export interface TeeDaProva { tee: string; sexo: "M" | "F"; metros: number | nul
  *  sexo, os dois. Os escalões são os dos jogadores da prova; sem nenhum, a regra sem
  *  escalão. Vazio enquanto se procura o campo. */
 export function useTeesDaProva(t: Tournament, sexo: "M" | "F" | undefined): TeeDaProva[] {
-  const regra = teeRuleFor(t.ccode, String(t.tcode ?? ""));
+  const regra = teeRuleFor(t.ccode, String(t.tcode ?? ""), t.name, t.date);
   const campo = t.campo?.trim() || "";
   const pedidos = useMemo(() => {
     if (!regra) return [];
@@ -364,7 +364,7 @@ export function provaComInscritos(t: Tournament, inscritos?: FpgAdmissions | nul
 export function teePeloEscalao(t: Tournament): string | null {
   const dob = `${MANUEL_DOB.year}-${String(MANUEL_DOB.month + 1).padStart(2, "0")}-${String(MANUEL_DOB.day).padStart(2, "0")}`;
   const esc = escalaoAtDate(dob, t.date || todayIso());
-  const regra = teeRuleFor(t.ccode, String(t.tcode ?? ""));
+  const regra = teeRuleFor(t.ccode, String(t.tcode ?? ""), t.name, t.date);
   return (regra ? regra(parseSubNumber(esc), "M") : teeNameFor(esc ?? undefined, "M")) ?? null;
 }
 
@@ -394,7 +394,7 @@ export function jogadoresNoTee(
   m: { dob: Map<string, string>; sex: Map<string, "M" | "F">; hcp: Map<string, number> },
 ): JogadorNoTee[] {
   const alvo = norm(tee);
-  const regra = teeRuleFor(t.ccode, String(t.tcode ?? ""));
+  const regra = teeRuleFor(t.ccode, String(t.tcode ?? ""), t.name, t.date);
   const doDraw = new Map<string, string>();
   for (const d of Object.values((t as { _draws?: DrawPlayers })._draws ?? {})) {
     for (const g of d?.groups ?? []) {

@@ -59,3 +59,35 @@ describe("teeRuleFor", () => {
     expect(parseSubNumber("Sub 14")).toBe(14);
   });
 });
+
+describe("Drive Tour e Drive Challenge 2027 — pelo nome da prova (Termos de Competição 2027)", () => {
+  const tour = teeRuleFor("985", "10263", "1º Torneio Drive Tour Tejo- Montado Golf Resort", "2027-01-17")!;
+  it("Drive Tour: Sub 18/16 Brancas/Azuis, Sub 14 Amarelas/Vermelhas, Sub 12 e Sub 10 Vermelhas", () => {
+    expect(tour(18, "M")).toBe("Brancas");
+    expect(tour(16, "F")).toBe("Azuis");
+    expect(tour(14, "M")).toBe("Amarelas");
+    expect(tour(14, "F")).toBe("Vermelhas");
+    expect(tour(12, "M")).toBe("Vermelhas");
+    expect(tour(10, "F")).toBe("Vermelhas");
+  });
+  it("Drive Challenge numa divisão Sub 18: Amarelas/Vermelhas; Sub 10 sozinho → Roxas", () => {
+    const dc18 = teeRuleFor("982", "10263", "6º Torneio Drive Chall. Madeira-Porto Santo-Sub18", "2027-06-26")!;
+    expect(dc18(14, "M")).toBe("Amarelas");
+    expect(dc18(18, "F")).toBe("Vermelhas");
+    const dc = teeRuleFor("1", "2", "3º Torneio Drive Challenge Norte", "2027-03-01")!;
+    expect(dc(10, "M")).toBe("Roxas");
+    expect(dc(12, "F")).toBe("Verdes");
+    expect(dc(14, "M")).toBe("Vermelhas");
+    expect(dc(14, "F")).toBe("Verdes");
+  });
+  it("Final Nacional do Drive Challenge tem as marcas dela", () => {
+    const f = teeRuleFor("1", "2", "Final Nacional Drive Challenge", "2027-09-01")!;
+    expect(f(18, "M")).toBe("Brancas");
+    expect(f(14, "M")).toBe("Amarelas");
+    expect(f(12, "M")).toBe("Vermelhas");
+  });
+  it("provas de 2026 e outros circuitos ficam na tabela geral", () => {
+    expect(teeRuleFor("985", "1", "3º Torneio Drive Tour Tejo", "2026-05-01")).toBeUndefined();
+    expect(teeRuleFor("000", "10954", "1º Torneio Circuito Portugal Golf_Morgado Sub14 H", "2027-01-09")).toBeUndefined();
+  });
+});

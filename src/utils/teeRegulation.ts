@@ -20,6 +20,7 @@
  */
 
 import { norm } from "./format";
+import { serieDriveDoNome } from "../constants/drivePoints";
 
 export type TeeSex = "M" | "F";
 
@@ -153,8 +154,64 @@ const TEE_RULES_BY_TOURNAMENT: Record<string, TeeRule> = {
   ),
 };
 
-/** Resolve a regra de tees de um torneio (undefined = usar tabela genérica). */
-export function teeRuleFor(ccode?: string | null, tcode?: string | null): TeeRule | undefined {
-  if (!ccode || !tcode) return undefined;
-  return TEE_RULES_BY_TOURNAMENT[`${ccode}-${tcode}`];
+/**
+ * Drive Tour 2027 — Termos de Competição da FPG (competicoes.fpg.pt, «Drive-Tour-_-Termos-de-
+ * Competicao_V1.pdf», lidos a 27/12/2026), «Marcas de saída», iguais nos torneios e na Final Regional:
+ *   Sub 18 — Rapazes Brancas ; Raparigas Azuis   (o Sub 16 joga no Sub 18)
+ *   Sub 14 — Rapazes Amarelas ; Raparigas Vermelhas
+ *   Sub 12 e Sub 10 — Vermelhas
+ * Mariana, 27/12/2026: «nos torneios do DRIVE não está a mostrar as distancias que cada idade joga».
+ */
+export const DRIVE_TOUR_2027_TEE_RULE: TeeRule = (n, sex) => {
+  if (n != null && n <= 12) return "Vermelhas";
+  if (n != null && n <= 14) return sex === "F" ? "Vermelhas" : "Amarelas";
+  return sex === "F" ? "Azuis" : "Brancas";
+};
+
+/**
+ * Drive Challenge 2027 — Termos de Competição da FPG («Termos-de-Competicao-Drive-Challenge-2027_I.pdf»,
+ * publicados a 23/11/2026), «Marcas de saída» dos torneios e da Final Regional («sempre que as
+ * condições do campo o permitam»):
+ *   Sub 18 — Rapazes Amarelas ; Raparigas Vermelhas   (não há Sub 16: joga no Sub 18)
+ *   Sub 14 — Rapazes Vermelhas ; Raparigas Verdes
+ *   Sub 12 — Verdes
+ *   Sub 10 — Roxas
+ */
+export const DRIVE_CHALLENGE_2027_TEE_RULE: TeeRule = (n, sex) => {
+  if (n != null && n <= 10) return "Roxas";
+  if (n != null && n <= 12) return "Verdes";
+  if (n != null && n <= 14) return sex === "F" ? "Verdes" : "Vermelhas";
+  return sex === "F" ? "Vermelhas" : "Amarelas";
+};
+
+/** Drive Challenge 2027 — Final Nacional (mesmos Termos, página da Final Nacional):
+ *  Sub 18 — Rapazes Brancas ; Raparigas Vermelhas · Sub 14 — Rapazes Amarelas ; Raparigas Vermelhas ·
+ *  Sub 12 — Vermelhas · Sub 10 — Roxas. */
+export const DRIVE_CHALLENGE_FINAL_2027_TEE_RULE: TeeRule = (n, sex) => {
+  if (n != null && n <= 10) return "Roxas";
+  if (n != null && n <= 12) return "Vermelhas";
+  if (n != null && n <= 14) return sex === "F" ? "Vermelhas" : "Amarelas";
+  return sex === "F" ? "Vermelhas" : "Brancas";
+};
+
+/** A regra do Drive pelo NOME da prova (a série reconhece-se como em todo o site —
+ *  `serieDriveDoNome`) e pela época: os Termos lidos são os de 2027, por isso só valem para
+ *  provas de 2027 em diante (as de 2026 ficam na tabela genérica; os cartões dizem o tee jogado).
+ *  Divisão de um só escalão no nome («…Madeira-Porto Santo-Sub18») → `naDivisao`. */
+export function teeRuleDoDrive(nome?: string | null, data?: string | null): TeeRule | undefined {
+  if (!nome || !data || data.slice(0, 4) < "2027") return undefined;
+  const serie = serieDriveDoNome(nome);
+  if (serie !== "tour" && serie !== "challenge") return undefined;
+  const regra = serie === "tour" ? DRIVE_TOUR_2027_TEE_RULE
+    : /\bfinal\s+nacional\b/i.test(nome) ? DRIVE_CHALLENGE_FINAL_2027_TEE_RULE
+    : DRIVE_CHALLENGE_2027_TEE_RULE;
+  const esc = /\bsub\s*-?\s*(\d{1,2})\b/i.exec(nome);
+  return esc ? naDivisao(regra, parseInt(esc[1], 10)) : regra;
+}
+
+/** Resolve a regra de tees de um torneio (undefined = usar tabela genérica): primeiro a do
+ *  próprio torneio (ccode-tcode), depois a do circuito pelo nome (Drive Tour / Drive Challenge). */
+export function teeRuleFor(ccode?: string | null, tcode?: string | null, nome?: string | null, data?: string | null): TeeRule | undefined {
+  const propria = ccode && tcode ? TEE_RULES_BY_TOURNAMENT[`${ccode}-${tcode}`] : undefined;
+  return propria ?? teeRuleDoDrive(nome, data);
 }

@@ -770,7 +770,7 @@ function TournamentDetail({ tournament: tournamentIn, escLookup: escLookupIn, pl
               edicoes={edicoes}
               tournamentEscalao={tournament.escalao || undefined}
               tournamentSex={sexoDaProva(tournament._tabLabel, tournament.escalao, tournament.name)}
-              teeRule={teeRuleFor(tournament.ccode, tournament.tcode)}
+              teeRule={teeRuleFor(tournament.ccode, tournament.tcode, tournament.name, tournament.date)}
             />
           </>;
         if (isDrawTab && customDraw.has(drawRoundNum))
