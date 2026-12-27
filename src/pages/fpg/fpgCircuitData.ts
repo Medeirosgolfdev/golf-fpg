@@ -169,7 +169,9 @@ export function buildClubesEntries(clubes: FPGTournament[]): CircuitEntry[] {
 
 /** Deep-link `/FPG/torneio/{ccode}-{tcode}` → (entrada, escalão) do shell. Um
  *  membro pode ter tcode sintético "A+B" (multi-dia); o URL canónico usa só o
- *  1º tcode, por isso o match parte o "+". Sem `tkey` ou sem match → ambos
+ *  1º tcode, por isso o match parte o "+". O código real da FPG de uma entrada
+ *  provisória (`_tcodeFpg`) também a abre, quando nenhuma tem esse tcode; partilhado
+ *  por dois escalões, abre o primeiro (27/12/2026). Sem `tkey` ou sem match → ambos
  *  `undefined` (o shell aplica o seu default). */
 export function resolveFpgTkey(entries: CircuitEntry[], tkey: string | null | undefined): { id?: string; divKey?: string } {
   if (!tkey) return {};
@@ -183,6 +185,10 @@ export function resolveFpgTkey(entries: CircuitEntry[], tkey: string | null | un
   };
   for (const e of entries) {
     const d = e.divisions?.find(dv => matches(dv.key));
+    if (d) return { id: e.id, divKey: d.key };
+  }
+  for (const e of entries) {
+    const d = e.divisions?.find(({ results: r }) => r?._tcodeFpg && matches(`${r.ccode}-${r._tcodeFpg}`));
     if (d) return { id: e.id, divKey: d.key };
   }
   return {};

@@ -579,7 +579,10 @@ const completude = (t: Tournament) =>
  *    2026; os links do clube DESAPARECIAM assim que saíam os primeiros resultados)
  *  - o mesmo torneio com ccode/tcode diferentes (nome + data + campo iguais) →
  *    UMA entrada, com os jogadores da versão mais completa e as inscrições/draws
- *    de quem os tiver (13/10/2026 — Troféu João Sousa em duplicado)
+ *    de quem os tiver (13/10/2026 — Troféu João Sousa em duplicado). Uma entrada
+ *    provisória e a prova real dela (`_tcodeFpg`) NÃO se juntam aqui, mesmo com o mesmo
+ *    nome: é o `separarPeloTcodeReal` que lhes passa os resultados, sem perder o escalão
+ *    nem o endereço (27/12/2026 — Quinta do Lago U12 e U14)
  *  - sem os drives sem Manuel (vivem na /drive; chegam aqui via admissions)
  */
 export function dedupDisplayTournaments(tournaments: Tournament[], jovensTournaments: Tournament[]): Tournament[] {
@@ -605,11 +608,14 @@ export function dedupDisplayTournaments(tournaments: Tournament[], jovensTournam
       });
     }
   }
+  const provisoriaDe = (a: Tournament, b: Tournament) =>
+    !!a._tcodeFpg && a.ccode === b.ccode && String(a._tcodeFpg) === String(b.tcode) && String(a.tcode) !== String(b.tcode);
   const byIdentity = new Map<string, Tournament>();
   for (const t of dedupMap.values()) {
     const id = `${normTournamentName(t.name)}|${t.date || ""}|${normTournamentName(t.campo || "")}`;
     const ex = byIdentity.get(id);
     if (!ex) { byIdentity.set(id, t); continue; }
+    if (provisoriaDe(t, ex) || provisoriaDe(ex, t)) { byIdentity.set(`${id}|${keyOf(t)}`, t); continue; }
     const [main, other] = roundCount(t) > roundCount(ex) || (t.players?.length ?? 0) > (ex.players?.length ?? 0) ? [t, ex] : [ex, t];
     byIdentity.set(id, {
       ...main,

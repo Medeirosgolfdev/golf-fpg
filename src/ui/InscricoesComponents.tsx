@@ -13,7 +13,6 @@
  *   - buildEventGroups function (genérico, com similarity-split por Jaccard)
  *   - eventNameTokens / jaccardSimilarity helpers
  *   - JovensGroup interface (extends EventGroup)
- *   - ESC_ORDER_JOV constant
  *   - inferEscalao function
  *   - buildJovensGroups function (wrapper sobre buildEventGroups)
  */
@@ -31,6 +30,7 @@ import { AnoEscalaoPill, TrendBadge } from "./AnoEscalaoPill";
 import LoadingState from "./LoadingState";
 import { FLAG, isPtCountry, nomePais } from "../utils/flagUtils";
 import { cachedFetchJson } from "../data/fetchCache";
+import { compareEscalao, escalaoCanon } from "../data/model/escalao";
 import { useJson } from "../hooks/useJson";
 import AdmissionsTab, { type AdmissionsExtraCol } from "./AdmissionsTab";
 import type { FpgAdmissions, FpgAdmissionPlayer } from "../data/nacional2026Loader";
@@ -682,11 +682,8 @@ export function buildEventGroups(
   opts: { jaccardThreshold?: number; mergeEditions?: boolean } = {}
 ): EventGroup[] {
   const threshold = opts.jaccardThreshold ?? 0.5;
-  const escIdx = (esc: string | null | undefined) => {
-    const i = ESC_ORDER_JOV.indexOf(esc || "");
-    return i >= 0 ? i : 99;
-  };
   const getEsc = (t: Tournament) => t.escalao || inferEscalao(t.name || "");
+  const escDaOrdem = (t: Tournament) => escalaoCanon(getEsc(t) ?? /\bU\d{1,2}\b/i.exec(t.name || "")?.[0], "fpg");
 
   // Phase 1: agrupar por date+ccode (mesmo dia, mesmo local)
   const phase1 = new Map<string, Tournament[]>();
@@ -734,7 +731,9 @@ export function buildEventGroups(
   const sortEntries = (entries: Tournament[]) => entries.sort((a, b) => {
     const dCmp = (a.date || "").localeCompare(b.date || "");
     if (dCmp !== 0) return dCmp;
-    return escIdx(getEsc(a)) - escIdx(getEsc(b));
+    // Do mais novo para o mais velho; sem escalão no fim (27/12/2026: antes por uma
+    // lista fixa sem o Sub 21, e um «… - U12» sem `escalao` ia para o fim).
+    return compareEscalao(escDaOrdem(a), escDaOrdem(b));
   });
 
   let groups: EventGroup[] = finalParts.map((entries) => {
@@ -875,8 +874,6 @@ export interface JovensGroup extends EventGroup {
   isRegional: boolean;
   isNacional: boolean;
 }
-
-const ESC_ORDER_JOV = ["Sub 10","Sub 12","Sub 14","Sub 16","Sub 18","Sub 24","Sub 25"];
 
 /** Extrai escalão do nome quando t.escalao é null */
 function inferEscalao(name: string): string | null {
