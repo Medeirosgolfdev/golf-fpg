@@ -1,41 +1,15 @@
 {
-  "generatedAt": "2026-12-26T14:27:31.195Z",
+  "generatedAt": "2026-12-27T14:48:07.192Z",
   "clubes": 121,
-  "erros": 0,
-  "errosDetalhe": [],
+  "erros": 5,
+  "errosDetalhe": [
+    "000: fetch failed",
+    "001: fetch failed",
+    "002: fetch failed",
+    "003: fetch failed",
+    "004: fetch failed"
+  ],
   "torneios": [
-    {
-      "data": "2026-12-26",
-      "ccode": "010",
-      "tcode": "10852",
-      "nome": "Boxing Day Team Scramble",
-      "clube": "Penina, C. G.",
-      "zona": "Algarve"
-    },
-    {
-      "data": "2026-12-26",
-      "ccode": "034",
-      "tcode": "10152",
-      "nome": "Torneio Fundadores CGB",
-      "clube": "Braga",
-      "zona": "Norte"
-    },
-    {
-      "data": "2026-12-26",
-      "ccode": "084",
-      "tcode": "12629",
-      "nome": "Saturday Mixed Competition",
-      "clube": "Levante",
-      "zona": "Algarve"
-    },
-    {
-      "data": "2026-12-26",
-      "ccode": "086",
-      "tcode": "11192",
-      "nome": "3 Clubs & a Putter Stableford (Y) Opens 12 Dec at 3pm, Closes 23 Dec at 12pm",
-      "clube": "Boavista",
-      "zona": "Algarve"
-    },
     {
       "data": "2026-12-27",
       "ccode": "118",
@@ -291,102 +265,6 @@
       "nome": "Pairs betterball Friday 8 January",
       "clube": "Qt V.Sotavento",
       "zona": "Algarve"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10948",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado + 18 H",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10949",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado + 18 S",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10950",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado Sub18 H",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10951",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado Sub18 S",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10952",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado Sub16 H",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10953",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado Sub16 S",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10954",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado Sub14 H",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10955",
-      "nome": "1º Torneio Circuito Portugal Golf_Morgado Sub14 S",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10964",
-      "nome": "1º T.do C. Mid-Amateur & Senior H-Qtª Vale",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10965",
-      "nome": "1º T.do C. Mid-Amateur & Senior S-Qtª Vale",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10966",
-      "nome": "1º Torneio do Circuito Mid-Amateur & Senior H",
-      "clube": "FPG",
-      "zona": "Nacional"
-    },
-    {
-      "data": "2027-01-09",
-      "ccode": "000",
-      "tcode": "10967",
-      "nome": "1º Torneio do Circuito Mid-Amateur & Senior S",
-      "clube": "FPG",
-      "zona": "Nacional"
     },
     {
       "data": "2027-01-09",
@@ -1195,14 +1073,6 @@
       "nome": "Midweek Stableford (Tuesday)",
       "clube": "Penina, C. G.",
       "zona": "Algarve"
-    },
-    {
-      "data": "2027-09-08",
-      "ccode": "000",
-      "tcode": "11033",
-      "nome": "Campeonato Nacional de Clubes Solverde H - Oporto",
-      "clube": "FPG",
-      "zona": "Nacional"
     },
     {
       "data": "2027-09-15",
