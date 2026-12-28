@@ -521,6 +521,8 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
       nome: "GJG Algarve Juniors International 2026", slug: "gjg-algarve-juniors-international-2026-portugal",
       site: { nome: "Quinta do Vale", url: "https://www.quintadovalegolf.com/" },
       docs: [
+        { label: "horários da 1.ª volta (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/startlist_RD1_GJGAlgarveJuniorsInternational2026.pdf", icon: "🕘" },
+        { label: "programa da prova (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/SOE-Algarve-Juniors-International-2026.pdf", icon: "🗓️" },
         { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Info-Sheet-GJG-Algarve-Juniors-International-2026.pdf", icon: "📋" },
         { label: "tees e informação da prova (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info_GJG_Algarve-Juniors-International_2026.pdf", icon: "📐" },
         { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/QDV-GJG-Algarve-Juniors-International-2026.pdf", icon: "🏨" },
@@ -534,6 +536,7 @@ export const FEATURED_TOURNAMENTS: FeaturedTournament[] = [
       nome: "GJG Algarve Season Opener 2027", slug: "gjg-algarve-season-opener-2027-portugal",
       site: { nome: "Quinta da Ria e Quinta de Cima", url: "https://www.quintadaria.com/" },
       docs: [
+        { label: "programa da prova (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/SOE-algarve-seaosn-opener-2027.pdf", icon: "🗓️" },
         { label: "info sheet / Termos (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Info-sheet-Algarve_Season_Opener_2027.pdf", icon: "📋" },
         { label: "tees e informação da prova (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/Tournament_Info_GJG_Algarve_Season_Opener_2027.pdf", icon: "📐" },
         { label: "hotel e pacotes (PDF)", url: "https://globaljuniorgolflive.com/wp-content/uploads/QDC-GJG-Algarve-Season-Opener-2027.pdf", icon: "🏨" },
