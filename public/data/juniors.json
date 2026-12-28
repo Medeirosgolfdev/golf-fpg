@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:01:56.841Z",
+  "generatedAt": "2026-12-28T19:16:57.247Z",
   "juniors": [
     {
       "id": "u391389",
@@ -39522,7 +39522,7 @@
       "canonicalName": "Mark Mercer",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -39531,7 +39531,13 @@
         "uskids": {
           "memberId": "502405",
           "ageGroupCurrent": "Boys 12-14"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-217476"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-2473",
@@ -39660,15 +39666,18 @@
         "uskids-20878",
         "uskids-20879",
         "uskids-20895",
-        "uskids-21222"
+        "uskids-21222",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:502405"
+          "uskids:502405",
+          "hjgt:hjgt-217476"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "hjgt"
         ]
       }
     },
@@ -40350,7 +40359,7 @@
       "canonicalName": "Albert Costello III",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -40359,7 +40368,13 @@
         "uskids": {
           "memberId": "502751",
           "ageGroupCurrent": "Boys 15-18"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-255909"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-3258",
@@ -40427,15 +40442,18 @@
         "uskids-19816",
         "uskids-20779",
         "uskids-22232",
-        "uskids-23365"
+        "uskids-23365",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:502751"
+          "uskids:502751",
+          "hjgt:hjgt-255909"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "hjgt"
         ]
       }
     },
@@ -198414,6 +198432,10 @@
           {
             "sourceId": "uaworlds",
             "key": "uaworlds-12904422548552318062"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-274014"
           }
         ]
       },
@@ -198451,7 +198473,8 @@
         "uaworlds-uaworlds_2023",
         "uaworlds-uaworlds_2024",
         "uaworlds-uaworlds_2025",
-        "uaworlds-uaworlds_2026"
+        "uaworlds-uaworlds_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -198464,7 +198487,8 @@
           "uaworlds:uaworlds-9736169493314436564",
           "uaworlds:uaworlds-10791132713998908655",
           "uaworlds:uaworlds-11851528933088460226",
-          "uaworlds:uaworlds-12904422548552318062"
+          "uaworlds:uaworlds-12904422548552318062",
+          "hjgt:hjgt-274014"
         ],
         "mergedFromSources": [
           "uskids",
@@ -198472,7 +198496,8 @@
           "doral",
           "fm",
           "fsga",
-          "uaworlds"
+          "uaworlds",
+          "hjgt"
         ]
       }
     },
@@ -200195,7 +200220,7 @@
       "canonicalName": "Logan Stoney",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -200213,6 +200238,10 @@
           {
             "sourceId": "fm",
             "key": "fm-11770939361250523599"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-245140"
           }
         ]
       },
@@ -200321,18 +200350,21 @@
         "uskids-21913",
         "uskids-23795",
         "fm-ftm_fm_2024",
-        "fm-ftm_fm_2025"
+        "fm-ftm_fm_2025",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:544398",
           "fm:fm-10735288800046495957",
-          "fm:fm-11770939361250523599"
+          "fm:fm-11770939361250523599",
+          "hjgt:hjgt-245140"
         ],
         "mergedFromSources": [
           "uskids",
-          "fm"
+          "fm",
+          "hjgt"
         ]
       }
     },
@@ -260915,6 +260947,10 @@
           {
             "sourceId": "uaworlds",
             "key": "uaworlds-12904422548552318081"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-302778"
           }
         ]
       },
@@ -261010,7 +261046,8 @@
         "uskids-23509",
         "uaworlds-uaworlds_2024",
         "uaworlds-uaworlds_2025",
-        "uaworlds-uaworlds_2026"
+        "uaworlds-uaworlds_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -261018,11 +261055,13 @@
           "uskids:557615",
           "uaworlds:uaworlds-10791132713864690826",
           "uaworlds:uaworlds-11851591820435815573",
-          "uaworlds:uaworlds-12904422548552318081"
+          "uaworlds:uaworlds-12904422548552318081",
+          "hjgt:hjgt-302778"
         ],
         "mergedFromSources": [
           "uskids",
-          "uaworlds"
+          "uaworlds",
+          "hjgt"
         ]
       }
     },
@@ -296253,7 +296292,7 @@
       "canonicalName": "Liam Epstein",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -296262,7 +296301,13 @@
         "uskids": {
           "memberId": "564589",
           "ageGroupCurrent": "Boys 15-18"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-313849"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-10486",
@@ -296278,15 +296323,18 @@
         "uskids-19006",
         "uskids-19699",
         "uskids-22469",
-        "uskids-19499"
+        "uskids-19499",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:564589"
+          "uskids:564589",
+          "hjgt:hjgt-313849"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "hjgt"
         ]
       }
     },
@@ -412972,6 +413020,10 @@
           {
             "sourceId": "uaworlds",
             "key": "uaworlds-12904450419937279478"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-287079"
           }
         ]
       },
@@ -413144,18 +413196,21 @@
         "uskids-23790",
         "uskids-23670",
         "uaworlds-uaworlds_2025",
-        "uaworlds-uaworlds_2026"
+        "uaworlds-uaworlds_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:589541",
           "uaworlds:uaworlds-11851528933189123578",
-          "uaworlds:uaworlds-12904450419937279478"
+          "uaworlds:uaworlds-12904450419937279478",
+          "hjgt:hjgt-287079"
         ],
         "mergedFromSources": [
           "uskids",
-          "uaworlds"
+          "uaworlds",
+          "hjgt"
         ]
       }
     },
@@ -449175,6 +449230,10 @@
             "key": "doral-2173605225"
           },
           {
+            "sourceId": "hjgt",
+            "key": "hjgt-356582"
+          },
+          {
             "sourceId": "egr",
             "key": "luigi conconi|IT"
           }
@@ -449215,6 +449274,7 @@
         "fig-a44d3752-9ace-ef11-b8e8-6045bd98046e",
         "fig-f6032987-98ce-ef11-b8e8-6045bd98046e",
         "doral-ftm_doral_2025",
+        "hjgt-hjgt1_2026",
         "egr-egr11989",
         "egr-egr11961",
         "egr-egr11937",
@@ -449295,12 +449355,14 @@
           "uskids:597237",
           "fig:dbb175ef-939f-eb11-90c3-000d3ab5d402",
           "doral:doral-2173605225",
+          "hjgt:hjgt-356582",
           "egr:luigi conconi|IT"
         ],
         "mergedFromSources": [
           "uskids",
           "fig",
           "doral",
+          "hjgt",
           "egr"
         ]
       }
@@ -449330,6 +449392,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2173559379"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-356583"
           },
           {
             "sourceId": "egr",
@@ -449383,7 +449449,8 @@
         "uskids-23534",
         "fig-a5dba1c5-40f8-f011-8406-00224885d333",
         "fig-6ef43695-bfef-f011-8406-7ced8d5cadb4",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "hjgt-hjgt1_2026"
       ],
       "hcpHistory": [
         {
@@ -449405,12 +449472,14 @@
           "uskids:597238",
           "fig:1fed64ff-33f2-ed11-8849-6045bd8f124f",
           "doral:doral-2173559379",
+          "hjgt:hjgt-356583",
           "egr:ludovico conconi|IT"
         ],
         "mergedFromSources": [
           "uskids",
           "fig",
           "doral",
+          "hjgt",
           "egr"
         ]
       }
@@ -450003,7 +450072,7 @@
       "canonicalName": "Richard Taylor",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -450012,19 +450081,28 @@
         "uskids": {
           "memberId": "597597",
           "ageGroupCurrent": "Boys 14"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-284022"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-21131",
-        "uskids-21510"
+        "uskids-21510",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:597597"
+          "uskids:597597",
+          "hjgt:hjgt-284022"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "hjgt"
         ]
       }
     },
@@ -456818,6 +456896,10 @@
           {
             "sourceId": "uaworlds",
             "key": "uaworlds-12904457829896715478"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-308183"
           }
         ]
       },
@@ -456875,7 +456957,8 @@
         "uaworlds-uaworlds_2023",
         "uaworlds-uaworlds_2024",
         "uaworlds-uaworlds_2025",
-        "uaworlds-uaworlds_2026"
+        "uaworlds-uaworlds_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -456888,13 +456971,15 @@
           "uaworlds:uaworlds-9729660174460812452",
           "uaworlds:uaworlds-10791065871993306577",
           "uaworlds:uaworlds-11848199235868589511",
-          "uaworlds:uaworlds-12904457829896715478"
+          "uaworlds:uaworlds-12904457829896715478",
+          "hjgt:hjgt-308183"
         ],
         "mergedFromSources": [
           "uskids",
           "doral",
           "uajt",
-          "uaworlds"
+          "uaworlds",
+          "hjgt"
         ]
       }
     },
@@ -460317,6 +460402,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "hjgt",
+            "key": "hjgt-278166"
+          },
+          {
             "sourceId": "optimist",
             "key": "optimist-11843129904860269091"
           }
@@ -460393,16 +460482,19 @@
         "uskids-23442",
         "uskids-23443",
         "uskids-23670",
+        "hjgt-hjgt1_2026",
         "optimist-optimist1_2025"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:601377",
+          "hjgt:hjgt-278166",
           "optimist:optimist-11843129904860269091"
         ],
         "mergedFromSources": [
           "uskids",
+          "hjgt",
           "optimist"
         ]
       }
@@ -469454,6 +469546,10 @@
           {
             "sourceId": "uajt",
             "key": "uajt-10894662792825044259"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-312723"
           }
         ]
       },
@@ -469587,19 +469683,22 @@
         "uskids-21914",
         "uskids-23670",
         "fm-ftm_fm_2025",
-        "uajt-uajt_2024"
+        "uajt-uajt_2024",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:605001",
           "fm:fm-11770294036676491638",
-          "uajt:uajt-10894662792825044259"
+          "uajt:uajt-10894662792825044259",
+          "hjgt:hjgt-312723"
         ],
         "mergedFromSources": [
           "uskids",
           "fm",
-          "uajt"
+          "uajt",
+          "hjgt"
         ]
       }
     },
@@ -473108,7 +473207,7 @@
         "Gleb Ponomarev"
       ],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "RU",
       "country": "RU",
       "region": null,
@@ -473122,6 +473221,10 @@
           {
             "sourceId": "wjgc",
             "key": "gleb ponomarev|"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-331066"
           }
         ]
       },
@@ -473137,17 +473240,20 @@
         "uskids-20780",
         "wjgc-brjgt251_boys_12-13",
         "wjgc-brjgt2537_boys_14-15",
+        "hjgt-hjgt1_2026",
         "wagr-265980"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:605957",
-          "wjgc:gleb ponomarev|"
+          "wjgc:gleb ponomarev|",
+          "hjgt:hjgt-331066"
         ],
         "mergedFromSources": [
           "uskids",
-          "wjgc"
+          "wjgc",
+          "hjgt"
         ]
       }
     },
@@ -480627,6 +480733,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "hjgt",
+            "key": "hjgt-314506"
+          },
+          {
             "sourceId": "optimist",
             "key": "optimist-12901361293365119611"
           }
@@ -480708,16 +480818,19 @@
         "uskids-22600",
         "uskids-22601",
         "uskids-23670",
+        "hjgt-hjgt1_2026",
         "optimist-optimist1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:608001",
+          "hjgt:hjgt-314506",
           "optimist:optimist-12901361293365119611"
         ],
         "mergedFromSources": [
           "uskids",
+          "hjgt",
           "optimist"
         ]
       }
@@ -523206,10 +523319,6 @@
       "sex": "M",
       "nationality": "KR",
       "country": "KR",
-      "countries": [
-        "KR",
-        "US"
-      ],
       "region": null,
       "club": null,
       "sources": {
@@ -523221,6 +523330,10 @@
           {
             "sourceId": "uaworlds",
             "key": "uaworlds-12904457830030933281"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-330889"
           }
         ]
       },
@@ -523248,17 +523361,20 @@
         "uskids-23105",
         "uskids-23102",
         "uskids-23670",
-        "uaworlds-uaworlds_2026"
+        "uaworlds-uaworlds_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:627422",
-          "uaworlds:uaworlds-12904457830030933281"
+          "uaworlds:uaworlds-12904457830030933281",
+          "hjgt:hjgt-330889"
         ],
         "mergedFromSources": [
           "uskids",
-          "uaworlds"
+          "uaworlds",
+          "hjgt"
         ]
       }
     },
@@ -539573,7 +539689,7 @@
       "canonicalName": "Channing White",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -539582,7 +539698,13 @@
         "uskids": {
           "memberId": "639698",
           "ageGroupCurrent": "Boys 12"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-332099"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-21613",
@@ -539611,15 +539733,18 @@
         "uskids-22490",
         "uskids-23106",
         "uskids-23107",
-        "uskids-23110"
+        "uskids-23110",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:639698"
+          "uskids:639698",
+          "hjgt:hjgt-332099"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "hjgt"
         ]
       }
     },
@@ -1919008,6 +1919133,10 @@
       "sex": "M",
       "nationality": "US",
       "country": "US",
+      "countries": [
+        "US",
+        "KR"
+      ],
       "region": null,
       "club": null,
       "sources": {
@@ -1934749,6 +1934878,10 @@
       "sex": "M",
       "nationality": "US",
       "country": "US",
+      "countries": [
+        "US",
+        "KR"
+      ],
       "region": null,
       "club": null,
       "sources": {
@@ -2009093,7 +2009226,7 @@
       "canonicalName": "Jeffrey Lukatsky",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -2009107,21 +2009240,28 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304447"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-253263"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
           "doral:doral-1594941732",
-          "doral:doral-2174304447"
+          "doral:doral-2174304447",
+          "hjgt:hjgt-253263"
         ],
         "mergedFromSources": [
-          "doral"
+          "doral",
+          "hjgt"
         ]
       }
     },
@@ -2009317,6 +2009457,10 @@
             "key": "doral-1594941726"
           },
           {
+            "sourceId": "hjgt",
+            "key": "hjgt-320760"
+          },
+          {
             "sourceId": "optimist",
             "key": "optimist-10787869870730021625"
           },
@@ -2009328,6 +2009472,7 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
+        "hjgt-hjgt1_2026",
         "optimist-optimist1_2024",
         "optimist-optimist1_2025"
       ],
@@ -2009335,11 +2009480,13 @@
         "confidence": "probable",
         "evidence": [
           "doral:doral-1594941726",
+          "hjgt:hjgt-320760",
           "optimist:optimist-10787869870730021625",
           "optimist:optimist-11843130501827168848"
         ],
         "mergedFromSources": [
           "doral",
+          "hjgt",
           "optimist"
         ]
       }
@@ -2019479,8 +2019626,8 @@
       "aliases": [],
       "dob": null,
       "sex": null,
-      "nationality": null,
-      "country": null,
+      "nationality": "KR",
+      "country": "KR",
       "region": null,
       "club": null,
       "sources": {
@@ -2021422,7 +2021569,7 @@
       "canonicalName": "Aubrey Molaison",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "F",
       "nationality": "US",
       "country": "US",
       "region": null,
@@ -2021432,19 +2021579,26 @@
           {
             "sourceId": "doral",
             "key": "doral-1875208859"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-243700"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2024"
+        "doral-ftm_doral_2024",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
-          "doral:doral-1875208859"
+          "doral:doral-1875208859",
+          "hjgt:hjgt-243700"
         ],
         "mergedFromSources": [
-          "doral"
+          "doral",
+          "hjgt"
         ]
       }
     },
@@ -2023265,7 +2023419,7 @@
       "canonicalName": "Cooper Eisen",
       "aliases": [],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "CA",
       "country": "CA",
       "region": null,
@@ -2023279,22 +2023433,29 @@
           {
             "sourceId": "fm",
             "key": "fm-12843476098394109955"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-279744"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
-        "fm-ftm_fm_2026"
+        "fm-ftm_fm_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
         "confidence": "probable",
         "evidence": [
           "doral:doral-2174304467",
-          "fm:fm-12843476098394109955"
+          "fm:fm-12843476098394109955",
+          "hjgt:hjgt-279744"
         ],
         "mergedFromSources": [
           "doral",
-          "fm"
+          "fm",
+          "hjgt"
         ]
       }
     },
@@ -2133092,6 +2133253,10 @@
             "key": "faldo-13063186692515598148"
           },
           {
+            "sourceId": "hjgt",
+            "key": "hjgt-278427"
+          },
+          {
             "sourceId": "egr",
             "key": "lukas vandervennet|BE"
           },
@@ -2133144,6 +2133309,7 @@
       "tournamentIds": [
         "england-england_mcgregor-trophy-2026",
         "faldo-faldo10_2026",
+        "hjgt-hjgt1_2026",
         "egr-egr8836",
         "egr-egr8830",
         "egr-egr9910",
@@ -2133246,6 +2133412,7 @@
         "evidence": [
           "england:lukas vandervennet|BE",
           "faldo:faldo-13063186692515598148",
+          "hjgt:hjgt-278427",
           "egr:lukas vandervennet|BE",
           "rbgf:rbgf-gb40666849",
           "rbgf:rbgf-gb43308863",
@@ -2133263,6 +2133430,7 @@
         "mergedFromSources": [
           "england",
           "faldo",
+          "hjgt",
           "egr",
           "rbgf",
           "scottishgolf"
@@ -2235963,6 +2236131,10 @@
             "key": "Axel_Klint"
           },
           {
+            "sourceId": "hjgt",
+            "key": "hjgt-279816"
+          },
+          {
             "sourceId": "sgf",
             "key": "sgf-gb44542630"
           },
@@ -2235978,6 +2236150,7 @@
       },
       "tournamentIds": [
         "gjgl-junior-fream-challenge-2026-finland",
+        "hjgt-hjgt1_2026",
         "sgf-5180889",
         "sgf-5261859",
         "sgf-5403951"
@@ -2236012,6 +2236185,7 @@
         "confidence": "strong",
         "evidence": [
           "gjgl:Axel_Klint",
+          "hjgt:hjgt-279816",
           "sgf:sgf-gb44542630",
           "sgf:sgf-gb45512043",
           "sgf:sgf-gb49898585",
@@ -2236019,6 +2236193,7 @@
         ],
         "mergedFromSources": [
           "gjgl",
+          "hjgt",
           "sgf"
         ]
       }
@@ -2265945,19 +2266120,26 @@
           {
             "sourceId": "uajt",
             "key": "uajt-10719128893521952139"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-321449"
           }
         ]
       },
       "tournamentIds": [
-        "uajt-uajt_2024"
+        "uajt-uajt_2024",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
-          "uajt:uajt-10719128893521952139"
+          "uajt:uajt-10719128893521952139",
+          "hjgt:hjgt-321449"
         ],
         "mergedFromSources": [
-          "uajt"
+          "uajt",
+          "hjgt"
         ]
       }
     },
@@ -2282685,19 +2282867,26 @@
           {
             "sourceId": "uajt",
             "key": "uajt-12843082121010510868"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-304494"
           }
         ]
       },
       "tournamentIds": [
-        "uajt-uajt_2026"
+        "uajt-uajt_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
-          "uajt:uajt-12843082121010510868"
+          "uajt:uajt-12843082121010510868",
+          "hjgt:hjgt-304494"
         ],
         "mergedFromSources": [
-          "uajt"
+          "uajt",
+          "hjgt"
         ]
       }
     },
@@ -2284456,19 +2284645,26 @@
           {
             "sourceId": "uajt",
             "key": "uajt-12843133802385538090"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-354198"
           }
         ]
       },
       "tournamentIds": [
-        "uajt-uajt_2026"
+        "uajt-uajt_2026",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
-          "uajt:uajt-12843133802385538090"
+          "uajt:uajt-12843133802385538090",
+          "hjgt:hjgt-354198"
         ],
         "mergedFromSources": [
-          "uajt"
+          "uajt",
+          "hjgt"
         ]
       }
     },
@@ -2296881,19 +2297077,26 @@
           {
             "sourceId": "uaworlds",
             "key": "uaworlds-10791132713898245274"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-314883"
           }
         ]
       },
       "tournamentIds": [
-        "uaworlds-uaworlds_2024"
+        "uaworlds-uaworlds_2024",
+        "hjgt-hjgt1_2026"
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
-          "uaworlds:uaworlds-10791132713898245274"
+          "uaworlds:uaworlds-10791132713898245274",
+          "hjgt:hjgt-314883"
         ],
         "mergedFromSources": [
-          "uaworlds"
+          "uaworlds",
+          "hjgt"
         ]
       }
     },
@@ -2297743,8 +2297946,8 @@
       "aliases": [],
       "dob": null,
       "sex": "M",
-      "nationality": "US",
-      "country": "US",
+      "nationality": "KR",
+      "country": "KR",
       "region": null,
       "club": null,
       "sources": {
@@ -2298589,6 +2298792,10 @@
       "sex": "M",
       "nationality": "PR",
       "country": "PR",
+      "countries": [
+        "PR",
+        "US"
+      ],
       "region": null,
       "club": null,
       "sources": {
@@ -2298596,6 +2298803,10 @@
           {
             "sourceId": "uaworlds",
             "key": "uaworlds-10791074793546349975"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-251896"
           },
           {
             "sourceId": "optimist",
@@ -2298617,6 +2298828,7 @@
       },
       "tournamentIds": [
         "uaworlds-uaworlds_2024",
+        "hjgt-hjgt1_2026",
         "optimist-optimist2_2024",
         "optimist-optimist3_2025"
       ],
@@ -2298624,6 +2298836,7 @@
         "confidence": "probable",
         "evidence": [
           "uaworlds:uaworlds-10791074793546349975",
+          "hjgt:hjgt-251896",
           "optimist:optimist-10802253347441117879",
           "optimist:optimist-10802253061356030965",
           "optimist:optimist-11872286935466674688",
@@ -2298631,6 +2298844,7 @@
         ],
         "mergedFromSources": [
           "uaworlds",
+          "hjgt",
           "optimist"
         ]
       }
@@ -2308579,8 +2308793,8 @@
       "aliases": [],
       "dob": null,
       "sex": "F",
-      "nationality": "US",
-      "country": "US",
+      "nationality": "KR",
+      "country": "KR",
       "region": null,
       "club": null,
       "sources": {
@@ -2357620,6 +2357834,2492 @@
       }
     },
     {
+      "id": "x04793ba427",
+      "canonicalName": "Blake Gavin",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-353923"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-353923"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xadd4d356f8",
+      "canonicalName": "Jake Feiner",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-310804"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-310804"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xbbe019eafd",
+      "canonicalName": "Reid Monterosso",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-302001"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-302001"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xa711dee0b6",
+      "canonicalName": "Jack Bell",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-145330"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-145330"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xdbc415a17b",
+      "canonicalName": "Tyler Goldsmith",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-271796"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-12930394977074187043"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-12930394274914142760"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026",
+        "optimist-optimist3_2026"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "hjgt:hjgt-271796",
+          "optimist:optimist-12930394977074187043",
+          "optimist:optimist-12930394274914142760"
+        ],
+        "mergedFromSources": [
+          "hjgt",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x84abeae7f8",
+      "canonicalName": "Jesse Shurman",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-323841"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-323841"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x46e5683b70",
+      "canonicalName": "Mason Bankston",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-335732"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-335732"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xde36c40700",
+      "canonicalName": "Bryan Cao",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-261465"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-261465"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xaa8eaf16b7",
+      "canonicalName": "Landon Brown",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-353243"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-353243"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xc1221c878a",
+      "canonicalName": "Griffin Lyell",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-317717"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-317717"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xc91ddf5aa7",
+      "canonicalName": "Teddy McGarry",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-310357"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-310357"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x8ab3b559eb",
+      "canonicalName": "Talmage Cannon",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-319030"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-319030"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xd3f132c1b2",
+      "canonicalName": "Vyom Shukla",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-237088"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-237088"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xa67fb79fff",
+      "canonicalName": "Aarav Srivastava",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-334416"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-334416"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xa4d07bd48e",
+      "canonicalName": "Roshan Vyas",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-330225"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-330225"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x0ba62c08b0",
+      "canonicalName": "Jake Lobel",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-269636"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-269636"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x47a77968bc",
+      "canonicalName": "Graham Morgan",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-279666"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-279666"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x0e4960d8ab",
+      "canonicalName": "Ryan Steinberg",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-305953"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-305953"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x6e0d7b9288",
+      "canonicalName": "Nicholas DiMedio",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-357564"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-357564"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x54ef1e933d",
+      "canonicalName": "Jack Brouillard",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-333042"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-333042"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xf744d357ca",
+      "canonicalName": "Brady Goldstein",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-292294"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-292294"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xf40574f088",
+      "canonicalName": "Krishna Sulibhavi",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-343765"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-343765"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x409bd298c5",
+      "canonicalName": "Krish Kadam",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-295608"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-295608"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xfc0baab2a3",
+      "canonicalName": "Tim Hogan",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-302754"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-302754"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x890aa58b42",
+      "canonicalName": "Lorenzo Villegas",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "CO",
+      "country": "CO",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-58952"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-58952"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x01283bcd01",
+      "canonicalName": "Anthony Choi",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-328751"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-328751"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x546452da00",
+      "canonicalName": "Blake Eckenrode",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-355402"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-355402"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x8442c0e5ef",
+      "canonicalName": "Kolton Bertram",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-357561"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-357561"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xc0d60ce542",
+      "canonicalName": "Jake Mondre",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-308524"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-308524"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x8dd1d6a58a",
+      "canonicalName": "Luke McGonagle",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-345732"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-345732"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xccadf997a1",
+      "canonicalName": "Luke Schneider",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-331336"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-331336"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xfa9837115f",
+      "canonicalName": "Andrew Gunn",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-322022"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-322022"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xea88ba9f68",
+      "canonicalName": "Harrison Livingston",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-270007"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-270007"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x188d6f54c2",
+      "canonicalName": "Leo Cha",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-289345"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-289345"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x58184e5102",
+      "canonicalName": "Chase Rebore",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-288596"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-288596"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xfba1519ddf",
+      "canonicalName": "Rishabh Sulibhavi",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-343766"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-343766"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x138de4bfcf",
+      "canonicalName": "Luke Reeves",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-355524"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-355524"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x413f8b3e20",
+      "canonicalName": "Garin Standridge",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-351749"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-351749"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x75b0e65f2e",
+      "canonicalName": "Helmut Dang",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-252928"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-252928"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x6d31545847",
+      "canonicalName": "Michael Skolnick",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-314568"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-314568"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x3b4624da83",
+      "canonicalName": "Cyrus Ahmad",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-323017"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-323017"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x3c1369c882",
+      "canonicalName": "Matthew Freedland",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-243566"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-243566"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xa13690da56",
+      "canonicalName": "Jordan Shapiro",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-340896"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-340896"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xe41212bde9",
+      "canonicalName": "Alexander Shapira",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-318995"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-318995"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x195e733db5",
+      "canonicalName": "Leyton Goffena",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-332363"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-332363"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x86a0af3d3e",
+      "canonicalName": "Viktor Bastasich",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-327945"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-327945"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xf8eb14821c",
+      "canonicalName": "Palmer Arnett",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-340673"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-340673"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xc40850ab5c",
+      "canonicalName": "Haohang Wu",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-278168"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-11843130501860723295"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026",
+        "optimist-optimist1_2025"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "hjgt:hjgt-278168",
+          "optimist:optimist-11843130501860723295"
+        ],
+        "mergedFromSources": [
+          "hjgt",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x6145e5f337",
+      "canonicalName": "Giorgio Taddei",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-310974"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-310974"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x07273e91b0",
+      "canonicalName": "Jacob Davis",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-194280"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-194280"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xf4301c71a0",
+      "canonicalName": "Ryan Wolfe",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-356094"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-356094"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xdd6437098e",
+      "canonicalName": "Benjamin Lear",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-334865"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-334865"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x7db1c3d0a5",
+      "canonicalName": "Paul Sutton Amrich",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-295095"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-295095"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xc761447a60",
+      "canonicalName": "Aiden Xinyu Lin",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "SG",
+      "country": "SG",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-299033"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-299033"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x849d6ef8a8",
+      "canonicalName": "Leo Epstein",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-346182"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-346182"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x0bc9b7defc",
+      "canonicalName": "James McCabe",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-256823"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-256823"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x8cd2fc37b6",
+      "canonicalName": "Grayson Lorz",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-282109"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-282109"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x1e898d599c",
+      "canonicalName": "Sam Choi",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-328857"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-328857"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xb760d295cd",
+      "canonicalName": "Rory Berg",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-326094"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-326094"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x063b18cfff",
+      "canonicalName": "Jack Basinski",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-345063"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-345063"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x8c1dc081ee",
+      "canonicalName": "Mathieu Seguin",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-357281"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-357281"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xc54c9cb3f3",
+      "canonicalName": "Jamie Cahn",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-357238"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-357238"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xe56b664ad7",
+      "canonicalName": "Neo Spoofhjelm Andersson",
+      "aliases": [],
+      "dob": "2013-07-09",
+      "sex": "M",
+      "nationality": "SE",
+      "country": "SE",
+      "region": null,
+      "club": "Roslagens Golfklubb Norrtälje",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-352204"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-11-23",
+          "hcpExact": 12.6,
+          "source": "entry-list",
+          "label": "Svenska Juniortouren Vinter #1 — inscritos (SGF, HCP de 23/11/2026)",
+          "fonte": "SGF"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-352204",
+          "dob:2013-07-09"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xa4062b10ad",
+      "canonicalName": "Hudson McCloskey",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-355003"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-355003"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xca5639f191",
+      "canonicalName": "Blake Shurman",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-323842"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-323842"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x73ea4fab31",
+      "canonicalName": "Jeffrey Lemelman",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-353136"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-353136"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xf03911709f",
+      "canonicalName": "Marcus Ahmad",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-335893"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-335893"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x3c290f34bf",
+      "canonicalName": "Nelly Adjaoud",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-317325"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-9726043051251502008"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026",
+        "optimist-optimist1_2023"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "hjgt:hjgt-317325",
+          "optimist:optimist-9726043051251502008"
+        ],
+        "mergedFromSources": [
+          "hjgt",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x6d965bf013",
+      "canonicalName": "Avin Schumacher",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-328721"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-328721"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x959d50285b",
+      "canonicalName": "Kiara Wilson",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "BB",
+      "country": "BB",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-320811"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-9726043051217947563"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-10802254065069755317"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-11900571112553089863"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-12930396176510913457"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026",
+        "optimist-optimist1_2023",
+        "optimist-optimist2_2024",
+        "optimist-optimist2_2025",
+        "optimist-optimist3_2026"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "hjgt:hjgt-320811",
+          "optimist:optimist-9726043051217947563",
+          "optimist:optimist-10802254065069755317",
+          "optimist:optimist-11900571112553089863",
+          "optimist:optimist-12930396176510913457"
+        ],
+        "mergedFromSources": [
+          "hjgt",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x7f3d488f0a",
+      "canonicalName": "Sophia Orzechowski",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-336949"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-336949"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xe9f07acd4e",
+      "canonicalName": "Grace Kim",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-330397"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-330397"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x3aafc5c64b",
+      "canonicalName": "Aerin Ryan",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-355361"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-355361"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x514c430d27",
+      "canonicalName": "Josephine Groves",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-335356"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-335356"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xd1d530eeea",
+      "canonicalName": "Annabelle Feldman",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-336197"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-336197"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "xa26e9429ee",
+      "canonicalName": "Mila Heister",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-339126"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-12901361992572373764"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026",
+        "optimist-optimist1_2026"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "hjgt:hjgt-339126",
+          "optimist:optimist-12901361992572373764"
+        ],
+        "mergedFromSources": [
+          "hjgt",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x7cce7a79bc",
+      "canonicalName": "Catherine Crain",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-300602"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-300602"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
+      "id": "x382c72504c",
+      "canonicalName": "Bridget Wilk",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-353112"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "hjgt-hjgt1_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "hjgt:hjgt-353112"
+        ],
+        "mergedFromSources": [
+          "hjgt"
+        ]
+      }
+    },
+    {
       "id": "x19f93eabd9",
       "canonicalName": "Leonidas Joseph",
       "aliases": [],
@@ -2379256,8 +2381956,8 @@
       "aliases": [],
       "dob": null,
       "sex": "M",
-      "nationality": null,
-      "country": null,
+      "nationality": "KR",
+      "country": "KR",
       "region": null,
       "club": null,
       "sources": {
@@ -2958675,37 +2961375,6 @@
       }
     },
     {
-      "id": "x3c290f34bf",
-      "canonicalName": "Nelly Adjaoud",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "CA",
-      "country": "CA",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "optimist",
-            "key": "optimist-9726043051251502008"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "optimist-optimist1_2023"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "optimist:optimist-9726043051251502008"
-        ],
-        "mergedFromSources": [
-          "optimist"
-        ]
-      }
-    },
-    {
       "id": "x04dbd138aa",
       "canonicalName": "Aubrey Gonzales",
       "aliases": [],
@@ -2958798,55 +2961467,6 @@
         "confidence": "strong",
         "evidence": [
           "optimist:optimist-9726043051251502009"
-        ],
-        "mergedFromSources": [
-          "optimist"
-        ]
-      }
-    },
-    {
-      "id": "x959d50285b",
-      "canonicalName": "Kiara Wilson",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "BB",
-      "country": "BB",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "optimist",
-            "key": "optimist-9726043051217947563"
-          },
-          {
-            "sourceId": "optimist",
-            "key": "optimist-10802254065069755317"
-          },
-          {
-            "sourceId": "optimist",
-            "key": "optimist-11900571112553089863"
-          },
-          {
-            "sourceId": "optimist",
-            "key": "optimist-12930396176510913457"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "optimist-optimist1_2023",
-        "optimist-optimist2_2024",
-        "optimist-optimist2_2025",
-        "optimist-optimist3_2026"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "optimist:optimist-9726043051217947563",
-          "optimist:optimist-10802254065069755317",
-          "optimist:optimist-11900571112553089863",
-          "optimist:optimist-12930396176510913457"
         ],
         "mergedFromSources": [
           "optimist"
@@ -2963531,37 +2966151,6 @@
       }
     },
     {
-      "id": "xc40850ab5c",
-      "canonicalName": "Haohang Wu",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "optimist",
-            "key": "optimist-11843130501860723295"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "optimist-optimist1_2025"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "optimist:optimist-11843130501860723295"
-        ],
-        "mergedFromSources": [
-          "optimist"
-        ]
-      }
-    },
-    {
       "id": "x4bd3e11917",
       "canonicalName": "Sage Livingston",
       "aliases": [],
@@ -2966773,37 +2969362,6 @@
         "confidence": "strong",
         "evidence": [
           "optimist:optimist-12901361992505264886"
-        ],
-        "mergedFromSources": [
-          "optimist"
-        ]
-      }
-    },
-    {
-      "id": "xa26e9429ee",
-      "canonicalName": "Mila Heister",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "optimist",
-            "key": "optimist-12901361992572373764"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "optimist-optimist1_2026"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "optimist:optimist-12901361992572373764"
         ],
         "mergedFromSources": [
           "optimist"
@@ -2998440,42 +3000998,6 @@
         "evidence": [
           "optimist:optimist-12930394977074187034",
           "optimist:optimist-12930394274947697222"
-        ],
-        "mergedFromSources": [
-          "optimist"
-        ]
-      }
-    },
-    {
-      "id": "xdbc415a17b",
-      "canonicalName": "Tyler Goldsmith",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "CA",
-      "country": "CA",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "optimist",
-            "key": "optimist-12930394977074187043"
-          },
-          {
-            "sourceId": "optimist",
-            "key": "optimist-12930394274914142760"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "optimist-optimist3_2026"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "optimist:optimist-12930394977074187043",
-          "optimist:optimist-12930394274914142760"
         ],
         "mergedFromSources": [
           "optimist"
@@ -3124208,16 +3126730,16 @@
     }
   ],
   "stats": {
-    "total": 44074,
-    "droppedNoTourn": 36101,
-    "strong": 37518,
-    "probable": 6556,
+    "total": 44147,
+    "droppedNoTourn": 36105,
+    "strong": 37580,
+    "probable": 6567,
     "manual": 0,
-    "strongMerges": 20090,
-    "probableMerges": 24825,
-    "manualMerges": 785,
-    "collisionMerges": 273,
-    "collisionSplits": 93,
+    "strongMerges": 20092,
+    "probableMerges": 24855,
+    "manualMerges": 784,
+    "collisionMerges": 274,
+    "collisionSplits": 94,
     "vetosEgr": 136
   }
 }
