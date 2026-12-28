@@ -130,10 +130,11 @@ export function jogadorIn(j: JogadorAoVivo, i: number, chave: string): IntlPlaye
 /** A nota por cima do detalhe: de onde vêm, a que horas se leram e que são provisórios. */
 export function notaAoVivo(p: ProvaAoVivo): string {
   const golfbox = /golfbox/i.test(p.fonte);
-  const fonte = golfbox ? "do GolfBox" : "do live scoring da FPG";
+  const gjg = /global junior golf/i.test(p.fonte);
+  const fonte = golfbox ? "do GolfBox" : gjg ? "da Global Junior Golf" : "do live scoring da FPG";
   const volta = p.voltaAberta != null ? `, R${p.voltaAberta} a decorrer` : "";
   const classes = p.classes ?? [];
-  const lugar = !golfbox
+  const lugar = gjg ? "" : !golfbox
     ? " O lugar conta-se só entre os desta lista (a FPG joga rapazes e raparigas juntos)."
     : classes.length > 1
       ? ` O lugar conta-se entre todos desta lista, pelo ±par (${classes.join(" e ")} juntas; no GolfBox cada classe tem o seu).`

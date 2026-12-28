@@ -8,6 +8,7 @@ const require = createRequire(import.meta.url);
 const {
   toParDoTexto, lugaresPeloToPar, cartaoGb, campoDoTee, ratingDaVolta, voltaGb, escalaoMaisNovo,
   normalizarGolfbox, provasDoGolfbox, voltaFpg, provasDoLiveFpg, semHoras, crSlopePorMetros,
+  provasDoGjg, teeDoCampo,
 } = require('./resultados-ao-vivo.js');
 
 const INT_MIN = -2147483648;
@@ -319,5 +320,32 @@ describe('provasDoLiveFpg — rapazes e raparigas num tcode, cada entrada com a 
     const l = [];
     expect(provasDoLiveFpg(COMP_FPG, { tournaments: {} }, ADM_FPG, new Map(), (m) => l.push(m))).toEqual({});
     expect(l.join('\n')).toMatch(/nada no fpg-livescoring/);
+  });
+});
+
+describe('provasDoGjg — live scoring da Global Junior Golf (28/12/2026)', () => {
+  const linha = (r) => r.map((x) => `<td><p>${x}</p></td>`).join('');
+  const P72 = [5, 4, 4, 3, 4, 4, 4, 3, 5, 5, 4, 4, 4, 3, 5, 3, 4, 4];
+  const jog = (key, nome, sc, total) => ({
+    row: `<tr><td>1</td><td><img src="x/nationen/247.gif"></td><td>/* Wales */</td><td><a href="javascript:displayPlayer('player_${key}');">${nome}</a></td><td>${total}</td><td>-</td><td>-</td><td>18</td><td>0</td><td>${total}</td><td>18</td><td>18</td></tr>`,
+    painel: `<div id="player_${key}"><table><tr><th>Round 1</th></tr><tr>${linha(['Score', ...sc, total])}</tr><tr>${linha(['PAR', ...P72, 72])}</tr></table></div>`,
+  });
+  const A = jog('Ana_B', 'Bê, Ana', P72.map((p, i) => (i === 0 ? p - 1 : p)), 71);
+  const C = jog('Rui_C', 'Cê, Rui', P72.slice(0, 9), 36); // a meio: só 9 buracos
+  const html = `<table class="rankingTable">${A.row}${C.row}</table>${A.painel}${C.painel}`;
+  const adm = { tournaments: [{ ccode: '190', tcode: '1', draws: {}, admissions: { players: [{ nome: 'Ana Bê', fed: '123', clube: 'X', hcp: 1, country: 'Portugal', escalao: 'Sub 14' }, { nome: 'Rui Cê', fed: null, hcp: 2 }] } }] };
+  const COMP = { tournamentId: 1, entradas: [{ ccode: '190', tcode: '1', sexo: 'M' }] };
+  it('volta acabada com lugar e ±par; a meio não entra (e diz-se)', () => {
+    const l = [];
+    const j = provasDoGjg(COMP, { M: html }, adm, new Map(), (m) => l.push(m))['190-1'].jogadores;
+    expect(j[0]).toMatchObject({ nome: 'Ana Bê', fed: '123', pos: 1, toPar: -1, buracos: 18 });
+    expect(j[1]).toMatchObject({ nome: 'Rui Cê', pos: null, toPar: null, voltas: [] });
+    expect(l.join(' · ')).toMatch(/não entram.*Rui Cê R1/);
+  });
+  it('página sem jogadores é erro, nunca «vazio»', () => {
+    expect(() => provasDoGjg(COMP, { M: '<html></html>' }, adm, new Map(), () => {})).toThrow(/não trouxe jogadores/);
+  });
+  it('tee do campo só com o par dos 18 igual ao do cartão', () => {
+    expect(teeDoCampo('quinta-do-vale', 'Brancas', 'M', Array(18).fill(4))).toBeNull();
   });
 });

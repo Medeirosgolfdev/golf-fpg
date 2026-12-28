@@ -5501,7 +5501,7 @@
     "nome": "Torneio 987/10267",
     "escalao": "",
     "sex": "",
-    "totalInscritos": 6,
+    "totalInscritos": 12,
     "jogadores": [
       {
         "fed": "48705",
@@ -5520,6 +5520,14 @@
         "dataInscricao": "2026/12/19 09:37"
       },
       {
+        "fed": "46296",
+        "nome": "Raul Pazos (jr)",
+        "clube": "Miramar",
+        "hcp": 5.9,
+        "vac": 76.9,
+        "dataInscricao": "2026/12/22 10:06"
+      },
+      {
         "fed": "52884",
         "nome": "Manuel Goulartt Medeiros",
         "clube": "Santo da Serra",
@@ -5531,9 +5539,33 @@
         "fed": "40473",
         "nome": "André Von Hafe",
         "clube": "Estela",
-        "hcp": 6.5,
-        "vac": 81,
-        "dataInscricao": "2026/12/18 18:15"
+        "hcp": 6.9,
+        "vac": 80.8,
+        "dataInscricao": "2026/12/27 13:36"
+      },
+      {
+        "fed": "55093",
+        "nome": "Afonso Polery",
+        "clube": "Estela",
+        "hcp": 9.6,
+        "vac": 82.9,
+        "dataInscricao": "2026/12/26 21:52"
+      },
+      {
+        "fed": "49328",
+        "nome": "Catarina Loureiro",
+        "clube": "Oporto",
+        "hcp": 13.5,
+        "vac": 84,
+        "dataInscricao": "2026/12/26 20:15"
+      },
+      {
+        "fed": "45424",
+        "nome": "João Pedro Frade",
+        "clube": "Citynorte",
+        "hcp": 13,
+        "vac": 84.5,
+        "dataInscricao": "2026/12/27 14:17"
       },
       {
         "fed": "46079",
@@ -5544,16 +5576,32 @@
         "dataInscricao": "2026/12/18 18:14"
       },
       {
+        "fed": "47810",
+        "nome": "Gil Ribeiro",
+        "clube": "Citynorte",
+        "hcp": 18.3,
+        "vac": 89.2,
+        "dataInscricao": "2026/12/23 19:29"
+      },
+      {
         "fed": "46314",
         "nome": "Carolina Paiva",
         "clube": "Citynorte",
         "hcp": 21.5,
         "vac": 95,
         "dataInscricao": "2026/12/19 18:20"
+      },
+      {
+        "fed": "58549",
+        "nome": "Tom Georges",
+        "clube": "Miramar",
+        "hcp": 24.2,
+        "vac": 97.7,
+        "dataInscricao": "2026/12/28 16:02"
       }
     ],
-    "lastFetched": "2026-12-20T04:05:48.953Z",
-    "lastChanged": "2026-12-20T03:45:24.640Z",
+    "lastFetched": "2026-12-28T18:30:26.469Z",
+    "lastChanged": "2026-12-28T18:10:38.238Z",
     "fpgUrl": "https://scoring.fpg.pt/lists/linkpage.aspx?page=admissions&club=987&tourn=10267&ack=XH256YF450"
   },
   "985/10263": {
@@ -5561,8 +5609,16 @@
     "nome": "Torneio 985/10263",
     "escalao": "",
     "sex": "",
-    "totalInscritos": 3,
+    "totalInscritos": 10,
     "jogadores": [
+      {
+        "fed": "49124",
+        "nome": "Nuno Palmares Jr.",
+        "clube": "Estoril",
+        "hcp": -0.1,
+        "vac": 71.8,
+        "dataInscricao": "2026/12/20 18:27"
+      },
       {
         "fed": "48297",
         "nome": "João Rocha",
@@ -5570,6 +5626,22 @@
         "hcp": 2.3,
         "vac": 73.2,
         "dataInscricao": "2026/12/17 09:46"
+      },
+      {
+        "fed": "51523",
+        "nome": "Angelina Gao",
+        "clube": "Quinta do Peru",
+        "hcp": 2.4,
+        "vac": 73.9,
+        "dataInscricao": "2026/12/25 20:53"
+      },
+      {
+        "fed": "51524",
+        "nome": "William Gao",
+        "clube": "Quinta do Peru",
+        "hcp": 4.1,
+        "vac": 75.3,
+        "dataInscricao": "2026/12/25 20:53"
       },
       {
         "fed": "52884",
@@ -5580,16 +5652,48 @@
         "dataInscricao": "2026/12/19 01:27"
       },
       {
+        "fed": "56749",
+        "nome": "João Pereira",
+        "clube": "Quinta do Peru",
+        "hcp": 13,
+        "vac": 86.1,
+        "dataInscricao": "2026/12/22 12:23"
+      },
+      {
+        "fed": "51430",
+        "nome": "Manuel Vaz Pinto",
+        "clube": "Lisbon SC",
+        "hcp": 14.7,
+        "vac": 87.1,
+        "dataInscricao": "2026/12/20 19:44"
+      },
+      {
+        "fed": "58864",
+        "nome": "Mikhail Khontulev",
+        "clube": "Estoril",
+        "hcp": 18.4,
+        "vac": 89.9,
+        "dataInscricao": "2026/12/20 15:56"
+      },
+      {
         "fed": "49528",
         "nome": "Ario Kiani",
         "clube": "Qta. Marinha",
         "hcp": 21,
         "vac": 97.8,
         "dataInscricao": "2026/12/17 19:08"
+      },
+      {
+        "fed": "51081",
+        "nome": "Andres Pava",
+        "clube": "ACP Golfe",
+        "hcp": 26.9,
+        "vac": 99.9,
+        "dataInscricao": "2026/12/24 20:57"
       }
     ],
-    "lastFetched": "2026-12-20T03:54:14.090Z",
-    "lastChanged": "2026-12-20T03:45:31.652Z",
+    "lastFetched": "2026-12-28T18:10:26.796Z",
+    "lastChanged": "2026-12-28T18:10:26.796Z",
     "fpgUrl": "https://scoring.fpg.pt/lists/linkpage.aspx?page=admissions&club=985&tourn=10263&ack=XH256YF450"
   },
   "985/10267": {

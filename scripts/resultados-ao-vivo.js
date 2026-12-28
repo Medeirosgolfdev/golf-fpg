@@ -16,6 +16,9 @@
  *   fpg-livescoring  public/data/fpg-livescoring.json (scrape-fpg-livescoring-browser.js). A FPG
  *                    joga rapazes e raparigas num só tcode (000/10946); cada entrada do site fica
  *                    com quem está na SUA lista de inscritos, e o lugar conta-se dentro dela.
+ *   gjg              o live scoring da Global Junior Golf (HTML público; lido aqui mesmo, com o leitor
+ *                    do scrape-gjgl.js). Só entram voltas ACABADAS: o cartão da página não diz que
+ *                    buracos faltam a quem vai a meio (28/12/2026, GJG Algarve Juniors International).
  * Nome, federado, clube e país vêm das inscrições da MESMA entrada (fpg-admissions-draws.json),
  * com a regra do draw (`casarInscrito`, também pelo nome completo do federado na FPG).
  *
@@ -33,6 +36,7 @@ const fs = require('fs');
 const path = require('path');
 const { writeJsonGuarded } = require('./lib/shrink-guard');
 const gbd = require('./golfbox-draw-manual');
+const { parseDivisionHtml } = require('./scrape-gjgl');
 
 const RAIZ = path.join(__dirname, '..');
 const OUT = path.join(RAIZ, 'public/data/resultados-ao-vivo.json');
@@ -434,6 +438,94 @@ function provasDoLiveFpg(comp, live, adm, nomesFed, log) {
   return out;
 }
 
+/* ── live scoring da Global Junior Golf ─────────────────────────────────── */
+
+const urlGjg = (tid, sexo) => `https://globaljuniorgolflive.com/gjgdb/2021liveScoringresponsive.php?tournamentid=${tid}&gender=${sexo === 'F' ? 2 : 1}&ak=0&`;
+
+/** SI, metros e CR/Slope do tee (pelo nome e sexo) no master-courses — só se o par dos 18 for o do
+ *  cartão da prova; senão fica sem, nunca se adivinha. */
+function teeDoCampo(campoKey, tee, sexo, par) {
+  if (!campoKey || !tee) return null;
+  const c = lerJson(path.join(RAIZ, 'public/data/master-courses.json'), 'master-courses').courses.find((x) => x.courseKey === campoKey);
+  const t = ((c && c.master && c.master.tees) || []).find((x) => x.sex === sexo && String(x.teeName).toLowerCase() === String(tee).toLowerCase());
+  if (!t || !Array.isArray(t.holes) || t.holes.length !== 18 || !t.holes.every((h, i) => h.par === par[i])) return null;
+  const r = t.ratings && t.ratings.holes18;
+  return {
+    si: t.holes.every((h) => h.si > 0) ? t.holes.map((h) => h.si) : null,
+    metros: t.holes.every((h) => h.distance > 0) ? t.holes.map((h) => h.distance) : null,
+    ...(r && r.courseRating && r.slopeRating ? { cr: r.courseRating, slope: r.slopeRating } : {}),
+  };
+}
+
+/** As entradas do site com os resultados da GJG. `paginas`: { M: html, F: html }. */
+function provasDoGjg(comp, paginas, adm, nomesFed, log, lidoEm = new Date().toISOString()) {
+  const out = {};
+  for (const en of comp.entradas || []) {
+    const html = paginas[en.sexo];
+    const lidos = html ? parseDivisionHtml(html, 0).players : [];
+    if (!lidos.length) throw new Error(`GJG ${comp.tournamentId} (${en.sexo}): a página não trouxe jogadores`);
+    const t = entradaDoSite(adm, en.ccode, en.tcode);
+    const inscritos = gbd.comNomeDaFederacao((t.admissions && t.admissions.players) || [], nomesFed);
+    const doDraw = new Map();
+    for (const d of Object.values(t.draws || {})) for (const g of d.groups || []) for (const p of g.players || []) doDraw.set(p.nome, p.tee || g.tee || null);
+    const porAcabar = [], semPar = [];
+    const jogadores = lidos.map((p) => {
+      // «Apelido, Nome» → «Nome Apelido»
+      const [ap, no] = String(p.name).split(',').map((x) => x.trim());
+      const nomeGjg = no ? `${no} ${ap}` : ap;
+      const insc = gbd.casarInscrito(nomeGjg, inscritos);
+      const nome = insc ? insc.nome : nomeGjg;
+      if (!insc) semPar.push(nome);
+      const tee = doDraw.get(nome) || null;
+      const voltas = [];
+      for (const r of p.rounds || []) {
+        const sc = r.scores || [], par = r.par || [];
+        if (!sc.some((x) => x > 0)) continue;
+        if (sc.length !== 18 || par.length !== 18 || !sc.every((x) => x > 0) || !par.every((x) => x > 0) || soma(sc) !== r.gross) { porAcabar.push(`${nome} R${r.day}`); continue; }
+        voltas.push({ volta: r.day, gross: r.gross, scores: sc, par, si: null, metros: null, tee, ...(teeDoCampo(comp.campo, tee, en.sexo, par) || {}) });
+      }
+      return {
+        nome,
+        ...(insc && insc.nome !== nomeGjg ? { nomeFonte: nomeGjg } : {}),
+        fed: insc && insc.fed ? String(insc.fed) : null,
+        clube: (insc && insc.clube) || (p.club && p.club !== '-' ? p.club : null),
+        country: (insc && insc.country) || p.country || null,
+        hcp: insc && insc.hcp != null ? insc.hcp : (p.hcp ?? null),
+        escalao: (insc && insc.escalao) || null,
+        sexo: en.sexo,
+        pos: null,
+        toPar: voltas.length ? soma(voltas.map((v) => v.gross - soma(v.par))) : null,
+        buracos: voltas.length ? 18 : 0,
+        voltas,
+      };
+    });
+    lugaresPeloToPar(jogadores);
+    ordenar(jogadores);
+    out[`${en.ccode}-${en.tcode}`] = {
+      fonte: `Live scoring da Global Junior Golf, torneio ${comp.tournamentId}`,
+      url: urlGjg(comp.tournamentId, en.sexo),
+      lidoEm,
+      voltas: Math.max(0, ...jogadores.flatMap((j) => j.voltas.map((v) => v.volta))),
+      voltaAberta: null,
+      jogadores,
+    };
+    log(`   ${en.ccode}/${en.tcode}: ${jogadores.length} jogadores, ${jogadores.filter((j) => j.voltas.length).length} com cartão`);
+    if (porAcabar.length) log(`   ℹ voltas por acabar ou sem os 18 buracos (não entram): ${porAcabar.join(', ')}`);
+    if (semPar.length) log(`   ⚠ sem par nas inscrições: ${semPar.join(', ')}`);
+  }
+  return out;
+}
+
+async function lerPaginasGjg(comp) {
+  const out = {};
+  for (const sexo of new Set(comp.entradas.map((e) => e.sexo))) {
+    const r = await fetch(urlGjg(comp.tournamentId, sexo), { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; golf-fpg-scraper/1.0)' } });
+    if (!r.ok) throw new Error(`GJG ${comp.tournamentId}: HTTP ${r.status}`);
+    out[sexo] = await r.text();
+  }
+  return out;
+}
+
 /* ── main ──────────────────────────────────────────────────────────────── */
 
 /** O conteúdo que conta para «mudou?» (sem as horas de leitura). */
@@ -441,7 +533,7 @@ const semHoras = (provas) => JSON.stringify(Object.fromEntries(Object.entries(pr
   .sort(([a], [b]) => a.localeCompare(b))
   .map(([k, p]) => { const { lidoEm: _l, ...resto } = p; return [k, resto]; })));
 
-function main() {
+async function main() {
   const args = process.argv.slice(2);
   const valor = (n) => { const i = args.indexOf(n); return i >= 0 && args[i + 1] ? args[i + 1] : null; };
   const dry = args.includes('--dry');
@@ -466,6 +558,9 @@ function main() {
       } else if (comp.fonte === 'fpg-livescoring') {
         console.log(`🏌️  Live scoring da FPG ${comp.ccode}/${comp.tcode} — ${comp.prova || ''}`);
         Object.assign(novas, provasDoLiveFpg(comp, live, adm, nomesFed, log));
+      } else if (comp.fonte === 'gjg') {
+        console.log(`🏌️  Global Junior Golf ${comp.tournamentId} — ${comp.prova || ''}`);
+        Object.assign(novas, provasDoGjg(comp, await lerPaginasGjg(comp), adm, nomesFed, log));
       } else {
         throw new Error(`fonte desconhecida no scope: ${comp.fonte}`);
       }
@@ -480,7 +575,8 @@ function main() {
   const mudou = semHoras(provas) !== semHoras(antes.provas || {});
   if (!Object.keys(novas).length || !mudou) {
     console.log(`🏁 nada de novo${erros ? ` · ${erros} erro(s)` : ''}`);
-    process.exit(erros ? 1 : 2);
+    process.exitCode = erros ? 1 : 2; // nunca process.exit() depois de um fetch
+    return;
   }
   const dados = {
     geradoEm: new Date().toISOString(),
@@ -493,14 +589,13 @@ function main() {
       count: (d) => Object.values(d.provas || {}).reduce((a, p) => a + (p.jogadores || []).length, 0),
       spaces: 0, trailingNewline: true,
     });
-    if (!r.written) process.exit(1);
+    if (!r.written) { process.exitCode = 1; return; }
     console.log(`✅ gravado ${Object.keys(novas).join(', ')} em ${path.relative(RAIZ, OUT)}`);
   }
   console.log(`🏁 ${Object.keys(novas).length} prova(s)${erros ? ` · ${erros} erro(s)` : ''}`);
-  process.exit(0);
 }
 
 if (require.main === module) {
-  try { main(); } catch (e) { console.error('FATAL:', e.message); process.exit(1); }
+  main().catch((e) => { console.error('FATAL:', e.message); process.exitCode = 1; });
 }
-module.exports = { toParDoTexto, lugaresPeloToPar, cartaoGb, campoDoTee, ratingDaVolta, voltaGb, escalaoMaisNovo, jogadorGb, normalizarGolfbox, provasDoGolfbox, voltaFpg, crSlopePorMetros, provasDoLiveFpg, semHoras };
+module.exports = { toParDoTexto, lugaresPeloToPar, cartaoGb, campoDoTee, ratingDaVolta, voltaGb, escalaoMaisNovo, jogadorGb, normalizarGolfbox, provasDoGolfbox, voltaFpg, crSlopePorMetros, provasDoLiveFpg, teeDoCampo, provasDoGjg, semHoras };
