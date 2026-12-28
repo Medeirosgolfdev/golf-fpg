@@ -1,0 +1,135 @@
+{
+  "gameId": "6b2ac472c200aeda97b093b2",
+  "fetchedAt": "2026-12-28T13:00:10.235Z",
+  "game": {
+    "_id": "6b2ac472c200aeda97b093b2",
+    "name": "PRUEBA VALEDERA CADETE",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-02-14T08:00:28.454Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b2ac472c200aeda97b093df",
+      "name": "PRUEBA VALEDERA CADETE ",
+      "clientName": "Federación Extremeña de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a694d36dfe90dea2d6e",
+      "name": "CAMPO DE GOLF DE TALAYUELA",
+      "city": "TALAYUELA",
+      "state": "CÁCERES",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a694d36dfe90dea2d72",
+      "name": "CAMPO TALAYUELA - Talayuela",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.8,
+        "slope": 143,
+        "par": 72,
+        "_id": "6b2ac472c200aeda97b0949d"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.6,
+        "slope": 127,
+        "par": 73,
+        "_id": "6b2ac472c200aeda97b094b6"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.8,
+        "slope": 121,
+        "par": 73,
+        "_id": "6b2ac472c200aeda97b094cf"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.3,
+        "slope": 134,
+        "par": 73,
+        "_id": "6b2ac472c200aeda97b094e8"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.8,
+        "slope": 139,
+        "par": 73,
+        "_id": "6b2ac472c200aeda97b09484"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.9,
+        "slope": 131,
+        "par": 73,
+        "_id": "6b2ac472c200aeda97b09501"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 81.4,
+        "slope": 152,
+        "par": 72,
+        "_id": "6b2ac472c200aeda97b0951a"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 77.5,
+        "slope": 146,
+        "par": 73,
+        "_id": "6b2ac472c200aeda97b09534"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b2ac472c200aeda97b093f7",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

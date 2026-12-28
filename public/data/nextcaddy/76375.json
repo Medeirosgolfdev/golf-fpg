@@ -1,0 +1,806 @@
+{
+  "tourId": 76375,
+  "url": "https://www.nextcaddy.com/tour/76375",
+  "scrapedAt": "2026-12-28T12:57:35.740Z",
+  "meta": {
+    "name": "VII COPA VACANCES",
+    "organizer": null,
+    "course": "Golf Nuevo Portil",
+    "courseCode": "AM80",
+    "dateStart": "2026-12-23",
+    "dateEnd": null,
+    "format": "Stableford (Handicap)  Caballeros  Señor",
+    "categories": [
+      "Caballeros",
+      "Señoras",
+      "Infantil",
+      "Profesional",
+      "Senior",
+      "Juvenil"
+    ],
+    "dateIso": "2026-12-23",
+    "year": 2026
+  },
+  "course": {
+    "parTotal": 30,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 24,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Patricio Argueso Davila",
+          "licencia": "AM02186527",
+          "hcp": 12.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2473615
+        },
+        {
+          "pos": 2,
+          "name": "Javier Domecq Benjumea",
+          "licencia": "AM03184711",
+          "hcp": 9.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2473602
+        },
+        {
+          "pos": 3,
+          "name": "Domingo Galan Villanueva",
+          "licencia": "AM02983122",
+          "hcp": 15.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2473605
+        },
+        {
+          "pos": 4,
+          "name": "Rafael Beca Silos",
+          "licencia": "AM02200296",
+          "hcp": 19.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2473607
+        },
+        {
+          "pos": 5,
+          "name": "Miguel Sanchez-Arjona Narvaez",
+          "licencia": "AM02960991",
+          "hcp": 24.1,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2473623
+        },
+        {
+          "pos": 6,
+          "name": "Alvaro Basa Pacheco",
+          "licencia": "AM05183518",
+          "hcp": 5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2473600
+        },
+        {
+          "pos": 7,
+          "name": "Jose M. Sanchez De Ibarguen Moreno",
+          "licencia": "AM02341295",
+          "hcp": 24.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2473609
+        },
+        {
+          "pos": 8,
+          "name": "Pablo Pascual-Terrats Tejero",
+          "licencia": "LV31928480",
+          "hcp": 19.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2473616
+        },
+        {
+          "pos": 9,
+          "name": "Cayetano Barra Gonzalez",
+          "licencia": "AM02982666",
+          "hcp": 22.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 25,
+          "toPar": 11,
+          "inscribedId": 2473608
+        },
+        {
+          "pos": 10,
+          "name": "Juan Herrero Marti",
+          "licencia": "CM11211061",
+          "hcp": 5.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2473601
+        },
+        {
+          "pos": 11,
+          "name": "Carlos Afan De Ribera Garcia-Liñan",
+          "licencia": "CM18377220",
+          "hcp": 27,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2473612
+        },
+        {
+          "pos": 12,
+          "name": "Fernando Pacheco Lopez De Carrizosa",
+          "licencia": "CM01818327",
+          "hcp": 19.4,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2473606
+        },
+        {
+          "pos": 13,
+          "name": "Jose De Lora Alarcon",
+          "licencia": "AM02248206",
+          "hcp": 13.8,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": 14,
+          "inscribedId": 2473618
+        },
+        {
+          "pos": 14,
+          "name": "Francisco De Borja Martin De Porres",
+          "licencia": "AM02481731",
+          "hcp": 17.2,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2473614
+        },
+        {
+          "pos": 15,
+          "name": "Jose Ant. Loscertales Alcaraz",
+          "licencia": "AM02234893",
+          "hcp": 21.1,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2473617
+        },
+        {
+          "pos": 16,
+          "name": "Alfredo Delgado Medina",
+          "licencia": "AM02901578",
+          "hcp": 24.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": 15,
+          "inscribedId": 2473613
+        },
+        {
+          "pos": 17,
+          "name": "Pablo Beca Borrero",
+          "licencia": "AM02235853",
+          "hcp": 12.1,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2473603
+        },
+        {
+          "pos": 18,
+          "name": "Iñigo Benjumea Cervera",
+          "licencia": "AM02484908",
+          "hcp": 28,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2473621
+        },
+        {
+          "pos": 19,
+          "name": "Santiago Benjumea Fernandez-G.",
+          "licencia": "AM02357449",
+          "hcp": 14.7,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": 17,
+          "inscribedId": 2473604
+        },
+        {
+          "pos": 20,
+          "name": "Luis Sanchez De Ibarguen De Damas",
+          "licencia": "AM07052688",
+          "hcp": 21.2,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 15,
+          "toPar": 21,
+          "inscribedId": 2473619
+        },
+        {
+          "pos": 21,
+          "name": "Javier Jimenez Avecilla",
+          "licencia": "AMG3950040",
+          "hcp": 25,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 22,
+          "inscribedId": 2473610
+        },
+        {
+          "pos": 22,
+          "name": "Lorenzo De Alvear Bohorquez",
+          "licencia": "AM02281539",
+          "hcp": 26.3,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 22,
+          "inscribedId": 2473622
+        },
+        {
+          "pos": 23,
+          "name": "Luis Alarcon De Olazabal",
+          "licencia": "AM02994293",
+          "hcp": 35,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 22,
+          "inscribedId": 2473620
+        },
+        {
+          "pos": null,
+          "name": "Jose Maria Gil Crespo",
+          "licencia": "AMC3985705",
+          "hcp": 31.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": null,
+          "toPar": null,
+          "inscribedId": 2473611
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 24
+    }
+  },
+  "inscritos": [
+    {
+      "orden": 1,
+      "name": "Alvaro Basa Pacheco",
+      "licencia": "AM05183518",
+      "hcp": 5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 2,
+      "name": "Juan Herrero Marti",
+      "licencia": "CM11211061",
+      "hcp": 5.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 3,
+      "name": "Javier Domecq Benjumea",
+      "licencia": "AM03184711",
+      "hcp": 9.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 4,
+      "name": "Pablo Beca Borrero",
+      "licencia": "AM02235853",
+      "hcp": 12.1,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 5,
+      "name": "Santiago Benjumea Fernandez-G.",
+      "licencia": "AM02357449",
+      "hcp": 14.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 6,
+      "name": "Domingo Galan Villanueva",
+      "licencia": "AM02983122",
+      "hcp": 15.9,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 7,
+      "name": "Fernando Pacheco Lopez De Carrizosa",
+      "licencia": "CM01818327",
+      "hcp": 19.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 8,
+      "name": "Rafael Beca Silos",
+      "licencia": "AM02200296",
+      "hcp": 19.5,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 9,
+      "name": "Cayetano Barra Gonzalez",
+      "licencia": "AM02982666",
+      "hcp": 22.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 10,
+      "name": "Jose M. Sanchez De Ibarguen Moreno",
+      "licencia": "AM02341295",
+      "hcp": null,
+      "nivel": "S"
+    },
+    {
+      "orden": 11,
+      "name": "Javier Jimenez Avecilla",
+      "licencia": "AMG3950040",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 12,
+      "name": "Jose Maria Gil Crespo",
+      "licencia": "AMC3985705",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 13,
+      "name": "Carlos Afan De Ribera Garcia-Liñan",
+      "licencia": "CM18377220",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 14,
+      "name": "Alfredo Delgado Medina",
+      "licencia": "AM02901578",
+      "hcp": 24.6,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 15,
+      "name": "Francisco De Borja Martin De Porres",
+      "licencia": "AM02481731",
+      "hcp": 17.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 16,
+      "name": "Patricio Argueso Davila",
+      "licencia": "AM02186527",
+      "hcp": 12.4,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 17,
+      "name": "Pablo Pascual-Terrats Tejero",
+      "licencia": "LV31928480",
+      "hcp": 19.7,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 18,
+      "name": "Jose Ant. Loscertales Alcaraz",
+      "licencia": "AM02234893",
+      "hcp": 21.1,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 19,
+      "name": "Jose De Lora Alarcon",
+      "licencia": "AM02248206",
+      "hcp": 13.8,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 20,
+      "name": "Luis Sanchez De Ibarguen De Damas",
+      "licencia": "AM07052688",
+      "hcp": 21.2,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 21,
+      "name": "Luis Alarcon De Olazabal",
+      "licencia": "AM02994293",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 22,
+      "name": "Iñigo Benjumea Cervera",
+      "licencia": "AM02484908",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 23,
+      "name": "Lorenzo De Alvear Bohorquez",
+      "licencia": "AM02281539",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 24,
+      "name": "Miguel Sanchez-Arjona Narvaez",
+      "licencia": "AM02960991",
+      "hcp": 24.1,
+      "nivel": "Mid"
+    }
+  ],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Santiago Benjumea Fernandez-G.",
+          "hcp": 14.7,
+          "ins": "2473604",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Domingo Galan Villanueva",
+          "hcp": 15.9,
+          "ins": "2473605",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Fernando Pacheco Lopez De Carrizosa",
+          "hcp": 19.4,
+          "ins": "2473606",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 1,
+          "name": "Rafael Beca Silos",
+          "hcp": 19.5,
+          "ins": "2473607",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 2,
+          "name": "Alvaro Basa Pacheco",
+          "hcp": 5,
+          "ins": "2473600",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 2,
+          "name": "Juan Herrero Marti",
+          "hcp": 5.5,
+          "ins": "2473601",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 2,
+          "name": "Javier Domecq Benjumea",
+          "hcp": 9.7,
+          "ins": "2473602",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 2,
+          "name": "Pablo Beca Borrero",
+          "hcp": 12.1,
+          "ins": "2473603",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 17,
+          "name": "Luis Alarcon De Olazabal",
+          "hcp": 24.6,
+          "ins": "2473620",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 17,
+          "name": "Iñigo Benjumea Cervera",
+          "hcp": 24.6,
+          "ins": "2473621",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 17,
+          "name": "Lorenzo De Alvear Bohorquez",
+          "hcp": 24.6,
+          "ins": "2473622",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 17,
+          "name": "Miguel Sanchez-Arjona Narvaez",
+          "hcp": 24.1,
+          "ins": "2473623",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 18,
+          "name": "Carlos Afan De Ribera Garcia-Liñan",
+          "hcp": 24.6,
+          "ins": "2473612",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 18,
+          "name": "Alfredo Delgado Medina",
+          "hcp": 24.6,
+          "ins": "2473613",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 18,
+          "name": "Francisco De Borja Martin De Porres",
+          "hcp": 17.2,
+          "ins": "2473614",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:45",
+          "tee": 18,
+          "name": "Patricio Argueso Davila",
+          "hcp": 12.4,
+          "ins": "2473615",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:55",
+          "tee": 1,
+          "name": "Cayetano Barra Gonzalez",
+          "hcp": 22.6,
+          "ins": "2473608",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:55",
+          "tee": 1,
+          "name": "Jose M. Sanchez De Ibarguen Moreno",
+          "hcp": 24.6,
+          "ins": "2473609",
+          "jid": "81910",
+          "nivel": "S"
+        },
+        {
+          "time": "09:55",
+          "tee": 1,
+          "name": "Javier Jimenez Avecilla",
+          "hcp": 24.6,
+          "ins": "2473610",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:55",
+          "tee": 1,
+          "name": "Jose Maria Gil Crespo",
+          "hcp": 24.6,
+          "ins": "2473611",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:55",
+          "tee": 18,
+          "name": "Pablo Pascual-Terrats Tejero",
+          "hcp": 19.7,
+          "ins": "2473616",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:55",
+          "tee": 18,
+          "name": "Jose Ant. Loscertales Alcaraz",
+          "hcp": 21.1,
+          "ins": "2473617",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:55",
+          "tee": 18,
+          "name": "Jose De Lora Alarcon",
+          "hcp": 13.8,
+          "ins": "2473618",
+          "jid": "81910",
+          "nivel": "M"
+        },
+        {
+          "time": "09:55",
+          "tee": 18,
+          "name": "Luis Sanchez De Ibarguen De Damas",
+          "hcp": 21.2,
+          "ins": "2473619",
+          "jid": "81910",
+          "nivel": "M"
+        }
+      ]
+    }
+  ],
+  "estadisticas": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "roundIds": [
+    {
+      "roundNumber": 1,
+      "roundId": 81910
+    }
+  ],
+  "scoreTypes": {
+    "eagle": {
+      "scoreTypeKey": "eagle",
+      "players": [
+        {
+          "playerName": "Basa Pacheco, Alvaro",
+          "holeNumber": 11,
+          "createdAt": "23/12/26 14:33:30",
+          "roundNumber": 1
+        }
+      ]
+    },
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Domecq Benjumea, Javier",
+          "holeNumber": 14,
+          "createdAt": "23/12/26 14:58:45",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Beca Silos, Rafael",
+          "holeNumber": 11,
+          "createdAt": "23/12/26 12:50:08",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Argueso Davila, Patricio",
+          "holeNumber": 16,
+          "createdAt": "23/12/26 14:26:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sanchez-Arjona Narvaez, Miguel",
+          "holeNumber": 9,
+          "createdAt": "23/12/26 12:52:29",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sanchez-Arjona Narvaez, Miguel",
+          "holeNumber": 16,
+          "createdAt": "23/12/26 14:50:31",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
+  "pdfs": [
+    "https://www.nextcaddy.com/uploads/competiciones/pdf/",
+    "/uploads/competiciones/cartel/3127440276_76375-vii-copa-vacanzes.pdf"
+  ]
+}

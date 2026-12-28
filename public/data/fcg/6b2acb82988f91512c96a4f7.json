@@ -1,0 +1,200 @@
+{
+  "gameId": "6b2acb82988f91512c96a4f7",
+  "fetchedAt": "2026-12-28T13:00:11.590Z",
+  "game": {
+    "_id": "6b2acb82988f91512c96a4f7",
+    "name": "PRUEBA RANKING JUVENIL FEXGOLF JUDEX 2027",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-02-21T08:00:51.187Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b2acb82988f91512c96a524",
+      "name": "PRUEBA RANKING JUVENIL FEXGOLF JUDEX 2027",
+      "clientName": "Federación Extremeña de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a694d36dfe90dea2d65",
+      "name": "DON TELLO CLUB DE GOLF",
+      "city": "MÉRIDA",
+      "state": "BADAJOZ",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a694d36dfe90dea2d66",
+      "name": "DON TELLO - Don Tello",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 68.1,
+        "slope": 122,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a628"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73.5,
+        "slope": 132,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a60f"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.8,
+        "slope": 125,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a68f"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 75.4,
+        "slope": 134,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a5dd"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 73.4,
+        "slope": 133,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a5f6"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 79.4,
+        "slope": 145,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a65b"
+      },
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.9,
+        "slope": 136,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a675"
+      },
+      {
+        "gender": "F",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 81.5,
+        "slope": 150,
+        "par": 72,
+        "_id": "6b2acb82988f91512c96a641"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b2acb82988f91512c96a53c",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acb82988f91512c96a542",
+      "name": "SUB-18",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acb82988f91512c96a545",
+      "name": "CADETE",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acb82988f91512c96a548",
+      "name": "INFANTIL",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acb82988f91512c96a54b",
+      "name": "ALEVIN",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acb82988f91512c96a53f",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

@@ -1,7 +1,7 @@
 {
   "tourId": 76313,
   "url": "https://www.nextcaddy.com/tour/76313",
-  "scrapedAt": "2026-12-21T11:41:38.951Z",
+  "scrapedAt": "2026-12-28T12:57:30.780Z",
   "meta": {
     "name": "HOMBRES 4 BBB SUR",
     "organizer": null,
@@ -23,8 +23,13 @@
   },
   "course": null,
   "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Pareja",
+      "jugadores": 21
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -294,41 +299,27 @@
     },
     {
       "orden": 20,
-      "name": "Alberto Vazquez Moreno",
-      "licencia": "AM51915825",
-      "hcp": 19.9,
-      "nivel": "S"
-    },
-    {
-      "orden": 20,
-      "name": "Alfredo Luis Calle Moreno",
-      "licencia": "AM51044285",
-      "hcp": 32.4,
-      "nivel": "S"
-    },
-    {
-      "orden": 21,
       "name": "Juan Sanchez Chover",
       "licencia": "CM52976389",
       "hcp": 10.4,
       "nivel": "Mid"
     },
     {
-      "orden": 21,
+      "orden": 20,
       "name": "Carlos Gomez Piñero",
       "licencia": "AM51903332",
       "hcp": 14.7,
       "nivel": "S"
     },
     {
-      "orden": 22,
+      "orden": 21,
       "name": "Jose Maria Almagro Guerrero",
       "licencia": "AM510679-P",
       "hcp": 6.8,
       "nivel": "P+"
     },
     {
-      "orden": 22,
+      "orden": 21,
       "name": "Ugur Baldinger",
       "licencia": "AM51516342",
       "hcp": 14,
@@ -498,24 +489,6 @@
           "name": "Sebastian Guerra Garcia",
           "hcp": 20.7,
           "ins": "2473276",
-          "jid": "81848",
-          "nivel": "S"
-        },
-        {
-          "time": "08:50",
-          "tee": 1,
-          "name": "Alberto Vazquez Moreno",
-          "hcp": 19.9,
-          "ins": "2473279",
-          "jid": "81848",
-          "nivel": "S"
-        },
-        {
-          "time": "08:50",
-          "tee": 1,
-          "name": "Alfredo Luis Calle Moreno",
-          "hcp": 32.4,
-          "ins": "2473278",
           "jid": "81848",
           "nivel": "S"
         },
@@ -776,9 +749,21 @@
           "roundNumber": 1
         },
         {
-          "playerName": "Almagro Guerrero, Jose Maria - Baldinger, Ugur",
-          "holeNumber": 13,
-          "createdAt": "21/12/26 12:27:08",
+          "playerName": "Guerra Garcia, Sebastian - Zabolotnii, Serhiy",
+          "holeNumber": 17,
+          "createdAt": "21/12/26 12:48:47",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Granja Paino, Jose Antonio - Ruiz Ruiz, Juan Antonio",
+          "holeNumber": 17,
+          "createdAt": "21/12/26 13:20:36",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Garcia Bermejo, Luis - Agudelo Ospina, Hernando",
+          "holeNumber": 12,
+          "createdAt": "21/12/26 13:35:30",
           "roundNumber": 1
         }
       ]

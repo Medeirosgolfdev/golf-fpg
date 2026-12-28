@@ -1,7 +1,7 @@
 {
   "tourId": 76239,
   "url": "https://www.nextcaddy.com/tour/76239",
-  "scrapedAt": "2026-12-21T11:41:43.055Z",
+  "scrapedAt": "2026-12-28T12:57:34.437Z",
   "meta": {
     "name": "LIGA PRINZIPIANTE DICIEMBRE",
     "organizer": null,
@@ -22,15 +22,327 @@
     "year": 2026
   },
   "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 24,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Esteban Vigo Ariza",
+          "licencia": "AM00524729",
+          "hcp": 99,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": -4,
+          "inscribedId": 2473585
+        },
+        {
+          "pos": 2,
+          "name": "Inocencio Villar Chicano",
+          "licencia": "AM58490950",
+          "hcp": 34,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 21,
+          "toPar": -3,
+          "inscribedId": 2471008
+        },
+        {
+          "pos": 3,
+          "name": "Javier Gallego Melgares",
+          "licencia": "AM58523469",
+          "hcp": 33,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2471012
+        },
+        {
+          "pos": 4,
+          "name": "Rafael Belmonte Soria",
+          "licencia": "AM58001943",
+          "hcp": 36.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2471001
+        },
+        {
+          "pos": 5,
+          "name": "Raul Pendon Nebro",
+          "licencia": "AM58517063",
+          "hcp": 37,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2471005
+        },
+        {
+          "pos": 6,
+          "name": "Peter Vanderstraeten",
+          "licencia": "AM58021662",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2471004
+        },
+        {
+          "pos": 7,
+          "name": "Antonio Salado Cano",
+          "licencia": "AM58034806",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2471021
+        },
+        {
+          "pos": 8,
+          "name": "Miguel Cortes Cenalmor",
+          "licencia": "CMD4497452",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2473935
+        },
+        {
+          "pos": 9,
+          "name": "Antonio Jesus Delgado Utrera",
+          "licencia": "AM58816308",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 2,
+          "inscribedId": 2472435
+        },
+        {
+          "pos": 10,
+          "name": "Jose Manuel Gonzalez Lafuente",
+          "licencia": "AM58966566",
+          "hcp": 33,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 15,
+          "toPar": 3,
+          "inscribedId": 2471025
+        },
+        {
+          "pos": 11,
+          "name": "Joris Van Riel",
+          "licencia": "AM58525112",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 15,
+          "toPar": 3,
+          "inscribedId": 2472431
+        },
+        {
+          "pos": 12,
+          "name": "Martin Carlos Martin Garcia",
+          "licencia": "AM58000244",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 15,
+          "toPar": 3,
+          "inscribedId": 2471022
+        },
+        {
+          "pos": 13,
+          "name": "Fernando Moran Calvo-Sotelo",
+          "licencia": "AM00789086",
+          "hcp": 28,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2471003
+        },
+        {
+          "pos": 14,
+          "name": "Manuel Doña Flores",
+          "licencia": "AM58992242",
+          "hcp": 34.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 13,
+          "toPar": 5,
+          "inscribedId": 2471013
+        },
+        {
+          "pos": 15,
+          "name": "Andre Meier",
+          "licencia": "EXX1913134",
+          "hcp": 36,
+          "nivel": "M",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 13,
+          "toPar": 5,
+          "inscribedId": 2473939
+        },
+        {
+          "pos": 16,
+          "name": "Jose Manuel Torres Rivero",
+          "licencia": "AM58525305",
+          "hcp": 36,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2471020
+        },
+        {
+          "pos": 17,
+          "name": "Christyan De La Cruz Santaolalla",
+          "licencia": "AM58520221",
+          "hcp": 37.9,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 12,
+          "toPar": 6,
+          "inscribedId": 2472433
+        },
+        {
+          "pos": 18,
+          "name": "Francisco Javier Oliver Palacios",
+          "licencia": "AM58469065",
+          "hcp": 36.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 11,
+          "toPar": 7,
+          "inscribedId": 2471017
+        },
+        {
+          "pos": 19,
+          "name": "Maria Del Mar Pastor Tome",
+          "licencia": "CMD4497453",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 10,
+          "toPar": 8,
+          "inscribedId": 2473936
+        },
+        {
+          "pos": 20,
+          "name": "Francisco Javier Garcia Varela",
+          "licencia": "AM58525456",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 9,
+          "inscribedId": 2473424
+        },
+        {
+          "pos": 21,
+          "name": "Antonio Santos Postigo",
+          "licencia": "AM58076373",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 9,
+          "inscribedId": 2471018
+        },
+        {
+          "pos": 22,
+          "name": "María Jose Monteagudo Arrebola",
+          "licencia": "AM58524608",
+          "hcp": 36,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 9,
+          "toPar": 9,
+          "inscribedId": 2471011
+        },
+        {
+          "pos": 23,
+          "name": "Sheena Madan",
+          "licencia": "AM00436417",
+          "hcp": 25.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 8,
+          "toPar": 10,
+          "inscribedId": 2471006
+        },
+        {
+          "pos": 24,
+          "name": "Aurora Del Rio Garces",
+          "licencia": "AM58974559",
+          "hcp": 34.5,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 4,
+          "toPar": 14,
+          "inscribedId": 2471014
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 24
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
       "name": "Rafael Belmonte Soria",
       "licencia": "AM58001943",
-      "hcp": 36.1,
+      "hcp": null,
       "nivel": "S"
     },
     {
@@ -51,7 +363,7 @@
       "orden": 4,
       "name": "Raul Pendon Nebro",
       "licencia": "AM58517063",
-      "hcp": 37,
+      "hcp": null,
       "nivel": "Mid"
     },
     {
@@ -63,94 +375,108 @@
     },
     {
       "orden": 6,
-      "name": "Jose Manuel Garcia Ruiz",
-      "licencia": "AM58490949",
-      "hcp": 36,
-      "nivel": "S"
-    },
-    {
-      "orden": 7,
       "name": "Javier Gallego Melgares",
       "licencia": "AM58523469",
       "hcp": 33,
       "nivel": "Mid"
     },
     {
-      "orden": 8,
+      "orden": 7,
       "name": "Manuel Doña Flores",
       "licencia": "AM58992242",
       "hcp": 34.5,
       "nivel": "Mid"
     },
     {
-      "orden": 9,
+      "orden": 8,
       "name": "Francisco Javier Oliver Palacios",
       "licencia": "AM58469065",
-      "hcp": 36.7,
+      "hcp": null,
       "nivel": "S"
     },
     {
-      "orden": 10,
+      "orden": 9,
       "name": "Antonio Santos Postigo",
       "licencia": "AM58076373",
       "hcp": 36,
       "nivel": "Mid"
     },
     {
-      "orden": 11,
+      "orden": 10,
       "name": "Jose Manuel Torres Rivero",
       "licencia": "AM58525305",
       "hcp": 36,
       "nivel": "S"
     },
     {
-      "orden": 12,
+      "orden": 11,
       "name": "Antonio Salado Cano",
       "licencia": "AM58034806",
       "hcp": 36,
       "nivel": "S"
     },
     {
-      "orden": 13,
+      "orden": 12,
       "name": "Martin Carlos Martin Garcia",
       "licencia": "AM58000244",
       "hcp": 36,
       "nivel": "S"
     },
     {
-      "orden": 14,
+      "orden": 13,
       "name": "Jose Manuel Gonzalez Lafuente",
       "licencia": "AM58966566",
       "hcp": 33,
       "nivel": "S"
     },
     {
-      "orden": 15,
-      "name": "Jose Manuel Cadenas Cortes",
-      "licencia": "AM581915-P",
-      "hcp": 0,
-      "nivel": "P+"
-    },
-    {
-      "orden": 16,
+      "orden": 14,
       "name": "Joris Van Riel",
       "licencia": "AM58525112",
       "hcp": 36,
       "nivel": "S"
     },
     {
-      "orden": 17,
+      "orden": 15,
       "name": "Christyan De La Cruz Santaolalla",
       "licencia": "AM58520221",
-      "hcp": 37.9,
+      "hcp": null,
       "nivel": "Mid"
     },
     {
-      "orden": 18,
+      "orden": 16,
       "name": "Antonio Jesus Delgado Utrera",
       "licencia": "AM58816308",
       "hcp": 36,
       "nivel": "S"
+    },
+    {
+      "orden": 17,
+      "name": "Francisco Javier Garcia Varela",
+      "licencia": "AM58525456",
+      "hcp": 36,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 18,
+      "name": "Esteban Vigo Ariza",
+      "licencia": "AM00524729",
+      "hcp": null,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 19,
+      "name": "Miguel Cortes Cenalmor",
+      "licencia": "CMD4497452",
+      "hcp": 36,
+      "nivel": "Mid"
+    },
+    {
+      "orden": 20,
+      "name": "Andre Meier",
+      "licencia": "EXX1913134",
+      "hcp": 36,
+      "nivel": "M"
     },
     {
       "orden": 1,
@@ -175,10 +501,10 @@
     },
     {
       "orden": 4,
-      "name": "Bibiana Delgado Araguez",
-      "licencia": "AM58922670",
+      "name": "Maria Del Mar Pastor Tome",
+      "licencia": "CMD4497453",
       "hcp": 36,
-      "nivel": "S"
+      "nivel": "Mid"
     }
   ],
   "horarios": [],
@@ -197,10 +523,22 @@
       "roundId": 81759
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Gallego Melgares, Javier",
+          "holeNumber": 1,
+          "createdAt": "23/12/26 18:07:41",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/1878204439_76239-liga-prinzipiante-diciembre.pdf"
   ],
-  "horariosScrapedAt": "2026-12-21T11:42:28.577Z"
+  "horariosScrapedAt": "2026-12-28T12:58:29.506Z"
 }

@@ -1,0 +1,160 @@
+{
+  "gameId": "6b2ad058988f91512cbc02e0",
+  "fetchedAt": "2026-12-28T13:00:21.852Z",
+  "game": {
+    "_id": "6b2ad058988f91512cbc02e0",
+    "name": "PRUEBA RANKING JUVENIL FEXGOLF/JUDEX",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-04-25T07:00:32.197Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b2ad058988f91512cbc030d",
+      "name": "PRUEBA RANKING JUVENIL FEXGOLF/JUDEX",
+      "clientName": "Federación Extremeña de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a764d36dfe90dea3c0c",
+      "name": "QUINTO COTO GOLF",
+      "city": "VILLANUEVA DE LA SERENA",
+      "state": "BADAJOZ",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a764d36dfe90dea3c0d",
+      "name": "QUINTO COTO - Quinto Coto",
+      "isShort": true,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 53.6,
+        "slope": 65,
+        "par": 58,
+        "_id": "6b2ad058988f91512cbc03a3"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 54.2,
+        "slope": 69,
+        "par": 58,
+        "_id": "6b2ad058988f91512cbc038a"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 56,
+        "slope": 82,
+        "par": 58,
+        "_id": "6b2ad058988f91512cbc03d5"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 54.6,
+        "slope": 79,
+        "par": 58,
+        "_id": "6b2ad058988f91512cbc03bc"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b2ad058988f91512cbc0325",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2ad058988f91512cbc032b",
+      "name": "SUB18",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2ad058988f91512cbc032e",
+      "name": "CADETE",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2ad058988f91512cbc0331",
+      "name": "INFANTIL",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2ad058988f91512cbc0334",
+      "name": "ALEVIN",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2ad058988f91512cbc0328",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

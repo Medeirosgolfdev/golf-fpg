@@ -1,7 +1,7 @@
 {
   "tourId": 76323,
   "url": "https://www.nextcaddy.com/tour/76323",
-  "scrapedAt": "2026-12-21T11:41:38.956Z",
+  "scrapedAt": "2026-12-28T12:57:32.602Z",
   "meta": {
     "name": "LEGS 21/12/26",
     "organizer": null,
@@ -21,10 +21,184 @@
     "dateIso": "2026-12-21",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 28,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 12,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Markus Ruulio",
+          "licencia": "AM83040750",
+          "hcp": 11.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2473053
+        },
+        {
+          "pos": 2,
+          "name": "Susan Wood",
+          "licencia": "AM83931328",
+          "hcp": 20.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 31,
+          "toPar": 5,
+          "inscribedId": 2473047
+        },
+        {
+          "pos": 3,
+          "name": "Maria Escamilla Banderas",
+          "licencia": "AM83783189",
+          "hcp": 17.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2473058
+        },
+        {
+          "pos": 4,
+          "name": "Michael John Preston",
+          "licencia": "AM83773049",
+          "hcp": 21.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 30,
+          "toPar": 6,
+          "inscribedId": 2473054
+        },
+        {
+          "pos": 5,
+          "name": "Ian Sandells",
+          "licencia": "AM83907255",
+          "hcp": 15.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2473059
+        },
+        {
+          "pos": 6,
+          "name": "Karen Grant",
+          "licencia": "AM83603624",
+          "hcp": 26.3,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2473046
+        },
+        {
+          "pos": 7,
+          "name": "Alison Gould",
+          "licencia": "AM83494079",
+          "hcp": 15.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2473051
+        },
+        {
+          "pos": 8,
+          "name": "Jose Muñoz Perez",
+          "licencia": "AM83326777",
+          "hcp": 20.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2473050
+        },
+        {
+          "pos": 9,
+          "name": "Leo Lee Potts",
+          "licencia": "AM83344726",
+          "hcp": 19.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2473056
+        },
+        {
+          "pos": 10,
+          "name": "Stephen Broadway May",
+          "licencia": "AM83480761",
+          "hcp": 21.6,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": 13,
+          "inscribedId": 2473060
+        },
+        {
+          "pos": 11,
+          "name": "Ruth Eyre Pugh",
+          "licencia": "AM83064436",
+          "hcp": 15.7,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2473049
+        },
+        {
+          "pos": 12,
+          "name": "David Robert Lethbridge",
+          "licencia": "AM83321938",
+          "hcp": 25.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": 16,
+          "inscribedId": 2473044
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 12
+    }
+  },
   "inscritos": [
     {
       "orden": 1,

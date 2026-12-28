@@ -1,0 +1,128 @@
+{
+  "gameId": "6b2abfa4c200aeda977009f9",
+  "fetchedAt": "2026-12-28T13:00:04.422Z",
+  "game": {
+    "_id": "6b2abfa4c200aeda977009f9",
+    "name": "TORNEO JUVENIL DE REYES GOLF GUADIANA 2027",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-01-09T08:00:00.000Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b2abfa4c200aeda97700a26",
+      "name": "TORNEO JUVENIL DE REYES GOLF GUADIANA 2027",
+      "clientName": "Federación Extremeña de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a694d36dfe90dea2d5d",
+      "name": "GOLF GUADIANA",
+      "city": "BADAJOZ",
+      "state": "BADAJOZ",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de79a694d36dfe90dea2d5e",
+      "name": "GOLF GUADIANA - Golf Guadiana",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.2,
+        "slope": 138,
+        "par": 72,
+        "_id": "6b2abfa4c200aeda97700aba"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.1,
+        "slope": 129,
+        "par": 72,
+        "_id": "6b2abfa4c200aeda97700ad2"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.3,
+        "slope": 128,
+        "par": 72,
+        "_id": "6b2abfa4c200aeda97700aea"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.7,
+        "slope": 136,
+        "par": 72,
+        "_id": "6b2abfa4c200aeda97700b02"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.8,
+        "slope": 135,
+        "par": 72,
+        "_id": "6b2abfa4c200aeda97700aa2"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.8,
+        "slope": 131,
+        "par": 72,
+        "_id": "6b2abfa4c200aeda97700b1a"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b2abfa4c200aeda97700a3e",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2abfa4c200aeda97700a41",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

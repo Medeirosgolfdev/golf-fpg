@@ -1,6 +1,6 @@
 {
   "gameId": "6b16de173ebe6bf8e203978b",
-  "fetchedAt": "2026-12-21T11:46:02.211Z",
+  "fetchedAt": "2026-12-28T13:00:38.047Z",
   "game": {
     "_id": "6b16de173ebe6bf8e203978b",
     "name": "V PRUEBA CIRCUITO JUNIOR 18 HOYOS",
@@ -44,13 +44,13 @@
       },
       {
         "gender": "M",
-        "color": "red",
+        "color": "yellow",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 67.7,
-        "slope": 123,
+        "rating": 71.8,
+        "slope": 134,
         "par": 72,
-        "_id": "6b16de173ebe6bf8e20398dc"
+        "_id": "6b16de173ebe6bf8e2039878"
       },
       {
         "gender": "M",
@@ -64,26 +64,16 @@
       },
       {
         "gender": "M",
-        "color": "yellow",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 71.8,
-        "slope": 134,
-        "par": 72,
-        "_id": "6b16de173ebe6bf8e2039878"
-      }
-    ],
-    "teesFemale": [
-      {
-        "gender": "F",
         "color": "red",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 72.6,
-        "slope": 131,
+        "rating": 67.7,
+        "slope": 123,
         "par": 72,
-        "_id": "6b16de173ebe6bf8e20398c3"
-      },
+        "_id": "6b16de173ebe6bf8e20398dc"
+      }
+    ],
+    "teesFemale": [
       {
         "gender": "F",
         "color": "blue",
@@ -93,6 +83,16 @@
         "slope": 137,
         "par": 72,
         "_id": "6b16de173ebe6bf8e2039891"
+      },
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 72.6,
+        "slope": 131,
+        "par": 72,
+        "_id": "6b16de173ebe6bf8e20398c3"
       }
     ]
   },

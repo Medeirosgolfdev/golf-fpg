@@ -1,0 +1,180 @@
+{
+  "gameId": "6b2acfcbc200aeda9713115a",
+  "fetchedAt": "2026-12-28T13:00:20.143Z",
+  "game": {
+    "_id": "6b2acfcbc200aeda9713115a",
+    "name": "I ZONAL EXTREMADURA CASTILLA Y LEON (LA VALMUZA)",
+    "status": "scheduled",
+    "scheduleStartDate": "2027-04-04T07:00:10.288Z",
+    "scheduleEndDate": null,
+    "federation": "ESP",
+    "lap": "lap18",
+    "pointMode": "strokePlay",
+    "defaultTeeColorMale": "yellow",
+    "defaultTeeColorFemale": "red",
+    "tournament": {
+      "_id": "6b2acfcbc200aeda97131187",
+      "name": "I ZONAL EXTREMADURA CASTILLA Y LEON (LA VALMUZA)",
+      "clientName": "Federación Extremeña de Golf",
+      "isSingleGame": true
+    },
+    "club": {
+      "_id": "5de79a694d36dfe90dea2d6e",
+      "name": "CAMPO DE GOLF DE TALAYUELA",
+      "city": "TALAYUELA",
+      "state": "CÁCERES",
+      "country": "ESP"
+    },
+    "course": {
+      "_id": "5de7afa7f7b0e9346a7024cf",
+      "name": "CAMPO TALAYUELA - A+A",
+      "isShort": false,
+      "isPitchAndPutt": false
+    },
+    "teesMale": [
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74.8,
+        "slope": 134,
+        "par": 72,
+        "_id": "6b2acfcbc200aeda97131236"
+      },
+      {
+        "gender": "M",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 69.2,
+        "slope": 123,
+        "par": 74,
+        "_id": "6b2acfcbc200aeda9713124f"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 67.4,
+        "slope": 117,
+        "par": 74,
+        "_id": "6b2acfcbc200aeda9713129a"
+      },
+      {
+        "gender": "M",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 70.8,
+        "slope": 129,
+        "par": 74,
+        "_id": "6b2acfcbc200aeda97131268"
+      }
+    ],
+    "teesFemale": [
+      {
+        "gender": "F",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.4,
+        "slope": 133,
+        "par": 74,
+        "_id": "6b2acfcbc200aeda9713121d"
+      },
+      {
+        "gender": "F",
+        "color": "blue",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 74,
+        "slope": 140,
+        "par": 74,
+        "_id": "6b2acfcbc200aeda97131281"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "_id": "6b2acfcbc200aeda9713119f",
+      "name": "SCRATCH",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acfcbc200aeda971311a5",
+      "name": "SUB18",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acfcbc200aeda971311a8",
+      "name": "CADETE",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acfcbc200aeda971311ab",
+      "name": "INFANTIL",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acfcbc200aeda971311ae",
+      "name": "ALEVIN",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    },
+    {
+      "_id": "6b2acfcbc200aeda971311a2",
+      "name": "HANDICAP",
+      "gender": null,
+      "ageMin": null,
+      "ageMax": null,
+      "hcpMin": null,
+      "hcpMax": null,
+      "teeColor": null,
+      "players": [],
+      "rankingError": null,
+      "scorecardErrors": []
+    }
+  ],
+  "card": []
+}

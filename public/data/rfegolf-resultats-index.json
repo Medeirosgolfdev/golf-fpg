@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T11:53:03.530Z",
+  "generatedAt": "2026-12-28T13:07:22.730Z",
   "source": "scripts/build-rfegolf-index.js",
-  "total": 6094,
-  "totalCompetitions": 6094,
-  "skipped": 112,
+  "total": 6127,
+  "totalCompetitions": 6127,
+  "skipped": 125,
   "byYear": {
     "2017": 1,
     "2018": 10,
@@ -14,7 +14,7 @@
     "2023": 264,
     "2024": 276,
     "2025": 413,
-    "2026": 4773,
+    "2026": 4806,
     "2027": 29
   },
   "byCategory": {
@@ -25,7 +25,7 @@
     "Sub-14": 10,
     "Alevín": 138,
     "Cadete": 33,
-    "Juvenil": 358,
+    "Juvenil": 359,
     "Benjamín": 146,
     "Sub-21": 29,
     "Sub-25": 9,
@@ -35,8 +35,8 @@
   },
   "bySource": {
     "rfegolf": 562,
-    "nextcaddy": 5019,
-    "golfdirecto": 141,
+    "nextcaddy": 5051,
+    "golfdirecto": 142,
     "livegolfscoring": 300,
     "fng": 8,
     "fgcv": 43,
@@ -579,7 +579,7 @@
       "compId": 195104,
       "file": "195104.json",
       "filePath": "rfegolf-resultats/195104.json",
-      "url": "https://rfegolf.es/competicion/toyota-world-junior-cup",
+      "url": "https://rfegolf.es/competicion/toyota-world-junior-cup-2027",
       "name": "Toyota World Junior Cup",
       "year": 2027,
       "category": "Junior",
@@ -604,7 +604,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-14T20:32:14.613Z"
+      "scrapedAt": "2026-12-28T12:54:58.911Z"
     },
     {
       "source": "rfegolf",
@@ -925,7 +925,7 @@
       "hcpLimitMen": null,
       "hcpLimitWomen": null,
       "counts": {
-        "admitidos": 0,
+        "admitidos": 5,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -934,7 +934,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-06T10:07:05.568Z"
+      "scrapedAt": "2026-12-28T12:54:43.434Z"
     },
     {
       "source": "rfegolf",
@@ -958,7 +958,7 @@
       "hcpLimitMen": null,
       "hcpLimitWomen": null,
       "counts": {
-        "admitidos": 0,
+        "admitidos": 5,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -967,7 +967,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-06T10:06:58.128Z"
+      "scrapedAt": "2026-12-28T12:54:38.548Z"
     },
     {
       "source": "rfegolf",
@@ -1001,6 +1001,45 @@
       "leaderboardPlayers": 0,
       "roster": [],
       "scrapedAt": "2026-12-06T10:07:02.524Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76450,
+      "tourId": 76450,
+      "file": "76450.json",
+      "filePath": "nextcaddy/76450.json",
+      "name": "RESERVAS SALIDAS 31 DE DICIEMBRE",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-31",
+      "dateEnd": "2026-12-31",
+      "dateStartIso": "2026-12-31",
+      "dateEndIso": "2026-12-31",
+      "course": "Real Club Sevilla Golf",
+      "courseCode": "AM85",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 87,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:47.555Z"
     },
     {
       "source": "nextcaddy",
@@ -1039,7 +1078,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:47.825Z"
+      "scrapedAt": "2026-12-28T12:57:47.082Z"
     },
     {
       "source": "nextcaddy",
@@ -1069,7 +1108,7 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 6,
+        "admitidos": 10,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -1078,7 +1117,317 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:47.358Z"
+      "scrapedAt": "2026-12-28T12:57:46.826Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76511,
+      "tourId": 76511,
+      "file": "76511.json",
+      "filePath": "nextcaddy/76511.json",
+      "name": "Jueves Cartujano - Jª16 - 3T 26",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Escuela Pública la Cartuja",
+      "courseCode": "AMG3",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros Facebo",
+      "categories": [
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 32,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:46.810Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76498,
+      "tourId": 76498,
+      "file": "76498.json",
+      "filePath": "nextcaddy/76498.json",
+      "name": "MENSDAY2912",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Miraflores Golf",
+      "courseCode": "AM76",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros Facebo",
+      "categories": [
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 0,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:46.397Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76492,
+      "tourId": 76492,
+      "file": "76492.json",
+      "filePath": "nextcaddy/76492.json",
+      "name": "VOBS COMPETITION",
+      "year": 2026,
+      "category": null,
+      "sex": "M",
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Villa Nueva Golf Resort",
+      "courseCode": "AMD5",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Senio",
+      "categories": [
+        "Caballeros",
+        "Senior Masculino",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 13,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:45.954Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76477,
+      "tourId": 76477,
+      "file": "76477.json",
+      "filePath": "nextcaddy/76477.json",
+      "name": "DAMAS IND STB 18H SUR",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Real Club de Golf Guadalmina",
+      "courseCode": "AM51",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Señoras Facebook",
+      "categories": [
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 18,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "holes": 18,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:45.894Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76462,
+      "tourId": 76462,
+      "file": "76462.json",
+      "filePath": "nextcaddy/76462.json",
+      "name": "V TORNEO DE GOLF FIN DE AÑO 2026",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Real Club de Campo de Cordoba",
+      "courseCode": "AM06",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros Facebo",
+      "categories": [
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 96,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:45.964Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76461,
+      "tourId": 76461,
+      "file": "76461.json",
+      "filePath": "nextcaddy/76461.json",
+      "name": "Sherry International Golf Group (SIGG) - Martes 29 diciembre 2026 (Grupo privado)",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Sherry Golf Jerez",
+      "courseCode": "AMC3",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Señoras  Caballer",
+      "categories": [
+        "Señoras",
+        "Caballeros",
+        "Senior",
+        "Infantil",
+        "Profesional",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 24,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:45.839Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76437,
+      "tourId": 76437,
+      "file": "76437.json",
+      "filePath": "nextcaddy/76437.json",
+      "name": "Empleados vs Abonados",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Club Deportivo Añoreta Golf",
+      "courseCode": "AM75",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 46,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:45.799Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76416,
+      "tourId": 76416,
+      "file": "76416.json",
+      "filePath": "nextcaddy/76416.json",
+      "name": "Evento Mesa Redonda Golf Hermanos López-Chacarra",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-29",
+      "dateEnd": "2026-12-29",
+      "dateStartIso": "2026-12-29",
+      "dateEndIso": "2026-12-29",
+      "course": "Race",
+      "courseCode": "CM04",
+      "organizer": "Federacion de Golf de Madrid",
+      "federation": "Federacion de Golf de Madrid",
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Juvenil",
+        "Profesional",
+        "Infantil",
+        "Senior"
+      ],
+      "counts": {
+        "admitidos": 28,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:45.619Z"
     },
     {
       "source": "nextcaddy",
@@ -1109,7 +1458,7 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 30,
+        "admitidos": 28,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -1118,7 +1467,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:47.331Z"
+      "scrapedAt": "2026-12-28T12:57:45.571Z"
     },
     {
       "source": "nextcaddy",
@@ -1138,17 +1487,17 @@
       "courseCode": "CM18",
       "organizer": "Federacion de Golf de Madrid",
       "federation": "Federacion de Golf de Madrid",
-      "format": "Stableford (Handicap) Liga Femenina 2026",
+      "format": "Stableford (Scratch) Liga Femenina 2026",
       "categories": [
-        "Caballeros",
         "Señoras",
         "Juvenil",
+        "profesional",
         "Infantil",
         "Profesional",
         "Senior"
       ],
       "counts": {
-        "admitidos": 38,
+        "admitidos": 39,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -1157,7 +1506,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:47.142Z"
+      "scrapedAt": "2026-12-28T12:57:44.205Z"
     },
     {
       "source": "nextcaddy",
@@ -1200,11 +1549,11 @@
     },
     {
       "source": "nextcaddy",
-      "id": 76345,
-      "tourId": 76345,
-      "file": "76345.json",
-      "filePath": "nextcaddy/76345.json",
-      "name": "Torneo Grupo Privado Herraiz (Grupo Privado)",
+      "id": 76496,
+      "tourId": 76496,
+      "file": "76496.json",
+      "filePath": "nextcaddy/76496.json",
+      "name": "monday club",
       "year": 2026,
       "category": null,
       "sex": null,
@@ -1212,8 +1561,57 @@
       "dateEnd": "2026-12-28",
       "dateStartIso": "2026-12-28",
       "dateEndIso": "2026-12-28",
-      "course": "Sherry Golf Jerez",
-      "courseCode": "AMC3",
+      "course": "Santa María Golf & Country Club",
+      "courseCode": "AM86",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 9,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 9,
+      "roster": [
+        "axel anspach lengemann",
+        "brendan connolly",
+        "david a robinson",
+        "david sharpe",
+        "eugene christopher suffredini",
+        "mark charles rose",
+        "neil duncan",
+        "paul parkins",
+        "robert fulcher"
+      ],
+      "scrapedAt": "2026-12-28T12:57:43.713Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76495,
+      "tourId": 76495,
+      "file": "76495.json",
+      "filePath": "nextcaddy/76495.json",
+      "name": "monday club",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-28",
+      "dateEnd": "2026-12-28",
+      "dateStartIso": "2026-12-28",
+      "dateEndIso": "2026-12-28",
+      "course": "Santa María Golf & Country Club",
+      "courseCode": "AM86",
       "organizer": null,
       "federation": null,
       "format": "Stableford (Handicap)  Caballeros  Señor",
@@ -1235,15 +1633,133 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:47.121Z"
+      "scrapedAt": "2026-12-28T12:57:43.702Z"
     },
     {
       "source": "nextcaddy",
-      "id": 76007,
-      "tourId": 76007,
-      "file": "76007.json",
-      "filePath": "nextcaddy/76007.json",
-      "name": "Medina Vs The Rest of the World (Grupo Privado)",
+      "id": 76443,
+      "tourId": 76443,
+      "file": "76443.json",
+      "filePath": "nextcaddy/76443.json",
+      "name": "HOMBRES IND STB SUR 28.12.2026",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-28",
+      "dateEnd": "2026-12-28",
+      "dateStartIso": "2026-12-28",
+      "dateEndIso": "2026-12-28",
+      "course": "Real Club de Golf Guadalmina",
+      "courseCode": "AM51",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Espec",
+      "categories": [
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 41,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:43.668Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76367,
+      "tourId": 76367,
+      "file": "76367.json",
+      "filePath": "nextcaddy/76367.json",
+      "name": "T.  MAYOR/MENOR NAVIDAD 9 HOYOS 28-12-26",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-28",
+      "dateEnd": "2026-12-28",
+      "dateStartIso": "2026-12-28",
+      "dateEndIso": "2026-12-28",
+      "course": "Real Club de Golf Vista Hermosa",
+      "courseCode": "AM05",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros 13 Año",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 44,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "holes": 9,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:43.627Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76366,
+      "tourId": 76366,
+      "file": "76366.json",
+      "filePath": "nextcaddy/76366.json",
+      "name": "T.  MAYOR/MENOR NAVIDAD 18 HOYOS 28-12-26",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-28",
+      "dateEnd": "2026-12-28",
+      "dateStartIso": "2026-12-28",
+      "dateEndIso": "2026-12-28",
+      "course": "Real Club de Golf Vista Hermosa",
+      "courseCode": "AM05",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 52,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "holes": 18,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:43.550Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76345,
+      "tourId": 76345,
+      "file": "76345.json",
+      "filePath": "nextcaddy/76345.json",
+      "name": "Torneo Grupo Privado Herraiz (Grupo Privado)",
       "year": 2026,
       "category": null,
       "sex": null,
@@ -1274,7 +1790,251 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:46.974Z"
+      "scrapedAt": "2026-12-28T12:57:43.507Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76007,
+      "tourId": 76007,
+      "file": "76007.json",
+      "filePath": "nextcaddy/76007.json",
+      "name": "Medina Vs The Rest of the World (Grupo Privado)",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-28",
+      "dateEnd": "2026-12-28",
+      "dateStartIso": "2026-12-28",
+      "dateEndIso": "2026-12-28",
+      "course": "Sherry Golf Jerez",
+      "courseCode": "AMC3",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 20,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:43.495Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76439,
+      "tourId": 76439,
+      "file": "76439.json",
+      "filePath": "nextcaddy/76439.json",
+      "name": "Premio Familia Morenés Doble Mejor Bola",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-27",
+      "dateEnd": "2026-12-27",
+      "dateStartIso": "2026-12-27",
+      "dateEndIso": "2026-12-27",
+      "course": "Sherry Golf Jerez",
+      "courseCode": "AMC3",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 20,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:41.589Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76438,
+      "tourId": 76438,
+      "file": "76438.json",
+      "filePath": "nextcaddy/76438.json",
+      "name": "GRUPO ANTONIO HORMIGO",
+      "year": 2026,
+      "category": null,
+      "sex": "M",
+      "dateStart": "2026-12-27",
+      "dateEnd": "2026-12-27",
+      "dateStartIso": "2026-12-27",
+      "dateEndIso": "2026-12-27",
+      "course": "Montecastillo Barceló Golf Club",
+      "courseCode": "AM29",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Senior Masculino",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 32,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 60,
+      "roster": [
+        "agustin martinez navarro",
+        "angel jimenez romero",
+        "antonio espinosa alonso",
+        "antonio luis hormigo leon",
+        "arturo redondo gandarias",
+        "federico aguilar cazorla",
+        "fernando diz lois ruiz",
+        "jesus gonzalez herranz",
+        "jose antonio martinez fernandez",
+        "jose ignacio herrero alegria",
+        "jose juan bocarando gutierrez",
+        "jose maria gonzalez herranz",
+        "juan antonio navarrete de carcer",
+        "juan delgado gazquez",
+        "julio moratalla alonso",
+        "luis redondo gandarias",
+        "manuel antonio paz paz",
+        "manuel cruz cumbreras",
+        "manuel gullon gullon",
+        "manuel pablo gil",
+        "miguel angel duran ladron de guevara",
+        "miguel gonzalez rojas",
+        "pablo heredia larios",
+        "pablo ridao ceballos",
+        "pedro mendez zubiria",
+        "rafael perez rubio",
+        "rafael prieto garcia",
+        "roberto perez ortega",
+        "samuel guerra librero camacho",
+        "virginia quintana cerezo"
+      ],
+      "scrapedAt": "2026-12-28T12:57:41.573Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76388,
+      "tourId": 76388,
+      "file": "76388.json",
+      "filePath": "nextcaddy/76388.json",
+      "name": "torneo de navidad 27",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-27",
+      "dateEnd": "2026-12-27",
+      "dateStartIso": "2026-12-27",
+      "dateEndIso": "2026-12-27",
+      "course": "Real Club el Candado",
+      "courseCode": "AM04",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Señoras  Caballer",
+      "categories": [
+        "Señoras",
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 0,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:41.474Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76370,
+      "tourId": 76370,
+      "file": "76370.json",
+      "filePath": "nextcaddy/76370.json",
+      "name": "Torneo Grupo Aguilera - Domingo 27 diciembre 2026 (Grupo privado)",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-27",
+      "dateEnd": "2026-12-27",
+      "dateStartIso": "2026-12-27",
+      "dateEndIso": "2026-12-27",
+      "course": "Sherry Golf Jerez",
+      "courseCode": "AMC3",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 16,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 16,
+      "roster": [
+        "antonio rios rey",
+        "dario aguilera pedrajas",
+        "gonzalo mateos merchante",
+        "ignacio ruiz perea",
+        "ildefonso garcia munoz",
+        "jose maria aguilera pedrajas",
+        "jose maria gessa aguilera",
+        "juan baquero alonso",
+        "juan de dios aguilera pedrajas",
+        "luis alberto rodriguez blanco",
+        "manuel bergillos barroso",
+        "marta rodriguez rodriguez",
+        "mauricio garcia de quevedo ruiz",
+        "rocio aumesquet fernandez",
+        "rocio rodriguez de la milla",
+        "victor ruiz gonzalez"
+      ],
+      "scrapedAt": "2026-12-28T12:57:41.479Z"
     },
     {
       "source": "nextcaddy",
@@ -1384,16 +2144,41 @@
         "Senior"
       ],
       "counts": {
-        "admitidos": 22,
+        "admitidos": 23,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:46.486Z"
+      "leaderboardPlayers": 46,
+      "holes": 18,
+      "roster": [
+        "adrian hipolito garcia",
+        "alejandro navarro munoz",
+        "alonso de diego olmos",
+        "alvaro aguilar gomez",
+        "carlota maria diaz monasterio",
+        "eduardo lopez polin martinez",
+        "gonzalo aguilar gomez",
+        "hugo barral bonilla",
+        "ignacio aza medrano",
+        "inigo calvo cabrera",
+        "jacobo ignacio sola romero",
+        "jaime ivanez baquera",
+        "javier barral bonilla",
+        "jorge marques bruna",
+        "mariano navarro munoz",
+        "mario cervera llamazares",
+        "mario ciria fernandez",
+        "marwan aztout el ouari",
+        "nicolas anaya perea",
+        "nicolas corral fuentes",
+        "pablo ciria fernandez",
+        "pablo ivanez baquera",
+        "salvador rubio canas"
+      ],
+      "scrapedAt": "2026-12-28T12:58:51.505Z"
     },
     {
       "source": "nextcaddy",
@@ -1423,16 +2208,78 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 43,
+        "admitidos": 61,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:45.692Z"
+      "leaderboardPlayers": 61,
+      "roster": [
+        "ainoha manzano lucas",
+        "alberto joya lupion",
+        "alejandro rodriguez laserna",
+        "alfonso urena porras",
+        "anibal garcia rodriguez",
+        "antonio hervia munoz",
+        "antonio ona casado",
+        "britt marie borelius",
+        "carlos linares sanchez",
+        "cecilia rodriguez gracia",
+        "daniel mesa garcia",
+        "daniel parron romero",
+        "diego benavides rodriguez",
+        "diego torres gallardo",
+        "ernesto javier navarro morales",
+        "eva maria valverde ferrer",
+        "francisco cordero ruiz",
+        "francisco jose llave gamero",
+        "francisco santiago penco munoz",
+        "francisco venegas alonso",
+        "ignacio garcia chaves",
+        "ignacio rodriguez gracia",
+        "ignacio rodriguez navarro",
+        "iker herrerias catalicio",
+        "isidro suarez gonzalez del valle",
+        "jaime urena porras",
+        "javier sanchez martinez",
+        "joaquin fernandez perez",
+        "jose esteban benavides hueso",
+        "jose francisco de ona navarrete",
+        "jose luis camenforte torres",
+        "jose luis quero crespo",
+        "jose manuel rodriguez laiz",
+        "jose manuel sanz ramirez",
+        "jose miguel garcia diez",
+        "jose pedro tebas meca",
+        "juan carlos calatrava espinosa",
+        "juan felix garcia cerezo",
+        "juan garcia torres",
+        "juan ignacio tejera plasencia",
+        "julia maria marban gonzalez",
+        "luis castillo lafuente",
+        "m concepcion gimenez lafuente",
+        "m del carmen moncada garcia",
+        "manuel enrique garcia granados",
+        "manuel ignacio martinez marin",
+        "manuel silverio caliz martinez",
+        "mario cepeda guzman",
+        "mateo cepeda guzman",
+        "miguel angel moncada garcia",
+        "miguel angel quesada picon",
+        "mirko hernan garcia ramirez",
+        "pablo llave iglesias",
+        "paulino cueli bernal",
+        "pedro navarro imberlon",
+        "pedro ruiz otero",
+        "raimo kalevi rinkinen",
+        "ramon franco reins",
+        "sergio venegas martinez",
+        "vicente blanquet tavira",
+        "walter erni"
+      ],
+      "scrapedAt": "2026-12-28T12:57:41.390Z"
     },
     {
       "source": "nextcaddy",
@@ -1628,9 +2475,35 @@
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:45.256Z"
+      "leaderboardPlayers": 25,
+      "roster": [
+        "alonso pardo esponera",
+        "alvaro abbad jaime de aragon garcia",
+        "alvaro quiros lopez",
+        "ana gross paneque",
+        "antonio merchan casado",
+        "bosco ortiz garcia cascon",
+        "carlos cerdan ruiz",
+        "daniel castedo fernandez",
+        "filip ramos klinecky",
+        "gonzalo perez gonzalez",
+        "hugo zambrano gonzalez",
+        "iker barragan jimenez",
+        "ivan duran campos",
+        "javier del cid gomez",
+        "javier marin fernandez",
+        "liane gavira rodriguez",
+        "luis ramirez barba",
+        "marcos fernandez pina",
+        "marcos sanchez navas",
+        "maria fatas vicente",
+        "marta gil ortega",
+        "martin quiros lopez",
+        "miguel gomez banda",
+        "pau caceres gago",
+        "pepe marin martinez"
+      ],
+      "scrapedAt": "2026-12-28T12:57:41.495Z"
     },
     {
       "source": "nextcaddy",
@@ -1641,7 +2514,7 @@
       "name": "Final Nacional - Parador de Malaga Golf - 1ª y 2ª Categoría",
       "year": 2026,
       "category": null,
-      "sex": null,
+      "sex": "M",
       "dateStart": "2026-12-27",
       "dateEnd": "2026-12-27",
       "dateStartIso": "2026-12-27",
@@ -1650,9 +2523,12 @@
       "courseCode": "MAJC",
       "organizer": null,
       "federation": null,
-      "format": "Medal Play (Handicap)  Caballeros  Señor",
+      "format": "Medal Play (Handicap)  Cadete Masculino",
       "categories": [
-        "Caballeros",
+        "Cadete Masculino",
+        "Junior Masculino",
+        "Infantil Masculino",
+        "Alevin Masculino",
         "Señoras",
         "Infantil",
         "Profesional",
@@ -1660,16 +2536,90 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 77,
+        "admitidos": 73,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:45.474Z"
+      "leaderboardPlayers": 146,
+      "roster": [
+        "akhilesh javier izquierdo perez",
+        "alba schuhmacher herreros",
+        "alejandra diaz pena",
+        "alejandra gil perez",
+        "alejandro gomez morillo",
+        "alex carron miron",
+        "alex juan creix rosello",
+        "alfonso rodriguez sainz",
+        "alvaro flavio aguilera hurtado",
+        "amelia toquero flores",
+        "anika jimenez rybak",
+        "ariadne urpi sala",
+        "bruno romeral rossi",
+        "bruno utrera carracao",
+        "carlos pardo esponera",
+        "casper soudant",
+        "claudia casasola garcia",
+        "claudia robredo martinez",
+        "daniel ramirez trujillo",
+        "daniel ruiz bernal",
+        "david collar campo",
+        "eduardo miralles serra",
+        "erik gillen martori",
+        "felipe fernandez pina",
+        "felix juan de leon mcculloch",
+        "hermes stuart canizares plaja",
+        "hugo fuentes luque",
+        "ibon garcia alonso",
+        "ignacio roman fernandez",
+        "irene salgado rodriguez",
+        "ivan diaz betin",
+        "ivan ruiz lopez",
+        "james charles olivera",
+        "javier bravo gil",
+        "javier quesada chaves",
+        "joaquin pinar de la paz",
+        "joaquin vega de seoane lopez gamonal",
+        "jose harras diaz",
+        "jose maria garcia real",
+        "jose mittelbrum infante",
+        "juan garrido mena",
+        "juan jose rodriguez lopez",
+        "leonardo jimenez rybak",
+        "lucia escamez marin",
+        "lucia grimaldi ferrer",
+        "manuel casasola perez",
+        "manuel fajardo segovia",
+        "marcos perez romero",
+        "maria marin fernandez",
+        "marina amado pastor",
+        "marina san miguel rivas",
+        "martin fernandez aliaga",
+        "martin serrano rodriguez",
+        "martina gutierrez garcia",
+        "mireia ivars anguita",
+        "monica garcia sanchez",
+        "nikita dellwig ilchenko",
+        "noelia quintanilla gutierrez",
+        "ofelia gonzalez carrascosa benitez",
+        "pablo de la torre guisado",
+        "pablo mena chaparro",
+        "pablo moreno jimenez",
+        "paula jimenez tirado",
+        "pedro tineo velazquez",
+        "rodrigo del pino del valle",
+        "rodrigo rojo navarro",
+        "sara rattone",
+        "sofia diaz jimenez",
+        "sofia lopez morales",
+        "sonsoles garcia parrado",
+        "victor sanabria de borja",
+        "weilian sun",
+        "yaiza morales vazquez"
+      ],
+      "scrapedAt": "2026-12-28T12:57:41.604Z"
     },
     {
       "source": "nextcaddy",
@@ -1677,7 +2627,7 @@
       "tourId": 71808,
       "file": "71808.json",
       "filePath": "nextcaddy/71808.json",
-      "name": "V Torneo Padres e Hijos TEM2026 GROSS DENTISTAS Costa del Sol Chaparral Golf",
+      "name": "V Torneo Padres e Hijos TEM2026 GROSS DENTISTAS Costa del Sol         Chaparral Golf",
       "year": 2026,
       "category": null,
       "sex": null,
@@ -1693,15 +2643,13 @@
       "categories": [
         "Caballeros",
         "Señoras",
-        "INFANTIL",
-        "Junior",
         "Infantil",
         "Profesional",
         "Senior",
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 53,
+        "admitidos": 49,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -1710,7 +2658,319 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:44.855Z"
+      "scrapedAt": "2026-12-28T12:57:40.122Z"
+    },
+    {
+      "source": "golfdirecto",
+      "id": "6943ecab4d9bda75305f7465",
+      "gameId": "6943ecab4d9bda75305f7465",
+      "file": "6943ecab4d9bda75305f7465.json",
+      "filePath": "fcg/6943ecab4d9bda75305f7465.json",
+      "name": "XXIV Campeonato Juvenil Crema de Navidad \"Memorial José Luis Catoira\"",
+      "year": 2026,
+      "category": "Juvenil",
+      "sex": null,
+      "dateStart": "2026-12-27",
+      "dateEnd": "2026-12-27",
+      "dateStartIso": "2026-12-27",
+      "dateEndIso": "2026-12-27",
+      "course": "RAC SANTIAGO",
+      "courseCode": null,
+      "organizer": "Federación Gallega de Golf",
+      "format": "strokePlay",
+      "categories": [
+        "SCRATCH",
+        "HANDICAP"
+      ],
+      "counts": {
+        "admitidos": 52,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 52,
+      "roster": [],
+      "nRounds": 1,
+      "tournamentId": "6943ecab4d9bda75305f7495",
+      "tournamentName": "XXIV Campeonato Juvenil Crema de Navidad \"Memorial José Luis Catoira\"",
+      "status": "finished",
+      "scrapedAt": "2026-12-28T12:59:59.639Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76435,
+      "tourId": 76435,
+      "file": "76435.json",
+      "filePath": "nextcaddy/76435.json",
+      "name": "AMIGOSDEMIRAFLORES2612",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "dateStartIso": "2026-12-26",
+      "dateEndIso": "2026-12-26",
+      "course": "Miraflores Golf",
+      "courseCode": "AM76",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Señoras  Caballer",
+      "categories": [
+        "Señoras",
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 8,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 8,
+      "roster": [
+        "alfonso gonzalez pena",
+        "alfonso rosales mata",
+        "fernando cerezo lorente",
+        "francisco quero zumaquero",
+        "juan carlos fernandez perez",
+        "muriel martin",
+        "pablo cesar gomez gonzalez",
+        "rafael gallego aguado"
+      ],
+      "scrapedAt": "2026-12-28T12:57:39.773Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76434,
+      "tourId": 76434,
+      "file": "76434.json",
+      "filePath": "nextcaddy/76434.json",
+      "name": "TORNEO AJAG 26-12-26",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "dateStartIso": "2026-12-26",
+      "dateEndIso": "2026-12-26",
+      "course": "Golf Río Real",
+      "courseCode": "AM52",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 24,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 24,
+      "roster": [
+        "anetta karwacka",
+        "bartel szczebel",
+        "dmitry mushta",
+        "ekaterina lemberg",
+        "fluer de press",
+        "gustavo rodolfo hughes bolana",
+        "irina nikitina zueva",
+        "john cooper",
+        "jorge shaw morales",
+        "jose jimenez gomez",
+        "jose manuel bryan jimenez",
+        "juan ramon siles rubio",
+        "m paz barutell fernandez",
+        "maksym paramonov",
+        "maxim kulyukin romanov",
+        "mikhail kharitonov",
+        "nicholas wardell",
+        "olga trofimova prosviriakova",
+        "pedro plaza pinero",
+        "pedro ragau santos",
+        "perta maes",
+        "raul jose lozada olmedo",
+        "sergey falaleev",
+        "vladimir koshman"
+      ],
+      "scrapedAt": "2026-12-28T12:57:39.238Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76420,
+      "tourId": 76420,
+      "file": "76420.json",
+      "filePath": "nextcaddy/76420.json",
+      "name": "PLAY & WIN IND STBL SUR",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "dateStartIso": "2026-12-26",
+      "dateEndIso": "2026-12-26",
+      "course": "Real Club de Golf Guadalmina",
+      "courseCode": "AM51",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 20,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 40,
+      "roster": [
+        "ali reza raismohammadi",
+        "angel hidalgo jordan",
+        "bjorn bjarstad",
+        "cecilia lager",
+        "christiaan reijnders le rutte",
+        "fidel mencia martin",
+        "francisco gonzalez rodriguez",
+        "francisco jose castano bardisa",
+        "francisco mayo alastuey",
+        "hans lager",
+        "jamal benabdallah driss",
+        "jose duarte aguilar",
+        "jose juantegui azpilicueta",
+        "jose ramon feito feito",
+        "juan antonio ruiz ruiz",
+        "kraak johannes",
+        "lars sjumarken",
+        "miguel angel gutierrez oneto",
+        "okkie marie reynders boekema",
+        "rosenilda rodrigues da costa"
+      ],
+      "scrapedAt": "2026-12-28T12:57:39.168Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76407,
+      "tourId": 76407,
+      "file": "76407.json",
+      "filePath": "nextcaddy/76407.json",
+      "name": "PULL",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "dateStartIso": "2026-12-26",
+      "dateEndIso": "2026-12-26",
+      "course": "la Monacilla Golf Club",
+      "courseCode": "AMG8",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 60,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:39.184Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76387,
+      "tourId": 76387,
+      "file": "76387.json",
+      "filePath": "nextcaddy/76387.json",
+      "name": "TORNEO MULLIGANS",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "dateStartIso": "2026-12-26",
+      "dateEndIso": "2026-12-26",
+      "course": "Club Hato Verde",
+      "courseCode": "AMF7",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 23,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 23,
+      "roster": [
+        "antonio martin fernandez",
+        "antonio martinez bone ruiz",
+        "david corrochano rubio",
+        "eduardo domecq lacroze",
+        "gonzalo baron de solis",
+        "gonzalo llorente martin sacristan",
+        "jacobo higuera mata",
+        "jesus dominguez sanchez",
+        "jose joaquin de bethencourt fernandez",
+        "juan carvajo lucena",
+        "juan manuel de los santos labrador",
+        "lucas domecq lacroze",
+        "luis risquete requena",
+        "manuel baron de solis beaumont",
+        "mateo domecq lacroze",
+        "miguel esquivias dominguez",
+        "norberto manuel lopez de la rosa",
+        "pablo marquez herrera",
+        "pablo uribe cebreros",
+        "pedro risquete requena",
+        "rafael ortiz florez",
+        "rodrigo carrillo de mendoza vazquez",
+        "sergio gonzalez morales"
+      ],
+      "scrapedAt": "2026-12-28T12:57:38.732Z"
     },
     {
       "source": "nextcaddy",
@@ -1740,16 +3000,29 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 0,
+        "admitidos": 12,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:43.272Z"
+      "leaderboardPlayers": 12,
+      "roster": [
+        "alvaro martinez navarro",
+        "antonio garcia rios",
+        "fernando ferruz guerrero",
+        "gonzalo guillermo sacerdote",
+        "jose antonio ariza ruiz",
+        "jose antonio garcia jimenez",
+        "jose manuel galvez del postigo guerrero",
+        "juan jose cantero angulo",
+        "luis antonio morales buljan",
+        "nerea acosta ruiz",
+        "victoria ariza zambrana",
+        "yury tabolich"
+      ],
+      "scrapedAt": "2026-12-28T12:57:38.706Z"
     },
     {
       "source": "nextcaddy",
@@ -1779,7 +3052,7 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 75,
+        "admitidos": 76,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -1788,7 +3061,220 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:43.727Z"
+      "scrapedAt": "2026-12-28T12:57:38.773Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 75971,
+      "tourId": 75971,
+      "file": "75971.json",
+      "filePath": "nextcaddy/75971.json",
+      "name": "TORNEO DE NAVIDAD SCRAMBLE EQUIPOS 4",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-26",
+      "dateEnd": "2026-12-26",
+      "dateStartIso": "2026-12-26",
+      "dateEndIso": "2026-12-26",
+      "course": null,
+      "courseCode": null,
+      "organizer": null,
+      "federation": null,
+      "format": "Medal Play (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 35,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:38.160Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76414,
+      "tourId": 76414,
+      "file": "76414.json",
+      "filePath": "nextcaddy/76414.json",
+      "name": "TORNEO CUMPLE GOLLUR",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-24",
+      "dateEnd": "2026-12-24",
+      "dateStartIso": "2026-12-24",
+      "dateEndIso": "2026-12-24",
+      "course": "Villa Nueva Golf Resort",
+      "courseCode": "AMD5",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 8,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 8,
+      "roster": [
+        "antonio cordero fernandez",
+        "ignacio guerrero picardo",
+        "inigo landeta ruiz mateos",
+        "jaime terron guijarro",
+        "javier ollero ruiz gollury",
+        "javier velasco aguirre",
+        "jose ferradans ribelles",
+        "miguel isidoro goizueta velasco"
+      ],
+      "scrapedAt": "2026-12-28T12:57:37.879Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76398,
+      "tourId": 76398,
+      "file": "76398.json",
+      "filePath": "nextcaddy/76398.json",
+      "name": "PARTIDA NACIMIENTO DE JESUS ",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-24",
+      "dateEnd": "2026-12-24",
+      "dateStartIso": "2026-12-24",
+      "dateEndIso": "2026-12-24",
+      "course": "la Monacilla Golf Club",
+      "courseCode": "AMG8",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Señoras  Blaesp20",
+      "categories": [
+        "Señoras",
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 8,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:36.986Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76390,
+      "tourId": 76390,
+      "file": "76390.json",
+      "filePath": "nextcaddy/76390.json",
+      "name": "VI LIGA FEMENINA GOLF CARTUJA Jª3 - 24/12/26",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-24",
+      "dateEnd": "2026-12-24",
+      "dateStartIso": "2026-12-24",
+      "dateEndIso": "2026-12-24",
+      "course": "Escuela Pública la Cartuja",
+      "courseCode": "AMG3",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Señoras Facebook",
+      "categories": [
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 10,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:36.950Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76389,
+      "tourId": 76389,
+      "file": "76389.json",
+      "filePath": "nextcaddy/76389.json",
+      "name": "VOBS COMPETITION",
+      "year": 2026,
+      "category": null,
+      "sex": "M",
+      "dateStart": "2026-12-24",
+      "dateEnd": "2026-12-24",
+      "dateStartIso": "2026-12-24",
+      "dateEndIso": "2026-12-24",
+      "course": "Villa Nueva Golf Resort",
+      "courseCode": "AMD5",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Senio",
+      "categories": [
+        "Caballeros",
+        "Senior Masculino",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 9,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 9,
+      "roster": [
+        "bret myles duncan",
+        "glynn rodgers",
+        "jeff shellton",
+        "kieran byrne",
+        "matthew colin anderson",
+        "michael marney",
+        "paul boyce howarth",
+        "paul monks",
+        "robert edward jewell"
+      ],
+      "scrapedAt": "2026-12-28T12:57:36.713Z"
     },
     {
       "source": "nextcaddy",
@@ -1818,16 +3304,31 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 1,
+        "admitidos": 14,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:43.208Z"
+      "leaderboardPlayers": 14,
+      "roster": [
+        "adriana verwater",
+        "borja cantos de ysasi",
+        "christopher j jameson",
+        "dean jannone",
+        "javier canas bartivas",
+        "jesus cantos ruiz",
+        "jose manuel salido hedrera",
+        "linda jameson",
+        "lorenzo carrion mata",
+        "miguel angel becerra moya",
+        "miguel careaga berge",
+        "peter green",
+        "raul barroso benitez",
+        "tomas romero abad"
+      ],
+      "scrapedAt": "2026-12-28T12:57:36.474Z"
     },
     {
       "source": "nextcaddy",
@@ -1857,7 +3358,7 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 63,
+        "admitidos": 74,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -1866,7 +3367,238 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:43.247Z"
+      "scrapedAt": "2026-12-28T12:57:36.504Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76381,
+      "tourId": 76381,
+      "file": "76381.json",
+      "filePath": "nextcaddy/76381.json",
+      "name": "TORNEO NOCHEBUENA INTERSEMANAL SENIOR 23/12/2026",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-23",
+      "dateEnd": "2026-12-23",
+      "dateStartIso": "2026-12-23",
+      "dateEndIso": "2026-12-23",
+      "course": "Real Club de Campo de Cordoba",
+      "courseCode": "AM06",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Señoras  Caballer",
+      "categories": [
+        "SENIOR",
+        "Señoras",
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 20,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 20,
+      "roster": [
+        "adolfo marin moreno",
+        "alfonso carbonell porras",
+        "basilio sanchez rufo",
+        "braulio moreno munoz",
+        "carlos jose lopez herrera",
+        "carlos mino burgos",
+        "encarnacion moreno calderon",
+        "francisco camacho romera",
+        "francisco leon espinosa",
+        "ignacio luque luque",
+        "inigo cabello suarez guanes",
+        "jaime rodriguez palomar",
+        "javier soriano cuadrado",
+        "jesus merida garcia",
+        "joaquin alberto morales martinez",
+        "jose enrique ortiz garcia",
+        "jose fernando ferrer sanchez",
+        "juan diego rodriguez fernandez",
+        "manuel perez de la lastra cano",
+        "miguel angel serrano galan"
+      ],
+      "scrapedAt": "2026-12-28T12:57:36.436Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76380,
+      "tourId": 76380,
+      "file": "76380.json",
+      "filePath": "nextcaddy/76380.json",
+      "name": "FROGS 23/12/2026",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-23",
+      "dateEnd": "2026-12-23",
+      "dateStartIso": "2026-12-23",
+      "dateEndIso": "2026-12-23",
+      "course": "Lauro Golf",
+      "courseCode": "AM83",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 27,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 27,
+      "roster": [
+        "alison marshall",
+        "alistair marshall",
+        "allan peirson",
+        "andrew james dodd",
+        "anne bourne",
+        "astrid ceelen",
+        "charles holding",
+        "darrell parker",
+        "dietmar kacnik",
+        "enrique garcia vega",
+        "gordon millar",
+        "henry andrew bourne",
+        "james eadie",
+        "kevin eadie",
+        "leena sairo",
+        "lesley pert",
+        "maria escamilla banderas",
+        "martyn curtis",
+        "nigel oldroyd",
+        "paul maloney",
+        "petri valajarvi",
+        "philip farmer",
+        "piero repetto",
+        "shaun gell",
+        "terence hodges",
+        "tessa gell",
+        "tim oakley"
+      ],
+      "scrapedAt": "2026-12-28T12:57:35.872Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76375,
+      "tourId": 76375,
+      "file": "76375.json",
+      "filePath": "nextcaddy/76375.json",
+      "name": "VII COPA VACANCES",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-23",
+      "dateEnd": "2026-12-23",
+      "dateStartIso": "2026-12-23",
+      "dateEndIso": "2026-12-23",
+      "course": "Golf Nuevo Portil",
+      "courseCode": "AM80",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 24,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 24,
+      "roster": [
+        "alfredo delgado medina",
+        "alvaro basa pacheco",
+        "carlos afan de ribera garcia linan",
+        "cayetano barra gonzalez",
+        "domingo galan villanueva",
+        "fernando pacheco lopez de carrizosa",
+        "francisco de borja martin de porres",
+        "inigo benjumea cervera",
+        "javier domecq benjumea",
+        "javier jimenez avecilla",
+        "jose ant loscertales alcaraz",
+        "jose de lora alarcon",
+        "jose m sanchez de ibarguen moreno",
+        "jose maria gil crespo",
+        "juan herrero marti",
+        "lorenzo de alvear bohorquez",
+        "luis alarcon de olazabal",
+        "luis sanchez de ibarguen de damas",
+        "miguel sanchez arjona narvaez",
+        "pablo beca borrero",
+        "pablo pascual terrats tejero",
+        "patricio argueso davila",
+        "rafael beca silos",
+        "santiago benjumea fernandez g"
+      ],
+      "scrapedAt": "2026-12-28T12:57:35.740Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76359,
+      "tourId": 76359,
+      "file": "76359.json",
+      "filePath": "nextcaddy/76359.json",
+      "name": "MINI PRO-AM ESCUELA 23-12-26",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-23",
+      "dateEnd": "2026-12-23",
+      "dateStartIso": "2026-12-23",
+      "dateEndIso": "2026-12-23",
+      "course": "Real Club de Golf Vista Hermosa",
+      "courseCode": "AM05",
+      "organizer": null,
+      "federation": null,
+      "format": "Medal Play (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Profesional",
+        "Infantil",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 40,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:35.079Z"
     },
     {
       "source": "nextcaddy",
@@ -1886,7 +3618,7 @@
       "courseCode": "AMC3",
       "organizer": null,
       "federation": null,
-      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "format": "Medal Play (Handicap)  Caballeros  Señor",
       "categories": [
         "Caballeros",
         "Señoras",
@@ -1897,7 +3629,7 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 24,
+        "admitidos": 27,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -1906,7 +3638,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:43.153Z"
+      "scrapedAt": "2026-12-28T12:57:34.960Z"
     },
     {
       "source": "nextcaddy",
@@ -1936,16 +3668,41 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 22,
+        "admitidos": 24,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:43.055Z"
+      "leaderboardPlayers": 24,
+      "roster": [
+        "andre meier",
+        "antonio jesus delgado utrera",
+        "antonio salado cano",
+        "antonio santos postigo",
+        "aurora del rio garces",
+        "christyan de la cruz santaolalla",
+        "esteban vigo ariza",
+        "fernando moran calvo sotelo",
+        "francisco javier garcia varela",
+        "francisco javier oliver palacios",
+        "inocencio villar chicano",
+        "javier gallego melgares",
+        "joris van riel",
+        "jose manuel gonzalez lafuente",
+        "jose manuel torres rivero",
+        "manuel dona flores",
+        "maria del mar pastor tome",
+        "maria jose monteagudo arrebola",
+        "martin carlos martin garcia",
+        "miguel cortes cenalmor",
+        "peter vanderstraeten",
+        "rafael belmonte soria",
+        "raul pendon nebro",
+        "sheena madan"
+      ],
+      "scrapedAt": "2026-12-28T12:57:34.437Z"
     },
     {
       "source": "nextcaddy",
@@ -1985,6 +3742,83 @@
       "leaderboardPlayers": 0,
       "roster": [],
       "scrapedAt": "2026-12-07T14:51:05.096Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76360,
+      "tourId": 76360,
+      "file": "76360.json",
+      "filePath": "nextcaddy/76360.json",
+      "name": "MEN´S DAY 22.12.2026",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-22",
+      "dateEnd": "2026-12-22",
+      "dateStartIso": "2026-12-22",
+      "dateEndIso": "2026-12-22",
+      "course": "Miraflores Golf",
+      "courseCode": "AM76",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros Facebo",
+      "categories": [
+        "Caballeros",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 38,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 38,
+      "roster": [
+        "alexander walsoe",
+        "aneel singh sohal",
+        "angel chacon pineda",
+        "bent nielsen",
+        "bjarne dideriksen",
+        "carlo mazur",
+        "christian andreas solbrig",
+        "david lomax",
+        "dominic michael packwood",
+        "garry miller",
+        "graham blackburn",
+        "jan gulloev",
+        "jesus lopez fernandez",
+        "john hill",
+        "john shiers",
+        "kevin burke",
+        "lars ole bell andersen",
+        "marc antoine enlart",
+        "marc theeus",
+        "martin evans",
+        "martin harrington",
+        "martin pearson",
+        "michael de rijk",
+        "michael partridge",
+        "milan roman",
+        "neil ingram",
+        "olivier katz",
+        "olli pekka vilianen",
+        "orla martin joergensen",
+        "patricius jancovic",
+        "peter bundgard",
+        "ross o sullivan",
+        "shaun james",
+        "shawn mudie",
+        "thomas keenan mcmillan",
+        "timothy barry",
+        "wayne ashe browne",
+        "yann simonon"
+      ],
+      "scrapedAt": "2026-12-28T12:57:34.445Z"
     },
     {
       "source": "nextcaddy",
@@ -2061,7 +3895,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.463Z"
+      "scrapedAt": "2026-12-28T12:57:34.418Z"
     },
     {
       "source": "nextcaddy",
@@ -2100,7 +3934,46 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.254Z"
+      "scrapedAt": "2026-12-28T12:57:33.788Z"
+    },
+    {
+      "source": "nextcaddy",
+      "id": 76328,
+      "tourId": 76328,
+      "file": "76328.json",
+      "filePath": "nextcaddy/76328.json",
+      "name": "VILLANOS NAVIDAD 26",
+      "year": 2026,
+      "category": null,
+      "sex": null,
+      "dateStart": "2026-12-22",
+      "dateEnd": "2026-12-22",
+      "dateStartIso": "2026-12-22",
+      "dateEndIso": "2026-12-22",
+      "course": "Villa Nueva Golf Resort",
+      "courseCode": "AMD5",
+      "organizer": null,
+      "federation": null,
+      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "categories": [
+        "Caballeros",
+        "Señoras",
+        "Infantil",
+        "Profesional",
+        "Senior",
+        "Juvenil"
+      ],
+      "counts": {
+        "admitidos": 11,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 0,
+      "roster": [],
+      "scrapedAt": "2026-12-28T12:57:33.036Z"
     },
     {
       "source": "nextcaddy",
@@ -2130,7 +4003,7 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 77,
+        "admitidos": 72,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -2139,7 +4012,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.237Z"
+      "scrapedAt": "2026-12-28T12:57:33.054Z"
     },
     {
       "source": "nextcaddy",
@@ -2208,16 +4081,94 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 78,
+        "admitidos": 77,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.225Z"
+      "leaderboardPlayers": 154,
+      "roster": [
+        "alfredo trigueros rodriguez",
+        "alicia garcia ruiz",
+        "almudena espinosa chicote",
+        "antonio abril fernandez",
+        "antonio coronel lanzo",
+        "aurora gonzalez manso",
+        "belen laiglesia nieto",
+        "candelario castellanos sanchez",
+        "carlos aguado barba",
+        "carlos alonso rodero",
+        "carlos arnal serrano",
+        "carlos manuel arozamena ruiz",
+        "carlos martin tarascon rivera baldasano",
+        "carlos saiz garcia de dionisio",
+        "carmen alvarez prada",
+        "carmen buesa galiano",
+        "cristina echevarria de rada",
+        "cristina soler baldasano",
+        "domingo adan ortega",
+        "eduardo carrasco gonzalez",
+        "eduardo fernandez bello",
+        "eduardo molina lopez",
+        "enrique albaladejo martinez",
+        "felix marcos sanz gias",
+        "francisco gutierrez morales",
+        "francisco orgaz escalera",
+        "isabel ortega almendro",
+        "isabel verdeja lizama",
+        "javier castro asenjo",
+        "javier maria icaza bilbao",
+        "jesus manuel ramirez renedo",
+        "jesus maria garcia pinilla",
+        "jesus tejera valdivia",
+        "joaquin contreras azuara",
+        "jorge esteban gavin",
+        "jose antonio sierra rosa",
+        "jose duran dominguez",
+        "jose manuel de la ossa durango",
+        "jose manuel martin martin",
+        "jose manuel martinez estrada",
+        "jose maria corral hormigos",
+        "jose rincon bautista",
+        "juan bautista de la hoz pidal",
+        "juan carlos de castro gonzalez",
+        "juan felix perez palomares",
+        "julia alfaro garcia",
+        "julia bardon perez",
+        "julio bayon caja",
+        "linda carol visser visser",
+        "luis bazaga nieto",
+        "luis martin gonzalez",
+        "luis mayor mayor",
+        "luis sebastian martin garcia",
+        "m del mar puerta palomino",
+        "manuel jimenez de diego",
+        "manuel lopez lopez",
+        "manuel sanchez pereira",
+        "maria angeles guijarro alonso",
+        "maria cervera fernandez",
+        "maria del mar cansado comas",
+        "maria del pilar laiglesia nieto",
+        "maria jose tarascon baldasano",
+        "maria teresa fernandez monzon ravena",
+        "matilde pariente serrano",
+        "mercedes llorente gay",
+        "mercedes puerta palomino",
+        "mercedes tarascon baldasano",
+        "miguel angel borreiros cabrera",
+        "miguel carmona maximiano",
+        "nicanor lopez gallego",
+        "pedro rodriguez herranz",
+        "rafael molero moreira",
+        "rafael morante lopera",
+        "rocio lorenzo arroyo poullet",
+        "santiago machuca perez",
+        "tomas segura collado",
+        "vidal angel garcia garcia"
+      ],
+      "scrapedAt": "2026-12-28T12:57:32.883Z"
     },
     {
       "source": "nextcaddy",
@@ -2260,9 +4211,95 @@
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.437Z"
+      "leaderboardPlayers": 158,
+      "holes": 18,
+      "escaloes": [
+        "Alevín",
+        "Infantil",
+        "Cadete"
+      ],
+      "roster": [
+        "adriana garcia lozano",
+        "aitor montes ortiz de pinedo",
+        "alejandra fernandez olano vilarino",
+        "alejandra moreno fernandez",
+        "alfonso rodriguez sainz",
+        "alonso gutierrez manresa",
+        "alvaro herrero bernal",
+        "alvaro mateu alderete",
+        "ana prieto cabrero",
+        "arturo vasquez simbaqueba",
+        "blanca nogales garcia",
+        "bruno paradela martin",
+        "bruno romeral rossi",
+        "carlos ceballos redondo",
+        "carmen fevre de la pena",
+        "casilda fresno de zulueta",
+        "chloe huang xu",
+        "clara maria de la hoz gordo",
+        "clara triguero fernandez",
+        "claudia robredo martinez",
+        "claudia solana rodriguez inciarte",
+        "cristina aparicio vallarino",
+        "daniela lozano ramirez",
+        "eduardo fernandez montoto",
+        "eva pecharroman canales",
+        "felipe seferian gomez acebo",
+        "fernando aldana marraco",
+        "fernando lopez de santiago",
+        "gabriela delgado pascual",
+        "gabriela timpanaro abasolo",
+        "gonzalo lafont garcia",
+        "guillermo cuadrado lopez",
+        "guillermo lopez lopez",
+        "hugo albino cerezo pascual",
+        "hugo martinez cerrada",
+        "hugo rodriguez barba",
+        "ignacio martinez ferreiro",
+        "ignacio roman fernandez",
+        "ines gomez balboa garcia",
+        "inigo rabadan baldasano",
+        "ivan ruiz lopez",
+        "jaime tadeo ortega fernandez de luis",
+        "javier gonzalez diaz benito de las huertas",
+        "joaquin arbones davila estevan",
+        "jorge regalado lara",
+        "jose mittelbrum infante",
+        "juan almansa recasens",
+        "juan massana arias",
+        "juan vilela quero",
+        "julia salvadores saez",
+        "liria siyi hao zhang",
+        "lola prieto cabrero",
+        "lola suarez delgado",
+        "lucas barra morris",
+        "luis valdes de miguel",
+        "marc amboage rodriguez",
+        "maria almansa recasens",
+        "maria de pablo chacon",
+        "maria yravedra aresti",
+        "martin fernandez aliaga",
+        "miguel garcia sanchez",
+        "monica garcia sanchez",
+        "nicolas fernandez gallardo",
+        "nicolas municio pinedo",
+        "olivia lopez lopez",
+        "pablo madrigal isidro",
+        "pablo perez cordero",
+        "paula puerta revuelta",
+        "pilar montells jimenez",
+        "ricardo arturo gomez ugarte",
+        "rut diaz garcia",
+        "sara villen villamiel",
+        "sergio vargas tejerina",
+        "sol nogales garcia",
+        "sophia mingyue jiang",
+        "valvanuz de blas palencia",
+        "victor minghui jiang",
+        "victoria cid fernandez",
+        "weilian sun"
+      ],
+      "scrapedAt": "2026-12-28T12:59:52.729Z"
     },
     {
       "source": "nextcaddy",
@@ -2302,46 +4339,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.119Z"
-    },
-    {
-      "source": "nextcaddy",
-      "id": 76328,
-      "tourId": 76328,
-      "file": "76328.json",
-      "filePath": "nextcaddy/76328.json",
-      "name": "VILLANOS NAVIDAD 26",
-      "year": 2026,
-      "category": null,
-      "sex": null,
-      "dateStart": "2026-12-21",
-      "dateEnd": "2026-12-21",
-      "dateStartIso": "2026-12-21",
-      "dateEndIso": "2026-12-21",
-      "course": "Villa Nueva Golf Resort",
-      "courseCode": "AMD5",
-      "organizer": null,
-      "federation": null,
-      "format": "Stableford (Handicap)  Caballeros  Señor",
-      "categories": [
-        "Caballeros",
-        "Señoras",
-        "Infantil",
-        "Profesional",
-        "Senior",
-        "Juvenil"
-      ],
-      "counts": {
-        "admitidos": 11,
-        "reservas": 0,
-        "bajas": 0,
-        "invitados": 0,
-        "noAdmitidos": 0,
-        "provisional": 0
-      },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.125Z"
+      "scrapedAt": "2026-12-28T12:57:32.655Z"
     },
     {
       "source": "nextcaddy",
@@ -2378,9 +4376,23 @@
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:41.045Z"
+      "leaderboardPlayers": 13,
+      "roster": [
+        "axel anspach lengemann",
+        "david a robinson",
+        "david sharpe",
+        "ernst husa",
+        "eugene christopher suffredini",
+        "jonas lind clement",
+        "mark charles rose",
+        "neil duncan",
+        "oystein heldal",
+        "paul harrison",
+        "paul parkins",
+        "robert fulcher",
+        "stephen boyle"
+      ],
+      "scrapedAt": "2026-12-28T12:57:32.627Z"
     },
     {
       "source": "nextcaddy",
@@ -2417,9 +4429,22 @@
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:38.956Z"
+      "leaderboardPlayers": 12,
+      "roster": [
+        "alison gould",
+        "david robert lethbridge",
+        "ian sandells",
+        "jose munoz perez",
+        "karen grant",
+        "leo lee potts",
+        "maria escamilla banderas",
+        "markus ruulio",
+        "michael john preston",
+        "ruth eyre pugh",
+        "stephen broadway may",
+        "susan wood"
+      ],
+      "scrapedAt": "2026-12-28T12:57:32.602Z"
     },
     {
       "source": "nextcaddy",
@@ -2449,7 +4474,7 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 44,
+        "admitidos": 42,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
@@ -2458,7 +4483,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:38.951Z"
+      "scrapedAt": "2026-12-28T12:57:30.780Z"
     },
     {
       "source": "nextcaddy",
@@ -2478,7 +4503,7 @@
       "courseCode": "CM41",
       "organizer": null,
       "federation": null,
-      "format": "Stableford (Handicap)  Caballeros  Señor",
+      "format": "Medal Play (Handicap)  Caballeros  Señor",
       "categories": [
         "Caballeros",
         "Señoras",
@@ -2495,9 +4520,51 @@
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:38.941Z"
+      "leaderboardPlayers": 82,
+      "roster": [
+        "alberto castor rodriguez",
+        "alvaro guijarro orellana",
+        "ana beatriz pajares calleja",
+        "ana isabel martinez catalan",
+        "antonio prieto diaz cardiel",
+        "araceli gomez benito",
+        "carlos bravo aguirre",
+        "carlos moraleda bravo",
+        "carlos sanchez ruiz",
+        "carmelo yanguas gonzalez",
+        "carmen castejon amenedo",
+        "emilio garcia horcajo",
+        "esther lopez roldan",
+        "felix manuel rubio sanchez aguililla",
+        "francisco e callejon lirola",
+        "francisco javier romera herrero",
+        "frank postiglioni botana",
+        "gaspar romera herrero",
+        "inaki querejeta sanchez",
+        "ivan gonzalez collado",
+        "jose fernandez hernan",
+        "jose trabalon serrano",
+        "juan domingo corbalan portillo",
+        "juan miguel redondo toral",
+        "julio collado arranz",
+        "luis moriano fernandez",
+        "m carmen martinez catalan",
+        "m teresa gil del rio",
+        "manuel maldonado estevez",
+        "maria fernandez garcia",
+        "maria jose sicilia cano",
+        "marisa minguela saez",
+        "miguel angel arroyo galvez",
+        "mikel querejeta sanchez",
+        "pilar diez jimeno",
+        "pilar lopez ferrer",
+        "pilar monte moratilla",
+        "presentacion gallego preciados carrasco",
+        "rafael parrilla andreu",
+        "rosa maria aroca henares",
+        "sergio nicolas campillo"
+      ],
+      "scrapedAt": "2026-12-28T12:57:30.731Z"
     },
     {
       "source": "nextcaddy",
@@ -2536,7 +4603,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:39.194Z"
+      "scrapedAt": "2026-12-28T12:57:31.469Z"
     },
     {
       "source": "nextcaddy",
@@ -2573,9 +4640,31 @@
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:38.887Z"
+      "leaderboardPlayers": 21,
+      "roster": [
+        "adriana verwater",
+        "antonio diaz rivera",
+        "christopher j jameson",
+        "dean jannone",
+        "edward james",
+        "jesus cantos ruiz",
+        "jose antonio peralta fraidias",
+        "jose luis oviedo granados",
+        "jose manuel salido hedrera",
+        "jose maria gallardo gines",
+        "juan carlos monge martinez",
+        "juan jose leyton pena",
+        "juan manuel maraver delgado",
+        "linda jameson",
+        "lorenzo carrion mata",
+        "lucia mendicuti rodriguez",
+        "mark glading",
+        "miguel angel becerra moya",
+        "peter green",
+        "tomas romero abad",
+        "valentin gago perez"
+      ],
+      "scrapedAt": "2026-12-28T12:57:30.708Z"
     },
     {
       "source": "nextcaddy",
@@ -2614,7 +4703,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:38.885Z"
+      "scrapedAt": "2026-12-28T12:57:30.588Z"
     },
     {
       "source": "nextcaddy",
@@ -2644,16 +4733,54 @@
         "Juvenil"
       ],
       "counts": {
-        "admitidos": 16,
+        "admitidos": 17,
         "reservas": 0,
         "bajas": 0,
         "invitados": 0,
         "noAdmitidos": 0,
         "provisional": 0
       },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-21T11:41:38.787Z"
+      "leaderboardPlayers": 37,
+      "roster": [
+        "alfonso lopez alcazar",
+        "alvaro martinez navarro",
+        "amalia guerrero pontivero",
+        "angel candelas gutierrez",
+        "antonio alvarez segura",
+        "antonio espinosa fuentes",
+        "carlos jorge gonzalez carrasco",
+        "cayetano martinez rubio",
+        "daniel angel grillo guerrero",
+        "eduardo miguel terron bellido",
+        "emilio gonzalez mendez",
+        "enrique cebreros fernandez",
+        "enrique terrero prada",
+        "fernando sampedro abascal",
+        "francisco javier yeste aviles",
+        "ignacio calvo borrego",
+        "javier vilas eguileta",
+        "jorge ferral sevilla",
+        "jose antonio lillo guerra",
+        "jose garcia martinez",
+        "jose joaquin garcia blanco",
+        "jose manuel pradas cristobal",
+        "juan carlos gomez antunez",
+        "juan mariano camarillo naranjo",
+        "juan perez baena",
+        "julio testera lopez",
+        "manuel antonio paz paz",
+        "manuel megias casas",
+        "manuel rodenas alarcon",
+        "manuela moreno carranza",
+        "miguel angel vazquez cantillo",
+        "miguel macias becerra",
+        "pedro gutierrez cruz",
+        "pilar lozano rubio",
+        "ricardo luque munoz",
+        "ricardo molina chaves",
+        "tomas fernandez sanchez"
+      ],
+      "scrapedAt": "2026-12-28T12:57:30.511Z"
     },
     {
       "source": "nextcaddy",
@@ -2692,7 +4819,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:38.971Z"
+      "scrapedAt": "2026-12-28T12:57:30.733Z"
     },
     {
       "source": "nextcaddy",
@@ -4263,7 +6390,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:31.850Z"
+      "scrapedAt": "2026-12-28T12:57:30.555Z"
     },
     {
       "source": "nextcaddy",
@@ -4374,7 +6501,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:30.595Z"
+      "scrapedAt": "2026-12-28T12:57:28.660Z"
     },
     {
       "source": "nextcaddy",
@@ -4598,7 +6725,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:30.559Z"
+      "scrapedAt": "2026-12-28T12:57:28.631Z"
     },
     {
       "source": "nextcaddy",
@@ -4638,7 +6765,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:28.317Z"
+      "scrapedAt": "2026-12-28T12:57:28.581Z"
     },
     {
       "source": "nextcaddy",
@@ -4851,45 +6978,6 @@
       "leaderboardPlayers": 0,
       "roster": [],
       "scrapedAt": "2026-12-14T20:35:28.449Z"
-    },
-    {
-      "source": "nextcaddy",
-      "id": 75971,
-      "tourId": 75971,
-      "file": "75971.json",
-      "filePath": "nextcaddy/75971.json",
-      "name": "TORNEO DE NAVIDAD SCRAMBLE EQUIPOS 4",
-      "year": 2026,
-      "category": null,
-      "sex": null,
-      "dateStart": "2026-12-19",
-      "dateEnd": "2026-12-19",
-      "dateStartIso": "2026-12-19",
-      "dateEndIso": "2026-12-19",
-      "course": null,
-      "courseCode": null,
-      "organizer": null,
-      "federation": null,
-      "format": "Medal Play (Handicap)  Caballeros  Señor",
-      "categories": [
-        "Caballeros",
-        "Señoras",
-        "Infantil",
-        "Profesional",
-        "Senior",
-        "Juvenil"
-      ],
-      "counts": {
-        "admitidos": 15,
-        "reservas": 0,
-        "bajas": 0,
-        "invitados": 0,
-        "noAdmitidos": 0,
-        "provisional": 0
-      },
-      "leaderboardPlayers": 0,
-      "roster": [],
-      "scrapedAt": "2026-12-14T20:35:28.415Z"
     },
     {
       "source": "nextcaddy",
@@ -5505,7 +7593,7 @@
         "matteo galacho rodriguez",
         "oliver kieron rea"
       ],
-      "scrapedAt": "2026-12-21T11:44:50.937Z"
+      "scrapedAt": "2026-12-28T12:59:49.877Z"
     },
     {
       "source": "nextcaddy",
@@ -5588,7 +7676,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:25.886Z"
+      "scrapedAt": "2026-12-28T12:57:28.546Z"
     },
     {
       "source": "nextcaddy",
@@ -5860,7 +7948,7 @@
         "valentina santos notario",
         "victoria lorencio manzano"
       ],
-      "scrapedAt": "2026-12-21T11:43:53.187Z"
+      "scrapedAt": "2026-12-28T12:59:49.346Z"
     },
     {
       "source": "nextcaddy",
@@ -5981,7 +8069,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:25.930Z"
+      "scrapedAt": "2026-12-28T12:57:29.001Z"
     },
     {
       "source": "golfdirecto",
@@ -6662,7 +8750,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:21.384Z"
+      "scrapedAt": "2026-12-28T12:57:28.399Z"
     },
     {
       "source": "nextcaddy",
@@ -6764,7 +8852,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:21.181Z"
+      "scrapedAt": "2026-12-28T12:57:28.355Z"
     },
     {
       "source": "nextcaddy",
@@ -8367,7 +10455,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:13.189Z"
+      "scrapedAt": "2026-12-28T12:57:25.820Z"
     },
     {
       "source": "nextcaddy",
@@ -9219,7 +11307,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:11.169Z"
+      "scrapedAt": "2026-12-28T12:57:25.709Z"
     },
     {
       "source": "nextcaddy",
@@ -9922,7 +12010,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:11.148Z"
+      "scrapedAt": "2026-12-28T12:57:25.660Z"
     },
     {
       "source": "nextcaddy",
@@ -10543,7 +12631,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:10.933Z"
+      "scrapedAt": "2026-12-28T12:57:25.483Z"
     },
     {
       "source": "nextcaddy",
@@ -10829,7 +12917,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:10.944Z"
+      "scrapedAt": "2026-12-28T12:57:25.389Z"
     },
     {
       "source": "nextcaddy",
@@ -10946,7 +13034,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:10.873Z"
+      "scrapedAt": "2026-12-28T12:57:25.336Z"
     },
     {
       "source": "nextcaddy",
@@ -11237,7 +13325,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:10.927Z"
+      "scrapedAt": "2026-12-28T12:57:25.347Z"
     },
     {
       "source": "nextcaddy",
@@ -11539,7 +13627,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:10.311Z"
+      "scrapedAt": "2026-12-28T12:57:24.816Z"
     },
     {
       "source": "nextcaddy",
@@ -13033,7 +15121,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:07.889Z"
+      "scrapedAt": "2026-12-28T12:57:22.372Z"
     },
     {
       "source": "nextcaddy",
@@ -13740,7 +15828,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:07.576Z"
+      "scrapedAt": "2026-12-28T12:57:22.233Z"
     },
     {
       "source": "nextcaddy",
@@ -13828,7 +15916,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:07.559Z"
+      "scrapedAt": "2026-12-28T12:57:22.153Z"
     },
     {
       "source": "nextcaddy",
@@ -15734,7 +17822,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:07.778Z"
+      "scrapedAt": "2026-12-28T12:57:22.358Z"
     },
     {
       "source": "nextcaddy",
@@ -19872,7 +21960,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:05.767Z"
+      "scrapedAt": "2026-12-28T12:57:19.808Z"
     },
     {
       "source": "nextcaddy",
@@ -20233,7 +22321,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:05.745Z"
+      "scrapedAt": "2026-12-28T12:57:19.800Z"
     },
     {
       "source": "nextcaddy",
@@ -21573,7 +23661,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:05.515Z"
+      "scrapedAt": "2026-12-28T12:57:19.760Z"
     },
     {
       "source": "nextcaddy",
@@ -21612,7 +23700,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:05.533Z"
+      "scrapedAt": "2026-12-28T12:57:19.701Z"
     },
     {
       "source": "nextcaddy",
@@ -22665,7 +24753,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:04.844Z"
+      "scrapedAt": "2026-12-28T12:57:19.678Z"
     },
     {
       "source": "nextcaddy",
@@ -23075,7 +25163,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:05.547Z"
+      "scrapedAt": "2026-12-28T12:57:19.844Z"
     },
     {
       "source": "golfdirecto",
@@ -23286,7 +25374,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:03.690Z"
+      "scrapedAt": "2026-12-28T12:57:16.902Z"
     },
     {
       "source": "nextcaddy",
@@ -24534,7 +26622,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:03.717Z"
+      "scrapedAt": "2026-12-28T12:57:16.924Z"
     },
     {
       "source": "nextcaddy",
@@ -25780,7 +27868,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:02.553Z"
+      "scrapedAt": "2026-12-28T12:57:16.793Z"
     },
     {
       "source": "nextcaddy",
@@ -26947,7 +29035,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:02.676Z"
+      "scrapedAt": "2026-12-28T12:57:16.721Z"
     },
     {
       "source": "nextcaddy",
@@ -27527,7 +29615,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:02.526Z"
+      "scrapedAt": "2026-12-28T12:57:16.498Z"
     },
     {
       "source": "nextcaddy",
@@ -29037,7 +31125,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:01.885Z"
+      "scrapedAt": "2026-12-28T12:57:16.450Z"
     },
     {
       "source": "nextcaddy",
@@ -30262,7 +32350,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:01.802Z"
+      "scrapedAt": "2026-12-28T12:57:16.482Z"
     },
     {
       "source": "nextcaddy",
@@ -31734,7 +33822,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:00.740Z"
+      "scrapedAt": "2026-12-28T12:57:15.397Z"
     },
     {
       "source": "nextcaddy",
@@ -33057,7 +35145,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:00.317Z"
+      "scrapedAt": "2026-12-28T12:57:14.810Z"
     },
     {
       "source": "nextcaddy",
@@ -33407,7 +35495,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:00.732Z"
+      "scrapedAt": "2026-12-28T12:57:14.792Z"
     },
     {
       "source": "nextcaddy",
@@ -33926,7 +36014,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:00.290Z"
+      "scrapedAt": "2026-12-28T12:57:13.729Z"
     },
     {
       "source": "livegolfscoring",
@@ -34042,7 +36130,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:41:00.135Z"
+      "scrapedAt": "2026-12-28T12:57:13.056Z"
     },
     {
       "source": "nextcaddy",
@@ -40077,7 +42165,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:57.704Z"
+      "scrapedAt": "2026-12-28T12:57:12.836Z"
     },
     {
       "source": "nextcaddy",
@@ -44158,7 +46246,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:59.424Z"
+      "scrapedAt": "2026-12-28T12:57:14.365Z"
     },
     {
       "source": "nextcaddy",
@@ -44723,7 +46811,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:57.607Z"
+      "scrapedAt": "2026-12-28T12:57:12.801Z"
     },
     {
       "source": "nextcaddy",
@@ -45967,7 +48055,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:57.552Z"
+      "scrapedAt": "2026-12-28T12:57:12.282Z"
     },
     {
       "source": "nextcaddy",
@@ -46164,7 +48252,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:57.488Z"
+      "scrapedAt": "2026-12-28T12:57:11.762Z"
     },
     {
       "source": "nextcaddy",
@@ -46204,7 +48292,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:57.471Z"
+      "scrapedAt": "2026-12-28T12:57:11.421Z"
     },
     {
       "source": "nextcaddy",
@@ -47759,7 +49847,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:57.463Z"
+      "scrapedAt": "2026-12-28T12:57:10.523Z"
     },
     {
       "source": "nextcaddy",
@@ -47987,7 +50075,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:57.432Z"
+      "scrapedAt": "2026-12-28T12:57:10.493Z"
     },
     {
       "source": "nextcaddy",
@@ -50500,7 +52588,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:54.818Z"
+      "scrapedAt": "2026-12-28T12:57:09.913Z"
     },
     {
       "source": "nextcaddy",
@@ -51331,7 +53419,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:54.809Z"
+      "scrapedAt": "2026-12-28T12:57:09.772Z"
     },
     {
       "source": "nextcaddy",
@@ -53124,7 +55212,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:54.772Z"
+      "scrapedAt": "2026-12-28T12:57:09.776Z"
     },
     {
       "source": "nextcaddy",
@@ -55107,7 +57195,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:54.645Z"
+      "scrapedAt": "2026-12-28T12:57:08.813Z"
     },
     {
       "source": "nextcaddy",
@@ -57129,7 +59217,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:54.775Z"
+      "scrapedAt": "2026-12-28T12:57:08.927Z"
     },
     {
       "source": "nextcaddy",
@@ -57470,7 +59558,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:54.585Z"
+      "scrapedAt": "2026-12-28T12:57:07.566Z"
     },
     {
       "source": "nextcaddy",
@@ -57878,7 +59966,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:54.561Z"
+      "scrapedAt": "2026-12-28T12:57:07.563Z"
     },
     {
       "source": "nextcaddy",
@@ -57917,7 +60005,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.800Z"
+      "scrapedAt": "2026-12-28T12:57:06.628Z"
     },
     {
       "source": "nextcaddy",
@@ -58346,7 +60434,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.733Z"
+      "scrapedAt": "2026-12-28T12:57:06.539Z"
     },
     {
       "source": "nextcaddy",
@@ -58631,7 +60719,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.809Z"
+      "scrapedAt": "2026-12-28T12:57:06.605Z"
     },
     {
       "source": "nextcaddy",
@@ -59493,7 +61581,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.657Z"
+      "scrapedAt": "2026-12-28T12:57:05.972Z"
     },
     {
       "source": "nextcaddy",
@@ -61374,7 +63462,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.716Z"
+      "scrapedAt": "2026-12-28T12:57:06.054Z"
     },
     {
       "source": "nextcaddy",
@@ -63817,7 +65905,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.640Z"
+      "scrapedAt": "2026-12-28T12:57:05.335Z"
     },
     {
       "source": "nextcaddy",
@@ -65817,7 +67905,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.658Z"
+      "scrapedAt": "2026-12-28T12:57:05.892Z"
     },
     {
       "source": "nextcaddy",
@@ -66235,7 +68323,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:51.583Z"
+      "scrapedAt": "2026-12-28T12:57:03.806Z"
     },
     {
       "source": "nextcaddy",
@@ -67262,7 +69350,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.469Z"
+      "scrapedAt": "2026-12-28T12:57:03.342Z"
     },
     {
       "source": "nextcaddy",
@@ -68538,7 +70626,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.408Z"
+      "scrapedAt": "2026-12-28T12:57:03.164Z"
     },
     {
       "source": "nextcaddy",
@@ -70241,7 +72329,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.659Z"
+      "scrapedAt": "2026-12-28T12:57:04.639Z"
     },
     {
       "source": "nextcaddy",
@@ -71011,7 +73099,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.403Z"
+      "scrapedAt": "2026-12-28T12:57:03.112Z"
     },
     {
       "source": "nextcaddy",
@@ -71089,7 +73177,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.362Z"
+      "scrapedAt": "2026-12-28T12:57:02.887Z"
     },
     {
       "source": "nextcaddy",
@@ -71875,7 +73963,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.298Z"
+      "scrapedAt": "2026-12-28T12:57:02.665Z"
     },
     {
       "source": "nextcaddy",
@@ -73041,7 +75129,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.370Z"
+      "scrapedAt": "2026-12-28T12:57:01.207Z"
     },
     {
       "source": "nextcaddy",
@@ -73704,7 +75792,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:48.284Z"
+      "scrapedAt": "2026-12-28T12:57:00.520Z"
     },
     {
       "source": "nextcaddy",
@@ -75732,7 +77820,7 @@
       "leaderboardPlayers": 0,
       "holes": 9,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:45.484Z"
+      "scrapedAt": "2026-12-28T12:57:00.236Z"
     },
     {
       "source": "nextcaddy",
@@ -75772,7 +77860,7 @@
       "leaderboardPlayers": 0,
       "holes": 18,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:45.342Z"
+      "scrapedAt": "2026-12-28T12:57:00.216Z"
     },
     {
       "source": "nextcaddy",
@@ -77662,7 +79750,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:45.388Z"
+      "scrapedAt": "2026-12-28T12:57:00.131Z"
     },
     {
       "source": "livegolfscoring",
@@ -78123,7 +80211,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:45.292Z"
+      "scrapedAt": "2026-12-28T12:57:00.031Z"
     },
     {
       "source": "nextcaddy",
@@ -80096,7 +82184,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:45.316Z"
+      "scrapedAt": "2026-12-28T12:57:00.019Z"
     },
     {
       "source": "nextcaddy",
@@ -81246,7 +83334,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:45.160Z"
+      "scrapedAt": "2026-12-28T12:56:57.943Z"
     },
     {
       "source": "nextcaddy",
@@ -82537,7 +84625,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:45.276Z"
+      "scrapedAt": "2026-12-28T12:56:59.398Z"
     },
     {
       "source": "nextcaddy",
@@ -85325,7 +87413,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.463Z"
+      "scrapedAt": "2026-12-28T12:56:57.496Z"
     },
     {
       "source": "nextcaddy",
@@ -92124,7 +94212,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.494Z"
+      "scrapedAt": "2026-12-28T12:56:57.637Z"
     },
     {
       "source": "nextcaddy",
@@ -93334,7 +95422,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.410Z"
+      "scrapedAt": "2026-12-28T12:56:57.486Z"
     },
     {
       "source": "nextcaddy",
@@ -96872,7 +98960,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.453Z"
+      "scrapedAt": "2026-12-28T12:56:57.499Z"
     },
     {
       "source": "nextcaddy",
@@ -98518,7 +100606,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.574Z"
+      "scrapedAt": "2026-12-28T12:56:57.575Z"
     },
     {
       "source": "nextcaddy",
@@ -99118,7 +101206,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:46:27.063Z"
+      "scrapedAt": "2026-12-28T13:01:03.928Z"
     },
     {
       "source": "nextcaddy",
@@ -99590,7 +101678,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.352Z"
+      "scrapedAt": "2026-12-28T12:56:56.795Z"
     },
     {
       "source": "nextcaddy",
@@ -99629,7 +101717,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.306Z"
+      "scrapedAt": "2026-12-28T12:56:55.467Z"
     },
     {
       "source": "nextcaddy",
@@ -99668,7 +101756,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:42.326Z"
+      "scrapedAt": "2026-12-28T12:56:55.525Z"
     },
     {
       "source": "nextcaddy",
@@ -100577,7 +102665,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.334Z"
+      "scrapedAt": "2026-12-28T12:56:54.667Z"
     },
     {
       "source": "nextcaddy",
@@ -100617,7 +102705,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.288Z"
+      "scrapedAt": "2026-12-28T12:56:54.640Z"
     },
     {
       "source": "nextcaddy",
@@ -100757,7 +102845,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.256Z"
+      "scrapedAt": "2026-12-28T12:56:54.585Z"
     },
     {
       "source": "nextcaddy",
@@ -102354,7 +104442,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.164Z"
+      "scrapedAt": "2026-12-28T12:56:54.105Z"
     },
     {
       "source": "nextcaddy",
@@ -103289,7 +105377,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.250Z"
+      "scrapedAt": "2026-12-28T12:56:54.073Z"
     },
     {
       "source": "nextcaddy",
@@ -103420,7 +105508,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.121Z"
+      "scrapedAt": "2026-12-28T12:56:52.242Z"
     },
     {
       "source": "nextcaddy",
@@ -103668,7 +105756,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:46:39.409Z"
+      "scrapedAt": "2026-12-28T13:01:16.729Z"
     },
     {
       "source": "fgcv",
@@ -107838,7 +109926,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.258Z"
+      "scrapedAt": "2026-12-28T12:56:54.137Z"
     },
     {
       "source": "nextcaddy",
@@ -108637,7 +110725,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:39.261Z"
+      "scrapedAt": "2026-12-28T12:56:52.941Z"
     },
     {
       "source": "nextcaddy",
@@ -109982,7 +112070,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:36.701Z"
+      "scrapedAt": "2026-12-28T12:56:52.118Z"
     },
     {
       "source": "nextcaddy",
@@ -110668,7 +112756,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:36.582Z"
+      "scrapedAt": "2026-12-28T12:56:52.078Z"
     },
     {
       "source": "nextcaddy",
@@ -111132,7 +113220,7 @@
       "leaderboardPlayers": 0,
       "holes": 9,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:36.579Z"
+      "scrapedAt": "2026-12-28T12:56:52.017Z"
     },
     {
       "source": "nextcaddy",
@@ -111172,7 +113260,7 @@
       "leaderboardPlayers": 0,
       "holes": 18,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:35.875Z"
+      "scrapedAt": "2026-12-28T12:56:51.902Z"
     },
     {
       "source": "nextcaddy",
@@ -112657,7 +114745,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:35.852Z"
+      "scrapedAt": "2026-12-28T12:56:49.232Z"
     },
     {
       "source": "nextcaddy",
@@ -113996,7 +116084,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:35.845Z"
+      "scrapedAt": "2026-12-28T12:56:49.002Z"
     },
     {
       "source": "nextcaddy",
@@ -114718,7 +116806,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:35.348Z"
+      "scrapedAt": "2026-12-28T12:56:48.979Z"
     },
     {
       "source": "nextcaddy",
@@ -117222,7 +119310,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:34.695Z"
+      "scrapedAt": "2026-12-28T12:56:48.962Z"
     },
     {
       "source": "nextcaddy",
@@ -118557,7 +120645,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:33.972Z"
+      "scrapedAt": "2026-12-28T12:56:48.877Z"
     },
     {
       "source": "nextcaddy",
@@ -119415,7 +121503,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:33.262Z"
+      "scrapedAt": "2026-12-28T12:56:48.853Z"
     },
     {
       "source": "nextcaddy",
@@ -119693,7 +121781,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:33.031Z"
+      "scrapedAt": "2026-12-28T12:56:48.831Z"
     },
     {
       "source": "nextcaddy",
@@ -119734,7 +121822,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:33.240Z"
+      "scrapedAt": "2026-12-28T12:56:48.778Z"
     },
     {
       "source": "nextcaddy",
@@ -119921,7 +122009,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:33.022Z"
+      "scrapedAt": "2026-12-28T12:56:46.699Z"
     },
     {
       "source": "nextcaddy",
@@ -120436,7 +122524,7 @@
       "leaderboardPlayers": 0,
       "holes": 9,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:32.599Z"
+      "scrapedAt": "2026-12-28T12:56:46.219Z"
     },
     {
       "source": "nextcaddy",
@@ -120761,7 +122849,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:32.601Z"
+      "scrapedAt": "2026-12-28T12:56:46.271Z"
     },
     {
       "source": "nextcaddy",
@@ -121188,7 +123276,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:31.295Z"
+      "scrapedAt": "2026-12-28T12:56:46.162Z"
     },
     {
       "source": "nextcaddy",
@@ -121930,7 +124018,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:31.307Z"
+      "scrapedAt": "2026-12-28T12:56:46.215Z"
     },
     {
       "source": "nextcaddy",
@@ -122454,7 +124542,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:30.631Z"
+      "scrapedAt": "2026-12-28T12:56:45.765Z"
     },
     {
       "source": "nextcaddy",
@@ -122927,7 +125015,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:30.658Z"
+      "scrapedAt": "2026-12-28T12:56:45.783Z"
     },
     {
       "source": "nextcaddy",
@@ -123288,7 +125376,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:30.561Z"
+      "scrapedAt": "2026-12-28T12:56:44.141Z"
     },
     {
       "source": "nextcaddy",
@@ -123404,7 +125492,7 @@
       "leaderboardPlayers": 0,
       "holes": 9,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:29.598Z"
+      "scrapedAt": "2026-12-28T12:56:43.412Z"
     },
     {
       "source": "nextcaddy",
@@ -123444,7 +125532,7 @@
       "leaderboardPlayers": 0,
       "holes": 18,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:29.580Z"
+      "scrapedAt": "2026-12-28T12:56:43.344Z"
     },
     {
       "source": "nextcaddy",
@@ -124754,7 +126842,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:28.574Z"
+      "scrapedAt": "2026-12-28T12:56:43.306Z"
     },
     {
       "source": "nextcaddy",
@@ -125035,7 +127123,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:28.485Z"
+      "scrapedAt": "2026-12-28T12:56:43.195Z"
     },
     {
       "source": "nextcaddy",
@@ -126194,7 +128282,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:27.233Z"
+      "scrapedAt": "2026-12-28T12:56:43.120Z"
     },
     {
       "source": "nextcaddy",
@@ -126660,7 +128748,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:26.277Z"
+      "scrapedAt": "2026-12-28T12:56:39.801Z"
     },
     {
       "source": "nextcaddy",
@@ -127083,7 +129171,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:26.494Z"
+      "scrapedAt": "2026-12-28T12:56:39.767Z"
     },
     {
       "source": "nextcaddy",
@@ -129638,7 +131726,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:27.163Z"
+      "scrapedAt": "2026-12-28T12:56:42.964Z"
     },
     {
       "source": "rfegolf",
@@ -130721,7 +132809,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:25.435Z"
+      "scrapedAt": "2026-12-28T12:56:39.787Z"
     },
     {
       "source": "nextcaddy",
@@ -131430,7 +133518,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:25.407Z"
+      "scrapedAt": "2026-12-28T12:56:39.739Z"
     },
     {
       "source": "nextcaddy",
@@ -132154,7 +134242,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:24.282Z"
+      "scrapedAt": "2026-12-28T12:56:39.744Z"
     },
     {
       "source": "nextcaddy",
@@ -133969,7 +136057,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:24.343Z"
+      "scrapedAt": "2026-12-28T12:56:39.756Z"
     },
     {
       "source": "nextcaddy",
@@ -134206,7 +136294,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:26.347Z"
+      "scrapedAt": "2026-12-28T12:56:40.038Z"
     },
     {
       "source": "nextcaddy",
@@ -135971,7 +138059,7 @@
       "leaderboardPlayers": 0,
       "holes": 9,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:23.091Z"
+      "scrapedAt": "2026-12-28T12:56:36.365Z"
     },
     {
       "source": "nextcaddy",
@@ -136011,7 +138099,7 @@
       "leaderboardPlayers": 0,
       "holes": 18,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:23.099Z"
+      "scrapedAt": "2026-12-28T12:56:36.350Z"
     },
     {
       "source": "nextcaddy",
@@ -137412,7 +139500,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:22.120Z"
+      "scrapedAt": "2026-12-28T12:56:36.355Z"
     },
     {
       "source": "nextcaddy",
@@ -137454,7 +139542,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:21.924Z"
+      "scrapedAt": "2026-12-28T12:56:36.195Z"
     },
     {
       "source": "nextcaddy",
@@ -137576,7 +139664,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:22.023Z"
+      "scrapedAt": "2026-12-28T12:56:36.314Z"
     },
     {
       "source": "nextcaddy",
@@ -137615,7 +139703,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:21.131Z"
+      "scrapedAt": "2026-12-28T12:56:36.168Z"
     },
     {
       "source": "nextcaddy",
@@ -138418,7 +140506,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:21.124Z"
+      "scrapedAt": "2026-12-28T12:56:36.125Z"
     },
     {
       "source": "nextcaddy",
@@ -138886,7 +140974,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:19.715Z"
+      "scrapedAt": "2026-12-28T12:56:33.475Z"
     },
     {
       "source": "nextcaddy",
@@ -139041,7 +141129,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:19.193Z"
+      "scrapedAt": "2026-12-28T12:56:33.183Z"
     },
     {
       "source": "nextcaddy",
@@ -139784,7 +141872,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:20.318Z"
+      "scrapedAt": "2026-12-28T12:56:33.445Z"
     },
     {
       "source": "nextcaddy",
@@ -141285,7 +143373,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:18.911Z"
+      "scrapedAt": "2026-12-28T12:56:33.081Z"
     },
     {
       "source": "nextcaddy",
@@ -142500,7 +144588,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:18.977Z"
+      "scrapedAt": "2026-12-28T12:56:33.122Z"
     },
     {
       "source": "nextcaddy",
@@ -143391,7 +145479,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:18.828Z"
+      "scrapedAt": "2026-12-28T12:56:33.060Z"
     },
     {
       "source": "nextcaddy",
@@ -143649,7 +145737,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:19.276Z"
+      "scrapedAt": "2026-12-28T12:56:33.255Z"
     },
     {
       "source": "nextcaddy",
@@ -144213,7 +146301,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:18.177Z"
+      "scrapedAt": "2026-12-28T12:56:32.898Z"
     },
     {
       "source": "nextcaddy",
@@ -145929,7 +148017,7 @@
       "leaderboardPlayers": 0,
       "holes": 9,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:15.884Z"
+      "scrapedAt": "2026-12-28T12:56:29.941Z"
     },
     {
       "source": "nextcaddy",
@@ -145969,7 +148057,7 @@
       "leaderboardPlayers": 0,
       "holes": 18,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:15.830Z"
+      "scrapedAt": "2026-12-28T12:56:29.880Z"
     },
     {
       "source": "nextcaddy",
@@ -147158,7 +149246,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:15.747Z"
+      "scrapedAt": "2026-12-28T12:56:29.866Z"
     },
     {
       "source": "nextcaddy",
@@ -149779,7 +151867,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:15.677Z"
+      "scrapedAt": "2026-12-28T12:56:29.768Z"
     },
     {
       "source": "nextcaddy",
@@ -149819,7 +151907,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:15.674Z"
+      "scrapedAt": "2026-12-28T12:56:29.720Z"
     },
     {
       "source": "nextcaddy",
@@ -152642,7 +154730,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:15.759Z"
+      "scrapedAt": "2026-12-28T12:56:29.909Z"
     },
     {
       "source": "rfegolf",
@@ -153443,7 +155531,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:13.664Z"
+      "scrapedAt": "2026-12-28T12:56:27.708Z"
     },
     {
       "source": "nextcaddy",
@@ -154701,7 +156789,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:15.351Z"
+      "scrapedAt": "2026-12-28T12:56:29.458Z"
     },
     {
       "source": "nextcaddy",
@@ -156359,7 +158447,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:13.131Z"
+      "scrapedAt": "2026-12-28T12:56:27.168Z"
     },
     {
       "source": "rfegolf",
@@ -158193,7 +160281,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:12.882Z"
+      "scrapedAt": "2026-12-28T12:56:26.936Z"
     },
     {
       "source": "nextcaddy",
@@ -160561,7 +162649,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:10.865Z"
+      "scrapedAt": "2026-12-28T12:56:24.859Z"
     },
     {
       "source": "nextcaddy",
@@ -160957,7 +163045,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:10.650Z"
+      "scrapedAt": "2026-12-28T12:56:24.659Z"
     },
     {
       "source": "nextcaddy",
@@ -160996,7 +163084,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:10.640Z"
+      "scrapedAt": "2026-12-28T12:56:24.609Z"
     },
     {
       "source": "nextcaddy",
@@ -161376,7 +163464,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:10.553Z"
+      "scrapedAt": "2026-12-28T12:56:24.571Z"
     },
     {
       "source": "nextcaddy",
@@ -162410,7 +164498,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:11.101Z"
+      "scrapedAt": "2026-12-28T12:56:25.101Z"
     },
     {
       "source": "nextcaddy",
@@ -164994,7 +167082,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:08.083Z"
+      "scrapedAt": "2026-12-28T12:56:22.411Z"
     },
     {
       "source": "nextcaddy",
@@ -165273,7 +167361,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:08.764Z"
+      "scrapedAt": "2026-12-28T12:56:22.793Z"
     },
     {
       "source": "nextcaddy",
@@ -165634,7 +167722,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:07.194Z"
+      "scrapedAt": "2026-12-28T12:56:20.402Z"
     },
     {
       "source": "nextcaddy",
@@ -165992,7 +168080,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:06.403Z"
+      "scrapedAt": "2026-12-28T12:56:20.404Z"
     },
     {
       "source": "nextcaddy",
@@ -167379,7 +169467,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:06.400Z"
+      "scrapedAt": "2026-12-28T12:56:20.241Z"
     },
     {
       "source": "nextcaddy",
@@ -167715,7 +169803,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:05.798Z"
+      "scrapedAt": "2026-12-28T12:56:20.255Z"
     },
     {
       "source": "nextcaddy",
@@ -168083,7 +170171,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:06.424Z"
+      "scrapedAt": "2026-12-28T12:56:20.384Z"
     },
     {
       "source": "nextcaddy",
@@ -168178,7 +170266,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:05.681Z"
+      "scrapedAt": "2026-12-28T12:56:20.184Z"
     },
     {
       "source": "nextcaddy",
@@ -168734,7 +170822,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:04.891Z"
+      "scrapedAt": "2026-12-28T12:56:17.341Z"
     },
     {
       "source": "nextcaddy",
@@ -171707,7 +173795,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:04.239Z"
+      "scrapedAt": "2026-12-28T12:56:17.317Z"
     },
     {
       "source": "nextcaddy",
@@ -172083,7 +174171,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:06.461Z"
+      "scrapedAt": "2026-12-28T12:56:20.180Z"
     },
     {
       "source": "nextcaddy",
@@ -172213,7 +174301,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:03.617Z"
+      "scrapedAt": "2026-12-28T12:56:17.310Z"
     },
     {
       "source": "nextcaddy",
@@ -172251,7 +174339,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:04.849Z"
+      "scrapedAt": "2026-12-28T12:56:17.416Z"
     },
     {
       "source": "nextcaddy",
@@ -174181,7 +176269,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:02.866Z"
+      "scrapedAt": "2026-12-28T12:56:17.124Z"
     },
     {
       "source": "nextcaddy",
@@ -175353,7 +177441,7 @@
       "leaderboardPlayers": 0,
       "holes": 12,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:03.218Z"
+      "scrapedAt": "2026-12-28T12:56:17.191Z"
     },
     {
       "source": "nextcaddy",
@@ -176971,7 +179059,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:02.790Z"
+      "scrapedAt": "2026-12-28T12:56:17.109Z"
     },
     {
       "source": "nextcaddy",
@@ -177693,7 +179781,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:02.248Z"
+      "scrapedAt": "2026-12-28T12:56:14.266Z"
     },
     {
       "source": "nextcaddy",
@@ -177731,7 +179819,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:01.839Z"
+      "scrapedAt": "2026-12-28T12:56:14.106Z"
     },
     {
       "source": "nextcaddy",
@@ -177770,7 +179858,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:00.589Z"
+      "scrapedAt": "2026-12-28T12:56:14.046Z"
     },
     {
       "source": "nextcaddy",
@@ -178045,7 +180133,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:40:00.131Z"
+      "scrapedAt": "2026-12-28T12:56:14.052Z"
     },
     {
       "source": "nextcaddy",
@@ -179046,7 +181134,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:59.964Z"
+      "scrapedAt": "2026-12-28T12:56:13.900Z"
     },
     {
       "source": "nextcaddy",
@@ -181330,7 +183418,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:59.847Z"
+      "scrapedAt": "2026-12-28T12:56:13.852Z"
     },
     {
       "source": "nextcaddy",
@@ -181899,7 +183987,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:59.913Z"
+      "scrapedAt": "2026-12-28T12:56:14.004Z"
     },
     {
       "source": "nextcaddy",
@@ -184316,7 +186404,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:59.560Z"
+      "scrapedAt": "2026-12-28T12:56:13.602Z"
     },
     {
       "source": "nextcaddy",
@@ -184355,7 +186443,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:59.502Z"
+      "scrapedAt": "2026-12-28T12:56:11.735Z"
     },
     {
       "source": "nextcaddy",
@@ -185298,7 +187386,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:59.463Z"
+      "scrapedAt": "2026-12-28T12:56:11.154Z"
     },
     {
       "source": "nextcaddy",
@@ -186447,7 +188535,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:58.692Z"
+      "scrapedAt": "2026-12-28T12:56:11.222Z"
     },
     {
       "source": "nextcaddy",
@@ -187142,7 +189230,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:46:50.078Z"
+      "scrapedAt": "2026-12-28T13:01:26.670Z"
     },
     {
       "source": "fgcv",
@@ -187437,7 +189525,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:56.637Z"
+      "scrapedAt": "2026-12-28T12:56:10.797Z"
     },
     {
       "source": "nextcaddy",
@@ -187795,7 +189883,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:56.781Z"
+      "scrapedAt": "2026-12-28T12:56:10.829Z"
     },
     {
       "source": "nextcaddy",
@@ -188060,7 +190148,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:56.570Z"
+      "scrapedAt": "2026-12-28T12:56:10.048Z"
     },
     {
       "source": "nextcaddy",
@@ -189246,7 +191334,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:47:00.808Z"
+      "scrapedAt": "2026-12-28T13:01:36.982Z"
     },
     {
       "source": "fgcv",
@@ -189979,7 +192067,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:56.625Z"
+      "scrapedAt": "2026-12-28T12:56:10.504Z"
     },
     {
       "source": "nextcaddy",
@@ -192277,7 +194365,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:56.562Z"
+      "scrapedAt": "2026-12-28T12:56:09.487Z"
     },
     {
       "source": "nextcaddy",
@@ -193315,7 +195403,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:56.415Z"
+      "scrapedAt": "2026-12-28T12:56:09.313Z"
     },
     {
       "source": "nextcaddy",
@@ -195588,7 +197676,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:56.809Z"
+      "scrapedAt": "2026-12-28T12:56:10.983Z"
     },
     {
       "source": "nextcaddy",
@@ -195707,7 +197795,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:53.838Z"
+      "scrapedAt": "2026-12-28T12:56:08.583Z"
     },
     {
       "source": "nextcaddy",
@@ -196749,7 +198837,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:53.912Z"
+      "scrapedAt": "2026-12-28T12:56:08.596Z"
     },
     {
       "source": "livegolfscoring",
@@ -200876,7 +202964,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:53.698Z"
+      "scrapedAt": "2026-12-28T12:56:07.314Z"
     },
     {
       "source": "nextcaddy",
@@ -202636,7 +204724,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:53.702Z"
+      "scrapedAt": "2026-12-28T12:56:07.259Z"
     },
     {
       "source": "nextcaddy",
@@ -202804,7 +204892,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:53.490Z"
+      "scrapedAt": "2026-12-28T12:56:06.279Z"
     },
     {
       "source": "nextcaddy",
@@ -204003,7 +206091,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:53.484Z"
+      "scrapedAt": "2026-12-28T12:56:06.292Z"
     },
     {
       "source": "nextcaddy",
@@ -205973,7 +208061,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:53.418Z"
+      "scrapedAt": "2026-12-28T12:56:06.224Z"
     },
     {
       "source": "nextcaddy",
@@ -206292,7 +208380,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:52.614Z"
+      "scrapedAt": "2026-12-28T12:56:06.184Z"
     },
     {
       "source": "nextcaddy",
@@ -206435,7 +208523,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:50.878Z"
+      "scrapedAt": "2026-12-28T12:56:05.642Z"
     },
     {
       "source": "nextcaddy",
@@ -210362,7 +212450,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:50.876Z"
+      "scrapedAt": "2026-12-28T12:56:05.608Z"
     },
     {
       "source": "nextcaddy",
@@ -210401,7 +212489,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:50.808Z"
+      "scrapedAt": "2026-12-28T12:56:03.689Z"
     },
     {
       "source": "nextcaddy",
@@ -211831,7 +213919,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:50.817Z"
+      "scrapedAt": "2026-12-28T12:56:04.028Z"
     },
     {
       "source": "nextcaddy",
@@ -213733,7 +215821,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:50.667Z"
+      "scrapedAt": "2026-12-28T12:56:03.440Z"
     },
     {
       "source": "nextcaddy",
@@ -214203,7 +216291,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:50.806Z"
+      "scrapedAt": "2026-12-28T12:56:03.449Z"
     },
     {
       "source": "nextcaddy",
@@ -214761,7 +216849,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:50.599Z"
+      "scrapedAt": "2026-12-28T12:56:03.438Z"
     },
     {
       "source": "nextcaddy",
@@ -216093,7 +218181,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:48.495Z"
+      "scrapedAt": "2026-12-28T12:56:03.434Z"
     },
     {
       "source": "nextcaddy",
@@ -218720,7 +220808,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:48.383Z"
+      "scrapedAt": "2026-12-28T12:56:03.306Z"
     },
     {
       "source": "nextcaddy",
@@ -218797,7 +220885,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:48.367Z"
+      "scrapedAt": "2026-12-28T12:56:02.686Z"
     },
     {
       "source": "nextcaddy",
@@ -219551,7 +221639,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:48.147Z"
+      "scrapedAt": "2026-12-28T12:56:01.204Z"
     },
     {
       "source": "nextcaddy",
@@ -219644,7 +221732,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:48.165Z"
+      "scrapedAt": "2026-12-28T12:56:01.211Z"
     },
     {
       "source": "nextcaddy",
@@ -220193,7 +222281,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:48.112Z"
+      "scrapedAt": "2026-12-28T12:56:00.691Z"
     },
     {
       "source": "nextcaddy",
@@ -220972,7 +223060,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:48.103Z"
+      "scrapedAt": "2026-12-28T12:56:00.687Z"
     },
     {
       "source": "nextcaddy",
@@ -221231,7 +223319,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:46.968Z"
+      "scrapedAt": "2026-12-28T12:56:00.455Z"
     },
     {
       "source": "golfdirecto",
@@ -225663,7 +227751,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:45.110Z"
+      "scrapedAt": "2026-12-28T12:55:59.783Z"
     },
     {
       "source": "nextcaddy",
@@ -229128,7 +231216,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:45.815Z"
+      "scrapedAt": "2026-12-28T12:56:00.320Z"
     },
     {
       "source": "nextcaddy",
@@ -231722,7 +233810,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:44.924Z"
+      "scrapedAt": "2026-12-28T12:55:58.263Z"
     },
     {
       "source": "nextcaddy",
@@ -233498,7 +235586,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:44.930Z"
+      "scrapedAt": "2026-12-28T12:55:58.378Z"
     },
     {
       "source": "nextcaddy",
@@ -235794,7 +237882,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:44.467Z"
+      "scrapedAt": "2026-12-28T12:55:57.198Z"
     },
     {
       "source": "nextcaddy",
@@ -236508,7 +238596,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-11-23T14:07:19.392Z"
+      "scrapedAt": "2026-12-28T12:53:52.503Z"
     },
     {
       "source": "nextcaddy",
@@ -240629,7 +242717,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:44.518Z"
+      "scrapedAt": "2026-12-28T12:55:57.110Z"
     },
     {
       "source": "fgcv",
@@ -240663,7 +242751,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:47:14.915Z"
+      "scrapedAt": "2026-12-28T13:01:49.529Z"
     },
     {
       "source": "fgcv",
@@ -241781,7 +243869,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:45.058Z"
+      "scrapedAt": "2026-12-28T12:55:57.273Z"
     },
     {
       "source": "golfdirecto",
@@ -241903,7 +243991,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:47:24.691Z"
+      "scrapedAt": "2026-12-28T13:01:58.166Z"
     },
     {
       "source": "fgcv",
@@ -243869,7 +245957,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:43.015Z"
+      "scrapedAt": "2026-12-28T12:55:56.366Z"
     },
     {
       "source": "nextcaddy",
@@ -243908,7 +245996,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:42.377Z"
+      "scrapedAt": "2026-12-28T12:55:56.308Z"
     },
     {
       "source": "nextcaddy",
@@ -243947,7 +246035,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:42.323Z"
+      "scrapedAt": "2026-12-28T12:55:56.298Z"
     },
     {
       "source": "nextcaddy",
@@ -246743,6 +248831,143 @@
       "scrapedAt": "2026-10-30T13:37:38.209Z"
     },
     {
+      "source": "livegolfscoring",
+      "id": 361,
+      "file": "361.json",
+      "filePath": "rfegolf-livegolfscoring/361.json",
+      "name": "Campeonato de España Sub 18 Masculino 2026",
+      "year": 2026,
+      "category": "Sub-18",
+      "sex": "M",
+      "dateStart": "29 marzo - 01 abril",
+      "dateEnd": "29 marzo - 01 abril",
+      "dateStartIso": "2026-03-29",
+      "dateEndIso": "2026-04-01",
+      "course": "Golf Los Lagos",
+      "counts": {
+        "admitidos": 108,
+        "reservas": 0,
+        "bajas": 0,
+        "invitados": 0,
+        "noAdmitidos": 0,
+        "provisional": 0
+      },
+      "leaderboardPlayers": 108,
+      "holes": 18,
+      "nRounds": 3,
+      "roster": [
+        "abeledo miranda luis",
+        "adaro vega ignacio",
+        "aguye rodriguez alfonso",
+        "alvarez gonzalez eduardo",
+        "alvarez rodriguez gonzalo",
+        "ballesteros fuero graciliano",
+        "banos ramos gonzalo",
+        "baroja hernandez raimundo",
+        "baroja hernandez rodrigo",
+        "basterra fernandez pablo",
+        "beltran ruiz joaquin",
+        "berge chico bruno",
+        "bernal bollullos jose miguel",
+        "bernet martinez de morentin jan",
+        "cabanes cisneros biel",
+        "canizares del moral david",
+        "cano de manuel manuel",
+        "carrillo odriozola gonzalo",
+        "castellanos martin luis",
+        "castro quesada bruno",
+        "cervera garcia martin",
+        "cobo delgado fernando",
+        "cupp ortiz de pinedo francisco",
+        "de bethencourt duque javier",
+        "de la riva vazquez jorge",
+        "de los rios salmeron diego",
+        "de wint senussi oliver",
+        "dearden arruti mark",
+        "del carmen sierra miguel",
+        "del rosal reina luis",
+        "diaz minon eric",
+        "domingo calvo javier",
+        "elias gonzalez fernando",
+        "enguita alonso mario",
+        "etxabe merayo eneko",
+        "fernandez fernandez javier",
+        "fernandez gallaga julio",
+        "fernandez mortera pelayo",
+        "ferreira cardona inigo",
+        "frimond cameron",
+        "fuertes burdeos martin",
+        "fuertes burdeos miguel",
+        "garcia alvarez alvaro",
+        "garcia gamez nicolas",
+        "garcia iglesias march mauro",
+        "gomez ponce francisco javier",
+        "gonzalez albarracin rafael",
+        "gonzalez diaz benito de las huertas javier",
+        "gonzalez plasencia aitor",
+        "gonzalez tarrio nicolas",
+        "guillen carmona gonzalo",
+        "guinea hernandez adrian",
+        "gutierrez manresa alonso",
+        "gutierrez manresa miguel",
+        "hababou nassim",
+        "herrero bernal alvaro",
+        "hidalgo elizalde mateo",
+        "horno mateo yago",
+        "iglesias pascual ignacio",
+        "izquierdo covenas leandro",
+        "knuth alorda jacobo",
+        "lahoz casarejos mario",
+        "lahoz marquesan alejandro",
+        "lara ispa francisco javier",
+        "lazaro hernandez bruno",
+        "llorca salinas rodrigo",
+        "lopez alvarez yago",
+        "lopez bernabeu sergi",
+        "lopez menjibar gonzalo",
+        "lopez sanz miguel",
+        "love samuel",
+        "machalica bruno",
+        "macias lopez aitor",
+        "martin alvarez manuel",
+        "martin diez miguel",
+        "mateu alderete alvaro",
+        "medina enkler aitor",
+        "miro asorey juan",
+        "montes ortiz de pinedo aitor",
+        "moreno pulido ramon",
+        "munoz maldonado antonio",
+        "munoz rodriguez francisco",
+        "ortiz rodriguez julen",
+        "otazua vasquez ander xabier",
+        "parellada leach pablo",
+        "pedro navarro vicent",
+        "perez christow eladio dano",
+        "perez tasso javier",
+        "puig ubals valenti",
+        "pusnik sylverans matias",
+        "quinto fernandez bruno",
+        "ricart cendra max",
+        "risvag max",
+        "rodriguez burgos arian",
+        "rodriguez diaz hugo",
+        "salas lopez jose antonio",
+        "sanchez garcia ruben",
+        "senoglu grunblatt teo",
+        "teruel roca pol",
+        "trujillano cardenas alvaro",
+        "valderrama garcia pablo",
+        "van braak benjamin",
+        "vargas tejerina sergio",
+        "vidal reig nicolas",
+        "vila galuchino inigo",
+        "white dominguez liam",
+        "yague cuadros xavi",
+        "yrizar tejada ignacio"
+      ],
+      "scrapedAt": "2026-06-28T10:03:20.217Z"
+    },
+    {
       "source": "golfdirecto",
       "id": "69aee7248ffcb15ea887f340",
       "gameId": "69aee7248ffcb15ea887f340",
@@ -246914,143 +249139,6 @@
         "zhang zhilin"
       ],
       "scrapedAt": "2026-10-30T18:12:46.775Z"
-    },
-    {
-      "source": "livegolfscoring",
-      "id": 361,
-      "file": "361.json",
-      "filePath": "rfegolf-livegolfscoring/361.json",
-      "name": "Campeonato de España Sub 18 Masculino 2026",
-      "year": 2026,
-      "category": "Sub-18",
-      "sex": "M",
-      "dateStart": "29 marzo - 01 abril",
-      "dateEnd": "29 marzo - 01 abril",
-      "dateStartIso": "2026-03-29",
-      "dateEndIso": "2026-04-01",
-      "course": "Golf Los Lagos",
-      "counts": {
-        "admitidos": 108,
-        "reservas": 0,
-        "bajas": 0,
-        "invitados": 0,
-        "noAdmitidos": 0,
-        "provisional": 0
-      },
-      "leaderboardPlayers": 108,
-      "holes": 18,
-      "nRounds": 3,
-      "roster": [
-        "abeledo miranda luis",
-        "adaro vega ignacio",
-        "aguye rodriguez alfonso",
-        "alvarez gonzalez eduardo",
-        "alvarez rodriguez gonzalo",
-        "ballesteros fuero graciliano",
-        "banos ramos gonzalo",
-        "baroja hernandez raimundo",
-        "baroja hernandez rodrigo",
-        "basterra fernandez pablo",
-        "beltran ruiz joaquin",
-        "berge chico bruno",
-        "bernal bollullos jose miguel",
-        "bernet martinez de morentin jan",
-        "cabanes cisneros biel",
-        "canizares del moral david",
-        "cano de manuel manuel",
-        "carrillo odriozola gonzalo",
-        "castellanos martin luis",
-        "castro quesada bruno",
-        "cervera garcia martin",
-        "cobo delgado fernando",
-        "cupp ortiz de pinedo francisco",
-        "de bethencourt duque javier",
-        "de la riva vazquez jorge",
-        "de los rios salmeron diego",
-        "de wint senussi oliver",
-        "dearden arruti mark",
-        "del carmen sierra miguel",
-        "del rosal reina luis",
-        "diaz minon eric",
-        "domingo calvo javier",
-        "elias gonzalez fernando",
-        "enguita alonso mario",
-        "etxabe merayo eneko",
-        "fernandez fernandez javier",
-        "fernandez gallaga julio",
-        "fernandez mortera pelayo",
-        "ferreira cardona inigo",
-        "frimond cameron",
-        "fuertes burdeos martin",
-        "fuertes burdeos miguel",
-        "garcia alvarez alvaro",
-        "garcia gamez nicolas",
-        "garcia iglesias march mauro",
-        "gomez ponce francisco javier",
-        "gonzalez albarracin rafael",
-        "gonzalez diaz benito de las huertas javier",
-        "gonzalez plasencia aitor",
-        "gonzalez tarrio nicolas",
-        "guillen carmona gonzalo",
-        "guinea hernandez adrian",
-        "gutierrez manresa alonso",
-        "gutierrez manresa miguel",
-        "hababou nassim",
-        "herrero bernal alvaro",
-        "hidalgo elizalde mateo",
-        "horno mateo yago",
-        "iglesias pascual ignacio",
-        "izquierdo covenas leandro",
-        "knuth alorda jacobo",
-        "lahoz casarejos mario",
-        "lahoz marquesan alejandro",
-        "lara ispa francisco javier",
-        "lazaro hernandez bruno",
-        "llorca salinas rodrigo",
-        "lopez alvarez yago",
-        "lopez bernabeu sergi",
-        "lopez menjibar gonzalo",
-        "lopez sanz miguel",
-        "love samuel",
-        "machalica bruno",
-        "macias lopez aitor",
-        "martin alvarez manuel",
-        "martin diez miguel",
-        "mateu alderete alvaro",
-        "medina enkler aitor",
-        "miro asorey juan",
-        "montes ortiz de pinedo aitor",
-        "moreno pulido ramon",
-        "munoz maldonado antonio",
-        "munoz rodriguez francisco",
-        "ortiz rodriguez julen",
-        "otazua vasquez ander xabier",
-        "parellada leach pablo",
-        "pedro navarro vicent",
-        "perez christow eladio dano",
-        "perez tasso javier",
-        "puig ubals valenti",
-        "pusnik sylverans matias",
-        "quinto fernandez bruno",
-        "ricart cendra max",
-        "risvag max",
-        "rodriguez burgos arian",
-        "rodriguez diaz hugo",
-        "salas lopez jose antonio",
-        "sanchez garcia ruben",
-        "senoglu grunblatt teo",
-        "teruel roca pol",
-        "trujillano cardenas alvaro",
-        "valderrama garcia pablo",
-        "van braak benjamin",
-        "vargas tejerina sergio",
-        "vidal reig nicolas",
-        "vila galuchino inigo",
-        "white dominguez liam",
-        "yague cuadros xavi",
-        "yrizar tejada ignacio"
-      ],
-      "scrapedAt": "2026-06-28T10:03:20.217Z"
     },
     {
       "source": "nextcaddy",
@@ -251410,7 +253498,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:42.155Z"
+      "scrapedAt": "2026-12-28T12:55:55.704Z"
     },
     {
       "source": "nextcaddy",
@@ -254737,7 +256825,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:42.327Z"
+      "scrapedAt": "2026-12-28T12:55:55.852Z"
     },
     {
       "source": "nextcaddy",
@@ -256935,7 +259023,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:41.646Z"
+      "scrapedAt": "2026-12-28T12:55:53.353Z"
     },
     {
       "source": "livegolfscoring",
@@ -259109,7 +261197,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:41.722Z"
+      "scrapedAt": "2026-12-28T12:55:53.895Z"
     },
     {
       "source": "livegolfscoring",
@@ -259951,7 +262039,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:39.844Z"
+      "scrapedAt": "2026-12-28T12:55:53.158Z"
     },
     {
       "source": "nextcaddy",
@@ -262546,7 +264634,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:39.728Z"
+      "scrapedAt": "2026-12-28T12:55:53.112Z"
     },
     {
       "source": "nextcaddy",
@@ -262585,7 +264673,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:39.187Z"
+      "scrapedAt": "2026-12-28T12:55:53.071Z"
     },
     {
       "source": "nextcaddy",
@@ -268739,7 +270827,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:38.953Z"
+      "scrapedAt": "2026-12-28T12:55:52.713Z"
     },
     {
       "source": "nextcaddy",
@@ -271518,7 +273606,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:38.974Z"
+      "scrapedAt": "2026-12-28T12:55:52.876Z"
     },
     {
       "source": "nextcaddy",
@@ -273605,7 +275693,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:38.808Z"
+      "scrapedAt": "2026-12-28T12:55:52.934Z"
     },
     {
       "source": "nextcaddy",
@@ -273973,7 +276061,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:38.395Z"
+      "scrapedAt": "2026-12-28T12:55:50.534Z"
     },
     {
       "source": "nextcaddy",
@@ -275186,7 +277274,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:37.967Z"
+      "scrapedAt": "2026-12-28T12:55:50.315Z"
     },
     {
       "source": "nextcaddy",
@@ -275682,7 +277770,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:36.696Z"
+      "scrapedAt": "2026-12-28T12:55:49.674Z"
     },
     {
       "source": "nextcaddy",
@@ -278603,7 +280691,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:36.050Z"
+      "scrapedAt": "2026-12-28T12:55:49.593Z"
     },
     {
       "source": "nextcaddy",
@@ -280987,7 +283075,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:36.103Z"
+      "scrapedAt": "2026-12-28T12:55:49.653Z"
     },
     {
       "source": "nextcaddy",
@@ -283952,7 +286040,7 @@
       "leaderboardPlayers": 0,
       "holes": 9,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:35.894Z"
+      "scrapedAt": "2026-12-28T12:55:49.054Z"
     },
     {
       "source": "nextcaddy",
@@ -283994,7 +286082,7 @@
       "leaderboardPlayers": 0,
       "holes": 18,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:36.026Z"
+      "scrapedAt": "2026-12-28T12:55:49.546Z"
     },
     {
       "source": "nextcaddy",
@@ -284468,7 +286556,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:35.684Z"
+      "scrapedAt": "2026-12-28T12:55:48.800Z"
     },
     {
       "source": "nextcaddy",
@@ -284938,7 +287026,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:47:35.466Z"
+      "scrapedAt": "2026-12-28T13:02:10.722Z"
     },
     {
       "source": "fgcv",
@@ -286088,7 +288176,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:35.459Z"
+      "scrapedAt": "2026-12-28T12:55:47.615Z"
     },
     {
       "source": "nextcaddy",
@@ -290945,7 +293033,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:33.455Z"
+      "scrapedAt": "2026-12-28T12:55:46.537Z"
     },
     {
       "source": "nextcaddy",
@@ -292592,7 +294680,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:47:45.790Z"
+      "scrapedAt": "2026-12-28T13:02:21.312Z"
     },
     {
       "source": "fgcv",
@@ -297958,7 +300046,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:33.288Z"
+      "scrapedAt": "2026-12-28T12:55:46.472Z"
     },
     {
       "source": "nextcaddy",
@@ -299954,7 +302042,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:33.257Z"
+      "scrapedAt": "2026-12-28T12:55:46.452Z"
     },
     {
       "source": "nextcaddy",
@@ -300938,7 +303026,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:33.755Z"
+      "scrapedAt": "2026-12-28T12:55:47.185Z"
     },
     {
       "source": "nextcaddy",
@@ -303342,7 +305430,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:33.244Z"
+      "scrapedAt": "2026-12-28T12:55:46.355Z"
     },
     {
       "source": "nextcaddy",
@@ -305639,7 +307727,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:33.237Z"
+      "scrapedAt": "2026-12-28T12:55:46.311Z"
     },
     {
       "source": "nextcaddy",
@@ -308753,7 +310841,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:33.156Z"
+      "scrapedAt": "2026-12-28T12:55:46.316Z"
     },
     {
       "source": "nextcaddy",
@@ -310841,7 +312929,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:30.379Z"
+      "scrapedAt": "2026-12-28T12:55:43.531Z"
     },
     {
       "source": "nextcaddy",
@@ -312810,7 +314898,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:30.402Z"
+      "scrapedAt": "2026-12-28T12:55:43.409Z"
     },
     {
       "source": "nextcaddy",
@@ -313016,7 +315104,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:47:58.251Z"
+      "scrapedAt": "2026-12-28T13:02:33.921Z"
     },
     {
       "source": "fgcv",
@@ -314030,7 +316118,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:30.377Z"
+      "scrapedAt": "2026-12-28T12:55:43.346Z"
     },
     {
       "source": "nextcaddy",
@@ -314069,7 +316157,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:30.312Z"
+      "scrapedAt": "2026-12-28T12:55:43.299Z"
     },
     {
       "source": "fgcv",
@@ -314104,7 +316192,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:48:11.553Z"
+      "scrapedAt": "2026-12-28T13:02:46.272Z"
     },
     {
       "source": "fgcv",
@@ -316078,7 +318166,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:30.263Z"
+      "scrapedAt": "2026-12-28T12:55:43.259Z"
     },
     {
       "source": "nextcaddy",
@@ -316123,7 +318211,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:30.162Z"
+      "scrapedAt": "2026-12-28T12:55:43.481Z"
     },
     {
       "source": "nextcaddy",
@@ -316426,7 +318514,7 @@
       "leaderboardPlayers": 0,
       "holes": 18,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:39:30.156Z"
+      "scrapedAt": "2026-12-28T12:55:43.360Z"
     },
     {
       "source": "nextcaddy",
@@ -323868,7 +325956,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:48:26.024Z"
+      "scrapedAt": "2026-12-28T13:03:01.211Z"
     },
     {
       "source": "nextcaddy",
@@ -324553,7 +326641,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:48:39.094Z"
+      "scrapedAt": "2026-12-28T13:03:14.709Z"
     },
     {
       "source": "rfegolf",
@@ -332772,7 +334860,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:48:49.082Z"
+      "scrapedAt": "2026-12-28T13:03:23.987Z"
     },
     {
       "source": "fgcv",
@@ -333082,7 +335170,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:49:01.130Z"
+      "scrapedAt": "2026-12-28T13:03:36.059Z"
     },
     {
       "source": "fgcv",
@@ -338510,7 +340598,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:49:15.474Z"
+      "scrapedAt": "2026-12-28T13:03:49.378Z"
     },
     {
       "source": "fgcv",
@@ -338742,7 +340830,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:49:26.419Z"
+      "scrapedAt": "2026-12-28T13:03:59.150Z"
     },
     {
       "source": "fgcv",
@@ -340629,7 +342717,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:49:55.937Z"
+      "scrapedAt": "2026-12-28T13:04:26.596Z"
     },
     {
       "source": "fvg",
@@ -341017,7 +343105,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:50:27.047Z"
+      "scrapedAt": "2026-12-28T13:04:54.093Z"
     },
     {
       "source": "nextcaddy",
@@ -344350,7 +346438,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:50:38.471Z"
+      "scrapedAt": "2026-12-28T13:05:05.769Z"
     },
     {
       "source": "fgcv",
@@ -344738,7 +346826,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:50:47.739Z"
+      "scrapedAt": "2026-12-28T13:05:16.390Z"
     },
     {
       "source": "fgcv",
@@ -345944,7 +348032,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:51:44.749Z"
+      "scrapedAt": "2026-12-28T13:06:10.181Z"
     },
     {
       "source": "fgcv",
@@ -345979,7 +348067,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:51:32.351Z"
+      "scrapedAt": "2026-12-28T13:05:58.411Z"
     },
     {
       "source": "golfdirecto",
@@ -346085,7 +348173,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:52:40.715Z"
+      "scrapedAt": "2026-12-28T13:07:01.628Z"
     },
     {
       "source": "fgcv",
@@ -346121,7 +348209,7 @@
       },
       "leaderboardPlayers": 0,
       "roster": [],
-      "scrapedAt": "2026-12-21T11:52:28.473Z"
+      "scrapedAt": "2026-12-28T13:06:50.841Z"
     },
     {
       "source": "rfegolf",

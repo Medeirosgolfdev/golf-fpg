@@ -1,7 +1,7 @@
 {
   "tourId": 76329,
   "url": "https://www.nextcaddy.com/tour/76329",
-  "scrapedAt": "2026-12-21T11:41:41.254Z",
+  "scrapedAt": "2026-12-28T12:57:33.788Z",
   "meta": {
     "name": "DAMAS 4BBB",
     "organizer": null,
@@ -23,8 +23,13 @@
   },
   "course": null,
   "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Pareja",
+      "jugadores": 12
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -93,7 +98,7 @@
       "orden": 5,
       "name": "Maria Eugenia Urra Huarte",
       "licencia": "AM51058147",
-      "hcp": 28.4,
+      "hcp": 27.5,
       "nivel": "S"
     },
     {
@@ -121,7 +126,7 @@
       "orden": 7,
       "name": "Maria Sonia Ballesteros Rodriguez",
       "licencia": "AM70983474",
-      "hcp": 39.5,
+      "hcp": null,
       "nivel": "S"
     },
     {
@@ -135,7 +140,14 @@
       "orden": 8,
       "name": "Myriam Gravalos Soria",
       "licencia": "AM51107612",
-      "hcp": 19.1,
+      "hcp": 18.8,
+      "nivel": "S"
+    },
+    {
+      "orden": 9,
+      "name": "Linda Joan Jones",
+      "licencia": "AM51359468",
+      "hcp": 23.3,
       "nivel": "S"
     },
     {
@@ -143,13 +155,6 @@
       "name": "Judy Harrington",
       "licencia": "AM51086537",
       "hcp": 24.8,
-      "nivel": "S"
-    },
-    {
-      "orden": 9,
-      "name": "Linda Joan Jones",
-      "licencia": "AM51359468",
-      "hcp": 25.2,
       "nivel": "S"
     },
     {
@@ -184,7 +189,7 @@
       "orden": 12,
       "name": "Rosaleen Cunningham",
       "licencia": "AM51821472",
-      "hcp": 9.5,
+      "hcp": 8.4,
       "nivel": "S"
     },
     {
@@ -320,7 +325,7 @@
           "time": "09:50",
           "tee": 1,
           "name": "Maria Sonia Ballesteros Rodriguez",
-          "hcp": 36.9,
+          "hcp": 36,
           "ins": "2473131",
           "jid": "81864",
           "nivel": "S"
@@ -433,7 +438,25 @@
       "roundId": 81864
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Hidalgo Navarro, Maria Jose - Bautista Caparros, Juana",
+          "holeNumber": 11,
+          "createdAt": "22/12/26 12:03:37",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gravalos Soria, Myriam - Muller Fulford, Doris",
+          "holeNumber": 10,
+          "createdAt": "22/12/26 12:23:03",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/2165855058_76329-damas-4bbb.pdf"

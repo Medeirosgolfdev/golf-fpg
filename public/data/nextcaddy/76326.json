@@ -1,7 +1,7 @@
 {
   "tourId": 76326,
   "url": "https://www.nextcaddy.com/tour/76326",
-  "scrapedAt": "2026-12-21T11:41:41.045Z",
+  "scrapedAt": "2026-12-28T12:57:32.627Z",
   "meta": {
     "name": "MONDAY CLUB 21-12-26",
     "organizer": null,
@@ -21,10 +21,196 @@
     "dateIso": "2026-12-21",
     "year": 2026
   },
-  "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "course": {
+    "parTotal": 34,
+    "parInferred": true,
+    "parConfidence": "total-low",
+    "si": null,
+    "meters": null
+  },
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Handicap Individual",
+      "expectedJugadores": 13,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Stephen Boyle",
+          "licencia": "AM24816812",
+          "hcp": 8.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2473079
+        },
+        {
+          "pos": 2,
+          "name": "David A. Robinson",
+          "licencia": "AM86973433",
+          "hcp": 13.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 35,
+          "toPar": 1,
+          "inscribedId": 2473081
+        },
+        {
+          "pos": 3,
+          "name": "Oystein Heldal",
+          "licencia": "AM86998238",
+          "hcp": 15.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2473146
+        },
+        {
+          "pos": 4,
+          "name": "Neil Duncan",
+          "licencia": "AM86961736",
+          "hcp": 15.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 33,
+          "toPar": 3,
+          "inscribedId": 2473070
+        },
+        {
+          "pos": 5,
+          "name": "Jonas Lind Clement",
+          "licencia": "AM86493180",
+          "hcp": 3.6,
+          "nivel": "Mid",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2473078
+        },
+        {
+          "pos": 6,
+          "name": "Mark Charles Rose",
+          "licencia": "AM86520379",
+          "hcp": 11.2,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 32,
+          "toPar": 4,
+          "inscribedId": 2473144
+        },
+        {
+          "pos": 7,
+          "name": "Paul Harrison",
+          "licencia": "AM86022509",
+          "hcp": 11.8,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2473082
+        },
+        {
+          "pos": 8,
+          "name": "Robert Fulcher",
+          "licencia": "AM86915230",
+          "hcp": 18.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 29,
+          "toPar": 7,
+          "inscribedId": 2473151
+        },
+        {
+          "pos": 9,
+          "name": "Ernst Husa",
+          "licencia": "AM86348124",
+          "hcp": 15.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 28,
+          "toPar": 8,
+          "inscribedId": 2473145
+        },
+        {
+          "pos": 10,
+          "name": "Axel Anspach Lengemann",
+          "licencia": "AM86142831",
+          "hcp": 17.5,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 27,
+          "toPar": 9,
+          "inscribedId": 2473080
+        },
+        {
+          "pos": 11,
+          "name": "Eugene Christopher Suffredini",
+          "licencia": "AM86353823",
+          "hcp": 16.9,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 26,
+          "toPar": 10,
+          "inscribedId": 2473150
+        },
+        {
+          "pos": 12,
+          "name": "David Sharpe",
+          "licencia": "AM86611666",
+          "hcp": 13.1,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2473148
+        },
+        {
+          "pos": 13,
+          "name": "Paul Parkins",
+          "licencia": "AM86486539",
+          "hcp": 21.4,
+          "nivel": "S",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 24,
+          "toPar": 12,
+          "inscribedId": 2473149
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Handicap Individual",
+      "jugadores": 13
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -149,6 +335,30 @@
           "holeNumber": 5,
           "createdAt": "21/12/26 12:41:16",
           "roundNumber": 1
+        },
+        {
+          "playerName": "Robinson, David A.",
+          "holeNumber": 4,
+          "createdAt": "21/12/26 12:46:54",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Harrison, Paul",
+          "holeNumber": 13,
+          "createdAt": "21/12/26 12:50:18",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Rose, Mark  Charles",
+          "holeNumber": 4,
+          "createdAt": "21/12/26 12:51:35",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Sharpe, David",
+          "holeNumber": 4,
+          "createdAt": "21/12/26 12:52:44",
+          "roundNumber": 1
         }
       ]
     }
@@ -157,5 +367,5 @@
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/586346950_76326-monday-club-21-12-26.pdf"
   ],
-  "horariosScrapedAt": "2026-12-21T11:42:28.992Z"
+  "horariosScrapedAt": "2026-12-28T12:58:29.815Z"
 }

@@ -1,7 +1,7 @@
 {
   "tourId": 76341,
   "url": "https://www.nextcaddy.com/tour/76341",
-  "scrapedAt": "2026-12-21T11:41:41.463Z",
+  "scrapedAt": "2026-12-28T12:57:34.418Z",
   "meta": {
     "name": "Jueves Cartujano - Jª15 - 3T 26",
     "organizer": null,
@@ -29,7 +29,7 @@
       "orden": 1,
       "name": "Ramon Tomas Piñero Diaz",
       "licencia": "AMG3286005",
-      "hcp": 12.1,
+      "hcp": 12.4,
       "nivel": "S"
     },
     {
@@ -43,7 +43,7 @@
       "orden": 3,
       "name": "Jose Antonio Lillo Guerra",
       "licencia": "7723901203",
-      "hcp": 14.7,
+      "hcp": 14.4,
       "nivel": "S"
     },
     {
@@ -71,7 +71,7 @@
       "orden": 7,
       "name": "Eduardo Miguel Terron Bellido",
       "licencia": "AMG3904339",
-      "hcp": 28.3,
+      "hcp": 28.2,
       "nivel": "S"
     },
     {
@@ -85,7 +85,7 @@
       "orden": 9,
       "name": "Francisco Villanueva Perez",
       "licencia": "AMG3953080",
-      "hcp": 23.8,
+      "hcp": 24.1,
       "nivel": "S"
     },
     {
@@ -106,7 +106,7 @@
       "orden": 12,
       "name": "Jesus Suero Rincon",
       "licencia": "AMK5095971",
-      "hcp": 30.2,
+      "hcp": 30.4,
       "nivel": "S"
     },
     {
@@ -134,7 +134,7 @@
       "orden": 16,
       "name": "Francisco Manuel Serrano Cuenca",
       "licencia": "AMI7784927",
-      "hcp": 36,
+      "hcp": 36.3,
       "nivel": "S"
     },
     {
@@ -190,7 +190,7 @@
       "orden": 24,
       "name": "Jose Antonio Montañez Garcia",
       "licencia": "AMG3894027",
-      "hcp": 41.8,
+      "hcp": 41.5,
       "nivel": "S"
     },
     {
@@ -286,7 +286,7 @@
           "time": "08:20",
           "tee": 1,
           "name": "Ramon Tomas Piñero Diaz",
-          "hcp": 12.1,
+          "hcp": 12.4,
           "ins": "2473297",
           "jid": "81876",
           "nivel": "S"
@@ -304,7 +304,7 @@
           "time": "08:20",
           "tee": 1,
           "name": "Jose Antonio Lillo Guerra",
-          "hcp": 14.7,
+          "hcp": 14.4,
           "ins": "2473300",
           "jid": "81876",
           "nivel": "S"
@@ -340,7 +340,7 @@
           "time": "08:30",
           "tee": 1,
           "name": "Eduardo Miguel Terron Bellido",
-          "hcp": 28.3,
+          "hcp": 28.2,
           "ins": "2473304",
           "jid": "81876",
           "nivel": "S"
@@ -358,7 +358,7 @@
           "time": "08:40",
           "tee": 1,
           "name": "Francisco Villanueva Perez",
-          "hcp": 23.8,
+          "hcp": 24.1,
           "ins": "2473306",
           "jid": "81876",
           "nivel": "S"
@@ -385,7 +385,7 @@
           "time": "08:40",
           "tee": 1,
           "name": "Jesus Suero Rincon",
-          "hcp": 30.2,
+          "hcp": 30.4,
           "ins": "2473309",
           "jid": "81876",
           "nivel": "S"
@@ -421,7 +421,7 @@
           "time": "08:50",
           "tee": 1,
           "name": "Francisco Manuel Serrano Cuenca",
-          "hcp": 36,
+          "hcp": 36.3,
           "ins": "2473313",
           "jid": "81876",
           "nivel": "S"
@@ -493,7 +493,7 @@
           "time": "09:10",
           "tee": 1,
           "name": "Jose Antonio Montañez Garcia",
-          "hcp": 41.8,
+          "hcp": 41.5,
           "ins": "2473327",
           "jid": "81876",
           "nivel": "S"
@@ -624,7 +624,43 @@
       "roundId": 81876
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Fernandez Siguenza, Fernando",
+          "holeNumber": 3,
+          "createdAt": "22/12/26 09:23:38",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Acebedo Arenas, Jesus",
+          "holeNumber": 7,
+          "createdAt": "22/12/26 10:24:59",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gutierrez Figueroa, Juan",
+          "holeNumber": 8,
+          "createdAt": "22/12/26 10:32:11",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Molina Bermejo, Jose Luis",
+          "holeNumber": 7,
+          "createdAt": "22/12/26 10:32:40",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Montañez Garcia, Jose Antonio",
+          "holeNumber": 4,
+          "createdAt": "22/12/26 10:13:59",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/372343899_76341-jueves-cartujano-j-15-3t-26.pdf"

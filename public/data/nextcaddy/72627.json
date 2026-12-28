@@ -1,7 +1,7 @@
 {
   "tourId": 72627,
   "url": "https://www.nextcaddy.com/tour/72627",
-  "scrapedAt": "2026-12-21T11:41:45.256Z",
+  "scrapedAt": "2026-12-28T12:57:41.495Z",
   "meta": {
     "name": "Final Nacional - Parador Málaga Golf - 3ª Categoría",
     "organizer": null,
@@ -22,9 +22,333 @@
     "year": 2026
   },
   "course": null,
-  "leaderboard": [],
-  "leaderboardPdfOnly": true,
-  "categoryNames": {},
+  "leaderboard": [
+    {
+      "category": 1,
+      "categoryName": "Clasificacion Primera Jornada",
+      "expectedJugadores": 25,
+      "header": [
+        "Pos",
+        "Jugador",
+        "Jugador",
+        "Licencia",
+        "Hcp",
+        "Nivel",
+        "HcpJuego",
+        "Total",
+        ""
+      ],
+      "players": [
+        {
+          "pos": 1,
+          "name": "Martin Quiros Lopez",
+          "licencia": "AM11056975",
+          "hcp": 17,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 23,
+          "toPar": -5,
+          "inscribedId": 2429762
+        },
+        {
+          "pos": 2,
+          "name": "Miguel Gomez Banda",
+          "licencia": "9908415300",
+          "hcp": 31.9,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 22,
+          "toPar": -4,
+          "inscribedId": 2423919
+        },
+        {
+          "pos": 3,
+          "name": "Pau Caceres Gago",
+          "licencia": "AM11352016",
+          "hcp": 19.7,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2412337
+        },
+        {
+          "pos": 4,
+          "name": "Bosco Ortiz Garcia-Cascon",
+          "licencia": "CM52154759",
+          "hcp": 40.5,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 20,
+          "toPar": -2,
+          "inscribedId": 2453665
+        },
+        {
+          "pos": 5,
+          "name": "Marcos Sanchez Navas",
+          "licencia": "AM15988831",
+          "hcp": 16.1,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2437124
+        },
+        {
+          "pos": 6,
+          "name": "Alvaro Quiros Lopez",
+          "licencia": "AM11056968",
+          "hcp": 19.7,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2429767
+        },
+        {
+          "pos": 7,
+          "name": "Marta Gil Ortega",
+          "licencia": "AM11412040",
+          "hcp": 19.1,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2449376
+        },
+        {
+          "pos": 8,
+          "name": "Gonzalo Perez Gonzalez",
+          "licencia": "AMK3021846",
+          "hcp": 28.1,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 19,
+          "toPar": -1,
+          "inscribedId": 2461606
+        },
+        {
+          "pos": 9,
+          "name": "Antonio Merchan Casado",
+          "licencia": "AM15471296",
+          "hcp": 20.1,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2449398
+        },
+        {
+          "pos": 10,
+          "name": "Filip Ramos Klinecky",
+          "licencia": "0201004072",
+          "hcp": 27.5,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2453334
+        },
+        {
+          "pos": 11,
+          "name": "Ivan Duran Campos",
+          "licencia": "AM11353768",
+          "hcp": 30.3,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2405749
+        },
+        {
+          "pos": 12,
+          "name": "Carlos Cerdan Ruiz",
+          "licencia": "AM15477315",
+          "hcp": 33.7,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2437119
+        },
+        {
+          "pos": 13,
+          "name": "Luis Ramirez Barba",
+          "licencia": "AM11414965",
+          "hcp": 38.3,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 18,
+          "toPar": null,
+          "inscribedId": 2444407
+        },
+        {
+          "pos": 14,
+          "name": "Alonso Pardo Esponera",
+          "licencia": "0102945846",
+          "hcp": 16.3,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2436479
+        },
+        {
+          "pos": 15,
+          "name": "Javier Del Cid Gomez",
+          "licencia": "AM15091431",
+          "hcp": 17.9,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2449920
+        },
+        {
+          "pos": 16,
+          "name": "Liane Gavira Rodriguez",
+          "licencia": "AM11418118",
+          "hcp": 25.3,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2454590
+        },
+        {
+          "pos": 17,
+          "name": "Maria Fatas Vicente",
+          "licencia": "CB18473704",
+          "hcp": 39.9,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 17,
+          "toPar": 1,
+          "inscribedId": 2437116
+        },
+        {
+          "pos": 18,
+          "name": "Ana Gross Paneque",
+          "licencia": "AM15063290",
+          "hcp": 14,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 2,
+          "inscribedId": 2470686
+        },
+        {
+          "pos": 19,
+          "name": "Marcos Fernandez Pina",
+          "licencia": "AM02466760",
+          "hcp": 22.2,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 2,
+          "inscribedId": 2450624
+        },
+        {
+          "pos": 20,
+          "name": "Daniel Castedo Fernandez",
+          "licencia": "CM61477505",
+          "hcp": 22.5,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 2,
+          "inscribedId": 2410797
+        },
+        {
+          "pos": 21,
+          "name": "Iker Barragan Jimenez",
+          "licencia": "AM11353935",
+          "hcp": 28.4,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 16,
+          "toPar": 2,
+          "inscribedId": 2445657
+        },
+        {
+          "pos": 22,
+          "name": "Javier Marin Fernandez",
+          "licencia": "AM15497299",
+          "hcp": 38.2,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 15,
+          "toPar": 3,
+          "inscribedId": 2406653
+        },
+        {
+          "pos": 23,
+          "name": "Hugo Zambrano Gonzalez",
+          "licencia": "AMI5989569",
+          "hcp": 20.5,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2429334
+        },
+        {
+          "pos": 24,
+          "name": "Pepe Marin Martinez",
+          "licencia": "MM04479472",
+          "hcp": 31.1,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2465027
+        },
+        {
+          "pos": 25,
+          "name": "Alvaro Abbad-Jaime De Aragon Garcia",
+          "licencia": "CM61491849",
+          "hcp": 42.7,
+          "nivel": "B",
+          "rounds": [],
+          "hcpJuego": [],
+          "total": 14,
+          "toPar": 4,
+          "inscribedId": 2412856
+        }
+      ]
+    }
+  ],
+  "leaderboardPdfOnly": false,
+  "categoryNames": {
+    "1": {
+      "name": "Clasificacion Primera Jornada",
+      "jugadores": 25
+    }
+  },
   "inscritos": [
     {
       "orden": 1,
@@ -202,7 +526,468 @@
       "nivel": "B"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Marcos Sanchez Navas",
+          "hcp": 16.1,
+          "ins": "2437124",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Alonso Pardo Esponera",
+          "hcp": 16.3,
+          "ins": "2436479",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Martin Quiros Lopez",
+          "hcp": 17,
+          "ins": "2429762",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Javier Del Cid Gomez",
+          "hcp": 17.9,
+          "ins": "2449920",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Pau Caceres Gago",
+          "hcp": 19.7,
+          "ins": "2412337",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Alvaro Quiros Lopez",
+          "hcp": 19.7,
+          "ins": "2429767",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Antonio Merchan Casado",
+          "hcp": 20.1,
+          "ins": "2449398",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Hugo Zambrano Gonzalez",
+          "hcp": 20.5,
+          "ins": "2429334",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Ana Gross Paneque",
+          "hcp": 14,
+          "ins": "2470686",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Marta Gil Ortega",
+          "hcp": 19.1,
+          "ins": "2449376",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Liane Gavira Rodriguez",
+          "hcp": 25.3,
+          "ins": "2454590",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Maria Fatas Vicente",
+          "hcp": 36,
+          "ins": "2437116",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Marcos Fernandez Pina",
+          "hcp": 22.2,
+          "ins": "2450624",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Daniel Castedo Fernandez",
+          "hcp": 22.5,
+          "ins": "2410797",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Filip Ramos Klinecky",
+          "hcp": 27.5,
+          "ins": "2453334",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Gonzalo Perez Gonzalez",
+          "hcp": 28.1,
+          "ins": "2461606",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:20",
+          "tee": 1,
+          "name": "Iker Barragan Jimenez",
+          "hcp": 28.4,
+          "ins": "2445657",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:20",
+          "tee": 1,
+          "name": "Ivan Duran Campos",
+          "hcp": 30.3,
+          "ins": "2405749",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:20",
+          "tee": 1,
+          "name": "Pepe Marin Martinez",
+          "hcp": 31.1,
+          "ins": "2465027",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:30",
+          "tee": 1,
+          "name": "Miguel Gomez Banda",
+          "hcp": 31.9,
+          "ins": "2423919",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:30",
+          "tee": 1,
+          "name": "Carlos Cerdan Ruiz",
+          "hcp": 33.7,
+          "ins": "2437119",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:30",
+          "tee": 1,
+          "name": "Javier Marin Fernandez",
+          "hcp": 36,
+          "ins": "2406653",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:40",
+          "tee": 1,
+          "name": "Luis Ramirez Barba",
+          "hcp": 36,
+          "ins": "2444407",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:40",
+          "tee": 1,
+          "name": "Bosco Ortiz Garcia-Cascon",
+          "hcp": 36,
+          "ins": "2453665",
+          "jid": "77804",
+          "nivel": "B"
+        },
+        {
+          "time": "12:40",
+          "tee": 1,
+          "name": "Alvaro Abbad-Jaime De Aragon Garcia",
+          "hcp": 36,
+          "ins": "2412856",
+          "jid": "77804",
+          "nivel": "B"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "players": [
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Alvaro Abbad-Jaime De Aragon Garcia",
+          "hcp": 36,
+          "ins": "2412856",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Pepe Marin Martinez",
+          "hcp": 31.1,
+          "ins": "2465027",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Hugo Zambrano Gonzalez",
+          "hcp": 20.5,
+          "ins": "2429334",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "11:40",
+          "tee": 1,
+          "name": "Javier Marin Fernandez",
+          "hcp": 36,
+          "ins": "2406653",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Iker Barragan Jimenez",
+          "hcp": 28.4,
+          "ins": "2445657",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Daniel Castedo Fernandez",
+          "hcp": 22.5,
+          "ins": "2410797",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Marcos Fernandez Pina",
+          "hcp": 22.2,
+          "ins": "2450624",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "11:50",
+          "tee": 1,
+          "name": "Ana Gross Paneque",
+          "hcp": 14,
+          "ins": "2470686",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Maria Fatas Vicente",
+          "hcp": 36,
+          "ins": "2437116",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Liane Gavira Rodriguez",
+          "hcp": 25.3,
+          "ins": "2454590",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Javier Del Cid Gomez",
+          "hcp": 17.9,
+          "ins": "2449920",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:00",
+          "tee": 1,
+          "name": "Alonso Pardo Esponera",
+          "hcp": 16.3,
+          "ins": "2436479",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Luis Ramirez Barba",
+          "hcp": 36,
+          "ins": "2444407",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Carlos Cerdan Ruiz",
+          "hcp": 33.7,
+          "ins": "2437119",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Ivan Duran Campos",
+          "hcp": 30.3,
+          "ins": "2405749",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:10",
+          "tee": 1,
+          "name": "Filip Ramos Klinecky",
+          "hcp": 27.5,
+          "ins": "2453334",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:20",
+          "tee": 1,
+          "name": "Antonio Merchan Casado",
+          "hcp": 20.1,
+          "ins": "2449398",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:20",
+          "tee": 1,
+          "name": "Gonzalo Perez Gonzalez",
+          "hcp": 28.1,
+          "ins": "2461606",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:20",
+          "tee": 1,
+          "name": "Marta Gil Ortega",
+          "hcp": 19.1,
+          "ins": "2449376",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:30",
+          "tee": 1,
+          "name": "Alvaro Quiros Lopez",
+          "hcp": 19.7,
+          "ins": "2429767",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:30",
+          "tee": 1,
+          "name": "Marcos Sanchez Navas",
+          "hcp": 16.1,
+          "ins": "2437124",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:30",
+          "tee": 1,
+          "name": "Bosco Ortiz Garcia-Cascon",
+          "hcp": 36,
+          "ins": "2453665",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:40",
+          "tee": 1,
+          "name": "Pau Caceres Gago",
+          "hcp": 19.7,
+          "ins": "2412337",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:40",
+          "tee": 1,
+          "name": "Miguel Gomez Banda",
+          "hcp": 31.9,
+          "ins": "2423919",
+          "jid": "77805",
+          "nivel": "B"
+        },
+        {
+          "time": "12:40",
+          "tee": 1,
+          "name": "Martin Quiros Lopez",
+          "hcp": 17,
+          "ins": "2429762",
+          "jid": "77805",
+          "nivel": "B"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -222,10 +1007,28 @@
       "roundId": 77805
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Sanchez Navas, Marcos",
+          "holeNumber": 1,
+          "createdAt": "27/12/26 14:34:47",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Gross Paneque, Ana",
+          "holeNumber": 1,
+          "createdAt": "27/12/26 15:26:27",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
-    "/uploads/competiciones/cartel/4285040527_72627-final-nacional-parador-malaga-golf-3-categoria.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-21T11:42:17.757Z"
+    "/uploads/competiciones/cartel/4285040527_72627-final-nacional-parador-malaga-golf-3-categoria.pdf",
+    "/uploads/competiciones/pdf/1897803846_reglas_locales_final_maj_2026.pdf"
+  ]
 }

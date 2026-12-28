@@ -1,10 +1,10 @@
 {
   "gameId": "6943ecab4d9bda75305f7465",
-  "fetchedAt": "2026-12-21T11:45:32.614Z",
+  "fetchedAt": "2026-12-28T12:59:59.639Z",
   "game": {
     "_id": "6943ecab4d9bda75305f7465",
     "name": "XXIV Campeonato Juvenil Crema de Navidad \"Memorial José Luis Catoira\"",
-    "status": "scheduled",
+    "status": "finished",
     "scheduleStartDate": "2026-12-27T09:00:54.233Z",
     "scheduleEndDate": null,
     "federation": "ESP",
@@ -19,100 +19,100 @@
       "isSingleGame": true
     },
     "club": {
-      "_id": "5de79a724d36dfe90dea3799",
-      "name": "HERCULES CLUB DE GOLF",
-      "city": "ARTEIXO",
+      "_id": "5de79a744d36dfe90dea39d7",
+      "name": "REAL AERO CLUB DE SANTIAGO",
+      "city": "AMEIXENDA",
       "state": "A CORUÑA",
       "country": "ESP"
     },
     "course": {
-      "_id": "668dfa0f2175ba28f7fb35e5",
-      "name": "HERCULES - Hércules",
+      "_id": "67736d21d9137fe85f0ea11c",
+      "name": "RAC SANTIAGO",
       "isShort": false,
       "isPitchAndPutt": false
     },
     "teesMale": [
       {
         "gender": "M",
-        "color": "white",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 73.2,
-        "slope": 146,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f752a"
-      },
-      {
-        "gender": "M",
         "color": "yellow",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 71.9,
-        "slope": 143,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f7552"
-      },
-      {
-        "gender": "M",
-        "color": "red",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 66.9,
-        "slope": 124,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f75a2"
+        "rating": 70.3,
+        "slope": 135,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fc64"
       },
       {
         "gender": "M",
         "color": "blue",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 69.3,
-        "slope": 128,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f757a"
+        "rating": 67.5,
+        "slope": 129,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fc98"
+      },
+      {
+        "gender": "M",
+        "color": "red",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 65.7,
+        "slope": 121,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fccc"
+      },
+      {
+        "gender": "M",
+        "color": "white",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 71.8,
+        "slope": 140,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fc30"
       }
     ],
     "teesFemale": [
       {
         "gender": "F",
-        "color": "yellow",
-        "displayNumber": null,
-        "lap": "lap18",
-        "rating": 78.5,
-        "slope": 143,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f753e"
-      },
-      {
-        "gender": "F",
         "color": "white",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 80,
-        "slope": 147,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f7516"
+        "rating": 78,
+        "slope": 132,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fc16"
+      },
+      {
+        "gender": "F",
+        "color": "yellow",
+        "displayNumber": null,
+        "lap": "lap18",
+        "rating": 75.5,
+        "slope": 128,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fc4a"
       },
       {
         "gender": "F",
         "color": "blue",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 74.8,
-        "slope": 134,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f7566"
+        "rating": 73.1,
+        "slope": 130,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fc7e"
       },
       {
         "gender": "F",
         "color": "red",
         "displayNumber": null,
         "lap": "lap18",
-        "rating": 72,
-        "slope": 134,
-        "par": 72,
-        "_id": "6943ecab4d9bda75305f758e"
+        "rating": 71.3,
+        "slope": 127,
+        "par": 71,
+        "_id": "6b2a8d39988f91512cd2fcb2"
       }
     ]
   },
@@ -126,7 +126,1646 @@
       "hcpMin": null,
       "hcpMax": null,
       "teeColor": null,
-      "players": [],
+      "players": [
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 2,
+          "view": {
+            "day": {
+              "rankingPosition": 1,
+              "ranking": "1",
+              "realRanking": 1,
+              "result": -8,
+              "onlyGross": -8,
+              "onlyNet": -7,
+              "strokeNumber": 63,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 1,
+              "ranking": "1",
+              "realRanking": 1,
+              "result": -8,
+              "onlyGross": -8,
+              "onlyNet": -7,
+              "strokeNumber": 63,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 1,
+                "ranking": "1",
+                "realRanking": 1,
+                "result": -8,
+                "onlyGross": -8,
+                "onlyNet": -7,
+                "strokeNumber": 63,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 1,
+                "ranking": "1",
+                "realRanking": 1,
+                "result": -8,
+                "onlyGross": -8,
+                "onlyNet": -7,
+                "strokeNumber": 63,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 5,
+          "view": {
+            "day": {
+              "rankingPosition": 2,
+              "ranking": "2",
+              "realRanking": 2,
+              "result": -6,
+              "onlyGross": -6,
+              "onlyNet": -8,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 2,
+              "ranking": "2",
+              "realRanking": 2,
+              "result": -6,
+              "onlyGross": -6,
+              "onlyNet": -8,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 2,
+                "ranking": "2",
+                "realRanking": 2,
+                "result": -6,
+                "onlyGross": -6,
+                "onlyNet": -8,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 2,
+                "ranking": "2",
+                "realRanking": 2,
+                "result": -6,
+                "onlyGross": -6,
+                "onlyNet": -8,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 3,
+          "view": {
+            "day": {
+              "rankingPosition": 3,
+              "ranking": "3",
+              "realRanking": 3,
+              "result": -6,
+              "onlyGross": -6,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 3,
+              "ranking": "3",
+              "realRanking": 3,
+              "result": -6,
+              "onlyGross": -6,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 3,
+                "ranking": "3",
+                "realRanking": 3,
+                "result": -6,
+                "onlyGross": -6,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 3,
+                "ranking": "3",
+                "realRanking": 3,
+                "result": -6,
+                "onlyGross": -6,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 6,
+          "view": {
+            "day": {
+              "rankingPosition": 4,
+              "ranking": "4",
+              "realRanking": 4,
+              "result": -5,
+              "onlyGross": -5,
+              "onlyNet": -6,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 4,
+              "ranking": "4",
+              "realRanking": 4,
+              "result": -5,
+              "onlyGross": -5,
+              "onlyNet": -6,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 4,
+                "ranking": "4",
+                "realRanking": 4,
+                "result": -5,
+                "onlyGross": -5,
+                "onlyNet": -6,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 4,
+                "ranking": "4",
+                "realRanking": 4,
+                "result": -5,
+                "onlyGross": -5,
+                "onlyNet": -6,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 1,
+          "view": {
+            "day": {
+              "rankingPosition": 5,
+              "ranking": "5",
+              "realRanking": 5,
+              "result": -5,
+              "onlyGross": -5,
+              "onlyNet": -3,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 5,
+              "ranking": "5",
+              "realRanking": 5,
+              "result": -5,
+              "onlyGross": -5,
+              "onlyNet": -3,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 5,
+                "ranking": "5",
+                "realRanking": 5,
+                "result": -5,
+                "onlyGross": -5,
+                "onlyNet": -3,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 5,
+                "ranking": "5",
+                "realRanking": 5,
+                "result": -5,
+                "onlyGross": -5,
+                "onlyNet": -3,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 7,
+          "view": {
+            "day": {
+              "rankingPosition": 6,
+              "ranking": "6",
+              "realRanking": 6,
+              "result": -4,
+              "onlyGross": -4,
+              "onlyNet": -6,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 6,
+              "ranking": "6",
+              "realRanking": 6,
+              "result": -4,
+              "onlyGross": -4,
+              "onlyNet": -6,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 6,
+                "ranking": "6",
+                "realRanking": 6,
+                "result": -4,
+                "onlyGross": -4,
+                "onlyNet": -6,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 6,
+                "ranking": "6",
+                "realRanking": 6,
+                "result": -4,
+                "onlyGross": -4,
+                "onlyNet": -6,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 1,
+          "view": {
+            "day": {
+              "rankingPosition": 7,
+              "ranking": "7",
+              "realRanking": 7,
+              "result": -4,
+              "onlyGross": -4,
+              "onlyNet": -1,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 7,
+              "ranking": "7",
+              "realRanking": 7,
+              "result": -4,
+              "onlyGross": -4,
+              "onlyNet": -1,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 7,
+                "ranking": "7",
+                "realRanking": 7,
+                "result": -4,
+                "onlyGross": -4,
+                "onlyNet": -1,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 7,
+                "ranking": "7",
+                "realRanking": 7,
+                "result": -4,
+                "onlyGross": -4,
+                "onlyNet": -1,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 6,
+          "view": {
+            "day": {
+              "rankingPosition": 8,
+              "ranking": "8",
+              "realRanking": 8,
+              "result": -3,
+              "onlyGross": -3,
+              "onlyNet": -4,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 8,
+              "ranking": "8",
+              "realRanking": 8,
+              "result": -3,
+              "onlyGross": -3,
+              "onlyNet": -4,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 8,
+                "ranking": "8",
+                "realRanking": 8,
+                "result": -3,
+                "onlyGross": -3,
+                "onlyNet": -4,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 8,
+                "ranking": "8",
+                "realRanking": 8,
+                "result": -3,
+                "onlyGross": -3,
+                "onlyNet": -4,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 7,
+          "view": {
+            "day": {
+              "rankingPosition": 9,
+              "ranking": "9",
+              "realRanking": 9,
+              "result": -2,
+              "onlyGross": -2,
+              "onlyNet": -4,
+              "strokeNumber": 69,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 9,
+              "ranking": "9",
+              "realRanking": 9,
+              "result": -2,
+              "onlyGross": -2,
+              "onlyNet": -4,
+              "strokeNumber": 69,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 9,
+                "ranking": "9",
+                "realRanking": 9,
+                "result": -2,
+                "onlyGross": -2,
+                "onlyNet": -4,
+                "strokeNumber": 69,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 9,
+                "ranking": "9",
+                "realRanking": 9,
+                "result": -2,
+                "onlyGross": -2,
+                "onlyNet": -4,
+                "strokeNumber": 69,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 5,
+          "view": {
+            "day": {
+              "rankingPosition": 10,
+              "ranking": "10",
+              "realRanking": 10,
+              "result": -2,
+              "onlyGross": -2,
+              "onlyNet": -3,
+              "strokeNumber": 69,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 10,
+              "ranking": "10",
+              "realRanking": 10,
+              "result": -2,
+              "onlyGross": -2,
+              "onlyNet": -3,
+              "strokeNumber": 69,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 10,
+                "ranking": "10",
+                "realRanking": 10,
+                "result": -2,
+                "onlyGross": -2,
+                "onlyNet": -3,
+                "strokeNumber": 69,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 10,
+                "ranking": "10",
+                "realRanking": 10,
+                "result": -2,
+                "onlyGross": -2,
+                "onlyNet": -3,
+                "strokeNumber": 69,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 11,
+          "view": {
+            "day": {
+              "rankingPosition": 11,
+              "ranking": "11",
+              "realRanking": 11,
+              "result": -1,
+              "onlyGross": -1,
+              "onlyNet": -5,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 11,
+              "ranking": "11",
+              "realRanking": 11,
+              "result": -1,
+              "onlyGross": -1,
+              "onlyNet": -5,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 11,
+                "ranking": "11",
+                "realRanking": 11,
+                "result": -1,
+                "onlyGross": -1,
+                "onlyNet": -5,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 11,
+                "ranking": "11",
+                "realRanking": 11,
+                "result": -1,
+                "onlyGross": -1,
+                "onlyNet": -5,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 10,
+          "view": {
+            "day": {
+              "rankingPosition": 12,
+              "ranking": "12",
+              "realRanking": 12,
+              "result": -1,
+              "onlyGross": -1,
+              "onlyNet": -6,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 12,
+              "ranking": "12",
+              "realRanking": 12,
+              "result": -1,
+              "onlyGross": -1,
+              "onlyNet": -6,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 12,
+                "ranking": "12",
+                "realRanking": 12,
+                "result": -1,
+                "onlyGross": -1,
+                "onlyNet": -6,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 12,
+                "ranking": "12",
+                "realRanking": 12,
+                "result": -1,
+                "onlyGross": -1,
+                "onlyNet": -6,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 12,
+          "view": {
+            "day": {
+              "rankingPosition": 13,
+              "ranking": "13",
+              "realRanking": 13,
+              "result": 0,
+              "onlyGross": 0,
+              "onlyNet": -7,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 13,
+              "ranking": "13",
+              "realRanking": 13,
+              "result": 0,
+              "onlyGross": 0,
+              "onlyNet": -7,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 13,
+                "ranking": "13",
+                "realRanking": 13,
+                "result": 0,
+                "onlyGross": 0,
+                "onlyNet": -7,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 13,
+                "ranking": "13",
+                "realRanking": 13,
+                "result": 0,
+                "onlyGross": 0,
+                "onlyNet": -7,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 9,
+          "view": {
+            "day": {
+              "rankingPosition": 14,
+              "ranking": "14",
+              "realRanking": 14,
+              "result": 0,
+              "onlyGross": 0,
+              "onlyNet": -5,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 14,
+              "ranking": "14",
+              "realRanking": 14,
+              "result": 0,
+              "onlyGross": 0,
+              "onlyNet": -5,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 14,
+                "ranking": "14",
+                "realRanking": 14,
+                "result": 0,
+                "onlyGross": 0,
+                "onlyNet": -5,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 14,
+                "ranking": "14",
+                "realRanking": 14,
+                "result": 0,
+                "onlyGross": 0,
+                "onlyNet": -5,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 2,
+          "view": {
+            "day": {
+              "rankingPosition": 15,
+              "ranking": "15",
+              "realRanking": 15,
+              "result": 0,
+              "onlyGross": 0,
+              "onlyNet": 1,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 15,
+              "ranking": "15",
+              "realRanking": 15,
+              "result": 0,
+              "onlyGross": 0,
+              "onlyNet": 1,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 15,
+                "ranking": "15",
+                "realRanking": 15,
+                "result": 0,
+                "onlyGross": 0,
+                "onlyNet": 1,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 15,
+                "ranking": "15",
+                "realRanking": 15,
+                "result": 0,
+                "onlyGross": 0,
+                "onlyNet": 1,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 3,
+          "view": {
+            "day": {
+              "rankingPosition": 16,
+              "ranking": "16",
+              "realRanking": 16,
+              "result": 1,
+              "onlyGross": 1,
+              "onlyNet": -1,
+              "strokeNumber": 72,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 16,
+              "ranking": "16",
+              "realRanking": 16,
+              "result": 1,
+              "onlyGross": 1,
+              "onlyNet": -1,
+              "strokeNumber": 72,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 16,
+                "ranking": "16",
+                "realRanking": 16,
+                "result": 1,
+                "onlyGross": 1,
+                "onlyNet": -1,
+                "strokeNumber": 72,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 16,
+                "ranking": "16",
+                "realRanking": 16,
+                "result": 1,
+                "onlyGross": 1,
+                "onlyNet": -1,
+                "strokeNumber": 72,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 13,
+          "view": {
+            "day": {
+              "rankingPosition": 17,
+              "ranking": "17",
+              "realRanking": 17,
+              "result": 2,
+              "onlyGross": 2,
+              "onlyNet": -6,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 17,
+              "ranking": "17",
+              "realRanking": 17,
+              "result": 2,
+              "onlyGross": 2,
+              "onlyNet": -6,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 17,
+                "ranking": "17",
+                "realRanking": 17,
+                "result": 2,
+                "onlyGross": 2,
+                "onlyNet": -6,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 17,
+                "ranking": "17",
+                "realRanking": 17,
+                "result": 2,
+                "onlyGross": 2,
+                "onlyNet": -6,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 11,
+          "view": {
+            "day": {
+              "rankingPosition": 18,
+              "ranking": "18",
+              "realRanking": 18,
+              "result": 2,
+              "onlyGross": 2,
+              "onlyNet": -3,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 18,
+              "ranking": "18",
+              "realRanking": 18,
+              "result": 2,
+              "onlyGross": 2,
+              "onlyNet": -3,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 18,
+                "ranking": "18",
+                "realRanking": 18,
+                "result": 2,
+                "onlyGross": 2,
+                "onlyNet": -3,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 18,
+                "ranking": "18",
+                "realRanking": 18,
+                "result": 2,
+                "onlyGross": 2,
+                "onlyNet": -3,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 9,
+          "view": {
+            "day": {
+              "rankingPosition": 19,
+              "ranking": "19",
+              "realRanking": 19,
+              "result": 2,
+              "onlyGross": 2,
+              "onlyNet": -2,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 19,
+              "ranking": "19",
+              "realRanking": 19,
+              "result": 2,
+              "onlyGross": 2,
+              "onlyNet": -2,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 19,
+                "ranking": "19",
+                "realRanking": 19,
+                "result": 2,
+                "onlyGross": 2,
+                "onlyNet": -2,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 19,
+                "ranking": "19",
+                "realRanking": 19,
+                "result": 2,
+                "onlyGross": 2,
+                "onlyNet": -2,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 10,
+          "view": {
+            "day": {
+              "rankingPosition": 20,
+              "ranking": "20",
+              "realRanking": 20,
+              "result": 3,
+              "onlyGross": 3,
+              "onlyNet": -1,
+              "strokeNumber": 74,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 20,
+              "ranking": "20",
+              "realRanking": 20,
+              "result": 3,
+              "onlyGross": 3,
+              "onlyNet": -1,
+              "strokeNumber": 74,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 20,
+                "ranking": "20",
+                "realRanking": 20,
+                "result": 3,
+                "onlyGross": 3,
+                "onlyNet": -1,
+                "strokeNumber": 74,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 20,
+                "ranking": "20",
+                "realRanking": 20,
+                "result": 3,
+                "onlyGross": 3,
+                "onlyNet": -1,
+                "strokeNumber": 74,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 4,
+          "view": {
+            "day": {
+              "rankingPosition": 21,
+              "ranking": "21",
+              "realRanking": 21,
+              "result": 3,
+              "onlyGross": 3,
+              "onlyNet": 2,
+              "strokeNumber": 74,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 21,
+              "ranking": "21",
+              "realRanking": 21,
+              "result": 3,
+              "onlyGross": 3,
+              "onlyNet": 2,
+              "strokeNumber": 74,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 21,
+                "ranking": "21",
+                "realRanking": 21,
+                "result": 3,
+                "onlyGross": 3,
+                "onlyNet": 2,
+                "strokeNumber": 74,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 21,
+                "ranking": "21",
+                "realRanking": 21,
+                "result": 3,
+                "onlyGross": 3,
+                "onlyNet": 2,
+                "strokeNumber": 74,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 8,
+          "view": {
+            "day": {
+              "rankingPosition": 22,
+              "ranking": "22",
+              "realRanking": 22,
+              "result": 6,
+              "onlyGross": 6,
+              "onlyNet": 3,
+              "strokeNumber": 77,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 22,
+              "ranking": "22",
+              "realRanking": 22,
+              "result": 6,
+              "onlyGross": 6,
+              "onlyNet": 3,
+              "strokeNumber": 77,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 22,
+                "ranking": "22",
+                "realRanking": 22,
+                "result": 6,
+                "onlyGross": 6,
+                "onlyNet": 3,
+                "strokeNumber": 77,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 22,
+                "ranking": "22",
+                "realRanking": 22,
+                "result": 6,
+                "onlyGross": 6,
+                "onlyNet": 3,
+                "strokeNumber": 77,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 4,
+          "view": {
+            "day": {
+              "rankingPosition": 23,
+              "ranking": "23",
+              "realRanking": 23,
+              "result": 6,
+              "onlyGross": 6,
+              "onlyNet": 6,
+              "strokeNumber": 77,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 23,
+              "ranking": "23",
+              "realRanking": 23,
+              "result": 6,
+              "onlyGross": 6,
+              "onlyNet": 6,
+              "strokeNumber": 77,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 23,
+                "ranking": "23",
+                "realRanking": 23,
+                "result": 6,
+                "onlyGross": 6,
+                "onlyNet": 6,
+                "strokeNumber": 77,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 23,
+                "ranking": "23",
+                "realRanking": 23,
+                "result": 6,
+                "onlyGross": 6,
+                "onlyNet": 6,
+                "strokeNumber": 77,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 12,
+          "view": {
+            "day": {
+              "rankingPosition": 24,
+              "ranking": "24",
+              "realRanking": 24,
+              "result": 7,
+              "onlyGross": 7,
+              "onlyNet": 0,
+              "strokeNumber": 78,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 24,
+              "ranking": "24",
+              "realRanking": 24,
+              "result": 7,
+              "onlyGross": 7,
+              "onlyNet": 0,
+              "strokeNumber": 78,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 24,
+                "ranking": "24",
+                "realRanking": 24,
+                "result": 7,
+                "onlyGross": 7,
+                "onlyNet": 0,
+                "strokeNumber": 78,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 24,
+                "ranking": "24",
+                "realRanking": 24,
+                "result": 7,
+                "onlyGross": 7,
+                "onlyNet": 0,
+                "strokeNumber": 78,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 8,
+          "view": {
+            "day": {
+              "rankingPosition": 25,
+              "ranking": "25",
+              "realRanking": 25,
+              "result": 7,
+              "onlyGross": 7,
+              "onlyNet": 2,
+              "strokeNumber": 78,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 25,
+              "ranking": "25",
+              "realRanking": 25,
+              "result": 7,
+              "onlyGross": 7,
+              "onlyNet": 2,
+              "strokeNumber": 78,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 25,
+                "ranking": "25",
+                "realRanking": 25,
+                "result": 7,
+                "onlyGross": 7,
+                "onlyNet": 2,
+                "strokeNumber": 78,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 25,
+                "ranking": "25",
+                "realRanking": 25,
+                "result": 7,
+                "onlyGross": 7,
+                "onlyNet": 2,
+                "strokeNumber": 78,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 13,
+          "view": {
+            "day": {
+              "rankingPosition": 26,
+              "ranking": "26",
+              "realRanking": 26,
+              "result": 11,
+              "onlyGross": 11,
+              "onlyNet": 4,
+              "strokeNumber": 82,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 26,
+              "ranking": "26",
+              "realRanking": 26,
+              "result": 11,
+              "onlyGross": 11,
+              "onlyNet": 4,
+              "strokeNumber": 82,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 26,
+                "ranking": "26",
+                "realRanking": 26,
+                "result": 11,
+                "onlyGross": 11,
+                "onlyNet": 4,
+                "strokeNumber": 82,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 26,
+                "ranking": "26",
+                "realRanking": 26,
+                "result": 11,
+                "onlyGross": 11,
+                "onlyNet": 4,
+                "strokeNumber": 82,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        }
+      ],
       "rankingError": null,
       "scorecardErrors": []
     },
@@ -139,10 +1778,3080 @@
       "hcpMin": null,
       "hcpMax": null,
       "teeColor": null,
-      "players": [],
+      "players": [
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 5,
+          "view": {
+            "day": {
+              "rankingPosition": 1,
+              "ranking": "1",
+              "realRanking": 1,
+              "result": -8,
+              "onlyGross": -6,
+              "onlyNet": -8,
+              "strokeNumber": 63,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 1,
+              "ranking": "1",
+              "realRanking": 1,
+              "result": -8,
+              "onlyGross": -6,
+              "onlyNet": -8,
+              "strokeNumber": 63,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 1,
+                "ranking": "1",
+                "realRanking": 1,
+                "result": -8,
+                "onlyGross": -6,
+                "onlyNet": -8,
+                "strokeNumber": 63,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 1,
+                "ranking": "1",
+                "realRanking": 1,
+                "result": -8,
+                "onlyGross": -6,
+                "onlyNet": -8,
+                "strokeNumber": 63,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 2,
+          "view": {
+            "day": {
+              "rankingPosition": 2,
+              "ranking": "2",
+              "realRanking": 2,
+              "result": -7,
+              "onlyGross": -8,
+              "onlyNet": -7,
+              "strokeNumber": 64,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 2,
+              "ranking": "2",
+              "realRanking": 2,
+              "result": -7,
+              "onlyGross": -8,
+              "onlyNet": -7,
+              "strokeNumber": 64,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 2,
+                "ranking": "2",
+                "realRanking": 2,
+                "result": -7,
+                "onlyGross": -8,
+                "onlyNet": -7,
+                "strokeNumber": 64,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 2,
+                "ranking": "2",
+                "realRanking": 2,
+                "result": -7,
+                "onlyGross": -8,
+                "onlyNet": -7,
+                "strokeNumber": 64,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 12,
+          "view": {
+            "day": {
+              "rankingPosition": 3,
+              "ranking": "3",
+              "realRanking": 3,
+              "result": -7,
+              "onlyGross": 0,
+              "onlyNet": -7,
+              "strokeNumber": 64,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 3,
+              "ranking": "3",
+              "realRanking": 3,
+              "result": -7,
+              "onlyGross": 0,
+              "onlyNet": -7,
+              "strokeNumber": 64,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 3,
+                "ranking": "3",
+                "realRanking": 3,
+                "result": -7,
+                "onlyGross": 0,
+                "onlyNet": -7,
+                "strokeNumber": 64,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 3,
+                "ranking": "3",
+                "realRanking": 3,
+                "result": -7,
+                "onlyGross": 0,
+                "onlyNet": -7,
+                "strokeNumber": 64,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 3,
+          "view": {
+            "day": {
+              "rankingPosition": 4,
+              "ranking": "4",
+              "realRanking": 4,
+              "result": -6,
+              "onlyGross": -6,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 4,
+              "ranking": "4",
+              "realRanking": 4,
+              "result": -6,
+              "onlyGross": -6,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 4,
+                "ranking": "4",
+                "realRanking": 4,
+                "result": -6,
+                "onlyGross": -6,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 4,
+                "ranking": "4",
+                "realRanking": 4,
+                "result": -6,
+                "onlyGross": -6,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 6,
+          "view": {
+            "day": {
+              "rankingPosition": 5,
+              "ranking": "5",
+              "realRanking": 5,
+              "result": -6,
+              "onlyGross": -5,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 5,
+              "ranking": "5",
+              "realRanking": 5,
+              "result": -6,
+              "onlyGross": -5,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 5,
+                "ranking": "5",
+                "realRanking": 5,
+                "result": -6,
+                "onlyGross": -5,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 5,
+                "ranking": "5",
+                "realRanking": 5,
+                "result": -6,
+                "onlyGross": -5,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 7,
+          "view": {
+            "day": {
+              "rankingPosition": 6,
+              "ranking": "6",
+              "realRanking": 6,
+              "result": -6,
+              "onlyGross": -4,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 6,
+              "ranking": "6",
+              "realRanking": 6,
+              "result": -6,
+              "onlyGross": -4,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 6,
+                "ranking": "6",
+                "realRanking": 6,
+                "result": -6,
+                "onlyGross": -4,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 6,
+                "ranking": "6",
+                "realRanking": 6,
+                "result": -6,
+                "onlyGross": -4,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 10,
+          "view": {
+            "day": {
+              "rankingPosition": 7,
+              "ranking": "7",
+              "realRanking": 7,
+              "result": -6,
+              "onlyGross": -1,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 7,
+              "ranking": "7",
+              "realRanking": 7,
+              "result": -6,
+              "onlyGross": -1,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 7,
+                "ranking": "7",
+                "realRanking": 7,
+                "result": -6,
+                "onlyGross": -1,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 7,
+                "ranking": "7",
+                "realRanking": 7,
+                "result": -6,
+                "onlyGross": -1,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 13,
+          "view": {
+            "day": {
+              "rankingPosition": 8,
+              "ranking": "8",
+              "realRanking": 8,
+              "result": -6,
+              "onlyGross": 2,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 8,
+              "ranking": "8",
+              "realRanking": 8,
+              "result": -6,
+              "onlyGross": 2,
+              "onlyNet": -6,
+              "strokeNumber": 65,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 8,
+                "ranking": "8",
+                "realRanking": 8,
+                "result": -6,
+                "onlyGross": 2,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 8,
+                "ranking": "8",
+                "realRanking": 8,
+                "result": -6,
+                "onlyGross": 2,
+                "onlyNet": -6,
+                "strokeNumber": 65,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 9,
+          "view": {
+            "day": {
+              "rankingPosition": 9,
+              "ranking": "9",
+              "realRanking": 9,
+              "result": -5,
+              "onlyGross": 0,
+              "onlyNet": -5,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 9,
+              "ranking": "9",
+              "realRanking": 9,
+              "result": -5,
+              "onlyGross": 0,
+              "onlyNet": -5,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 9,
+                "ranking": "9",
+                "realRanking": 9,
+                "result": -5,
+                "onlyGross": 0,
+                "onlyNet": -5,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 9,
+                "ranking": "9",
+                "realRanking": 9,
+                "result": -5,
+                "onlyGross": 0,
+                "onlyNet": -5,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 11,
+          "view": {
+            "day": {
+              "rankingPosition": 10,
+              "ranking": "10",
+              "realRanking": 10,
+              "result": -5,
+              "onlyGross": -1,
+              "onlyNet": -5,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 10,
+              "ranking": "10",
+              "realRanking": 10,
+              "result": -5,
+              "onlyGross": -1,
+              "onlyNet": -5,
+              "strokeNumber": 66,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 10,
+                "ranking": "10",
+                "realRanking": 10,
+                "result": -5,
+                "onlyGross": -1,
+                "onlyNet": -5,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 10,
+                "ranking": "10",
+                "realRanking": 10,
+                "result": -5,
+                "onlyGross": -1,
+                "onlyNet": -5,
+                "strokeNumber": 66,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 6,
+          "view": {
+            "day": {
+              "rankingPosition": 11,
+              "ranking": "11",
+              "realRanking": 11,
+              "result": -4,
+              "onlyGross": -3,
+              "onlyNet": -4,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 11,
+              "ranking": "11",
+              "realRanking": 11,
+              "result": -4,
+              "onlyGross": -3,
+              "onlyNet": -4,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 11,
+                "ranking": "11",
+                "realRanking": 11,
+                "result": -4,
+                "onlyGross": -3,
+                "onlyNet": -4,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 11,
+                "ranking": "11",
+                "realRanking": 11,
+                "result": -4,
+                "onlyGross": -3,
+                "onlyNet": -4,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 7,
+          "view": {
+            "day": {
+              "rankingPosition": 12,
+              "ranking": "12",
+              "realRanking": 12,
+              "result": -4,
+              "onlyGross": -2,
+              "onlyNet": -4,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 12,
+              "ranking": "12",
+              "realRanking": 12,
+              "result": -4,
+              "onlyGross": -2,
+              "onlyNet": -4,
+              "strokeNumber": 67,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 12,
+                "ranking": "12",
+                "realRanking": 12,
+                "result": -4,
+                "onlyGross": -2,
+                "onlyNet": -4,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 12,
+                "ranking": "12",
+                "realRanking": 12,
+                "result": -4,
+                "onlyGross": -2,
+                "onlyNet": -4,
+                "strokeNumber": 67,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 1,
+          "view": {
+            "day": {
+              "rankingPosition": 13,
+              "ranking": "13",
+              "realRanking": 13,
+              "result": -3,
+              "onlyGross": -5,
+              "onlyNet": -3,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 13,
+              "ranking": "13",
+              "realRanking": 13,
+              "result": -3,
+              "onlyGross": -5,
+              "onlyNet": -3,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 13,
+                "ranking": "13",
+                "realRanking": 13,
+                "result": -3,
+                "onlyGross": -5,
+                "onlyNet": -3,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 13,
+                "ranking": "13",
+                "realRanking": 13,
+                "result": -3,
+                "onlyGross": -5,
+                "onlyNet": -3,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 5,
+          "view": {
+            "day": {
+              "rankingPosition": 14,
+              "ranking": "14",
+              "realRanking": 14,
+              "result": -3,
+              "onlyGross": -2,
+              "onlyNet": -3,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 14,
+              "ranking": "14",
+              "realRanking": 14,
+              "result": -3,
+              "onlyGross": -2,
+              "onlyNet": -3,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 14,
+                "ranking": "14",
+                "realRanking": 14,
+                "result": -3,
+                "onlyGross": -2,
+                "onlyNet": -3,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 14,
+                "ranking": "14",
+                "realRanking": 14,
+                "result": -3,
+                "onlyGross": -2,
+                "onlyNet": -3,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 11,
+          "view": {
+            "day": {
+              "rankingPosition": 15,
+              "ranking": "15",
+              "realRanking": 15,
+              "result": -3,
+              "onlyGross": 2,
+              "onlyNet": -3,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 15,
+              "ranking": "15",
+              "realRanking": 15,
+              "result": -3,
+              "onlyGross": 2,
+              "onlyNet": -3,
+              "strokeNumber": 68,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 15,
+                "ranking": "15",
+                "realRanking": 15,
+                "result": -3,
+                "onlyGross": 2,
+                "onlyNet": -3,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 15,
+                "ranking": "15",
+                "realRanking": 15,
+                "result": -3,
+                "onlyGross": 2,
+                "onlyNet": -3,
+                "strokeNumber": 68,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 9,
+          "view": {
+            "day": {
+              "rankingPosition": 16,
+              "ranking": "16",
+              "realRanking": 16,
+              "result": -2,
+              "onlyGross": 2,
+              "onlyNet": -2,
+              "strokeNumber": 69,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 16,
+              "ranking": "16",
+              "realRanking": 16,
+              "result": -2,
+              "onlyGross": 2,
+              "onlyNet": -2,
+              "strokeNumber": 69,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 16,
+                "ranking": "16",
+                "realRanking": 16,
+                "result": -2,
+                "onlyGross": 2,
+                "onlyNet": -2,
+                "strokeNumber": 69,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 16,
+                "ranking": "16",
+                "realRanking": 16,
+                "result": -2,
+                "onlyGross": 2,
+                "onlyNet": -2,
+                "strokeNumber": 69,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 1,
+          "view": {
+            "day": {
+              "rankingPosition": 17,
+              "ranking": "17",
+              "realRanking": 17,
+              "result": -1,
+              "onlyGross": -4,
+              "onlyNet": -1,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 17,
+              "ranking": "17",
+              "realRanking": 17,
+              "result": -1,
+              "onlyGross": -4,
+              "onlyNet": -1,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 17,
+                "ranking": "17",
+                "realRanking": 17,
+                "result": -1,
+                "onlyGross": -4,
+                "onlyNet": -1,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 17,
+                "ranking": "17",
+                "realRanking": 17,
+                "result": -1,
+                "onlyGross": -4,
+                "onlyNet": -1,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 3,
+          "view": {
+            "day": {
+              "rankingPosition": 18,
+              "ranking": "18",
+              "realRanking": 18,
+              "result": -1,
+              "onlyGross": 1,
+              "onlyNet": -1,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 18,
+              "ranking": "18",
+              "realRanking": 18,
+              "result": -1,
+              "onlyGross": 1,
+              "onlyNet": -1,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 18,
+                "ranking": "18",
+                "realRanking": 18,
+                "result": -1,
+                "onlyGross": 1,
+                "onlyNet": -1,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 18,
+                "ranking": "18",
+                "realRanking": 18,
+                "result": -1,
+                "onlyGross": 1,
+                "onlyNet": -1,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 10,
+          "view": {
+            "day": {
+              "rankingPosition": 19,
+              "ranking": "19",
+              "realRanking": 19,
+              "result": -1,
+              "onlyGross": 3,
+              "onlyNet": -1,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 19,
+              "ranking": "19",
+              "realRanking": 19,
+              "result": -1,
+              "onlyGross": 3,
+              "onlyNet": -1,
+              "strokeNumber": 70,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 19,
+                "ranking": "19",
+                "realRanking": 19,
+                "result": -1,
+                "onlyGross": 3,
+                "onlyNet": -1,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 19,
+                "ranking": "19",
+                "realRanking": 19,
+                "result": -1,
+                "onlyGross": 3,
+                "onlyNet": -1,
+                "strokeNumber": 70,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 12,
+          "view": {
+            "day": {
+              "rankingPosition": 20,
+              "ranking": "20",
+              "realRanking": 20,
+              "result": 0,
+              "onlyGross": 7,
+              "onlyNet": 0,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 20,
+              "ranking": "20",
+              "realRanking": 20,
+              "result": 0,
+              "onlyGross": 7,
+              "onlyNet": 0,
+              "strokeNumber": 71,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 20,
+                "ranking": "20",
+                "realRanking": 20,
+                "result": 0,
+                "onlyGross": 7,
+                "onlyNet": 0,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 20,
+                "ranking": "20",
+                "realRanking": 20,
+                "result": 0,
+                "onlyGross": 7,
+                "onlyNet": 0,
+                "strokeNumber": 71,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 2,
+          "view": {
+            "day": {
+              "rankingPosition": 21,
+              "ranking": "21",
+              "realRanking": 21,
+              "result": 1,
+              "onlyGross": 0,
+              "onlyNet": 1,
+              "strokeNumber": 72,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 21,
+              "ranking": "21",
+              "realRanking": 21,
+              "result": 1,
+              "onlyGross": 0,
+              "onlyNet": 1,
+              "strokeNumber": 72,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 21,
+                "ranking": "21",
+                "realRanking": 21,
+                "result": 1,
+                "onlyGross": 0,
+                "onlyNet": 1,
+                "strokeNumber": 72,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 21,
+                "ranking": "21",
+                "realRanking": 21,
+                "result": 1,
+                "onlyGross": 0,
+                "onlyNet": 1,
+                "strokeNumber": 72,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 4,
+          "view": {
+            "day": {
+              "rankingPosition": 22,
+              "ranking": "22",
+              "realRanking": 22,
+              "result": 2,
+              "onlyGross": 3,
+              "onlyNet": 2,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 22,
+              "ranking": "22",
+              "realRanking": 22,
+              "result": 2,
+              "onlyGross": 3,
+              "onlyNet": 2,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 22,
+                "ranking": "22",
+                "realRanking": 22,
+                "result": 2,
+                "onlyGross": 3,
+                "onlyNet": 2,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 22,
+                "ranking": "22",
+                "realRanking": 22,
+                "result": 2,
+                "onlyGross": 3,
+                "onlyNet": 2,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 8,
+          "view": {
+            "day": {
+              "rankingPosition": 23,
+              "ranking": "23",
+              "realRanking": 23,
+              "result": 2,
+              "onlyGross": 7,
+              "onlyNet": 2,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 23,
+              "ranking": "23",
+              "realRanking": 23,
+              "result": 2,
+              "onlyGross": 7,
+              "onlyNet": 2,
+              "strokeNumber": 73,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 23,
+                "ranking": "23",
+                "realRanking": 23,
+                "result": 2,
+                "onlyGross": 7,
+                "onlyNet": 2,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 23,
+                "ranking": "23",
+                "realRanking": 23,
+                "result": 2,
+                "onlyGross": 7,
+                "onlyNet": 2,
+                "strokeNumber": 73,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 8,
+          "view": {
+            "day": {
+              "rankingPosition": 24,
+              "ranking": "24",
+              "realRanking": 24,
+              "result": 3,
+              "onlyGross": 6,
+              "onlyNet": 3,
+              "strokeNumber": 74,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 24,
+              "ranking": "24",
+              "realRanking": 24,
+              "result": 3,
+              "onlyGross": 6,
+              "onlyNet": 3,
+              "strokeNumber": 74,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 24,
+                "ranking": "24",
+                "realRanking": 24,
+                "result": 3,
+                "onlyGross": 6,
+                "onlyNet": 3,
+                "strokeNumber": 74,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 24,
+                "ranking": "24",
+                "realRanking": 24,
+                "result": 3,
+                "onlyGross": 6,
+                "onlyNet": 3,
+                "strokeNumber": 74,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 13,
+          "view": {
+            "day": {
+              "rankingPosition": 25,
+              "ranking": "25",
+              "realRanking": 25,
+              "result": 4,
+              "onlyGross": 11,
+              "onlyNet": 4,
+              "strokeNumber": 75,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 25,
+              "ranking": "25",
+              "realRanking": 25,
+              "result": 4,
+              "onlyGross": 11,
+              "onlyNet": 4,
+              "strokeNumber": 75,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 25,
+                "ranking": "25",
+                "realRanking": 25,
+                "result": 4,
+                "onlyGross": 11,
+                "onlyNet": 4,
+                "strokeNumber": 75,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 25,
+                "ranking": "25",
+                "realRanking": 25,
+                "result": 4,
+                "onlyGross": 11,
+                "onlyNet": 4,
+                "strokeNumber": 75,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        },
+        {
+          "_id": null,
+          "firstName": null,
+          "surname": null,
+          "gender": null,
+          "license": null,
+          "country": null,
+          "hcpExact": null,
+          "hcpGame": null,
+          "gameTeeColor": null,
+          "isCardFinished": true,
+          "isCardClosed": false,
+          "teeTimeHour": "09:00",
+          "teeTime": "2026-12-27T09:00:54.233Z",
+          "teeNumber": 4,
+          "view": {
+            "day": {
+              "rankingPosition": 26,
+              "ranking": "26",
+              "realRanking": 26,
+              "result": 6,
+              "onlyGross": 6,
+              "onlyNet": 6,
+              "strokeNumber": 77,
+              "matchPlayOffset": null
+            },
+            "acc": {
+              "rankingPosition": 26,
+              "ranking": "26",
+              "realRanking": 26,
+              "result": 6,
+              "onlyGross": 6,
+              "onlyNet": 6,
+              "strokeNumber": 77,
+              "matchPlayOffset": null
+            }
+          },
+          "previous": [
+            {
+              "day": {
+                "rankingPosition": 26,
+                "ranking": "26",
+                "realRanking": 26,
+                "result": 6,
+                "onlyGross": 6,
+                "onlyNet": 6,
+                "strokeNumber": 77,
+                "matchPlayOffset": null
+              },
+              "acc": {
+                "rankingPosition": 26,
+                "ranking": "26",
+                "realRanking": 26,
+                "result": 6,
+                "onlyGross": 6,
+                "onlyNet": 6,
+                "strokeNumber": 77,
+                "matchPlayOffset": null
+              }
+            }
+          ],
+          "scorecard": null
+        }
+      ],
       "rankingError": null,
       "scorecardErrors": []
     }
   ],
-  "card": []
+  "card": [
+    {
+      "teeNumber": 1,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "RODRIGUEZ DIAZ / LOPEZ ALVAREZ",
+          "players": [
+            {
+              "firstName": "HUGO",
+              "surname": "RODRIGUEZ DIAZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -3.6,
+              "hcpGame": -4,
+              "saceValue": 67.853,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b20342f62fb5ae57508f6dd"
+            },
+            {
+              "firstName": "YAGO",
+              "surname": "LOPEZ ALVAREZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -2.3,
+              "hcpGame": -3,
+              "saceValue": 69.377,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b20342f62fb5ae57508f7af"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b20342f62fb5ae57508f83b"
+        },
+        {
+          "name": "RAMOS CASARIEGO / RAMOS CASARIEGO",
+          "players": [
+            {
+              "firstName": "JORGE",
+              "surname": "RAMOS CASARIEGO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -0.9,
+              "hcpGame": -2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b278baca8c8b0cd9dbe8f76"
+            },
+            {
+              "firstName": "JAVIER",
+              "surname": "RAMOS CASARIEGO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -4.5,
+              "hcpGame": -5,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b278baca8c8b0cd9dbe91da"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b278baca8c8b0cd9dbe9300"
+        }
+      ],
+      "_id": "6b2b998a001131f4f44dadfe"
+    },
+    {
+      "teeNumber": 2,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "FERNANDEZ GALLAGA / FERNANDEZ GALLAGA",
+          "players": [
+            {
+              "firstName": "GOYO",
+              "surname": "FERNANDEZ GALLAGA",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -0.5,
+              "hcpGame": -1,
+              "saceValue": 77.502,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b29946fa8c8b0cd9d81fbc7"
+            },
+            {
+              "firstName": "JULIO",
+              "surname": "FERNANDEZ GALLAGA",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -1.7,
+              "hcpGame": -2,
+              "saceValue": 76.802,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b29946fa8c8b0cd9d820180"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b29946fa8c8b0cd9d8202a1"
+        },
+        {
+          "name": "AGRASAR FERNANDEZ / NUÑEZ IGLESIAS",
+          "players": [
+            {
+              "firstName": "CATALINA",
+              "surname": "AGRASAR FERNANDEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 0.9,
+              "hcpGame": 1,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b2405c682b49fdcaf7ae56b"
+            },
+            {
+              "firstName": "BLANCA",
+              "surname": "NUÑEZ IGLESIAS",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -2.7,
+              "hcpGame": -2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b2405c682b49fdcaf7ae63d"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b2405c682b49fdcaf7ae775"
+        }
+      ],
+      "_id": "6b2b998a001131f4f44dae37"
+    },
+    {
+      "teeNumber": 3,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "FERNANDEZ-AYALA VIGO / DE LA RIVA VAZQUEZ",
+          "players": [
+            {
+              "firstName": "MIGUEL",
+              "surname": "FERNANDEZ-AYALA VIGO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 0.9,
+              "hcpGame": 0,
+              "saceValue": 75.808,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b25621a783904ad976d4f34"
+            },
+            {
+              "firstName": "JORGE",
+              "surname": "DE LA RIVA VAZQUEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -2.6,
+              "hcpGame": -3,
+              "saceValue": 68.14,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b25621a783904ad976d5006"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b25621a783904ad976d5123"
+        },
+        {
+          "name": "ROSENDE BEN / GOMEZ ARNEJO",
+          "players": [
+            {
+              "firstName": "MARTIN",
+              "surname": "ROSENDE BEN",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -1.7,
+              "hcpGame": -2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b2035f112b3030d3425f52a"
+            },
+            {
+              "firstName": "ANTON",
+              "surname": "GOMEZ ARNEJO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 2.2,
+              "hcpGame": 2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b2035f112b3030d3425f632"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b2035f112b3030d3425f6e2"
+        }
+      ],
+      "_id": "6b2b998a001131f4f44db4e9"
+    },
+    {
+      "teeNumber": 4,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "PEREZ MEDIN / CARRO CORTES",
+          "players": [
+            {
+              "firstName": "ANTON",
+              "surname": "PEREZ MEDIN",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -1.8,
+              "hcpGame": -2,
+              "saceValue": 78.704,
+              "sacePPValue": 55.069,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b22c8b14ea1177453c47ebe"
+            },
+            {
+              "firstName": "HUGO",
+              "surname": "CARRO CORTES",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 2.6,
+              "hcpGame": 2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b22c8b14ea1177453c48002"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b22c8b24ea1177453c4814c"
+        },
+        {
+          "name": "GOMEZ ARNEJO / FERNANDEZ BLANCO",
+          "players": [
+            {
+              "firstName": "SIMON",
+              "surname": "GOMEZ ARNEJO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -2.6,
+              "hcpGame": -3,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1fb618fa6bc1024571cdea"
+            },
+            {
+              "firstName": "ALEJANDRO",
+              "surname": "FERNANDEZ BLANCO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 3.9,
+              "hcpGame": 3,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1fb618fa6bc1024571ced4"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1fb618fa6bc1024571cf60"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5c7"
+    },
+    {
+      "teeNumber": 5,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "GANCEDO FERNANDEZ / DIAZ DIAZ",
+          "players": [
+            {
+              "firstName": "MARTIN",
+              "surname": "GANCEDO FERNANDEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 1.2,
+              "hcpGame": 1,
+              "saceValue": 76.561,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1bdef75e9b15052d7fc82a"
+            },
+            {
+              "firstName": "CARLOS",
+              "surname": "DIAZ DIAZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 0.6,
+              "hcpGame": 0,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1bdef75e9b15052d7fc914"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1bdef75e9b15052d7fc9ab"
+        },
+        {
+          "name": "ULLOA MORENO / ULLOA MORENO",
+          "players": [
+            {
+              "firstName": "INES",
+              "surname": "ULLOA MORENO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 0.6,
+              "hcpGame": 1,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b1d6d48ea654e51d2ffa388"
+            },
+            {
+              "firstName": "LUCIA",
+              "surname": "ULLOA MORENO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 2.3,
+              "hcpGame": 2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b1d6d48ea654e51d2ffa45e"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1d6d48ea654e51d2ffa4ee"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5cd"
+    },
+    {
+      "teeNumber": 6,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "CAGIAO VILLAR / PEREZ GRAIÑO",
+          "players": [
+            {
+              "firstName": "JUAN JOSE",
+              "surname": "CAGIAO VILLAR",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 0.7,
+              "hcpGame": 0,
+              "saceValue": 74.935,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1f9cdb62fb5ae575e670ca"
+            },
+            {
+              "firstName": "MARCOS",
+              "surname": "PEREZ GRAIÑO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 1.8,
+              "hcpGame": 1,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1f9cdb62fb5ae575e671a5"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1f9cdb62fb5ae575e67d9e"
+        },
+        {
+          "name": "CALVAR FERNANDEZ / REVENGA BENGOECHEA",
+          "players": [
+            {
+              "firstName": "SUSANA",
+              "surname": "CALVAR FERNANDEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 3.8,
+              "hcpGame": 4,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b265e0072e5a52972f1b897"
+            },
+            {
+              "firstName": "CARLA",
+              "surname": "REVENGA BENGOECHEA",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 0,
+              "hcpGame": 0,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b265e0072e5a52972f1b969"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b265e0072e5a52972f1ba8f"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5d3"
+    },
+    {
+      "teeNumber": 7,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "SAN MARTIN NOGUEIRA / CALVAR FERNANDEZ",
+          "players": [
+            {
+              "firstName": "RODRIGO",
+              "surname": "SAN MARTIN NOGUEIRA",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 0.3,
+              "hcpGame": 0,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b290055a8c8b0cd9d9769b6"
+            },
+            {
+              "firstName": "JUAN PABLO",
+              "surname": "CALVAR FERNANDEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 4.8,
+              "hcpGame": 4,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b290055a8c8b0cd9d976aa6"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b290055a8c8b0cd9d976bcc"
+        },
+        {
+          "name": "MAQUIEIRA GONZALEZ-CHAS / FRAMIL DE PAZ",
+          "players": [
+            {
+              "firstName": "MATIAS",
+              "surname": "MAQUIEIRA GONZALEZ-CHAS",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": -0.2,
+              "hcpGame": -1,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1e738512b3030d341f5a39"
+            },
+            {
+              "firstName": "JOSE",
+              "surname": "FRAMIL DE PAZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 5.5,
+              "hcpGame": 5,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1e738512b3030d341f5f56"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1e738512b3030d341f7af8"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5d9"
+    },
+    {
+      "teeNumber": 8,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "DE LA RIVA VAZQUEZ / GARCIA MATEO",
+          "players": [
+            {
+              "firstName": "PAULA",
+              "surname": "DE LA RIVA VAZQUEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 4.5,
+              "hcpGame": 5,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b205db162fb5ae5750bbfe3"
+            },
+            {
+              "firstName": "JIMENA MARIA",
+              "surname": "GARCIA MATEO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 1.2,
+              "hcpGame": 1,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b205db162fb5ae5750bc0b5"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b205db162fb5ae5750bc141"
+        },
+        {
+          "name": "MONEO MUÑOZ / RODRIGUEZ GONZALEZ",
+          "players": [
+            {
+              "firstName": "DIEGO",
+              "surname": "MONEO MUÑOZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 2.1,
+              "hcpGame": 2,
+              "saceValue": 75.574,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1b06195e9b15052d278579"
+            },
+            {
+              "firstName": "TEO",
+              "surname": "RODRIGUEZ GONZALEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 4.7,
+              "hcpGame": 4,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1b06195e9b15052d278661"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1b06195e9b15052d2787fc"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5df"
+    },
+    {
+      "teeNumber": 9,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "RODRIGUEZ MIGUEZ / ROIG VALDENEBRO",
+          "players": [
+            {
+              "firstName": "MATEO",
+              "surname": "RODRIGUEZ MIGUEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 1.8,
+              "hcpGame": 1,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1fe36912b3030d34e42e34"
+            },
+            {
+              "firstName": "JAVIER",
+              "surname": "ROIG VALDENEBRO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 6.6,
+              "hcpGame": 6,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1fe36912b3030d34e42f0a"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1fe36912b3030d34e43076"
+        },
+        {
+          "name": "PONS VILAR / RAMALLAL FERNANDEZ",
+          "players": [
+            {
+              "firstName": "ALEJANDRO",
+              "surname": "PONS VILAR",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 2.1,
+              "hcpGame": 2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1ac52f5e9b15052db1deb3"
+            },
+            {
+              "firstName": "JUAN",
+              "surname": "RAMALLAL FERNANDEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 6.7,
+              "hcpGame": 6,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1ac52f5e9b15052db1dfa1"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1ac5305e9b15052db1e031"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5e5"
+    },
+    {
+      "teeNumber": 10,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "PEREIRA ARIAS / LOPEZ ALONSO",
+          "players": [
+            {
+              "firstName": "RODRIGO",
+              "surname": "PEREIRA ARIAS",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 4.6,
+              "hcpGame": 4,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1ffa0c12b3030d34bfabf4"
+            },
+            {
+              "firstName": "JULIO",
+              "surname": "LOPEZ ALONSO",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 4.2,
+              "hcpGame": 4,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1ffa0c12b3030d34bfacca"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1ffa0c12b3030d34bfad5a"
+        },
+        {
+          "name": "CONDINES ZUNGRI / CONDINES ZUNGRI",
+          "players": [
+            {
+              "firstName": "FABIO",
+              "surname": "CONDINES ZUNGRI",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 2.5,
+              "hcpGame": 2,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1c701eea654e51d299e701"
+            },
+            {
+              "firstName": "MAURO",
+              "surname": "CONDINES ZUNGRI",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 7.5,
+              "hcpGame": 7,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b1c701eea654e51d299e7d3"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1c701eea654e51d299e877"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5eb"
+    },
+    {
+      "teeNumber": 11,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "CALVAR FERNANDEZ / GONZALEZ RODRIGUEZ",
+          "players": [
+            {
+              "firstName": "MANUEL",
+              "surname": "CALVAR FERNANDEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 4.3,
+              "hcpGame": 4,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b29981f600b6611ce50773e"
+            },
+            {
+              "firstName": "ALFONSO",
+              "surname": "GONZALEZ RODRIGUEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 6.4,
+              "hcpGame": 6,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b29981f600b6611ce507807"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b299820600b6611ce50792d"
+        },
+        {
+          "name": "BARRANCO GARCIA / RIOS LOPEZ",
+          "players": [
+            {
+              "firstName": "GOA",
+              "surname": "BARRANCO GARCIA",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 4.4,
+              "hcpGame": 4,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b20e93c9e2c13564f146117"
+            },
+            {
+              "firstName": "NICOLAS",
+              "surname": "RIOS LOPEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 6.6,
+              "hcpGame": 6,
+              "saceValue": 80.176,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b20e93c9e2c13564f146254"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b20e93d9e2c13564f1466ae"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5f1"
+    },
+    {
+      "teeNumber": 12,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "NUÑEZ IGLESIAS / DIAZ ROSON",
+          "players": [
+            {
+              "firstName": "ANTONIO",
+              "surname": "NUÑEZ IGLESIAS",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 7.2,
+              "hcpGame": 7,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b24dfaea7fcb4c87bb16c81"
+            },
+            {
+              "firstName": "PEPE",
+              "surname": "DIAZ ROSON",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 6.6,
+              "hcpGame": 6,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b24dfaea7fcb4c87bb16d77"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b24dfaea7fcb4c87bb16e94"
+        },
+        {
+          "name": "CARNERO JARES / RODRIGUEZ MIGUEZ",
+          "players": [
+            {
+              "firstName": "CARLOTA",
+              "surname": "CARNERO JARES",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 7.7,
+              "hcpGame": 8,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b1fe44062fb5ae575205efc"
+            },
+            {
+              "firstName": "MARTINA",
+              "surname": "RODRIGUEZ MIGUEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 7.1,
+              "hcpGame": 7,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "red",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fcb2"
+              },
+              "_id": "6b1fe44062fb5ae575205fd2"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b1fe44062fb5ae575206062"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5f7"
+    },
+    {
+      "teeNumber": 13,
+      "teeTime": "2026-12-27T09:00:54.233Z",
+      "gameConfig": {
+        "gameMode": "fourBall",
+        "maxPlayers": 0,
+        "maxGroups": 2,
+        "maxPlayersByGroup": 2,
+        "_id": "5de79a77c09cb5e94be31edf"
+      },
+      "blockedForBooking": false,
+      "players": [],
+      "groups": [
+        {
+          "name": "MOURIÑO ABAL / CASQUERO GONZALEZ",
+          "players": [
+            {
+              "firstName": "PEDRO ALEXANDER",
+              "surname": "MOURIÑO ABAL",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 7.5,
+              "hcpGame": 7,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b239b0cf900d12a03e689b2"
+            },
+            {
+              "firstName": "MARCOS",
+              "surname": "CASQUERO GONZALEZ",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 7.5,
+              "hcpGame": 7,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b239b0cf900d12a03e68a84"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b239b0cf900d12a03e68bb0"
+        },
+        {
+          "name": "PORTELA LLAMBI / VALLEJO LINARES",
+          "players": [
+            {
+              "firstName": "LUIS MIGUEL",
+              "surname": "PORTELA LLAMBI",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 8.9,
+              "hcpGame": 8,
+              "saceValue": 88.015,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b24488df900d12a038319c2"
+            },
+            {
+              "firstName": "NICOLAS",
+              "surname": "VALLEJO LINARES",
+              "nameSufix": null,
+              "country": "ESP",
+              "hcpExact": 7.2,
+              "hcpGame": 7,
+              "saceValue": 9999,
+              "sacePPValue": 9999,
+              "team": null,
+              "gameTee": {
+                "color": "yellow",
+                "displayNumber": null,
+                "_id": "6b2a8d39988f91512cd2fc64"
+              },
+              "_id": "6b24488df900d12a03831a98"
+            }
+          ],
+          "gameConfig": {
+            "gameMode": "fourBall",
+            "maxPlayers": 0,
+            "maxGroups": 2,
+            "maxPlayersByGroup": 2,
+            "_id": "5de79a77c09cb5e94be31edf"
+          },
+          "_id": "6b24488df900d12a03831bd4"
+        }
+      ],
+      "_id": "6b2b998b001131f4f44db5fd"
+    }
+  ]
 }

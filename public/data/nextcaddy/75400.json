@@ -1,7 +1,7 @@
 {
   "tourId": 75400,
   "url": "https://www.nextcaddy.com/tour/75400",
-  "scrapedAt": "2026-12-21T11:41:47.142Z",
+  "scrapedAt": "2026-12-28T12:57:44.205Z",
   "meta": {
     "name": "Final de la Liga Femenina",
     "organizer": "Federacion de Golf de Madrid",
@@ -9,11 +9,11 @@
     "courseCode": "CM18",
     "dateStart": "2026-12-29",
     "dateEnd": null,
-    "format": "Stableford (Handicap) Liga Femenina 2026",
+    "format": "Stableford (Scratch) Liga Femenina 2026",
     "categories": [
-      "Caballeros",
       "Señoras",
       "Juvenil",
+      "profesional",
       "Infantil",
       "Profesional",
       "Senior"
@@ -44,7 +44,7 @@
       "orden": 3,
       "name": "Alba De Funes Martin Del Campo",
       "licencia": "CM09497349",
-      "hcp": 31.3,
+      "hcp": 31.8,
       "nivel": "I"
     },
     {
@@ -100,7 +100,7 @@
       "orden": 11,
       "name": "Clara Maria De La Hoz Gordo",
       "licencia": "CM04255668",
-      "hcp": 11,
+      "hcp": 10.1,
       "nivel": "A"
     },
     {
@@ -149,7 +149,7 @@
       "orden": 18,
       "name": "Sofia Fernandez De La Cruz",
       "licencia": "CM41487421",
-      "hcp": 35.1,
+      "hcp": 34.4,
       "nivel": "A"
     },
     {
@@ -189,111 +189,475 @@
     },
     {
       "orden": 24,
-      "name": "Lucia Rodriguez Luna",
-      "licencia": "CM02977313",
-      "hcp": 35,
+      "name": "Clara Triguero Fernandez",
+      "licencia": "CM41986467",
+      "hcp": 7.7,
       "nivel": "A"
     },
     {
       "orden": 25,
-      "name": "Clara Triguero Fernandez",
-      "licencia": "CM41986467",
-      "hcp": 7.9,
-      "nivel": "A"
-    },
-    {
-      "orden": 26,
       "name": "Carlota Elviro Vallarino",
       "licencia": "CM03990728",
       "hcp": 23.2,
       "nivel": "A"
     },
     {
-      "orden": 27,
+      "orden": 26,
       "name": "Carlota Moser-Rothschild Morales",
       "licencia": "CM06354307",
       "hcp": 28.5,
       "nivel": "A"
     },
     {
-      "orden": 28,
+      "orden": 27,
       "name": "Sol Fernandez De Cordoba Sanchez",
       "licencia": "CM04985074",
       "hcp": 45.5,
       "nivel": "A"
     },
     {
-      "orden": 29,
+      "orden": 28,
       "name": "Victoria Municio Pinedo",
       "licencia": "CM11412592",
-      "hcp": 41.5,
+      "hcp": 41,
       "nivel": "B"
     },
     {
-      "orden": 30,
+      "orden": 29,
       "name": "Sofia Paradinas Pizarro",
       "licencia": "CM04348372",
       "hcp": 52.1,
       "nivel": "A"
     },
     {
-      "orden": 31,
+      "orden": 30,
       "name": "Fernanda Castillejo Magan",
       "licencia": "CM02486607",
       "hcp": 54,
       "nivel": "B"
     },
     {
-      "orden": 32,
+      "orden": 31,
       "name": "Barbara Garcia De Vinuesa Serrano",
       "licencia": "CM41992466",
       "hcp": 9.5,
       "nivel": "I"
     },
     {
-      "orden": 33,
+      "orden": 32,
       "name": "Alba Peña Tribaldos",
       "licencia": "CM41479430",
       "hcp": 48.8,
       "nivel": "B"
     },
     {
-      "orden": 34,
+      "orden": 33,
       "name": "Paula Rubio Romero",
       "licencia": "CM41988996",
       "hcp": 10.9,
       "nivel": "I"
     },
     {
-      "orden": 35,
+      "orden": 34,
       "name": "Lucia Yarte Delgado",
       "licencia": "CM06351648",
       "hcp": 30.2,
       "nivel": "B"
     },
     {
-      "orden": 36,
+      "orden": 35,
       "name": "Julia Martin Barcelo",
       "licencia": "CM41347608",
       "hcp": 54,
       "nivel": "A"
     },
     {
-      "orden": 37,
+      "orden": 36,
       "name": "Victoria Bragado Elorza",
       "licencia": "CM04997601",
       "hcp": 33.9,
       "nivel": "A"
     },
     {
-      "orden": 38,
+      "orden": 37,
       "name": "Lilou Alvarez Solana",
       "licencia": "CMA8355638",
       "hcp": 39.7,
       "nivel": "A"
+    },
+    {
+      "orden": 38,
+      "name": "Paloma Hernandez Perez",
+      "licencia": "CM41925362",
+      "hcp": 12.4,
+      "nivel": "I"
+    },
+    {
+      "orden": 39,
+      "name": "Daniela Jorge Martin",
+      "licencia": "CMA8346092",
+      "hcp": 9.9,
+      "nivel": "I"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "11:00",
+          "tee": 1,
+          "name": "Cristina Aparicio Vallarino",
+          "hcp": 9.4,
+          "ins": "2470299",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 1,
+          "name": "Victoria Bragado Elorza",
+          "hcp": 33.9,
+          "ins": "2473256",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 1,
+          "name": "Lilou Alvarez Solana",
+          "hcp": 39.7,
+          "ins": "2473349",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 1,
+          "name": "Julia Martin Barcelo",
+          "hcp": 54,
+          "ins": "2473251",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 2,
+          "name": "Barbara Garcia De Vinuesa Serrano",
+          "hcp": 9.5,
+          "ins": "2472171",
+          "jid": "80826",
+          "nivel": "I"
+        },
+        {
+          "time": "11:00",
+          "tee": 2,
+          "name": "Candela Guerra Vera",
+          "hcp": 33,
+          "ins": "2470531",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 2,
+          "name": "Adriana Hontoria Cruz",
+          "hcp": 40.8,
+          "ins": "2470682",
+          "jid": "80826",
+          "nivel": "I"
+        },
+        {
+          "time": "11:00",
+          "tee": 2,
+          "name": "Fernanda Castillejo Magan",
+          "hcp": 54,
+          "ins": "2472169",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 3,
+          "name": "Daniela Jorge Martin",
+          "hcp": 9.9,
+          "ins": "2473838",
+          "jid": "80826",
+          "nivel": "I"
+        },
+        {
+          "time": "11:00",
+          "tee": 3,
+          "name": "Alba De Funes Martin Del Campo",
+          "hcp": 31.8,
+          "ins": "2470291",
+          "jid": "80826",
+          "nivel": "I"
+        },
+        {
+          "time": "11:00",
+          "tee": 3,
+          "name": "Victoria Municio Pinedo",
+          "hcp": 41,
+          "ins": "2472163",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 3,
+          "name": "Claudia Vallarino Cabo",
+          "hcp": 54,
+          "ins": "2472157",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 4,
+          "name": "Clara Maria De La Hoz Gordo",
+          "hcp": 10.1,
+          "ins": "2470312",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 4,
+          "name": "Manuela Triguero Fernandez",
+          "hcp": 30.7,
+          "ins": "2470293",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 4,
+          "name": "Guadalupe Leon Allende",
+          "hcp": 43.1,
+          "ins": "2470298",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 4,
+          "name": "Alejandra Vallarino Anchuela",
+          "hcp": 54,
+          "ins": "2472156",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 5,
+          "name": "Paula Rubio Romero",
+          "hcp": 10.9,
+          "ins": "2472658",
+          "jid": "80826",
+          "nivel": "I"
+        },
+        {
+          "time": "11:00",
+          "tee": 5,
+          "name": "Lucia Yarte Delgado",
+          "hcp": 30.2,
+          "ins": "2473244",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 5,
+          "name": "Catalina Garcia Alonso",
+          "hcp": 43.5,
+          "ins": "2470294",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 5,
+          "name": "Claudia Lesmes Esteban",
+          "hcp": 53.1,
+          "ins": "2470289",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 6,
+          "name": "Paloma Hernandez Perez",
+          "hcp": 12.4,
+          "ins": "2473625",
+          "jid": "80826",
+          "nivel": "I"
+        },
+        {
+          "time": "11:00",
+          "tee": 6,
+          "name": "Barbara Osaba Rohleder",
+          "hcp": 29.8,
+          "ins": "2470295",
+          "jid": "80826",
+          "nivel": "I"
+        },
+        {
+          "time": "11:00",
+          "tee": 6,
+          "name": "Paula De Funes Martin Del Campo",
+          "hcp": 44.9,
+          "ins": "2470480",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 6,
+          "name": "Sofia Paradinas Pizarro",
+          "hcp": 52.1,
+          "ins": "2472167",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 7,
+          "name": "Sofia Lopez De Santiago",
+          "hcp": 18.9,
+          "ins": "2470676",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 7,
+          "name": "Carlota Moser-Rothschild Morales",
+          "hcp": 28.5,
+          "ins": "2472161",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 7,
+          "name": "Sol Fernandez De Cordoba Sanchez",
+          "hcp": 45.5,
+          "ins": "2472162",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 7,
+          "name": "Casilda Aparicio Vallarino",
+          "hcp": 50.8,
+          "ins": "2470300",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 8,
+          "name": "Alejandra Sevillano Sanchez",
+          "hcp": 21.6,
+          "ins": "2470421",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 8,
+          "name": "Carlotta Casas-Velez Osorio",
+          "hcp": 27.9,
+          "ins": "2470326",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 8,
+          "name": "Maria Viejo Micale",
+          "hcp": 47.5,
+          "ins": "2470297",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 8,
+          "name": "Silvia Triguero Fernandez",
+          "hcp": 49.3,
+          "ins": "2470290",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 9,
+          "name": "Carlota Elviro Vallarino",
+          "hcp": 23.2,
+          "ins": "2472160",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:00",
+          "tee": 9,
+          "name": "Valeria Fernandez Gallardo",
+          "hcp": 26.1,
+          "ins": "2470376",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 9,
+          "name": "Camino Castillejo Magan",
+          "hcp": 48.5,
+          "ins": "2470692",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:00",
+          "tee": 9,
+          "name": "Alba Peña Tribaldos",
+          "hcp": 48.8,
+          "ins": "2472172",
+          "jid": "80826",
+          "nivel": "B"
+        },
+        {
+          "time": "11:10",
+          "tee": 1,
+          "name": "Clara Triguero Fernandez",
+          "hcp": 7.7,
+          "ins": "2472159",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:10",
+          "tee": 1,
+          "name": "Sofia Fernandez De La Cruz",
+          "hcp": 34.4,
+          "ins": "2470652",
+          "jid": "80826",
+          "nivel": "A"
+        },
+        {
+          "time": "11:10",
+          "tee": 1,
+          "name": "Alexandra Serrano Villa",
+          "hcp": 34.7,
+          "ins": "2470313",
+          "jid": "80826",
+          "nivel": "B"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -314,7 +678,6 @@
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/244480431_75400-final-de-la-liga-femenina.pdf",
     "/uploads/competiciones/pdf/1209444370_ganadoras_liga_femenina_2026.pdf",
-    "https://www.nextcaddy.com/uploads/competiciones/pdf/1209444370_ganadoras_liga_femenina_2026.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-21T11:42:25.405Z"
+    "/uploads/competiciones/pdf/2689846759_arb_reg_loc_cm18_2019_-_golf_park.pdf"
+  ]
 }

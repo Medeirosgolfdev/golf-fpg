@@ -1,7 +1,7 @@
 {
   "tourId": 76290,
   "url": "https://www.nextcaddy.com/tour/76290",
-  "scrapedAt": "2026-12-21T11:41:43.153Z",
+  "scrapedAt": "2026-12-28T12:57:34.960Z",
   "meta": {
     "name": "Torneo Golfeando - Miércoles 23 diciembre 2026 (Grupo privado)",
     "organizer": null,
@@ -9,7 +9,7 @@
     "courseCode": "AMC3",
     "dateStart": "2026-12-23",
     "dateEnd": null,
-    "format": "Stableford (Handicap)  Caballeros  Señor",
+    "format": "Medal Play (Handicap)  Caballeros  Señor",
     "categories": [
       "Caballeros",
       "Señoras",
@@ -73,7 +73,7 @@
       "orden": 7,
       "name": "Lorenzo Carrion Mata",
       "licencia": "AME7220403",
-      "hcp": 29.4,
+      "hcp": 29.3,
       "nivel": "S"
     },
     {
@@ -129,7 +129,7 @@
       "orden": 15,
       "name": "Miguel Angel Becerra Moya",
       "licencia": "AMC3810193",
-      "hcp": 11.7,
+      "hcp": 12.3,
       "nivel": "S"
     },
     {
@@ -194,9 +194,279 @@
       "licencia": "AMC3248314",
       "hcp": 19.1,
       "nivel": "S"
+    },
+    {
+      "orden": 25,
+      "name": "Juan Jose Leyton Peña",
+      "licencia": "AMC3084150",
+      "hcp": 26.2,
+      "nivel": "S"
+    },
+    {
+      "orden": 26,
+      "name": "Patricio Perez De Los Santos",
+      "licencia": "AM32604842",
+      "hcp": 16.6,
+      "nivel": "S"
+    },
+    {
+      "orden": 27,
+      "name": "Antonio Corrochano Reviriego",
+      "licencia": "AMC3612205",
+      "hcp": 21.2,
+      "nivel": "S"
     }
   ],
-  "horarios": [],
+  "horarios": [
+    {
+      "round": 1,
+      "players": [
+        {
+          "time": "15:20",
+          "tee": 1,
+          "name": "Manuel Ductor Jimenez",
+          "hcp": 13.5,
+          "ins": "2473006",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:20",
+          "tee": 1,
+          "name": "Manuel Peña Perez",
+          "hcp": 15.7,
+          "ins": "2472654",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:20",
+          "tee": 1,
+          "name": "Juan Manuel Maraver Delgado",
+          "hcp": 11.9,
+          "ins": "2472988",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:20",
+          "tee": 10,
+          "name": "Fernando Garcia Ramos-Catalina",
+          "hcp": 15.7,
+          "ins": "2472998",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:20",
+          "tee": 10,
+          "name": "David Pascual Gomez",
+          "hcp": 7.9,
+          "ins": "2472661",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:20",
+          "tee": 10,
+          "name": "Matias Galindo Doblas",
+          "hcp": 15.2,
+          "ins": "2473002",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:25",
+          "tee": 1,
+          "name": "Tomas Romero Abad",
+          "hcp": 22.5,
+          "ins": "2473101",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:25",
+          "tee": 1,
+          "name": "Miguel Angel Becerra Moya",
+          "hcp": 12.3,
+          "ins": "2473159",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:25",
+          "tee": 1,
+          "name": "Jose Antonio Peralta Fraidias",
+          "hcp": 17.7,
+          "ins": "2473280",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:25",
+          "tee": 10,
+          "name": "Manuel Leal Tortolero",
+          "hcp": 20.9,
+          "ins": "2473072",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:25",
+          "tee": 10,
+          "name": "Ricardo Castrillon Guerrero",
+          "hcp": 22.6,
+          "ins": "2473259",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:25",
+          "tee": 10,
+          "name": "Fernando Rosado Sabido",
+          "hcp": 17.6,
+          "ins": "2472653",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:25",
+          "tee": 10,
+          "name": "Gerardo Sanchez Espigares",
+          "hcp": 19.1,
+          "ins": "2473363",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:30",
+          "tee": 1,
+          "name": "Juan Jose Leyton Peña",
+          "hcp": 26.2,
+          "ins": "2473498",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:30",
+          "tee": 1,
+          "name": "Antonio Corrochano Reviriego",
+          "hcp": 21.2,
+          "ins": "2473701",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:30",
+          "tee": 1,
+          "name": "Antonio Seto Cala",
+          "hcp": 15.9,
+          "ins": "2473238",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:30",
+          "tee": 10,
+          "name": "Salvador Mora Gragera",
+          "hcp": 24.5,
+          "ins": "2473234",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:30",
+          "tee": 10,
+          "name": "Jose Antonio Paez Perez",
+          "hcp": 20,
+          "ins": "2473003",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:30",
+          "tee": 10,
+          "name": "Lorenzo Carrion Mata",
+          "hcp": 29.3,
+          "ins": "2472997",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:35",
+          "tee": 1,
+          "name": "Patricio Perez De Los Santos",
+          "hcp": 16.6,
+          "ins": "2473567",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:35",
+          "tee": 1,
+          "name": "Martin Muñoz Noci",
+          "hcp": 18.8,
+          "ins": "2473268",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:35",
+          "tee": 1,
+          "name": "Jaime Pindado Galdon",
+          "hcp": 26.3,
+          "ins": "2473270",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:40",
+          "tee": 1,
+          "name": "Antonio Manuel Ureña Serrano",
+          "hcp": 8,
+          "ins": "2472930",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:40",
+          "tee": 1,
+          "name": "Gonzalo Mateos Merchante",
+          "hcp": 13.9,
+          "ins": "2473275",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:45",
+          "tee": 1,
+          "name": "Jose Luis Oviedo Granados",
+          "hcp": 13.5,
+          "ins": "2472652",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:45",
+          "tee": 1,
+          "name": "Manuel Gil Cano",
+          "hcp": 24,
+          "ins": "2473005",
+          "jid": "81825",
+          "nivel": "S"
+        },
+        {
+          "time": "15:45",
+          "tee": 1,
+          "name": "Ronald Brioir",
+          "hcp": 4.5,
+          "ins": "2473299",
+          "jid": "81825",
+          "nivel": "S"
+        }
+      ]
+    }
+  ],
   "estadisticas": {
     "0": {},
     "1": {},
@@ -212,10 +482,44 @@
       "roundId": 81825
     }
   ],
-  "scoreTypes": null,
+  "scoreTypes": {
+    "birdie": {
+      "scoreTypeKey": "birdie",
+      "players": [
+        {
+          "playerName": "Garcia Ramos-Catalina, Fernando",
+          "holeNumber": 16,
+          "createdAt": "23/12/26 16:54:08",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Garcia Ramos-Catalina, Fernando",
+          "holeNumber": 17,
+          "createdAt": "23/12/26 17:19:00",
+          "roundNumber": 1
+        },
+        {
+          "playerName": "Leal Tortolero, Manuel",
+          "holeNumber": 17,
+          "createdAt": "23/12/26 17:33:05",
+          "roundNumber": 1
+        }
+      ]
+    },
+    "eagle": {
+      "scoreTypeKey": "eagle",
+      "players": [
+        {
+          "playerName": "Pascual Gomez, David",
+          "holeNumber": 17,
+          "createdAt": "23/12/26 17:05:48",
+          "roundNumber": 1
+        }
+      ]
+    }
+  },
   "pdfs": [
     "https://www.nextcaddy.com/uploads/competiciones/pdf/",
     "/uploads/competiciones/cartel/1799812449_76290-torneo-golfeando-miercoles-23-diciembre-2026-grupo-privado.pdf"
-  ],
-  "horariosScrapedAt": "2026-12-21T11:42:28.797Z"
+  ]
 }
