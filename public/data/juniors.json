@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:12:54.007Z",
+  "generatedAt": "2026-12-28T15:24:21.834Z",
   "juniors": [
     {
       "id": "u391389",
@@ -661611,37 +661611,6 @@
       }
     },
     {
-      "id": "x7f1e4d86e9",
-      "canonicalName": "Bobby Colgan",
-      "aliases": [],
-      "dob": null,
-      "sex": null,
-      "nationality": "IE",
-      "country": "IE",
-      "region": null,
-      "club": "IRL",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|bobby colgan|IE"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "fpg-962-10087-20261227-all"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fpg:anon|bobby colgan|IE"
-        ],
-        "mergedFromSources": [
-          "fpg"
-        ]
-      }
-    },
-    {
       "id": "xc4bf0d6111",
       "canonicalName": "Lucas Greveraas",
       "aliases": [],
@@ -661819,6 +661788,37 @@
       }
     },
     {
+      "id": "x7f1e4d86e9",
+      "canonicalName": "Bobby Colgan",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "IE",
+      "country": "IE",
+      "region": null,
+      "club": "IRL",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|bobby colgan|IE"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10087-20261227-all"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|bobby colgan|IE"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
       "id": "xc1f388ee45",
       "canonicalName": "Tom Crowe",
       "aliases": [],
@@ -661957,6 +661957,168 @@
         "mergedFromSources": [
           "fpg",
           "fig",
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "g536444358",
+      "canonicalName": "Sofia Leblond",
+      "aliases": [],
+      "dob": null,
+      "birthYear": 2016,
+      "birthYearSource": "ffgolf",
+      "sex": "F",
+      "nationality": "FR",
+      "country": "FR",
+      "region": "PARIS-ILE-DE-FRANCE",
+      "club": "FRA",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|sofia leblond|FR"
+          },
+          {
+            "sourceId": "egr",
+            "key": "sofia leblond|FR"
+          }
+        ],
+        "ffgolf": {
+          "lic": "536444358",
+          "club": "St Nom La Breteche",
+          "hcp": 9,
+          "hcpDate": "2026-10-28",
+          "region": "PARIS-ILE-DE-FRANCE",
+          "sex": "F",
+          "glfLic": "0037"
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "ffgolf-2601405026",
+        "ffgolf-2601405025",
+        "ffgolf-2601459090",
+        "ffgolf-2601437177",
+        "ffgolf-2601405023",
+        "ffgolf-2601405040",
+        "ffgolf-2601416848",
+        "ffgolf-2601405022",
+        "ffgolf-2501308499",
+        "ffgolf-2501350010",
+        "ffgolf-2501308493",
+        "ffgolf-2501310510",
+        "ffgolf-2401280249"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-01",
+          "hcpExact": 6.2,
+          "source": "ffg-merite",
+          "label": "Mérite Jeunes 12/2026"
+        },
+        {
+          "date": "2026-10-28",
+          "hcpExact": 9,
+          "source": "ffg",
+          "tcode": "2601405026",
+          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
+        },
+        {
+          "date": "2026-08-27",
+          "hcpExact": 9.7,
+          "source": "ffg",
+          "tcode": "2601405025",
+          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 4"
+        },
+        {
+          "date": "2026-07-20",
+          "hcpExact": 11.5,
+          "source": "ffg",
+          "tcode": "2601459090",
+          "label": "CFJ 2026 - U12 Filles"
+        },
+        {
+          "date": "2026-05-16",
+          "hcpExact": 12.8,
+          "source": "ffg",
+          "tcode": "2601437177",
+          "label": "Qualification CFJ 2 - U12 Filles Ligue Paris Ile-de-France 2026"
+        },
+        {
+          "date": "2026-04-29",
+          "hcpExact": 13.9,
+          "source": "ffg",
+          "tcode": "2601405023",
+          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 2"
+        },
+        {
+          "date": "2026-04-22",
+          "hcpExact": 13.9,
+          "source": "ffg",
+          "tcode": "2601405040",
+          "label": "Qualification CFJ 1 - U12 Ligue Paris Ile-de-France 2026"
+        },
+        {
+          "date": "2026-04-04",
+          "hcpExact": 14.8,
+          "source": "ffg",
+          "tcode": "2601416848",
+          "label": "Grand Prix Jeunes de Léry-Poses 2026"
+        },
+        {
+          "date": "2026-03-21",
+          "hcpExact": 14.8,
+          "source": "ffg",
+          "tcode": "2601405022",
+          "label": "Grand Prix Jeunes du Prieuré"
+        },
+        {
+          "date": "2025-10-29",
+          "hcpExact": 15,
+          "source": "ffg",
+          "tcode": "2501308499",
+          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
+        },
+        {
+          "date": "2025-07-12",
+          "hcpExact": 16.9,
+          "source": "ffg",
+          "tcode": "2501350010",
+          "label": "Promotion A U16 Filles"
+        },
+        {
+          "date": "2025-03-29",
+          "hcpExact": 19.8,
+          "source": "ffg",
+          "tcode": "2501308493",
+          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 1"
+        },
+        {
+          "date": "2025-02-18",
+          "hcpExact": 20.8,
+          "source": "ffg",
+          "tcode": "2501310510",
+          "label": "Grand Prix Jeunes de la Ligue PACA"
+        },
+        {
+          "date": "2024-10-30",
+          "hcpExact": 21,
+          "source": "ffg",
+          "tcode": "2401280249",
+          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|sofia leblond|FR",
+          "ffgolf:536444358",
+          "egr:sofia leblond|FR"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "ffgolf",
           "egr"
         ]
       }
@@ -662199,168 +662361,6 @@
       }
     },
     {
-      "id": "g536444358",
-      "canonicalName": "Sofia Leblond",
-      "aliases": [],
-      "dob": null,
-      "birthYear": 2016,
-      "birthYearSource": "ffgolf",
-      "sex": "F",
-      "nationality": "FR",
-      "country": "FR",
-      "region": "PARIS-ILE-DE-FRANCE",
-      "club": "FRA",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|sofia leblond|FR"
-          },
-          {
-            "sourceId": "egr",
-            "key": "sofia leblond|FR"
-          }
-        ],
-        "ffgolf": {
-          "lic": "536444358",
-          "club": "St Nom La Breteche",
-          "hcp": 9,
-          "hcpDate": "2026-10-28",
-          "region": "PARIS-ILE-DE-FRANCE",
-          "sex": "F",
-          "glfLic": "0037"
-        }
-      },
-      "tournamentIds": [
-        "fpg-962-10088-20261227-all",
-        "ffgolf-2601405026",
-        "ffgolf-2601405025",
-        "ffgolf-2601459090",
-        "ffgolf-2601437177",
-        "ffgolf-2601405023",
-        "ffgolf-2601405040",
-        "ffgolf-2601416848",
-        "ffgolf-2601405022",
-        "ffgolf-2501308499",
-        "ffgolf-2501350010",
-        "ffgolf-2501308493",
-        "ffgolf-2501310510",
-        "ffgolf-2401280249"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-12-01",
-          "hcpExact": 6.2,
-          "source": "ffg-merite",
-          "label": "Mérite Jeunes 12/2026"
-        },
-        {
-          "date": "2026-10-28",
-          "hcpExact": 9,
-          "source": "ffg",
-          "tcode": "2601405026",
-          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
-        },
-        {
-          "date": "2026-08-27",
-          "hcpExact": 9.7,
-          "source": "ffg",
-          "tcode": "2601405025",
-          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 4"
-        },
-        {
-          "date": "2026-07-20",
-          "hcpExact": 11.5,
-          "source": "ffg",
-          "tcode": "2601459090",
-          "label": "CFJ 2026 - U12 Filles"
-        },
-        {
-          "date": "2026-05-16",
-          "hcpExact": 12.8,
-          "source": "ffg",
-          "tcode": "2601437177",
-          "label": "Qualification CFJ 2 - U12 Filles Ligue Paris Ile-de-France 2026"
-        },
-        {
-          "date": "2026-04-29",
-          "hcpExact": 13.9,
-          "source": "ffg",
-          "tcode": "2601405023",
-          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 2"
-        },
-        {
-          "date": "2026-04-22",
-          "hcpExact": 13.9,
-          "source": "ffg",
-          "tcode": "2601405040",
-          "label": "Qualification CFJ 1 - U12 Ligue Paris Ile-de-France 2026"
-        },
-        {
-          "date": "2026-04-04",
-          "hcpExact": 14.8,
-          "source": "ffg",
-          "tcode": "2601416848",
-          "label": "Grand Prix Jeunes de Léry-Poses 2026"
-        },
-        {
-          "date": "2026-03-21",
-          "hcpExact": 14.8,
-          "source": "ffg",
-          "tcode": "2601405022",
-          "label": "Grand Prix Jeunes du Prieuré"
-        },
-        {
-          "date": "2025-10-29",
-          "hcpExact": 15,
-          "source": "ffg",
-          "tcode": "2501308499",
-          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
-        },
-        {
-          "date": "2025-07-12",
-          "hcpExact": 16.9,
-          "source": "ffg",
-          "tcode": "2501350010",
-          "label": "Promotion A U16 Filles"
-        },
-        {
-          "date": "2025-03-29",
-          "hcpExact": 19.8,
-          "source": "ffg",
-          "tcode": "2501308493",
-          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 1"
-        },
-        {
-          "date": "2025-02-18",
-          "hcpExact": 20.8,
-          "source": "ffg",
-          "tcode": "2501310510",
-          "label": "Grand Prix Jeunes de la Ligue PACA"
-        },
-        {
-          "date": "2024-10-30",
-          "hcpExact": 21,
-          "source": "ffg",
-          "tcode": "2401280249",
-          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fpg:anon|sofia leblond|FR",
-          "ffgolf:536444358",
-          "egr:sofia leblond|FR"
-        ],
-        "mergedFromSources": [
-          "fpg",
-          "ffgolf",
-          "egr"
-        ]
-      }
-    },
-    {
       "id": "xd1571d81e7",
       "canonicalName": "Ralfs Sokolovs",
       "aliases": [],
@@ -662395,67 +662395,6 @@
         "mergedFromSources": [
           "fpg",
           "egr"
-        ]
-      }
-    },
-    {
-      "id": "xc90db606af",
-      "canonicalName": "Mira Pasura",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "UK",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|mira pasura|GB"
-          },
-          {
-            "sourceId": "wjgc",
-            "key": "mira pasura|"
-          },
-          {
-            "sourceId": "doral",
-            "key": "doral-2173568093"
-          },
-          {
-            "sourceId": "egr",
-            "key": "mira pasura|GB"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1376921"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "fpg-962-10088-20261227-all",
-        "wjgc-brjgt251_girls_8-9",
-        "doral-ftm_doral_2025",
-        "egr-egr12646",
-        "egr-egr11816",
-        "egr-egr9988",
-        "scottishgolf-57816"
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "fpg:anon|mira pasura|GB",
-          "wjgc:mira pasura|",
-          "doral:doral-2173568093",
-          "egr:mira pasura|GB",
-          "scottishgolf:scottishgolf-sg1376921"
-        ],
-        "mergedFromSources": [
-          "fpg",
-          "wjgc",
-          "doral",
-          "egr",
-          "scottishgolf"
         ]
       }
     },
@@ -662638,6 +662577,67 @@
         ],
         "mergedFromSources": [
           "fpg"
+        ]
+      }
+    },
+    {
+      "id": "xc90db606af",
+      "canonicalName": "Mira Pasura",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "UK",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|mira pasura|GB"
+          },
+          {
+            "sourceId": "wjgc",
+            "key": "mira pasura|"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2173568093"
+          },
+          {
+            "sourceId": "egr",
+            "key": "mira pasura|GB"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1376921"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "wjgc-brjgt251_girls_8-9",
+        "doral-ftm_doral_2025",
+        "egr-egr12646",
+        "egr-egr11816",
+        "egr-egr9988",
+        "scottishgolf-57816"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|mira pasura|GB",
+          "wjgc:mira pasura|",
+          "doral:doral-2173568093",
+          "egr:mira pasura|GB",
+          "scottishgolf:scottishgolf-sg1376921"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "wjgc",
+          "doral",
+          "egr",
+          "scottishgolf"
         ]
       }
     },
