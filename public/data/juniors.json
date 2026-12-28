@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T14:08:10.947Z",
+  "generatedAt": "2026-12-28T14:50:08.466Z",
   "juniors": [
     {
       "id": "u391389",
@@ -43249,13 +43249,13 @@
       "hcpHistory": [
         {
           "date": "2026-08-02",
-          "hcpExact": -0.5,
+          "hcpExact": -0.3,
           "source": "gjgl",
           "label": "GJG Polish Juniors International 2026"
         },
         {
           "date": "2026-07-28",
-          "hcpExact": -0.5,
+          "hcpExact": -0.3,
           "source": "gjgl",
           "label": "Berlin Juniors International 2026"
         },
@@ -73839,7 +73839,7 @@
         },
         {
           "date": "2026-02-16",
-          "hcpExact": -3.7,
+          "hcpExact": -4.4,
           "source": "gjgl",
           "label": "GJG Edge Reed Sanderlin Championship 2026"
         },
@@ -87500,6 +87500,7 @@
         "uskids-16877",
         "england-england_mcgregor-trophy-2026",
         "england-england_reid-trophy-2024",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-oom-junior-open-2026-portugal",
         "rockleague-rockleague3_2025",
         "eym-eym_2025",
@@ -87519,6 +87520,12 @@
         "egr-egr12615"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -2.6,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-07-23",
           "hcpExact": -1.6,
@@ -111684,6 +111691,7 @@
         "ffgolf-2200805630",
         "ffgolf-2200795571",
         "ffgolf-2200792232",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-oom-junior-open-2026-portugal",
         "egr-egr12806",
         "egr-egr12679",
@@ -111701,6 +111709,12 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 3.9,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-12-01",
           "hcpExact": 4,
           "source": "ffg-merite",
@@ -111715,7 +111729,7 @@
         },
         {
           "date": "2026-02-17",
-          "hcpExact": 2.9,
+          "hcpExact": 3.9,
           "source": "gjgl",
           "label": "GJG OoM Junior Open 2026"
         },
@@ -137212,6 +137226,10 @@
       "sex": "M",
       "nationality": "FR",
       "country": "FR",
+      "countries": [
+        "FR",
+        "US"
+      ],
       "region": "PROVENCE-ALPES-CÔTE-D'AZUR",
       "club": "Cannes-Mougins",
       "sources": {
@@ -137585,13 +137603,7 @@
           "region": "PROVENCE-ALPES-CÔTE-D'AZUR",
           "sex": "M",
           "glfLic": "0426"
-        },
-        "_secondary": [
-          {
-            "sourceId": "gjgl",
-            "key": "Gabriel_Rambaud"
-          }
-        ]
+        }
       },
       "tournamentIds": [
         "uskids-6254",
@@ -137664,8 +137676,7 @@
         "ffgolf-2200898748",
         "ffgolf-2200891116",
         "ffgolf-2200851839",
-        "ffgolf-2200823921",
-        "gjgl-gjg-aferini-junior-open-2026-spain"
+        "ffgolf-2200823921"
       ],
       "hcpHistory": [
         {
@@ -137673,12 +137684,6 @@
           "hcpExact": 3.4,
           "source": "ffg-merite",
           "label": "Mérite Jeunes 12/2026"
-        },
-        {
-          "date": "2026-11-12",
-          "hcpExact": 3.4,
-          "source": "gjgl",
-          "label": "GJG Aferini Junior Open 2026"
         },
         {
           "date": "2026-06-14",
@@ -137951,13 +137956,11 @@
         "confidence": "strong",
         "evidence": [
           "uskids:531714",
-          "ffgolf:044985333",
-          "gjgl:Gabriel_Rambaud"
+          "ffgolf:044985333"
         ],
         "mergedFromSources": [
           "uskids",
-          "ffgolf",
-          "gjgl"
+          "ffgolf"
         ]
       }
     },
@@ -180951,6 +180954,10 @@
             "key": "lucas weisberg|GB"
           },
           {
+            "sourceId": "gjgl",
+            "key": "Lucas_Weisberg"
+          },
+          {
             "sourceId": "faldo",
             "key": "faldo-12605113769090125736"
           },
@@ -181071,6 +181078,7 @@
         "uskids-11348",
         "uskids-9721",
         "england-england_mcgregor-trophy-2026",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "faldo-faldo2_2026",
         "faldo-faldo6_2026",
         "egr-egr11795",
@@ -181081,11 +181089,20 @@
         "scottishgolf-57806",
         "ggcondados-cheshire_2026-08-26_625749"
       ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -1.3,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        }
+      ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:539533",
           "england:lucas weisberg|GB",
+          "gjgl:Lucas_Weisberg",
           "faldo:faldo-12605113769090125736",
           "faldo:faldo-12950186536078446231",
           "egr:lucas weisberg|GB",
@@ -181095,6 +181112,7 @@
         "mergedFromSources": [
           "uskids",
           "england",
+          "gjgl",
           "faldo",
           "egr",
           "scottishgolf",
@@ -216479,6 +216497,7 @@
         "ffgolf-2200810534",
         "england-england_reid-trophy-2024",
         "gjgl-european-spring-junior-2026-spain",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "avtrophy-avtrophy_2025",
         "egr-egr9393",
         "egr-egr12077",
@@ -216495,6 +216514,12 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": -0.4,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-12-01",
           "hcpExact": -0.4,
           "source": "ffg-merite",
@@ -216509,7 +216534,7 @@
         },
         {
           "date": "2026-03-01",
-          "hcpExact": -0.5,
+          "hcpExact": -0.4,
           "source": "gjgl",
           "label": "European Spring Junior 2026"
         },
@@ -360779,6 +360804,7 @@
         "ffgolf-2200788489",
         "eowagr-eowagr25_contest151",
         "wjgc-brjgt251_boys_14-15",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-oom-junior-open-2026-portugal",
         "eym-eym_2024",
         "eym-eym_2025",
@@ -360789,6 +360815,12 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 1,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-12-01",
           "hcpExact": 1,
           "source": "ffg-merite",
@@ -360796,7 +360828,7 @@
         },
         {
           "date": "2026-02-17",
-          "hcpExact": 3.7,
+          "hcpExact": 1,
           "source": "gjgl",
           "label": "GJG OoM Junior Open 2026"
         },
@@ -361193,6 +361225,7 @@
         "uskids-13568",
         "uskids-14810",
         "uskids-19268",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-spanish-juniors-international-2026-spain",
         "egr-egr12877",
         "egr-egr12282",
@@ -361220,6 +361253,12 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": -0.1,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-10-10",
           "hcpExact": -0.9,
           "source": "dgv",
@@ -361245,7 +361284,7 @@
         },
         {
           "date": "2026-03-05",
-          "hcpExact": 0,
+          "hcpExact": -0.1,
           "source": "gjgl",
           "label": "GJG Spanish Juniors International 2026"
         },
@@ -385116,6 +385155,7 @@
         "uskids-12229",
         "uskids-13568",
         "uskids-14810",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-lake-constance-junior-games-2026-germany",
         "evianjc-evianjc_2026",
         "egr-egr12877",
@@ -385135,6 +385175,12 @@
         "dgv-dgv_490003047173"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 1.3,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-10-10",
           "hcpExact": 1.8,
@@ -489580,6 +489626,7 @@
         "uskids-15704",
         "england-england_reid-trophy-2024",
         "england-england_reid-trophy-2025",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-spanish-juniors-international-2026-spain",
         "gjgl-lake-constance-junior-games-2026-germany",
         "egr-egr12674",
@@ -489612,6 +489659,12 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": -0.5,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-10-10",
           "hcpExact": -0.5,
           "source": "dgv",
@@ -489637,13 +489690,13 @@
         },
         {
           "date": "2026-04-09",
-          "hcpExact": 0.4,
+          "hcpExact": -0.5,
           "source": "gjgl",
           "label": "Lake Constance Junior Games 2026"
         },
         {
           "date": "2026-03-05",
-          "hcpExact": 0.4,
+          "hcpExact": -0.5,
           "source": "gjgl",
           "label": "GJG Spanish Juniors International 2026"
         },
@@ -510119,12 +510172,19 @@
         "eowagr-eowagr25_contest77",
         "gjgl-european-spring-junior-2026-spain",
         "gjgl-gjg-aferini-junior-open-2026-spain",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-blue-carpet-junior-classics-2026-portugal",
         "gjgl-gjg-spanish-juniors-international-2026-spain",
         "gjgl-gjg-spring-junior-games-2026-portugal",
         "gjgl-loretto-juniors-international-2026-scotland"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 1.9,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-11-12",
           "hcpExact": 1.9,
@@ -532569,7 +532629,7 @@
       "hcpHistory": [
         {
           "date": "2026-10-08",
-          "hcpExact": 1.1,
+          "hcpExact": 0.9,
           "source": "gjgl",
           "label": "Lübker Junior Open 2026"
         }
@@ -617320,6 +617380,10 @@
             "key": "cornelia bermudo|ES"
           },
           {
+            "sourceId": "gjgl",
+            "key": "Cornelia_Bermudo"
+          },
+          {
             "sourceId": "evianjc",
             "key": "evianjc-13095632676268847972"
           },
@@ -617372,6 +617436,7 @@
         "rfeg-rfeg16189_infantil_f",
         "england-england_english-girls-u16-u14-2025_div2",
         "england-england_english-girls-u16-u14-2026_div1",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "evianjc-evianjc_2026",
         "egr-egr13013",
         "egr-egr12265",
@@ -617379,6 +617444,12 @@
         "egr-egr12256"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -2,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-11-24",
           "hcpExact": -2.5,
@@ -617550,6 +617621,7 @@
           "rfeg:AM85948360",
           "ffgolf:E90895721",
           "england:cornelia bermudo|ES",
+          "gjgl:Cornelia_Bermudo",
           "evianjc:evianjc-13095632676268847972",
           "egr:cornelia bermudo del rio|ES",
           "dob:2013-06-28"
@@ -617559,6 +617631,7 @@
           "rfeg",
           "ffgolf",
           "england",
+          "gjgl",
           "evianjc",
           "egr"
         ]
@@ -723164,7 +723237,7 @@
       "hcpHistory": [
         {
           "date": "2026-10-22",
-          "hcpExact": -4,
+          "hcpExact": -3.9,
           "source": "gjgl",
           "label": "Vaudreuil Junior Challenge 2026"
         },
@@ -1101658,7 +1101731,7 @@
         },
         {
           "date": "2026-09-17",
-          "hcpExact": -2,
+          "hcpExact": -2.6,
           "source": "gjgl",
           "label": "GJG French Junior Classics 2026"
         },
@@ -1101682,13 +1101755,13 @@
         },
         {
           "date": "2026-03-01",
-          "hcpExact": -2,
+          "hcpExact": -2.6,
           "source": "gjgl",
           "label": "European Spring Junior 2026"
         },
         {
           "date": "2026-02-05",
-          "hcpExact": -2,
+          "hcpExact": -2.6,
           "source": "gjgl",
           "label": "Atlantic Youth Trophy 2026"
         },
@@ -1105397,13 +1105470,13 @@
         },
         {
           "date": "2026-02-16",
-          "hcpExact": 0,
+          "hcpExact": -2.3,
           "source": "gjgl",
           "label": "GJG Edge Reed Sanderlin Championship 2026"
         },
         {
           "date": "2026-01-07",
-          "hcpExact": 0,
+          "hcpExact": -2.3,
           "source": "gjgl",
           "label": "GJG Spanish Junior Classics 2026"
         },
@@ -1109221,6 +1109294,7 @@
         "england-england_carris-trophy-2026",
         "gjgl-bogogno-international-junior-open-2025-italy",
         "gjgl-bogogno-international-junior-open-2026-italy",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-italian-junior-classics-2025-italy",
         "gjgl-gjg-italian-junior-classics-2026-italy",
         "gjgl-gjg-oom-junior-open-2026-portugal",
@@ -1109260,6 +1109334,12 @@
         "scottishgolf-57795"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -3.5,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-10-29",
           "hcpExact": -3.5,
@@ -1224169,12 +1224249,14 @@
     },
     {
       "id": "g513962322",
-      "canonicalName": "Domitille Das Merces",
-      "aliases": [],
+      "canonicalName": "Domitille das Merces",
+      "aliases": [
+        "Domitille Das Merces"
+      ],
       "dob": "2009-10-09",
       "sex": "F",
-      "nationality": "LU",
-      "country": "LU",
+      "nationality": "FR",
+      "country": "FR",
       "countries": [
         "FR",
         "LU"
@@ -1224192,6 +1224274,10 @@
           "glfLic": "0426"
         },
         "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Domitille_das Merces"
+          },
           {
             "sourceId": "evianjc",
             "key": "domitille das merces|FR"
@@ -1224225,6 +1224311,7 @@
         "ffgolf-2200891116",
         "ffgolf-2200852973",
         "ffgolf-2200806964",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "evianjc-evianjc_2023",
         "eym-eym_2024",
         "eym-eym_2025",
@@ -1224235,6 +1224322,12 @@
         "egr-egr12541"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 3.4,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2025-10-18",
           "hcpExact": 3,
@@ -1224363,6 +1224456,7 @@
         "confidence": "strong",
         "evidence": [
           "ffgolf:513962322",
+          "gjgl:Domitille_das Merces",
           "evianjc:domitille das merces|FR",
           "eym:eym-gb38625680",
           "eym:eym-gb44170563",
@@ -1224371,6 +1224465,7 @@
         ],
         "mergedFromSources": [
           "ffgolf",
+          "gjgl",
           "evianjc",
           "eym",
           "egr"
@@ -1232531,6 +1232626,7 @@
         "ffgolf-2200795571",
         "ffgolf-2200792232",
         "doral-ftm_doral_2024",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-loretto-juniors-international-2026-scotland",
         "egr-egr9077",
         "egr-egr7385",
@@ -1232557,6 +1232653,12 @@
         "scottishgolf-19027"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -3.8,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-06-22",
           "hcpExact": -3.8,
@@ -1341228,6 +1341330,7 @@
         "wjgc-fcgint261_boys_15-18",
         "gjgl-european-spring-junior-2026-spain",
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "coc-coc_2023",
         "egr-egr12938",
         "egr-egr12760",
@@ -1341264,8 +1341367,14 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": -0.8,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-03-01",
-          "hcpExact": -3.1,
+          "hcpExact": -0.8,
           "source": "gjgl",
           "label": "European Spring Junior 2026"
         },
@@ -1459519,6 +1459628,7 @@
         "ffgolf-2200819825",
         "gjgl-european-spring-junior-2026-spain",
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-vaudreuil-junior-challenge-2026-france",
         "egr-egr11768",
         "egr-egr12792",
@@ -1459534,6 +1459644,12 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 0.4,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-12-01",
           "hcpExact": -0.4,
           "source": "ffg-merite",
@@ -1459541,7 +1459657,7 @@
         },
         {
           "date": "2026-10-22",
-          "hcpExact": 0.1,
+          "hcpExact": 0.4,
           "source": "gjgl",
           "label": "Vaudreuil Junior Challenge 2026"
         },
@@ -1459561,7 +1459677,7 @@
         },
         {
           "date": "2026-03-01",
-          "hcpExact": 0.1,
+          "hcpExact": 0.4,
           "source": "gjgl",
           "label": "European Spring Junior 2026"
         },
@@ -1677860,6 +1677976,7 @@
       "tournamentIds": [
         "fig-f818d639-71ed-f011-8544-000d3abe6630",
         "england-england_english-girls-u16-u14-2026_div1",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-mulheim-junior-open-2026-germany",
         "gjgl-gjg-oom-junior-open-2026-portugal",
         "gjgl-migros-golfcard-gjg-international-2026-switzerland",
@@ -1677896,6 +1678013,12 @@
         "swissgolf-5360682"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -1.8,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-10-17",
           "hcpExact": -1.9,
@@ -1677941,7 +1678064,7 @@
         },
         {
           "date": "2026-07-28",
-          "hcpExact": -1.6,
+          "hcpExact": -1.8,
           "source": "gjgl",
           "label": "GJG Mülheim Junior Open 2026"
         },
@@ -1677959,7 +1678082,7 @@
         },
         {
           "date": "2026-07-07",
-          "hcpExact": -1.6,
+          "hcpExact": -1.8,
           "source": "gjgl",
           "label": "Migros GolfCard GJG International 2026"
         },
@@ -1678007,7 +1678130,7 @@
         },
         {
           "date": "2026-02-17",
-          "hcpExact": -1.6,
+          "hcpExact": -1.8,
           "source": "gjgl",
           "label": "GJG OoM Junior Open 2026"
         },
@@ -1725254,6 +1725377,10 @@
       "sex": "M",
       "nationality": "AU",
       "country": "AU",
+      "countries": [
+        "AU",
+        "FR"
+      ],
       "region": "HAUTS-DE-FRANCE",
       "club": "Bondues",
       "sources": {
@@ -1725265,14 +1725392,27 @@
           "region": "HAUTS-DE-FRANCE",
           "sex": "M",
           "glfLic": "0298"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Dastân_Lepoutre"
+          }
+        ]
       },
       "tournamentIds": [
         "ffgolf-2601455589",
         "ffgolf-2601452087",
-        "ffgolf-2601462020"
+        "ffgolf-2601462020",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.7,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-12-01",
           "hcpExact": 2.5,
@@ -1725304,10 +1725444,12 @@
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "ffgolf:044752360"
+          "ffgolf:044752360",
+          "gjgl:Dastân_Lepoutre"
         ],
         "mergedFromSources": [
-          "ffgolf"
+          "ffgolf",
+          "gjgl"
         ]
       }
     },
@@ -1894161,6 +1894303,7 @@
         "england-england_reid-trophy-2023",
         "gjgl-bogogno-international-junior-open-2025-italy",
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-italian-junior-classics-2025-italy",
         "rockleague-rockleague1_2025",
         "rockleague-rockleague1_2026",
@@ -1894191,6 +1894334,12 @@
         "ggcondados-somerset_2026-08-19_3805"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -3.9,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-08-19",
           "hcpExact": 0,
@@ -1901825,6 +1901974,7 @@
       "tournamentIds": [
         "wjgc-brjgt251_boys_14-15",
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-season-kickoff-2026-spain",
         "rockleague-rockleague4_2025",
         "egr-egr12904",
@@ -1901834,6 +1901984,12 @@
         "gjgl-rhein-main-junior-golf-open-2026-germany"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0.2,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-08-30",
           "hcpExact": 3,
@@ -1954476,31 +1954632,48 @@
     {
       "id": "xa7621d423e",
       "canonicalName": "Gareth D'Oyley",
-      "aliases": [],
+      "aliases": [
+        "Gareth D’Oyley"
+      ],
       "dob": null,
-      "sex": null,
+      "sex": "M",
       "nationality": "ZA",
       "country": "ZA",
       "region": null,
-      "club": null,
+      "club": "Bryanston",
       "sources": {
         "_secondary": [
           {
             "sourceId": "wjgc",
             "key": "gareth d'oyley|ZA"
+          },
+          {
+            "sourceId": "gjgl",
+            "key": "Gareth_D’Oyley"
           }
         ]
       },
       "tournamentIds": [
-        "wjgc-jwgc261_boys_15-18"
+        "wjgc-jwgc261_boys_15-18",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        }
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
-          "wjgc:gareth d'oyley|ZA"
+          "wjgc:gareth d'oyley|ZA",
+          "gjgl:Gareth_D’Oyley"
         ],
         "mergedFromSources": [
-          "wjgc"
+          "wjgc",
+          "gjgl"
         ]
       }
     },
@@ -1965314,6 +1965487,7 @@
       "tournamentIds": [
         "wjgc-fcgint261_girls_11-12",
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-italian-juniors-international-2026",
         "gjgl-gjg-season-kickoff-2026-spain",
         "gjgl-lubker-junior-open-2025-denmark",
@@ -1965342,6 +1965516,12 @@
         "oegv-17002500"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 5.1,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-11-23",
           "hcpExact": 6.4,
@@ -2099813,7 +2099993,7 @@
         },
         {
           "date": "2026-02-13",
-          "hcpExact": -2,
+          "hcpExact": -4.8,
           "source": "gjgl",
           "label": "GJG Portuguese Juniors International 2026"
         },
@@ -2116624,19 +2116804,19 @@
         },
         {
           "date": "2026-03-29",
-          "hcpExact": -1.4,
+          "hcpExact": -2.3,
           "source": "gjgl",
           "label": "Danish Junior Internationals 2026"
         },
         {
           "date": "2026-02-17",
-          "hcpExact": -1.4,
+          "hcpExact": -2.3,
           "source": "gjgl",
           "label": "GJG OoM Junior Open 2026"
         },
         {
           "date": "2026-02-13",
-          "hcpExact": -1.4,
+          "hcpExact": -2.3,
           "source": "gjgl",
           "label": "GJG Portuguese Juniors International 2026"
         },
@@ -2142309,6 +2142489,7 @@
         ]
       },
       "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-holbox-junior-open-2025-netherlands",
         "gjgl-weareglobaljuniorgolf-open-2026-portugal",
         "reidtrophy-reidtrophy_2026",
@@ -2142333,6 +2142514,12 @@
         "swissgolf-5428516"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 4,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-09-12",
           "hcpExact": 3.9,
@@ -2142383,7 +2142570,7 @@
         },
         {
           "date": "2026-02-09",
-          "hcpExact": 8.4,
+          "hcpExact": 4,
           "source": "gjgl",
           "label": "WeAreGlobalJuniorGolf Open 2026"
         },
@@ -2151720,13 +2151907,13 @@
       "hcpHistory": [
         {
           "date": "2026-10-29",
-          "hcpExact": 0.2,
+          "hcpExact": 0.3,
           "source": "gjgl",
           "label": "GJG Italian Junior Classics 2026"
         },
         {
           "date": "2026-10-25",
-          "hcpExact": 0.2,
+          "hcpExact": 0.3,
           "source": "gjgl",
           "label": "Bogogno International Junior Open 2026"
         },
@@ -2151839,7 +2152026,7 @@
       "hcpHistory": [
         {
           "date": "2026-07-13",
-          "hcpExact": -0.5,
+          "hcpExact": -1.1,
           "source": "gjgl",
           "label": "Rhein Main Junior Golf Open 2026"
         },
@@ -2153994,19 +2154181,19 @@
         },
         {
           "date": "2026-06-04",
-          "hcpExact": -2.5,
+          "hcpExact": -3,
           "source": "gjgl",
           "label": "Bang Golf City Juniors International Munich 2026"
         },
         {
           "date": "2026-01-07",
-          "hcpExact": -2.5,
+          "hcpExact": -3,
           "source": "gjgl",
           "label": "GJG Spanish Junior Classics 2026"
         },
         {
           "date": "2026-01-02",
-          "hcpExact": -2.5,
+          "hcpExact": -3,
           "source": "gjgl",
           "label": "GJG Season Kickoff 2026"
         },
@@ -2161079,7 +2161266,7 @@
       "hcpHistory": [
         {
           "date": "2026-10-25",
-          "hcpExact": -0.7,
+          "hcpExact": -1,
           "source": "gjgl",
           "label": "Bogogno International Junior Open 2026"
         },
@@ -2161653,11 +2161840,18 @@
       "tournamentIds": [
         "gjgl-bogogno-international-junior-open-2026-italy",
         "gjgl-desert-springs-junior-championship-2026-spain",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-italian-junior-classics-2026-italy",
         "gjgl-gjg-juniors-international-2026-portugal",
         "gjgl-gjg-spring-junior-games-2026-portugal"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.7,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-10-29",
           "hcpExact": 2.7,
@@ -2162146,6 +2162340,7 @@
       },
       "tournamentIds": [
         "gjgl-bogogno-international-junior-open-2026-italy",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-icelandic-juniors-international-2025-iceland",
         "gjgl-gjg-italian-junior-classics-2026-italy",
         "gjgl-gjg-juniors-international-2026-portugal",
@@ -2162155,6 +2162350,12 @@
         "gjgl-icelandic-junior-midnight-challenge-2025-iceland"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.7,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-10-29",
           "hcpExact": 2.7,
@@ -2163932,7 +2164133,7 @@
       "hcpHistory": [
         {
           "date": "2026-10-18",
-          "hcpExact": 2.9,
+          "hcpExact": 2.2,
           "source": "gjgl",
           "label": "Magix Moments Junior International 2026"
         },
@@ -2163944,31 +2164145,31 @@
         },
         {
           "date": "2026-07-13",
-          "hcpExact": 2.9,
+          "hcpExact": 2.2,
           "source": "gjgl",
           "label": "Rhein Main Junior Golf Open 2026"
         },
         {
           "date": "2026-07-08",
-          "hcpExact": 2.9,
+          "hcpExact": 2.2,
           "source": "gjgl",
           "label": "Dresden Juniors International 2026"
         },
         {
           "date": "2026-05-21",
-          "hcpExact": 2.9,
+          "hcpExact": 2.2,
           "source": "gjgl",
           "label": "Swedish Junior Classics 2026"
         },
         {
           "date": "2026-04-06",
-          "hcpExact": 2.9,
+          "hcpExact": 2.2,
           "source": "gjgl",
           "label": "Ljunghusen Junior Games 2026"
         },
         {
           "date": "2026-03-29",
-          "hcpExact": 2.9,
+          "hcpExact": 2.2,
           "source": "gjgl",
           "label": "Bogogno Junior Games 2026"
         },
@@ -2166973,19 +2167174,19 @@
         },
         {
           "date": "2026-04-06",
-          "hcpExact": 1,
+          "hcpExact": -0.8,
           "source": "gjgl",
           "label": "Ljunghusen Junior Games 2026"
         },
         {
           "date": "2026-04-02",
-          "hcpExact": 1,
+          "hcpExact": -0.8,
           "source": "gjgl",
           "label": "Danish Junior Games 2026"
         },
         {
           "date": "2026-03-29",
-          "hcpExact": 1,
+          "hcpExact": -0.8,
           "source": "gjgl",
           "label": "Danish Junior Internationals 2026"
         },
@@ -2186171,9 +2186372,16 @@
       },
       "tournamentIds": [
         "gjgl-gjg-aferini-junior-open-2026-spain",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "egr-egr12858"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 10,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-11-12",
           "hcpExact": 10,
@@ -2187331,6 +2187539,45 @@
           "gjgl",
           "eym",
           "egr"
+        ]
+      }
+    },
+    {
+      "id": "x7d1f76a90d",
+      "canonicalName": "Gabriel Rambaud",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": "Las Brisas",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Gabriel_Rambaud"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-aferini-junior-open-2026-spain"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-11-12",
+          "hcpExact": 3.4,
+          "source": "gjgl",
+          "label": "GJG Aferini Junior Open 2026"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Gabriel_Rambaud"
+        ],
+        "mergedFromSources": [
+          "gjgl"
         ]
       }
     },
@@ -2189512,20 +2189759,27 @@
       },
       "tournamentIds": [
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-season-kickoff-2026-spain",
         "gjgl-lubker-junior-open-2025-denmark",
         "gjgl-lubker-junior-open-2026-denmark"
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 3.2,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
           "date": "2026-10-08",
-          "hcpExact": 2.6,
+          "hcpExact": 3.2,
           "source": "gjgl",
           "label": "Lübker Junior Open 2026"
         },
         {
           "date": "2026-01-02",
-          "hcpExact": 2.6,
+          "hcpExact": 3.2,
           "source": "gjgl",
           "label": "GJG Season Kickoff 2026"
         },
@@ -2189740,6 +2189994,7 @@
       },
       "tournamentIds": [
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
         "gjgl-gjg-mulheim-junior-open-2026-germany",
         "gjgl-golfing-knights-junior-open-2026-germany",
         "gjgl-lake-constance-junior-games-2026-germany",
@@ -2189763,6 +2190018,12 @@
         "dgv-dgv_490002813297"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -0.1,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
         {
           "date": "2026-07-28",
           "hcpExact": -0.1,
@@ -2189929,6 +2190190,871 @@
         "confidence": "strong",
         "evidence": [
           "gjgl:Luis Emilio_Aguilar"
+        ],
+        "mergedFromSources": [
+          "gjgl"
+        ]
+      }
+    },
+    {
+      "id": "x6a61f3c124",
+      "canonicalName": "Max Suckel",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "DE",
+      "country": "DE",
+      "region": null,
+      "club": "Golfclub Hamburg-Walddörfer",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Max_Suckel"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 16.3,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Max_Suckel"
+        ],
+        "mergedFromSources": [
+          "gjgl"
+        ]
+      }
+    },
+    {
+      "id": "x3ea7b10990",
+      "canonicalName": "Santiago Rothländer",
+      "aliases": [
+        "Santiago Josè Rothländer"
+      ],
+      "dob": null,
+      "sex": "M",
+      "nationality": "DE",
+      "country": "DE",
+      "region": null,
+      "club": "Frankfurter Golfclub",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Santiago Josè_Rothländer"
+          },
+          {
+            "sourceId": "egr",
+            "key": "santiago rothlander|DE"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "gjgl-lubker-junior-open-2026-denmark",
+        "gjgl-mid-summer-juniors-international-2026-germany",
+        "egr-egr12798",
+        "egr-egr12781",
+        "egr-egr12761",
+        "egr-egr11068",
+        "egr-egr11063",
+        "egr-egr10968"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 11.5,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2026-10-08",
+          "hcpExact": 11.5,
+          "source": "gjgl",
+          "label": "Lübker Junior Open 2026"
+        },
+        {
+          "date": "2026-06-29",
+          "hcpExact": 11.5,
+          "source": "gjgl",
+          "label": "Mid Summer Juniors International 2026"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "gjgl:Santiago Josè_Rothländer",
+          "egr:santiago rothlander|DE"
+        ],
+        "mergedFromSources": [
+          "gjgl",
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "x374944994f",
+      "canonicalName": "Emil Paul Berger",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "DE",
+      "country": "DE",
+      "region": null,
+      "club": "Golfpark Weiherhof",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Emil Paul_Berger"
+          },
+          {
+            "sourceId": "egr",
+            "key": "emil paul berger|DE"
+          },
+          {
+            "sourceId": "dgv",
+            "key": "dgv-dgv490001471495"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "egr-egr12892",
+        "egr-egr12781",
+        "egr-egr12761",
+        "egr-egr11078",
+        "egr-egr11063",
+        "egr-egr10968",
+        "egr-egr9946",
+        "egr-egr9595",
+        "egr-egr12830",
+        "egr-egr11434",
+        "egr-egr12922",
+        "dgv-dgv_490002715692",
+        "dgv-dgv_490002871317",
+        "dgv-dgv_490002871329"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 1.5,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2026-09-04",
+          "hcpExact": 1.8,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 14 - Club zur Vahr"
+        },
+        {
+          "date": "2026-07-24",
+          "hcpExact": 3,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 14 - GC Spessart e.V."
+        },
+        {
+          "date": "2025-07-11",
+          "hcpExact": 6.8,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 14 - GC Spessart e.V."
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "gjgl:Emil Paul_Berger",
+          "egr:emil paul berger|DE",
+          "dgv:dgv-dgv490001471495"
+        ],
+        "mergedFromSources": [
+          "gjgl",
+          "egr",
+          "dgv"
+        ]
+      },
+      "birthYear": 2012,
+      "birthYearSource": "dgv-rangliste"
+    },
+    {
+      "id": "x3c0aaed2aa",
+      "canonicalName": "Edward Horn",
+      "aliases": [],
+      "dob": "2010-05-02",
+      "sex": "M",
+      "nationality": "DE",
+      "country": "DE",
+      "region": null,
+      "club": "Frankfurt",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Edward_Horn"
+          },
+          {
+            "sourceId": "egr",
+            "key": "edward horn|"
+          },
+          {
+            "sourceId": "egr",
+            "key": "edward horn|DE"
+          },
+          {
+            "sourceId": "dgv",
+            "key": "dgv-dgv490001680502"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "gjgl-gjg-season-kickoff-2026-spain",
+        "gjgl-gjg-spanish-junior-classics-2026-spain",
+        "egr-egr12938",
+        "egr-egr12780",
+        "egr-egr12760",
+        "egr-egr11065",
+        "egr-egr11094",
+        "egr-egr10958",
+        "egr-egr9603",
+        "egr-egr8810",
+        "egr-egr9596",
+        "egr-egr9595",
+        "egr-egr8402",
+        "egr-egr12820",
+        "egr-egr12856",
+        "egr-egr12951",
+        "egr-egr12847",
+        "egr-egr12784",
+        "dgv-dgv_490002401234",
+        "dgv-dgv_490002518529",
+        "dgv-dgv_490002715694",
+        "dgv-dgv_490002751938",
+        "dgv-dgv_490002871320",
+        "dgv-dgv_490002871328",
+        "dgv-dgv_490003047174",
+        "wagr-258101",
+        "wagr-259618",
+        "gjgl-lake-constance-junior-games-2026-germany",
+        "gjgl-rhein-main-junior-golf-open-2026-germany",
+        "gjgl-golfing-knights-junior-open-2026-germany"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -1.5,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2026-10-10",
+          "hcpExact": -1.5,
+          "source": "dgv",
+          "label": "DMM AK 16 Jungen im Golf- & Landclub Semlin am See 2026"
+        },
+        {
+          "date": "2026-10-10",
+          "hcpExact": -1.5,
+          "source": "entry-list",
+          "label": "DMM AK 16 Jungen — Rapazes (DGV, Startliste 10/10/2026)"
+        },
+        {
+          "date": "2026-09-04",
+          "hcpExact": -0.9,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 16 - Club zur Vahr"
+        },
+        {
+          "date": "2026-07-24",
+          "hcpExact": -1.2,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 16 - GC Schloss Westerholt"
+        },
+        {
+          "date": "2026-01-07",
+          "hcpExact": -1.5,
+          "source": "gjgl",
+          "label": "GJG Spanish Junior Classics 2026"
+        },
+        {
+          "date": "2026-01-02",
+          "hcpExact": -1.5,
+          "source": "gjgl",
+          "label": "GJG Season Kickoff 2026"
+        },
+        {
+          "date": "2025-09-12",
+          "hcpExact": 0.3,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 16 - Westfälischer GC Gütersloh"
+        },
+        {
+          "date": "2025-07-11",
+          "hcpExact": 2,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 16 - GC Bad Salzuflen e.V."
+        },
+        {
+          "date": "2024-09-28",
+          "hcpExact": 1.4,
+          "source": "dgv",
+          "label": "DMM Jungen AK 16 im GC Leverkusen"
+        },
+        {
+          "date": "2024-07-26",
+          "hcpExact": 3.7,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 14 - GC Schloss Westerholt"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Edward_Horn",
+          "egr:edward horn|",
+          "egr:edward horn|DE",
+          "dgv:dgv-dgv490001680502",
+          "dob:2010-05-02"
+        ],
+        "mergedFromSources": [
+          "gjgl",
+          "egr",
+          "dgv"
+        ]
+      }
+    },
+    {
+      "id": "x60208cd416",
+      "canonicalName": "Ýmir Eðvarðsson",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "IS",
+      "country": "IS",
+      "region": null,
+      "club": "Keilir Golf Club",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Ýmir_Eðvarðsson"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 3.3,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Ýmir_Eðvarðsson"
+        ],
+        "mergedFromSources": [
+          "gjgl"
+        ]
+      }
+    },
+    {
+      "id": "x49dfc37ff5",
+      "canonicalName": "Jasper Gastrau",
+      "aliases": [],
+      "dob": "2009-10-31",
+      "sex": "M",
+      "nationality": "CH",
+      "country": "CH",
+      "region": null,
+      "club": "OSGC",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Jasper_Gastrau"
+          },
+          {
+            "sourceId": "egr",
+            "key": "jasper gastrau|CH"
+          },
+          {
+            "sourceId": "swissgolf",
+            "key": "swissgolf-gb40599791"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "egr-egr7385",
+        "egr-egr7375",
+        "egr-egr7071",
+        "swissgolf-4848006"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0.2,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2025-04-05",
+          "hcpExact": 4.5,
+          "source": "swissgolf",
+          "label": "Swiss Golf Junior Tour Event - Lugano"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Jasper_Gastrau",
+          "egr:jasper gastrau|CH",
+          "swissgolf:swissgolf-gb40599791",
+          "dob:2009-10-31"
+        ],
+        "mergedFromSources": [
+          "gjgl",
+          "egr",
+          "swissgolf"
+        ]
+      }
+    },
+    {
+      "id": "x0e5c80c5a8",
+      "canonicalName": "Ellen Isaksson",
+      "aliases": [],
+      "dob": "2008-09-10",
+      "sex": "F",
+      "nationality": "SE",
+      "country": "SE",
+      "region": null,
+      "club": "RYA GK",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Ellen_Isaksson"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "gjgl-gjg-season-kickoff-2026-spain"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0.5,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2026-01-02",
+          "hcpExact": 0.5,
+          "source": "gjgl",
+          "label": "GJG Season Kickoff 2026"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Ellen_Isaksson",
+          "dob:2008-09-10"
+        ],
+        "mergedFromSources": [
+          "gjgl"
+        ]
+      }
+    },
+    {
+      "id": "x3a0b0ef6c1",
+      "canonicalName": "Finley Pyke",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "Burnham & Berrow",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Finley_Pyke"
+          },
+          {
+            "sourceId": "egr",
+            "key": "finley pyke|GB"
+          },
+          {
+            "sourceId": "ggcondados",
+            "key": "ggcondados-devon-96301"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "egr-egr11807",
+        "egr-egr11837",
+        "egr-egr10727",
+        "egr-egr11311",
+        "egr-egr11796",
+        "egr-egr12533",
+        "egr-egr12652",
+        "ggcondados-devon_2026-04-15_4605",
+        "wagr-266185",
+        "wagr-272159",
+        "wagr-268858",
+        "wagr-268624",
+        "wagr-271695",
+        "wagr-262446"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -1.7,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2026-04-15",
+          "hcpExact": 0,
+          "source": "hcp-jogo",
+          "label": "Condados ingleses — HCP de jogo"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "gjgl:Finley_Pyke",
+          "egr:finley pyke|GB",
+          "ggcondados:ggcondados-devon-96301"
+        ],
+        "mergedFromSources": [
+          "gjgl",
+          "egr",
+          "ggcondados"
+        ]
+      }
+    },
+    {
+      "id": "xf9e18d1f8d",
+      "canonicalName": "Tom Brouwers",
+      "aliases": [],
+      "dob": "2010-02-08",
+      "sex": "M",
+      "nationality": "DE",
+      "country": "DE",
+      "region": null,
+      "club": "Neuhof",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Tom_Brouwers"
+          },
+          {
+            "sourceId": "egr",
+            "key": "tom brouwers|"
+          },
+          {
+            "sourceId": "egr",
+            "key": "tom brouwers|DE"
+          },
+          {
+            "sourceId": "dgv",
+            "key": "dgv-dgv490001448682"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "gjgl-gjg-french-junior-classics-2025-france",
+        "gjgl-tulip-golf-challenge-2025-netherlands",
+        "egr-egr12938",
+        "egr-egr12780",
+        "egr-egr12760",
+        "egr-egr10422",
+        "egr-egr11065",
+        "egr-egr11094",
+        "egr-egr10958",
+        "egr-egr9603",
+        "egr-egr8670",
+        "egr-egr8810",
+        "egr-egr9596",
+        "egr-egr9595",
+        "egr-egr12820",
+        "egr-egr11672",
+        "egr-egr12887",
+        "egr-egr12856",
+        "egr-egr12784",
+        "dgv-dgv_490002154940",
+        "dgv-dgv_490002281617",
+        "dgv-dgv_490002401234",
+        "dgv-dgv_490002401280",
+        "dgv-dgv_490002518530",
+        "dgv-dgv_490002715694",
+        "dgv-dgv_490002751938",
+        "dgv-dgv_490002813297",
+        "dgv-dgv_490002871320",
+        "dgv-dgv_490002871328",
+        "dgv-dgv_490003047175",
+        "gjgl-lake-constance-junior-games-2026-germany",
+        "gjgl-rhein-main-junior-golf-open-2026-germany"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -0.6,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2026-10-10",
+          "hcpExact": -0.8,
+          "source": "dgv",
+          "label": "DMM AK 18 Jungen im Kurhessischen GC Oberaula 2026"
+        },
+        {
+          "date": "2026-10-10",
+          "hcpExact": -0.8,
+          "source": "entry-list",
+          "label": "DMM AK 18 Jungen — Rapazes (DGV, Startliste 10/10/2026)"
+        },
+        {
+          "date": "2026-09-04",
+          "hcpExact": -1.7,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 16 - Club zur Vahr"
+        },
+        {
+          "date": "2026-07-24",
+          "hcpExact": -2.1,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 16 - GC Schloss Westerholt"
+        },
+        {
+          "date": "2025-10-17",
+          "hcpExact": 0.2,
+          "source": "gjgl",
+          "label": "Tulip Golf Challenge 2025"
+        },
+        {
+          "date": "2025-10-02",
+          "hcpExact": 0.2,
+          "source": "gjgl",
+          "label": "GJG French Junior Classics 2025"
+        },
+        {
+          "date": "2025-09-27",
+          "hcpExact": 0.3,
+          "source": "dgv",
+          "label": "DMM AK 18 Jungen im GC Dresden Ullersdorf e.V. 2025"
+        },
+        {
+          "date": "2025-09-12",
+          "hcpExact": 0.1,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 16 - Westfälischer GC Gütersloh"
+        },
+        {
+          "date": "2025-07-11",
+          "hcpExact": 1.6,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 16 - GC Bad Salzuflen e.V."
+        },
+        {
+          "date": "2024-09-28",
+          "hcpExact": 2.2,
+          "source": "dgv",
+          "label": "DMM Jungen AK 14 im G&LC Holledau"
+        },
+        {
+          "date": "2024-09-06",
+          "hcpExact": 2.4,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 14 - Westfälischer GC Gütersloh"
+        },
+        {
+          "date": "2024-07-26",
+          "hcpExact": 6.1,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 14 - GC Schloss Westerholt"
+        },
+        {
+          "date": "2023-08-26",
+          "hcpExact": 7.3,
+          "source": "dgv",
+          "label": "DMM Jungen AK 14 im G&LG Schloß Moyland 2023"
+        },
+        {
+          "date": "2023-07-14",
+          "hcpExact": 8.4,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 14 - G&CC Baden Hills"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Tom_Brouwers",
+          "egr:tom brouwers|",
+          "egr:tom brouwers|DE",
+          "dgv:dgv-dgv490001448682",
+          "dob:2010-02-08"
+        ],
+        "mergedFromSources": [
+          "gjgl",
+          "egr",
+          "dgv"
+        ]
+      }
+    },
+    {
+      "id": "x45a2c4c31b",
+      "canonicalName": "Mikolaj Konopielko",
+      "aliases": [],
+      "dob": null,
+      "birthYear": 2011,
+      "birthYearSource": "stars5",
+      "sex": "M",
+      "nationality": "PL",
+      "country": "PL",
+      "region": null,
+      "club": "Golf Club Jozefow",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Mikolaj_Konopielko"
+          },
+          {
+            "sourceId": "egr",
+            "key": "mikolaj konopielko|PL"
+          },
+          {
+            "sourceId": "stars5",
+            "key": "stars5-gb44128511"
+          },
+          {
+            "sourceId": "stars5",
+            "key": "stars5-gb46457102"
+          },
+          {
+            "sourceId": "stars5",
+            "key": "stars5-gb46457062"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal",
+        "gjgl-next-golf-estonian-challenge-2026",
+        "egr-egr12920",
+        "egr-egr11313",
+        "egr-egr12654",
+        "egr-egr11336",
+        "stars5-5171386",
+        "stars5-5351831",
+        "stars5-5351844"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 4,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        },
+        {
+          "date": "2026-06-29",
+          "hcpExact": 10.1,
+          "source": "stars5",
+          "label": "5 Stars Junior Cup by Adrian Meronk_Modry Las"
+        },
+        {
+          "date": "2026-06-14",
+          "hcpExact": 4,
+          "source": "gjgl",
+          "label": "Next Golf Estonian Challenge 2026"
+        },
+        {
+          "date": "2026-05-01",
+          "hcpExact": 10.1,
+          "source": "stars5",
+          "label": "5 Stars Junior Cup by Adrian Meronk_Ropice Golf Resort"
+        },
+        {
+          "date": "2025-09-26",
+          "hcpExact": 14.6,
+          "source": "stars5",
+          "label": "5 Stars Junior Cup by Adrian Meronk_Wrocław GC"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "gjgl:Mikolaj_Konopielko",
+          "egr:mikolaj konopielko|PL",
+          "stars5:stars5-gb44128511",
+          "stars5:stars5-gb46457102",
+          "stars5:stars5-gb46457062"
+        ],
+        "mergedFromSources": [
+          "gjgl",
+          "egr",
+          "stars5"
+        ]
+      }
+    },
+    {
+      "id": "x81b52a8c04",
+      "canonicalName": "Henrik Bruntveit Madland",
+      "aliases": [],
+      "dob": "2009-07-29",
+      "sex": "M",
+      "nationality": "NO",
+      "country": "NO",
+      "region": null,
+      "club": "Jæren",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "gjgl",
+            "key": "Henrik Bruntveit_Madland"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "gjgl-gjg-algarve-juniors-international-2026-portugal"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 3.9,
+          "source": "gjgl",
+          "label": "GJG Algarve Juniors International 2026"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "gjgl:Henrik Bruntveit_Madland",
+          "dob:2009-07-29"
         ],
         "mergedFromSources": [
           "gjgl"
@@ -2197672,172 +2198798,6 @@
           "gjgl",
           "egr",
           "swissgolf"
-        ]
-      }
-    },
-    {
-      "id": "xf9e18d1f8d",
-      "canonicalName": "Tom Brouwers",
-      "aliases": [],
-      "dob": "2010-02-08",
-      "sex": "M",
-      "nationality": "DE",
-      "country": "DE",
-      "region": null,
-      "club": "Neuhof",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "gjgl",
-            "key": "Tom_Brouwers"
-          },
-          {
-            "sourceId": "egr",
-            "key": "tom brouwers|"
-          },
-          {
-            "sourceId": "egr",
-            "key": "tom brouwers|DE"
-          },
-          {
-            "sourceId": "dgv",
-            "key": "dgv-dgv490001448682"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "gjgl-gjg-french-junior-classics-2025-france",
-        "gjgl-tulip-golf-challenge-2025-netherlands",
-        "egr-egr12938",
-        "egr-egr12780",
-        "egr-egr12760",
-        "egr-egr10422",
-        "egr-egr11065",
-        "egr-egr11094",
-        "egr-egr10958",
-        "egr-egr9603",
-        "egr-egr8670",
-        "egr-egr8810",
-        "egr-egr9596",
-        "egr-egr9595",
-        "egr-egr12820",
-        "egr-egr11672",
-        "egr-egr12887",
-        "egr-egr12856",
-        "egr-egr12784",
-        "dgv-dgv_490002154940",
-        "dgv-dgv_490002281617",
-        "dgv-dgv_490002401234",
-        "dgv-dgv_490002401280",
-        "dgv-dgv_490002518530",
-        "dgv-dgv_490002715694",
-        "dgv-dgv_490002751938",
-        "dgv-dgv_490002813297",
-        "dgv-dgv_490002871320",
-        "dgv-dgv_490002871328",
-        "dgv-dgv_490003047175",
-        "gjgl-lake-constance-junior-games-2026-germany",
-        "gjgl-rhein-main-junior-golf-open-2026-germany"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-10-10",
-          "hcpExact": -0.8,
-          "source": "dgv",
-          "label": "DMM AK 18 Jungen im Kurhessischen GC Oberaula 2026"
-        },
-        {
-          "date": "2026-10-10",
-          "hcpExact": -0.8,
-          "source": "entry-list",
-          "label": "DMM AK 18 Jungen — Rapazes (DGV, Startliste 10/10/2026)"
-        },
-        {
-          "date": "2026-09-04",
-          "hcpExact": -1.7,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 16 - Club zur Vahr"
-        },
-        {
-          "date": "2026-07-24",
-          "hcpExact": -2.1,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 16 - GC Schloss Westerholt"
-        },
-        {
-          "date": "2025-10-17",
-          "hcpExact": 0.2,
-          "source": "gjgl",
-          "label": "Tulip Golf Challenge 2025"
-        },
-        {
-          "date": "2025-10-02",
-          "hcpExact": 0.2,
-          "source": "gjgl",
-          "label": "GJG French Junior Classics 2025"
-        },
-        {
-          "date": "2025-09-27",
-          "hcpExact": 0.3,
-          "source": "dgv",
-          "label": "DMM AK 18 Jungen im GC Dresden Ullersdorf e.V. 2025"
-        },
-        {
-          "date": "2025-09-12",
-          "hcpExact": 0.1,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 16 - Westfälischer GC Gütersloh"
-        },
-        {
-          "date": "2025-07-11",
-          "hcpExact": 1.6,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 16 - GC Bad Salzuflen e.V."
-        },
-        {
-          "date": "2024-09-28",
-          "hcpExact": 2.2,
-          "source": "dgv",
-          "label": "DMM Jungen AK 14 im G&LC Holledau"
-        },
-        {
-          "date": "2024-09-06",
-          "hcpExact": 2.4,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 14 - Westfälischer GC Gütersloh"
-        },
-        {
-          "date": "2024-07-26",
-          "hcpExact": 6.1,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 14 - GC Schloss Westerholt"
-        },
-        {
-          "date": "2023-08-26",
-          "hcpExact": 7.3,
-          "source": "dgv",
-          "label": "DMM Jungen AK 14 im G&LG Schloß Moyland 2023"
-        },
-        {
-          "date": "2023-07-14",
-          "hcpExact": 8.4,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 14 - G&CC Baden Hills"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "gjgl:Tom_Brouwers",
-          "egr:tom brouwers|",
-          "egr:tom brouwers|DE",
-          "dgv:dgv-dgv490001448682",
-          "dob:2010-02-08"
-        ],
-        "mergedFromSources": [
-          "gjgl",
-          "egr",
-          "dgv"
         ]
       }
     },
@@ -2222361,19 +2223321,19 @@
         },
         {
           "date": "2026-02-13",
-          "hcpExact": 0,
+          "hcpExact": -3,
           "source": "gjgl",
           "label": "GJG Portuguese Juniors International 2026"
         },
         {
           "date": "2026-01-07",
-          "hcpExact": 0,
+          "hcpExact": -3,
           "source": "gjgl",
           "label": "GJG Spanish Junior Classics 2026"
         },
         {
           "date": "2026-01-02",
-          "hcpExact": 0,
+          "hcpExact": -3,
           "source": "gjgl",
           "label": "GJG Season Kickoff 2026"
         },
@@ -2222763,13 +2223723,13 @@
       "hcpHistory": [
         {
           "date": "2026-01-07",
-          "hcpExact": -1.6,
+          "hcpExact": -1.8,
           "source": "gjgl",
           "label": "GJG Spanish Junior Classics 2026"
         },
         {
           "date": "2026-01-02",
-          "hcpExact": -1.6,
+          "hcpExact": -1.8,
           "source": "gjgl",
           "label": "GJG Season Kickoff 2026 NUMBER 2"
         },
@@ -2223879,146 +2224839,6 @@
       }
     },
     {
-      "id": "x3c0aaed2aa",
-      "canonicalName": "Edward Horn",
-      "aliases": [],
-      "dob": "2010-05-02",
-      "sex": "M",
-      "nationality": "DE",
-      "country": "DE",
-      "region": null,
-      "club": "Frankfurt",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "gjgl",
-            "key": "Edward_Horn"
-          },
-          {
-            "sourceId": "egr",
-            "key": "edward horn|"
-          },
-          {
-            "sourceId": "egr",
-            "key": "edward horn|DE"
-          },
-          {
-            "sourceId": "dgv",
-            "key": "dgv-dgv490001680502"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "gjgl-gjg-season-kickoff-2026-spain",
-        "gjgl-gjg-spanish-junior-classics-2026-spain",
-        "egr-egr12938",
-        "egr-egr12780",
-        "egr-egr12760",
-        "egr-egr11065",
-        "egr-egr11094",
-        "egr-egr10958",
-        "egr-egr9603",
-        "egr-egr8810",
-        "egr-egr9596",
-        "egr-egr9595",
-        "egr-egr8402",
-        "egr-egr12820",
-        "egr-egr12856",
-        "egr-egr12951",
-        "egr-egr12847",
-        "egr-egr12784",
-        "dgv-dgv_490002401234",
-        "dgv-dgv_490002518529",
-        "dgv-dgv_490002715694",
-        "dgv-dgv_490002751938",
-        "dgv-dgv_490002871320",
-        "dgv-dgv_490002871328",
-        "dgv-dgv_490003047174",
-        "wagr-258101",
-        "wagr-259618",
-        "gjgl-lake-constance-junior-games-2026-germany",
-        "gjgl-rhein-main-junior-golf-open-2026-germany",
-        "gjgl-golfing-knights-junior-open-2026-germany"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-10-10",
-          "hcpExact": -1.5,
-          "source": "dgv",
-          "label": "DMM AK 16 Jungen im Golf- & Landclub Semlin am See 2026"
-        },
-        {
-          "date": "2026-10-10",
-          "hcpExact": -1.5,
-          "source": "entry-list",
-          "label": "DMM AK 16 Jungen — Rapazes (DGV, Startliste 10/10/2026)"
-        },
-        {
-          "date": "2026-09-04",
-          "hcpExact": -0.9,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 16 - Club zur Vahr"
-        },
-        {
-          "date": "2026-07-24",
-          "hcpExact": -1.2,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 16 - GC Schloss Westerholt"
-        },
-        {
-          "date": "2026-01-07",
-          "hcpExact": -1.8,
-          "source": "gjgl",
-          "label": "GJG Spanish Junior Classics 2026"
-        },
-        {
-          "date": "2026-01-02",
-          "hcpExact": -1.8,
-          "source": "gjgl",
-          "label": "GJG Season Kickoff 2026"
-        },
-        {
-          "date": "2025-09-12",
-          "hcpExact": 0.3,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 16 - Westfälischer GC Gütersloh"
-        },
-        {
-          "date": "2025-07-11",
-          "hcpExact": 2,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 16 - GC Bad Salzuflen e.V."
-        },
-        {
-          "date": "2024-09-28",
-          "hcpExact": 1.4,
-          "source": "dgv",
-          "label": "DMM Jungen AK 16 im GC Leverkusen"
-        },
-        {
-          "date": "2024-07-26",
-          "hcpExact": 3.7,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 14 - GC Schloss Westerholt"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "gjgl:Edward_Horn",
-          "egr:edward horn|",
-          "egr:edward horn|DE",
-          "dgv:dgv-dgv490001680502",
-          "dob:2010-05-02"
-        ],
-        "mergedFromSources": [
-          "gjgl",
-          "egr",
-          "dgv"
-        ]
-      }
-    },
-    {
       "id": "x0e8c210aa2",
       "canonicalName": "Tim Hanson",
       "aliases": [],
@@ -2224065,7 +2224885,7 @@
         },
         {
           "date": "2026-01-02",
-          "hcpExact": 1.1,
+          "hcpExact": -0.6,
           "source": "gjgl",
           "label": "GJG Season Kickoff 2026"
         }
@@ -2224467,46 +2225287,6 @@
         "evidence": [
           "gjgl:Pelle_Lindqvist",
           "dob:2011-03-21"
-        ],
-        "mergedFromSources": [
-          "gjgl"
-        ]
-      }
-    },
-    {
-      "id": "x0e5c80c5a8",
-      "canonicalName": "Ellen Isaksson",
-      "aliases": [],
-      "dob": "2008-09-10",
-      "sex": "F",
-      "nationality": "SE",
-      "country": "SE",
-      "region": null,
-      "club": "RYA GK",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "gjgl",
-            "key": "Ellen_Isaksson"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "gjgl-gjg-season-kickoff-2026-spain"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-01-02",
-          "hcpExact": 0.5,
-          "source": "gjgl",
-          "label": "GJG Season Kickoff 2026"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "gjgl:Ellen_Isaksson",
-          "dob:2008-09-10"
         ],
         "mergedFromSources": [
           "gjgl"
@@ -2226263,7 +2227043,7 @@
       "hcpHistory": [
         {
           "date": "2026-02-05",
-          "hcpExact": 1.4,
+          "hcpExact": -1.4,
           "source": "gjgl",
           "label": "GJG UAE Junior Championship by JAGA 2026"
         }
@@ -2226715,7 +2227495,7 @@
       "nationality": "AE",
       "country": "AE",
       "region": null,
-      "club": "Al Ain",
+      "club": "Dubai Hills Golf Club",
       "sources": {
         "_secondary": [
           {
@@ -2226730,7 +2227510,7 @@
       "hcpHistory": [
         {
           "date": "2026-02-05",
-          "hcpExact": 4,
+          "hcpExact": 5,
           "source": "gjgl",
           "label": "GJG UAE Junior Championship by JAGA 2026"
         }
@@ -2242025,66 +2242805,6 @@
       }
     },
     {
-      "id": "x3ea7b10990",
-      "canonicalName": "Santiago Rothländer",
-      "aliases": [
-        "Santiago Josè Rothländer"
-      ],
-      "dob": null,
-      "sex": "M",
-      "nationality": "DE",
-      "country": "DE",
-      "region": null,
-      "club": "Frankfurter Golfclub",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "gjgl",
-            "key": "Santiago Josè_Rothländer"
-          },
-          {
-            "sourceId": "egr",
-            "key": "santiago rothlander|DE"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "gjgl-lubker-junior-open-2026-denmark",
-        "gjgl-mid-summer-juniors-international-2026-germany",
-        "egr-egr12798",
-        "egr-egr12781",
-        "egr-egr12761",
-        "egr-egr11068",
-        "egr-egr11063",
-        "egr-egr10968"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-10-08",
-          "hcpExact": 11.5,
-          "source": "gjgl",
-          "label": "Lübker Junior Open 2026"
-        },
-        {
-          "date": "2026-06-29",
-          "hcpExact": 11.5,
-          "source": "gjgl",
-          "label": "Mid Summer Juniors International 2026"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "gjgl:Santiago Josè_Rothländer",
-          "egr:santiago rothlander|DE"
-        ],
-        "mergedFromSources": [
-          "gjgl",
-          "egr"
-        ]
-      }
-    },
-    {
       "id": "x34c8dc9477",
       "canonicalName": "Sebastian Øgendahl",
       "aliases": [],
@@ -2245864,94 +2246584,6 @@
           "ejt",
           "egr",
           "baltico"
-        ]
-      }
-    },
-    {
-      "id": "x45a2c4c31b",
-      "canonicalName": "Mikolaj Konopielko",
-      "aliases": [],
-      "dob": null,
-      "birthYear": 2011,
-      "birthYearSource": "stars5",
-      "sex": "M",
-      "nationality": "PL",
-      "country": "PL",
-      "region": null,
-      "club": "Golf Club Jozefow",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "gjgl",
-            "key": "Mikolaj_Konopielko"
-          },
-          {
-            "sourceId": "egr",
-            "key": "mikolaj konopielko|PL"
-          },
-          {
-            "sourceId": "stars5",
-            "key": "stars5-gb44128511"
-          },
-          {
-            "sourceId": "stars5",
-            "key": "stars5-gb46457102"
-          },
-          {
-            "sourceId": "stars5",
-            "key": "stars5-gb46457062"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "gjgl-next-golf-estonian-challenge-2026",
-        "egr-egr12920",
-        "egr-egr11313",
-        "egr-egr12654",
-        "egr-egr11336",
-        "stars5-5171386",
-        "stars5-5351831",
-        "stars5-5351844"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-06-29",
-          "hcpExact": 10.1,
-          "source": "stars5",
-          "label": "5 Stars Junior Cup by Adrian Meronk_Modry Las"
-        },
-        {
-          "date": "2026-06-14",
-          "hcpExact": 4,
-          "source": "gjgl",
-          "label": "Next Golf Estonian Challenge 2026"
-        },
-        {
-          "date": "2026-05-01",
-          "hcpExact": 10.1,
-          "source": "stars5",
-          "label": "5 Stars Junior Cup by Adrian Meronk_Ropice Golf Resort"
-        },
-        {
-          "date": "2025-09-26",
-          "hcpExact": 14.6,
-          "source": "stars5",
-          "label": "5 Stars Junior Cup by Adrian Meronk_Wrocław GC"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "gjgl:Mikolaj_Konopielko",
-          "egr:mikolaj konopielko|PL",
-          "stars5:stars5-gb44128511",
-          "stars5:stars5-gb46457102",
-          "stars5:stars5-gb46457062"
-        ],
-        "mergedFromSources": [
-          "gjgl",
-          "egr",
-          "stars5"
         ]
       }
     },
@@ -2489651,78 +2490283,6 @@
       "birthYearSource": "dgv-rangliste"
     },
     {
-      "id": "x374944994f",
-      "canonicalName": "Emil Paul Berger",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "DE",
-      "country": "DE",
-      "region": null,
-      "club": "Weiherhof",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "emil paul berger|DE"
-          },
-          {
-            "sourceId": "dgv",
-            "key": "dgv-dgv490001471495"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr12892",
-        "egr-egr12781",
-        "egr-egr12761",
-        "egr-egr11078",
-        "egr-egr11063",
-        "egr-egr10968",
-        "egr-egr9946",
-        "egr-egr9595",
-        "egr-egr12830",
-        "egr-egr11434",
-        "egr-egr12922",
-        "dgv-dgv_490002715692",
-        "dgv-dgv_490002871317",
-        "dgv-dgv_490002871329"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-09-04",
-          "hcpExact": 1.8,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 14 - Club zur Vahr"
-        },
-        {
-          "date": "2026-07-24",
-          "hcpExact": 3,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 14 - GC Spessart e.V."
-        },
-        {
-          "date": "2025-07-11",
-          "hcpExact": 6.8,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 14 - GC Spessart e.V."
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "egr:emil paul berger|DE",
-          "dgv:dgv-dgv490001471495"
-        ],
-        "mergedFromSources": [
-          "egr",
-          "dgv"
-        ]
-      },
-      "birthYear": 2012,
-      "birthYearSource": "dgv-rangliste"
-    },
-    {
       "id": "xfac419b598",
       "canonicalName": "Vincent Poruba",
       "aliases": [],
@@ -2607646,64 +2608206,6 @@
       }
     },
     {
-      "id": "x3a0b0ef6c1",
-      "canonicalName": "Finley Pyke",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "Burnham & Berrow",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "finley pyke|GB"
-          },
-          {
-            "sourceId": "ggcondados",
-            "key": "ggcondados-devon-96301"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr11807",
-        "egr-egr11837",
-        "egr-egr10727",
-        "egr-egr11311",
-        "egr-egr11796",
-        "egr-egr12533",
-        "egr-egr12652",
-        "ggcondados-devon_2026-04-15_4605",
-        "wagr-266185",
-        "wagr-272159",
-        "wagr-268858",
-        "wagr-268624",
-        "wagr-271695",
-        "wagr-262446"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-04-15",
-          "hcpExact": 0,
-          "source": "hcp-jogo",
-          "label": "Condados ingleses — HCP de jogo"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "egr:finley pyke|GB",
-          "ggcondados:ggcondados-devon-96301"
-        ],
-        "mergedFromSources": [
-          "egr",
-          "ggcondados"
-        ]
-      }
-    },
-    {
       "id": "xfe42f13482",
       "canonicalName": "Phenyo Sebata",
       "aliases": [],
@@ -2706477,55 +2706979,6 @@
           "egr:alexander lys|CH",
           "swissgolf:swissgolf-gb40674766",
           "dob:2007-10-12"
-        ],
-        "mergedFromSources": [
-          "egr",
-          "swissgolf"
-        ]
-      }
-    },
-    {
-      "id": "x49dfc37ff5",
-      "canonicalName": "Jasper Gastrau",
-      "aliases": [],
-      "dob": "2009-10-31",
-      "sex": "M",
-      "nationality": "CH",
-      "country": "CH",
-      "region": null,
-      "club": "Ostschweizerischer",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "jasper gastrau|CH"
-          },
-          {
-            "sourceId": "swissgolf",
-            "key": "swissgolf-gb40599791"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr7385",
-        "egr-egr7375",
-        "egr-egr7071",
-        "swissgolf-4848006"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2025-04-05",
-          "hcpExact": 4.5,
-          "source": "swissgolf",
-          "label": "Swiss Golf Junior Tour Event - Lugano"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "egr:jasper gastrau|CH",
-          "swissgolf:swissgolf-gb40599791",
-          "dob:2009-10-31"
         ],
         "mergedFromSources": [
           "egr",
@@ -3123755,13 +3124208,13 @@
     }
   ],
   "stats": {
-    "total": 44070,
+    "total": 44074,
     "droppedNoTourn": 36101,
-    "strong": 37515,
-    "probable": 6555,
+    "strong": 37518,
+    "probable": 6556,
     "manual": 0,
-    "strongMerges": 20089,
-    "probableMerges": 24819,
+    "strongMerges": 20090,
+    "probableMerges": 24825,
     "manualMerges": 785,
     "collisionMerges": 273,
     "collisionSplits": 93,
