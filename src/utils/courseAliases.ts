@@ -147,6 +147,9 @@ const COURSE_NAME_ALIASES: Record<string, string> = {
   "pga catalunya resort, spain": "PGA Catalunya Resort",
   // ELTC 2026: o mesmo campo registado com e sem «(Irlanda)» (2026-10-30).
   "pga national slieve russell golf (irlanda)": "PGA National Slieve Russell Golf",
+  // Holiday Classic USKids 2026: nome no cartão WHS do Manuel (21/12/2026); par igual
+  // buraco a buraco ao do Fazio do extraCourses. A 27/12 fez falhar a auditoria de campos.
+  "pga national - fazio course": "PGA National Golf Club - Fazio",
   // Mesmo campo com o nome escrito de outra maneira pelos clubes (2026-10-30):
   // Andalucía 2026 (Parador Málaga), European Young Masters 2026 (El Saler) e
   // Super Bock Ladies Open 2025 (Vidago Palace, campo FPG — ficam os tees FPG).
