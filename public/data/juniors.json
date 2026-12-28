@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T00:52:36.239Z",
+  "generatedAt": "2026-12-28T04:19:37.810Z",
   "juniors": [
     {
       "id": "u391389",
@@ -164928,16 +164928,11 @@
           "memberId": "536445",
           "ageGroupCurrent": "Boys 12"
         },
-        "ffgolf": {
-          "lic": "E86126010",
-          "club": "Moor Park",
-          "hcp": 2.2,
-          "hcpDate": "2026-04-09",
-          "region": null,
-          "sex": "M",
-          "glfLic": "0000"
-        },
         "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|mihir pasura|GB"
+          },
           {
             "sourceId": "wjgc",
             "key": "mihir pasura|"
@@ -164998,7 +164993,16 @@
             "sourceId": "ggcondados",
             "key": "ggcondados-ping-12744410025972210726"
           }
-        ]
+        ],
+        "ffgolf": {
+          "lic": "E86126010",
+          "club": "Moor Park",
+          "hcp": 2.2,
+          "hcpDate": "2026-04-09",
+          "region": null,
+          "sex": "M",
+          "glfLic": "0000"
+        }
       },
       "tournamentIds": [
         "uskids-12229",
@@ -165035,6 +165039,7 @@
         "uskids-15143",
         "uskids-15144",
         "uskids-15147",
+        "fpg-962-10087-20261227-all",
         "ffgolf-2601424402",
         "wjgc-brjgt251_boys_10-11",
         "doral-ftm_doral_2024",
@@ -165093,6 +165098,7 @@
         "confidence": "strong",
         "evidence": [
           "uskids:536445",
+          "fpg:anon|mihir pasura|GB",
           "ffgolf:E86126010",
           "wjgc:mihir pasura|",
           "doral:doral-1874715098",
@@ -165113,6 +165119,7 @@
         ],
         "mergedFromSources": [
           "uskids",
+          "fpg",
           "ffgolf",
           "wjgc",
           "doral",
@@ -335127,6 +335134,7 @@
         "uskids-13717",
         "uskids-13722",
         "fpg-962-10080-20251229-all",
+        "fpg-962-10087-20261227-all",
         "fpg-962-10047-20221229-all",
         "fpg-962-10057-20231229-all",
         "ffgolf-2601424402",
@@ -335153,6 +335161,14 @@
         "wagr-260129"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0.4,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
         {
           "date": "2026-11-26",
           "hcpExact": 1.8,
@@ -352954,6 +352970,7 @@
         "fpg-000-10898-20260330-sub_14",
         "fpg-000-10947-20261107-all",
         "fpg-000-10946-20261204-all",
+        "fpg-962-10088-20261227-all",
         "fpg-000-10778-20240511-all",
         "fpg-962-10070-20241228-all",
         "fpg-962-10057-20231229-all",
@@ -352988,6 +353005,14 @@
         "egr-egr13013"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.5,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 2.6,
@@ -363903,6 +363928,7 @@
         "fpg-000-10898-20260330-sub_14",
         "fpg-000-10947-20261107-all",
         "fpg-000-10946-20261204-all",
+        "fpg-962-10087-20261227-all",
         "fpg-000-10768-20240402-sub_14",
         "fpg-000-10778-20240511-all",
         "fpg-962-10069-20241227-all",
@@ -363926,6 +363952,14 @@
         "egr-egr13013"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.3,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 2.4,
@@ -383111,6 +383145,10 @@
             "key": "anon|esteban ledesma orozco|ES"
           },
           {
+            "sourceId": "fpg-anon",
+            "key": "anon|esteban ledesma|ES"
+          },
+          {
             "sourceId": "wjgc",
             "key": "esteban ledesma orozco|"
           },
@@ -383140,6 +383178,7 @@
       "tournamentIds": [
         "uskids-12229",
         "fpg-962-10079-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "rfeg-lgs163",
         "rfeg-lgs214",
@@ -383267,6 +383306,7 @@
         "evidence": [
           "uskids:582102",
           "fpg:anon|esteban ledesma orozco|ES",
+          "fpg:anon|esteban ledesma|ES",
           "rfeg:AM11946391",
           "wjgc:esteban ledesma orozco|",
           "england:esteban ledesma|ES",
@@ -383352,6 +383392,7 @@
       "tournamentIds": [
         "uskids-12229",
         "fpg-962-10080-20251229-all",
+        "fpg-962-10087-20261227-all",
         "fpg-962-10069-20241227-all",
         "rfeg-lgs269",
         "rfeg-lgs322",
@@ -386017,6 +386058,7 @@
         "uskids-23132",
         "fpg-935-10296-20260216-all",
         "fpg-962-10081-20251229-all",
+        "fpg-962-10088-20261227-all",
         "fpg-962-10070-20241228-all",
         "wjgc-brjgt243_boys_8-9",
         "wjgc-brjgt251_boys_8-9",
@@ -386026,6 +386068,16 @@
         "coc-coc_2025",
         "coc-coc_2026",
         "egr-egr11869"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 13.3,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        }
       ],
       "_match": {
         "confidence": "strong",
@@ -386057,12 +386109,16 @@
       "aliases": [
         "Harley Botham"
       ],
-      "dob": null,
+      "dob": "2017-06-01",
       "sex": "M",
       "nationality": "GB",
       "country": "GB",
+      "countries": [
+        "GB",
+        "PT"
+      ],
       "region": null,
-      "club": "Internacional",
+      "club": "UK",
       "sources": {
         "uskids": {
           "memberId": "582754",
@@ -386097,7 +386153,13 @@
             "sourceId": "coc",
             "key": "coc-12918242739664994476"
           }
-        ]
+        ],
+        "fpg": {
+          "fed": "59859",
+          "club": "UK",
+          "hcpExact": 24.5,
+          "primary": false
+        }
       },
       "tournamentIds": [
         "uskids-15704",
@@ -386151,6 +386213,7 @@
         "uskids-23132",
         "fpg-935-10296-20260216-all",
         "fpg-962-10081-20251229-all",
+        "fpg-962-10088-20261227-all",
         "fpg-962-10070-20241228-all",
         "wjgc-brjgt243_boys_7under",
         "wjgc-brjgt251_boys_7under",
@@ -386160,17 +386223,29 @@
         "coc-coc_2025",
         "coc-coc_2026"
       ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 24.5,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        }
+      ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:582754",
           "fpg:anon|harley botham|",
           "fpg:anon|harley botham|GB",
+          "fpg:59859",
           "wjgc:harley botham|",
           "coc:coc-9747601616172761388",
           "coc:coc-10805241009269653562",
           "coc:coc-11880485375535235350",
-          "coc:coc-12918242739664994476"
+          "coc:coc-12918242739664994476",
+          "dob:2017-06-01"
         ],
         "mergedFromSources": [
           "uskids",
@@ -395880,6 +395955,7 @@
         "uskids-16214",
         "uskids-16902",
         "fpg-962-10080-20251229-all",
+        "fpg-962-10087-20261227-all",
         "fpg-962-10069-20241227-all",
         "fpg-962-10056-20231228-all",
         "fpg-191-10036-20250222-all",
@@ -421158,6 +421234,7 @@
         "fpg-000-10898-20260330-sub_14",
         "fpg-000-10947-20261107-all",
         "fpg-000-10946-20261204-all",
+        "fpg-962-10087-20261227-all",
         "fpg-962-10069-20241227-all",
         "fpg-962-10056-20231228-all",
         "fpg-000-10916-20260827-all",
@@ -421175,6 +421252,14 @@
         "egr-egr13013"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -0.1,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 0.9,
@@ -423090,6 +423175,7 @@
         "fpg-962-10079-20251229-all",
         "fpg-000-10899-20260330-sub_18",
         "fpg-000-10947-20261107-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "fpg-000-10916-20260827-all",
         "fpg-000-10869-20250424-sub_14",
@@ -423102,6 +423188,14 @@
         "gjgl-gjg-blue-carpet-junior-classics-2026-portugal"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 1.9,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-11-28",
           "hcpExact": 1.9,
@@ -423712,6 +423806,7 @@
         "fpg-192-10013-20250912-all",
         "fpg-935-10294-20260215-all",
         "fpg-000-10899-20260330-sub_18",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10768-20240402-sub_14",
         "fpg-000-10829-20250503-all",
         "fpg-000-10916-20260827-all",
@@ -423723,6 +423818,14 @@
         "gjgl-gjg-blue-carpet-junior-classics-2026-portugal"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.4,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-11-14",
           "hcpExact": 2.1,
@@ -472165,8 +472268,8 @@
           "club": "Santo da Serra",
           "clubCode": "007",
           "clubLong": "Santo da Serra",
-          "hcpExact": 6.4,
-          "hcpDate": "2026-11-29",
+          "hcpExact": 6.2,
+          "hcpDate": "2026-12-21",
           "sex": "M",
           "tags": [
             "PJA"
@@ -474167,6 +474270,7 @@
         "fpg-935-10296-20260216-all",
         "fpg-192-10024-20260905-all",
         "fpg-192-10028-20261128-all",
+        "fpg-962-10088-20261227-all",
         "fpg-000-10906-20260530-all",
         "fpg-029-10543-20260424-all",
         "fpg-000-10941-20260430-sub_12",
@@ -474175,6 +474279,14 @@
         "fpg-192-10019-20251129-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 7.9,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-11-28",
           "hcpExact": 8,
@@ -537360,13 +537472,17 @@
       "nationality": "GB",
       "country": "GB",
       "region": null,
-      "club": null,
+      "club": "UK",
       "sources": {
         "uskids": {
           "memberId": "637224",
           "ageGroupCurrent": "Boys 8"
         },
         "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|max everard-pennell|GB"
+          },
           {
             "sourceId": "eowagr",
             "key": "max everard-pennell|"
@@ -537400,6 +537516,7 @@
         "uskids-22560",
         "uskids-23567",
         "uskids-23570",
+        "fpg-962-10088-20261227-all",
         "eowagr-eowagr25_contest17",
         "wjgc-brjgt2537_boys_7under"
       ],
@@ -537407,11 +537524,13 @@
         "confidence": "strong",
         "evidence": [
           "uskids:637224",
+          "fpg:anon|max everard-pennell|GB",
           "eowagr:max everard-pennell|",
           "wjgc:max everard-pennell|"
         ],
         "mergedFromSources": [
           "uskids",
+          "fpg",
           "eowagr",
           "wjgc"
         ]
@@ -538955,6 +539074,7 @@
         "fpg-935-10296-20260216-all",
         "fpg-962-10081-20251229-all",
         "fpg-000-10947-20261107-all",
+        "fpg-962-10088-20261227-all",
         "fpg-962-10070-20241228-all",
         "fpg-000-10772-20240624-sub_10",
         "fpg-988-10256-20250627-sub_10",
@@ -538964,6 +539084,14 @@
         "wjgc-brjgt2537_boys_10-11"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 7.7,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-11-07",
           "hcpExact": 9.2,
@@ -545457,7 +545585,8 @@
         "uskids-22183",
         "uskids-22184",
         "fpg-962-10080-20251229-all",
-        "fpg-935-10296-20260216-all"
+        "fpg-935-10296-20260216-all",
+        "fpg-962-10088-20261227-all"
       ],
       "_match": {
         "confidence": "strong",
@@ -551131,9 +551260,18 @@
         "uskids-22885",
         "uskids-23132",
         "fpg-935-10296-20260216-all",
+        "fpg-962-10088-20261227-all",
         "fpg-000-10943-20260430-sub_10"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 6.5,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 11.3,
@@ -562158,8 +562296,8 @@
           "club": "Estela",
           "clubCode": "022",
           "clubLong": "Estela Golf Club",
-          "hcpExact": 7.1,
-          "hcpDate": "2026-12-20",
+          "hcpExact": 6.9,
+          "hcpDate": "2026-12-22",
           "sex": "M",
           "tags": [
             "no-priority"
@@ -562362,6 +562500,7 @@
         "fpg-935-10294-20260215-all",
         "fpg-962-10078-20251229-all",
         "fpg-000-10899-20260330-sub_18",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10786-20240207-all",
         "fpg-000-10768-20240402-sub_14",
         "fpg-000-10854-20250212-all",
@@ -562388,6 +562527,14 @@
         "wagr-231296"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0.9,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 0.6,
@@ -566037,11 +566184,20 @@
         "fpg-935-10260-20250302-all",
         "fpg-935-10294-20260215-all",
         "fpg-000-10899-20260330-sub_18",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10046-20221228-all",
         "fpg-962-10055-20231228-all",
         "fpg-000-10937-20260430-sub_16"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 3.6,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-12-20",
           "hcpExact": 5.6,
@@ -567786,12 +567942,21 @@
         "fpg-935-10294-20260215-all",
         "fpg-962-10079-20251229-all",
         "fpg-000-10947-20261107-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10572-20221112-sub_12",
         "fpg-000-10682-20231104-sub_12",
         "fpg-000-10869-20250424-sub_14",
         "fpg-000-10937-20260430-sub_16"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.4,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-11-22",
           "hcpExact": 2.4,
@@ -571657,6 +571822,14 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": -1.4,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
+        {
           "date": "2026-12-04",
           "hcpExact": 0.1,
           "source": "fpg",
@@ -575041,8 +575214,8 @@
           "club": "Citynorte",
           "clubCode": "107",
           "clubLong": "Clube de Golfe Citynorte",
-          "hcpExact": 13.2,
-          "hcpDate": "2026-12-17",
+          "hcpExact": 13,
+          "hcpDate": "2026-12-21",
           "sex": "M",
           "tags": [],
           "primary": true
@@ -576659,6 +576832,7 @@
         "fpg-192-10028-20261128-all",
         "fpg-962-10079-20251229-all",
         "fpg-000-10898-20260330-sub_14",
+        "fpg-962-10087-20261227-all",
         "fpg-000-10768-20240402-sub_14",
         "fpg-962-10069-20241227-all",
         "fpg-962-10047-20221229-all",
@@ -576671,6 +576845,14 @@
         "egr-egr13033"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 7.6,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
         {
           "date": "2026-12-20",
           "hcpExact": 8.5,
@@ -580103,8 +580285,8 @@
           "club": "Citynorte",
           "clubCode": "107",
           "clubLong": "Clube de Golfe Citynorte",
-          "hcpExact": 8.2,
-          "hcpDate": "2026-12-17",
+          "hcpExact": 7.3,
+          "hcpDate": "2026-12-21",
           "sex": "M",
           "tags": [],
           "primary": true
@@ -581797,6 +581979,7 @@
         "fpg-000-10872-20251205-all",
         "fpg-000-10898-20260330-sub_14",
         "fpg-000-10946-20261204-all",
+        "fpg-962-10087-20261227-all",
         "fpg-000-10768-20240402-sub_14",
         "fpg-000-10778-20240511-all",
         "fpg-000-10829-20250503-all",
@@ -581811,6 +581994,14 @@
         "egr-egr13013"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 4.5,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
         {
           "date": "2026-12-12",
           "hcpExact": 4.5,
@@ -582536,8 +582727,8 @@
           "club": "Citynorte",
           "clubCode": "107",
           "clubLong": "Clube de Golfe Citynorte",
-          "hcpExact": 21.5,
-          "hcpDate": "2026-12-17",
+          "hcpExact": 21.1,
+          "hcpDate": "2026-12-21",
           "sex": "F",
           "tags": [],
           "primary": true
@@ -583912,6 +584103,7 @@
         "fpg-962-10080-20251229-all",
         "fpg-935-10295-20260216-all",
         "fpg-000-10898-20260330-sub_14",
+        "fpg-962-10087-20261227-all",
         "fpg-000-10768-20240402-sub_14",
         "fpg-000-10778-20240511-all",
         "fpg-962-10069-20241227-all",
@@ -583927,6 +584119,14 @@
         "fpg-987-10204-20250523-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 6.5,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
         {
           "date": "2026-11-26",
           "hcpExact": 5.9,
@@ -587534,6 +587734,7 @@
       "tournamentIds": [
         "fpg-000-10898-20260330-sub_14",
         "fpg-000-10947-20261107-all",
+        "fpg-962-10088-20261227-all",
         "fpg-000-10772-20240624-sub_10",
         "fpg-988-10256-20250627-sub_10",
         "fpg-000-10941-20260430-sub_12",
@@ -587543,6 +587744,14 @@
         "fpg-987-10204-20250523-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 9.2,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-11-07",
           "hcpExact": 9.2,
@@ -587942,10 +588151,19 @@
       },
       "tournamentIds": [
         "fpg-000-10947-20261107-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10869-20250424-sub_14",
         "fpg-000-10937-20260430-sub_16"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 3.2,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-11-14",
           "hcpExact": 4.1,
@@ -591757,12 +591975,21 @@
         "fpg-935-10294-20260215-all",
         "fpg-962-10079-20251229-all",
         "fpg-000-10947-20261107-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "fpg-962-10046-20221228-all",
         "fpg-962-10056-20231228-all",
         "fpg-000-10937-20260430-sub_16"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 8.3,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-11-22",
           "hcpExact": 8.9,
@@ -592986,12 +593213,21 @@
       "tournamentIds": [
         "fpg-935-10260-20250302-all",
         "fpg-962-10079-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "fpg-962-10046-20221228-all",
         "fpg-962-10056-20231228-all",
         "fpg-000-10937-20260430-sub_16"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 7.2,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-11-22",
           "hcpExact": 7.1,
@@ -595859,11 +596095,20 @@
       "tournamentIds": [
         "fpg-935-10260-20250302-all",
         "fpg-935-10296-20260216-all",
+        "fpg-962-10088-20261227-all",
         "fpg-962-10070-20241228-all",
         "fpg-962-10047-20221229-all",
         "fpg-962-10057-20231229-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 15.2,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-12-20",
           "hcpExact": 14.4,
@@ -595997,7 +596242,7 @@
           "clubCode": "107",
           "clubLong": "Clube de Golfe Citynorte",
           "hcpExact": 9.4,
-          "hcpDate": "2026-12-12",
+          "hcpDate": "2026-12-26",
           "sex": "M",
           "tags": [],
           "primary": true
@@ -597023,8 +597268,8 @@
           "club": "Braga",
           "clubCode": "034",
           "clubLong": "Braga",
-          "hcpExact": 11.5,
-          "hcpDate": "2026-12-01",
+          "hcpExact": 11.3,
+          "hcpDate": "2026-12-23",
           "sex": "M",
           "tags": [],
           "primary": true
@@ -598452,12 +598697,21 @@
         "fpg-935-10296-20260216-all",
         "fpg-962-10081-20251229-all",
         "fpg-000-10947-20261107-all",
+        "fpg-962-10088-20261227-all",
         "fpg-962-10070-20241228-all",
         "fpg-988-10256-20250627-sub_10",
         "fpg-000-10941-20260430-sub_12",
         "fpg-179-10514-20240723-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 12,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-11-07",
           "hcpExact": 14.1,
@@ -599622,6 +599876,7 @@
         "fpg-935-10295-20260216-all",
         "fpg-000-10872-20251205-all",
         "fpg-962-10079-20251229-all",
+        "fpg-962-10087-20261227-all",
         "fpg-000-10768-20240402-sub_14",
         "fpg-962-10069-20241227-all",
         "fpg-000-10770-20240624-sub_12",
@@ -599629,6 +599884,14 @@
         "fpg-000-10939-20260430-sub_14"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.6,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 2.6,
@@ -600345,12 +600608,21 @@
         ]
       },
       "tournamentIds": [
+        "fpg-962-10088-20261227-all",
         "fpg-988-10256-20250627-sub_10",
         "fpg-000-10941-20260430-sub_12",
         "eowagr-eowagr26_contest1",
         "wjgc-brjgt2537_boys_10-11"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 17,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-08-21",
           "hcpExact": 16.9,
@@ -600550,8 +600822,8 @@
           "club": "Braga",
           "clubCode": "034",
           "clubLong": "Braga",
-          "hcpExact": 16.8,
-          "hcpDate": "2026-12-01",
+          "hcpExact": 16.1,
+          "hcpDate": "2026-12-26",
           "sex": "M",
           "tags": [],
           "primary": true
@@ -601236,8 +601508,8 @@
           "club": "Quinta do Peru",
           "clubCode": "038",
           "clubLong": "Clube de Golf da Quinta do Peru",
-          "hcpExact": 5,
-          "hcpDate": "2026-12-08",
+          "hcpExact": 4.6,
+          "hcpDate": "2026-12-22",
           "sex": "M",
           "tags": [
             "PJA"
@@ -601265,12 +601537,21 @@
         "fpg-192-10028-20261128-all",
         "fpg-000-10872-20251205-all",
         "fpg-000-10899-20260330-sub_18",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "fpg-000-10937-20260430-sub_16",
         "gjgl-gjg-algarve-juniors-international-2025-portugal",
         "gjgl-gjg-blue-carpet-junior-classics-2026-portugal"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 4.6,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 4.5,
@@ -602082,9 +602363,18 @@
         ]
       },
       "tournamentIds": [
+        "fpg-962-10088-20261227-all",
         "fpg-003-10653-20260819-sub_10"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 18.4,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-11-15",
           "hcpExact": 18.6,
@@ -602424,6 +602714,7 @@
       "tournamentIds": [
         "fpg-935-10260-20250302-all",
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10786-20240207-all",
         "fpg-000-10769-20240402-sub_18",
         "fpg-000-10795-20240905-all",
@@ -602450,6 +602741,14 @@
         "wagr-75624"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -1.4,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": -1.7,
@@ -602862,6 +603161,7 @@
         "fpg-935-10260-20250302-all",
         "fpg-935-10294-20260215-all",
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10786-20240207-all",
         "fpg-000-10769-20240402-sub_18",
         "fpg-000-10795-20240905-all",
@@ -602881,6 +603181,14 @@
         "egr-egr12634"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -3.2,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-12-20",
           "hcpExact": -3.2,
@@ -604734,6 +605042,7 @@
       "tournamentIds": [
         "fpg-935-10260-20250302-all",
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "rfeg-nc61104_cadete_m_sc",
         "rfeg-nc61137_cadete_m_sc",
@@ -604741,6 +605050,14 @@
         "rfeg-nc61244_cadete_m_sc"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 10.2,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-11-21",
           "hcpExact": 8.8,
@@ -609074,10 +609391,19 @@
       },
       "tournamentIds": [
         "fpg-935-10294-20260215-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "fpg-962-10055-20231228-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 9.5,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": 10.1,
@@ -615637,16 +615963,11 @@
           "hcpExact": -0.6,
           "primary": false
         },
-        "ffgolf": {
-          "lic": "534594315",
-          "club": "St Nom La Breteche",
-          "hcp": -4.5,
-          "hcpDate": "2026-08-24",
-          "region": "PARIS-ILE-DE-FRANCE",
-          "sex": "F",
-          "glfLic": "0055"
-        },
         "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|elena leblond|FR"
+          },
           {
             "sourceId": "england",
             "key": "elena leblond|FR"
@@ -615659,10 +615980,20 @@
             "sourceId": "egr",
             "key": "elena leblond|FR"
           }
-        ]
+        ],
+        "ffgolf": {
+          "lic": "534594315",
+          "club": "St Nom La Breteche",
+          "hcp": -4.5,
+          "hcpDate": "2026-08-24",
+          "region": "PARIS-ILE-DE-FRANCE",
+          "sex": "F",
+          "glfLic": "0055"
+        }
       },
       "tournamentIds": [
         "fpg-000-10872-20251205-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10853-20250129-all",
         "ffgolf-2601469958",
         "ffgolf-2601459195",
@@ -616000,6 +616331,7 @@
         "confidence": "strong",
         "evidence": [
           "fpg:56803",
+          "fpg:anon|elena leblond|FR",
           "ffgolf:534594315",
           "england:elena leblond|FR",
           "avtrophy:avtrophy-gb46667917",
@@ -627116,6 +627448,7 @@
       },
       "tournamentIds": [
         "fpg-000-10872-20251205-all",
+        "fpg-962-10086-20261227-all",
         "rfeg-lgs325",
         "rfeg-lgs332",
         "rfeg-lgs387",
@@ -628703,6 +629036,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all",
         "fpg-000-10854-20250212-all",
         "rfeg-lgs273",
@@ -628948,6 +629282,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10786-20240207-all",
         "fpg-000-10795-20240905-all",
         "fpg-912-10210-20250723-all",
@@ -628967,6 +629302,14 @@
         "eatc2-eatc2_2026"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -2.4,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-12-04",
           "hcpExact": -2.7,
@@ -629407,6 +629750,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all",
         "egr-egr9393",
         "egr-egr10355",
@@ -629999,6 +630343,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all",
         "fig-b2047307-51b4-ee11-a569-0022488aa2bc",
         "gjgl-gjg-french-junior-classics-2026-france",
@@ -630855,6 +631200,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10785-20240124-all",
         "fpg-000-10796-20240905-all",
         "fpg-962-10067-20241227-all",
@@ -630868,6 +631214,14 @@
         "egr-egr11765"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -2,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-06-03",
           "hcpExact": -2.4,
@@ -631635,6 +631989,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-000-10786-20240207-all",
         "fpg-962-10067-20241227-all",
         "fpg-000-10578-20221112-sub_18",
@@ -631649,6 +632004,14 @@
         "wagr-234297"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": -1.2,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-07-23",
           "hcpExact": -1.5,
@@ -632049,6 +632412,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all",
         "fpg-000-10854-20250212-all",
         "egr-egr10221",
@@ -632206,6 +632570,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all",
         "rfeg-lgs130",
         "rfeg-lgs146",
@@ -632385,6 +632750,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all",
         "egr-egr6715",
         "egr-egr6685",
@@ -632433,6 +632799,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "faldo-faldo2_2026"
       ],
       "_match": {
@@ -632815,6 +633182,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all",
         "fpg-962-10055-20231228-all",
         "gjgl-gjg-oom-junior-open-2026-portugal",
@@ -633089,6 +633457,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "england-england_mcgregor-trophy-2024",
         "egr-egr11797",
         "egr-egr10221",
@@ -633526,6 +633895,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "rfeg-lgs359",
         "rfeg-nc61193_sub18_f_sc",
         "wjgc-brjgt2537_girls_16-18",
@@ -634179,6 +634549,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "england-england_mcgregor-trophy-2026",
         "faldo-faldo7_2026",
         "egr-egr11813",
@@ -634371,6 +634742,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "gjgl-portuguese-intercollegiate-open-2026-portugal",
         "egr-egr11873",
@@ -634397,6 +634769,14 @@
         "irlanda-irl-12746366906689157431_2026"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2026-02-01",
           "hcpExact": 2.8,
@@ -634495,6 +634875,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "faldo-faldo2_2026",
         "faldo-faldo6_2026",
         "ggcondados-essex_2026-08-21_3986"
@@ -634550,6 +634931,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "faldo-faldo2_2026",
         "egr-egr11702",
         "egr-egr12715",
@@ -634589,9 +634971,18 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 10.5,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2025-12-29",
           "hcpExact": 12.3,
@@ -634760,6 +635151,7 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "gjgl-gjg-latvia-juniors-international-2026-latvia",
         "gjgl-gjg-season-kickoff-2026-number-2-spain",
         "gjgl-next-golf-estonian-challenge-2026",
@@ -635226,9 +635618,18 @@
       },
       "tournamentIds": [
         "fpg-962-10078-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10067-20241227-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 10.7,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
         {
           "date": "2025-12-29",
           "hcpExact": 11.3,
@@ -635674,6 +636075,7 @@
       },
       "tournamentIds": [
         "fpg-962-10079-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "ffgolf-2501312528",
         "gjgl-magix-moments-junior-international-2025-germany",
@@ -635790,6 +636192,7 @@
       },
       "tournamentIds": [
         "fpg-962-10079-20251229-all",
+        "fpg-962-10087-20261227-all",
         "england-england_reid-trophy-2025",
         "reidtrophy-reidtrophy_2026",
         "egr-egr11805",
@@ -635900,6 +636303,7 @@
       },
       "tournamentIds": [
         "fpg-962-10079-20251229-all",
+        "fpg-962-10086-20261227-all",
         "fpg-962-10068-20241227-all",
         "egr-egr11677",
         "egr-egr11682",
@@ -635998,6 +636402,7 @@
       },
       "tournamentIds": [
         "fpg-962-10081-20251229-all",
+        "fpg-962-10088-20261227-all",
         "fpg-962-10070-20241228-all"
       ],
       "_match": {
@@ -636087,9 +636492,18 @@
         }
       },
       "tournamentIds": [
-        "fpg-962-10081-20251229-all"
+        "fpg-962-10081-20251229-all",
+        "fpg-962-10088-20261227-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 32.1,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
         {
           "date": "2026-10-11",
           "hcpExact": 38.1,
@@ -640802,6 +641216,14 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 4.8,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
+        {
           "date": "2026-06-12",
           "hcpExact": 5.2,
           "source": "fpg",
@@ -641712,6 +642134,14 @@
         "fpg-000-10916-20260827-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 1,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
         {
           "date": "2026-09-12",
           "hcpExact": 0.9,
@@ -659164,6 +659594,2922 @@
         "confidence": "strong",
         "evidence": [
           "fpg:anon|rachel strek|FR"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "g003777373",
+      "canonicalName": "Chloe Lam",
+      "aliases": [
+        "Chloé Lam"
+      ],
+      "dob": "2012-12-11",
+      "sex": "F",
+      "nationality": "BE",
+      "country": "BE",
+      "region": "HAUTS-DE-FRANCE",
+      "club": "ROYAL G. C. DU HAINAUT ",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|chloé lam|"
+          },
+          {
+            "sourceId": "england",
+            "key": "chloé lam|BE"
+          },
+          {
+            "sourceId": "evianjc",
+            "key": "evianjc-12019711027852653201"
+          },
+          {
+            "sourceId": "evianjc",
+            "key": "evianjc-13095632676268847973"
+          },
+          {
+            "sourceId": "faldo",
+            "key": "faldo-13063187287838330821"
+          },
+          {
+            "sourceId": "avtrophy",
+            "key": "avtrophy-gb42024342"
+          },
+          {
+            "sourceId": "egtc",
+            "key": "egtc-gb48738105"
+          },
+          {
+            "sourceId": "eym",
+            "key": "eym-gb44170503"
+          },
+          {
+            "sourceId": "eym",
+            "key": "eym-gb49107271"
+          },
+          {
+            "sourceId": "egr",
+            "key": "chloe lam|BE"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb43945318"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb45169106"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb41017951"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb41017893"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb43175115"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb44015176"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb46712651"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49094799"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49291413"
+          }
+        ],
+        "ffgolf": {
+          "lic": "003777373",
+          "club": "ROYAL G. C. DU HAINAUT ",
+          "hcp": -2.7,
+          "hcpDate": "2026-09-22",
+          "region": "HAUTS-DE-FRANCE",
+          "sex": "F",
+          "glfLic": "2128",
+          "historicalLicenses": [
+            {
+              "lic": "E90895720",
+              "club": " ",
+              "note": "ficha dupla junta pela prova (agregador)"
+            },
+            {
+              "lic": "E86126057",
+              "club": " ",
+              "note": "ficha dupla junta pela prova (agregador)"
+            }
+          ]
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "ffgolf-2501325914",
+        "ffgolf-2401269024",
+        "ffgolf-2401223064",
+        "ffgolf-2401203435",
+        "ffgolf-2401170538",
+        "ffgolf-2301093633",
+        "ffgolf-2301066695",
+        "ffgolf-2301024243",
+        "england-england_english-girls-u16-u14-2025_div2",
+        "evianjc-evianjc_2025",
+        "evianjc-evianjc_2026",
+        "faldo-faldo10_2026",
+        "avtrophy-avtrophy_2025",
+        "egtc-egtc_2026",
+        "eym-eym_2025",
+        "eym-eym_2026",
+        "egr-egr11775",
+        "egr-egr8839",
+        "egr-egr8821",
+        "egr-egr8811",
+        "egr-egr8807",
+        "egr-egr7958",
+        "egr-egr11762",
+        "egr-egr11748",
+        "egr-egr11732",
+        "egr-egr11736",
+        "egr-egr12126",
+        "egr-egr11842",
+        "egr-egr11755",
+        "rbgf-4841032",
+        "rbgf-4841036",
+        "rbgf-4841040",
+        "rbgf-4841165",
+        "rbgf-4841323",
+        "rbgf-4841426",
+        "rbgf-5354672",
+        "rbgf-5355829",
+        "rbgf-5765319",
+        "ffgolf-2601424402"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-09-22",
+          "hcpExact": -2.7,
+          "source": "evianjc",
+          "label": "The Amundi Evian Juniors Cup"
+        },
+        {
+          "date": "2026-08-04",
+          "hcpExact": -1.4,
+          "source": "rbgf",
+          "label": "National Juniors Championship"
+        },
+        {
+          "date": "2026-07-28",
+          "hcpExact": -1.6,
+          "source": "rbgf",
+          "label": "Junior Open Oudenaarde 54 Holes 18+9+9+18 (27-27)"
+        },
+        {
+          "date": "2026-07-23",
+          "hcpExact": -1.6,
+          "source": "eym",
+          "label": "European Young Masters"
+        },
+        {
+          "date": "2026-07-07",
+          "hcpExact": -0.9,
+          "source": "egtc",
+          "label": "European Girls' Team Championship"
+        },
+        {
+          "date": "2026-04-28",
+          "hcpExact": 0.9,
+          "source": "rbgf",
+          "label": "Junior Open Wallonie - Vlaanderen 54 Holes 27+27"
+        },
+        {
+          "date": "2025-09-16",
+          "hcpExact": 2.6,
+          "source": "evianjc",
+          "label": "The Amundi Evian Juniors Cup"
+        },
+        {
+          "date": "2025-09-13",
+          "hcpExact": 1.2,
+          "source": "rbgf",
+          "label": "Final Junior U12 & U14"
+        },
+        {
+          "date": "2025-08-05",
+          "hcpExact": 2.6,
+          "source": "rbgf",
+          "label": "National Juniors Championship"
+        },
+        {
+          "date": "2025-07-24",
+          "hcpExact": 2.6,
+          "source": "eym",
+          "label": "European Young Masters"
+        },
+        {
+          "date": "2025-07-11",
+          "hcpExact": 2.2,
+          "source": "rbgf",
+          "label": "Junior U12 & U14"
+        },
+        {
+          "date": "2025-07-07",
+          "hcpExact": 2.4,
+          "source": "rbgf",
+          "label": "Rigenée Junior Open"
+        },
+        {
+          "date": "2025-07-03",
+          "hcpExact": 2.4,
+          "source": "avtrophy",
+          "label": "Belgian International Golf Championship U14 — Albert Vermeiren Trophy"
+        },
+        {
+          "date": "2025-05-17",
+          "hcpExact": 2.9,
+          "source": "rbgf",
+          "label": "Junior U12 & U14 36 holes"
+        },
+        {
+          "date": "2025-05-05",
+          "hcpExact": 4.2,
+          "source": "rbgf",
+          "label": "Junior Open Wallonie - Vlaanderen 54 Holes 27+27"
+        },
+        {
+          "date": "2025-04-03",
+          "hcpExact": 5.7,
+          "source": "ffg",
+          "tcode": "2501325914",
+          "label": "Internationaux de France U14 Filles"
+        },
+        {
+          "date": "2024-10-29",
+          "hcpExact": 4.8,
+          "source": "ffg",
+          "tcode": "2401269024",
+          "label": "GRAND PRIX JEUNES LE TOUQUET U12 FORÊT"
+        },
+        {
+          "date": "2024-08-24",
+          "hcpExact": 4.4,
+          "source": "ffg",
+          "tcode": "2401223064",
+          "label": "Grand Prix Jeunes de la Ligue - Hardelot"
+        },
+        {
+          "date": "2024-06-15",
+          "hcpExact": 5.7,
+          "source": "ffg",
+          "tcode": "2401203435",
+          "label": "Grand Prix Jeunes de Thumeries"
+        },
+        {
+          "date": "2024-03-16",
+          "hcpExact": 6.3,
+          "source": "ffg",
+          "tcode": "2401170538",
+          "label": "GRAND PRIX JEUNES 2024"
+        },
+        {
+          "date": "2023-10-30",
+          "hcpExact": 8.6,
+          "source": "ffg",
+          "tcode": "2301093633",
+          "label": "GRAND PRIX JEUNES LE TOUQUET U12 FORÊT"
+        },
+        {
+          "date": "2023-08-26",
+          "hcpExact": 9.3,
+          "source": "ffg",
+          "tcode": "2301066695",
+          "label": "Grand prix Jeunes d'Hardelot"
+        },
+        {
+          "date": "2023-06-17",
+          "hcpExact": 9,
+          "source": "ffg",
+          "tcode": "2301024243",
+          "label": "Grand Prix Jeunes de Thumeries-Moncheaux"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|chloé lam|",
+          "ffgolf:003777373",
+          "england:chloé lam|BE",
+          "evianjc:evianjc-12019711027852653201",
+          "evianjc:evianjc-13095632676268847973",
+          "faldo:faldo-13063187287838330821",
+          "avtrophy:avtrophy-gb42024342",
+          "egtc:egtc-gb48738105",
+          "eym:eym-gb44170503",
+          "eym:eym-gb49107271",
+          "egr:chloe lam|BE",
+          "rbgf:rbgf-gb43945318",
+          "rbgf:rbgf-gb45169106",
+          "rbgf:rbgf-gb41017951",
+          "rbgf:rbgf-gb41017893",
+          "rbgf:rbgf-gb43175115",
+          "rbgf:rbgf-gb44015176",
+          "rbgf:rbgf-gb46712651",
+          "rbgf:rbgf-gb49094799",
+          "rbgf:rbgf-gb49291413",
+          "dob:2012-12-11",
+          "ffgolf:E90895720",
+          "ffgolf:E86126057"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "ffgolf",
+          "england",
+          "evianjc",
+          "faldo",
+          "avtrophy",
+          "egtc",
+          "eym",
+          "egr",
+          "rbgf"
+        ],
+        "fichasJuntas": [
+          "gE90895720",
+          "gE86126057"
+        ]
+      }
+    },
+    {
+      "id": "gE72881586",
+      "canonicalName": "Audrey Lam",
+      "aliases": [
+        "Audrey Wen Zhen Lam",
+        "Audrey LAM"
+      ],
+      "dob": "2007-12-17",
+      "sex": "F",
+      "nationality": "BE",
+      "country": "BE",
+      "region": null,
+      "club": "BELGIUM",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|audrey lam|"
+          },
+          {
+            "sourceId": "fig",
+            "key": "d20f8c12-8a58-ef11-bfe3-6045bd8ee2fa"
+          },
+          {
+            "sourceId": "eym",
+            "key": "eym-gb34271222"
+          },
+          {
+            "sourceId": "egr",
+            "key": "audrey lam|BE"
+          },
+          {
+            "sourceId": "dgv",
+            "key": "dgv-dgvAudrey Lam"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb44262011"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb44264147"
+          }
+        ],
+        "ffgolf": {
+          "lic": "E72881586",
+          "club": "BELGIUM",
+          "hcp": -2,
+          "hcpDate": "2024-03-28",
+          "region": null,
+          "sex": "F",
+          "glfLic": "0000"
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "fpg-000-10853-20250129-all",
+        "ffgolf-2401175042",
+        "fig-7a80ef55-50b4-ee11-a569-0022488aa2bc",
+        "eym-eym_2023",
+        "egr-egr10400",
+        "egr-egr8831",
+        "egr-egr9046",
+        "egr-egr7519",
+        "egr-egr7339",
+        "egr-egr7520",
+        "egr-egr6412",
+        "egr-egr6408",
+        "egr-egr6403",
+        "egr-egr6418",
+        "egr-egr6387",
+        "egr-egr6383",
+        "egr-egr5316",
+        "egr-egr5314",
+        "egr-egr5308",
+        "egr-egr5293",
+        "egr-egr11765",
+        "egr-egr11748",
+        "egr-egr11764",
+        "egr-egr11736",
+        "dgv-dgv_490002394181",
+        "rbgf-4841337",
+        "rbgf-4841426"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2025-08-05",
+          "hcpExact": -4.5,
+          "source": "rbgf",
+          "label": "National Juniors Championship"
+        },
+        {
+          "date": "2025-07-28",
+          "hcpExact": -3.9,
+          "source": "rbgf",
+          "label": "Oudenaarde Junior Open 54 Holes 27+27"
+        },
+        {
+          "date": "2024-08-29",
+          "hcpExact": -3.8,
+          "source": "fig",
+          "label": "Campionato Internazionale D'Italia U18"
+        },
+        {
+          "date": "2024-05-30",
+          "hcpExact": -3.4,
+          "source": "dgv",
+          "label": "20. German International Amateur Championship Girls 2024 - GC Hardenberg"
+        },
+        {
+          "date": "2024-03-28",
+          "hcpExact": -2,
+          "source": "ffg",
+          "tcode": "2401175042",
+          "label": "French International Lady Juniors' Amate"
+        },
+        {
+          "date": "2023-07-27",
+          "hcpExact": -1.6,
+          "source": "eym",
+          "label": "European Young Masters"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|audrey lam|",
+          "ffgolf:E72881586",
+          "fig:d20f8c12-8a58-ef11-bfe3-6045bd8ee2fa",
+          "eym:eym-gb34271222",
+          "egr:audrey lam|BE",
+          "dgv:dgv-dgvAudrey Lam",
+          "rbgf:rbgf-gb44262011",
+          "rbgf:rbgf-gb44264147",
+          "dob:2007-12-17"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "ffgolf",
+          "fig",
+          "eym",
+          "egr",
+          "dgv",
+          "rbgf"
+        ]
+      }
+    },
+    {
+      "id": "xfd793e499f",
+      "canonicalName": "Amelie Stewart",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "Brocket Hall",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|amelie stewart|GB"
+          },
+          {
+            "sourceId": "england",
+            "key": "amelie stewart|"
+          },
+          {
+            "sourceId": "england",
+            "key": "amelie stewart|GB"
+          },
+          {
+            "sourceId": "faldo",
+            "key": "faldo-12605116149005324125"
+          },
+          {
+            "sourceId": "egr",
+            "key": "amelie stewart|GB"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1304738"
+          },
+          {
+            "sourceId": "ggcondados",
+            "key": "ggcondados-beds-17369"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "england-england_bronte-law-luffenham-heath-2025",
+        "england-england_bronte-law-moor-allerton-2026",
+        "england-england_bronte-law-royal-mid-surrey-2026",
+        "england-england_english-girls-open-stroke-play-2026",
+        "england-england_english-girls-u16-u14-2025_div1",
+        "england-england_english-girls-u16-u14-2026_div2",
+        "faldo-faldo2_2026",
+        "egr-egr11779",
+        "egr-egr11801",
+        "egr-egr11804",
+        "egr-egr10626",
+        "egr-egr9894",
+        "egr-egr9907",
+        "egr-egr11784",
+        "scottishgolf-57808",
+        "ggcondados-beds_2026-08-10_1697"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-08-10",
+          "hcpExact": 1,
+          "source": "hcp-jogo",
+          "label": "Condados ingleses — HCP de jogo"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|amelie stewart|GB",
+          "england:amelie stewart|",
+          "england:amelie stewart|GB",
+          "faldo:faldo-12605116149005324125",
+          "egr:amelie stewart|GB",
+          "scottishgolf:scottishgolf-sg1304738",
+          "ggcondados:ggcondados-beds-17369"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "england",
+          "faldo",
+          "egr",
+          "scottishgolf",
+          "ggcondados"
+        ]
+      }
+    },
+    {
+      "id": "xcf218f32d6",
+      "canonicalName": "Dan Rowley",
+      "aliases": [
+        "Dan (wales) Rowley"
+      ],
+      "dob": null,
+      "sex": "M",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "Creigiau",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|dan rowley|"
+          },
+          {
+            "sourceId": "fig",
+            "key": "576eaaaa-6a35-f011-8c4e-000d3a27003c"
+          },
+          {
+            "sourceId": "england",
+            "key": "dan rowley|GB"
+          },
+          {
+            "sourceId": "gjgl",
+            "key": "Dan_Rowley"
+          },
+          {
+            "sourceId": "egr",
+            "key": "dan (wales) rowley|GB"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg201885"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1276589"
+          },
+          {
+            "sourceId": "irlanda",
+            "key": "irlanda-12375532042270570661"
+          },
+          {
+            "sourceId": "irlanda",
+            "key": "irlanda-11952123301406472362"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "fpg-962-10067-20241227-all",
+        "fig-25dce1c1-73ce-ef11-b8e8-6045bd98046e",
+        "england-england_carris-trophy-2026",
+        "england-england_mcgregor-trophy-2025",
+        "england-england_mcgregor-trophy-2026",
+        "england-england_reid-trophy-2024",
+        "gjgl-gjg-season-kickoff-2026-spain",
+        "egr-egr12621",
+        "egr-egr12877",
+        "egr-egr11587",
+        "egr-egr11868",
+        "egr-egr11807",
+        "egr-egr11115",
+        "egr-egr11111",
+        "egr-egr11311",
+        "egr-egr10915",
+        "egr-egr9445",
+        "egr-egr9393",
+        "egr-egr9441",
+        "egr-egr11394",
+        "egr-egr12613",
+        "egr-egr12652",
+        "scottishgolf-5176",
+        "scottishgolf-57806",
+        "irlanda-irl-10676473230400714827_2025",
+        "irlanda-irl-11137877364686485735_2025"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-01-02",
+          "hcpExact": -1.2,
+          "source": "gjgl",
+          "label": "GJG Season Kickoff 2026"
+        },
+        {
+          "date": "2025-08-28",
+          "hcpExact": 0.8,
+          "source": "fig",
+          "label": "Campionato Internazionale D'Italia U16 - Trofeo Teodoro Soldati"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|dan rowley|",
+          "fig:576eaaaa-6a35-f011-8c4e-000d3a27003c",
+          "england:dan rowley|GB",
+          "gjgl:Dan_Rowley",
+          "egr:dan (wales) rowley|GB",
+          "scottishgolf:scottishgolf-sg201885",
+          "scottishgolf:scottishgolf-sg1276589",
+          "irlanda:irlanda-12375532042270570661",
+          "irlanda:irlanda-11952123301406472362"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "fig",
+          "england",
+          "gjgl",
+          "egr",
+          "scottishgolf",
+          "irlanda"
+        ]
+      }
+    },
+    {
+      "id": "x74b7d7932b",
+      "canonicalName": "Maximiliam Perndl",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": null,
+      "country": null,
+      "region": null,
+      "club": "AUT",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|maximiliam perndl|"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|maximiliam perndl|"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "rAM85914437",
+      "canonicalName": "Gonzalo Guillen Carmona",
+      "aliases": [],
+      "dob": "2010-04-22",
+      "sex": "M",
+      "nationality": "ES",
+      "country": "ES",
+      "region": null,
+      "club": "ESP",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|gonzalo guillen carmona|ES"
+          },
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|gonzalo guillen carmona|"
+          },
+          {
+            "sourceId": "england",
+            "key": "gonzalo guillen carmona|ES"
+          },
+          {
+            "sourceId": "egr",
+            "key": "gonzalo guillen carmona|ES"
+          }
+        ],
+        "rfeg": {
+          "lic": "AM85914437",
+          "club": "REAL CLUB SEVILLA GOLF",
+          "hcp": -1.5,
+          "hcpDate": "2026-09-02",
+          "catEdad": "Infantil",
+          "sex": "M",
+          "historicalLicenses": []
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "fpg-003-10564-20250819-all",
+        "rfeg-lgs106",
+        "rfeg-lgs163",
+        "rfeg-lgs267",
+        "rfeg-lgs293",
+        "rfeg-lgs299",
+        "rfeg-lgs308",
+        "rfeg-lgs333",
+        "rfeg-lgs354",
+        "rfeg-lgs357",
+        "rfeg-lgs366",
+        "rfeg-lgs388",
+        "rfeg-nc61073_cadete_m_sc",
+        "rfeg-nc61104_cadete_m_sc",
+        "rfeg-nc61193_sub16_m_sc",
+        "rfeg-nc70061_infantil_sc",
+        "rfeg-nc70642_cadete_sc",
+        "rfeg-nc70704_infantil_hcp",
+        "rfeg-nc71759_cadete_sc",
+        "rfeg-nc73851_cadete_sc",
+        "rfeg-nc76217_infantil_sc",
+        "england-england_mcgregor-trophy-2026",
+        "egr-egr12251",
+        "egr-egr7314",
+        "egr-egr11644",
+        "egr-egr11648",
+        "egr-egr12259",
+        "egr-egr11819",
+        "egr-egr12257",
+        "egr-egr11470"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-09-02",
+          "hcpExact": -1.5,
+          "source": "rfeg",
+          "label": "Spanish International U-18 Mens Championship 2026"
+        },
+        {
+          "date": "2026-05-17",
+          "hcpExact": 0.3,
+          "source": "rfeg",
+          "label": "5ªPRUEBA LIGA INFANTIL 18 HOYOS"
+        },
+        {
+          "date": "2026-05-10",
+          "hcpExact": 0.6,
+          "source": "rfeg",
+          "label": "LIGUILLA INFANTIL PROVINCIAL (Club Zaudin Golf) 2026"
+        },
+        {
+          "date": "2026-05-01",
+          "hcpExact": 0.711,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub-16 Masculino 2026"
+        },
+        {
+          "date": "2026-04-19",
+          "hcpExact": 0.3,
+          "source": "rfeg",
+          "label": "LIGA PROVINCIAL INFANTIL (RCSG)"
+        },
+        {
+          "date": "2026-03-29",
+          "hcpExact": 0.2,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub 18 Masculino 2026"
+        },
+        {
+          "date": "2026-03-06",
+          "hcpExact": 0.711,
+          "source": "rfeg",
+          "label": "Puntuable Ranking Nacional Cadete Masculino"
+        },
+        {
+          "date": "2026-02-27",
+          "hcpExact": 0.711,
+          "source": "rfeg",
+          "label": "Puntuable Nacional Juvenil Masculino"
+        },
+        {
+          "date": "2026-02-15",
+          "hcpExact": 0.2,
+          "source": "rfeg",
+          "label": "Circuito Juvenil Zona W"
+        },
+        {
+          "date": "2025-09-04",
+          "hcpExact": -1.2,
+          "source": "rfeg",
+          "label": "Internacional de España Sub 18 Masculino 2025"
+        },
+        {
+          "date": "2025-05-02",
+          "hcpExact": 1.664,
+          "source": "rfeg",
+          "label": "Campeonato Nacional Individual de España Amateur Sub-16 Masculino"
+        },
+        {
+          "date": "2025-03-07",
+          "hcpExact": 1.5,
+          "source": "rfeg",
+          "label": "Puntuable Ranking Nacional Cadete Masculino 2025"
+        },
+        {
+          "date": "2024-08-29",
+          "hcpExact": 1,
+          "source": "rfeg",
+          "label": "Campeonato de España Interclubes Infantil 2024"
+        },
+        {
+          "date": "2024-06-25",
+          "hcpExact": 4.5,
+          "source": "rfeg",
+          "label": "Campeonato de España Infantil Masculino"
+        },
+        {
+          "date": "2023-08-30",
+          "hcpExact": 4.4,
+          "source": "rfeg",
+          "label": "Campeonato de España Interclubes Infantil 2023"
+        },
+        {
+          "date": "2023-03-16",
+          "hcpExact": 6.7,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub 18 Masculino 2023"
+        },
+        {
+          "date": "2022-06-28",
+          "hcpExact": 8.8,
+          "source": "rfeg",
+          "label": "Campeonato de España Alevín Masculino"
+        },
+        {
+          "date": "2021-07-06",
+          "hcpExact": 16.1,
+          "source": "rfeg",
+          "label": "Campeonato de España Alevín Masculino 2021"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|gonzalo guillen carmona|ES",
+          "fpg:anon|gonzalo guillen carmona|",
+          "rfeg:AM85914437",
+          "england:gonzalo guillen carmona|ES",
+          "egr:gonzalo guillen carmona|ES",
+          "dob:2010-04-22"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "rfeg",
+          "england",
+          "egr"
+        ]
+      },
+      "rfegOficial": {
+        "lic": "AM85914437",
+        "hcp": -1,
+        "hcpData": "2026-11-16",
+        "hcpClube": "REAL CLUB SEVILLA GOLF",
+        "hcpVia": "licenca"
+      }
+    },
+    {
+      "id": "xed2bff7f75",
+      "canonicalName": "Elias Almeling",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "DE",
+      "country": "DE",
+      "region": null,
+      "club": "Frankfurt",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|elias almeling|DE"
+          },
+          {
+            "sourceId": "gjgl",
+            "key": "Elias_Almeling"
+          },
+          {
+            "sourceId": "egr",
+            "key": "elias almeling|"
+          },
+          {
+            "sourceId": "egr",
+            "key": "elias almeling|DE"
+          },
+          {
+            "sourceId": "dgv",
+            "key": "dgv-dgv490001211877"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1276643"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "gjgl-european-spring-junior-2026-spain",
+        "gjgl-gjg-spanish-juniors-international-2026-spain",
+        "egr-egr12938",
+        "egr-egr12780",
+        "egr-egr12760",
+        "egr-egr11065",
+        "egr-egr11094",
+        "egr-egr10958",
+        "egr-egr9596",
+        "egr-egr11390",
+        "egr-egr12220",
+        "egr-egr11387",
+        "egr-egr12221",
+        "egr-egr12217",
+        "egr-egr11341",
+        "dgv-dgv_490002281617",
+        "dgv-dgv_490002401234",
+        "dgv-dgv_490002401280",
+        "dgv-dgv_490002518530",
+        "dgv-dgv_490002715694",
+        "dgv-dgv_490002871320",
+        "dgv-dgv_490002871328",
+        "dgv-dgv_490003047174",
+        "scottishgolf-57806"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-10-10",
+          "hcpExact": -1.4,
+          "source": "dgv",
+          "label": "DMM AK 16 Jungen im Golf- & Landclub Semlin am See 2026"
+        },
+        {
+          "date": "2026-10-10",
+          "hcpExact": -1.4,
+          "source": "entry-list",
+          "label": "DMM AK 16 Jungen — Rapazes (DGV, Startliste 10/10/2026)"
+        },
+        {
+          "date": "2026-09-04",
+          "hcpExact": -0.7,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 16 - Club zur Vahr"
+        },
+        {
+          "date": "2026-07-24",
+          "hcpExact": 0.4,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 16 - GC Schloss Westerholt"
+        },
+        {
+          "date": "2026-03-05",
+          "hcpExact": 1.4,
+          "source": "gjgl",
+          "label": "GJG Spanish Juniors International 2026"
+        },
+        {
+          "date": "2026-03-01",
+          "hcpExact": 1.4,
+          "source": "gjgl",
+          "label": "European Spring Junior 2026"
+        },
+        {
+          "date": "2025-07-11",
+          "hcpExact": 4.8,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 16 - GC Bad Salzuflen e.V."
+        },
+        {
+          "date": "2024-09-28",
+          "hcpExact": 5.7,
+          "source": "dgv",
+          "label": "DMM Jungen AK 14 im G&LC Holledau"
+        },
+        {
+          "date": "2024-09-06",
+          "hcpExact": 6.6,
+          "source": "dgv",
+          "label": "Deutsche Meisterschaft Jungen AK 14 - Westfälischer GC Gütersloh"
+        },
+        {
+          "date": "2024-07-26",
+          "hcpExact": 7.4,
+          "source": "dgv",
+          "label": "DM-Vorausscheid Jungen AK 14 - GC Schloss Westerholt"
+        },
+        {
+          "date": "2023-08-26",
+          "hcpExact": 12.6,
+          "source": "dgv",
+          "label": "DMM Jungen AK 14 im G&LG Schloß Moyland 2023"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|elias almeling|DE",
+          "gjgl:Elias_Almeling",
+          "egr:elias almeling|",
+          "egr:elias almeling|DE",
+          "dgv:dgv-dgv490001211877",
+          "scottishgolf:scottishgolf-sg1276643"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "gjgl",
+          "egr",
+          "dgv",
+          "scottishgolf"
+        ]
+      },
+      "birthYear": 2010,
+      "birthYearSource": "dgv-rangliste"
+    },
+    {
+      "id": "x0d2a2e4aee",
+      "canonicalName": "Adrien Serck",
+      "aliases": [],
+      "dob": "2010-05-03",
+      "sex": "M",
+      "nationality": "BE",
+      "country": "BE",
+      "region": null,
+      "club": "ROYAL LATEM GOLF CLUB ",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|adrien serck|"
+          },
+          {
+            "sourceId": "fig",
+            "key": "0c5ce9cc-b194-f111-8075-70a8a5a06624"
+          },
+          {
+            "sourceId": "england",
+            "key": "adrien serck|BE"
+          },
+          {
+            "sourceId": "faldo",
+            "key": "faldo-13063186692482043704"
+          },
+          {
+            "sourceId": "egr",
+            "key": "adrien serck|BE"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb40592524"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb42381979"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb42382062"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb43917472"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb44058257"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb47954715"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49070805"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb46347751"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49291392"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49315046"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "fig-9a2fa366-70ed-f011-8544-000d3abe6630",
+        "england-england_mcgregor-trophy-2026",
+        "faldo-faldo10_2026",
+        "egr-egr10437",
+        "egr-egr8836",
+        "egr-egr8830",
+        "egr-egr9910",
+        "egr-egr8822",
+        "egr-egr8816",
+        "egr-egr8812",
+        "egr-egr8810",
+        "egr-egr8567",
+        "egr-egr7978",
+        "egr-egr7972",
+        "egr-egr7976",
+        "egr-egr7962",
+        "egr-egr7957",
+        "egr-egr7944",
+        "egr-egr7719",
+        "egr-egr11731",
+        "egr-egr11761",
+        "egr-egr11758",
+        "egr-egr11756",
+        "egr-egr11735",
+        "egr-egr12210",
+        "rbgf-4841160",
+        "rbgf-4841323",
+        "rbgf-4841330",
+        "rbgf-4841337",
+        "rbgf-4841426",
+        "rbgf-5355079",
+        "rbgf-5355829",
+        "rbgf-5387007",
+        "rbgf-5765319",
+        "rbgf-5766682",
+        "wagr-271640"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-09-02",
+          "hcpExact": -2,
+          "source": "fig",
+          "label": "Campionato Internazionale D'Italia U16 - Trofeo Teodoro Soldati"
+        },
+        {
+          "date": "2026-08-04",
+          "hcpExact": -1,
+          "source": "rbgf",
+          "label": "National Juniors Championship"
+        },
+        {
+          "date": "2026-07-28",
+          "hcpExact": -0.9,
+          "source": "rbgf",
+          "label": "Junior Open Oudenaarde 54 Holes 18+9+9+18 (27-27)"
+        },
+        {
+          "date": "2026-07-20",
+          "hcpExact": -0.4,
+          "source": "rbgf",
+          "label": "Junior Open Arlon 54 Holes 18+9 + 9 +18"
+        },
+        {
+          "date": "2026-07-06",
+          "hcpExact": -0.3,
+          "source": "rbgf",
+          "label": "Junior Open Hainaut 54 Holes 27+27"
+        },
+        {
+          "date": "2026-04-08",
+          "hcpExact": 1.5,
+          "source": "rbgf",
+          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
+        },
+        {
+          "date": "2025-08-05",
+          "hcpExact": 0.4,
+          "source": "rbgf",
+          "label": "National Juniors Championship"
+        },
+        {
+          "date": "2025-07-28",
+          "hcpExact": 0.6,
+          "source": "rbgf",
+          "label": "Oudenaarde Junior Open 54 Holes 27+27"
+        },
+        {
+          "date": "2025-07-22",
+          "hcpExact": 0.5,
+          "source": "rbgf",
+          "label": "Durbuy Junior Open 54 Holes 27+27"
+        },
+        {
+          "date": "2025-07-07",
+          "hcpExact": 2.6,
+          "source": "rbgf",
+          "label": "Rigenée Junior Open"
+        },
+        {
+          "date": "2025-04-15",
+          "hcpExact": 3.4,
+          "source": "rbgf",
+          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|adrien serck|",
+          "fig:0c5ce9cc-b194-f111-8075-70a8a5a06624",
+          "england:adrien serck|BE",
+          "faldo:faldo-13063186692482043704",
+          "egr:adrien serck|BE",
+          "rbgf:rbgf-gb40592524",
+          "rbgf:rbgf-gb42381979",
+          "rbgf:rbgf-gb42382062",
+          "rbgf:rbgf-gb43917472",
+          "rbgf:rbgf-gb44058257",
+          "rbgf:rbgf-gb47954715",
+          "rbgf:rbgf-gb49070805",
+          "rbgf:rbgf-gb46347751",
+          "rbgf:rbgf-gb49291392",
+          "rbgf:rbgf-gb49315046",
+          "dob:2010-05-03"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "fig",
+          "england",
+          "faldo",
+          "egr",
+          "rbgf"
+        ]
+      }
+    },
+    {
+      "id": "x5b69e2323c",
+      "canonicalName": "Toby Cooper",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "Ringway",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|toby cooper|GB"
+          },
+          {
+            "sourceId": "wjgc",
+            "key": "toby cooper|"
+          },
+          {
+            "sourceId": "england",
+            "key": "toby cooper|GB"
+          },
+          {
+            "sourceId": "egr",
+            "key": "toby cooper|GB"
+          },
+          {
+            "sourceId": "ggcondados",
+            "key": "ggcondados-cheshire-12933169281570483118"
+          },
+          {
+            "sourceId": "ggcondados",
+            "key": "ggcondados-cheshire-12988322921196858138"
+          },
+          {
+            "sourceId": "ggcondados",
+            "key": "ggcondados-cheshire-12988116472789248535"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "wjgc-brjgt251_boys_12-13",
+        "england-england_reid-trophy-2025",
+        "egr-egr11694",
+        "egr-egr11371",
+        "ggcondados-cheshire_2026-07-30_157825",
+        "ggcondados-cheshire_2026-08-18_172160"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-08-18",
+          "hcpExact": 8,
+          "source": "hcp-jogo",
+          "label": "Condados ingleses — HCP de jogo"
+        },
+        {
+          "date": "2026-08-18",
+          "hcpExact": 4,
+          "source": "hcp-jogo",
+          "label": "Condados ingleses — HCP de jogo"
+        },
+        {
+          "date": "2026-07-30",
+          "hcpExact": 5,
+          "source": "hcp-jogo",
+          "label": "Condados ingleses — HCP de jogo"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|toby cooper|GB",
+          "wjgc:toby cooper|",
+          "england:toby cooper|GB",
+          "egr:toby cooper|GB",
+          "ggcondados:ggcondados-cheshire-12933169281570483118",
+          "ggcondados:ggcondados-cheshire-12988322921196858138",
+          "ggcondados:ggcondados-cheshire-12988116472789248535"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "wjgc",
+          "england",
+          "egr",
+          "ggcondados"
+        ]
+      }
+    },
+    {
+      "id": "r7706912557",
+      "canonicalName": "Diana Fraile Herrero",
+      "aliases": [],
+      "dob": "2010-09-27",
+      "sex": "F",
+      "nationality": "ES",
+      "country": "ES",
+      "region": null,
+      "club": "CAMPO DE GOLF DE SALAMANCA",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|diana fraile herrero|ES"
+          },
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|rfeg:7706912557"
+          },
+          {
+            "sourceId": "egr",
+            "key": "diana fraile herrero|ES"
+          }
+        ],
+        "rfeg": {
+          "lic": "7706912557",
+          "club": "CAMPO DE GOLF DE SALAMANCA",
+          "hcp": 0.8,
+          "hcpDate": "2026-10-04",
+          "catEdad": "Alevín",
+          "sex": "F",
+          "historicalLicenses": []
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "fpg-003-10652-20260819-all",
+        "rfeg-lgs162",
+        "rfeg-lgs199",
+        "rfeg-lgs213",
+        "rfeg-lgs235",
+        "rfeg-lgs254",
+        "rfeg-lgs266",
+        "rfeg-lgs281",
+        "rfeg-lgs292",
+        "rfeg-lgs309",
+        "rfeg-lgs353",
+        "rfeg-lgs359",
+        "rfeg-lgs367",
+        "rfeg-nc48167_infantil_f_sc",
+        "rfeg-nc48171_sub14_sc",
+        "rfeg-nc54236_infantil_f_sc",
+        "rfeg-nc54247_infantil_sc",
+        "rfeg-nc54254_alevín_hcp",
+        "rfeg-nc54283_sub16_f_sc",
+        "rfeg-nc54291_infantil_f_sc",
+        "rfeg-nc54388_sub16_f_sc",
+        "rfeg-nc59512_sub16",
+        "rfeg-nc59630_cadete_f_hcp",
+        "rfeg-nc63827_sub21_sc",
+        "rfeg-nc63831_cadete_sc",
+        "rfeg-nc63835_cadete_sc",
+        "rfeg-nc65942_sub21_sc",
+        "rfeg-nc67197_cadete_sc",
+        "rfeg-nc68062_sub16_f_sc",
+        "rfeg-nc73669_sub21_sc",
+        "egr-egr10140",
+        "egr-egr12265",
+        "egr-egr12256"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-10-04",
+          "hcpExact": 0.8,
+          "source": "rfeg",
+          "label": "CAMPEONATO JUVENIL DE LEON (Liguilla Sub21) (Valedera Ranking Sub14)"
+        },
+        {
+          "date": "2026-09-18",
+          "hcpExact": 0.5,
+          "source": "rfeg",
+          "label": "VI Copa Alianza Centro - WAGR"
+        },
+        {
+          "date": "2026-09-03",
+          "hcpExact": 0.6,
+          "source": "rfeg",
+          "label": "Campeonato de España de FFAA Sub 16 Femenino 2026"
+        },
+        {
+          "date": "2026-05-01",
+          "hcpExact": 1.402,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub-16 Femenino 2026"
+        },
+        {
+          "date": "2026-04-18",
+          "hcpExact": 1.2,
+          "source": "rfeg",
+          "label": "XXXVI CAMPEONATO JUVENIL  DE CyL 2026 (Valedero SACE)"
+        },
+        {
+          "date": "2026-03-19",
+          "hcpExact": 0.9,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub-18 Femenino"
+        },
+        {
+          "date": "2026-02-27",
+          "hcpExact": 3.178,
+          "source": "rfeg",
+          "label": "Puntuable Nacional Juvenil Femenino"
+        },
+        {
+          "date": "2025-11-30",
+          "hcpExact": 2.9,
+          "source": "rfeg",
+          "label": "II LIGUILLA SUB21 DE CASTILLA Y LEÓN - ENTREPINOS"
+        },
+        {
+          "date": "2025-11-08",
+          "hcpExact": 2.9,
+          "source": "rfeg",
+          "label": "Final Pequecircuito"
+        },
+        {
+          "date": "2025-10-04",
+          "hcpExact": 2.3,
+          "source": "rfeg",
+          "label": "II Pequecircuito"
+        },
+        {
+          "date": "2025-09-13",
+          "hcpExact": 2.3,
+          "source": "rfeg",
+          "label": "Campeonato Juvenil la Valmuza"
+        },
+        {
+          "date": "2025-09-06",
+          "hcpExact": 2.2,
+          "source": "rfeg",
+          "label": "I Pequecircuito"
+        },
+        {
+          "date": "2025-05-17",
+          "hcpExact": 2,
+          "source": "rfeg",
+          "label": "II PUNTUABLE ZONAL CASTILLA LEON EXTREMADURA"
+        },
+        {
+          "date": "2025-05-02",
+          "hcpExact": 3.947,
+          "source": "rfeg",
+          "label": "Campeonato Nacional Individual de España Amateur Sub-16 Femenino"
+        },
+        {
+          "date": "2025-03-13",
+          "hcpExact": 1.8,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub 18 Femenino 2025"
+        },
+        {
+          "date": "2024-10-19",
+          "hcpExact": 3.7,
+          "source": "rfeg",
+          "label": "Final del Pequecircuito"
+        },
+        {
+          "date": "2024-10-05",
+          "hcpExact": 3.6,
+          "source": "rfeg",
+          "label": "XXXIV Campeonato Juvenil de C y L"
+        },
+        {
+          "date": "2024-09-27",
+          "hcpExact": 3.6,
+          "source": "rfeg",
+          "label": "IV Copa Alianza Centro"
+        },
+        {
+          "date": "2024-06-25",
+          "hcpExact": 5.5,
+          "source": "rfeg",
+          "label": "Campeonato de España Infantil Femenino"
+        },
+        {
+          "date": "2024-06-15",
+          "hcpExact": 5.5,
+          "source": "rfeg",
+          "label": "Campeonato Interclubes Infantil, alevín y benjamín"
+        },
+        {
+          "date": "2024-06-01",
+          "hcpExact": 6.3,
+          "source": "rfeg",
+          "label": "II Puntuable Zonal CyL- Extremadura"
+        },
+        {
+          "date": "2024-04-26",
+          "hcpExact": 5.6,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub16 Femenino"
+        },
+        {
+          "date": "2024-04-05",
+          "hcpExact": 7,
+          "source": "rfeg",
+          "label": "I COPA ÁVILA AUTÉNTICA"
+        },
+        {
+          "date": "2024-02-09",
+          "hcpExact": 4.9,
+          "source": "rfeg",
+          "label": "Puntuable Nacional Juvenil Femenino"
+        },
+        {
+          "date": "2023-06-27",
+          "hcpExact": 7.3,
+          "source": "rfeg",
+          "label": "Campeonato de España Infantil Femenino"
+        },
+        {
+          "date": "2023-05-27",
+          "hcpExact": 4.4,
+          "source": "rfeg",
+          "label": "II Puntuable Zonal  CyL - Extremadura Golf"
+        },
+        {
+          "date": "2023-05-20",
+          "hcpExact": 4.8,
+          "source": "rfeg",
+          "label": "Campeonato Juvenil de Castilla y León"
+        },
+        {
+          "date": "2023-04-29",
+          "hcpExact": 11.2,
+          "source": "rfeg",
+          "label": "Campeonato de España Sub 16 Femenino 2023"
+        },
+        {
+          "date": "2022-06-28",
+          "hcpExact": 10.4,
+          "source": "rfeg",
+          "label": "Campeonato de España Alevín Femenino"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|diana fraile herrero|ES",
+          "fpg:anon|rfeg:7706912557",
+          "rfeg:7706912557",
+          "egr:diana fraile herrero|ES",
+          "dob:2010-09-27"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "rfeg",
+          "egr"
+        ]
+      },
+      "rfegOficial": {
+        "lic": "7706912557",
+        "hcp": -0.6,
+        "hcpData": "2026-11-08",
+        "hcpClube": "CAMPO DE GOLF DE SALAMANCA",
+        "hcpVia": "licenca"
+      }
+    },
+    {
+      "id": "x0a4b3d451f",
+      "canonicalName": "Findlay Nicol",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "Grantown-on-Spey Golf Club",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|findlay nicol|"
+          },
+          {
+            "sourceId": "egr",
+            "key": "findlay nicol|GB"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg870186"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg909071"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1287989"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "egr-egr12763",
+        "egr-egr11244",
+        "scottishgolf-37888",
+        "scottishgolf-37891",
+        "scottishgolf-57810"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|findlay nicol|",
+          "egr:findlay nicol|GB",
+          "scottishgolf:scottishgolf-sg870186",
+          "scottishgolf:scottishgolf-sg909071",
+          "scottishgolf:scottishgolf-sg1287989"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "egr",
+          "scottishgolf"
+        ]
+      }
+    },
+    {
+      "id": "x44dd9be5b3",
+      "canonicalName": "Lau Limpens",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "NL",
+      "country": "NL",
+      "region": null,
+      "club": "NED",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|lau limpens|"
+          },
+          {
+            "sourceId": "egr",
+            "key": "lau limpens|NL"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "egr-egr12540"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|lau limpens|",
+          "egr:lau limpens|NL"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "f59148",
+      "canonicalName": "Charles Farrow",
+      "aliases": [],
+      "dob": "2009-12-19",
+      "sex": null,
+      "nationality": "PT",
+      "country": "PT",
+      "region": null,
+      "club": "UK",
+      "sources": {
+        "fpg": {
+          "fed": "59148",
+          "club": "UK",
+          "hcpExact": 5.1,
+          "primary": false
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 5.1,
+          "source": "fpg",
+          "tcode": "10086",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U21 & U16"
+        },
+        {
+          "date": "2026-08-21",
+          "hcpExact": 10.7,
+          "source": "fpg",
+          "tcode": "10082",
+          "ccode": "962",
+          "label": "Paul McGinley Junior Cup 2026 - U18 & U16"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:59148",
+          "dob:2009-12-19"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "x1805b91588",
+      "canonicalName": "Benjamin Phillips",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": null,
+      "country": null,
+      "region": null,
+      "club": "ENG",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|benjamin phillips|"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10086-20261227-all",
+        "fpg-962-10067-20241227-all"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|benjamin phillips|"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "xe6ab1b305f",
+      "canonicalName": "Odhran Ridge",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "IE",
+      "country": "IE",
+      "region": null,
+      "club": "IRL",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|odhran ridge|IE"
+          },
+          {
+            "sourceId": "egr",
+            "key": "odhran ridge|IE"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10087-20261227-all",
+        "egr-egr11873",
+        "egr-egr11869"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|odhran ridge|IE",
+          "egr:odhran ridge|IE"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "x7f1e4d86e9",
+      "canonicalName": "Bobby Colgan",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "IE",
+      "country": "IE",
+      "region": null,
+      "club": "IRL",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|bobby colgan|IE"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10087-20261227-all"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|bobby colgan|IE"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "xc4bf0d6111",
+      "canonicalName": "Lucas Greveraas",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": null,
+      "country": null,
+      "region": null,
+      "club": "POR",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|lucas greveraas|"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10087-20261227-all"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|lucas greveraas|"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "f55398",
+      "canonicalName": "Cole Wall",
+      "aliases": [],
+      "dob": "2013-05-06",
+      "sex": null,
+      "nationality": "PT",
+      "country": "PT",
+      "region": null,
+      "club": "CAN",
+      "sources": {
+        "fpg": {
+          "fed": "55398",
+          "club": "CAN",
+          "hcpExact": 16.2,
+          "primary": false
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10087-20261227-all"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 16.2,
+          "source": "fpg",
+          "tcode": "10087",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U14"
+        },
+        {
+          "date": "2026-11-22",
+          "hcpExact": 22.5,
+          "source": "fpg",
+          "tcode": "11677",
+          "ccode": "095",
+          "label": "33rd VILA SOL JUNIOR COMP"
+        },
+        {
+          "date": "2026-10-11",
+          "hcpExact": 22.5,
+          "source": "fpg",
+          "tcode": "10307",
+          "ccode": "988",
+          "label": "Final Nacional do Drive Challenge"
+        },
+        {
+          "date": "2026-06-20",
+          "hcpExact": 25.5,
+          "source": "fpg",
+          "tcode": "11588",
+          "ccode": "095",
+          "label": "31st VILA SOL JUNIOR COMP."
+        },
+        {
+          "date": "2026-04-18",
+          "hcpExact": 26.3,
+          "source": "fpg",
+          "tcode": "11560",
+          "ccode": "095",
+          "label": "30th VILA SOL JUNIOR COMP"
+        },
+        {
+          "date": "2026-03-08",
+          "hcpExact": 28.8,
+          "source": "fpg",
+          "tcode": "11538",
+          "ccode": "095",
+          "label": "29th VILA SOL JUNIOR COMP"
+        },
+        {
+          "date": "2025-12-07",
+          "hcpExact": 30.2,
+          "source": "fpg",
+          "tcode": "11460",
+          "ccode": "095",
+          "label": "VILA SOL JNR CLUB CHAMPIONSHIP"
+        },
+        {
+          "date": "2025-11-30",
+          "hcpExact": 29.7,
+          "source": "fpg",
+          "tcode": "11421",
+          "ccode": "095",
+          "label": "28th VILA SOL JUNIOR COMP"
+        },
+        {
+          "date": "2025-10-11",
+          "hcpExact": 29.4,
+          "source": "fpg",
+          "tcode": "10262",
+          "ccode": "988",
+          "label": "Final Nacional Drive Challenge 2025"
+        },
+        {
+          "date": "2025-09-21",
+          "hcpExact": 29.6,
+          "source": "fpg",
+          "tcode": "11375",
+          "ccode": "095",
+          "label": "26th VILA SOL JUNIOR COMP"
+        },
+        {
+          "date": "2025-04-06",
+          "hcpExact": 32.1,
+          "source": "fpg",
+          "tcode": "11267",
+          "ccode": "095",
+          "label": "25th VILA SOL JUNIOR COMP - 9 HOLES"
+        },
+        {
+          "date": "2024-12-08",
+          "hcpExact": 32.4,
+          "source": "fpg",
+          "tcode": "11167",
+          "ccode": "095",
+          "label": " VILA SOL CLUB JUNIOR COMP - 9 HOLES"
+        },
+        {
+          "date": "2024-11-17",
+          "hcpExact": 33.9,
+          "source": "fpg",
+          "tcode": "11157",
+          "ccode": "095",
+          "label": "23rd VILA SOL MONTHLY COMP - 9 HOLES"
+        },
+        {
+          "date": "2024-08-06",
+          "hcpExact": 36,
+          "source": "fpg",
+          "tcode": "10678",
+          "ccode": "080",
+          "label": "Junior Open 9 Holes"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:55398",
+          "dob:2013-05-06"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "xc1f388ee45",
+      "canonicalName": "Tom Crowe",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "IE",
+      "country": "IE",
+      "region": null,
+      "club": "IRL",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|tom crowe|IE"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10087-20261227-all"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|tom crowe|IE"
+        ],
+        "mergedFromSources": [
+          "fpg"
+        ]
+      }
+    },
+    {
+      "id": "x67663634f6",
+      "canonicalName": "Brodie Landsburgh",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "SCO",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|brodie landsburgh|"
+          },
+          {
+            "sourceId": "egr",
+            "key": "brodie landsburgh|GB"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1376880"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "scottishgolf-57816"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|brodie landsburgh|",
+          "egr:brodie landsburgh|GB",
+          "scottishgolf:scottishgolf-sg1376880"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "egr",
+          "scottishgolf"
+        ]
+      }
+    },
+    {
+      "id": "xc231f966b7",
+      "canonicalName": "Erik Nasirov",
+      "aliases": [],
+      "dob": null,
+      "birthYear": 2014,
+      "birthYearSource": "fig",
+      "sex": "M",
+      "nationality": "IT",
+      "country": "IT",
+      "region": null,
+      "club": "Villa D'Este",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|erik nasirov|"
+          },
+          {
+            "sourceId": "fig",
+            "key": "b3e21a91-43ca-ed11-b596-000d3a2e48af"
+          },
+          {
+            "sourceId": "egr",
+            "key": "erik nasirov|IT"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "fig-40f94d41-2ff1-f011-8406-000d3a47a909",
+        "fig-62405a57-28fc-f011-8406-000d3a47a01a",
+        "fig-6c4d68a5-a10d-f111-8406-000d3a4c74e9"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-10-10",
+          "hcpExact": 18.1,
+          "source": "fig",
+          "label": "Trofeo \"Felice Colombo Academy\""
+        },
+        {
+          "date": "2026-04-25",
+          "hcpExact": 22.5,
+          "source": "fig",
+          "label": "Menaggio Legacy U16 Trophy"
+        },
+        {
+          "date": "2026-04-16",
+          "hcpExact": 22.6,
+          "source": "fig",
+          "label": "Milano Junior Trophy By Fabletics"
+        }
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|erik nasirov|",
+          "fig:b3e21a91-43ca-ed11-b596-000d3a2e48af",
+          "egr:erik nasirov|IT"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "fig",
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "rAM85984457",
+      "canonicalName": "Thiago Gonzalez Bernases",
+      "aliases": [
+        "Thiago González Bernases"
+      ],
+      "dob": "2016-01-12",
+      "sex": "M",
+      "nationality": "ES",
+      "country": "ES",
+      "region": null,
+      "club": "ESP",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|thiago gonzález bernases|ES"
+          }
+        ],
+        "rfeg": {
+          "lic": "AM85984457",
+          "club": "REAL CLUB SEVILLA GOLF",
+          "hcp": 11.3,
+          "hcpDate": "2026-12-20",
+          "catEdad": "Benjamín",
+          "sex": "M",
+          "historicalLicenses": []
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "rfeg-lgs329",
+        "rfeg-lgs384",
+        "rfeg-nc61070_benjamín_m_sc",
+        "rfeg-nc61089_benjamín_sc",
+        "rfeg-nc61094_sub12_m_sc",
+        "rfeg-nc61105_benjamín_m_sc",
+        "rfeg-nc61129_benjamín_m_sc",
+        "rfeg-nc61136_benjamín_m_sc",
+        "rfeg-nc61175_benjamín_m_sc",
+        "rfeg-nc61182_benjamín_m_sc",
+        "rfeg-nc61219_benjamín_sc",
+        "rfeg-nc61243_benjamín_m_sc",
+        "rfeg-nc65481_alevín_m_hcp",
+        "rfeg-nc66951_benjamín_sc",
+        "rfeg-nc68422_infantil_hcp",
+        "rfeg-nc68809_infantil_hcp",
+        "rfeg-nc69467_infantil_hcp",
+        "rfeg-nc70642_benjamín_sc",
+        "rfeg-nc70704_infantil_hcp",
+        "rfeg-nc71362_benjamín_sc",
+        "rfeg-nc71759_benjamín_sc",
+        "rfeg-nc72072_benjamín_sc",
+        "rfeg-nc73851_benjamín_sc",
+        "rfeg-nc74453_infantil",
+        "rfeg-nc75883_infantil_hcp",
+        "rfeg-nc76217_infantil_sc",
+        "rfeg-rfeg16194_benjamin_m"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-20",
+          "hcpExact": 11.3,
+          "source": "rfeg",
+          "label": "FINAL LIGA INFANTIL PROVINCIAL"
+        },
+        {
+          "date": "2026-12-13",
+          "hcpExact": 12.3,
+          "source": "rfeg",
+          "label": "FINAL LIGA INFANTIL 18 HOYOS"
+        },
+        {
+          "date": "2026-11-21",
+          "hcpExact": 12.5,
+          "source": "rfeg",
+          "label": "Circuito Benjamin Zona W"
+        },
+        {
+          "date": "2026-10-18",
+          "hcpExact": 13.6,
+          "source": "rfeg",
+          "label": "8ª PRUEBA LIGA INFANTIL 18 HOYOS"
+        },
+        {
+          "date": "2026-09-20",
+          "hcpExact": 14.5,
+          "source": "rfeg",
+          "label": "5ª PRUEBA LIGA PROVINCIAL INFANTIL"
+        },
+        {
+          "date": "2026-08-06",
+          "hcpExact": 16.2,
+          "source": "rfeg",
+          "label": "Campeonato de España Benjamín Masculino P&P"
+        },
+        {
+          "date": "2026-07-11",
+          "hcpExact": 16.7,
+          "source": "rfeg",
+          "label": "Campeonato de Andalucía Benjamín P&P"
+        },
+        {
+          "date": "2026-07-04",
+          "hcpExact": 16.3,
+          "source": "rfeg",
+          "label": "Campeonato Andalucía Benjamín"
+        },
+        {
+          "date": "2026-06-26",
+          "hcpExact": 17.7,
+          "source": "rfeg",
+          "label": "Campeonato de España Benjamín Masculino 2026"
+        },
+        {
+          "date": "2026-06-21",
+          "hcpExact": 16.2,
+          "source": "rfeg",
+          "label": "LIGUILLA INFANTIL PROVINCIAL (Club Zaudin Golf 21/06/26)"
+        },
+        {
+          "date": "2026-06-07",
+          "hcpExact": 16.2,
+          "source": "rfeg",
+          "label": "3ª PRUEBA LIGA PROVINCIAL INFANTIL"
+        },
+        {
+          "date": "2026-05-17",
+          "hcpExact": 17.5,
+          "source": "rfeg",
+          "label": "5ªPRUEBA LIGA INFANTIL 18 HOYOS"
+        },
+        {
+          "date": "2026-05-16",
+          "hcpExact": 17.5,
+          "source": "rfeg",
+          "label": "Circuito Benjamin Zona W"
+        },
+        {
+          "date": "2026-05-10",
+          "hcpExact": 17.5,
+          "source": "rfeg",
+          "label": "LIGUILLA INFANTIL PROVINCIAL (Club Zaudin Golf) 2026"
+        },
+        {
+          "date": "2026-05-02",
+          "hcpExact": 17.7,
+          "source": "rfeg",
+          "label": "Gran Premio Benjamín Playa Serena"
+        },
+        {
+          "date": "2026-04-12",
+          "hcpExact": 18.6,
+          "source": "rfeg",
+          "label": "Circuito Benjamín Zona W"
+        },
+        {
+          "date": "2026-03-29",
+          "hcpExact": 18.8,
+          "source": "rfeg",
+          "label": "TORNEO INFANTIL VILLANUEVA 9 HOYOS"
+        },
+        {
+          "date": "2026-03-08",
+          "hcpExact": 20.6,
+          "source": "rfeg",
+          "label": "LIGA INFANTIL 18 HOYOS 3ª PRUEBA"
+        },
+        {
+          "date": "2026-03-07",
+          "hcpExact": 20.6,
+          "source": "rfeg",
+          "label": "Puntuable Zonal Nacional (masculino)"
+        },
+        {
+          "date": "2026-03-01",
+          "hcpExact": 20.6,
+          "source": "rfeg",
+          "label": "Circuito Benjamin Zona W"
+        },
+        {
+          "date": "2026-02-22",
+          "hcpExact": 21.8,
+          "source": "rfeg",
+          "label": "LIGA INFANTIL 18 HOYOS 2ª PRUEBA"
+        },
+        {
+          "date": "2026-02-15",
+          "hcpExact": 21.8,
+          "source": "rfeg",
+          "label": "Circuito Benjamín Zona W"
+        },
+        {
+          "date": "2026-01-30",
+          "hcpExact": 23.4,
+          "source": "rfeg",
+          "label": "VIII Torneo y Final TEM2026 - C INFANTIL GROSS  BENJAMÍN Y ALEVÍN - Hcp Nacional  - 9 Hoyos"
+        },
+        {
+          "date": "2026-01-02",
+          "hcpExact": 23.4,
+          "source": "rfeg",
+          "label": "Torneo Reyes Magos Benjamín 2026"
+        },
+        {
+          "date": "2025-08-07",
+          "hcpExact": 23.7,
+          "source": "rfeg",
+          "label": "Campeonato de España Benjamín Masculino de Pitch & Putt 2025"
+        },
+        {
+          "date": "2024-08-08",
+          "hcpExact": 39.2,
+          "source": "rfeg",
+          "label": "Campeonato de España Benjamin Masculino de Pitch & Putt 2024"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|thiago gonzález bernases|ES",
+          "rfeg:AM85984457",
+          "dob:2016-01-12"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "rfeg"
+        ]
+      },
+      "rfegOficial": {
+        "lic": "AM85984457",
+        "hcp": 12.5,
+        "hcpData": "2026-11-16",
+        "hcpClube": "REAL CLUB SEVILLA GOLF",
+        "hcpVia": "licenca"
+      }
+    },
+    {
+      "id": "g536444358",
+      "canonicalName": "Sofia Leblond",
+      "aliases": [],
+      "dob": null,
+      "birthYear": 2016,
+      "birthYearSource": "ffgolf",
+      "sex": "F",
+      "nationality": "FR",
+      "country": "FR",
+      "region": "PARIS-ILE-DE-FRANCE",
+      "club": "FRA",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|sofia leblond|FR"
+          },
+          {
+            "sourceId": "egr",
+            "key": "sofia leblond|FR"
+          }
+        ],
+        "ffgolf": {
+          "lic": "536444358",
+          "club": "St Nom La Breteche",
+          "hcp": 9,
+          "hcpDate": "2026-10-28",
+          "region": "PARIS-ILE-DE-FRANCE",
+          "sex": "F",
+          "glfLic": "0037"
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "ffgolf-2601405026",
+        "ffgolf-2601405025",
+        "ffgolf-2601459090",
+        "ffgolf-2601437177",
+        "ffgolf-2601405023",
+        "ffgolf-2601405040",
+        "ffgolf-2601416848",
+        "ffgolf-2601405022",
+        "ffgolf-2501308499",
+        "ffgolf-2501350010",
+        "ffgolf-2501308493",
+        "ffgolf-2501310510",
+        "ffgolf-2401280249"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-01",
+          "hcpExact": 6.2,
+          "source": "ffg-merite",
+          "label": "Mérite Jeunes 12/2026"
+        },
+        {
+          "date": "2026-10-28",
+          "hcpExact": 9,
+          "source": "ffg",
+          "tcode": "2601405026",
+          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
+        },
+        {
+          "date": "2026-08-27",
+          "hcpExact": 9.7,
+          "source": "ffg",
+          "tcode": "2601405025",
+          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 4"
+        },
+        {
+          "date": "2026-07-20",
+          "hcpExact": 11.5,
+          "source": "ffg",
+          "tcode": "2601459090",
+          "label": "CFJ 2026 - U12 Filles"
+        },
+        {
+          "date": "2026-05-16",
+          "hcpExact": 12.8,
+          "source": "ffg",
+          "tcode": "2601437177",
+          "label": "Qualification CFJ 2 - U12 Filles Ligue Paris Ile-de-France 2026"
+        },
+        {
+          "date": "2026-04-29",
+          "hcpExact": 13.9,
+          "source": "ffg",
+          "tcode": "2601405023",
+          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 2"
+        },
+        {
+          "date": "2026-04-22",
+          "hcpExact": 13.9,
+          "source": "ffg",
+          "tcode": "2601405040",
+          "label": "Qualification CFJ 1 - U12 Ligue Paris Ile-de-France 2026"
+        },
+        {
+          "date": "2026-04-04",
+          "hcpExact": 14.8,
+          "source": "ffg",
+          "tcode": "2601416848",
+          "label": "Grand Prix Jeunes de Léry-Poses 2026"
+        },
+        {
+          "date": "2026-03-21",
+          "hcpExact": 14.8,
+          "source": "ffg",
+          "tcode": "2601405022",
+          "label": "Grand Prix Jeunes du Prieuré"
+        },
+        {
+          "date": "2025-10-29",
+          "hcpExact": 15,
+          "source": "ffg",
+          "tcode": "2501308499",
+          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
+        },
+        {
+          "date": "2025-07-12",
+          "hcpExact": 16.9,
+          "source": "ffg",
+          "tcode": "2501350010",
+          "label": "Promotion A U16 Filles"
+        },
+        {
+          "date": "2025-03-29",
+          "hcpExact": 19.8,
+          "source": "ffg",
+          "tcode": "2501308493",
+          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 1"
+        },
+        {
+          "date": "2025-02-18",
+          "hcpExact": 20.8,
+          "source": "ffg",
+          "tcode": "2501310510",
+          "label": "Grand Prix Jeunes de la Ligue PACA"
+        },
+        {
+          "date": "2024-10-30",
+          "hcpExact": 21,
+          "source": "ffg",
+          "tcode": "2401280249",
+          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:anon|sofia leblond|FR",
+          "ffgolf:536444358",
+          "egr:sofia leblond|FR"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "ffgolf",
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "xd1571d81e7",
+      "canonicalName": "Ralfs Sokolovs",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "LU",
+      "country": "LU",
+      "region": null,
+      "club": "LUX",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|ralfs sokolovs|"
+          },
+          {
+            "sourceId": "egr",
+            "key": "ralfs sokolovs|LU"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "egr-egr12856"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|ralfs sokolovs|",
+          "egr:ralfs sokolovs|LU"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "egr"
+        ]
+      }
+    },
+    {
+      "id": "xc90db606af",
+      "canonicalName": "Mira Pasura",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "GB",
+      "country": "GB",
+      "region": null,
+      "club": "UK",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "fpg-anon",
+            "key": "anon|mira pasura|GB"
+          },
+          {
+            "sourceId": "wjgc",
+            "key": "mira pasura|"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2173568093"
+          },
+          {
+            "sourceId": "egr",
+            "key": "mira pasura|GB"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1376921"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "wjgc-brjgt251_girls_8-9",
+        "doral-ftm_doral_2025",
+        "egr-egr12646",
+        "egr-egr11816",
+        "egr-egr9988",
+        "scottishgolf-57816"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "fpg:anon|mira pasura|GB",
+          "wjgc:mira pasura|",
+          "doral:doral-2173568093",
+          "egr:mira pasura|GB",
+          "scottishgolf:scottishgolf-sg1376921"
+        ],
+        "mergedFromSources": [
+          "fpg",
+          "wjgc",
+          "doral",
+          "egr",
+          "scottishgolf"
+        ]
+      }
+    },
+    {
+      "id": "f48045",
+      "canonicalName": "Marta Mendes",
+      "aliases": [],
+      "dob": "2014-02-25",
+      "sex": null,
+      "nationality": "PT",
+      "country": "PT",
+      "region": null,
+      "club": "POR",
+      "sources": {
+        "fpg": {
+          "fed": "48045",
+          "club": "POR",
+          "hcpExact": 22,
+          "primary": false
+        }
+      },
+      "tournamentIds": [
+        "fpg-962-10088-20261227-all",
+        "fpg-962-10070-20241228-all",
+        "fpg-000-10773-20240624-sub_10",
+        "fpg-988-10255-20250627-sub_12",
+        "fpg-000-10942-20260430-sub_12"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 22,
+          "source": "fpg",
+          "tcode": "10088",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2026 - U12"
+        },
+        {
+          "date": "2026-06-20",
+          "hcpExact": 29.2,
+          "source": "fpg",
+          "tcode": "11065",
+          "ccode": "107",
+          "label": "3º Ranking CityKids - AMARELO TOUR"
+        },
+        {
+          "date": "2026-06-06",
+          "hcpExact": 29.2,
+          "source": "fpg",
+          "tcode": "11060",
+          "ccode": "107",
+          "label": "4º Ranking CityKids - AMARELO TOUR"
+        },
+        {
+          "date": "2026-04-30",
+          "hcpExact": 30.5,
+          "source": "fpg",
+          "tcode": "10942",
+          "ccode": "000",
+          "label": "Campeonato Nacional de Jovens Sub 12 S"
+        },
+        {
+          "date": "2026-01-17",
+          "hcpExact": 30.7,
+          "source": "fpg",
+          "tcode": "10651",
+          "ccode": "022",
+          "label": "8ª Taça Amadeu da Cunha Ferreira"
+        },
+        {
+          "date": "2026-01-10",
+          "hcpExact": 31.5,
+          "source": "fpg",
+          "tcode": "11007",
+          "ccode": "107",
+          "label": "1º Ranking CityKids - AMARELO TOUR"
+        },
+        {
+          "date": "2025-11-09",
+          "hcpExact": 32.3,
+          "source": "fpg",
+          "tcode": "10139",
+          "ccode": "910",
+          "label": "Norte Golfe _ Sub-10 e Sub-12"
+        },
+        {
+          "date": "2025-08-01",
+          "hcpExact": 35.1,
+          "source": "fpg",
+          "tcode": "10634",
+          "ccode": "022",
+          "label": "8º Estela Friday Cup 2025"
+        },
+        {
+          "date": "2025-06-27",
+          "hcpExact": 35.4,
+          "source": "fpg",
+          "tcode": "10255",
+          "ccode": "988",
+          "label": "Campeonato Nacional de Jovens Sub 12 S"
+        },
+        {
+          "date": "2025-06-18",
+          "hcpExact": 36.3,
+          "source": "fpg",
+          "tcode": "10962",
+          "ccode": "107",
+          "label": "Torneio Estágio Tour 1ªS."
+        },
+        {
+          "date": "2025-06-08",
+          "hcpExact": 36.4,
+          "source": "fpg",
+          "tcode": "10191",
+          "ccode": "987",
+          "label": "5º Torneio Challenge Norte - Qtº da Barca Sub 12"
+        },
+        {
+          "date": "2025-01-18",
+          "hcpExact": 41.6,
+          "source": "fpg",
+          "tcode": "10600",
+          "ccode": "022",
+          "label": "Taça Amadeu da Cunha Ferreira 2025"
+        },
+        {
+          "date": "2024-12-28",
+          "hcpExact": 42.8,
+          "source": "fpg",
+          "tcode": "10070",
+          "ccode": "962",
+          "label": "Quinta do Lago Junior Open 2024 - U10"
+        },
+        {
+          "date": "2024-11-16",
+          "hcpExact": 43.4,
+          "source": "fpg",
+          "tcode": "10581",
+          "ccode": "022",
+          "label": "Taça Bernardino Leite Faria 2024"
+        },
+        {
+          "date": "2024-10-26",
+          "hcpExact": 47,
+          "source": "fpg",
+          "tcode": "10588",
+          "ccode": "022",
+          "label": "XXXV Torneio de Aniversário Estela Golf Club"
+        },
+        {
+          "date": "2024-06-24",
+          "hcpExact": 49.8,
+          "source": "fpg",
+          "tcode": "10773",
+          "ccode": "000",
+          "label": "Campeonato Nacional Sub 10 - 2024 - Raparigas"
+        },
+        {
+          "date": "2024-06-01",
+          "hcpExact": 50.5,
+          "source": "fpg",
+          "tcode": "10849",
+          "ccode": "107",
+          "label": "6º Ranking CityKids - VERMELHO TOUR"
+        },
+        {
+          "date": "2022-07-10",
+          "hcpExact": 54,
+          "source": "fpg",
+          "tcode": "10107",
+          "ccode": "910",
+          "label": "Camp Norte Jovens 2022 - Sub10"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "fpg:48045",
+          "dob:2014-02-25"
         ],
         "mergedFromSources": [
           "fpg"
@@ -690295,6 +693641,14 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 1.5,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
+        {
           "date": "2026-11-22",
           "hcpExact": 1.5,
           "source": "fpg",
@@ -691519,6 +694873,14 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 4.7,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
+        {
           "date": "2025-11-10",
           "hcpExact": 3.7,
           "source": "fpg",
@@ -692279,6 +695641,14 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 9.5,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
+        {
           "date": "2026-10-03",
           "hcpExact": 9.7,
           "source": "fpg",
@@ -692632,6 +696002,14 @@
         "fpg-000-10849-20250828-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 2.3,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
         {
           "date": "2026-09-12",
           "hcpExact": 2.1,
@@ -695218,124 +698596,6 @@
       }
     },
     {
-      "id": "xcf218f32d6",
-      "canonicalName": "Dan Rowley",
-      "aliases": [
-        "Dan (wales) Rowley"
-      ],
-      "dob": null,
-      "sex": "M",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "Creigiau",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|dan rowley|"
-          },
-          {
-            "sourceId": "fig",
-            "key": "576eaaaa-6a35-f011-8c4e-000d3a27003c"
-          },
-          {
-            "sourceId": "england",
-            "key": "dan rowley|GB"
-          },
-          {
-            "sourceId": "gjgl",
-            "key": "Dan_Rowley"
-          },
-          {
-            "sourceId": "egr",
-            "key": "dan (wales) rowley|GB"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg201885"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1276589"
-          },
-          {
-            "sourceId": "irlanda",
-            "key": "irlanda-12375532042270570661"
-          },
-          {
-            "sourceId": "irlanda",
-            "key": "irlanda-11952123301406472362"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "fpg-962-10067-20241227-all",
-        "fig-25dce1c1-73ce-ef11-b8e8-6045bd98046e",
-        "england-england_carris-trophy-2026",
-        "england-england_mcgregor-trophy-2025",
-        "england-england_mcgregor-trophy-2026",
-        "england-england_reid-trophy-2024",
-        "gjgl-gjg-season-kickoff-2026-spain",
-        "egr-egr12621",
-        "egr-egr12877",
-        "egr-egr11587",
-        "egr-egr11868",
-        "egr-egr11807",
-        "egr-egr11115",
-        "egr-egr11111",
-        "egr-egr11311",
-        "egr-egr10915",
-        "egr-egr9445",
-        "egr-egr9393",
-        "egr-egr9441",
-        "egr-egr11394",
-        "egr-egr12613",
-        "egr-egr12652",
-        "scottishgolf-5176",
-        "scottishgolf-57806",
-        "irlanda-irl-10676473230400714827_2025",
-        "irlanda-irl-11137877364686485735_2025"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-01-02",
-          "hcpExact": -1.2,
-          "source": "gjgl",
-          "label": "GJG Season Kickoff 2026"
-        },
-        {
-          "date": "2025-08-28",
-          "hcpExact": 0.8,
-          "source": "fig",
-          "label": "Campionato Internazionale D'Italia U16 - Trofeo Teodoro Soldati"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "fpg:anon|dan rowley|",
-          "fig:576eaaaa-6a35-f011-8c4e-000d3a27003c",
-          "england:dan rowley|GB",
-          "gjgl:Dan_Rowley",
-          "egr:dan (wales) rowley|GB",
-          "scottishgolf:scottishgolf-sg201885",
-          "scottishgolf:scottishgolf-sg1276589",
-          "irlanda:irlanda-12375532042270570661",
-          "irlanda:irlanda-11952123301406472362"
-        ],
-        "mergedFromSources": [
-          "fpg",
-          "fig",
-          "england",
-          "gjgl",
-          "egr",
-          "scottishgolf",
-          "irlanda"
-        ]
-      }
-    },
-    {
       "id": "x63fcdd1c6c",
       "canonicalName": "Tom Ellerker",
       "aliases": [],
@@ -695666,37 +698926,6 @@
       }
     },
     {
-      "id": "x1805b91588",
-      "canonicalName": "Benjamin Phillips",
-      "aliases": [],
-      "dob": null,
-      "sex": null,
-      "nationality": null,
-      "country": null,
-      "region": null,
-      "club": "ENG",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|benjamin phillips|"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "fpg-962-10067-20241227-all"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fpg:anon|benjamin phillips|"
-        ],
-        "mergedFromSources": [
-          "fpg"
-        ]
-      }
-    },
-    {
       "id": "gE73262725",
       "canonicalName": "Ischa Wichman",
       "aliases": [],
@@ -696016,179 +699245,6 @@
         "confidence": "strong",
         "evidence": [
           "fpg:anon|cameron shiells|GB"
-        ],
-        "mergedFromSources": [
-          "fpg"
-        ]
-      }
-    },
-    {
-      "id": "f48045",
-      "canonicalName": "Marta Mendes",
-      "aliases": [],
-      "dob": "2014-02-25",
-      "sex": null,
-      "nationality": "PT",
-      "country": "PT",
-      "region": null,
-      "club": "POR",
-      "sources": {
-        "fpg": {
-          "fed": "48045",
-          "club": "POR",
-          "hcpExact": 42.8,
-          "primary": false
-        }
-      },
-      "tournamentIds": [
-        "fpg-962-10070-20241228-all",
-        "fpg-000-10773-20240624-sub_10",
-        "fpg-988-10255-20250627-sub_12",
-        "fpg-000-10942-20260430-sub_12"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-06-20",
-          "hcpExact": 29.2,
-          "source": "fpg",
-          "tcode": "11065",
-          "ccode": "107",
-          "label": "3º Ranking CityKids - AMARELO TOUR"
-        },
-        {
-          "date": "2026-06-06",
-          "hcpExact": 29.2,
-          "source": "fpg",
-          "tcode": "11060",
-          "ccode": "107",
-          "label": "4º Ranking CityKids - AMARELO TOUR"
-        },
-        {
-          "date": "2026-04-30",
-          "hcpExact": 30.5,
-          "source": "fpg",
-          "tcode": "10942",
-          "ccode": "000",
-          "label": "Campeonato Nacional de Jovens Sub 12 S"
-        },
-        {
-          "date": "2026-01-17",
-          "hcpExact": 30.7,
-          "source": "fpg",
-          "tcode": "10651",
-          "ccode": "022",
-          "label": "8ª Taça Amadeu da Cunha Ferreira"
-        },
-        {
-          "date": "2026-01-10",
-          "hcpExact": 31.5,
-          "source": "fpg",
-          "tcode": "11007",
-          "ccode": "107",
-          "label": "1º Ranking CityKids - AMARELO TOUR"
-        },
-        {
-          "date": "2025-11-09",
-          "hcpExact": 32.3,
-          "source": "fpg",
-          "tcode": "10139",
-          "ccode": "910",
-          "label": "Norte Golfe _ Sub-10 e Sub-12"
-        },
-        {
-          "date": "2025-08-01",
-          "hcpExact": 35.1,
-          "source": "fpg",
-          "tcode": "10634",
-          "ccode": "022",
-          "label": "8º Estela Friday Cup 2025"
-        },
-        {
-          "date": "2025-06-27",
-          "hcpExact": 35.4,
-          "source": "fpg",
-          "tcode": "10255",
-          "ccode": "988",
-          "label": "Campeonato Nacional de Jovens Sub 12 S"
-        },
-        {
-          "date": "2025-06-18",
-          "hcpExact": 36.3,
-          "source": "fpg",
-          "tcode": "10962",
-          "ccode": "107",
-          "label": "Torneio Estágio Tour 1ªS."
-        },
-        {
-          "date": "2025-06-08",
-          "hcpExact": 36.4,
-          "source": "fpg",
-          "tcode": "10191",
-          "ccode": "987",
-          "label": "5º Torneio Challenge Norte - Qtº da Barca Sub 12"
-        },
-        {
-          "date": "2025-01-18",
-          "hcpExact": 41.6,
-          "source": "fpg",
-          "tcode": "10600",
-          "ccode": "022",
-          "label": "Taça Amadeu da Cunha Ferreira 2025"
-        },
-        {
-          "date": "2024-12-28",
-          "hcpExact": 42.8,
-          "source": "fpg",
-          "tcode": "10070",
-          "ccode": "962",
-          "label": "Quinta do Lago Junior Open 2024 - U10"
-        },
-        {
-          "date": "2024-11-16",
-          "hcpExact": 43.4,
-          "source": "fpg",
-          "tcode": "10581",
-          "ccode": "022",
-          "label": "Taça Bernardino Leite Faria 2024"
-        },
-        {
-          "date": "2024-10-26",
-          "hcpExact": 47,
-          "source": "fpg",
-          "tcode": "10588",
-          "ccode": "022",
-          "label": "XXXV Torneio de Aniversário Estela Golf Club"
-        },
-        {
-          "date": "2024-06-24",
-          "hcpExact": 49.8,
-          "source": "fpg",
-          "tcode": "10773",
-          "ccode": "000",
-          "label": "Campeonato Nacional Sub 10 - 2024 - Raparigas"
-        },
-        {
-          "date": "2024-06-01",
-          "hcpExact": 50.5,
-          "source": "fpg",
-          "tcode": "10849",
-          "ccode": "107",
-          "label": "6º Ranking CityKids - VERMELHO TOUR"
-        },
-        {
-          "date": "2022-07-10",
-          "hcpExact": 54,
-          "source": "fpg",
-          "tcode": "10107",
-          "ccode": "910",
-          "label": "Camp Norte Jovens 2022 - Sub10"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fpg:48045",
-          "dob:2014-02-25"
         ],
         "mergedFromSources": [
           "fpg"
@@ -701714,152 +704770,6 @@
           "eym",
           "egr",
           "scottishgolf"
-        ]
-      }
-    },
-    {
-      "id": "gE72881586",
-      "canonicalName": "Audrey Lam",
-      "aliases": [
-        "Audrey Wen Zhen Lam",
-        "Audrey LAM"
-      ],
-      "dob": "2007-12-17",
-      "sex": "F",
-      "nationality": "BE",
-      "country": "BE",
-      "region": null,
-      "club": "BELGIUM",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|audrey lam|"
-          },
-          {
-            "sourceId": "fig",
-            "key": "d20f8c12-8a58-ef11-bfe3-6045bd8ee2fa"
-          },
-          {
-            "sourceId": "eym",
-            "key": "eym-gb34271222"
-          },
-          {
-            "sourceId": "egr",
-            "key": "audrey lam|BE"
-          },
-          {
-            "sourceId": "dgv",
-            "key": "dgv-dgvAudrey Lam"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb44262011"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb44264147"
-          }
-        ],
-        "ffgolf": {
-          "lic": "E72881586",
-          "club": "BELGIUM",
-          "hcp": -2,
-          "hcpDate": "2024-03-28",
-          "region": null,
-          "sex": "F",
-          "glfLic": "0000"
-        }
-      },
-      "tournamentIds": [
-        "fpg-000-10853-20250129-all",
-        "ffgolf-2401175042",
-        "fig-7a80ef55-50b4-ee11-a569-0022488aa2bc",
-        "eym-eym_2023",
-        "egr-egr10400",
-        "egr-egr8831",
-        "egr-egr9046",
-        "egr-egr7519",
-        "egr-egr7339",
-        "egr-egr7520",
-        "egr-egr6412",
-        "egr-egr6408",
-        "egr-egr6403",
-        "egr-egr6418",
-        "egr-egr6387",
-        "egr-egr6383",
-        "egr-egr5316",
-        "egr-egr5314",
-        "egr-egr5308",
-        "egr-egr5293",
-        "egr-egr11765",
-        "egr-egr11748",
-        "egr-egr11764",
-        "egr-egr11736",
-        "dgv-dgv_490002394181",
-        "rbgf-4841337",
-        "rbgf-4841426"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2025-08-05",
-          "hcpExact": -4.5,
-          "source": "rbgf",
-          "label": "National Juniors Championship"
-        },
-        {
-          "date": "2025-07-28",
-          "hcpExact": -3.9,
-          "source": "rbgf",
-          "label": "Oudenaarde Junior Open 54 Holes 27+27"
-        },
-        {
-          "date": "2024-08-29",
-          "hcpExact": -3.8,
-          "source": "fig",
-          "label": "Campionato Internazionale D'Italia U18"
-        },
-        {
-          "date": "2024-05-30",
-          "hcpExact": -3.4,
-          "source": "dgv",
-          "label": "20. German International Amateur Championship Girls 2024 - GC Hardenberg"
-        },
-        {
-          "date": "2024-03-28",
-          "hcpExact": -2,
-          "source": "ffg",
-          "tcode": "2401175042",
-          "label": "French International Lady Juniors' Amate"
-        },
-        {
-          "date": "2023-07-27",
-          "hcpExact": -1.6,
-          "source": "eym",
-          "label": "European Young Masters"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fpg:anon|audrey lam|",
-          "ffgolf:E72881586",
-          "fig:d20f8c12-8a58-ef11-bfe3-6045bd8ee2fa",
-          "eym:eym-gb34271222",
-          "egr:audrey lam|BE",
-          "dgv:dgv-dgvAudrey Lam",
-          "rbgf:rbgf-gb44262011",
-          "rbgf:rbgf-gb44264147",
-          "dob:2007-12-17"
-        ],
-        "mergedFromSources": [
-          "fpg",
-          "ffgolf",
-          "fig",
-          "eym",
-          "egr",
-          "dgv",
-          "rbgf"
         ]
       }
     },
@@ -713665,6 +716575,14 @@
       ],
       "hcpHistory": [
         {
+          "date": "2026-12-27",
+          "hcpExact": 0,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
+        {
           "date": "2026-03-06",
           "hcpExact": 0,
           "source": "fpg",
@@ -713892,6 +716810,14 @@
         "fpg-912-10210-20250723-all"
       ],
       "hcpHistory": [
+        {
+          "date": "2026-12-27",
+          "hcpExact": 0,
+          "source": "fpg",
+          "tcode": "10567",
+          "ccode": "029",
+          "label": "Torneio Jackpot de Natal Melinho"
+        },
         {
           "date": "2026-06-11",
           "hcpExact": 0,
@@ -736696,207 +739622,6 @@
       }
     },
     {
-      "id": "rAM85914437",
-      "canonicalName": "Gonzalo Guillen Carmona",
-      "aliases": [],
-      "dob": "2010-04-22",
-      "sex": "M",
-      "nationality": "ES",
-      "country": "ES",
-      "region": null,
-      "club": "Internacional",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|gonzalo guillen carmona|"
-          },
-          {
-            "sourceId": "england",
-            "key": "gonzalo guillen carmona|ES"
-          },
-          {
-            "sourceId": "egr",
-            "key": "gonzalo guillen carmona|ES"
-          }
-        ],
-        "rfeg": {
-          "lic": "AM85914437",
-          "club": "REAL CLUB SEVILLA GOLF",
-          "hcp": -1.5,
-          "hcpDate": "2026-09-02",
-          "catEdad": "Infantil",
-          "sex": "M",
-          "historicalLicenses": []
-        }
-      },
-      "tournamentIds": [
-        "fpg-003-10564-20250819-all",
-        "rfeg-lgs106",
-        "rfeg-lgs163",
-        "rfeg-lgs267",
-        "rfeg-lgs293",
-        "rfeg-lgs299",
-        "rfeg-lgs308",
-        "rfeg-lgs333",
-        "rfeg-lgs354",
-        "rfeg-lgs357",
-        "rfeg-lgs366",
-        "rfeg-lgs388",
-        "rfeg-nc61073_cadete_m_sc",
-        "rfeg-nc61104_cadete_m_sc",
-        "rfeg-nc61193_sub16_m_sc",
-        "rfeg-nc70061_infantil_sc",
-        "rfeg-nc70642_cadete_sc",
-        "rfeg-nc70704_infantil_hcp",
-        "rfeg-nc71759_cadete_sc",
-        "rfeg-nc73851_cadete_sc",
-        "rfeg-nc76217_infantil_sc",
-        "england-england_mcgregor-trophy-2026",
-        "egr-egr12251",
-        "egr-egr7314",
-        "egr-egr11644",
-        "egr-egr11648",
-        "egr-egr12259",
-        "egr-egr11819",
-        "egr-egr12257",
-        "egr-egr11470"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-09-02",
-          "hcpExact": -1.5,
-          "source": "rfeg",
-          "label": "Spanish International U-18 Mens Championship 2026"
-        },
-        {
-          "date": "2026-05-17",
-          "hcpExact": 0.3,
-          "source": "rfeg",
-          "label": "5ªPRUEBA LIGA INFANTIL 18 HOYOS"
-        },
-        {
-          "date": "2026-05-10",
-          "hcpExact": 0.6,
-          "source": "rfeg",
-          "label": "LIGUILLA INFANTIL PROVINCIAL (Club Zaudin Golf) 2026"
-        },
-        {
-          "date": "2026-05-01",
-          "hcpExact": 0.711,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub-16 Masculino 2026"
-        },
-        {
-          "date": "2026-04-19",
-          "hcpExact": 0.3,
-          "source": "rfeg",
-          "label": "LIGA PROVINCIAL INFANTIL (RCSG)"
-        },
-        {
-          "date": "2026-03-29",
-          "hcpExact": 0.2,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub 18 Masculino 2026"
-        },
-        {
-          "date": "2026-03-06",
-          "hcpExact": 0.711,
-          "source": "rfeg",
-          "label": "Puntuable Ranking Nacional Cadete Masculino"
-        },
-        {
-          "date": "2026-02-27",
-          "hcpExact": 0.711,
-          "source": "rfeg",
-          "label": "Puntuable Nacional Juvenil Masculino"
-        },
-        {
-          "date": "2026-02-15",
-          "hcpExact": 0.2,
-          "source": "rfeg",
-          "label": "Circuito Juvenil Zona W"
-        },
-        {
-          "date": "2025-09-04",
-          "hcpExact": -1.2,
-          "source": "rfeg",
-          "label": "Internacional de España Sub 18 Masculino 2025"
-        },
-        {
-          "date": "2025-05-02",
-          "hcpExact": 1.664,
-          "source": "rfeg",
-          "label": "Campeonato Nacional Individual de España Amateur Sub-16 Masculino"
-        },
-        {
-          "date": "2025-03-07",
-          "hcpExact": 1.5,
-          "source": "rfeg",
-          "label": "Puntuable Ranking Nacional Cadete Masculino 2025"
-        },
-        {
-          "date": "2024-08-29",
-          "hcpExact": 1,
-          "source": "rfeg",
-          "label": "Campeonato de España Interclubes Infantil 2024"
-        },
-        {
-          "date": "2024-06-25",
-          "hcpExact": 4.5,
-          "source": "rfeg",
-          "label": "Campeonato de España Infantil Masculino"
-        },
-        {
-          "date": "2023-08-30",
-          "hcpExact": 4.4,
-          "source": "rfeg",
-          "label": "Campeonato de España Interclubes Infantil 2023"
-        },
-        {
-          "date": "2023-03-16",
-          "hcpExact": 6.7,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub 18 Masculino 2023"
-        },
-        {
-          "date": "2022-06-28",
-          "hcpExact": 8.8,
-          "source": "rfeg",
-          "label": "Campeonato de España Alevín Masculino"
-        },
-        {
-          "date": "2021-07-06",
-          "hcpExact": 16.1,
-          "source": "rfeg",
-          "label": "Campeonato de España Alevín Masculino 2021"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fpg:anon|gonzalo guillen carmona|",
-          "rfeg:AM85914437",
-          "england:gonzalo guillen carmona|ES",
-          "egr:gonzalo guillen carmona|ES",
-          "dob:2010-04-22"
-        ],
-        "mergedFromSources": [
-          "fpg",
-          "rfeg",
-          "england",
-          "egr"
-        ]
-      },
-      "rfegOficial": {
-        "lic": "AM85914437",
-        "hcp": -1,
-        "hcpData": "2026-11-16",
-        "hcpClube": "REAL CLUB SEVILLA GOLF",
-        "hcpVia": "licenca"
-      }
-    },
-    {
       "id": "f29713",
       "canonicalName": "Henrique Oliveira Barros",
       "aliases": [],
@@ -737648,270 +740373,6 @@
         "mergedFromSources": [
           "fpg"
         ]
-      }
-    },
-    {
-      "id": "r7706912557",
-      "canonicalName": "Diana Fraile Herrero",
-      "aliases": [],
-      "dob": "2010-09-27",
-      "sex": "F",
-      "nationality": "ES",
-      "country": "ES",
-      "region": null,
-      "club": "CAMPO DE GOLF DE SALAMANCA",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fpg-anon",
-            "key": "anon|rfeg:7706912557"
-          },
-          {
-            "sourceId": "egr",
-            "key": "diana fraile herrero|ES"
-          }
-        ],
-        "rfeg": {
-          "lic": "7706912557",
-          "club": "CAMPO DE GOLF DE SALAMANCA",
-          "hcp": 0.8,
-          "hcpDate": "2026-10-04",
-          "catEdad": "Alevín",
-          "sex": "F",
-          "historicalLicenses": []
-        }
-      },
-      "tournamentIds": [
-        "fpg-003-10652-20260819-all",
-        "rfeg-lgs162",
-        "rfeg-lgs199",
-        "rfeg-lgs213",
-        "rfeg-lgs235",
-        "rfeg-lgs254",
-        "rfeg-lgs266",
-        "rfeg-lgs281",
-        "rfeg-lgs292",
-        "rfeg-lgs309",
-        "rfeg-lgs353",
-        "rfeg-lgs359",
-        "rfeg-lgs367",
-        "rfeg-nc48167_infantil_f_sc",
-        "rfeg-nc48171_sub14_sc",
-        "rfeg-nc54236_infantil_f_sc",
-        "rfeg-nc54247_infantil_sc",
-        "rfeg-nc54254_alevín_hcp",
-        "rfeg-nc54283_sub16_f_sc",
-        "rfeg-nc54291_infantil_f_sc",
-        "rfeg-nc54388_sub16_f_sc",
-        "rfeg-nc59512_sub16",
-        "rfeg-nc59630_cadete_f_hcp",
-        "rfeg-nc63827_sub21_sc",
-        "rfeg-nc63831_cadete_sc",
-        "rfeg-nc63835_cadete_sc",
-        "rfeg-nc65942_sub21_sc",
-        "rfeg-nc67197_cadete_sc",
-        "rfeg-nc68062_sub16_f_sc",
-        "rfeg-nc73669_sub21_sc",
-        "egr-egr10140",
-        "egr-egr12265",
-        "egr-egr12256"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-10-04",
-          "hcpExact": 0.8,
-          "source": "rfeg",
-          "label": "CAMPEONATO JUVENIL DE LEON (Liguilla Sub21) (Valedera Ranking Sub14)"
-        },
-        {
-          "date": "2026-09-18",
-          "hcpExact": 0.5,
-          "source": "rfeg",
-          "label": "VI Copa Alianza Centro - WAGR"
-        },
-        {
-          "date": "2026-09-03",
-          "hcpExact": 0.6,
-          "source": "rfeg",
-          "label": "Campeonato de España de FFAA Sub 16 Femenino 2026"
-        },
-        {
-          "date": "2026-05-01",
-          "hcpExact": 1.402,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub-16 Femenino 2026"
-        },
-        {
-          "date": "2026-04-18",
-          "hcpExact": 1.2,
-          "source": "rfeg",
-          "label": "XXXVI CAMPEONATO JUVENIL  DE CyL 2026 (Valedero SACE)"
-        },
-        {
-          "date": "2026-03-19",
-          "hcpExact": 0.9,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub-18 Femenino"
-        },
-        {
-          "date": "2026-02-27",
-          "hcpExact": 3.178,
-          "source": "rfeg",
-          "label": "Puntuable Nacional Juvenil Femenino"
-        },
-        {
-          "date": "2025-11-30",
-          "hcpExact": 2.9,
-          "source": "rfeg",
-          "label": "II LIGUILLA SUB21 DE CASTILLA Y LEÓN - ENTREPINOS"
-        },
-        {
-          "date": "2025-11-08",
-          "hcpExact": 2.9,
-          "source": "rfeg",
-          "label": "Final Pequecircuito"
-        },
-        {
-          "date": "2025-10-04",
-          "hcpExact": 2.3,
-          "source": "rfeg",
-          "label": "II Pequecircuito"
-        },
-        {
-          "date": "2025-09-13",
-          "hcpExact": 2.3,
-          "source": "rfeg",
-          "label": "Campeonato Juvenil la Valmuza"
-        },
-        {
-          "date": "2025-09-06",
-          "hcpExact": 2.2,
-          "source": "rfeg",
-          "label": "I Pequecircuito"
-        },
-        {
-          "date": "2025-05-17",
-          "hcpExact": 2,
-          "source": "rfeg",
-          "label": "II PUNTUABLE ZONAL CASTILLA LEON EXTREMADURA"
-        },
-        {
-          "date": "2025-05-02",
-          "hcpExact": 3.947,
-          "source": "rfeg",
-          "label": "Campeonato Nacional Individual de España Amateur Sub-16 Femenino"
-        },
-        {
-          "date": "2025-03-13",
-          "hcpExact": 1.8,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub 18 Femenino 2025"
-        },
-        {
-          "date": "2024-10-19",
-          "hcpExact": 3.7,
-          "source": "rfeg",
-          "label": "Final del Pequecircuito"
-        },
-        {
-          "date": "2024-10-05",
-          "hcpExact": 3.6,
-          "source": "rfeg",
-          "label": "XXXIV Campeonato Juvenil de C y L"
-        },
-        {
-          "date": "2024-09-27",
-          "hcpExact": 3.6,
-          "source": "rfeg",
-          "label": "IV Copa Alianza Centro"
-        },
-        {
-          "date": "2024-06-25",
-          "hcpExact": 5.5,
-          "source": "rfeg",
-          "label": "Campeonato de España Infantil Femenino"
-        },
-        {
-          "date": "2024-06-15",
-          "hcpExact": 5.5,
-          "source": "rfeg",
-          "label": "Campeonato Interclubes Infantil, alevín y benjamín"
-        },
-        {
-          "date": "2024-06-01",
-          "hcpExact": 6.3,
-          "source": "rfeg",
-          "label": "II Puntuable Zonal CyL- Extremadura"
-        },
-        {
-          "date": "2024-04-26",
-          "hcpExact": 5.6,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub16 Femenino"
-        },
-        {
-          "date": "2024-04-05",
-          "hcpExact": 7,
-          "source": "rfeg",
-          "label": "I COPA ÁVILA AUTÉNTICA"
-        },
-        {
-          "date": "2024-02-09",
-          "hcpExact": 4.9,
-          "source": "rfeg",
-          "label": "Puntuable Nacional Juvenil Femenino"
-        },
-        {
-          "date": "2023-06-27",
-          "hcpExact": 7.3,
-          "source": "rfeg",
-          "label": "Campeonato de España Infantil Femenino"
-        },
-        {
-          "date": "2023-05-27",
-          "hcpExact": 4.4,
-          "source": "rfeg",
-          "label": "II Puntuable Zonal  CyL - Extremadura Golf"
-        },
-        {
-          "date": "2023-05-20",
-          "hcpExact": 4.8,
-          "source": "rfeg",
-          "label": "Campeonato Juvenil de Castilla y León"
-        },
-        {
-          "date": "2023-04-29",
-          "hcpExact": 11.2,
-          "source": "rfeg",
-          "label": "Campeonato de España Sub 16 Femenino 2023"
-        },
-        {
-          "date": "2022-06-28",
-          "hcpExact": 10.4,
-          "source": "rfeg",
-          "label": "Campeonato de España Alevín Femenino"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fpg:anon|rfeg:7706912557",
-          "rfeg:7706912557",
-          "egr:diana fraile herrero|ES",
-          "dob:2010-09-27"
-        ],
-        "mergedFromSources": [
-          "fpg",
-          "rfeg",
-          "egr"
-        ]
-      },
-      "rfegOficial": {
-        "lic": "7706912557",
-        "hcp": -0.6,
-        "hcpData": "2026-11-08",
-        "hcpClube": "CAMPO DE GOLF DE SALAMANCA",
-        "hcpVia": "licenca"
       }
     },
     {
@@ -909537,232 +911998,6 @@
         "hcp": 13.1,
         "hcpData": "2026-11-02",
         "hcpClube": "CLUB DE GOLF LUGO S.A.",
-        "hcpVia": "licenca"
-      }
-    },
-    {
-      "id": "rAM85984457",
-      "canonicalName": "Thiago Gonzalez Bernases",
-      "aliases": [],
-      "dob": "2016-01-12",
-      "sex": "M",
-      "nationality": "ES",
-      "country": "ES",
-      "region": null,
-      "club": "REAL CLUB SEVILLA GOLF",
-      "sources": {
-        "rfeg": {
-          "lic": "AM85984457",
-          "club": "REAL CLUB SEVILLA GOLF",
-          "hcp": 11.3,
-          "hcpDate": "2026-12-20",
-          "catEdad": "Benjamín",
-          "sex": "M",
-          "historicalLicenses": []
-        }
-      },
-      "tournamentIds": [
-        "rfeg-lgs329",
-        "rfeg-lgs384",
-        "rfeg-nc61070_benjamín_m_sc",
-        "rfeg-nc61089_benjamín_sc",
-        "rfeg-nc61094_sub12_m_sc",
-        "rfeg-nc61105_benjamín_m_sc",
-        "rfeg-nc61129_benjamín_m_sc",
-        "rfeg-nc61136_benjamín_m_sc",
-        "rfeg-nc61175_benjamín_m_sc",
-        "rfeg-nc61182_benjamín_m_sc",
-        "rfeg-nc61219_benjamín_sc",
-        "rfeg-nc61243_benjamín_m_sc",
-        "rfeg-nc65481_alevín_m_hcp",
-        "rfeg-nc66951_benjamín_sc",
-        "rfeg-nc68422_infantil_hcp",
-        "rfeg-nc68809_infantil_hcp",
-        "rfeg-nc69467_infantil_hcp",
-        "rfeg-nc70642_benjamín_sc",
-        "rfeg-nc70704_infantil_hcp",
-        "rfeg-nc71362_benjamín_sc",
-        "rfeg-nc71759_benjamín_sc",
-        "rfeg-nc72072_benjamín_sc",
-        "rfeg-nc73851_benjamín_sc",
-        "rfeg-nc74453_infantil",
-        "rfeg-nc75883_infantil_hcp",
-        "rfeg-nc76217_infantil_sc",
-        "rfeg-rfeg16194_benjamin_m"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-12-20",
-          "hcpExact": 11.3,
-          "source": "rfeg",
-          "label": "FINAL LIGA INFANTIL PROVINCIAL"
-        },
-        {
-          "date": "2026-12-13",
-          "hcpExact": 12.3,
-          "source": "rfeg",
-          "label": "FINAL LIGA INFANTIL 18 HOYOS"
-        },
-        {
-          "date": "2026-11-21",
-          "hcpExact": 12.5,
-          "source": "rfeg",
-          "label": "Circuito Benjamin Zona W"
-        },
-        {
-          "date": "2026-10-18",
-          "hcpExact": 13.6,
-          "source": "rfeg",
-          "label": "8ª PRUEBA LIGA INFANTIL 18 HOYOS"
-        },
-        {
-          "date": "2026-09-20",
-          "hcpExact": 14.5,
-          "source": "rfeg",
-          "label": "5ª PRUEBA LIGA PROVINCIAL INFANTIL"
-        },
-        {
-          "date": "2026-08-06",
-          "hcpExact": 16.2,
-          "source": "rfeg",
-          "label": "Campeonato de España Benjamín Masculino P&P"
-        },
-        {
-          "date": "2026-07-11",
-          "hcpExact": 16.7,
-          "source": "rfeg",
-          "label": "Campeonato de Andalucía Benjamín P&P"
-        },
-        {
-          "date": "2026-07-04",
-          "hcpExact": 16.3,
-          "source": "rfeg",
-          "label": "Campeonato Andalucía Benjamín"
-        },
-        {
-          "date": "2026-06-26",
-          "hcpExact": 17.7,
-          "source": "rfeg",
-          "label": "Campeonato de España Benjamín Masculino 2026"
-        },
-        {
-          "date": "2026-06-21",
-          "hcpExact": 16.2,
-          "source": "rfeg",
-          "label": "LIGUILLA INFANTIL PROVINCIAL (Club Zaudin Golf 21/06/26)"
-        },
-        {
-          "date": "2026-06-07",
-          "hcpExact": 16.2,
-          "source": "rfeg",
-          "label": "3ª PRUEBA LIGA PROVINCIAL INFANTIL"
-        },
-        {
-          "date": "2026-05-17",
-          "hcpExact": 17.5,
-          "source": "rfeg",
-          "label": "5ªPRUEBA LIGA INFANTIL 18 HOYOS"
-        },
-        {
-          "date": "2026-05-16",
-          "hcpExact": 17.5,
-          "source": "rfeg",
-          "label": "Circuito Benjamin Zona W"
-        },
-        {
-          "date": "2026-05-10",
-          "hcpExact": 17.5,
-          "source": "rfeg",
-          "label": "LIGUILLA INFANTIL PROVINCIAL (Club Zaudin Golf) 2026"
-        },
-        {
-          "date": "2026-05-02",
-          "hcpExact": 17.7,
-          "source": "rfeg",
-          "label": "Gran Premio Benjamín Playa Serena"
-        },
-        {
-          "date": "2026-04-12",
-          "hcpExact": 18.6,
-          "source": "rfeg",
-          "label": "Circuito Benjamín Zona W"
-        },
-        {
-          "date": "2026-03-29",
-          "hcpExact": 18.8,
-          "source": "rfeg",
-          "label": "TORNEO INFANTIL VILLANUEVA 9 HOYOS"
-        },
-        {
-          "date": "2026-03-08",
-          "hcpExact": 20.6,
-          "source": "rfeg",
-          "label": "LIGA INFANTIL 18 HOYOS 3ª PRUEBA"
-        },
-        {
-          "date": "2026-03-07",
-          "hcpExact": 20.6,
-          "source": "rfeg",
-          "label": "Puntuable Zonal Nacional (masculino)"
-        },
-        {
-          "date": "2026-03-01",
-          "hcpExact": 20.6,
-          "source": "rfeg",
-          "label": "Circuito Benjamin Zona W"
-        },
-        {
-          "date": "2026-02-22",
-          "hcpExact": 21.8,
-          "source": "rfeg",
-          "label": "LIGA INFANTIL 18 HOYOS 2ª PRUEBA"
-        },
-        {
-          "date": "2026-02-15",
-          "hcpExact": 21.8,
-          "source": "rfeg",
-          "label": "Circuito Benjamín Zona W"
-        },
-        {
-          "date": "2026-01-30",
-          "hcpExact": 23.4,
-          "source": "rfeg",
-          "label": "VIII Torneo y Final TEM2026 - C INFANTIL GROSS  BENJAMÍN Y ALEVÍN - Hcp Nacional  - 9 Hoyos"
-        },
-        {
-          "date": "2026-01-02",
-          "hcpExact": 23.4,
-          "source": "rfeg",
-          "label": "Torneo Reyes Magos Benjamín 2026"
-        },
-        {
-          "date": "2025-08-07",
-          "hcpExact": 23.7,
-          "source": "rfeg",
-          "label": "Campeonato de España Benjamín Masculino de Pitch & Putt 2025"
-        },
-        {
-          "date": "2024-08-08",
-          "hcpExact": 39.2,
-          "source": "rfeg",
-          "label": "Campeonato de España Benjamin Masculino de Pitch & Putt 2024"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "rfeg:AM85984457",
-          "dob:2016-01-12"
-        ],
-        "mergedFromSources": [
-          "rfeg"
-        ]
-      },
-      "rfegOficial": {
-        "lic": "AM85984457",
-        "hcp": 12.5,
-        "hcpData": "2026-11-16",
-        "hcpClube": "REAL CLUB SEVILLA GOLF",
         "hcpVia": "licenca"
       }
     },
@@ -1516373,347 +1518608,6 @@
       }
     },
     {
-      "id": "g003777373",
-      "canonicalName": "Chloe Lam",
-      "aliases": [
-        "Chloé Lam"
-      ],
-      "dob": "2012-12-11",
-      "sex": "F",
-      "nationality": "BE",
-      "country": "BE",
-      "region": "HAUTS-DE-FRANCE",
-      "club": "ROYAL G. C. DU HAINAUT ",
-      "sources": {
-        "ffgolf": {
-          "lic": "003777373",
-          "club": "ROYAL G. C. DU HAINAUT ",
-          "hcp": -2.7,
-          "hcpDate": "2026-09-22",
-          "region": "HAUTS-DE-FRANCE",
-          "sex": "F",
-          "glfLic": "2128",
-          "historicalLicenses": [
-            {
-              "lic": "E90895720",
-              "club": " ",
-              "note": "ficha dupla junta pela prova (agregador)"
-            },
-            {
-              "lic": "E86126057",
-              "club": " ",
-              "note": "ficha dupla junta pela prova (agregador)"
-            }
-          ]
-        },
-        "_secondary": [
-          {
-            "sourceId": "england",
-            "key": "chloé lam|BE"
-          },
-          {
-            "sourceId": "evianjc",
-            "key": "evianjc-12019711027852653201"
-          },
-          {
-            "sourceId": "evianjc",
-            "key": "evianjc-13095632676268847973"
-          },
-          {
-            "sourceId": "faldo",
-            "key": "faldo-13063187287838330821"
-          },
-          {
-            "sourceId": "avtrophy",
-            "key": "avtrophy-gb42024342"
-          },
-          {
-            "sourceId": "egtc",
-            "key": "egtc-gb48738105"
-          },
-          {
-            "sourceId": "eym",
-            "key": "eym-gb44170503"
-          },
-          {
-            "sourceId": "eym",
-            "key": "eym-gb49107271"
-          },
-          {
-            "sourceId": "egr",
-            "key": "chloe lam|BE"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb43945318"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb45169106"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb41017951"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb41017893"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb43175115"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb44015176"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb46712651"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49094799"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49291413"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "ffgolf-2501325914",
-        "ffgolf-2401269024",
-        "ffgolf-2401223064",
-        "ffgolf-2401203435",
-        "ffgolf-2401170538",
-        "ffgolf-2301093633",
-        "ffgolf-2301066695",
-        "ffgolf-2301024243",
-        "england-england_english-girls-u16-u14-2025_div2",
-        "evianjc-evianjc_2025",
-        "evianjc-evianjc_2026",
-        "faldo-faldo10_2026",
-        "avtrophy-avtrophy_2025",
-        "egtc-egtc_2026",
-        "eym-eym_2025",
-        "eym-eym_2026",
-        "egr-egr11775",
-        "egr-egr8839",
-        "egr-egr8821",
-        "egr-egr8811",
-        "egr-egr8807",
-        "egr-egr7958",
-        "egr-egr11762",
-        "egr-egr11748",
-        "egr-egr11732",
-        "egr-egr11736",
-        "egr-egr12126",
-        "egr-egr11842",
-        "egr-egr11755",
-        "rbgf-4841032",
-        "rbgf-4841036",
-        "rbgf-4841040",
-        "rbgf-4841165",
-        "rbgf-4841323",
-        "rbgf-4841426",
-        "rbgf-5354672",
-        "rbgf-5355829",
-        "rbgf-5765319",
-        "ffgolf-2601424402"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-09-22",
-          "hcpExact": -2.7,
-          "source": "evianjc",
-          "label": "The Amundi Evian Juniors Cup"
-        },
-        {
-          "date": "2026-08-04",
-          "hcpExact": -1.4,
-          "source": "rbgf",
-          "label": "National Juniors Championship"
-        },
-        {
-          "date": "2026-07-28",
-          "hcpExact": -1.6,
-          "source": "rbgf",
-          "label": "Junior Open Oudenaarde 54 Holes 18+9+9+18 (27-27)"
-        },
-        {
-          "date": "2026-07-23",
-          "hcpExact": -1.6,
-          "source": "eym",
-          "label": "European Young Masters"
-        },
-        {
-          "date": "2026-07-07",
-          "hcpExact": -0.9,
-          "source": "egtc",
-          "label": "European Girls' Team Championship"
-        },
-        {
-          "date": "2026-04-28",
-          "hcpExact": 0.9,
-          "source": "rbgf",
-          "label": "Junior Open Wallonie - Vlaanderen 54 Holes 27+27"
-        },
-        {
-          "date": "2025-09-16",
-          "hcpExact": 2.6,
-          "source": "evianjc",
-          "label": "The Amundi Evian Juniors Cup"
-        },
-        {
-          "date": "2025-09-13",
-          "hcpExact": 1.2,
-          "source": "rbgf",
-          "label": "Final Junior U12 & U14"
-        },
-        {
-          "date": "2025-08-05",
-          "hcpExact": 2.6,
-          "source": "rbgf",
-          "label": "National Juniors Championship"
-        },
-        {
-          "date": "2025-07-24",
-          "hcpExact": 2.6,
-          "source": "eym",
-          "label": "European Young Masters"
-        },
-        {
-          "date": "2025-07-11",
-          "hcpExact": 2.2,
-          "source": "rbgf",
-          "label": "Junior U12 & U14"
-        },
-        {
-          "date": "2025-07-07",
-          "hcpExact": 2.4,
-          "source": "rbgf",
-          "label": "Rigenée Junior Open"
-        },
-        {
-          "date": "2025-07-03",
-          "hcpExact": 2.4,
-          "source": "avtrophy",
-          "label": "Belgian International Golf Championship U14 — Albert Vermeiren Trophy"
-        },
-        {
-          "date": "2025-05-17",
-          "hcpExact": 2.9,
-          "source": "rbgf",
-          "label": "Junior U12 & U14 36 holes"
-        },
-        {
-          "date": "2025-05-05",
-          "hcpExact": 4.2,
-          "source": "rbgf",
-          "label": "Junior Open Wallonie - Vlaanderen 54 Holes 27+27"
-        },
-        {
-          "date": "2025-04-03",
-          "hcpExact": 5.7,
-          "source": "ffg",
-          "tcode": "2501325914",
-          "label": "Internationaux de France U14 Filles"
-        },
-        {
-          "date": "2024-10-29",
-          "hcpExact": 4.8,
-          "source": "ffg",
-          "tcode": "2401269024",
-          "label": "GRAND PRIX JEUNES LE TOUQUET U12 FORÊT"
-        },
-        {
-          "date": "2024-08-24",
-          "hcpExact": 4.4,
-          "source": "ffg",
-          "tcode": "2401223064",
-          "label": "Grand Prix Jeunes de la Ligue - Hardelot"
-        },
-        {
-          "date": "2024-06-15",
-          "hcpExact": 5.7,
-          "source": "ffg",
-          "tcode": "2401203435",
-          "label": "Grand Prix Jeunes de Thumeries"
-        },
-        {
-          "date": "2024-03-16",
-          "hcpExact": 6.3,
-          "source": "ffg",
-          "tcode": "2401170538",
-          "label": "GRAND PRIX JEUNES 2024"
-        },
-        {
-          "date": "2023-10-30",
-          "hcpExact": 8.6,
-          "source": "ffg",
-          "tcode": "2301093633",
-          "label": "GRAND PRIX JEUNES LE TOUQUET U12 FORÊT"
-        },
-        {
-          "date": "2023-08-26",
-          "hcpExact": 9.3,
-          "source": "ffg",
-          "tcode": "2301066695",
-          "label": "Grand prix Jeunes d'Hardelot"
-        },
-        {
-          "date": "2023-06-17",
-          "hcpExact": 9,
-          "source": "ffg",
-          "tcode": "2301024243",
-          "label": "Grand Prix Jeunes de Thumeries-Moncheaux"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "ffgolf:003777373",
-          "england:chloé lam|BE",
-          "evianjc:evianjc-12019711027852653201",
-          "evianjc:evianjc-13095632676268847973",
-          "faldo:faldo-13063187287838330821",
-          "avtrophy:avtrophy-gb42024342",
-          "egtc:egtc-gb48738105",
-          "eym:eym-gb44170503",
-          "eym:eym-gb49107271",
-          "egr:chloe lam|BE",
-          "rbgf:rbgf-gb43945318",
-          "rbgf:rbgf-gb45169106",
-          "rbgf:rbgf-gb41017951",
-          "rbgf:rbgf-gb41017893",
-          "rbgf:rbgf-gb43175115",
-          "rbgf:rbgf-gb44015176",
-          "rbgf:rbgf-gb46712651",
-          "rbgf:rbgf-gb49094799",
-          "rbgf:rbgf-gb49291413",
-          "dob:2012-12-11",
-          "ffgolf:E90895720",
-          "ffgolf:E86126057"
-        ],
-        "mergedFromSources": [
-          "ffgolf",
-          "england",
-          "evianjc",
-          "faldo",
-          "avtrophy",
-          "egtc",
-          "eym",
-          "egr",
-          "rbgf"
-        ],
-        "fichasJuntas": [
-          "gE90895720",
-          "gE86126057"
-        ]
-      }
-    },
-    {
       "id": "g042006305",
       "canonicalName": "Salomé Braud",
       "aliases": [],
@@ -1521594,161 +1523488,6 @@
         ],
         "mergedFromSources": [
           "ffgolf"
-        ]
-      }
-    },
-    {
-      "id": "g536444358",
-      "canonicalName": "Sofia Leblond",
-      "aliases": [],
-      "dob": null,
-      "birthYear": 2016,
-      "birthYearSource": "ffgolf",
-      "sex": "F",
-      "nationality": "FR",
-      "country": "FR",
-      "region": "PARIS-ILE-DE-FRANCE",
-      "club": "St Nom La Breteche",
-      "sources": {
-        "ffgolf": {
-          "lic": "536444358",
-          "club": "St Nom La Breteche",
-          "hcp": 9,
-          "hcpDate": "2026-10-28",
-          "region": "PARIS-ILE-DE-FRANCE",
-          "sex": "F",
-          "glfLic": "0037"
-        },
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "sofia leblond|FR"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "ffgolf-2601405026",
-        "ffgolf-2601405025",
-        "ffgolf-2601459090",
-        "ffgolf-2601437177",
-        "ffgolf-2601405023",
-        "ffgolf-2601405040",
-        "ffgolf-2601416848",
-        "ffgolf-2601405022",
-        "ffgolf-2501308499",
-        "ffgolf-2501350010",
-        "ffgolf-2501308493",
-        "ffgolf-2501310510",
-        "ffgolf-2401280249"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-12-01",
-          "hcpExact": 6.2,
-          "source": "ffg-merite",
-          "label": "Mérite Jeunes 12/2026"
-        },
-        {
-          "date": "2026-10-28",
-          "hcpExact": 9,
-          "source": "ffg",
-          "tcode": "2601405026",
-          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
-        },
-        {
-          "date": "2026-08-27",
-          "hcpExact": 9.7,
-          "source": "ffg",
-          "tcode": "2601405025",
-          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 4"
-        },
-        {
-          "date": "2026-07-20",
-          "hcpExact": 11.5,
-          "source": "ffg",
-          "tcode": "2601459090",
-          "label": "CFJ 2026 - U12 Filles"
-        },
-        {
-          "date": "2026-05-16",
-          "hcpExact": 12.8,
-          "source": "ffg",
-          "tcode": "2601437177",
-          "label": "Qualification CFJ 2 - U12 Filles Ligue Paris Ile-de-France 2026"
-        },
-        {
-          "date": "2026-04-29",
-          "hcpExact": 13.9,
-          "source": "ffg",
-          "tcode": "2601405023",
-          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 2"
-        },
-        {
-          "date": "2026-04-22",
-          "hcpExact": 13.9,
-          "source": "ffg",
-          "tcode": "2601405040",
-          "label": "Qualification CFJ 1 - U12 Ligue Paris Ile-de-France 2026"
-        },
-        {
-          "date": "2026-04-04",
-          "hcpExact": 14.8,
-          "source": "ffg",
-          "tcode": "2601416848",
-          "label": "Grand Prix Jeunes de Léry-Poses 2026"
-        },
-        {
-          "date": "2026-03-21",
-          "hcpExact": 14.8,
-          "source": "ffg",
-          "tcode": "2601405022",
-          "label": "Grand Prix Jeunes du Prieuré"
-        },
-        {
-          "date": "2025-10-29",
-          "hcpExact": 15,
-          "source": "ffg",
-          "tcode": "2501308499",
-          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
-        },
-        {
-          "date": "2025-07-12",
-          "hcpExact": 16.9,
-          "source": "ffg",
-          "tcode": "2501350010",
-          "label": "Promotion A U16 Filles"
-        },
-        {
-          "date": "2025-03-29",
-          "hcpExact": 19.8,
-          "source": "ffg",
-          "tcode": "2501308493",
-          "label": "Grand Prix Jeunes de la Ligue Paris Ile-de-France 1"
-        },
-        {
-          "date": "2025-02-18",
-          "hcpExact": 20.8,
-          "source": "ffg",
-          "tcode": "2501310510",
-          "label": "Grand Prix Jeunes de la Ligue PACA"
-        },
-        {
-          "date": "2024-10-30",
-          "hcpExact": 21,
-          "source": "ffg",
-          "tcode": "2401280249",
-          "label": "Grand Prix Jeunes U12 de la Ligue Paris Ile-de-France 5"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "ffgolf:536444358",
-          "egr:sofia leblond|FR"
-        ],
-        "mergedFromSources": [
-          "ffgolf",
-          "egr"
         ]
       }
     },
@@ -1849868,67 +1851607,6 @@
       }
     },
     {
-      "id": "xc231f966b7",
-      "canonicalName": "Erik Nasirov",
-      "aliases": [],
-      "dob": null,
-      "birthYear": 2014,
-      "birthYearSource": "fig",
-      "sex": "M",
-      "nationality": "IT",
-      "country": "IT",
-      "region": null,
-      "club": "Villa D'Este",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fig",
-            "key": "b3e21a91-43ca-ed11-b596-000d3a2e48af"
-          },
-          {
-            "sourceId": "egr",
-            "key": "erik nasirov|IT"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "fig-40f94d41-2ff1-f011-8406-000d3a47a909",
-        "fig-62405a57-28fc-f011-8406-000d3a47a01a",
-        "fig-6c4d68a5-a10d-f111-8406-000d3a4c74e9"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-10-10",
-          "hcpExact": 18.1,
-          "source": "fig",
-          "label": "Trofeo \"Felice Colombo Academy\""
-        },
-        {
-          "date": "2026-04-25",
-          "hcpExact": 22.5,
-          "source": "fig",
-          "label": "Menaggio Legacy U16 Trophy"
-        },
-        {
-          "date": "2026-04-16",
-          "hcpExact": 22.6,
-          "source": "fig",
-          "label": "Milano Junior Trophy By Fabletics"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "fig:b3e21a91-43ca-ed11-b596-000d3a2e48af",
-          "egr:erik nasirov|IT"
-        ],
-        "mergedFromSources": [
-          "fig",
-          "egr"
-        ]
-      }
-    },
-    {
       "id": "x228ee03ad2",
       "canonicalName": "Margherita Colombo",
       "aliases": [],
@@ -1870845,210 +1872523,6 @@
           "fig",
           "egr",
           "sgf"
-        ]
-      }
-    },
-    {
-      "id": "x0d2a2e4aee",
-      "canonicalName": "Adrien Serck",
-      "aliases": [],
-      "dob": "2010-05-03",
-      "sex": "M",
-      "nationality": "BE",
-      "country": "BE",
-      "region": null,
-      "club": "ROYAL LATEM GOLF CLUB ",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "fig",
-            "key": "0c5ce9cc-b194-f111-8075-70a8a5a06624"
-          },
-          {
-            "sourceId": "england",
-            "key": "adrien serck|BE"
-          },
-          {
-            "sourceId": "faldo",
-            "key": "faldo-13063186692482043704"
-          },
-          {
-            "sourceId": "egr",
-            "key": "adrien serck|BE"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb40592524"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb42381979"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb42382062"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb43917472"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb44058257"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb47954715"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49070805"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb46347751"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49291392"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49315046"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "fig-9a2fa366-70ed-f011-8544-000d3abe6630",
-        "england-england_mcgregor-trophy-2026",
-        "faldo-faldo10_2026",
-        "egr-egr10437",
-        "egr-egr8836",
-        "egr-egr8830",
-        "egr-egr9910",
-        "egr-egr8822",
-        "egr-egr8816",
-        "egr-egr8812",
-        "egr-egr8810",
-        "egr-egr8567",
-        "egr-egr7978",
-        "egr-egr7972",
-        "egr-egr7976",
-        "egr-egr7962",
-        "egr-egr7957",
-        "egr-egr7944",
-        "egr-egr7719",
-        "egr-egr11731",
-        "egr-egr11761",
-        "egr-egr11758",
-        "egr-egr11756",
-        "egr-egr11735",
-        "egr-egr12210",
-        "rbgf-4841160",
-        "rbgf-4841323",
-        "rbgf-4841330",
-        "rbgf-4841337",
-        "rbgf-4841426",
-        "rbgf-5355079",
-        "rbgf-5355829",
-        "rbgf-5387007",
-        "rbgf-5765319",
-        "rbgf-5766682",
-        "wagr-271640"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-09-02",
-          "hcpExact": -2,
-          "source": "fig",
-          "label": "Campionato Internazionale D'Italia U16 - Trofeo Teodoro Soldati"
-        },
-        {
-          "date": "2026-08-04",
-          "hcpExact": -1,
-          "source": "rbgf",
-          "label": "National Juniors Championship"
-        },
-        {
-          "date": "2026-07-28",
-          "hcpExact": -0.9,
-          "source": "rbgf",
-          "label": "Junior Open Oudenaarde 54 Holes 18+9+9+18 (27-27)"
-        },
-        {
-          "date": "2026-07-20",
-          "hcpExact": -0.4,
-          "source": "rbgf",
-          "label": "Junior Open Arlon 54 Holes 18+9 + 9 +18"
-        },
-        {
-          "date": "2026-07-06",
-          "hcpExact": -0.3,
-          "source": "rbgf",
-          "label": "Junior Open Hainaut 54 Holes 27+27"
-        },
-        {
-          "date": "2026-04-08",
-          "hcpExact": 1.5,
-          "source": "rbgf",
-          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
-        },
-        {
-          "date": "2025-08-05",
-          "hcpExact": 0.4,
-          "source": "rbgf",
-          "label": "National Juniors Championship"
-        },
-        {
-          "date": "2025-07-28",
-          "hcpExact": 0.6,
-          "source": "rbgf",
-          "label": "Oudenaarde Junior Open 54 Holes 27+27"
-        },
-        {
-          "date": "2025-07-22",
-          "hcpExact": 0.5,
-          "source": "rbgf",
-          "label": "Durbuy Junior Open 54 Holes 27+27"
-        },
-        {
-          "date": "2025-07-07",
-          "hcpExact": 2.6,
-          "source": "rbgf",
-          "label": "Rigenée Junior Open"
-        },
-        {
-          "date": "2025-04-15",
-          "hcpExact": 3.4,
-          "source": "rbgf",
-          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "fig:0c5ce9cc-b194-f111-8075-70a8a5a06624",
-          "england:adrien serck|BE",
-          "faldo:faldo-13063186692482043704",
-          "egr:adrien serck|BE",
-          "rbgf:rbgf-gb40592524",
-          "rbgf:rbgf-gb42381979",
-          "rbgf:rbgf-gb42382062",
-          "rbgf:rbgf-gb43917472",
-          "rbgf:rbgf-gb44058257",
-          "rbgf:rbgf-gb47954715",
-          "rbgf:rbgf-gb49070805",
-          "rbgf:rbgf-gb46347751",
-          "rbgf:rbgf-gb49291392",
-          "rbgf:rbgf-gb49315046",
-          "dob:2010-05-03"
-        ],
-        "mergedFromSources": [
-          "fig",
-          "england",
-          "faldo",
-          "egr",
-          "rbgf"
         ]
       }
     },
@@ -1898199,90 +1899673,6 @@
       }
     },
     {
-      "id": "x5b69e2323c",
-      "canonicalName": "Toby Cooper",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "Ringway",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "wjgc",
-            "key": "toby cooper|"
-          },
-          {
-            "sourceId": "england",
-            "key": "toby cooper|GB"
-          },
-          {
-            "sourceId": "egr",
-            "key": "toby cooper|GB"
-          },
-          {
-            "sourceId": "ggcondados",
-            "key": "ggcondados-cheshire-12933169281570483118"
-          },
-          {
-            "sourceId": "ggcondados",
-            "key": "ggcondados-cheshire-12988322921196858138"
-          },
-          {
-            "sourceId": "ggcondados",
-            "key": "ggcondados-cheshire-12988116472789248535"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "wjgc-brjgt251_boys_12-13",
-        "england-england_reid-trophy-2025",
-        "egr-egr11694",
-        "egr-egr11371",
-        "ggcondados-cheshire_2026-07-30_157825",
-        "ggcondados-cheshire_2026-08-18_172160"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-08-18",
-          "hcpExact": 8,
-          "source": "hcp-jogo",
-          "label": "Condados ingleses — HCP de jogo"
-        },
-        {
-          "date": "2026-08-18",
-          "hcpExact": 4,
-          "source": "hcp-jogo",
-          "label": "Condados ingleses — HCP de jogo"
-        },
-        {
-          "date": "2026-07-30",
-          "hcpExact": 5,
-          "source": "hcp-jogo",
-          "label": "Condados ingleses — HCP de jogo"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "wjgc:toby cooper|",
-          "england:toby cooper|GB",
-          "egr:toby cooper|GB",
-          "ggcondados:ggcondados-cheshire-12933169281570483118",
-          "ggcondados:ggcondados-cheshire-12988322921196858138",
-          "ggcondados:ggcondados-cheshire-12988116472789248535"
-        ],
-        "mergedFromSources": [
-          "wjgc",
-          "england",
-          "egr",
-          "ggcondados"
-        ]
-      }
-    },
-    {
       "id": "xe14bc74e08",
       "canonicalName": "Joe Clothier",
       "aliases": [],
@@ -1901006,60 +1902396,6 @@
         ],
         "mergedFromSources": [
           "wjgc"
-        ]
-      }
-    },
-    {
-      "id": "xc90db606af",
-      "canonicalName": "Mira Pasura",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "Moor Park",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "wjgc",
-            "key": "mira pasura|"
-          },
-          {
-            "sourceId": "doral",
-            "key": "doral-2173568093"
-          },
-          {
-            "sourceId": "egr",
-            "key": "mira pasura|GB"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1376921"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "wjgc-brjgt251_girls_8-9",
-        "doral-ftm_doral_2025",
-        "egr-egr12646",
-        "egr-egr11816",
-        "egr-egr9988",
-        "scottishgolf-57816"
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "wjgc:mira pasura|",
-          "doral:doral-2173568093",
-          "egr:mira pasura|GB",
-          "scottishgolf:scottishgolf-sg1376921"
-        ],
-        "mergedFromSources": [
-          "wjgc",
-          "doral",
-          "egr",
-          "scottishgolf"
         ]
       }
     },
@@ -2085725,89 +2087061,6 @@
       }
     },
     {
-      "id": "xfd793e499f",
-      "canonicalName": "Amelie Stewart",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "Brocket Hall",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "england",
-            "key": "amelie stewart|"
-          },
-          {
-            "sourceId": "england",
-            "key": "amelie stewart|GB"
-          },
-          {
-            "sourceId": "faldo",
-            "key": "faldo-12605116149005324125"
-          },
-          {
-            "sourceId": "egr",
-            "key": "amelie stewart|GB"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1304738"
-          },
-          {
-            "sourceId": "ggcondados",
-            "key": "ggcondados-beds-17369"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "england-england_bronte-law-luffenham-heath-2025",
-        "england-england_bronte-law-moor-allerton-2026",
-        "england-england_bronte-law-royal-mid-surrey-2026",
-        "england-england_english-girls-open-stroke-play-2026",
-        "england-england_english-girls-u16-u14-2025_div1",
-        "england-england_english-girls-u16-u14-2026_div2",
-        "faldo-faldo2_2026",
-        "egr-egr11779",
-        "egr-egr11801",
-        "egr-egr11804",
-        "egr-egr10626",
-        "egr-egr9894",
-        "egr-egr9907",
-        "egr-egr11784",
-        "scottishgolf-57808",
-        "ggcondados-beds_2026-08-10_1697"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-08-10",
-          "hcpExact": 1,
-          "source": "hcp-jogo",
-          "label": "Condados ingleses — HCP de jogo"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "england:amelie stewart|",
-          "england:amelie stewart|GB",
-          "faldo:faldo-12605116149005324125",
-          "egr:amelie stewart|GB",
-          "scottishgolf:scottishgolf-sg1304738",
-          "ggcondados:ggcondados-beds-17369"
-        ],
-        "mergedFromSources": [
-          "england",
-          "faldo",
-          "egr",
-          "scottishgolf",
-          "ggcondados"
-        ]
-      }
-    },
-    {
       "id": "x27f7f94f6a",
       "canonicalName": "Sanjana Gullipalli",
       "aliases": [],
@@ -2180092,153 +2181345,6 @@
           "dgv"
         ]
       }
-    },
-    {
-      "id": "xed2bff7f75",
-      "canonicalName": "Elias Almeling",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "DE",
-      "country": "DE",
-      "region": null,
-      "club": "Frankfurt",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "gjgl",
-            "key": "Elias_Almeling"
-          },
-          {
-            "sourceId": "egr",
-            "key": "elias almeling|"
-          },
-          {
-            "sourceId": "egr",
-            "key": "elias almeling|DE"
-          },
-          {
-            "sourceId": "dgv",
-            "key": "dgv-dgv490001211877"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1276643"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "gjgl-european-spring-junior-2026-spain",
-        "gjgl-gjg-spanish-juniors-international-2026-spain",
-        "egr-egr12938",
-        "egr-egr12780",
-        "egr-egr12760",
-        "egr-egr11065",
-        "egr-egr11094",
-        "egr-egr10958",
-        "egr-egr9596",
-        "egr-egr11390",
-        "egr-egr12220",
-        "egr-egr11387",
-        "egr-egr12221",
-        "egr-egr12217",
-        "egr-egr11341",
-        "dgv-dgv_490002281617",
-        "dgv-dgv_490002401234",
-        "dgv-dgv_490002401280",
-        "dgv-dgv_490002518530",
-        "dgv-dgv_490002715694",
-        "dgv-dgv_490002871320",
-        "dgv-dgv_490002871328",
-        "dgv-dgv_490003047174",
-        "scottishgolf-57806"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-10-10",
-          "hcpExact": -1.4,
-          "source": "dgv",
-          "label": "DMM AK 16 Jungen im Golf- & Landclub Semlin am See 2026"
-        },
-        {
-          "date": "2026-10-10",
-          "hcpExact": -1.4,
-          "source": "entry-list",
-          "label": "DMM AK 16 Jungen — Rapazes (DGV, Startliste 10/10/2026)"
-        },
-        {
-          "date": "2026-09-04",
-          "hcpExact": -0.7,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 16 - Club zur Vahr"
-        },
-        {
-          "date": "2026-07-24",
-          "hcpExact": 0.4,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 16 - GC Schloss Westerholt"
-        },
-        {
-          "date": "2026-03-05",
-          "hcpExact": 1.4,
-          "source": "gjgl",
-          "label": "GJG Spanish Juniors International 2026"
-        },
-        {
-          "date": "2026-03-01",
-          "hcpExact": 1.4,
-          "source": "gjgl",
-          "label": "European Spring Junior 2026"
-        },
-        {
-          "date": "2025-07-11",
-          "hcpExact": 4.8,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 16 - GC Bad Salzuflen e.V."
-        },
-        {
-          "date": "2024-09-28",
-          "hcpExact": 5.7,
-          "source": "dgv",
-          "label": "DMM Jungen AK 14 im G&LC Holledau"
-        },
-        {
-          "date": "2024-09-06",
-          "hcpExact": 6.6,
-          "source": "dgv",
-          "label": "Deutsche Meisterschaft Jungen AK 14 - Westfälischer GC Gütersloh"
-        },
-        {
-          "date": "2024-07-26",
-          "hcpExact": 7.4,
-          "source": "dgv",
-          "label": "DM-Vorausscheid Jungen AK 14 - GC Schloss Westerholt"
-        },
-        {
-          "date": "2023-08-26",
-          "hcpExact": 12.6,
-          "source": "dgv",
-          "label": "DMM Jungen AK 14 im G&LG Schloß Moyland 2023"
-        }
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "gjgl:Elias_Almeling",
-          "egr:elias almeling|",
-          "egr:elias almeling|DE",
-          "dgv:dgv-dgv490001211877",
-          "scottishgolf:scottishgolf-sg1276643"
-        ],
-        "mergedFromSources": [
-          "gjgl",
-          "egr",
-          "dgv",
-          "scottishgolf"
-        ]
-      },
-      "birthYear": 2010,
-      "birthYearSource": "dgv-rangliste"
     },
     {
       "id": "x2d9ca16a16",
@@ -2468579,37 +2469685,6 @@
       }
     },
     {
-      "id": "x44dd9be5b3",
-      "canonicalName": "Lau Limpens",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "NL",
-      "country": "NL",
-      "region": null,
-      "club": "Open Olympus",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "lau limpens|NL"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr12540"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "egr:lau limpens|NL"
-        ],
-        "mergedFromSources": [
-          "egr"
-        ]
-      }
-    },
-    {
       "id": "x74954d301c",
       "canonicalName": "Thies Stouten",
       "aliases": [],
@@ -2515914,43 +2516989,6 @@
       }
     },
     {
-      "id": "x67663634f6",
-      "canonicalName": "Brodie Landsburgh",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "Panmure",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "brodie landsburgh|GB"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1376880"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "scottishgolf-57816"
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "egr:brodie landsburgh|GB",
-          "scottishgolf:scottishgolf-sg1376880"
-        ],
-        "mergedFromSources": [
-          "egr",
-          "scottishgolf"
-        ]
-      }
-    },
-    {
       "id": "x9546f805dd",
       "canonicalName": "Logan Taylor",
       "aliases": [],
@@ -2518973,38 +2520011,6 @@
         "confidence": "strong",
         "evidence": [
           "egr:sam conyard|IE"
-        ],
-        "mergedFromSources": [
-          "egr"
-        ]
-      }
-    },
-    {
-      "id": "xe6ab1b305f",
-      "canonicalName": "Odhran Ridge",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "IE",
-      "country": "IE",
-      "region": null,
-      "club": "Milltown",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "odhran ridge|IE"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr11873",
-        "egr-egr11869"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "egr:odhran ridge|IE"
         ],
         "mergedFromSources": [
           "egr"
@@ -2569990,57 +2570996,6 @@
         "evidence": [
           "egr:oliver maciver|GB",
           "scottishgolf:scottishgolf-sg1288101"
-        ],
-        "mergedFromSources": [
-          "egr",
-          "scottishgolf"
-        ]
-      }
-    },
-    {
-      "id": "x0a4b3d451f",
-      "canonicalName": "Findlay Nicol",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "GB",
-      "country": "GB",
-      "region": null,
-      "club": "Grantown-on-Spey Golf Club",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "findlay nicol|GB"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg870186"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg909071"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1287989"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr12763",
-        "egr-egr11244",
-        "scottishgolf-37888",
-        "scottishgolf-37891",
-        "scottishgolf-57810"
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "egr:findlay nicol|GB",
-          "scottishgolf:scottishgolf-sg870186",
-          "scottishgolf:scottishgolf-sg909071",
-          "scottishgolf:scottishgolf-sg1287989"
         ],
         "mergedFromSources": [
           "egr",
@@ -2949612,37 +2950567,6 @@
       }
     },
     {
-      "id": "xd1571d81e7",
-      "canonicalName": "Ralfs Sokolovs",
-      "aliases": [],
-      "dob": null,
-      "sex": null,
-      "nationality": "LU",
-      "country": "LU",
-      "region": null,
-      "club": "Belenhaff",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "egr",
-            "key": "ralfs sokolovs|LU"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "egr-egr12856"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "egr:ralfs sokolovs|LU"
-        ],
-        "mergedFromSources": [
-          "egr"
-        ]
-      }
-    },
-    {
       "id": "x5549c39a3a",
       "canonicalName": "Joseph Newton",
       "aliases": [],
@@ -3121610,13 +3122534,13 @@
     }
   ],
   "stats": {
-    "total": 44048,
+    "total": 44054,
     "droppedNoTourn": 36025,
-    "strong": 37496,
-    "probable": 6552,
+    "strong": 37499,
+    "probable": 6555,
     "manual": 0,
-    "strongMerges": 20086,
-    "probableMerges": 24807,
+    "strongMerges": 20089,
+    "probableMerges": 24819,
     "manualMerges": 785,
     "collisionMerges": 273,
     "collisionSplits": 93,
