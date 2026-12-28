@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T04:19:37.827Z",
+  "generatedAt": "2026-12-28T14:08:10.968Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -722,6 +722,12 @@
         "rfeg-nc73905_infantil",
         "rfeg-nc73961_sub14_f_sc",
         "rfeg-nc73961_sub14_m_sc",
+        "rfeg-nc74006_cadete_f_sc",
+        "rfeg-nc74006_cadete_m_sc",
+        "rfeg-nc74006_infantil_f_sc",
+        "rfeg-nc74006_infantil_m_sc",
+        "rfeg-nc74006_alevín_f_sc",
+        "rfeg-nc74006_alevín_m_sc",
         "rfeg-nc74057_junior_hcp",
         "rfeg-nc74063_junior_hcp",
         "rfeg-nc74065_infantil",
@@ -805,6 +811,7 @@
         "rfeg-nc76060_infantil_hcp",
         "rfeg-nc76061_infantil_hcp",
         "rfeg-nc76062_infantil_sc",
+        "rfeg-nc76182_juvenil_sc",
         "rfeg-nc76217_infantil_sc",
         "rfeg-nc76301_junior_hcp",
         "rfeg-nc76302_infantil_hcp",
@@ -815,8 +822,8 @@
         "rfeg-rfeg14308_cadete_m"
       ],
       "firstDate": "2020-03-06",
-      "lastDate": "2026-12-20",
-      "editionsCount": 806
+      "lastDate": "2026-12-27",
+      "editionsCount": 813
     },
     {
       "id": "ffgolf-gp-jeunes",
@@ -37237,6 +37244,20 @@
       "editionsCount": 4
     },
     {
+      "id": "fgg-campeonato",
+      "label": "Campeonato de Galicia",
+      "sourceId": "fcg",
+      "tournamentIds": [
+        "fcg-fcg69414c61892dbc9363e213ec_Cadete_cdf249",
+        "fcg-fcg6943ecab4d9bda75305f7465_Sub-18_5f74a7",
+        "fcg-fcg69e77fd48510e14eee693022_Benjamín_69306e",
+        "fcg-fcg6a8c299f4f04e1ff49670d74_Sub-18_670db2"
+      ],
+      "firstDate": "2026-04-05",
+      "lastDate": "2026-12-27",
+      "editionsCount": 4
+    },
+    {
       "id": "england-english-girls-u16-u14-open-stroke-play",
       "label": "English Girls' U16 & U14 Open Stroke Play",
       "sourceId": "england",
@@ -47242,19 +47263,6 @@
       ],
       "firstDate": "2023-06-10",
       "lastDate": "2025-05-17",
-      "editionsCount": 3
-    },
-    {
-      "id": "fgg-campeonato",
-      "label": "Campeonato de Galicia",
-      "sourceId": "fcg",
-      "tournamentIds": [
-        "fcg-fcg69414c61892dbc9363e213ec_Cadete_cdf249",
-        "fcg-fcg69e77fd48510e14eee693022_Benjamín_69306e",
-        "fcg-fcg6a8c299f4f04e1ff49670d74_Sub-18_670db2"
-      ],
-      "firstDate": "2026-04-05",
-      "lastDate": "2026-11-22",
       "editionsCount": 3
     },
     {
