@@ -166,6 +166,9 @@ export const MAJOR_JOB_SOURCES: Record<string, MajorJobSource> = {
   // Rock Golf League (ex-Robert Rock JGT) — provas WAGR U12/U14/U16/U21 em La
   // Manga, Al Hamra e St Andrews; 1 ficheiro por etapa: rockleague{1..4}_{ano}.json.
   rockleague: { layout: "gg", files: stops(4, (n, y) => `/data/rockleague${n}_${y}.json`), series: "Rock Golf League", linkLabel: "GolfGenius" },
+  // Hurricane Junior Golf Tour (EUA, plataforma ShotStat — scrape-shotstat.js): só as
+  // provas do shotstat-scope.json, hjgt{n}_{ano}.json (n = a prova, igual todos os anos).
+  hjgt: { layout: "gg", files: stops(1, (n, y) => `/data/hjgt${n}_${y}.json`), series: "HJGT", linkLabel: "Resultados HJGT" },
 };
 
 /** Fontes GolfBox (ETC) que podem ter um ficheiro de MATCH PLAY irmão

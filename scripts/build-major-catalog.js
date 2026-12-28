@@ -359,6 +359,9 @@ const GG_SOURCES = [
   // Rock Golf League (ex-Robert Rock JGT, GolfGenius) — provas WAGR U12–U21 em La
   // Manga, Al Hamra e St Andrews (rockleague{n}_{ano}.json, id `rockleague:{ano}:{n}`).
   ...[1, 2, 3, 4].map((n) => ({ prefix: `rockleague${n}_`, source: "rockleague", stop: n, series: "Rock Golf League", name: (f, y) => f.tournament || `Rock Golf League ${y} — ${n}`, course: (f) => f.course || undefined, union: true })),
+  // Hurricane Junior Golf Tour (ShotStat, scrape-shotstat.js) — hjgt{n}_{ano}.json, id
+  // `hjgt:{ano}:{n}`; preField: os horários saem antes dos resultados.
+  ...[1].map((n) => ({ prefix: `hjgt${n}_`, source: "hjgt", stop: n, series: "HJGT", name: (f, y) => f.tournament || `HJGT ${y} — ${n}`, course: (f) => f.course || undefined, union: true, preField: true })),
   ...[1, 2, 3].map((n) => ({ prefix: `optimist${n}_`, source: "optimist", stop: n, series: "Optimist Intl", name: (f, y) => f.tournament || `Optimist Intl Junior Championship ${y} — Phase ${n}`, course: (f) => f.course || undefined, union: true })),
 ];
 

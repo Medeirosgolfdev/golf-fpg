@@ -550,6 +550,16 @@ const S = [
     w: "Também recusa (HTTP 403 a 23/11/2026), como o signupanytime desde ~07/11.",
     where: "docs/claude/uskids.md" },
  ]},
+ { grp: "Circuitos", id: "shotstat", title: "ShotStat (HJGT)", sub: "Hurricane Junior Golf Tour, EUA. Aberto, responde a fetch sem sessão. Script: scrape-shotstat.js (provas em shotstat-scope.json).", items: [
+  { n: "Classificação da prova", a: "ok", u: "https://tournaments.hjgt.org/Scoreboard?TournamentID={id}",
+    d: "Traz os escalões (data-id dos botões).", ex: [["PGA National Junior Open 2026", "https://tournaments.hjgt.org/Scoreboard?TournamentID=33021"]] },
+  { n: "API da classificação", a: "ok", u: "https://service.shotstat.com/Scoreboard/GetInitialScoreboard?TournamentID={id}&TournamentDivisionID={div}&IsCombinedDivision=False",
+    d: "Jogadores, país, liceu, totais, tee, CR e Slope." },
+  { n: "API do cartão", a: "ok", u: "https://service.shotstat.com/Scoreboard/GetPlayerScorecard?TournamentID={id}&TournamentDivisionID={div}&UserID={jogador}&RequestLocation=main",
+    d: "Par, jardas e pancadas por buraco de cada volta." },
+  { n: "Página da prova e horários", a: "ok", u: "https://tournaments.hjgt.org/Tournament/Pairings?TournamentID={id}",
+    d: "Horários por volta (outra volta = POST do formulário). O SI está em /Tournament/TournamentDetails/0/x/{id}." },
+ ] },
  { grp: "Circuitos", id: "golfgenius", title: "GolfGenius", sub: "UA, FSGA, México, Champion of Champions, Optimist, Doral, Orange Bowl, England Golf e os Championnats de France. Responde a fetch; a browsers automatizados dá 403.", items: [
   { n: "Página de resultados", a: "ok", u: "https://www.golfgenius.com/pages/{pageId}",
     d: "Ponto de partida: o HTML traz o leagueId. Também em subdomínios (coc26., tndm-…, eg-…).",

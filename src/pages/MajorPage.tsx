@@ -132,7 +132,10 @@ function ggJobDivisions({ def, file: f, files, matchplay }: MajorJobData): Circu
       results: d.results,
       // Link para a página de resultados deste escalão (no FM cada age group
       // tem a sua própria página /pages/{id}). Fica no header do detalhe.
-      links: dv.source ? [{ label: linkLabel, icon: "🔗", url: dv.source }] : undefined,
+      // (`f.links`: as outras páginas da prova no organizador — informação, horários.)
+      links: dv.source || f.links?.length
+        ? [...(dv.source ? [{ label: linkLabel, icon: "🔗", url: dv.source }] : []), ...(f.links ?? []).map((l) => ({ ...l, icon: "🔗" }))]
+        : undefined,
       // Detalhe IDÊNTICO à FPG, em DADOS (11/11/2026 — era um `renderFull`): o
       // shell monta o TournamentDetail com estas opções, sob o SEU cabeçalho
       // (título, campo, pílulas, link do escalão), e junta-lhe as abas comuns
@@ -157,7 +160,7 @@ function ggJobDivisions({ def, file: f, files, matchplay }: MajorJobData): Circu
 }
 
 /** Fontes com várias etapas/fases por ano (id `{src}:ano:n`). */
-const MULTI_ETAPA = new Set(["ejt", "optimist", "faldo", "rockleague", "bjgtcl"]);
+const MULTI_ETAPA = new Set(["ejt", "optimist", "faldo", "rockleague", "bjgtcl", "hjgt"]);
 
 const MAJOR_CONFIG: CircuitConfig = {
   routeBase: "/major",
@@ -166,7 +169,7 @@ const MAJOR_CONFIG: CircuitConfig = {
   textColor: C.white,
   grouping: "year",
   sourceColors: C.majorSrc,
-  sourceLabels: { doral: "DORAL", bjgt: "BJGT", bjgtcl: "BJGT Classic",eowagr: "EU", job: "JOB", fm: "FM", fsga: "FSGA", uajt: "UA", mexnacional: "MÉX", icopa: "Bobby Díaz", interzonas: "Interzonas", avtrophy: "BEL U14", ebtc2: "ETC Boys", egtc: "ETC Girls", elg: "ETC Ladies", eatc: "ETC Men", eatc2: "ETC Men 2", eym: "Young Masters", ejo: "EST Jr Open", ejt: "EST Jr Tour", fcg: "FCG", fcgint: "FCG Intl", jwgc: "JWGC", coc: "CoC", uaworlds: "UA Worlds", reidtrophy: "Reid Trophy", optimist: "Optimist", evianjc: "Evian JC", faldomadeira: "Faldo Madeira", faldo: "Faldo Europa", rockleague: "Rock League" },
+  sourceLabels: { doral: "DORAL", bjgt: "BJGT", bjgtcl: "BJGT Classic",eowagr: "EU", job: "JOB", fm: "FM", fsga: "FSGA", uajt: "UA", mexnacional: "MÉX", icopa: "Bobby Díaz", interzonas: "Interzonas", avtrophy: "BEL U14", ebtc2: "ETC Boys", egtc: "ETC Girls", elg: "ETC Ladies", eatc: "ETC Men", eatc2: "ETC Men 2", eym: "Young Masters", ejo: "EST Jr Open", ejt: "EST Jr Tour", fcg: "FCG", fcgint: "FCG Intl", jwgc: "JWGC", coc: "CoC", uaworlds: "UA Worlds", reidtrophy: "Reid Trophy", optimist: "Optimist", evianjc: "Evian JC", faldomadeira: "Faldo Madeira", faldo: "Faldo Europa", rockleague: "Rock League", hjgt: "HJGT" },
   filters: { search: true, year: true, source: true, toggles: ["manuel", "pt", "top10", "veteranos", "regressados", "subiram"] },
   // Identidade de torneio entre anos = a FONTE (coc, fsga, uajt, bjgt, doral…).
   // O shell constrói a tab "Edições anteriores" das entradas irmãs e entrega-a

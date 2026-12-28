@@ -41,7 +41,9 @@ export interface JobDivision { division: string; source?: string; tid?: string; 
    *  (`ratingNota` diz de quais clubes) — SD marcado como estimado. */
   ratingEstimado?: boolean; ratingNota?: string | null;
   players: JobPlayer[]; draws?: Record<string, { round: number; label?: string; date?: string; groups: JobDrawGroup[] }>; }
-export interface JobFile { tournament: string; year: number; stop?: number | null; source?: string; course?: string | null; startDate?: string | null; endDate?: string | null; divisions: JobDivision[]; }
+export interface JobFile { tournament: string; year: number; stop?: number | null; source?: string; course?: string | null; startDate?: string | null; endDate?: string | null;
+  /** Outras páginas da prova no organizador (informação, horários). */
+  links?: { label: string; url: string }[]; divisions: JobDivision[]; }
 
 // Divisão 1 = Rapazes, Divisão 2 = Raparigas (consistente em todas as edições JOB).
 export const JOB_DIV_LABELS = ["Rapazes", "Raparigas"];
