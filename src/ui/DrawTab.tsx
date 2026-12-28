@@ -96,10 +96,21 @@ function hora24(t: string | null | undefined): string {
   return m2 ? `0${m2[1]}:${m2[2]}` : s;
 }
 
-type SortKey = "pos" | "nome" | "esc" | "fed" | "clube" | "hcp" | "tee" | "nasc" | "idade" | "hora" | "buraco" | "toPar" | "gross" | "om" | `prev${number}`;
+type SortKey = "pos" | "nome" | "esc" | "fed" | "clube" | "hcp" | "tee" | "nasc" | "idade" | "hora" | "buraco" | "toPar" | "gross" | "om" | "somaPrev" | `prev${number}`;
 
 /** Registo de resultado de uma ronda usado para cruzar com o draw. */
 export type DrawResult = { gross: number; toPar: number | null };
+
+/** Total das voltas anteriores à do draw (é por ele que a organização ordena as saídas).
+ *  Falta o cartão de uma delas → null: um total com menos voltas parecia melhor do que é. */
+export function totalDasVoltas(voltas: (DrawResult | null)[]): DrawResult | null {
+  const jogadas = voltas.filter((v): v is DrawResult => v != null);
+  if (!jogadas.length || jogadas.length !== voltas.length) return null;
+  return {
+    gross: somaDe(jogadas, (v) => v.gross),
+    toPar: jogadas.every((v) => v.toPar != null) ? somaDe(jogadas, (v) => v.toPar ?? 0) : null,
+  };
+}
 
 /** Forma mínima de jogador aceite por `buildDrawResults`. */
 type ResultPlayer = {
@@ -543,6 +554,9 @@ export default function DrawTab({
   // Colunas das voltas anteriores que têm pelo menos um resultado.
   const prevVisiveis = useMemo(() => (prevResults ?? []).map((pr, i) => ({ i, round: pr.round }))
     .filter(({ i }) => flat.some((p) => p.prev[i])), [prevResults, flat]);
+  // Total antes desta volta: só com 2+ voltas anteriores (com uma era a própria coluna R1).
+  const mostraTotal = prevVisiveis.length >= 2;
+  const totalAntes = (p: { prev: (DrawResult | null)[] }) => totalDasVoltas(prevVisiveis.map(({ i }) => p.prev[i]));
 
   // Ordenar por sortKey
   const sorted = useMemo(() => {
@@ -555,6 +569,7 @@ export default function DrawTab({
         return compareNullsLast(a.prev[i]?.gross ?? null, b.prev[i]?.gross ?? null, mult);
       }
       switch (sortKey) {
+        case "somaPrev": return compareNullsLast(totalAntes(a)?.gross ?? null, totalAntes(b)?.gross ?? null, mult);
         case "pos":    v = a.pos - b.pos; break;
         case "nome":   v = a.nome.localeCompare(b.nome, "pt"); break;
         // Vazios (sem escalão/HCP/resultado…, gross 0 = sem cartão) sempre no fim, nas duas direcções.
@@ -582,7 +597,7 @@ export default function DrawTab({
       }
       return mult * v;
     });
-  }, [flat, sortKey, sortDir, omLookup]);
+  }, [flat, sortKey, sortDir, omLookup, prevVisiveis]);
 
   // Filtro por categoria da Ordem de Mérito (mostra só os jogadores de uma OM).
   // Cada linha do draw na forma das linhas do scorecard, para a barra de filtros comum.
@@ -720,6 +735,13 @@ export default function DrawTab({
                 <td className={"lb-gross" + bt}>{r ? r.gross : "–"}</td>
               </Fragment>;
             })}
+            {mostraTotal && (() => {
+              const t = totalAntes(p);
+              return <>
+                <td className={`lb-topar ${t ? toneClass(t.toPar) : ""}${bt}`}>{t ? fmtToPar(t.toPar) : "–"}</td>
+                <td className={"lb-gross" + bt}>{t ? t.gross : "–"}</td>
+              </>;
+            })()}
           </>
         ),
         postScorecardCells: (
@@ -778,6 +800,10 @@ export default function DrawTab({
           <SortableHdr k={`prev${i}`} sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-gross" title={`Pancadas na volta ${round}`}>R{round}</SortableHdr>
         </Fragment>
       ))}
+      {mostraTotal && <>
+        <th className="lb-topar" title={`±par no total (${prevVisiveis.map((v) => `R${v.round}`).join(" + ")})`}>±</th>
+        <SortableHdr k="somaPrev" sortKey={sortKey} sortDir={sortDir} onSort={(k) => toggleSort(k as SortKey)} className="lb-gross" title={`Total antes desta volta (${prevVisiveis.map((v) => `R${v.round}`).join(" + ")})`}>Total</SortableHdr>
+      </>}
     </>
   );
   const postScorecardHeaderCells = (
