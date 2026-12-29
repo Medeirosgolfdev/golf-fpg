@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:29:02.703Z",
+  "generatedAt": "2026-12-29T14:35:39.398Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -31256,6 +31256,21 @@
       "editionsCount": 5
     },
     {
+      "id": "wagr-georgia-junior-championship",
+      "label": "Georgia Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270174",
+        "wagr-258188",
+        "wagr-233854",
+        "wagr-223986",
+        "wagr-74879"
+      ],
+      "firstDate": "2022-06-20",
+      "lastDate": "2026-07-06",
+      "editionsCount": 5
+    },
+    {
       "id": "wagr-georgia-pga-junior-championship",
       "label": "Georgia PGA Junior Championship",
       "sourceId": "wagr",
@@ -38515,20 +38530,6 @@
       ],
       "firstDate": "2022-06-06",
       "lastDate": "2026-08-04",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-georgia-junior-championship",
-      "label": "Georgia Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270174",
-        "wagr-258188",
-        "wagr-233854",
-        "wagr-223986"
-      ],
-      "firstDate": "2023-06-19",
-      "lastDate": "2026-07-06",
       "editionsCount": 4
     },
     {
@@ -68699,6 +68700,18 @@
       "editionsCount": 2
     },
     {
+      "id": "wagr-vaughn-taylor-championship",
+      "label": "Vaughn Taylor Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-270071",
+        "wagr-77024"
+      ],
+      "firstDate": "2022-06-14",
+      "lastDate": "2026-06-15",
+      "editionsCount": 2
+    },
+    {
       "id": "wagr-ajga-junior-at-rayburn-resort-presented-by-city-of-jasper",
       "label": "AJGA Junior at Rayburn Resort presented by City of Jasper",
       "sourceId": "wagr",
@@ -69308,6 +69321,18 @@
       ],
       "firstDate": "2023-08-29",
       "lastDate": "2024-08-19",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-ajga-stan-utley-and-mid-america-youth-golf-foundation-junior-championship",
+      "label": "AJGA Stan Utley and Mid-America Youth Golf Foundation Junior Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234804",
+        "wagr-75658"
+      ],
+      "firstDate": "2022-07-26",
+      "lastDate": "2024-07-23",
       "editionsCount": 2
     },
     {
@@ -71783,18 +71808,6 @@
       "editionsCount": 2
     },
     {
-      "id": "wagr-press-thornton-future-masters",
-      "label": "Press Thornton Future Masters",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-223998",
-        "wagr-74895"
-      ],
-      "firstDate": "2022-06-23",
-      "lastDate": "2023-06-22",
-      "editionsCount": 2
-    },
-    {
       "id": "wagr-5-stars-junior-cup",
       "label": "5 Stars Junior Cup",
       "sourceId": "wagr",
@@ -71852,6 +71865,18 @@
       ],
       "firstDate": "2022-07-13",
       "lastDate": "2023-07-11",
+      "editionsCount": 2
+    },
+    {
+      "id": "wagr-tennessee-junior-amateur",
+      "label": "Tennessee Junior Amateur",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-234076",
+        "wagr-224241"
+      ],
+      "firstDate": "2023-06-27",
+      "lastDate": "2024-06-24",
       "editionsCount": 2
     },
     {
@@ -110115,17 +110140,6 @@
       "editionsCount": 1
     },
     {
-      "id": "wagr-vaughn-taylor-championship",
-      "label": "Vaughn Taylor Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-270071"
-      ],
-      "firstDate": "2026-06-15",
-      "lastDate": "2026-06-15",
-      "editionsCount": 1
-    },
-    {
       "id": "wagr-ajga-junior-at-the-mission-club",
       "label": "AJGA Junior at The Mission Club",
       "sourceId": "wagr",
@@ -111245,17 +111259,6 @@
       ],
       "firstDate": "2026-08-03",
       "lastDate": "2026-08-03",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-ajga-stan-utley-and-mid-america-youth-golf-foundation-junior-championship",
-      "label": "AJGA Stan Utley and Mid-America Youth Golf Foundation Junior Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-234804"
-      ],
-      "firstDate": "2024-07-23",
-      "lastDate": "2024-07-23",
       "editionsCount": 1
     },
     {
@@ -120158,6 +120161,17 @@
       "editionsCount": 1
     },
     {
+      "id": "wagr-press-thornton-future-masters",
+      "label": "Press Thornton Future Masters",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-223998"
+      ],
+      "firstDate": "2023-06-22",
+      "lastDate": "2023-06-22",
+      "editionsCount": 1
+    },
+    {
       "id": "wagr-ajga-junior-at-canebrake-presented-by-piedmont-bank",
       "label": "AJGA Junior at Canebrake presented by Piedmont Bank",
       "sourceId": "wagr",
@@ -120727,17 +120741,6 @@
       ],
       "firstDate": "2022-05-14",
       "lastDate": "2022-05-14",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-tennessee-junior-amateur",
-      "label": "Tennessee Junior Amateur",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-234076"
-      ],
-      "firstDate": "2024-06-24",
-      "lastDate": "2024-06-24",
       "editionsCount": 1
     },
     {

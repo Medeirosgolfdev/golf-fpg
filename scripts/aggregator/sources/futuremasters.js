@@ -14,6 +14,10 @@
  *   - `pos` é string ("T1") — converter para número
  *   - 2024: o campo `country` veio corrompido (números, ex: "2032"); a função
  *     countryToIso2 devolve null para esses, por isso ficam sem país (ok).
+ *   - são duas provas na mesma semana: os mais novos de domingo a terça e os 15-18 de quinta a
+ *     sábado. Cada flight leva as SUAS datas (`startDate`/`endDate`, dos cartões); a do torneio é
+ *     a da primeira volta. Com uma só data, o WAGR (que só tem os 15-18) não reconhecia a prova e
+ *     tomava-a por outra pessoa (29/12/2026).
  */
 
 const path = require("path");
@@ -83,6 +87,7 @@ function normalize(data, fileName, playerMap) {
 
     const divPlayers = Array.isArray(div.players) ? div.players : [];
     const results = [];
+    let divIni = null, divFim = null; // primeira e última volta deste escalão
     for (const pl of divPlayers) {
       const cleanName = displayName(splitName(pl.name || ""));
       if (!cleanName) continue;
@@ -107,7 +112,10 @@ function normalize(data, fileName, playerMap) {
       const rawRounds = Array.isArray(pl.rounds) ? pl.rounds.slice() : [];
       const datedRounds = rawRounds.map((r) => {
         const ts = parseFmDate(r.date, year);
-        if (ts != null && (earliestTs == null || ts < earliestTs)) earliestTs = ts;
+        if (ts != null) {
+          if (divIni == null || ts < divIni) divIni = ts;
+          if (divFim == null || ts > divFim) divFim = ts;
+        }
         return {
           _ts: ts,
           gross: typeof r.gross === "number" ? r.gross : null,
@@ -140,6 +148,7 @@ function normalize(data, fileName, playerMap) {
     }
 
     inferMissingPositions(results);
+    if (divIni != null && (earliestTs == null || divIni < earliestTs)) earliestTs = divIni;
 
     flights.push({
       flightKey: divKey.toLowerCase().replace(/[^a-z0-9]+/g, "_"),
@@ -148,13 +157,14 @@ function normalize(data, fileName, playerMap) {
       par,
       // metros por buraco (o scraper converte de jardas)
       ...(somaMetros(div.meters) ? { metros: somaMetros(div.meters) } : {}),
+      ...(divIni != null ? { startDate: isoUtc(divIni), endDate: isoUtc(divFim) } : {}),
       fieldSize: results.length,
       results,
     });
   }
 
   const startDate = earliestTs != null
-    ? new Date(earliestTs).toISOString().slice(0, 10)
+    ? isoUtc(earliestTs)
     : (year ? `${year}-06-21` : null);
 
   return {
@@ -189,7 +199,11 @@ function cleanLocation(loc) {
   return loc.replace(/,\s*\d{3,4}\s*$/, "").trim() || null;
 }
 
-/** Parse de datas GolfGenius "Sun, June 21" → timestamp ms (com `year`). */
+/** Timestamp (meia-noite UTC) → "AAAA-MM-DD". */
+const isoUtc = (ts) => new Date(ts).toISOString().slice(0, 10);
+
+/** Parse de datas GolfGenius "Sun, June 21" → timestamp ms (com `year`), à meia-noite UTC: na hora
+ *  do PC, em Lisboa no Verão, o dia saía um antes do que sai no GitHub. */
 function parseFmDate(s, year) {
   if (!s || typeof s !== "string") return null;
   const m = /(?:[A-Za-z]+,\s*)?([A-Za-z]+)\s+(\d{1,2})/.exec(s);
@@ -197,7 +211,7 @@ function parseFmDate(s, year) {
   const mi = MONTHS[m[1].toLowerCase()];
   const day = parseInt(m[2], 10);
   if (mi === undefined || !day) return null;
-  return new Date(year || 2000, mi, day).getTime();
+  return Date.UTC(year || 2000, mi, day);
 }
 
 /** Atribui pos a players sem posição mas com totalGross (ranking ascendente,
@@ -218,4 +232,4 @@ function inferMissingPositions(results) {
   }
 }
 
-module.exports = { load, SOURCE_ID, SOURCE_LABEL };
+module.exports = { load, normalize, SOURCE_ID, SOURCE_LABEL };

@@ -15,7 +15,9 @@
  *      total). É o mesmo torneio visto por outra fonte — não se duplica, mas
  *      prova que é a mesma pessoa.
  *   3. VETO: no mesmo dia o candidato tem pancadas DIFERENTES (outra pessoa ou
- *      outro torneio).
+ *      outro torneio). ±1 dia de folga, menos quando a fonte dá as datas do
+ *      próprio escalão (Future Masters): aí têm de se sobrepor mesmo — uma prova
+ *      acabada na véspera é outra prova, não outra pessoa (29/12/2026).
  *   4. Um único candidato confirmado → liga, mesmo com homónimos, país
  *      diferente ou apelido comum. Sem confirmação → regras apertadas: um só
  *      candidato, país/sexo compatíveis, apelido comum exige país igual, e o
@@ -54,15 +56,18 @@ function enrichWithWagr(res, { aplicar = true } = {}) {
     const ap = normName(j.canonicalName).split(" ").pop();
     if (ap) freqApelido.set(ap, (freqApelido.get(ap) || 0) + 1);
   }
-  const resultadosDe = new Map(); // juniorId → [{d, seq, total}]
+  const resultadosDe = new Map(); // juniorId → [{d, fim, folga, seq, total}]
+  const mesmosDias = (r, l) => r.d <= l.d1 + r.folga && r.fim >= l.d0 - r.folga;
   for (const t of res.tournaments) {
-    const d = dia(t.date || t.startDate);
-    if (d == null) continue;
     for (const f of t.flights || []) for (const r of f.results || []) {
       if (!r.juniorId) continue;
+      // O dia do escalão, quando a fonte o dá (Future Masters: os 15-18 jogam dias depois dos outros).
+      const d = dia(f.startDate || t.date || t.startDate);
+      if (d == null) continue;
+      const fim = (f.startDate && dia(f.endDate)) || d, folga = f.startDate ? 0 : 1;
       const seq = voltas((r.rounds || []).map((x) => x.gross));
       if (!resultadosDe.has(r.juniorId)) resultadosDe.set(r.juniorId, []);
-      resultadosDe.get(r.juniorId).push({ d, seq: seq.join("-"), total: typeof r.totalGross === "number" ? r.totalGross : (seq.length ? seq.reduce((a, b) => a + b, 0) : null) });
+      resultadosDe.get(r.juniorId).push({ d, fim, folga, seq: seq.join("-"), total: typeof r.totalGross === "number" ? r.totalGross : (seq.length ? seq.reduce((a, b) => a + b, 0) : null) });
     }
   }
 
@@ -114,7 +119,7 @@ function enrichWithWagr(res, { aplicar = true } = {}) {
           const prefixo = a && b && (a === b || a.startsWith(b + "-") || b.startsWith(a + "-")) && Math.min(a.split("-").length, b.split("-").length) >= 2;
           const igual = prefixo || (a && b && a === b) || (l.total != null && r.total != null && l.total === r.total && a.split("-").length >= 2);
           if (igual) conf++;
-          else if (a && b) veto++;
+          else if (a && b && mesmosDias(r, l)) veto++;
         }
       }
       return { j, conf, veto };
@@ -140,10 +145,10 @@ function enrichWithWagr(res, { aplicar = true } = {}) {
     }
 
     // Acrescentar os eventos que o junior ainda não tem nesse dia.
-    const dias = new Set((resultadosDe.get(escolhido.id) || []).map((r) => r.d));
+    const jaTem = resultadosDe.get(escolhido.id) || [];
     let n = 0;
     for (const l of linhas) {
-      if (l.d0 != null && [...dias].some((x) => x >= l.d0 - 1 && x <= l.d1 + 1)) { stats.jaTinha++; continue; }
+      if (l.d0 != null && jaTem.some((r) => mesmosDias(r, l))) { stats.jaTinha++; continue; }
       const rounds = [l.pl.r1, l.pl.r2, l.pl.r3, l.pl.r4].map((g, i) => ({ round: i + 1, gross: typeof g === "number" && g > 0 ? g : null })).filter((r) => r.gross != null);
       if (!linhasPorEvento.has(l.meta.id)) linhasPorEvento.set(l.meta.id, { meta: l.meta, results: [] });
       linhasPorEvento.get(l.meta.id).results.push({ juniorId: escolhido.id, playerNameInSource: displayName(l.pl.name || ""),

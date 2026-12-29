@@ -68,6 +68,8 @@ const SCHEMA_VERSION = 1;
  * @property {number[]} [par]
  * @property {number[]} [yards]
  * @property {number} [metros]  Comprimento do tee do escalão numa volta, em metros (util/metros.js).
+ * @property {string} [startDate]  1.ª volta DESTE escalão (ISO), quando não joga nos dias dos outros (Future Masters).
+ * @property {string} [endDate]  Última volta deste escalão.
  * @property {RawResult[]} results
  * @property {number} [fieldSize]  Nº de jogadores neste flight.
  */

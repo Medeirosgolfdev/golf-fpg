@@ -647,6 +647,7 @@ function resolve(rawSources, overrides) {
           par: f.par,
           yards: f.yards,
           ...(f.metros ? { metros: f.metros } : {}),
+          ...(f.startDate ? { startDate: f.startDate, endDate: f.endDate } : {}),
           fieldSize: f.fieldSize,
           results: resolvedResults,
         });
