@@ -43,6 +43,17 @@ export function fpgFileUrls(index: FpgFilesIndex, series: FpgFileSeries, fromYea
     .map(name => `/data/${name}`);
 }
 
+/** Os ficheiros anuais dos Nacionais de jovens (`jovens_AAAA.json`) que existem, do ano
+ *  mais recente para o mais antigo — um ano novo aparece sem se mexer em listas. */
+export function jovensFiles(index: FpgFilesIndex): { url: string; year: string }[] {
+  return (index.data ?? [])
+    .flatMap(name => {
+      const m = /^jovens_(\d{4})\.json$/.exec(name);
+      return m ? [{ url: `/data/${name}`, year: m[1] }] : [];
+    })
+    .sort((a, b) => b.year.localeCompare(a.year));
+}
+
 /** Número do ficheiro pull-torneios (`/data/pull-torneios003.json` → 3). */
 export function pullTorneiosIndexOf(url: string): number {
   const m = /pull-torneios(\d+)\.json$/.exec(url);

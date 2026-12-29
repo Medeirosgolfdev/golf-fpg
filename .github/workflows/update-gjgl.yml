@@ -60,7 +60,11 @@ jobs:
           if [ -n "$SLUGS" ]; then
             node scripts/scrape-gjgl.js --slugs "$SLUGS" || [ $? -eq 2 ]
           else
-            node scripts/scrape-gjgl.js --year "$(date -u +%Y)" || [ $? -eq 2 ]
+            # Em Janeiro lê-se também o ano anterior: há provas que acabam a 30/12
+            # (GJG Algarve) e os resultados finais só entram depois da viragem.
+            ANOS="$(date -u +%Y)"
+            if [ "$(date -u +%m)" = "01" ]; then ANOS="$(( ANOS - 1 )),$ANOS"; fi
+            node scripts/scrape-gjgl.js --year "$ANOS" || [ $? -eq 2 ]
           fi
 
       - name: Detectar alterações reais (ignora scrapedAt)

@@ -386,7 +386,7 @@ export interface CircuitConfig {
     defaultToggles?: CircuitToggle[];
     /**
      * Ano pré-seleccionado no filtro ao abrir a página — `"current"` = o ano
-     * civil de hoje, ou um ano literal ("2026"). Ausente = "all" (todos), que
+     * civil de hoje (o anterior enquanto o novo não tiver provas), ou um ano literal ("2026"). Ausente = "all" (todos), que
      * é o comportamento de sempre e o de todas as páginas menos a /wagr.
      *
      * ⚠ Existe por CUSTO DE RENDER, não por gosto: a /wagr traz ~8.000 eventos

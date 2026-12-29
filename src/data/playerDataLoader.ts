@@ -10,6 +10,7 @@ import { canonicalCourseName, rotateAroeira2HolesIfNeeded, resolveAroeiraIIByPar
 import { stripAccents } from "../utils/normName";
 import { numSafe, somaDe } from "../utils/mathUtils";
 import { cachedFetchJson, memoAsync } from "./fetchCache";
+import { escalaoDeHoje } from "../utils/format";
 import { indexFromWindow } from "../utils/whsCalc";
 
 /* ─── Tipos (espelham a estrutura gerada pelo pipeline Node) ─── */
@@ -666,7 +667,12 @@ export async function loadPlayerData(fedId: string): Promise<PlayerPageData> {
 /* 10/11/2026: `memoAsync` — um 502 passageiro devolve `{}` a quem pediu mas não
  * fica guardado (antes as fichas ficavam sem a tabela global até recarregar). */
 const _loadCrossData = memoAsync<Record<string, CrossPlayerData>>(
-  async () => (await cachedFetchJson<Record<string, CrossPlayerData>>("/data/cross-data.json")) ?? {},
+  async () => {
+    const cross = (await cachedFetchJson<Record<string, CrossPlayerData>>("/data/cross-data.json")) ?? {};
+    // O escalão de hoje, como no `loadPlayers` (o gravado é o do dia em que o ficheiro se fez).
+    for (const p of Object.values(cross)) p.escalao = escalaoDeHoje(p.birthYear ? String(p.birthYear) : null) ?? p.escalao;
+    return cross;
+  },
   { fallback: () => ({}) },
 );
 

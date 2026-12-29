@@ -22,6 +22,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useParams, useNavigate, Navigate } from "react-router-dom";
 import { Toolbar, ToolbarTitle, ToolbarMeta, ToolbarSep } from "../ui/Toolbar";
 import { cachedFetchJson } from "../data/fetchCache";
+import { jovensFiles, loadFpgFilesIndex } from "../data/fpgFilesIndex";
 import { useJson } from "../hooks/useJson";
 import { JovensAnaliseView } from "../ui/JovensAnaliseView";
 import LoadingState from "../ui/LoadingState";
@@ -66,8 +67,6 @@ const TAB_LABELS: Record<TabKey, string> = {
 const SEM_NAT: NationalityMap = {};
 const SEM_INFO: PlayerInfoMap = {};
 
-const JOVENS_YEARS = ["2026", "2025", "2024", "2023", "2022", "2020", "2019"];
-
 export default function TitulosPage() {
   const { tab: tabParam } = useParams<{ tab?: string }>();
   const navigate = useNavigate();
@@ -100,9 +99,9 @@ export default function TitulosPage() {
     if (activeTab !== "regional") return;
     if (regLoaded) return;
     let alive = true;
-    Promise.all(
-      JOVENS_YEARS.map((y) =>
-        cachedFetchJson<JovensFile>(`/data/jovens_${y}.json`)
+    loadFpgFilesIndex().then((ix) => Promise.all(
+      jovensFiles(ix).map(({ url, year: y }) =>
+        cachedFetchJson<JovensFile>(url)
           .then((d) =>
             (d?.tournaments || []).map((t) => ({
               ...t,
@@ -111,7 +110,7 @@ export default function TitulosPage() {
           )
           .catch(() => [] as Tournament[]),
       ),
-    ).then((arr) => {
+    )).then((arr) => {
       if (!alive) return;
       const merged = arr.flat() as Tournament[];
       const seen = new Map<string, Tournament>();

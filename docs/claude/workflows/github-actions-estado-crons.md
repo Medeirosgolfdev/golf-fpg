@@ -85,3 +85,16 @@ zero registos):
 
 ---
 
+## Viragem do ano (2026-12-29)
+
+Nenhuma rotina tem o ano escrito à mão (trava: `scripts/viragem-do-ano.test.js`). O que acontece sozinho em Janeiro:
+- **Espanha** lê o ano anterior e o corrente (`FCG_YEARS`, `LGS_SEASONS`); a guarda do scope FCG compara só os mesmos anos.
+- **GJG** lê também o ano anterior durante Janeiro (há provas que acabam a 30/12); ano sem provas no catálogo → exit 2.
+- **França**: ano sem provas → exit 2. Provas só com ±par entram (`soToPar`), sem linhas de equipa (`semEquipas`) e com as datas do evento.
+- **Drive**: sem rankings do ano novo → exit 2 e o relatório do verify da época anterior fica; Classificações e Sub-12 nunca trocam a época por um ficheiro vazio.
+- **Escalões**: o site calcula-os ao abrir, pela data de nascimento e o dia em Lisboa (`escalaoDeHoje`/`ageLevelDeHoje`, `utils/format.ts`, aplicados no `loadPlayers`, `loadFederados*` e `loadCrossData`) — mudam à meia-noite de 31/12, sem publicar nada. O `players.json` acerta-se na 1.ª corrida do `update-data` (`pipeline.js`, para todos).
+- **Site**: `defaultYear: "current"` abre no ano anterior enquanto o novo não tiver provas (`anoPorOmissao`); os `jovens_AAAA.json` saem do `fpg-files-index.json`.
+
+**Precisa de informação de fora:** OM Júnior CGSS (regulamento e calendário do clube → `EPOCAS` em `build-om-cgss-junior.js`, ano no workflow, `OM_FIM_EPOCA`/`OM_CALENDAR`; até lá fica a época de 2026, que não se relê) e Ranking PJA (lista de membros do ano em `pja-members.json` e o ano no `ranking-pja/index.html`; até lá fica 2026).
+
+Ensaio com o relógio adiantado: `NODE_OPTIONS="--require <ficheiro que substitui Date>"` à frente do vitest e dos scripts.

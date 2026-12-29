@@ -33,7 +33,7 @@ import {
 } from "./nacional2026Loader";
 import { FEATURED_TOURNAMENTS, buildFeaturedSynthetic, drawsDaLista, inferEscalao, stripEscalaoSuffix } from "./featuredTournaments";
 import { aplicarResultadosAoVivo, type ResultadosAoVivo } from "./resultadosAoVivo";
-import { loadFpgFilesIndex, fpgFileUrls, pullTorneiosIndexOf } from "./fpgFilesIndex";
+import { loadFpgFilesIndex, fpgFileUrls, jovensFiles, pullTorneiosIndexOf } from "./fpgFilesIndex";
 import { yearMatchesFilter, type DriveData, type FileMeta, type TournPill } from "../pages/fpg/constants";
 import { isDriveOrAquapor, isHiddenNonManuelDrive, tournamentHasManuel, matchesTournamentSearch } from "./fpgUtils";
 import { isClubesMatchPlay } from "./clubesFormats";
@@ -279,15 +279,6 @@ export function useFpgMainData(): FpgMainData {
 
 /* ── Jovens ───────────────────────────────────────────────────────────── */
 
-const JOVENS_FILES = [
-  { url: "/data/jovens_2026.json", year: "2026" },
-  { url: "/data/jovens_2025.json", year: "2025" },
-  { url: "/data/jovens_2024.json", year: "2024" },
-  { url: "/data/jovens_2023.json", year: "2023" },
-  { url: "/data/jovens_2022.json", year: "2022" },
-  { url: "/data/jovens_2020.json", year: "2020" },
-  { url: "/data/jovens_2019.json", year: "2019" },
-];
 /** Histórico dos Campeonatos Nacionais Jovens (2005-2026) — o mesmo ficheiro
  *  que alimenta a TitulosPage e a NacionaisJovensPage. Entra para os Nacionais
  *  históricos aparecerem na sidebar de /FPG/jovens (anos pré-2019 não estão em
@@ -474,7 +465,7 @@ export function useFpgJovensData(): FpgJovensData {
       }
     };
     Promise.all([
-      Promise.all(JOVENS_FILES.map(loadYear)),
+      loadFpgFilesIndex().then(ix => Promise.all(jovensFiles(ix).map(loadYear))),
       loadHistorico(),
       loadAdmissions(),
       loadAoVivo(),

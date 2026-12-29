@@ -532,7 +532,7 @@ if (require.main === module) (async () => {
 
   const typeCompetition = getArg("type", "03");
   const ligue = getArg("ligue", "01");
-  const annee = getArg("year", "2026");
+  const annee = getArg("year", String(new Date().getFullYear()));
   const trnArg = getArg("trn", null);
   const partKeyArg = getArg("partkey", null);   // opcional: vem no URL, evita a listagem
   const forceLive = args.includes("--live");     // força o gémeo live-recording (scores ao vivo do dia em curso)

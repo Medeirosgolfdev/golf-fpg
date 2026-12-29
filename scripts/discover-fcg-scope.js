@@ -41,7 +41,7 @@ const args = process.argv.slice(2);
 function argVal(flag, def) { const i = args.indexOf(flag); return i >= 0 ? args[i + 1] : def; }
 function argFlag(flag) { return args.indexOf(flag) >= 0; }
 
-const CLI_YEARS = argVal("--years", "2024,2025,2026");
+const CLI_YEARS = argVal("--years", [2, 1, 0].map((n) => new Date().getFullYear() - n).join(","));
 const CLI_SLUG = argVal("--slug", null);
 const KEEP_NON_JUVENILE = argFlag("--keep-non-juvenile");
 const DELAY_MS = parseInt(argVal("--delay", "300"), 10);
@@ -319,16 +319,20 @@ async function main() {
   // uma perda grande, preservando o ficheiro anterior.
   const prev = readPrevScope();
   if (prev && !FORCE) {
-    const before = prev.totalTournaments || (prev.tournaments || []).length;
-    if (before > 0 && final.length === 0) {
+    // Compara-se só os anos pedidos agora: ao virar do ano o mais antigo sai do scope de
+    // propósito e não pode contar como perda (a 1.ª corrida de Janeiro ficava recusada).
+    const before = (prev.tournaments || []).filter((t) => years.includes(String(t.year))).length;
+    const anosAntes = new Set((prev.tournaments || []).map((t) => String(t.year)));
+    const agora = final.filter((t) => anosAntes.has(String(t.year))).length;
+    if ((prev.tournaments || []).length > 0 && final.length === 0) {
       console.error(`[disc] ✗ Descoberta devolveu 0 torneios mas o scope actual tem ${before} — RECUSO gravar.`);
       console.error("[disc]   Provável falha do catgolf.com (edge com certificado inválido a servir página sem lista).");
       console.error("[disc]   O scope anterior fica intacto e o scrape a seguir usa-o. Forçar: --force");
       process.exitCode = 2; // 2 = sem novidades utilizáveis, NÃO é erro
       return;
     }
-    if (before > 0 && final.length < before * 0.5) {
-      console.error(`[disc] ✗ Descoberta caiu de ${before} para ${final.length} torneios (>50% de perda) — RECUSO gravar.`);
+    if (before > 0 && agora < before * 0.5) {
+      console.error(`[disc] ✗ Descoberta caiu de ${before} para ${agora} torneios nos mesmos anos (>50% de perda) — RECUSO gravar.`);
       console.error("[disc]   Se a quebra for legítima (ex: mudança de anos no --years), correr com --force");
       process.exitCode = 2;
       return;

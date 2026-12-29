@@ -100,6 +100,26 @@ function isoFromGgDate(txt, year) {
 const grossSum = (rounds) =>
   rounds.length && rounds.every((r) => typeof r.gross === "number") ? sum(rounds.map((r) => r.gross)) : null;
 
+/**
+ * Provas que só publicam o ±par (GP National U12 2026): com uma única volta e o MESMO par
+ * total em todos os tees, as pancadas são par + ±par — conferido com o EGR jogador a jogador
+ * (29/12/2026). Com várias voltas, tees de pares diferentes ou sem par oficial não se deriva nada.
+ */
+function totaisDoPar(out) {
+  const pares = new Set((out.courses || []).map((c) => c.parTotal).filter((n) => n > 0));
+  if (pares.size !== 1 || !out.dateStart || out.dateStart !== out.dateEnd) return 0;
+  const [par] = pares;
+  let n = 0;
+  for (const p of out.players) {
+    if (p.total != null || p.toPar == null || p.rounds.length || p.roundScores.length) continue;
+    p.total = par + p.toPar;
+    p.roundScores = [p.total];
+    n++;
+  }
+  if (n) out.rounds = Math.max(out.rounds, 1);
+  return n;
+}
+
 /** JobFile (scrapeEdition) → formato ffgolf/{year}_{slug}.json (lido pela FFGPage). */
 function jobfileToFfgolf(jf, t, lid) {
   const players = [];
@@ -173,8 +193,10 @@ function jobfileToFfgolf(jf, t, lid) {
   const out = {
     tournament: jf.tournament || t.title || t.slug,
     slug: t.slug, year: t.year, section: t.section || "grands-prix-jeunes",
-    dateStart: allIso[0] || null,
-    dateEnd: allIso[allIso.length - 1] || null,
+    // Sem cartões não há datas nas voltas: valem as do evento no GolfGenius. Sem data
+    // nenhuma a prova nunca se dá por acabada (ffgolf-prova-fechada) e relia-se sempre.
+    dateStart: allIso[0] || jf.startDate || null,
+    dateEnd: allIso[allIso.length - 1] || jf.endDate || null,
     source: `${GG}/pages/${t.gg_page}`, gg_page: t.gg_page, gg_league: lid || t.gg_league || null,
     stats_page: null, scrapedAt: new Date().toISOString(),
     course, courses,
@@ -237,7 +259,7 @@ function needsFetch(outPath) {
   catch { return true; }
 }
 
-(async () => {
+if (require.main === module) (async () => {
   const cat = JSON.parse(fs.readFileSync(CATALOG_PATH, "utf8"));
   let list = (cat.tournaments || cat).filter((t) => t.gg_page);
   if (yearArg) list = list.filter((t) => t.year === yearArg);
@@ -265,7 +287,7 @@ function needsFetch(outPath) {
       }
       const jf = await scrapeEdition(
         { name: t.title || disc.title, year: t.year, divisions },
-        { skipScorecards }
+        { skipScorecards, soToPar: true, semEquipas: true }
       );
       const ffg = jobfileToFfgolf(jf, t, disc.lid);
       if (!ffg.players.length) { console.log(`   ⚠ ${t.slug}: 0 jogadores mesmo por tournament_results`); empty++; continue; }
@@ -274,6 +296,8 @@ function needsFetch(outPath) {
       // + metros + SI por buraco de cada tee — substitui o par inferido.
       if (ffg.course.metersSource !== "cartao-oficial") {
         await applyCourseStats(ffg, disc.lid);
+        const derivados = ffg.course.parSource === "course_analytics" ? totaisDoPar(ffg) : 0;
+        if (derivados) console.log(`     ➕ ${derivados} total(is) a partir do ±par (par ${ffg.course.parTotal})`);
       }
       // Preservar o enriquecimento do tee-sheet scraper (draws + hcp) — o
       // re-fetch do leaderboard não os traz e apagava-os (caso CFJ U12 2026).
@@ -299,3 +323,5 @@ function needsFetch(outPath) {
   // Falhas sem nada gravado = erro (antes saía 2 e o workflow ficava verde).
   process.exit(saved > 0 ? 0 : errors > 0 ? 1 : 2);
 })().catch((e) => { console.error("❌", e); process.exit(1); });
+
+module.exports = { jobfileToFfgolf, totaisDoPar };

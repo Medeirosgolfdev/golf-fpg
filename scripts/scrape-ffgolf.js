@@ -1361,6 +1361,8 @@ function parseArgs(argv) {
   }
 
   if (!tournaments.length) {
+    // Em Janeiro o ano novo ainda não tem provas no catálogo: não é erro (exit 2).
+    if (args.year && !args.slug) { console.log(`ℹ Sem provas de ${args.year} no catálogo.`); process.exit(2); }
     console.error("❌ Nenhum torneio para processar");
     process.exit(1);
   }

@@ -294,7 +294,7 @@ export default function PlayerDetail({ fedId, selected, onMetaLoaded }: { fedId:
               fed={selected.fed}
               sex={selected.sex}
               dob={selected.dob}
-              escalao={selected.escalao ? (meta?.escalao || selected.escalao) : null}
+              escalao={selected.escalao || null}
               club={meta?.club || clubLong(selected) || null}
               countryPrefix={(selected as unknown as MergedPlayer)._federadoRaw?.country_prefix}
               country={(selected as unknown as MergedPlayer)._federadoRaw?.country}

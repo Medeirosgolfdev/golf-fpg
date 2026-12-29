@@ -315,6 +315,8 @@ async function scrapeLeaderboard(v2tid, opts = {}) {
   const evRounds  = sortRounds(ev.rounds || [], ev.rounds || []);
   const players = aggs
     .filter((agg) => {
+      // Linha de equipa (vários jogadores num só resultado): não é um jogador. Só quem o pede.
+      if (opts.semEquipas && (agg.member_ids_str || []).length > 1) return false;
       const d = agg.disposition || '';
       if (d === 'DNS' || d === 'NS') return false;
       if (d === 'WD') return (agg.rounds || []).some((r) => parseGross(r.total) != null);
@@ -332,7 +334,9 @@ async function scrapeLeaderboard(v2tid, opts = {}) {
       rounds:     sortRounds(agg.rounds || [], ev.rounds || []).map((r, i) => ({ day: i + 1, scores: [], gross: parseGross(r.total) ?? 0 })),
       ...(agg.disposition ? { disposition: agg.disposition } : {}),
     }))
-    .filter((p) => p.name && (p.total != null || p.roundGross.length > 0));
+    // Há provas que só publicam o ±par, sem pancadas (GP National U12 2026): com `soToPar`
+    // essas linhas também contam. Uma lista por começar não tem ±par e continua de fora.
+    .filter((p) => p.name && (p.total != null || p.roundGross.length > 0 || (opts.soToPar && p.toPar != null)));
   players.sort((a, b) => {
     const pa = parseInt(String(a.pos).replace(/^T/i, ''), 10) || 9999;
     const pb = parseInt(String(b.pos).replace(/^T/i, ''), 10) || 9999;

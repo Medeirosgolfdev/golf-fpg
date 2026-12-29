@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { fpgFileUrls, pullTorneiosIndexOf, FPG_FILES_INDEX_URL, type FpgFilesIndex } from "../fpgFilesIndex";
+import { fpgFileUrls, jovensFiles, pullTorneiosIndexOf, FPG_FILES_INDEX_URL, type FpgFilesIndex } from "../fpgFilesIndex";
 import { loadPullTorneios } from "../fpgPageLoader";
 import { invalidateCache } from "../fetchCache";
 // O mesmo gerador que corre no predev/prebuild.
@@ -23,6 +23,12 @@ describe("índice dos ficheiros FPG (gerado de public/data)", () => {
       expect(urls.length).toBeGreaterThan(0);
       expect(urls.filter(u => !existe.has(u))).toEqual([]);
     }
+  });
+
+  it("nacionais de jovens: todos os anos com ficheiro, do mais recente para o mais antigo", () => {
+    expect(jovensFiles({ data: ["jovens_2026.json", "jovens_2027.json", "jovens_x.json", "outro.json"] }))
+      .toEqual([{ url: "/data/jovens_2027.json", year: "2027" }, { url: "/data/jovens_2026.json", year: "2026" }]);
+    expect(jovensFiles(index).length).toBe(nomes.filter(n => /^jovens_\d{4}\.json$/.test(n)).length);
   });
 
   it("aquapor de 2026: só os meses com ficheiro (o loader do PJA pede desde 2026)", () => {

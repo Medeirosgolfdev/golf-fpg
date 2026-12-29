@@ -65,6 +65,20 @@ const YEAR = parseInt(argVal("--year", "2026"), 10);
 const YY = String(YEAR % 100).padStart(2, "0");
 const MAX_JUNIOR_AGE = 18;
 
+/* Épocas com regulamento conhecido e o dia em que fecham (regra 8). Uma época fechada não se
+ * relê (só com --force): a de 2026 bate com a OM Júnior oficial do clube (13/11/2026). Ao chegar
+ * o regulamento de uma época nova: linha aqui, provas em PENDING_EVENTS, a tabela PTS se mudar, o
+ * ano no workflow e OM_FIM_EPOCA/OM_CALENDAR em fpgOmRanking.tsx. */
+const EPOCAS = { 2026: "2026-11-14" };
+const DIAS_MARGEM = 30;
+
+/** "aberta" | "fechada" (acabou há mais de DIAS_MARGEM dias) | "sem-regulamento". */
+function estadoDaEpoca(ano, hoje = new Date()) {
+  const fim = EPOCAS[ano];
+  if (!fim) return "sem-regulamento";
+  return Date.parse(`${fim}T00:00:00Z`) + (DIAS_MARGEM + 1) * 86400000 <= hoje.getTime() ? "fechada" : "aberta";
+}
+
 function argVal(f, d) { const i = process.argv.indexOf(f); return i >= 0 ? process.argv[i + 1] : d; }
 
 /* Ordens de Mérito adultas oficiais (para derivar provas+nível e para os links). */
@@ -307,7 +321,16 @@ async function tournamentsLST(startIndex) {
 }
 
 /* ── main ── */
-(async () => {
+if (require.main === module) (async () => {
+  const estado = estadoDaEpoca(YEAR);
+  if (estado === "sem-regulamento") {
+    console.error(`[om-junior] não há regulamento da época ${YEAR} (ver EPOCAS) — nada feito.`);
+    process.exit(1);
+  }
+  if (estado === "fechada" && !process.argv.includes("--force")) {
+    console.log(`[om-junior] época ${YEAR} fechada a ${EPOCAS[YEAR]} — não se relê (--force para reler).`);
+    process.exit(2);
+  }
   console.log(COOKIE
     ? "[om-junior] cookies presentes — gateway público primeiro, cookies como fallback."
     : "[om-junior] sem cookies — só gateway público (ack, sem credenciais).");
@@ -488,3 +511,5 @@ async function tournamentsLST(startIndex) {
   if (man) console.log(`[om-junior]   Manuel: ${man.total} pts (${man.played} provas), ${man.rank}º`);
   if (man && mar) console.log(`[om-junior]   Manuel×Maria Câmara: ${man.total} vs ${mar.total} ${man.total === mar.total ? "(empate ✓)" : ""}`);
 })().catch(e => { console.error("[om-junior] ERRO:", e); process.exit(1); });
+
+module.exports = { estadoDaEpoca };

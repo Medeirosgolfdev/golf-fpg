@@ -490,6 +490,25 @@ export function escalaoAtDate(
   return "Super Sénior";
 }
 
+/** Escalão de HOJE no vocabulário do players.json (Sub-10 … Sub-18, Absoluto dos 19 aos
+ *  49, Sénior). Calcula-se ao abrir o site: muda à meia-noite de 31/12, sem esperar que o
+ *  ficheiro seja regravado (29/12/2026). Sem data de nascimento → null. */
+export function escalaoDeHoje(dob: string | null | undefined, hoje: string = todayIso()): string | null {
+  const e = escalaoAtDate(dob, hoje);
+  if (!e) return null;
+  if (e === "Sub 21" || e === "Sub 24") return "Absoluto";
+  return e === "Super Sénior" ? "Sénior" : e.replace("Sub ", "Sub-");
+}
+
+/** O mesmo nos códigos do cadastro da FPG (`age_level`: "SUB14", "MidAmateur", "Senior"…). */
+export function ageLevelDeHoje(dob: string | null | undefined, hoje: string = todayIso()): string | null {
+  const e = escalaoAtDate(dob, hoje);
+  if (!e) return null;
+  if (e === "Absoluto") return "MidAmateur";
+  if (e === "Sénior") return "Senior";
+  return e === "Super Sénior" ? "SuperSenior" : e.replace("Sub ", "SUB");
+}
+
 /* ═══════ Name Display ═══════ */
 
 /** Partículas que ficam em minúsculas no meio de nomes (de, da, van, etc.) */

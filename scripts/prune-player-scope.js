@@ -15,7 +15,7 @@
  *   • MANTÉM sempre: Manuel, a coorte curada dos 18 rapazes que a página
  *     /analise-percurso-juniores usa, e quem tem tag `PJA` ou
  *     `inscrito-nacional`.
- *   • MANTÉM juniores com voltas no ano corrente e índice dentro do tecto do
+ *   • MANTÉM juniores com voltas nos últimos 12 meses e índice dentro do tecto do
  *     escalão (LIMITES abaixo) — o universo competitivo em que o Manuel joga.
  *   • APAGA o resto: adultos sem PJA, juniores inactivos e juniores em início
  *     de percurso (sem índice ou acima do tecto).
@@ -27,7 +27,7 @@
  * USO:
  *   node scripts/prune-player-scope.js            # dry-run (default)
  *   node scripts/prune-player-scope.js --apply
- *   node scripts/prune-player-scope.js --apply --year 2026
+ *   node scripts/prune-player-scope.js --apply --year 2026   # só quem jogou desde 1/1 desse ano
  *   node scripts/prune-player-scope.js --restore 40452 31831   # repor jogadores
  * ═══════════════════════════════════════════════════════════════════════
  */
@@ -63,11 +63,16 @@ const TAGS_FIXAS = ["PJA", "inscrito-nacional", "simulador"];
 const args  = process.argv.slice(2);
 const APPLY = args.includes("--apply");
 const RESTORE = args.includes("--restore");
-const YEAR  = Number((args[args.indexOf("--year") + 1] || "").match(/^\d{4}$/) ? args[args.indexOf("--year") + 1] : new Date().getFullYear());
+const anoArg = args.includes("--year") ? args[args.indexOf("--year") + 1] : null;
+/* Últimos 12 meses, não «o ano corrente»: em Janeiro quase ninguém tem voltas do ano novo e o
+ * corte levava os juniores quase todos (29/12/2026). */
+const DESDE = /^\d{4}$/.test(anoArg || "") ? `${anoArg}-01-01` : ((d) => {
+  d.setUTCFullYear(d.getUTCFullYear() - 1); return d.toISOString().slice(0, 10);
+})(new Date());
 
-const anoUltimaVolta = (s) => {
+const diaUltimaVolta = (s) => {
   const m = /(\d{2})-(\d{2})-(\d{4})/.exec(s || "");
-  return m ? Number(m[3]) : 0;
+  return m ? `${m[3]}-${m[2]}-${m[1]}` : "";
 };
 const indice = (p) => (p.hcp == null || p.hcp >= HCP_SEM_INDICE ? Infinity : p.hcp);
 
@@ -77,7 +82,7 @@ function manter(p) {
   for (const t of TAGS_FIXAS) if ((p.tags || []).includes(t)) return t;
   const tecto = LIMITES[p.escalao];
   if (tecto == null) return null;                       // adulto / sénior
-  if (anoUltimaVolta(p.lastRound) < YEAR) return null;  // inactivo
+  if (diaUltimaVolta(p.lastRound) < DESDE) return null;  // inactivo
   if (indice(p) > tecto) return null;                   // acima do tecto
   return "activo-" + p.escalao;
 }
@@ -196,7 +201,7 @@ if (fs.existsSync(auditPath)) {
 const todos = { ...anterior, ...removed };
 fs.writeFileSync(auditPath, JSON.stringify({
   gerado_em: new Date().toISOString(),
-  regra: { LIMITES, ano: YEAR, fixos: { manuel: MANUEL, coorte: COORTE_PERCURSO, tags: TAGS_FIXAS } },
+  regra: { LIMITES, desde: DESDE, fixos: { manuel: MANUEL, coorte: COORTE_PERCURSO, tags: TAGS_FIXAS } },
   total: Object.keys(todos).length,
   players: todos,
 }, null, 2) + "\n");

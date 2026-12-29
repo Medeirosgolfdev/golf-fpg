@@ -80,7 +80,7 @@ function parseArgs(argv) {
   for (let i = 2; i < argv.length; i++) {
     const a = argv[i];
     const next = argv[i + 1];
-    if (a === "--year") { args.year = parseInt(next, 10); i++; }
+    if (a === "--year") { args.years = String(next).split(",").map(n => parseInt(n, 10)).filter(Boolean); i++; }
     else if (a === "--slug") { args.slug = next; i++; }
     else if (a === "--slugs") { args.slugs = next.split(","); i++; }
     else if (a === "--tid") { args.tid = parseInt(next, 10); i++; }
@@ -698,13 +698,14 @@ async function main() {
   const catalog = loadCatalog();
 
   let tournaments = catalog.tournaments;
-  if (args.year) tournaments = tournaments.filter(t => t.year === args.year);
+  if (args.years) tournaments = tournaments.filter(t => args.years.includes(t.year));
   if (args.slug) tournaments = tournaments.filter(t => t.slug === args.slug);
   if (args.slugs) tournaments = tournaments.filter(t => args.slugs.includes(t.slug));
 
   if (!tournaments.length) {
     console.log("No tournaments match filters.");
-    process.exit(1);
+    // Só pelo ano: o ano novo ainda não está no catálogo — nada de novo, não é erro.
+    process.exit(args.years && !args.slug && !args.slugs ? 2 : 1);
   }
 
   console.log(`GJGL scrape: ${tournaments.length} tournaments, aks=[${args.aks.join(",")}], concurrency=${args.concurrency}`);

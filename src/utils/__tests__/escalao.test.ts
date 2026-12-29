@@ -20,7 +20,7 @@
  *     Super Sénior ...... 70+     (FPG: "SuperSenior")
  */
 import { describe, it, expect } from "vitest";
-import { escalaoAtDate, ageAtDate, anoEscalao, birthYearOf } from "../format";
+import { escalaoAtDate, escalaoDeHoje, ageLevelDeHoje, ageAtDate, anoEscalao, birthYearOf } from "../format";
 
 describe("escalaoAtDate — regra FPG year-based (year − yearOfBirth)", () => {
   describe("casos óbvios year-based", () => {
@@ -195,5 +195,23 @@ describe("dateParts / ageAtDate / birthYearOf — formatos das fontes", () => {
     expect(birthYearOf("2014-04-29")).toBe(2014);
     expect(birthYearOf("19/07/2008")).toBe(2008);
     expect(birthYearOf(null)).toBeNull();
+  });
+});
+
+describe("escalão de hoje — muda à meia-noite de 31/12 (29/12/2026)", () => {
+  it("o Manuel: Sub-12 a 31/12/2026, Sub-14 a 01/01/2027", () => {
+    expect(escalaoDeHoje("2014-04-29", "2026-12-31")).toBe("Sub-12");
+    expect(escalaoDeHoje("2014-04-29", "2027-01-01")).toBe("Sub-14");
+    expect(ageLevelDeHoje("2014-04-29", "2027-01-01")).toBe("SUB14");
+  });
+  it("vocabulário do players.json e do cadastro da FPG", () => {
+    expect(["2008", "2005", "1990", "1976", "1950"].map(a => escalaoDeHoje(a, "2026-12-31")))
+      .toEqual(["Sub-18", "Absoluto", "Absoluto", "Sénior", "Sénior"]);
+    expect(["2008", "2005", "2003", "1990", "1976", "1950"].map(a => ageLevelDeHoje(a, "2026-12-31")))
+      .toEqual(["SUB18", "SUB21", "SUB24", "MidAmateur", "Senior", "SuperSenior"]);
+  });
+  it("sem data de nascimento → null (fica o que está gravado)", () => {
+    expect(escalaoDeHoje("", "2027-01-01")).toBeNull();
+    expect(ageLevelDeHoje(null, "2027-01-01")).toBeNull();
   });
 });

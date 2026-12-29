@@ -325,6 +325,11 @@ async function pageMethod(method, params) {
   if (WITH_DETAILS) {
     console.log(`[drive-rankings] detalhe: ${detailFetched} pedidos · ${detailReused} reaproveitados do run anterior${FORCE_DETAILS ? " (--force-details)" : ""}`);
   }
+  // Época nova ainda sem rankings publicados (Janeiro): tudo respondeu, só não há nada.
+  if (found === 0 && errs === 0 && !EXPLICIT_CODES.length && !Object.values(rankings).some((r) => String(r.year) === `20${YEAR2}`)) {
+    console.log(`[drive-rankings] ainda não há rankings de 20${YEAR2} (exit 2)`);
+    process.exit(2);
+  }
   if (found === 0) {
     console.error("[drive-rankings] nenhum ranking devolveu dados — cookies expirados? (testa: node scripts/test-fpg-admissions-auth.js)");
     process.exit(1);

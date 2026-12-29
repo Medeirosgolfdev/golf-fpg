@@ -42,7 +42,7 @@ on:
         required: false
         default: ''
       fcg_years:
-        description: 'Anos FCG para discovery (ex: "2025,2026"). Default: "2025,2026".'
+        description: 'Anos FCG para discovery (ex: "2025,2026"). Default: ano anterior e corrente.'
         required: false
         default: ''
 
@@ -116,8 +116,10 @@ jobs:
           if [ -n "${{ github.event.inputs.fcg_years }}" ]; then
             echo "FCG_YEARS=${{ github.event.inputs.fcg_years }}" >> $GITHUB_ENV
           else
-            echo "FCG_YEARS=2025,2026" >> $GITHUB_ENV
+            # Ano anterior e corrente: a mudança de ano não pede edição.
+            echo "FCG_YEARS=$(( $(date -u +%Y) - 1 )),$(date -u +%Y)" >> $GITHUB_ENV
           fi
+          echo "LGS_SEASONS=$(( $(date -u +%Y) - 1 )),$(date -u +%Y)" >> $GITHUB_ENV
 
       # ── Descoberta de scopes (regenera scripts/{fcg,nextcaddy}-scope*.json) ──
       # Exit 2 = o catgolf.com respondeu degradado (0 torneios) e a guarda do
@@ -180,7 +182,7 @@ jobs:
         id: lgs
         continue-on-error: true
         timeout-minutes: 30
-        run: node scripts/scrape-livegolfscoring.js --seasons "2025,2026" --range "$LGS_RANGE" --concurrency 10 $SKIP_FLAG || [ $? -eq 2 ]
+        run: node scripts/scrape-livegolfscoring.js --seasons "$LGS_SEASONS" --range "$LGS_RANGE" --concurrency 10 $SKIP_FLAG || [ $? -eq 2 ]
 
       - name: Scrape NextCaddy (leaderboards)
         id: nextcaddy

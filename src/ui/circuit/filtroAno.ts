@@ -21,6 +21,16 @@ export function passaFiltroAno(
   return String(year) === fYear;
 }
 
+/** Ano aberto por omissão (`defaultYear`). «current» = o ano de hoje; se ainda não houver
+ *  nenhuma prova desse ano (primeiros dias de Janeiro), o mais recente antes dele — a
+ *  página não pode abrir vazia. Ausente → "all". */
+export function anoPorOmissao(def: string | undefined, anos: number[], anoHoje: number): string {
+  if (!def) return "all";
+  if (def !== "current") return def;
+  const passados = anos.filter((a) => a <= anoHoje);
+  return String(passados.length ? Math.max(...passados) : anoHoje);
+}
+
 /** A prova cabe na janela (até `limite`, o `fimDoMesSeguinte` de hoje — `utils/dias`)?
  *  Sem data passa sempre; `limite` null = sem janela. */
 export function passaJanelaFuturos(dateStart: string | null | undefined, limite: string | null): boolean {

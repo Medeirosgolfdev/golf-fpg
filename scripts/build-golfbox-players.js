@@ -68,7 +68,7 @@ const argv = process.argv.slice(2);
 const arg = (n, d) => { const i = argv.indexOf(n); return i >= 0 && argv[i + 1] ? argv[i + 1] : d; };
 const CONCURRENCY = parseInt(arg("--concurrency", "5"), 10) || 5;
 const ALL_COMPS = argv.includes("--all-comps");
-const ANOS = new Set(arg("--anos", "2024,2025,2026").split(",").map((s) => s.trim()));
+const ANOS = new Set(arg("--anos", [2, 1, 0].map((n) => new Date().getFullYear() - n).join(",")).split(",").map((s) => s.trim()));
 const CUSTOMERS = arg("--customers", null)
   ? arg("--customers", "").split(",").map((s) => ({ id: parseInt(s.trim(), 10), nome: `customer ${s.trim()}` }))
   : CUSTOMERS_DEFAULT;

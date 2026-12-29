@@ -2,6 +2,7 @@ import type { MasterData, PlayersDb, AwayCoursesData, Course } from "./types";
 import type { MelhoriasJson } from "./melhoriasTypes";
 import { cachedFetchJson } from "./fetchCache";
 import { deepFixMojibake } from "../utils/fixEncoding";
+import { escalaoDeHoje } from "../utils/format";
 
 /**
  * Carrega master-courses.json.
@@ -35,7 +36,10 @@ export async function loadPlayers(opts?: { force?: boolean }): Promise<PlayersDb
   // Reparar mojibake à entrada (ex: "AÃ§ores", "JosÃ© GonÃ§alves") — o
   // pipeline ocasionalmente grava strings double-encoded vindas da FPG.
   // Idempotente; mesmo padrão dos loaders de federados/usePlayerData.
-  return deepFixMojibake(data);
+  const players = deepFixMojibake(data);
+  // Escalão pela data de nascimento e o dia de hoje, não o gravado: a 1 de Janeiro já é o novo.
+  for (const p of Object.values(players)) p.escalao = escalaoDeHoje(p.dob) ?? p.escalao;
+  return players;
 }
 
 /**

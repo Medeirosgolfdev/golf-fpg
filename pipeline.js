@@ -787,6 +787,16 @@ function syncPlayersJson(fedList) {
     if (changed) { db[fed] = entry; updated++; }
   }
 
+  // O escalão muda a 1 de Janeiro também para quem não tem voltas novas: a sincronização
+  // de cima só passa por quem veio nesta corrida.
+  const { calcEscalao } = require("./lib/players");
+  let mudaram = 0;
+  for (const p of Object.values(db)) {
+    const esc = p && typeof p === "object" && p.dob ? calcEscalao(p.dob) : "";
+    if (esc && esc !== p.escalao) { p.escalao = esc; mudaram++; updated++; }
+  }
+  if (mudaram) info(`[sync] escalão actualizado em mais ${mudaram} jogador(es)`);
+
   if (updated > 0) {
     // Escrita atómica COM fsync (lib/atomic-write.js via shrink-guard): o
     // tmp+rename sem fsync deixou players.json truncado várias vezes em

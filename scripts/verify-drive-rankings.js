@@ -53,6 +53,12 @@ if (!fs.existsSync(RK_FILE)) {
 }
 const RK = JSON.parse(fs.readFileSync(RK_FILE, "utf8")).rankings || {};
 
+// Época ainda sem rankings (Janeiro): não trocar o relatório da época anterior por um vazio.
+if (!Object.values(RK).some((r) => String(r.year) === String(YEAR))) {
+  console.log(`[verify-rk] sem rankings de ${YEAR} — relatório anterior mantido (exit 2)`);
+  process.exit(2);
+}
+
 /* ── Lado NOSSO: índices a partir dos drive-data mensais ────────────────── */
 // challenge: `${zone}|${escalao}` → fed → [{date, pos, pts}]
 // tour:      `${zone}`            → fed → [{date, pos, pts}]

@@ -69,7 +69,7 @@ import SexSelect from "../SexSelect";
 import Select from "../Select";
 import { ToggleChip } from "../FilterField";
 import { SoQuemJogaCtx, naoVaiJogar } from "./soQuemJoga";
-import { passaFiltroAno, passaJanelaFuturos, proximoAJogar } from "./filtroAno";
+import { anoPorOmissao, passaFiltroAno, passaJanelaFuturos, proximoAJogar } from "./filtroAno";
 import { fimDoMesSeguinte } from "../../utils/dias";
 import { toggleSet, soma, somaDe } from "../../utils/mathUtils";
 import { Tint } from "../DataStyle";
@@ -260,10 +260,8 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
 
   // ── Estado de filtros ──────────────────────────────────────────────
   const [search, setSearch] = useState("");
-  const [fYear, setFYear] = useState(() => {
-    const d = config.filters?.defaultYear;
-    return d === "current" ? String(new Date().getFullYear()) : (d ?? "all");
-  });
+  /** null = ainda não escolheram: vale o ano por omissão da página (`anoPorOmissao`). */
+  const [anoEscolhido, setFYear] = useState<string | null>(null);
   const [fEsc, setFEsc] = useState("all");
   const [fSex, setFSex] = useState("all");
   const [fSource, setFSource] = useState("all");
@@ -321,6 +319,7 @@ export default function CircuitShell({ entries, config, loading, pastEditionsPoo
     () => [...new Set(entries.map(e => e.year).filter((y): y is number => y != null))].sort((a, b) => b - a),
     [entries],
   );
+  const fYear = anoEscolhido ?? anoPorOmissao(config.filters?.defaultYear, years, Number(todayIso().slice(0, 4)));
   // Anos recentes como pills + um agrupador "<ANO" para os mais antigos (como a FPG).
   const YEAR_PILL_LIMIT = 5;
   const recentYears = useMemo(() => years.slice(0, YEAR_PILL_LIMIT), [years]);

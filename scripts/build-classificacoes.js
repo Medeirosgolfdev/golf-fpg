@@ -291,6 +291,9 @@ function main() {
 
   const merged = mergeEscalaoSplits(out);
 
+  // Ano sem provas (Janeiro): não trocar a época anterior por um ficheiro vazio.
+  if (!merged.length) { console.log(`  Sem torneios em ${YEAR} — ficheiro anterior mantido.\n`); process.exitCode = 2; return; }
+
   const payload = {
     generated: new Date().toISOString(),
     year: YEAR,

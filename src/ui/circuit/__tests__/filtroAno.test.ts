@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { passaFiltroAno, passaJanelaFuturos, proximoAJogar } from "../filtroAno";
+import { anoPorOmissao, passaFiltroAno, passaJanelaFuturos, proximoAJogar } from "../filtroAno";
 import { fimDoMesSeguinte } from "../../../utils/dias";
 import { FPG_CONFIG } from "../../../pages/fpg/fpgCircuitData";
 
@@ -17,6 +17,19 @@ describe("passaFiltroAno", () => {
     expect(passaFiltroAno(2021, "__old__", 2022)).toBe(true);
     expect(passaFiltroAno(2022, "__old__", 2022)).toBe(false);
     expect(passaFiltroAno(null, "__old__", 2022)).toBe(false);
+  });
+});
+
+describe("ano aberto por omissão", () => {
+  it("«current» sem provas do ano novo abre no anterior, nunca vazia", () => {
+    expect(anoPorOmissao("current", [2026, 2025], 2027)).toBe("2026");
+    expect(anoPorOmissao("current", [2027, 2026], 2027)).toBe("2027");
+    expect(anoPorOmissao("current", [2027, 2026], 2026)).toBe("2026");
+    expect(anoPorOmissao("current", [], 2027)).toBe("2027");
+  });
+  it("sem `defaultYear` → todos; ano escrito → esse", () => {
+    expect(anoPorOmissao(undefined, [2026], 2027)).toBe("all");
+    expect(anoPorOmissao("2025", [2026], 2027)).toBe("2025");
   });
 });
 

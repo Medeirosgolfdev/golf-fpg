@@ -23,13 +23,7 @@ const OUT_PATH = path.join(DATA_DIR, "nacionais-jovens.json");
 // só se tiverem mais jogadores. Por isso o histórico autoritativo vem PRIMEIRO.
 const SOURCE_FILES = [
   "fpg-nacionais-historico.json",  // 160 Nacionais (2004-2026) via FPG ClassifLST — autoritativo
-  "jovens_2019.json",
-  "jovens_2020.json",
-  "jovens_2022.json",
-  "jovens_2023.json",
-  "jovens_2024.json",
-  "jovens_2025.json",
-  "jovens_2026.json",
+  ...fs.readdirSync(DATA_DIR).filter((f) => /^jovens_\d{4}\.json$/.test(f)).sort(),
   // Todos os pull-torneios00N.json por ordem crescente — robusto à rotação
   // ~120/ficheiro (apanha 007, 008, ... sem editar esta lista).
   ...fs.readdirSync(DATA_DIR).filter((f) => /^pull-torneios\d{3}\.json$/.test(f)).sort(),

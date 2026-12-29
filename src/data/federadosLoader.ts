@@ -13,6 +13,7 @@
 import type { Player, PlayersDb } from "./types";
 import { cachedFetchJson } from "./fetchCache";
 import { fixMojibake } from "../utils/fixEncoding";
+import { ageLevelDeHoje } from "../utils/format";
 
 /* ── Formato bruto do JSON (snake_case da API FPG) ──────────── */
 export interface FederadoRaw {
@@ -148,6 +149,7 @@ export function loadFederados(): Promise<FederadosFile> {
         if (f.club_name) f.club_name = fixMojibake(f.club_name);
         if (f.acronym) f.acronym = fixMojibake(f.acronym);
         if (f.country) f.country = fixMojibake(f.country);
+        f.age_level = ageLevelDeHoje(f.birthdate) ?? f.age_level;
       }
       _cache = data;
       _loading = null;
@@ -196,7 +198,7 @@ export function loadFederadosInativos(): Promise<FederadoRaw[]> {
           hcp_status: data.estadosHcp[hcpStatusId] ?? "",
           hcp_status_id: hcpStatusId,
           hcp_type: "",
-          age_level: ageLevel,
+          age_level: ageLevelDeHoje(birthdate) ?? ageLevel,
           age_level_id: 0,
           player_type: typeId === 2 ? "Profissional" : "Amador",
           player_type_id: typeId,
