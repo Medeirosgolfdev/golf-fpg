@@ -60,13 +60,15 @@ const PAIS = {
   "república dominicana": "DO", "dominican republic": "DO", "guatemala": "GT", "italy": "IT", "italia": "IT",
   // Região italiana escrita no lugar do país.
   "veneto": "IT",
-  "bulgaria": "BG", "russia": "RU", "sweden": "SE", "panama": "PA", "panamá": "PA", "latvia": "LV",
+  "bulgaria": "BG", "romania": "RO", "russia": "RU", "sweden": "SE", "panama": "PA", "panamá": "PA", "latvia": "LV",
   "belgium": "BE", "portugal": "PT", "argentina": "AR", "chile": "CL", "peru": "PE", "venezuela": "VE",
   "ecuador": "EC", "costa rica": "CR", "honduras": "HN", "el salvador": "SV", "uruguay": "UY",
   "paraguay": "PY", "netherlands": "NL", "switzerland": "CH", "denmark": "DK", "norway": "NO",
   "finland": "FI", "poland": "PL", "china": "CN", "japan": "JP", "korea": "KR", "south korea": "KR",
   "india": "IN", "thailand": "TH", "philippines": "PH", "australia": "AU", "new zealand": "NZ",
   "jamaica": "JM", "bahamas": "BS", "barbados": "BB", "trinidad and tobago": "TT", "cayman islands": "KY",
+  // Junior Orange Bowl 2027 (o jogador escreve o país à mão).
+  "tunisia": "TN", "slovenija": "SI", "slovenia": "SI", "türkiye": "TR", "turkey": "TR", "the netherlands": "NL",
 };
 function paisIso(raw) {
   const k = String(raw || "").trim().toLowerCase().replace(/\s+/g, " ");
@@ -176,4 +178,4 @@ function manterAceites(anterior, novo) {
   return { ...novo, ...extra, divisions };
 }
 
-module.exports = { parseAceites, paisIso, dataPublicada, juntarAceites, manterAceites, ESCALOES };
+module.exports = { parseAceites, chaveEsc, paisIso, dataPublicada, juntarAceites, manterAceites, ESCALOES };

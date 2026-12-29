@@ -21,6 +21,7 @@ import { normName } from "../../utils/normName";
 import { buildEvoMap, type EvoEntry } from "../../hooks/useEvoComparison";
 import type { Tournament as FPGTournament, ScorecardOptions } from "../fpgTypes";
 import type { FpgDraw } from "../nacional2026Loader";
+import type { Aceite } from "./aceites";
 import { playedParTotal } from "../fpgUtils";
 import { intlScorecardOptions } from "../intlScorecard";
 import { buildFpgDraw, indexByName } from "../intlDraw";
@@ -40,10 +41,14 @@ export interface JobDivision { division: string; source?: string; tid?: string; 
   /** CR/Slope que a organização não publica, tirados dos cartões FPG dos portugueses
    *  (`ratingNota` diz de quais clubes) — SD marcado como estimado. */
   ratingEstimado?: boolean; ratingNota?: string | null;
+  /** Lista de inscritos publicada antes da prova (`players` vazio até haver resultados). */
+  accepted?: Aceite[];
   players: JobPlayer[]; draws?: Record<string, { round: number; label?: string; date?: string; groups: JobDrawGroup[] }>; }
 export interface JobFile { tournament: string; year: number; stop?: number | null; source?: string; course?: string | null; startDate?: string | null; endDate?: string | null;
   /** Outras páginas da prova no organizador (informação, horários). */
-  links?: { label: string; url: string }[]; divisions: JobDivision[]; }
+  links?: { label: string; url: string }[];
+  acceptedList?: { url: string; published: string | null; total: number };
+  divisions: JobDivision[]; }
 
 // Divisão 1 = Rapazes, Divisão 2 = Raparigas (consistente em todas as edições JOB).
 export const JOB_DIV_LABELS = ["Rapazes", "Raparigas"];

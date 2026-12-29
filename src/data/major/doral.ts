@@ -10,9 +10,10 @@
  * Boys 8-9: 9 buracos (H10-H18) · Boys 10-11 / 12-13: 18 buracos.
  * Tirado da DORALPage a 21/10/2026 — comportamento igual ao que estava lá.
  */
+import { soma } from "../../utils/mathUtils";
 import { holesByMajority, intlCountryCell, isNoCardGross } from "../intlCommon";
 import type { Tournament as FPGTournament } from "../fpgTypes";
-import { buildFPGTournament, type IntlPlayerIn } from "../intlTournament";
+import { buildFPGTournament, type IntlPlayerIn, type IntlRoundIn } from "../intlTournament";
 import type { FpgAdmissions } from "../nacional2026Loader";
 import { aceitesParaInscricoes } from "./aceites";
 
@@ -26,6 +27,9 @@ export interface DoralRound {
   f9?: number;
   b9?: number;
   gross: number;
+  /** Cartão desta volta quando não foi no campo do escalão (2026: a final dos
+   *  14+ no Blue Monster) — par e metros por cima dos da divisão. */
+  card?: IntlRoundIn["card"];
 }
 export interface DoralPlayer {
   id: string;
@@ -56,6 +60,9 @@ export interface DoralDivision {
    *  (DORAL_DIVISION_META). Campo diferente = os metros e o CR/Slope do escalão
    *  não servem e ficam de fora. */
   course?: string;
+  /** Metros por buraco DESTE ano (página oficial de distâncias). Tees do ano =
+   *  os metros e o CR/Slope habituais do escalão não servem. */
+  metres?: number[];
   /** Lista de ACEITES publicada antes do torneio (`scrape-doral-aceites.js`). */
   accepted?: DoralAccepted[];
   players: DoralPlayer[];
@@ -116,11 +123,11 @@ export interface DoralEntry {
 /* ── Ficheiros de dados ─────────────────────────────────────── */
 /* Todos os anos disponíveis em GolfGenius. Ficheiros em falta (404) são
    tolerados graciosamente pelo loader — só aparecem na UI os que existirem.
-   Para scrapar um ano novo: `node scripts/scrape-golfgenius-v3.js --year YYYY` */
+   Para scrapar um ano novo: `node scripts/scrape-doral-resultados.js --year YYYY` */
 export const DORAL_FILES: { url: string; sourceUrl: string }[] = [
   {
     url: "/data/ftm_doral_2026.json",
-    sourceUrl: "https://tftm-2026firstteemiamidoraljrclassic.golfgenius.com/pages/6172157",
+    sourceUrl: "https://tftm-2026firstteemiamidoraljrclassic.golfgenius.com/pages/6172188",
   },
   {
     url: "/data/ftm_doral_2025.json",
@@ -202,6 +209,14 @@ export function normalizeDoralCategory(raw: string): string {
 }
 
 
+/** Metros por buraco → os totais que o cartão mostra (ida e volta só nos de 18). */
+function metrosDoAno(metres: number[]): Pick<DivMeta, "metres" | "metresF9" | "metresB9" | "metresTotal"> {
+  const metresTotal = soma(metres);
+  if (metres.length !== 18) return { metres, metresTotal };
+  const metresF9 = soma(metres.slice(0, 9));
+  return { metres, metresF9, metresB9: metresTotal - metresF9, metresTotal };
+}
+
 export function normalizeDoralFile(raw: DoralFile, sourceUrl: string): DoralEntry[] {
   return raw.divisions.map((div): DoralEntry => {
     // Pela MAIORIA dos cartões (`holesByMajority`) — 10/11/2026 (J13): com
@@ -243,7 +258,9 @@ export function normalizeDoralFile(raw: DoralFile, sourceUrl: string): DoralEntr
     const metaKeyNorm = normalizeDoralCategory(div.division);
     const metaEsc = DORAL_DIVISION_META[div.division] ?? DORAL_DIVISION_META[metaKeyNorm];
     // Campo do ano diferente do habitual do escalão → metros/CR/Slope do escalão não servem.
-    const meta: DivMeta = metaEsc && (!div.course || div.course === metaEsc.course)
+    const meta: DivMeta = div.metres
+      ? { course: div.course ?? metaEsc?.course ?? "", ...metrosDoAno(div.metres) }
+      : metaEsc && (!div.course || div.course === metaEsc.course)
       ? metaEsc
       : { course: div.course ?? "", metres: [], metresTotal: 0 };
     const normCategory = normalizeDoralCategory(div.division);

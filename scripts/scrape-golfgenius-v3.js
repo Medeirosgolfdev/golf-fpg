@@ -332,7 +332,10 @@ async function scrapeEdition(edition, page, context, opts = {}) {
           b9: r.b9, gross: r.gross,
         }));
         const computedTotal = formattedRounds.length > 0 ? formattedRounds.reduce((a, r) => a + r.gross, 0) : null;
-        const total = lb.grossTotal ?? computedTotal;
+        // Com 3 voltas a 4.ª coluna da classificação é a R3, não o total: vale a soma dos
+        // cartões. O par vem da tabela fixa DIVISION_PAR — depois de reler um ano antigo,
+        // correr scripts/fix-doral-totais.js (par oficial desse ano).
+        const total = formattedRounds.length >= 3 ? computedTotal : (lb.grossTotal ?? computedTotal);
         if (formattedRounds.length === 0) process.stdout.write("⚠️  sem scores");
         else process.stdout.write(`✅ ${formattedRounds.length}R ${formattedRounds.map((r) => r.gross).join("+")}=${total}`);
         players.push({

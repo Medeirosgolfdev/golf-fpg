@@ -393,6 +393,8 @@ function buildGgJob() {
       if (valid.length === 0 && src.preField && f.divisions.some((dv) => dv.draws && Object.keys(dv.draws).length)) {
         valid = players;
       }
+      // Só a lista de inscritos (Junior Orange Bowl, scrape-orangebowl-inscritos.js).
+      if (valid.length === 0) valid = f.divisions.flatMap((dv) => dv.accepted || []);
       // Torneio ainda sem campo/scores (ex: evento futuro por começar) → não listar.
       if (valid.length === 0) continue;
       // Circuitos multi-evento/ano (Estonian Junior Tour): id com o nº da etapa.
@@ -417,7 +419,7 @@ function buildGgJob() {
         playerCount: pessoas(valid),
         divisionCount: f.divisions.length,
         hasManuel: players.some((p) => isManuelByName(p.name)),
-        hasPt: players.some((p) => isPtCountry(p.country) || isManuelByName(p.name)),
+        hasPt: [...players, ...valid].some((p) => isPtCountry(p.country) || isManuelByName(p.name)),
         escalao: f.divisions.length === 1 ? f.divisions[0].division : undefined,
       });
       // Veteranos só com quem tem SCORES — um campo semeado (preField) ainda

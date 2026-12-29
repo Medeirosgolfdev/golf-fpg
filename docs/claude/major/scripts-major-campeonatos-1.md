@@ -105,6 +105,13 @@ Scramble/Nassau/Prueba). O `discoverDivisions` (modo pages, ex: UA) já **exclui
 side events** (`isSideEvent`: Adult/Par 3/Scramble/Nassau/Prueba) e **ordena** as
 divisões Boys→Girls, idade crescente.
 
+### scrape-orangebowl-inscritos.js — inscritos do Junior Orange Bowl antes da prova
+
+`fetch` ao widget `players` do GolfGenius → `orangebowl_{ano}.json` com uma só divisão
+«Inscritos» (`accepted`; a fonte não diz o sexo e não se adivinha). Edição em `EDICAO`
+(2027: liga e página). Nunca escreve por cima de resultados. Exit 2 = igual. O catálogo
+e a `/major` mostram-na na aba «Inscrições» (29/12/2026).
+
 ### scrape-junior-orange-bowl.js — GolfGenius genérico (pages, Playwright, LEGADO p/ multi-divisão)
 Serve o JOB/World Junior Girls (páginas simples). Tem UA + México no `EDITIONS` +
 `SLUG_OVERRIDES` (incl. `romanToInt` para "LXXV"=75 → 2026) **mas parte-se em

@@ -3492,6 +3492,34 @@
               "f9": 58,
               "b9": 58,
               "gross": 116
+            },
+            {
+              "day": 2,
+              "date": "Mon, December 21",
+              "scores": [
+                6,
+                9,
+                7,
+                17,
+                7,
+                7,
+                5,
+                6,
+                4,
+                6,
+                9,
+                5,
+                5,
+                8,
+                4,
+                7,
+                4,
+                9
+              ],
+              "f9": 68,
+              "b9": 57,
+              "gross": 125,
+              "course": "Golden Palm (Boys 10-11)"
             }
           ]
         }
@@ -4414,17 +4442,17 @@
       "name": "Boys 12 & 13 Division",
       "par": [
         4,
-        4,
         5,
-        3,
-        4,
-        4,
-        3,
-        4,
-        4,
         4,
         5,
         4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        3,
         4,
         4,
         3,
@@ -4432,8 +4460,8 @@
         3,
         4
       ],
-      "parF9": 35,
-      "parB9": 36,
+      "parF9": 36,
+      "parB9": 35,
       "parTotal": 71,
       "players": [
         {
@@ -8669,34 +8697,55 @@
           "r2Gross": null,
           "rounds": []
         }
+      ],
+      "course": "Golden Palm",
+      "metres": [
+        368,
+        434,
+        363,
+        428,
+        309,
+        353,
+        168,
+        361,
+        140,
+        277,
+        494,
+        115,
+        274,
+        347,
+        125,
+        443,
+        159,
+        329
       ]
     },
     {
       "division": "Girls 12-13",
       "name": "Girls 12 & 13 Division",
       "par": [
-        4,
+        5,
+        3,
         5,
         4,
         5,
-        4,
-        4,
         3,
         4,
         3,
         4,
         5,
         3,
-        4,
-        4,
-        3,
         5,
+        4,
         3,
-        4
+        4,
+        3,
+        4,
+        5
       ],
       "parF9": 36,
-      "parB9": 35,
-      "parTotal": 71,
+      "parB9": 36,
+      "parTotal": 72,
       "players": [
         {
           "id": "760435060",
@@ -10378,6 +10427,27 @@
           "r2Gross": null,
           "rounds": []
         }
+      ],
+      "course": "Red Tiger",
+      "metres": [
+        467,
+        146,
+        428,
+        223,
+        389,
+        111,
+        305,
+        110,
+        306,
+        428,
+        128,
+        397,
+        268,
+        118,
+        315,
+        146,
+        245,
+        418
       ]
     },
     {
@@ -10414,7 +10484,7 @@
           "birthYear": null,
           "pos": 1,
           "toPar": -1,
-          "total": 72,
+          "total": 215,
           "r1Gross": 72,
           "r2Gross": 71,
           "rounds": [
@@ -10511,7 +10581,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 14,
-          "total": 74,
+          "total": 230,
           "r1Gross": 77,
           "r2Gross": 79,
           "rounds": [
@@ -10608,7 +10678,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 14,
-          "total": 77,
+          "total": 230,
           "r1Gross": 76,
           "r2Gross": 77,
           "rounds": [
@@ -10705,7 +10775,7 @@
           "birthYear": null,
           "pos": 4,
           "toPar": 15,
-          "total": 78,
+          "total": 231,
           "r1Gross": 76,
           "r2Gross": 77,
           "rounds": [
@@ -10802,7 +10872,7 @@
           "birthYear": null,
           "pos": 5,
           "toPar": 18,
-          "total": 76,
+          "total": 234,
           "r1Gross": 77,
           "r2Gross": 81,
           "rounds": [
@@ -10899,7 +10969,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 19,
-          "total": 78,
+          "total": 235,
           "r1Gross": 78,
           "r2Gross": 79,
           "rounds": [
@@ -10996,7 +11066,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 19,
-          "total": 81,
+          "total": 235,
           "r1Gross": 82,
           "r2Gross": 72,
           "rounds": [
@@ -11093,7 +11163,7 @@
           "birthYear": null,
           "pos": 8,
           "toPar": 20,
-          "total": 80,
+          "total": 236,
           "r1Gross": 80,
           "r2Gross": 76,
           "rounds": [
@@ -11190,7 +11260,7 @@
           "birthYear": null,
           "pos": 9,
           "toPar": 21,
-          "total": 77,
+          "total": 237,
           "r1Gross": 80,
           "r2Gross": 80,
           "rounds": [
@@ -11287,7 +11357,7 @@
           "birthYear": null,
           "pos": 10,
           "toPar": 26,
-          "total": 85,
+          "total": 242,
           "r1Gross": 81,
           "r2Gross": 76,
           "rounds": [
@@ -11384,7 +11454,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 33,
-          "total": 80,
+          "total": 249,
           "r1Gross": 81,
           "r2Gross": 88,
           "rounds": [
@@ -11481,7 +11551,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 33,
-          "total": 86,
+          "total": 249,
           "r1Gross": 77,
           "r2Gross": 86,
           "rounds": [
@@ -11578,7 +11648,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 35,
-          "total": 83,
+          "total": 251,
           "r1Gross": 83,
           "r2Gross": 85,
           "rounds": [
@@ -11675,7 +11745,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 35,
-          "total": 85,
+          "total": 251,
           "r1Gross": 85,
           "r2Gross": 81,
           "rounds": [
@@ -11772,7 +11842,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 35,
-          "total": 87,
+          "total": 251,
           "r1Gross": 84,
           "r2Gross": 80,
           "rounds": [
@@ -11869,7 +11939,7 @@
           "birthYear": null,
           "pos": 16,
           "toPar": 37,
-          "total": 85,
+          "total": 253,
           "r1Gross": 83,
           "r2Gross": 85,
           "rounds": [
@@ -11966,7 +12036,7 @@
           "birthYear": null,
           "pos": 17,
           "toPar": 39,
-          "total": 79,
+          "total": 255,
           "r1Gross": 89,
           "r2Gross": 87,
           "rounds": [
@@ -12063,7 +12133,7 @@
           "birthYear": null,
           "pos": 18,
           "toPar": 42,
-          "total": 90,
+          "total": 258,
           "r1Gross": 84,
           "r2Gross": 84,
           "rounds": [
@@ -12160,7 +12230,7 @@
           "birthYear": null,
           "pos": 19,
           "toPar": 46,
-          "total": 87,
+          "total": 262,
           "r1Gross": 87,
           "r2Gross": 88,
           "rounds": [
@@ -12257,7 +12327,7 @@
           "birthYear": null,
           "pos": 20,
           "toPar": 49,
-          "total": 89,
+          "total": 265,
           "r1Gross": 89,
           "r2Gross": 87,
           "rounds": [
@@ -12354,7 +12424,7 @@
           "birthYear": null,
           "pos": 21,
           "toPar": 54,
-          "total": 94,
+          "total": 270,
           "r1Gross": 85,
           "r2Gross": 91,
           "rounds": [
@@ -12451,7 +12521,7 @@
           "birthYear": null,
           "pos": 22,
           "toPar": 55,
-          "total": 89,
+          "total": 271,
           "r1Gross": 91,
           "r2Gross": 91,
           "rounds": [
@@ -12548,7 +12618,7 @@
           "birthYear": null,
           "pos": 23,
           "toPar": 56,
-          "total": 93,
+          "total": 272,
           "r1Gross": 89,
           "r2Gross": 90,
           "rounds": [
@@ -12645,7 +12715,7 @@
           "birthYear": null,
           "pos": 24,
           "toPar": 59,
-          "total": 93,
+          "total": 275,
           "r1Gross": 97,
           "r2Gross": 85,
           "rounds": [
@@ -12742,7 +12812,7 @@
           "birthYear": null,
           "pos": 25,
           "toPar": 65,
-          "total": 89,
+          "total": 281,
           "r1Gross": 96,
           "r2Gross": 96,
           "rounds": [
@@ -12891,28 +12961,28 @@
       "division": "Boys 14 & 15",
       "name": "Boys 14 & 15 Division",
       "par": [
-        4,
-        5,
-        4,
         5,
         4,
         4,
         3,
         4,
+        4,
+        4,
+        5,
         3,
+        5,
         4,
         5,
         3,
         4,
+        3,
         4,
-        3,
-        5,
-        3,
+        4,
         4
       ],
       "parF9": 36,
-      "parB9": 35,
-      "parTotal": 71,
+      "parB9": 36,
+      "parTotal": 72,
       "players": [
         {
           "id": "760512236",
@@ -12921,7 +12991,7 @@
           "birthYear": null,
           "pos": 1,
           "toPar": 2,
-          "total": 68,
+          "total": 218,
           "r1Gross": 77,
           "r2Gross": 73,
           "rounds": [
@@ -13018,7 +13088,7 @@
           "birthYear": null,
           "pos": 2,
           "toPar": 3,
-          "total": 76,
+          "total": 219,
           "r1Gross": 73,
           "r2Gross": 70,
           "rounds": [
@@ -13115,7 +13185,7 @@
           "birthYear": null,
           "pos": 3,
           "toPar": 5,
-          "total": 76,
+          "total": 221,
           "r1Gross": 72,
           "r2Gross": 73,
           "rounds": [
@@ -13212,7 +13282,7 @@
           "birthYear": null,
           "pos": 4,
           "toPar": 6,
-          "total": 82,
+          "total": 222,
           "r1Gross": 71,
           "r2Gross": 69,
           "rounds": [
@@ -13309,7 +13379,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 9,
-          "total": 72,
+          "total": 225,
           "r1Gross": 77,
           "r2Gross": 76,
           "rounds": [
@@ -13406,7 +13476,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 9,
-          "total": 73,
+          "total": 225,
           "r1Gross": 76,
           "r2Gross": 76,
           "rounds": [
@@ -13503,7 +13573,7 @@
           "birthYear": null,
           "pos": 7,
           "toPar": 10,
-          "total": 72,
+          "total": 226,
           "r1Gross": 76,
           "r2Gross": 78,
           "rounds": [
@@ -13600,7 +13670,7 @@
           "birthYear": null,
           "pos": 8,
           "toPar": 11,
-          "total": 75,
+          "total": 227,
           "r1Gross": 79,
           "r2Gross": 73,
           "rounds": [
@@ -13697,7 +13767,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 12,
-          "total": 73,
+          "total": 228,
           "r1Gross": 77,
           "r2Gross": 78,
           "rounds": [
@@ -13794,7 +13864,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 12,
-          "total": 75,
+          "total": 228,
           "r1Gross": 78,
           "r2Gross": 75,
           "rounds": [
@@ -13891,7 +13961,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 14,
-          "total": 75,
+          "total": 230,
           "r1Gross": 79,
           "r2Gross": 76,
           "rounds": [
@@ -13988,7 +14058,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 14,
-          "total": 82,
+          "total": 230,
           "r1Gross": 76,
           "r2Gross": 72,
           "rounds": [
@@ -14085,7 +14155,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 16,
-          "total": 75,
+          "total": 232,
           "r1Gross": 79,
           "r2Gross": 78,
           "rounds": [
@@ -14182,7 +14252,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 16,
-          "total": 75,
+          "total": 232,
           "r1Gross": 74,
           "r2Gross": 83,
           "rounds": [
@@ -14279,7 +14349,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 20,
-          "total": 77,
+          "total": 236,
           "r1Gross": 82,
           "r2Gross": 77,
           "rounds": [
@@ -14376,7 +14446,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 20,
-          "total": 80,
+          "total": 236,
           "r1Gross": 76,
           "r2Gross": 80,
           "rounds": [
@@ -14473,7 +14543,7 @@
           "birthYear": null,
           "pos": 17,
           "toPar": 21,
-          "total": 81,
+          "total": 237,
           "r1Gross": 78,
           "r2Gross": 78,
           "rounds": [
@@ -14570,7 +14640,7 @@
           "birthYear": null,
           "pos": 18,
           "toPar": 22,
-          "total": 75,
+          "total": 238,
           "r1Gross": 83,
           "r2Gross": 80,
           "rounds": [
@@ -14667,7 +14737,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 23,
-          "total": 76,
+          "total": 239,
           "r1Gross": 79,
           "r2Gross": 84,
           "rounds": [
@@ -14764,7 +14834,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 23,
-          "total": 81,
+          "total": 239,
           "r1Gross": 79,
           "r2Gross": 79,
           "rounds": [
@@ -14861,7 +14931,7 @@
           "birthYear": null,
           "pos": 21,
           "toPar": 25,
-          "total": 83,
+          "total": 241,
           "r1Gross": 80,
           "r2Gross": 78,
           "rounds": [
@@ -14958,7 +15028,7 @@
           "birthYear": null,
           "pos": 22,
           "toPar": 26,
-          "total": 79,
+          "total": 242,
           "r1Gross": 74,
           "r2Gross": 89,
           "rounds": [
@@ -15055,7 +15125,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 27,
-          "total": 80,
+          "total": 243,
           "r1Gross": 86,
           "r2Gross": 77,
           "rounds": [
@@ -15152,7 +15222,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 27,
-          "total": 78,
+          "total": 243,
           "r1Gross": 82,
           "r2Gross": 83,
           "rounds": [
@@ -15249,7 +15319,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 28,
-          "total": 85,
+          "total": 244,
           "r1Gross": 77,
           "r2Gross": 82,
           "rounds": [
@@ -15346,7 +15416,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 28,
-          "total": 82,
+          "total": 244,
           "r1Gross": 81,
           "r2Gross": 81,
           "rounds": [
@@ -15443,7 +15513,7 @@
           "birthYear": null,
           "pos": 27,
           "toPar": 30,
-          "total": 87,
+          "total": 246,
           "r1Gross": 82,
           "r2Gross": 77,
           "rounds": [
@@ -15540,7 +15610,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 32,
-          "total": 82,
+          "total": 248,
           "r1Gross": 84,
           "r2Gross": 82,
           "rounds": [
@@ -15637,7 +15707,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 32,
-          "total": 86,
+          "total": 248,
           "r1Gross": 85,
           "r2Gross": 77,
           "rounds": [
@@ -15734,7 +15804,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 32,
-          "total": 76,
+          "total": 248,
           "r1Gross": 79,
           "r2Gross": 93,
           "rounds": [
@@ -15831,7 +15901,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 33,
-          "total": 90,
+          "total": 249,
           "r1Gross": 83,
           "r2Gross": 76,
           "rounds": [
@@ -15928,7 +15998,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 33,
-          "total": 80,
+          "total": 249,
           "r1Gross": 80,
           "r2Gross": 89,
           "rounds": [
@@ -16025,7 +16095,7 @@
           "birthYear": null,
           "pos": 33,
           "toPar": 34,
-          "total": 82,
+          "total": 250,
           "r1Gross": 88,
           "r2Gross": 80,
           "rounds": [
@@ -16122,7 +16192,7 @@
           "birthYear": null,
           "pos": 34,
           "toPar": 36,
-          "total": 85,
+          "total": 252,
           "r1Gross": 83,
           "r2Gross": 84,
           "rounds": [
@@ -16219,7 +16289,7 @@
           "birthYear": null,
           "pos": 35,
           "toPar": 37,
-          "total": 84,
+          "total": 253,
           "r1Gross": 85,
           "r2Gross": 84,
           "rounds": [
@@ -16316,7 +16386,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 85,
+          "total": 254,
           "r1Gross": 85,
           "r2Gross": 84,
           "rounds": [
@@ -16413,7 +16483,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 86,
+          "total": 254,
           "r1Gross": 83,
           "r2Gross": 85,
           "rounds": [
@@ -16510,7 +16580,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 83,
+          "total": 254,
           "r1Gross": 88,
           "r2Gross": 83,
           "rounds": [
@@ -16607,7 +16677,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 85,
+          "total": 254,
           "r1Gross": 94,
           "r2Gross": 75,
           "rounds": [
@@ -16704,7 +16774,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 39,
-          "total": 92,
+          "total": 255,
           "r1Gross": 84,
           "r2Gross": 79,
           "rounds": [
@@ -16801,7 +16871,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 39,
-          "total": 83,
+          "total": 255,
           "r1Gross": 86,
           "r2Gross": 86,
           "rounds": [
@@ -16898,7 +16968,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 41,
-          "total": 89,
+          "total": 257,
           "r1Gross": 85,
           "r2Gross": 83,
           "rounds": [
@@ -16995,7 +17065,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 41,
-          "total": 84,
+          "total": 257,
           "r1Gross": 92,
           "r2Gross": 81,
           "rounds": [
@@ -17092,7 +17162,7 @@
           "birthYear": null,
           "pos": 44,
           "toPar": 44,
-          "total": 85,
+          "total": 260,
           "r1Gross": 93,
           "r2Gross": 82,
           "rounds": [
@@ -17189,7 +17259,7 @@
           "birthYear": null,
           "pos": 45,
           "toPar": 50,
-          "total": 86,
+          "total": 266,
           "r1Gross": 86,
           "r2Gross": 94,
           "rounds": [
@@ -17286,7 +17356,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 52,
-          "total": 93,
+          "total": 268,
           "r1Gross": 88,
           "r2Gross": 87,
           "rounds": [
@@ -17383,7 +17453,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 52,
-          "total": 90,
+          "total": 268,
           "r1Gross": 87,
           "r2Gross": 91,
           "rounds": [
@@ -17480,7 +17550,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 52,
-          "total": 87,
+          "total": 268,
           "r1Gross": 87,
           "r2Gross": 94,
           "rounds": [
@@ -17577,7 +17647,7 @@
           "birthYear": null,
           "pos": 49,
           "toPar": 54,
-          "total": 86,
+          "total": 270,
           "r1Gross": 93,
           "r2Gross": 91,
           "rounds": [
@@ -17674,7 +17744,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 56,
-          "total": 95,
+          "total": 272,
           "r1Gross": 88,
           "r2Gross": 89,
           "rounds": [
@@ -17771,7 +17841,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 56,
-          "total": 86,
+          "total": 272,
           "r1Gross": 99,
           "r2Gross": 87,
           "rounds": [
@@ -17868,7 +17938,7 @@
           "birthYear": null,
           "pos": 52,
           "toPar": 59,
-          "total": 84,
+          "total": 275,
           "r1Gross": 96,
           "r2Gross": 95,
           "rounds": [
@@ -17965,7 +18035,7 @@
           "birthYear": null,
           "pos": 53,
           "toPar": 63,
-          "total": 87,
+          "total": 279,
           "r1Gross": 93,
           "r2Gross": 99,
           "rounds": [
@@ -18062,7 +18132,7 @@
           "birthYear": null,
           "pos": 54,
           "toPar": 68,
-          "total": 98,
+          "total": 284,
           "r1Gross": 87,
           "r2Gross": 99,
           "rounds": [
@@ -18159,7 +18229,7 @@
           "birthYear": null,
           "pos": 55,
           "toPar": 76,
-          "total": 96,
+          "total": 292,
           "r1Gross": 96,
           "r2Gross": 100,
           "rounds": [
@@ -18279,6 +18349,27 @@
             }
           ]
         }
+      ],
+      "course": "Blue Monster",
+      "metres": [
+        497,
+        318,
+        330,
+        145,
+        324,
+        349,
+        384,
+        454,
+        165,
+        512,
+        283,
+        524,
+        180,
+        364,
+        115,
+        256,
+        338,
+        353
       ]
     },
     {
@@ -18315,7 +18406,7 @@
           "birthYear": null,
           "pos": 1,
           "toPar": 7,
-          "total": 75,
+          "total": 223,
           "r1Gross": 73,
           "r2Gross": 75,
           "rounds": [
@@ -18412,7 +18503,7 @@
           "birthYear": null,
           "pos": 2,
           "toPar": 9,
-          "total": 73,
+          "total": 225,
           "r1Gross": 76,
           "r2Gross": 76,
           "rounds": [
@@ -18509,7 +18600,7 @@
           "birthYear": null,
           "pos": 3,
           "toPar": 15,
-          "total": 79,
+          "total": 231,
           "r1Gross": 74,
           "r2Gross": 78,
           "rounds": [
@@ -18606,7 +18697,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 16,
-          "total": 76,
+          "total": 232,
           "r1Gross": 76,
           "r2Gross": 80,
           "rounds": [
@@ -18703,7 +18794,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 16,
-          "total": 79,
+          "total": 232,
           "r1Gross": 75,
           "r2Gross": 78,
           "rounds": [
@@ -18800,7 +18891,7 @@
           "birthYear": null,
           "pos": 6,
           "toPar": 17,
-          "total": 79,
+          "total": 233,
           "r1Gross": 79,
           "r2Gross": 75,
           "rounds": [
@@ -18897,7 +18988,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 18,
-          "total": 75,
+          "total": 234,
           "r1Gross": 78,
           "r2Gross": 81,
           "rounds": [
@@ -18994,7 +19085,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 18,
-          "total": 79,
+          "total": 234,
           "r1Gross": 73,
           "r2Gross": 82,
           "rounds": [
@@ -19091,7 +19182,7 @@
           "birthYear": null,
           "pos": 9,
           "toPar": 19,
-          "total": 86,
+          "total": 235,
           "r1Gross": 73,
           "r2Gross": 76,
           "rounds": [
@@ -19188,7 +19279,7 @@
           "birthYear": null,
           "pos": 10,
           "toPar": 20,
-          "total": 83,
+          "total": 236,
           "r1Gross": 76,
           "r2Gross": 77,
           "rounds": [
@@ -19285,7 +19376,7 @@
           "birthYear": null,
           "pos": 11,
           "toPar": 21,
-          "total": 74,
+          "total": 237,
           "r1Gross": 83,
           "r2Gross": 80,
           "rounds": [
@@ -19382,7 +19473,7 @@
           "birthYear": null,
           "pos": 12,
           "toPar": 22,
-          "total": 76,
+          "total": 238,
           "r1Gross": 80,
           "r2Gross": 82,
           "rounds": [
@@ -19479,7 +19570,7 @@
           "birthYear": null,
           "pos": 13,
           "toPar": 23,
-          "total": 86,
+          "total": 239,
           "r1Gross": 75,
           "r2Gross": 78,
           "rounds": [
@@ -19576,7 +19667,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 27,
-          "total": 77,
+          "total": 243,
           "r1Gross": 84,
           "r2Gross": 82,
           "rounds": [
@@ -19673,7 +19764,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 27,
-          "total": 81,
+          "total": 243,
           "r1Gross": 79,
           "r2Gross": 83,
           "rounds": [
@@ -19770,7 +19861,7 @@
           "birthYear": null,
           "pos": 16,
           "toPar": 28,
-          "total": 87,
+          "total": 244,
           "r1Gross": 78,
           "r2Gross": 79,
           "rounds": [
@@ -19867,7 +19958,7 @@
           "birthYear": null,
           "pos": 17,
           "toPar": 31,
-          "total": 87,
+          "total": 247,
           "r1Gross": 83,
           "r2Gross": 77,
           "rounds": [
@@ -19964,7 +20055,7 @@
           "birthYear": null,
           "pos": 18,
           "toPar": 32,
-          "total": 82,
+          "total": 248,
           "r1Gross": 85,
           "r2Gross": 81,
           "rounds": [
@@ -20061,7 +20152,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 33,
-          "total": 82,
+          "total": 249,
           "r1Gross": 81,
           "r2Gross": 86,
           "rounds": [
@@ -20158,7 +20249,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 33,
-          "total": 88,
+          "total": 249,
           "r1Gross": 80,
           "r2Gross": 81,
           "rounds": [
@@ -20255,7 +20346,7 @@
           "birthYear": null,
           "pos": 21,
           "toPar": 36,
-          "total": 82,
+          "total": 252,
           "r1Gross": 82,
           "r2Gross": 88,
           "rounds": [
@@ -20352,7 +20443,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 85,
+          "total": 254,
           "r1Gross": 85,
           "r2Gross": 84,
           "rounds": [
@@ -20449,7 +20540,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 89,
+          "total": 254,
           "r1Gross": 84,
           "r2Gross": 81,
           "rounds": [
@@ -20546,7 +20637,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 39,
-          "total": 86,
+          "total": 255,
           "r1Gross": 87,
           "r2Gross": 82,
           "rounds": [
@@ -20643,7 +20734,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 39,
-          "total": 87,
+          "total": 255,
           "r1Gross": 82,
           "r2Gross": 86,
           "rounds": [
@@ -20740,7 +20831,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 39,
-          "total": 87,
+          "total": 255,
           "r1Gross": 86,
           "r2Gross": 82,
           "rounds": [
@@ -20837,7 +20928,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 39,
-          "total": 84,
+          "total": 255,
           "r1Gross": 83,
           "r2Gross": 88,
           "rounds": [
@@ -20934,7 +21025,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 39,
-          "total": 84,
+          "total": 255,
           "r1Gross": 89,
           "r2Gross": 82,
           "rounds": [
@@ -21031,7 +21122,7 @@
           "birthYear": null,
           "pos": 29,
           "toPar": 40,
-          "total": 85,
+          "total": 256,
           "r1Gross": 78,
           "r2Gross": 93,
           "rounds": [
@@ -21128,7 +21219,7 @@
           "birthYear": null,
           "pos": 30,
           "toPar": 41,
-          "total": 87,
+          "total": 257,
           "r1Gross": 81,
           "r2Gross": 89,
           "rounds": [
@@ -21225,7 +21316,7 @@
           "birthYear": null,
           "pos": 31,
           "toPar": 43,
-          "total": 87,
+          "total": 259,
           "r1Gross": 83,
           "r2Gross": 89,
           "rounds": [
@@ -21322,7 +21413,7 @@
           "birthYear": null,
           "pos": 32,
           "toPar": 44,
-          "total": 84,
+          "total": 260,
           "r1Gross": 86,
           "r2Gross": 90,
           "rounds": [
@@ -21419,7 +21510,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 45,
-          "total": 90,
+          "total": 261,
           "r1Gross": 85,
           "r2Gross": 86,
           "rounds": [
@@ -21516,7 +21607,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 45,
-          "total": 89,
+          "total": 261,
           "r1Gross": 87,
           "r2Gross": 85,
           "rounds": [
@@ -21613,7 +21704,7 @@
           "birthYear": null,
           "pos": 35,
           "toPar": 47,
-          "total": 88,
+          "total": 263,
           "r1Gross": 88,
           "r2Gross": 87,
           "rounds": [
@@ -21710,7 +21801,7 @@
           "birthYear": null,
           "pos": 36,
           "toPar": 48,
-          "total": 85,
+          "total": 264,
           "r1Gross": 88,
           "r2Gross": 91,
           "rounds": [
@@ -21807,7 +21898,7 @@
           "birthYear": null,
           "pos": 37,
           "toPar": 49,
-          "total": 88,
+          "total": 265,
           "r1Gross": 83,
           "r2Gross": 94,
           "rounds": [
@@ -21904,7 +21995,7 @@
           "birthYear": null,
           "pos": 38,
           "toPar": 53,
-          "total": 86,
+          "total": 269,
           "r1Gross": 95,
           "r2Gross": 88,
           "rounds": [
@@ -22001,7 +22092,7 @@
           "birthYear": null,
           "pos": 39,
           "toPar": 54,
-          "total": 89,
+          "total": 270,
           "r1Gross": 94,
           "r2Gross": 87,
           "rounds": [
@@ -22098,7 +22189,7 @@
           "birthYear": null,
           "pos": 40,
           "toPar": 55,
-          "total": 89,
+          "total": 271,
           "r1Gross": 88,
           "r2Gross": 94,
           "rounds": [
@@ -22195,7 +22286,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 64,
-          "total": 90,
+          "total": 280,
           "r1Gross": 100,
           "r2Gross": 90,
           "rounds": [
@@ -22292,7 +22383,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 64,
-          "total": 93,
+          "total": 280,
           "r1Gross": 94,
           "r2Gross": 93,
           "rounds": [
@@ -22389,7 +22480,7 @@
           "birthYear": null,
           "pos": 43,
           "toPar": 65,
-          "total": 90,
+          "total": 281,
           "r1Gross": 99,
           "r2Gross": 92,
           "rounds": [
@@ -22486,7 +22577,7 @@
           "birthYear": null,
           "pos": 44,
           "toPar": 72,
-          "total": 96,
+          "total": 288,
           "r1Gross": 96,
           "r2Gross": 96,
           "rounds": [
@@ -22703,7 +22794,7 @@
         5,
         3,
         5,
-        3,
+        4,
         5,
         3,
         4,
@@ -22713,8 +22804,8 @@
         4
       ],
       "parF9": 36,
-      "parB9": 35,
-      "parTotal": 71,
+      "parB9": 36,
+      "parTotal": 72,
       "players": [
         {
           "id": "760512017",
@@ -22723,7 +22814,7 @@
           "birthYear": null,
           "pos": 1,
           "toPar": 9,
-          "total": 74,
+          "total": 225,
           "r1Gross": 73,
           "r2Gross": 78,
           "rounds": [
@@ -22820,7 +22911,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 10,
-          "total": 74,
+          "total": 226,
           "r1Gross": 77,
           "r2Gross": 75,
           "rounds": [
@@ -22917,7 +23008,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 10,
-          "total": 76,
+          "total": 226,
           "r1Gross": 76,
           "r2Gross": 74,
           "rounds": [
@@ -23014,7 +23105,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 10,
-          "total": 77,
+          "total": 226,
           "r1Gross": 76,
           "r2Gross": 73,
           "rounds": [
@@ -23111,7 +23202,7 @@
           "birthYear": null,
           "pos": 5,
           "toPar": 12,
-          "total": 81,
+          "total": 228,
           "r1Gross": 74,
           "r2Gross": 73,
           "rounds": [
@@ -23208,7 +23299,7 @@
           "birthYear": null,
           "pos": 6,
           "toPar": 13,
-          "total": 79,
+          "total": 229,
           "r1Gross": 75,
           "r2Gross": 75,
           "rounds": [
@@ -23305,7 +23396,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 14,
-          "total": 75,
+          "total": 230,
           "r1Gross": 81,
           "r2Gross": 74,
           "rounds": [
@@ -23402,7 +23493,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 14,
-          "total": 77,
+          "total": 230,
           "r1Gross": 77,
           "r2Gross": 76,
           "rounds": [
@@ -23499,7 +23590,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 14,
-          "total": 78,
+          "total": 230,
           "r1Gross": 76,
           "r2Gross": 76,
           "rounds": [
@@ -23596,7 +23687,7 @@
           "birthYear": null,
           "pos": 10,
           "toPar": 15,
-          "total": 78,
+          "total": 231,
           "r1Gross": 77,
           "r2Gross": 76,
           "rounds": [
@@ -23693,7 +23784,7 @@
           "birthYear": null,
           "pos": 11,
           "toPar": 16,
-          "total": 75,
+          "total": 232,
           "r1Gross": 82,
           "r2Gross": 75,
           "rounds": [
@@ -23790,7 +23881,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 17,
-          "total": 74,
+          "total": 233,
           "r1Gross": 82,
           "r2Gross": 77,
           "rounds": [
@@ -23887,7 +23978,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 17,
-          "total": 74,
+          "total": 233,
           "r1Gross": 82,
           "r2Gross": 77,
           "rounds": [
@@ -23984,7 +24075,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 17,
-          "total": 75,
+          "total": 233,
           "r1Gross": 82,
           "r2Gross": 76,
           "rounds": [
@@ -24081,7 +24172,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 17,
-          "total": 80,
+          "total": 233,
           "r1Gross": 77,
           "r2Gross": 76,
           "rounds": [
@@ -24178,7 +24269,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 17,
-          "total": 81,
+          "total": 233,
           "r1Gross": 77,
           "r2Gross": 75,
           "rounds": [
@@ -24275,7 +24366,7 @@
           "birthYear": null,
           "pos": 17,
           "toPar": 18,
-          "total": 77,
+          "total": 234,
           "r1Gross": 80,
           "r2Gross": 77,
           "rounds": [
@@ -24372,7 +24463,7 @@
           "birthYear": null,
           "pos": 18,
           "toPar": 19,
-          "total": 82,
+          "total": 235,
           "r1Gross": 78,
           "r2Gross": 75,
           "rounds": [
@@ -24469,7 +24560,7 @@
           "birthYear": null,
           "pos": 19,
           "toPar": 20,
-          "total": 78,
+          "total": 236,
           "r1Gross": 76,
           "r2Gross": 82,
           "rounds": [
@@ -24566,7 +24657,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 21,
-          "total": 79,
+          "total": 237,
           "r1Gross": 76,
           "r2Gross": 82,
           "rounds": [
@@ -24663,7 +24754,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 21,
-          "total": 82,
+          "total": 237,
           "r1Gross": 77,
           "r2Gross": 78,
           "rounds": [
@@ -24760,7 +24851,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 22,
-          "total": 78,
+          "total": 238,
           "r1Gross": 77,
           "r2Gross": 83,
           "rounds": [
@@ -24857,7 +24948,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 22,
-          "total": 84,
+          "total": 238,
           "r1Gross": 76,
           "r2Gross": 78,
           "rounds": [
@@ -24954,7 +25045,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 23,
-          "total": 78,
+          "total": 239,
           "r1Gross": 83,
           "r2Gross": 78,
           "rounds": [
@@ -25051,7 +25142,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 23,
-          "total": 80,
+          "total": 239,
           "r1Gross": 77,
           "r2Gross": 82,
           "rounds": [
@@ -25148,7 +25239,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 23,
-          "total": 81,
+          "total": 239,
           "r1Gross": 83,
           "r2Gross": 75,
           "rounds": [
@@ -25245,7 +25336,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 23,
-          "total": 84,
+          "total": 239,
           "r1Gross": 80,
           "r2Gross": 75,
           "rounds": [
@@ -25342,7 +25433,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 24,
-          "total": 76,
+          "total": 240,
           "r1Gross": 81,
           "r2Gross": 83,
           "rounds": [
@@ -25439,7 +25530,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 24,
-          "total": 80,
+          "total": 240,
           "r1Gross": 75,
           "r2Gross": 85,
           "rounds": [
@@ -25536,7 +25627,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 24,
-          "total": 81,
+          "total": 240,
           "r1Gross": 78,
           "r2Gross": 81,
           "rounds": [
@@ -25633,7 +25724,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 24,
-          "total": 84,
+          "total": 240,
           "r1Gross": 80,
           "r2Gross": 76,
           "rounds": [
@@ -25730,7 +25821,7 @@
           "birthYear": null,
           "pos": 32,
           "toPar": 27,
-          "total": 78,
+          "total": 243,
           "r1Gross": 82,
           "r2Gross": 83,
           "rounds": [
@@ -25827,7 +25918,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 28,
-          "total": 79,
+          "total": 244,
           "r1Gross": 85,
           "r2Gross": 80,
           "rounds": [
@@ -25924,7 +26015,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 28,
-          "total": 78,
+          "total": 244,
           "r1Gross": 83,
           "r2Gross": 83,
           "rounds": [
@@ -26021,7 +26112,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 28,
-          "total": 77,
+          "total": 244,
           "r1Gross": 85,
           "r2Gross": 82,
           "rounds": [
@@ -26118,7 +26209,7 @@
           "birthYear": null,
           "pos": 36,
           "toPar": 32,
-          "total": 84,
+          "total": 248,
           "r1Gross": 81,
           "r2Gross": 83,
           "rounds": [
@@ -26215,7 +26306,7 @@
           "birthYear": null,
           "pos": 37,
           "toPar": 33,
-          "total": 78,
+          "total": 249,
           "r1Gross": 85,
           "r2Gross": 86,
           "rounds": [
@@ -26312,7 +26403,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 34,
-          "total": 82,
+          "total": 250,
           "r1Gross": 82,
           "r2Gross": 86,
           "rounds": [
@@ -26409,7 +26500,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 34,
-          "total": 81,
+          "total": 250,
           "r1Gross": 79,
           "r2Gross": 90,
           "rounds": [
@@ -26506,7 +26597,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 35,
-          "total": 88,
+          "total": 251,
           "r1Gross": 83,
           "r2Gross": 80,
           "rounds": [
@@ -26603,7 +26694,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 35,
-          "total": 88,
+          "total": 251,
           "r1Gross": 79,
           "r2Gross": 84,
           "rounds": [
@@ -26700,7 +26791,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 36,
-          "total": 87,
+          "total": 252,
           "r1Gross": 82,
           "r2Gross": 83,
           "rounds": [
@@ -26797,7 +26888,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 36,
-          "total": 87,
+          "total": 252,
           "r1Gross": 81,
           "r2Gross": 84,
           "rounds": [
@@ -26894,7 +26985,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 37,
-          "total": 90,
+          "total": 253,
           "r1Gross": 81,
           "r2Gross": 82,
           "rounds": [
@@ -26991,7 +27082,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 37,
-          "total": 83,
+          "total": 253,
           "r1Gross": 81,
           "r2Gross": 89,
           "rounds": [
@@ -27088,7 +27179,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 37,
-          "total": 82,
+          "total": 253,
           "r1Gross": 89,
           "r2Gross": 82,
           "rounds": [
@@ -27185,7 +27276,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 84,
+          "total": 254,
           "r1Gross": 87,
           "r2Gross": 83,
           "rounds": [
@@ -27282,7 +27373,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 38,
-          "total": 81,
+          "total": 254,
           "r1Gross": 85,
           "r2Gross": 88,
           "rounds": [
@@ -27379,7 +27470,7 @@
           "birthYear": null,
           "pos": 49,
           "toPar": 39,
-          "total": 85,
+          "total": 255,
           "r1Gross": 85,
           "r2Gross": 85,
           "rounds": [
@@ -27476,7 +27567,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 40,
-          "total": 86,
+          "total": 256,
           "r1Gross": 86,
           "r2Gross": 84,
           "rounds": [
@@ -27573,7 +27664,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 40,
-          "total": 87,
+          "total": 256,
           "r1Gross": 88,
           "r2Gross": 81,
           "rounds": [
@@ -27670,7 +27761,7 @@
           "birthYear": null,
           "pos": 52,
           "toPar": 42,
-          "total": 84,
+          "total": 258,
           "r1Gross": 83,
           "r2Gross": 91,
           "rounds": [
@@ -27767,7 +27858,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 43,
-          "total": 89,
+          "total": 259,
           "r1Gross": 85,
           "r2Gross": 85,
           "rounds": [
@@ -27864,7 +27955,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 43,
-          "total": 87,
+          "total": 259,
           "r1Gross": 86,
           "r2Gross": 86,
           "rounds": [
@@ -27961,7 +28052,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 43,
-          "total": 84,
+          "total": 259,
           "r1Gross": 89,
           "r2Gross": 86,
           "rounds": [
@@ -28058,7 +28149,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 44,
-          "total": 87,
+          "total": 260,
           "r1Gross": 86,
           "r2Gross": 87,
           "rounds": [
@@ -28155,7 +28246,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 44,
-          "total": 84,
+          "total": 260,
           "r1Gross": 87,
           "r2Gross": 89,
           "rounds": [
@@ -28252,7 +28343,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 45,
-          "total": 83,
+          "total": 261,
           "r1Gross": 93,
           "r2Gross": 85,
           "rounds": [
@@ -28349,7 +28440,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 45,
-          "total": 82,
+          "total": 261,
           "r1Gross": 89,
           "r2Gross": 90,
           "rounds": [
@@ -28446,7 +28537,7 @@
           "birthYear": null,
           "pos": 60,
           "toPar": 46,
-          "total": 85,
+          "total": 262,
           "r1Gross": 85,
           "r2Gross": 92,
           "rounds": [
@@ -28543,7 +28634,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 48,
-          "total": 91,
+          "total": 264,
           "r1Gross": 81,
           "r2Gross": 92,
           "rounds": [
@@ -28640,7 +28731,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 48,
-          "total": 89,
+          "total": 264,
           "r1Gross": 83,
           "r2Gross": 92,
           "rounds": [
@@ -28737,7 +28828,7 @@
           "birthYear": null,
           "pos": null,
           "toPar": 48,
-          "total": 91,
+          "total": 264,
           "r1Gross": 91,
           "r2Gross": 82,
           "rounds": [
@@ -28796,6 +28887,34 @@
               "f9": 42,
               "b9": 40,
               "gross": 82
+            },
+            {
+              "day": 3,
+              "date": "Mon, December 21",
+              "scores": [
+                7,
+                4,
+                4,
+                2,
+                5,
+                4,
+                5,
+                6,
+                5,
+                16,
+                4,
+                7,
+                4,
+                5,
+                2,
+                4,
+                3,
+                4
+              ],
+              "f9": 42,
+              "b9": 49,
+              "gross": 91,
+              "course": "Blue Monster (Boys 16-18)"
             }
           ]
         },
@@ -28806,7 +28925,7 @@
           "birthYear": null,
           "pos": 64,
           "toPar": 50,
-          "total": 87,
+          "total": 266,
           "r1Gross": 90,
           "r2Gross": 89,
           "rounds": [
@@ -28903,7 +29022,7 @@
           "birthYear": null,
           "pos": 65,
           "toPar": 51,
-          "total": 81,
+          "total": 267,
           "r1Gross": 86,
           "r2Gross": 100,
           "rounds": [
@@ -29000,7 +29119,7 @@
           "birthYear": null,
           "pos": 66,
           "toPar": 54,
-          "total": 94,
+          "total": 270,
           "r1Gross": 88,
           "r2Gross": 88,
           "rounds": [
@@ -29097,7 +29216,7 @@
           "birthYear": null,
           "pos": 67,
           "toPar": 62,
-          "total": 86,
+          "total": 278,
           "r1Gross": 90,
           "r2Gross": 102,
           "rounds": [
@@ -29194,7 +29313,7 @@
           "birthYear": null,
           "pos": 68,
           "toPar": 183,
-          "total": 133,
+          "total": 399,
           "r1Gross": 141,
           "r2Gross": 125,
           "rounds": [
@@ -29253,6 +29372,34 @@
               "f9": 64,
               "b9": 61,
               "gross": 125
+            },
+            {
+              "day": 3,
+              "date": "Mon, December 21",
+              "scores": [
+                9,
+                7,
+                7,
+                6,
+                8,
+                5,
+                6,
+                7,
+                5,
+                19,
+                7,
+                10,
+                7,
+                7,
+                7,
+                10,
+                7,
+                7
+              ],
+              "f9": 60,
+              "b9": 81,
+              "gross": 141,
+              "course": "Blue Monster (Boys 16-18)"
             }
           ]
         },
@@ -29504,6 +29651,27 @@
             }
           ]
         }
+      ],
+      "course": "Blue Monster",
+      "metres": [
+        511,
+        333,
+        359,
+        161,
+        346,
+        368,
+        398,
+        483,
+        169,
+        523,
+        298,
+        539,
+        192,
+        382,
+        122,
+        286,
+        353,
+        371
       ]
     }
   ]

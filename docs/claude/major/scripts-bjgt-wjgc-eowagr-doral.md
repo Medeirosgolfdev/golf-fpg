@@ -86,12 +86,26 @@ node scripts/build-major-catalog.js
   metros e CR/Slope do escalão não se usam.
 - O Kids 2 (agregador) só leva escalões com resultados — um ano só com a
   lista não entra lá.
-- Os resultados continuam a vir do `scrape-golfgenius-v3.js --year 2026`
-  (Playwright; página `6172157`), que agora **mantém** a lista, as datas e o
-  campo do ficheiro anterior (`manterAceites`).
+- **Resultados: `node scripts/scrape-doral-resultados.js --year 2026`** (29/12/2026;
+  `fetch` puro, motor do `scrape-fsga.js`; `--dry-run`, `--force`; exit 2 = igual).
+  Precisa de `resultsPageId` (2026: `6172188`; a `6172157` é só a página de
+  boas-vindas) e `yardagePageId` (`6172174`) em `doral-editions.json`. Mantém a
+  lista e as datas (`manterAceites`). Leitura em `scripts/lib/doral-resultados.js`:
+  par e metros da página oficial de distâncias, conferidos com o par dos cartões
+  (diferente → pára sem gravar); volta noutro campo leva `card` (a final dos 14+
+  no Blue Monster, par 71); país como a página o escreve. O `metres` da divisão
+  são os tees do ano — com ele o CR/Slope habitual do escalão não se usa.
+- O `scrape-golfgenius-v3.js` (Playwright) fica para os anos anteriores. Tomava a
+  R3 pelo total nas provas de 3 voltas e usa um par fixo por escalão, que não
+  serve para todos os anos. **`node scripts/fix-doral-totais.js`** (29/12/2026;
+  `--dry-run`, idempotente) corrigiu 2018-2025: totais dos 14+ de 2020 a 2025, par
+  de 18 escalões (página oficial de distâncias de cada ano) e 5 voltas em falta;
+  só grava um total que bata com o ±par oficial. Correr depois de reler um ano
+  antigo. ⚠ O par tirado das cores do cartão falha nas pancadas altas: a fonte é
+  a página de distâncias. Sem cartões na fonte: Boys 7 & Under de 2022.
 - ⚠ 2026: a lista publicada a 16/11 **não tem Boys 10-11, Boys 12-13 nem
-  Girls 12-13** (em 2025 eram 35 + 73 + 17); o GolfGenius ainda não tem os
-  escalões criados na página de resultados, por isso não há outra fonte.
+  Girls 12-13** (em 2025 eram 35 + 73 + 17) e esses escalões não se jogaram:
+  9 escalões, 156 jogadores com resultados.
 
 ---
 

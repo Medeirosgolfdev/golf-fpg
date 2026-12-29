@@ -92,15 +92,17 @@ function doralDivisions(year: number, entries: DoralEntry[]): CircuitDivision[] 
     .sort(majorDivCompare);
 }
 
-/** Junior Orange Bowl: Rapazes/Raparigas no leaderboard do shell. */
+/** Junior Orange Bowl: Rapazes/Raparigas no leaderboard do shell. Antes da prova só há a
+ *  lista de inscritos, numa divisão única (a fonte não separa rapazes de raparigas). */
 function jobDivisions({ file, files }: MajorJobData): CircuitDivision[] {
-  return jobFileDivisions(file, files, (d, idx) => JOB_DIV_LABELS[idx] || d.division, false).map((d): CircuitDivision => {
+  return jobFileDivisions(file, files, (d, idx) => (d.accepted ? d.division : JOB_DIV_LABELS[idx] || d.division), false).map((d): CircuitDivision => {
     return {
       key: d.key,
       escalao: d.label,
       tabLabel: d.label,
       hasManuel: d.hasManuel,
-      results: d.results,
+      results: d.division.accepted ? undefined : d.results,
+      admissions: aceitesParaInscricoes(d.label, d.division.accepted, file.acceptedList?.published, "Inscritos"),
       scOptions: jobScorecardOptions(),
       ...evoDaDivisao(d.results, d.evo, d.evoYear),
     };

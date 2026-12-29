@@ -172,7 +172,7 @@ describe("Doral — normalizeDoralFile / doralEntryToTournament", () => {
         "2025_Boys_10-11 · Golden Palm · 18b · par 71 · CR 69.9/133 · 35 jog",
         "2025_Boys_12-13 · Silver Fox · 18b · par 71 · CR 74/140 · 70 jog",
         "2025_Boys_14-15 · Golden Palm · 18b · par 71 · CR 72/136 · 92 jog",
-        "2025_Boys_16-18 · Blue Monster · 18b · par 71 · CR 74/140 · 93 jog",
+        "2025_Boys_16-18 · Blue Monster · 18b · par 72 · CR 74/140 · 93 jog",
         "2025_Girls_7_&_Under · Red Tiger · 9b · par 36 · CR –/– · 6 jog",
         "2025_Girls_8-9 · Red Tiger · 9b · par 36 · CR –/– · 12 jog",
         "2025_Girls_10-11 · Red Tiger · 9b · par 36 · CR –/– · 28 jog",
