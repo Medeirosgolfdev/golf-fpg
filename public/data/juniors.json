@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:27:40.948Z",
+  "generatedAt": "2026-12-29T15:42:47.690Z",
   "juniors": [
     {
       "id": "u391389",
@@ -5451,7 +5451,6 @@
         "job-orangebowl_2026",
         "wagr-271182",
         "wagr-272877",
-        "wagr-262770",
         "wagr-259431",
         "wagr-270180",
         "wagr-264013",
@@ -5463,7 +5462,6 @@
         "wagr-260270",
         "wagr-265635",
         "wagr-264861",
-        "wagr-221460",
         "wagr-262301"
       ],
       "_match": {
@@ -6807,7 +6805,6 @@
         "wagr-222216",
         "wagr-251647",
         "wagr-76217",
-        "wagr-159460",
         "wagr-75787",
         "wagr-219534",
         "wagr-75656",
@@ -9048,7 +9045,6 @@
         "wagr-260653",
         "wagr-262023",
         "wagr-270055",
-        "wagr-262770",
         "wagr-273472",
         "wagr-266146",
         "wagr-276505",
@@ -21180,7 +21176,6 @@
         "wagr-258795",
         "wagr-257434",
         "wagr-274368",
-        "wagr-231013",
         "wagr-270653",
         "wagr-273484",
         "wagr-275254",
@@ -25152,10 +25147,8 @@
         "dgv-dgv_490002155251",
         "dgv-dgv_490002617046",
         "baltico-4838474",
-        "wagr-231013",
         "wagr-260010",
         "wagr-235498",
-        "wagr-221460",
         "wagr-222243",
         "wagr-225547"
       ],
@@ -26229,6 +26222,10 @@
             "key": "doral-2174304419"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277467"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-8584832199944058993"
           },
@@ -26365,6 +26362,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2022",
         "fm-ftm_fm_2023",
         "fm-ftm_fm_2026",
@@ -26379,6 +26377,7 @@
           "doral:doral-1594941703",
           "doral:doral-1875207510",
           "doral:doral-2174304419",
+          "doral:doral-2496277467",
           "fm:fm-8584832199944058993",
           "fm:fm-9660103057366596014",
           "fm:fm-12843476098125674844",
@@ -37275,6 +37274,10 @@
             "key": "23811574-f5d9-e411-8fd7-00155d5290c4"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277460"
+          },
+          {
             "sourceId": "faldo",
             "key": "faldo-12556869317456596733"
           },
@@ -37381,6 +37384,7 @@
         "fig-d861205c-25d3-ef11-a72e-000d3a267deb",
         "fig-ddfd4282-beef-f011-8406-7ced8d5cadb4",
         "fig-fa6988a8-5ecf-ef11-b8e8-00224884dbac",
+        "doral-ftm_doral_2026",
         "faldo-faldo1_2026",
         "egr-egr12023",
         "egr-egr10325",
@@ -37625,12 +37629,14 @@
         "evidence": [
           "uskids:501824",
           "fig:23811574-f5d9-e411-8fd7-00155d5290c4",
+          "doral:doral-2496277460",
           "faldo:faldo-12556869317456596733",
           "egr:nicolo codispoti|IT"
         ],
         "mergedFromSources": [
           "uskids",
           "fig",
+          "doral",
           "faldo",
           "egr"
         ]
@@ -40205,6 +40211,10 @@
             "key": "doral-2174304417"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277448"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12843476098293447104"
           }
@@ -40338,6 +40348,7 @@
         "uskids-19734",
         "uskids-21849",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026"
       ],
       "_match": {
@@ -40345,6 +40356,7 @@
         "evidence": [
           "uskids:502703",
           "doral:doral-2174304417",
+          "doral:doral-2496277448",
           "fm:fm-12843476098293447104"
         ],
         "mergedFromSources": [
@@ -70549,6 +70561,10 @@
             "key": "doral-1025231397"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277471"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-11840296127180078185"
           }
@@ -70580,6 +70596,7 @@
         "uskids-11366",
         "uskids-13537",
         "doral-ftm_doral_2021",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2025"
       ],
       "_match": {
@@ -70587,6 +70604,7 @@
         "evidence": [
           "uskids:513891",
           "doral:doral-1025231397",
+          "doral:doral-2496277471",
           "uaworlds:uaworlds-11840296127180078185"
         ],
         "mergedFromSources": [
@@ -70623,6 +70641,10 @@
             "key": "doral-1025231388"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277483"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-11840296127247187089"
           }
@@ -70650,6 +70672,7 @@
         "uskids-11366",
         "uskids-13537",
         "doral-ftm_doral_2021",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2025"
       ],
       "_match": {
@@ -70657,6 +70680,7 @@
         "evidence": [
           "uskids:513892",
           "doral:doral-1025231388",
+          "doral:doral-2496277483",
           "uaworlds:uaworlds-11840296127247187089"
         ],
         "mergedFromSources": [
@@ -76499,6 +76523,10 @@
             "key": "doral-1875120426"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284709"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-8584830727743355333"
           },
@@ -76718,6 +76746,7 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2022",
         "fm-ftm_fm_2023",
         "fm-ftm_fm_2024",
@@ -76735,6 +76764,7 @@
           "doral:doral-1298062957",
           "doral:doral-1594939981",
           "doral:doral-1875120426",
+          "doral:doral-2496284709",
           "fm:fm-8584830727743355333",
           "fm:fm-9660002742432709008",
           "fm:fm-10721177878772332996",
@@ -79669,6 +79699,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304485"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284714"
           }
         ]
       },
@@ -79745,13 +79779,15 @@
         "uskids-15906",
         "uskids-11962",
         "uskids-13597",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:517274",
-          "doral:doral-2174304485"
+          "doral:doral-2174304485",
+          "doral:doral-2496284714"
         ],
         "mergedFromSources": [
           "uskids",
@@ -79802,6 +79838,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304481"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284716"
           },
           {
             "sourceId": "fm",
@@ -79878,6 +79918,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2025",
         "uaworlds-uaworlds_2023"
       ],
@@ -79891,6 +79932,7 @@
           "doral:doral-1594941693",
           "doral:doral-1875120460",
           "doral:doral-2174304481",
+          "doral:doral-2496284716",
           "fm:fm-11770939361250523601",
           "uaworlds:uaworlds-9736176371268353454"
         ],
@@ -90481,6 +90523,10 @@
             "key": "doral-2174304434"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277464"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-8584830727743355342"
           },
@@ -90604,6 +90650,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2022",
         "fm-ftm_fm_2023",
         "fm-ftm_fm_2024",
@@ -90629,6 +90676,7 @@
           "doral:doral-1594941720",
           "doral:doral-1875207579",
           "doral:doral-2174304434",
+          "doral:doral-2496277464",
           "fm:fm-8584830727743355342",
           "fm:fm-9660002742399154558",
           "fm:fm-10721177878772332985",
@@ -93631,7 +93679,6 @@
         "wagr-256505",
         "wagr-256406",
         "wagr-255593",
-        "wagr-231013",
         "wagr-230677",
         "wagr-253800",
         "wagr-234191",
@@ -95919,6 +95966,10 @@
             "key": "doral-2173605257"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284722"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12826377461335865836"
           },
@@ -96006,6 +96057,7 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026",
         "uaworlds-uaworlds_2023",
         "optimist-optimist1_2023",
@@ -96023,6 +96075,7 @@
           "doral:doral-1298062934",
           "doral:doral-1594939970",
           "doral:doral-2173605257",
+          "doral:doral-2496284722",
           "fm:fm-12826377461335865836",
           "uaworlds:uaworlds-9736169493247327649",
           "optimist:optimist-9726042337515178786",
@@ -105568,6 +105621,10 @@
             "key": "doral-1298095149"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277485"
+          },
+          {
             "sourceId": "england",
             "key": "adam doherty|IG"
           },
@@ -105680,6 +105737,7 @@
         "fig-25dce1c1-73ce-ef11-b8e8-6045bd98046e",
         "doral-ftm_doral_2019",
         "doral-ftm_doral_2022",
+        "doral-ftm_doral_2026",
         "england-england_mcgregor-trophy-2024",
         "england-england_mcgregor-trophy-2025",
         "england-england_reid-trophy-2023",
@@ -105738,6 +105796,7 @@
           "fig:39c95c5d-ee78-f011-b4cb-7c1e52126309",
           "doral:doral-579692349",
           "doral:doral-1298095149",
+          "doral:doral-2496277485",
           "england:adam doherty|IG",
           "england:adam doherty|RI",
           "egr:adam doherty|IE",
@@ -110132,6 +110191,10 @@
             "key": "doral-2174304482"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284705"
+          },
+          {
             "sourceId": "england",
             "key": "luigi gherardi|IT"
           },
@@ -110207,6 +110270,7 @@
         "fig-f476af2e-5ecf-ef11-b8e8-00224884dbac",
         "fig-fa6988a8-5ecf-ef11-b8e8-00224884dbac",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "england-england_mcgregor-trophy-2026",
         "england-england_reid-trophy-2024",
         "england-england_reid-trophy-2025",
@@ -110453,6 +110517,7 @@
           "ffgolf:E79411679",
           "fig:42460714-1c64-e811-b8a1-00155d5290c4",
           "doral:doral-2174304482",
+          "doral:doral-2496284705",
           "england:luigi gherardi|IT",
           "evianjc:evianjc-12019710461487395387",
           "avtrophy:avtrophy-gb41996328",
@@ -139203,7 +139268,6 @@
         "wagr-74937",
         "wagr-73867",
         "wagr-222756",
-        "wagr-159460",
         "wagr-226673",
         "wagr-229650",
         "wagr-72742",
@@ -141802,6 +141866,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496277462"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-9660103057265932627"
           },
@@ -141860,6 +141928,7 @@
         "uskids-15126",
         "uskids-15128",
         "uskids-15129",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2023",
         "fm-ftm_fm_2024",
         "fm-ftm_fm_2026"
@@ -141868,12 +141937,14 @@
         "confidence": "strong",
         "evidence": [
           "uskids:532568",
+          "doral:doral-2496277462",
           "fm:fm-9660103057265932627",
           "fm:fm-10735288800247822612",
           "fm:fm-12843476098394109953"
         ],
         "mergedFromSources": [
           "uskids",
+          "doral",
           "fm"
         ]
       }
@@ -165472,6 +165543,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496277458"
+          },
+          {
             "sourceId": "optimist",
             "key": "optimist-9726042643464489846"
           }
@@ -165563,16 +165638,19 @@
         "uskids-9083",
         "uskids-8103",
         "uskids-9535",
+        "doral-ftm_doral_2026",
         "optimist-optimist1_2023"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:536523",
+          "doral:doral-2496277458",
           "optimist:optimist-9726042643464489846"
         ],
         "mergedFromSources": [
           "uskids",
+          "doral",
           "optimist"
         ]
       }
@@ -174875,6 +174953,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496284697"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-11770939361183414679"
           },
@@ -174954,6 +175036,7 @@
         "uskids-9163",
         "uskids-12560",
         "uskids-12558",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2025",
         "uaworlds-uaworlds_2023",
         "uaworlds-uaworlds_2024",
@@ -174963,12 +175046,14 @@
         "confidence": "strong",
         "evidence": [
           "uskids:538249",
+          "doral:doral-2496284697",
           "fm:fm-11770939361183414679",
           "uaworlds:uaworlds-9736176371234798996",
           "uaworlds:uaworlds-10791374682121600117"
         ],
         "mergedFromSources": [
           "uskids",
+          "doral",
           "fm",
           "uaworlds"
         ]
@@ -183530,7 +183615,13 @@
         "uskids": {
           "memberId": "540220",
           "ageGroupCurrent": "Boys 15-18"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284713"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-16111",
@@ -183720,15 +183811,18 @@
         "uskids-20954",
         "uskids-20955",
         "uskids-20956",
-        "uskids-23795"
+        "uskids-23795",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:540220"
+          "uskids:540220",
+          "doral:doral-2496284713"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -204377,6 +204471,10 @@
             "key": "doral-1875207561"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277489"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-9736176371268353449"
           },
@@ -204490,6 +204588,7 @@
         "uskids-17273",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2023",
         "uaworlds-uaworlds_2024"
       ],
@@ -204499,6 +204598,7 @@
           "uskids:548094",
           "doral:doral-1594941716",
           "doral:doral-1875207561",
+          "doral:doral-2496277489",
           "uaworlds:uaworlds-9736176371268353449",
           "uaworlds:uaworlds-10791374682121600118"
         ],
@@ -214395,6 +214495,10 @@
             "key": "doral-2174304480"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277470"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-11840296127213632643"
           },
@@ -214514,6 +214618,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2025",
         "evianjc-evianjc_2024",
         "job-orangebowl_2026",
@@ -214544,6 +214649,7 @@
           "doral:doral-1594941687",
           "doral:doral-1875207500",
           "doral:doral-2174304480",
+          "doral:doral-2496277470",
           "uaworlds:uaworlds-11840296127213632643",
           "evianjc:arthur fernandes|BR",
           "job:job-12338986637257125369",
@@ -330590,6 +330696,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496284718"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12826377461369420284"
           }
@@ -330684,16 +330794,19 @@
         "uskids-12351",
         "uskids-12352",
         "uskids-14806",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:571468",
+          "doral:doral-2496284718",
           "fm:fm-12826377461369420284"
         ],
         "mergedFromSources": [
           "uskids",
+          "doral",
           "fm"
         ]
       }
@@ -341813,6 +341926,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2173605256"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284708"
           }
         ]
       },
@@ -341878,7 +341995,8 @@
         "uskids-17899",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -341886,7 +342004,8 @@
           "uskids:574084",
           "doral:doral-1594939958",
           "doral:doral-1875120442",
-          "doral:doral-2173605256"
+          "doral:doral-2173605256",
+          "doral:doral-2496284708"
         ],
         "mergedFromSources": [
           "uskids",
@@ -381577,6 +381696,10 @@
             "key": "doral-2173559365"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496166627"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12825811631741089873"
           },
@@ -381631,6 +381754,7 @@
         "uskids-21321",
         "uskids-22999",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026",
         "uaworlds-uaworlds_2025"
       ],
@@ -381639,6 +381763,7 @@
         "evidence": [
           "uskids:581739",
           "doral:doral-2173559365",
+          "doral:doral-2496166627",
           "fm:fm-12825811631741089873",
           "uaworlds:uaworlds-11840724860915449263"
         ],
@@ -384613,6 +384738,10 @@
             "key": "doral-2173605262"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284724"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-10791098361072090530"
           },
@@ -384706,6 +384835,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2024",
         "uaworlds-uaworlds_2025",
         "uaworlds-uaworlds_2026"
@@ -384718,6 +384848,7 @@
           "doral:doral-1594939971",
           "doral:doral-1874715117",
           "doral:doral-2173605262",
+          "doral:doral-2496284724",
           "uaworlds:uaworlds-10791098361072090530",
           "uaworlds:uaworlds-11851528933021351336",
           "uaworlds:uaworlds-12904450419903724994"
@@ -410630,8 +410761,10 @@
     },
     {
       "id": "u588650",
-      "canonicalName": "Luis Máximo Díaz Barriga Aguirre",
-      "aliases": [],
+      "canonicalName": "Luis Maximo Diaz Barriga Aguirre",
+      "aliases": [
+        "Luis Máximo Díaz Barriga Aguirre"
+      ],
       "dob": null,
       "sex": null,
       "nationality": "MX",
@@ -410642,7 +410775,13 @@
         "uskids": {
           "memberId": "588650",
           "ageGroupCurrent": "Boys 8"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166632"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-14029",
@@ -410672,15 +410811,18 @@
         "uskids-19830",
         "uskids-19831",
         "uskids-14834",
-        "uskids-19828"
+        "uskids-19828",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:588650"
+          "uskids:588650",
+          "doral:doral-2496166632"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -459764,6 +459906,10 @@
             "key": "doral-1874680365"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496166625"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-11840724860982558150"
           },
@@ -459897,6 +460043,7 @@
         "uskids-17272",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2025",
         "uaworlds-uaworlds_2026"
       ],
@@ -459906,6 +460053,7 @@
           "uskids:601001",
           "doral:doral-1594846269",
           "doral:doral-1874680365",
+          "doral:doral-2496166625",
           "uaworlds:uaworlds-11840724860982558150",
           "uaworlds:uaworlds-12904457830030933288"
         ],
@@ -463142,6 +463290,10 @@
           {
             "sourceId": "wjgc",
             "key": "brayden chen|CA"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166633"
           }
         ]
       },
@@ -463215,17 +463367,20 @@
         "uskids-22014",
         "uskids-22011",
         "uskids-22013",
-        "wjgc-fcg268_boys_7-8"
+        "wjgc-fcg268_boys_7-8",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:602483",
-          "wjgc:brayden chen|CA"
+          "wjgc:brayden chen|CA",
+          "doral:doral-2496166633"
         ],
         "mergedFromSources": [
           "uskids",
-          "wjgc"
+          "wjgc",
+          "doral"
         ]
       }
     },
@@ -473223,6 +473378,10 @@
             "key": "gleb ponomarev|"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284723"
+          },
+          {
             "sourceId": "hjgt",
             "key": "hjgt-331066"
           }
@@ -473240,6 +473399,7 @@
         "uskids-20780",
         "wjgc-brjgt251_boys_12-13",
         "wjgc-brjgt2537_boys_14-15",
+        "doral-ftm_doral_2026",
         "hjgt-hjgt1_2026",
         "wagr-265980"
       ],
@@ -473248,11 +473408,13 @@
         "evidence": [
           "uskids:605957",
           "wjgc:gleb ponomarev|",
+          "doral:doral-2496284723",
           "hjgt:hjgt-331066"
         ],
         "mergedFromSources": [
           "uskids",
           "wjgc",
+          "doral",
           "hjgt"
         ]
       }
@@ -479336,6 +479498,10 @@
             "key": "doral-2173559367"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496166623"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12825811631707535431"
           }
@@ -479375,6 +479541,7 @@
         "uskids-20965",
         "uskids-20746",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026"
       ],
       "_match": {
@@ -479382,6 +479549,7 @@
         "evidence": [
           "uskids:607453",
           "doral:doral-2173559367",
+          "doral:doral-2496166623",
           "fm:fm-12825811631707535431"
         ],
         "mergedFromSources": [
@@ -482669,7 +482837,7 @@
         "SE"
       ],
       "region": "PROVENCE-ALPES-CÔTE-D'AZUR",
-      "club": "Cannes-Mougins",
+      "club": "Sölvesborgs Golfklubb",
       "sources": {
         "uskids": {
           "memberId": "608701",
@@ -482685,6 +482853,10 @@
           "glfLic": "0021"
         },
         "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277479"
+          },
           {
             "sourceId": "gjgl",
             "key": "Alvin_Cato"
@@ -482720,6 +482892,7 @@
         "uskids-21156",
         "uskids-21157",
         "ffgolf-2301102433",
+        "doral-ftm_doral_2026",
         "gjgl-gjg-junior-trophy-2026-portugal",
         "gjgl-gjg-portuguese-junior-classics-2026-portugal",
         "stars5-5351827",
@@ -482759,6 +482932,7 @@
         "evidence": [
           "uskids:608701",
           "ffgolf:511343352",
+          "doral:doral-2496277479",
           "gjgl:Alvin_Cato",
           "stars5:stars5-gb49356309",
           "dob:2009-06-15"
@@ -482766,6 +482940,7 @@
         "mergedFromSources": [
           "uskids",
           "ffgolf",
+          "doral",
           "gjgl",
           "stars5"
         ]
@@ -484072,6 +484247,10 @@
             "key": "kostadin kaloyanov|"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284703"
+          },
+          {
             "sourceId": "ebtc2",
             "key": "ebtc2-gb48787869"
           },
@@ -484095,6 +484274,7 @@
         "uskids-20780",
         "uskids-23132",
         "wjgc-brjgt2537_boys_12-13",
+        "doral-ftm_doral_2026",
         "ebtc2-ebtc2_2026",
         "wagr-272052",
         "wagr-271570"
@@ -484112,6 +484292,7 @@
         "evidence": [
           "uskids:609197",
           "wjgc:kostadin kaloyanov|",
+          "doral:doral-2496284703",
           "ebtc2:ebtc2-gb48787869",
           "egr:kostandin kaloyanov|BG",
           "dob:2012-06-21"
@@ -484119,6 +484300,7 @@
         "mergedFromSources": [
           "uskids",
           "wjgc",
+          "doral",
           "ebtc2",
           "egr"
         ]
@@ -490154,8 +490336,10 @@
     },
     {
       "id": "u610754",
-      "canonicalName": "Lucas LU",
-      "aliases": [],
+      "canonicalName": "Lucas Lu",
+      "aliases": [
+        "Lucas LU"
+      ],
       "dob": null,
       "sex": null,
       "nationality": "CA",
@@ -490166,7 +490350,13 @@
         "uskids": {
           "memberId": "610754",
           "ageGroupCurrent": "Boys 8"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166628"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-18124",
@@ -490198,15 +490388,18 @@
         "uskids-21373",
         "uskids-22861",
         "uskids-22864",
-        "uskids-16637"
+        "uskids-16637",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:610754"
+          "uskids:610754",
+          "doral:doral-2496166628"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -499523,7 +499716,13 @@
         "uskids": {
           "memberId": "614459",
           "ageGroupCurrent": "Boys 8"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166626"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-17435",
@@ -499600,15 +499799,18 @@
         "uskids-23056",
         "uskids-16095",
         "uskids-23132",
-        "uskids-23054"
+        "uskids-23054",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:614459"
+          "uskids:614459",
+          "doral:doral-2496166626"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -506716,7 +506918,13 @@
         "uskids": {
           "memberId": "617906",
           "ageGroupCurrent": "Boys 9"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166629"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-22724",
@@ -506794,15 +507002,18 @@
         "uskids-22582",
         "uskids-17270",
         "uskids-22580",
-        "uskids-17272"
+        "uskids-17272",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:617906"
+          "uskids:617906",
+          "doral:doral-2496166629"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -512861,6 +513072,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496166637"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-12904457830064487728"
           }
@@ -512891,16 +513106,19 @@
         "uskids-20661",
         "uskids-20660",
         "uskids-23060",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "uskids:620845",
+          "doral:doral-2496166637",
           "uaworlds:uaworlds-12904457830064487728"
         ],
         "mergedFromSources": [
           "uskids",
+          "doral",
           "uaworlds"
         ]
       }
@@ -520159,7 +520377,13 @@
         "uskids": {
           "memberId": "625517",
           "ageGroupCurrent": "Boys 7"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496185785"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-18124",
@@ -520196,15 +520420,18 @@
         "uskids-21908",
         "uskids-19727",
         "uskids-21905",
-        "uskids-22521"
+        "uskids-22521",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:625517"
+          "uskids:625517",
+          "doral:doral-2496185785"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -521867,6 +522094,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496166624"
+          },
+          {
             "sourceId": "uajt",
             "key": "uajt-12843032029746462207"
           },
@@ -521892,6 +522123,7 @@
         "uskids-22569",
         "uskids-22567",
         "uskids-22570",
+        "doral-ftm_doral_2026",
         "uajt-uajt_2026",
         "uaworlds-uaworlds_2026"
       ],
@@ -521899,11 +522131,13 @@
         "confidence": "strong",
         "evidence": [
           "uskids:626477",
+          "doral:doral-2496166624",
           "uajt:uajt-12843032029746462207",
           "uaworlds:uaworlds-12904457829930269936"
         ],
         "mergedFromSources": [
           "uskids",
+          "doral",
           "uajt",
           "uaworlds"
         ]
@@ -522132,8 +522366,10 @@
     },
     {
       "id": "u626626",
-      "canonicalName": "Luis Emilio Díaz Barriga Aguirre",
-      "aliases": [],
+      "canonicalName": "Luis Emilio Diaz Barriga Aguirre",
+      "aliases": [
+        "Luis Emilio Díaz Barriga Aguirre"
+      ],
       "dob": null,
       "sex": null,
       "nationality": "MX",
@@ -522144,7 +522380,13 @@
         "uskids": {
           "memberId": "626626",
           "ageGroupCurrent": "Boys 6 & Under"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496185786"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-21610",
@@ -522159,15 +522401,18 @@
         "uskids-19826",
         "uskids-19827",
         "uskids-22745",
-        "uskids-22744"
+        "uskids-22744",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:626626"
+          "uskids:626626",
+          "doral:doral-2496185786"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -523966,6 +524211,10 @@
             "key": "doral-2173605223"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284699"
+          },
+          {
             "sourceId": "england",
             "key": "alexander mawene|FR"
           },
@@ -524051,6 +524300,7 @@
         "ffgolf-2200806964",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "england-england_reid-trophy-2025",
         "reidtrophy-reidtrophy_2026",
         "avtrophy-avtrophy_2025",
@@ -524504,6 +524754,7 @@
           "ffgolf:526224346",
           "doral:doral-1875120476",
           "doral:doral-2173605223",
+          "doral:doral-2496284699",
           "england:alexander mawene|FR",
           "reidtrophy:reidtrophy-2387511341",
           "avtrophy:avtrophy-gb41259207",
@@ -540328,7 +540579,9 @@
     {
       "id": "u640645",
       "canonicalName": "Luca  Friscia",
-      "aliases": [],
+      "aliases": [
+        "Luca Friscia"
+      ],
       "dob": null,
       "sex": null,
       "nationality": "US",
@@ -540339,7 +540592,13 @@
         "uskids": {
           "memberId": "640645",
           "ageGroupCurrent": "Boys 7"
-        }
+        },
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496185784"
+          }
+        ]
       },
       "tournamentIds": [
         "uskids-21620",
@@ -540366,15 +540625,18 @@
         "uskids-21141",
         "uskids-21143",
         "uskids-21144",
-        "uskids-21142"
+        "uskids-21142",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "uskids:640645"
+          "uskids:640645",
+          "doral:doral-2496185784"
         ],
         "mergedFromSources": [
-          "uskids"
+          "uskids",
+          "doral"
         ]
       }
     },
@@ -630782,6 +631044,10 @@
             "key": "anon|domeniks tralmaks|"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277492"
+          },
+          {
             "sourceId": "gjgl",
             "key": "Domeniks_Tralmaks"
           },
@@ -630895,6 +631161,7 @@
         "fpg-962-10078-20251229-all",
         "fpg-962-10067-20241227-all",
         "fpg-962-10055-20231228-all",
+        "doral-ftm_doral_2026",
         "gjgl-gjg-latvia-juniors-international-2026-latvia",
         "gjgl-gjg-portuguese-junior-classics-2026-portugal",
         "gjgl-next-golf-estonian-challenge-2026",
@@ -631101,6 +631368,7 @@
         "confidence": "strong",
         "evidence": [
           "fpg:anon|domeniks tralmaks|",
+          "doral:doral-2496277492",
           "gjgl:Domeniks_Tralmaks",
           "coc:coc-12918240921887195231",
           "eym:eym-gb34271271",
@@ -631132,6 +631400,7 @@
         ],
         "mergedFromSources": [
           "fpg",
+          "doral",
           "gjgl",
           "coc",
           "eym",
@@ -674781,7 +675050,6 @@
         "dgv-dgv_490002155251",
         "wagr-225271",
         "wagr-76330",
-        "wagr-159460",
         "wagr-77471"
       ],
       "hcpHistory": [
@@ -710537,9 +710805,7 @@
         "wagr-230828",
         "wagr-236626",
         "wagr-233995",
-        "wagr-231013",
         "wagr-235091",
-        "wagr-221460",
         "wagr-235388",
         "wagr-231608"
       ],
@@ -712158,7 +712424,6 @@
         "dgv-dgv_490001895715",
         "wagr-225271",
         "wagr-222243",
-        "wagr-159460",
         "wagr-76333",
         "wagr-74691"
       ],
@@ -757308,7 +757573,6 @@
         "egr-egr12259",
         "egr-egr12257",
         "wagr-77379",
-        "wagr-159460",
         "wagr-233921",
         "wagr-219532",
         "wagr-73894"
@@ -798888,6 +799152,10 @@
             "key": "doral-2174321414"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496285713"
+          },
+          {
             "sourceId": "england",
             "key": "ella hrbata|CZ"
           },
@@ -798922,6 +799190,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "england-england_english-girls-u16-u14-2025_div2",
         "coc-coc_2023",
         "evianjc-evianjc_2024",
@@ -798974,6 +799243,7 @@
           "doral:doral-1594947171",
           "doral:doral-1874712096",
           "doral:doral-2174321414",
+          "doral:doral-2496285713",
           "england:ella hrbata|CZ",
           "coc:coc-9747600028175712379",
           "evianjc:ella hrbata|SK",
@@ -802753,7 +803023,6 @@
         "egr-egr11378",
         "egr-egr11376",
         "egr-egr12257",
-        "wagr-262770",
         "wagr-269077"
       ],
       "hcpHistory": [
@@ -812626,6 +812895,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496277486"
+          },
+          {
             "sourceId": "england",
             "key": "leonardo jimenez rybak|ES"
           },
@@ -812648,6 +812921,7 @@
         "rfeg-nc61088_cadete_m_sc",
         "rfeg-nc61193_sub16_m_sc",
         "rfeg-nc66862_sub18_sc",
+        "doral-ftm_doral_2026",
         "england-england_mcgregor-trophy-2026",
         "egr-egr11313",
         "egr-egr12259",
@@ -812722,12 +812996,14 @@
         "confidence": "strong",
         "evidence": [
           "rfeg:AM11907001",
+          "doral:doral-2496277486",
           "england:leonardo jimenez rybak|ES",
           "egr:leonardo jimenez rybak|ES",
           "dob:2010-07-28"
         ],
         "mergedFromSources": [
           "rfeg",
+          "doral",
           "england",
           "egr"
         ]
@@ -830187,6 +830463,10 @@
         },
         "_secondary": [
           {
+            "sourceId": "doral",
+            "key": "doral-2496285717"
+          },
+          {
             "sourceId": "england",
             "key": "alejandra hernandez soto|ES"
           },
@@ -830217,6 +830497,7 @@
         "rfeg-nc67854_sub16_f",
         "rfeg-nc68062_sub16_f_sc",
         "rfeg-rfeg14530_benjamin_f",
+        "doral-ftm_doral_2026",
         "england-england_english-girls-u16-u14-2025_div2",
         "egr-egr10140",
         "egr-egr8586",
@@ -830348,12 +830629,14 @@
         "confidence": "strong",
         "evidence": [
           "rfeg:CM52890007",
+          "doral:doral-2496285717",
           "england:alejandra hernandez soto|ES",
           "egr:alejandra hernandez soto|ES",
           "dob:2011-07-24"
         ],
         "mergedFromSources": [
           "rfeg",
+          "doral",
           "england",
           "egr"
         ]
@@ -1096287,7 +1096570,6 @@
         "egr-egr12380",
         "egr-egr12405",
         "dgv-dgv_490002617046",
-        "wagr-262770",
         "wagr-258384",
         "wagr-256997",
         "wagr-236122",
@@ -1100405,7 +1100687,6 @@
         "rbgf-5256741",
         "rbgf-5355829",
         "wagr-256697",
-        "wagr-231013",
         "wagr-262541",
         "wagr-274088",
         "wagr-263942"
@@ -1104697,7 +1104978,6 @@
         "wagr-277179",
         "wagr-271505",
         "wagr-270334",
-        "wagr-262770",
         "wagr-262389",
         "wagr-259854",
         "wagr-258396",
@@ -1209761,8 +1210041,6 @@
         "wagr-234885",
         "wagr-228887",
         "wagr-76172",
-        "wagr-221460",
-        "wagr-159460",
         "wagr-224557"
       ],
       "hcpHistory": [
@@ -1233045,7 +1233323,6 @@
         "egr-egr7264",
         "egr-egr6894",
         "wagr-225173",
-        "wagr-221460",
         "wagr-227903",
         "wagr-221087",
         "wagr-229756",
@@ -1248896,6 +1249173,10 @@
             "key": "a3ac307a-198e-f011-b4cc-7c1e52132c8b"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284706"
+          },
+          {
             "sourceId": "england",
             "key": "leon godeau|FR"
           },
@@ -1248964,6 +1249245,7 @@
         "ffgolf-2200806964",
         "ffgolf-2200810534",
         "fig-0cfc151c-8e68-f011-bec3-000d3a218cad",
+        "doral-ftm_doral_2026",
         "england-england_reid-trophy-2024",
         "england-england_reid-trophy-2025",
         "avtrophy-avtrophy_2025",
@@ -1249323,6 +1249605,7 @@
         "evidence": [
           "ffgolf:046956291",
           "fig:a3ac307a-198e-f011-b4cc-7c1e52132c8b",
+          "doral:doral-2496284706",
           "england:leon godeau|FR",
           "avtrophy:avtrophy-gb40527300",
           "egr:leon godeau|FR",
@@ -1249333,6 +1249616,7 @@
         "mergedFromSources": [
           "ffgolf",
           "fig",
+          "doral",
           "england",
           "avtrophy",
           "egr",
@@ -1397933,9 +1398217,8 @@
         "wagr-262708",
         "wagr-262706",
         "wagr-252196",
-        "wagr-262770",
-        "wagr-231013",
         "wagr-273218",
+        "doral-ftm_doral_2025",
         "job-orangebowl_2025"
       ],
       "hcpHistory": [
@@ -1421600,7 +1421883,6 @@
         "wagr-225271",
         "wagr-222243",
         "wagr-225547",
-        "wagr-159460",
         "wagr-76333",
         "wagr-74691"
       ],
@@ -1591979,6 +1592261,10 @@
             "key": "doral-2174304427"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284702"
+          },
+          {
             "sourceId": "england",
             "key": "leonardo girardi|IT"
           },
@@ -1592028,6 +1592314,7 @@
         "fig-fa6988a8-5ecf-ef11-b8e8-00224884dbac",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "england-england_mcgregor-trophy-2026",
         "england-england_reid-trophy-2024",
         "england-england_reid-trophy-2025",
@@ -1592230,6 +1592517,7 @@
           "fig:3f443491-1c29-e811-b8a1-00155d5290c4",
           "doral:doral-1875120472",
           "doral:doral-2174304427",
+          "doral:doral-2496284702",
           "england:leonardo girardi|IT",
           "evianjc:evianjc-12019710461453840946",
           "avtrophy:avtrophy-gb41872570",
@@ -1769589,6 +1769877,10 @@
             "key": "70bb5c9e-a2bc-e811-b8a1-00155d5290c4"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284698"
+          },
+          {
             "sourceId": "england",
             "key": "samuele ferrario|IT"
           },
@@ -1769628,6 +1769920,7 @@
         "fig-e335cd2f-caef-f011-8406-7ced8d5cadb4",
         "fig-f476af2e-5ecf-ef11-b8e8-00224884dbac",
         "fig-fa6988a8-5ecf-ef11-b8e8-00224884dbac",
+        "doral-ftm_doral_2026",
         "england-england_mcgregor-trophy-2026",
         "england-england_reid-trophy-2025",
         "faldo-faldo1_2026",
@@ -1769788,6 +1770081,7 @@
         "confidence": "strong",
         "evidence": [
           "fig:70bb5c9e-a2bc-e811-b8a1-00155d5290c4",
+          "doral:doral-2496284698",
           "england:samuele ferrario|IT",
           "faldo:faldo-12556869317456596720",
           "avtrophy:avtrophy-gb42010721",
@@ -1769796,6 +1770090,7 @@
         ],
         "mergedFromSources": [
           "fig",
+          "doral",
           "england",
           "faldo",
           "avtrophy",
@@ -1796428,7 +1796723,6 @@
         "wagr-235498",
         "wagr-222243",
         "wagr-225547",
-        "wagr-159460",
         "wagr-76333"
       ],
       "hcpHistory": [
@@ -1850629,7 +1850923,6 @@
         "egr-egr12463",
         "wagr-222243",
         "wagr-225547",
-        "wagr-159460",
         "wagr-76333"
       ],
       "hcpHistory": [
@@ -1858828,6 +1859121,10 @@
             "key": "0146c1f9-f045-f011-877a-7c1e5272955e"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280319"
+          },
+          {
             "sourceId": "gjgl",
             "key": "Sophie_Willschke"
           },
@@ -1858851,6 +1859148,7 @@
       },
       "tournamentIds": [
         "fig-49edde21-74ce-ef11-b8e8-6045bd98046e",
+        "doral-ftm_doral_2026",
         "gjgl-gjg-aferini-junior-open-2026-spain",
         "egtc-egtc_2026",
         "egr-egr10924",
@@ -1858981,6 +1859279,7 @@
         "confidence": "strong",
         "evidence": [
           "fig:0146c1f9-f045-f011-877a-7c1e5272955e",
+          "doral:doral-2496280319",
           "gjgl:Sophie_Willschke",
           "egtc:egtc-gb48738090",
           "egr:sophie willschke|AT",
@@ -1858990,6 +1859289,7 @@
         ],
         "mergedFromSources": [
           "fig",
+          "doral",
           "gjgl",
           "egtc",
           "egr",
@@ -1861241,6 +1861541,10 @@
             "key": "d16cdc45-9977-f011-b4cc-7c1e52132c8b"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280329"
+          },
+          {
             "sourceId": "gjgl",
             "key": "Emma_Mesini"
           },
@@ -1861262,6 +1861566,7 @@
         "fig-49edde21-74ce-ef11-b8e8-6045bd98046e",
         "fig-d25f7a64-5a53-f111-bec7-6045bd907320",
         "fig-f818d639-71ed-f011-8544-000d3abe6630",
+        "doral-ftm_doral_2026",
         "gjgl-gjg-italian-junior-classics-2025-italy",
         "gjgl-gjg-italian-junior-classics-2026-italy",
         "gjgl-loretto-juniors-international-2026-scotland",
@@ -1861374,6 +1861679,7 @@
         "confidence": "strong",
         "evidence": [
           "fig:d16cdc45-9977-f011-b4cc-7c1e52132c8b",
+          "doral:doral-2496280329",
           "gjgl:Emma_Mesini",
           "egr:emma mesini|AT",
           "oegv:emma mesini|AT",
@@ -1861382,6 +1861688,7 @@
         ],
         "mergedFromSources": [
           "fig",
+          "doral",
           "gjgl",
           "egr",
           "oegv",
@@ -1862685,7 +1862992,6 @@
         "egr-egr10230",
         "egr-egr12014",
         "egr-egr11931",
-        "wagr-221460",
         "wagr-222243"
       ],
       "hcpHistory": [
@@ -1881119,7 +1881425,6 @@
         "wagr-225762",
         "wagr-227869",
         "wagr-227796",
-        "wagr-221460",
         "wagr-222843",
         "wagr-222010",
         "wagr-77205",
@@ -1887968,6 +1888273,10 @@
             "key": "doral-2173568094"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496202061"
+          },
+          {
             "sourceId": "mexnacional",
             "key": "mexnacional-2231550309"
           }
@@ -1887978,6 +1888287,7 @@
         "wjgc-fcg268_girls_9-10",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "mexnacional-mexnacional_2026"
       ],
       "_match": {
@@ -1887987,6 +1888297,7 @@
           "wjgc:maria estrada padilla|MX",
           "doral:doral-1874691475",
           "doral:doral-2173568094",
+          "doral:doral-2496202061",
           "mexnacional:mexnacional-2231550309"
         ],
         "mergedFromSources": [
@@ -1890378,6 +1890689,10 @@
             "key": "doral-2173570642"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496202064"
+          },
+          {
             "sourceId": "mexnacional",
             "key": "mexnacional-2231549728"
           }
@@ -1890388,6 +1890703,7 @@
         "wjgc-fcg268_girls_7-8",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "mexnacional-mexnacional_2026"
       ],
       "_match": {
@@ -1890397,6 +1890713,7 @@
           "wjgc:andrea estrada padilla|MX",
           "doral:doral-1874691474",
           "doral:doral-2173570642",
+          "doral:doral-2496202064",
           "mexnacional:mexnacional-2231549728"
         ],
         "mergedFromSources": [
@@ -1905833,9 +1906150,7 @@
         "wagr-262706",
         "wagr-272052",
         "wagr-237138",
-        "wagr-262770",
         "wagr-271570",
-        "wagr-231013",
         "wagr-76647",
         "wagr-268101",
         "wagr-259958",
@@ -1916848,7 +1917163,6 @@
       "tournamentIds": [
         "wjgc-fcg251_boys_15-18",
         "doral-ftm_doral_2023",
-        "wagr-221460",
         "wagr-232169",
         "wagr-251647",
         "wagr-221181",
@@ -1926777,20 +1927091,26 @@
           {
             "sourceId": "doral",
             "key": "doral-1875208884"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280324"
           }
         ]
       },
       "tournamentIds": [
         "wjgc-fcg251_girls_15-18",
         "wjgc-fcg268_girls_15-18",
-        "doral-ftm_doral_2024"
+        "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "probable",
         "evidence": [
           "wjgc:olivia johnson|CA",
           "wjgc:olivia johnson johnson|CA",
-          "doral:doral-1875208884"
+          "doral:doral-1875208884",
+          "doral:doral-2496280324"
         ],
         "mergedFromSources": [
           "wjgc",
@@ -1932329,6 +1932649,10 @@
             "key": "doral-2174304489"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284700"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-9736176371134135651"
           },
@@ -1932354,6 +1932678,7 @@
         "wjgc-fcg268_boys_13-14",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2023",
         "uaworlds-uaworlds_2024",
         "optimist-optimist1_2023",
@@ -1932366,6 +1932691,7 @@
           "wjgc:adrián fajardo barrios|GT",
           "doral:doral-1875120451",
           "doral:doral-2174304489",
+          "doral:doral-2496284700",
           "uaworlds:uaworlds-9736176371134135651",
           "uaworlds:uaworlds-10791132713931799740",
           "optimist:optimist-9726042337548733233",
@@ -1934140,6 +1934466,10 @@
           {
             "sourceId": "doral",
             "key": "doral-1595460023"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277481"
           }
         ]
       },
@@ -1934147,6 +1934477,7 @@
         "wjgc-fcg268_boys_15-18",
         "wjgc-jwgc261_boys_15-18",
         "doral-ftm_doral_2023",
+        "doral-ftm_doral_2026",
         "wagr-258848",
         "wagr-256735",
         "wagr-227379",
@@ -1934176,7 +1934507,8 @@
         "evidence": [
           "wjgc:bruce kwong|US",
           "wjgc:bruce kwong|SG",
-          "doral:doral-1595460023"
+          "doral:doral-1595460023",
+          "doral:doral-2496277481"
         ],
         "mergedFromSources": [
           "wjgc",
@@ -1935922,7 +1936254,6 @@
         "wagr-260468",
         "wagr-256735",
         "wagr-253941",
-        "wagr-262770",
         "wagr-232687",
         "wagr-236017",
         "wagr-275347",
@@ -1939780,6 +1940111,10 @@
             "key": "doral-1594882986"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496200690"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-10791431275865472465"
           },
@@ -1939797,6 +1940132,7 @@
         "wjgc-fcg268_girls_11-12",
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2024",
         "icopa-icopa_2025",
         "interzonas-interzonas_2026"
@@ -1939807,6 +1940143,7 @@
           "wjgc:constanza jiménez gil|MX",
           "doral:doral-1298054354",
           "doral:doral-1594882986",
+          "doral:doral-2496200690",
           "uaworlds:uaworlds-10791431275865472465",
           "icopa:icopa-2171762072",
           "interzonas:interzonas-2210096017"
@@ -1944665,6 +1945002,10 @@
             "key": "doral-2174300919"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280337"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-9736149090944712040"
           },
@@ -1944679,6 +1945020,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2023",
         "mexnacional-mexnacional_2026"
       ],
@@ -1944689,6 +1945031,7 @@
           "doral:doral-1595517009",
           "doral:doral-1875208861",
           "doral:doral-2174300919",
+          "doral:doral-2496280337",
           "uaworlds:uaworlds-9736149090944712040",
           "mexnacional:mexnacional-2231540124"
         ],
@@ -1947849,6 +1948192,10 @@
             "key": "mauricio leyva|MX"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284710"
+          },
+          {
             "sourceId": "mexnacional",
             "key": "mexnacional-2231519290"
           }
@@ -1947856,17 +1948203,20 @@
       },
       "tournamentIds": [
         "wjgc-jwgc261_boys_13-14",
+        "doral-ftm_doral_2026",
         "mexnacional-mexnacional_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "wjgc:mauricio leyva|MX",
+          "doral:doral-2496284710",
           "mexnacional:mexnacional-2231519290",
           "dob:2011-18-07"
         ],
         "mergedFromSources": [
           "wjgc",
+          "doral",
           "mexnacional"
         ]
       }
@@ -1952257,6 +1952607,10 @@
             "key": "doral-1875207560"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277446"
+          },
+          {
             "sourceId": "fsga",
             "key": "fsga-2329147934"
           },
@@ -1952284,6 +1952638,7 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026",
         "fsga-fsga_2026",
         "uaworlds-uaworlds_2025",
         "optimist-optimist2_2024",
@@ -1952308,6 +1952663,7 @@
           "doral:doral-1298095170",
           "doral:doral-1595460017",
           "doral:doral-1875207560",
+          "doral:doral-2496277446",
           "fsga:fsga-2329147934",
           "uaworlds:uaworlds-11840296127146523732",
           "optimist:optimist-10802253347474672335",
@@ -1953625,19 +1953981,26 @@
           {
             "sourceId": "wjgc",
             "key": "benjamin ragosa|US"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277482"
           }
         ]
       },
       "tournamentIds": [
-        "wjgc-jwgc261_boys_15-18"
+        "wjgc-jwgc261_boys_15-18",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
-        "confidence": "strong",
+        "confidence": "probable",
         "evidence": [
-          "wjgc:benjamin ragosa|US"
+          "wjgc:benjamin ragosa|US",
+          "doral:doral-2496277482"
         ],
         "mergedFromSources": [
-          "wjgc"
+          "wjgc",
+          "doral"
         ]
       }
     },
@@ -1969658,7 +1970021,6 @@
         "wagr-224945",
         "wagr-233610",
         "wagr-225712",
-        "wagr-221460",
         "wagr-226357",
         "wagr-223909",
         "wagr-224346"
@@ -1970408,7 +1970770,6 @@
         "doral-ftm_doral_2023",
         "optimist-optimist3_2023",
         "wagr-225084",
-        "wagr-221460",
         "wagr-228284",
         "wagr-223298",
         "wagr-228271",
@@ -1972840,8 +1973201,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "job-orangebowl_2025",
-        "wagr-258194",
-        "wagr-231013"
+        "wagr-258194"
       ],
       "_match": {
         "confidence": "probable",
@@ -1975658,6 +1976018,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321410"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280314"
           }
         ]
       },
@@ -1975667,7 +1976031,8 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -1975677,7 +1976042,8 @@
           "doral:doral-1298073310",
           "doral:doral-1594947169",
           "doral:doral-1875208864",
-          "doral:doral-2174321410"
+          "doral:doral-2174321410",
+          "doral:doral-2496280314"
         ],
         "mergedFromSources": [
           "doral"
@@ -1975719,6 +1976085,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321413"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280317"
           }
         ]
       },
@@ -1975728,7 +1976098,8 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -1975738,7 +1976109,8 @@
           "doral:doral-1298073313",
           "doral:doral-1594947172",
           "doral:doral-1875208880",
-          "doral:doral-2174321413"
+          "doral:doral-2174321413",
+          "doral:doral-2496280317"
         ],
         "mergedFromSources": [
           "doral"
@@ -1975877,6 +1976249,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321435"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280340"
           }
         ]
       },
@@ -1975885,7 +1976261,8 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -1975894,7 +1976271,8 @@
           "doral:doral-1298073286",
           "doral:doral-1594947153",
           "doral:doral-1875208856",
-          "doral:doral-2174321435"
+          "doral:doral-2174321435",
+          "doral:doral-2496280340"
         ],
         "mergedFromSources": [
           "doral"
@@ -1978667,6 +1979045,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321421"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285719"
           }
         ]
       },
@@ -1978676,7 +1979058,8 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -1978686,7 +1979069,8 @@
           "doral:doral-1298040354",
           "doral:doral-1594947158",
           "doral:doral-1874712075",
-          "doral:doral-2174321421"
+          "doral:doral-2174321421",
+          "doral:doral-2496285719"
         ],
         "mergedFromSources": [
           "doral"
@@ -1979091,20 +1979475,26 @@
           {
             "sourceId": "doral",
             "key": "doral-1874712071"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285726"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2020",
         "doral-ftm_doral_2021",
-        "doral-ftm_doral_2024"
+        "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-760434394",
           "doral:doral-1025199176",
-          "doral:doral-1874712071"
+          "doral:doral-1874712071",
+          "doral:doral-2496285726"
         ],
         "mergedFromSources": [
           "doral"
@@ -1981033,7 +1981423,6 @@
         "wagr-257278",
         "wagr-260785",
         "wagr-231765",
-        "wagr-231013",
         "wagr-260016",
         "wagr-253945",
         "wagr-261239",
@@ -1983675,7 +1984064,6 @@
         "wagr-226105",
         "wagr-226521",
         "wagr-219746",
-        "wagr-159460",
         "wagr-222533",
         "wagr-224204",
         "wagr-225564",
@@ -1989586,6 +1989974,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292834"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277484"
           }
         ]
       },
@@ -1989593,7 +1989985,8 @@
         "doral-ftm_doral_2021",
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -1989601,7 +1989994,8 @@
           "doral:doral-1025231369",
           "doral:doral-1298095159",
           "doral:doral-1875207521",
-          "doral:doral-2174292834"
+          "doral:doral-2174292834",
+          "doral:doral-2496277484"
         ],
         "mergedFromSources": [
           "doral"
@@ -1989721,6 +1990115,10 @@
             "key": "doral-2174292862"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277474"
+          },
+          {
             "sourceId": "fsga",
             "key": "fsga-2329147887"
           }
@@ -1989732,6 +1990130,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fsga-fsga_2026"
       ],
       "_match": {
@@ -1989742,6 +1990141,7 @@
           "doral:doral-1595460018",
           "doral:doral-1875206822",
           "doral:doral-2174292862",
+          "doral:doral-2496277474",
           "fsga:fsga-2329147887"
         ],
         "mergedFromSources": [
@@ -1990138,6 +1990538,10 @@
             "key": "doral-1025231342"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277454"
+          },
+          {
             "sourceId": "mexnacional",
             "key": "mexnacional-2231538548"
           }
@@ -1990145,12 +1990549,14 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2021",
+        "doral-ftm_doral_2026",
         "mexnacional-mexnacional_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1025231342",
+          "doral:doral-2496277454",
           "mexnacional:mexnacional-2231538548",
           "dob:2009-05-10"
         ],
@@ -1990886,8 +1991292,6 @@
         "wagr-234798",
         "wagr-234993",
         "wagr-257434",
-        "wagr-231013",
-        "wagr-221460",
         "wagr-235227",
         "wagr-259955",
         "wagr-234697",
@@ -1991160,7 +1991564,6 @@
         "doral-ftm_doral_2023",
         "wagr-225046",
         "wagr-226322",
-        "wagr-221460",
         "wagr-234446",
         "wagr-258521",
         "wagr-229926",
@@ -1992585,7 +1992988,6 @@
         "dgv-dgv_490001895715",
         "dgv-dgv_490001896701",
         "dgv-dgv_490002019336",
-        "wagr-159460",
         "wagr-77515"
       ],
       "hcpHistory": [
@@ -1993134,7 +1993536,6 @@
         "dgv-dgv_490001895715",
         "dgv-dgv_490001896701",
         "dgv-dgv_490002019336",
-        "wagr-159460",
         "wagr-77515",
         "gjgl-rhein-main-junior-golf-open-2026-germany"
       ],
@@ -1993267,7 +1993668,6 @@
         "wagr-75608",
         "wagr-223362",
         "wagr-235283",
-        "wagr-159460",
         "wagr-234869",
         "wagr-229926",
         "wagr-225164",
@@ -1995392,6 +1995792,10 @@
             "key": "doral-2174300882"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280320"
+          },
+          {
             "sourceId": "egr",
             "key": "riviera lindholm|CA"
           }
@@ -1995403,6 +1995807,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "egr-egr11666"
       ],
       "_match": {
@@ -1995413,6 +1995818,7 @@
           "doral:doral-1594834321",
           "doral:doral-1874712095",
           "doral:doral-2174300882",
+          "doral:doral-2496280320",
           "egr:riviera lindholm|CA"
         ],
         "mergedFromSources": [
@@ -1996533,6 +1996939,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321434"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285714"
           }
         ]
       },
@@ -1996541,7 +1996951,8 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -1996550,7 +1996961,8 @@
           "doral:doral-1298040349",
           "doral:doral-1594947157",
           "doral:doral-1874712085",
-          "doral:doral-2174321434"
+          "doral:doral-2174321434",
+          "doral:doral-2496285714"
         ],
         "mergedFromSources": [
           "doral"
@@ -1997189,20 +1997601,26 @@
           {
             "sourceId": "doral",
             "key": "doral-2174300889"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280322"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2021",
         "doral-ftm_doral_2023",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1025199627",
           "doral:doral-1595517020",
-          "doral:doral-2174300889"
+          "doral:doral-2174300889",
+          "doral:doral-2496280322"
         ],
         "mergedFromSources": [
           "doral"
@@ -1997496,6 +1997914,10 @@
       "sex": "F",
       "nationality": "US",
       "country": "US",
+      "countries": [
+        "US",
+        "NO"
+      ],
       "region": null,
       "club": null,
       "sources": {
@@ -1997521,6 +1997943,10 @@
             "key": "doral-2174300904"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280321"
+          },
+          {
             "sourceId": "job",
             "key": "job-12338987030380850213"
           }
@@ -1997532,6 +1997958,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "job-orangebowl_2026"
       ],
       "_match": {
@@ -1997542,6 +1997969,7 @@
           "doral:doral-1595517013",
           "doral:doral-1875208882",
           "doral:doral-2174300904",
+          "doral:doral-2496280321",
           "job:job-12338987030380850213"
         ],
         "mergedFromSources": [
@@ -2001010,14 +2001438,11 @@
         "wagr-273070",
         "wagr-265257",
         "wagr-260653",
-        "wagr-262770",
         "wagr-236017",
         "wagr-256480",
         "wagr-256665",
         "wagr-257142",
-        "wagr-231013",
         "wagr-258186",
-        "wagr-221460",
         "wagr-251647",
         "wagr-233852",
         "wagr-221181"
@@ -2001082,7 +2001507,6 @@
         "wagr-258636",
         "wagr-258028",
         "wagr-257940",
-        "wagr-231013",
         "wagr-256369",
         "wagr-251462",
         "wagr-259041",
@@ -2001483,7 +2001907,6 @@
         "wagr-230677",
         "wagr-234191",
         "wagr-251666",
-        "wagr-221460",
         "wagr-224017",
         "wagr-254582"
       ],
@@ -2002618,9 +2003041,7 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "wagr-234217",
-        "wagr-221460",
         "wagr-225469",
-        "wagr-159460",
         "wagr-225524",
         "wagr-224417",
         "wagr-225122",
@@ -2003326,7 +2003747,6 @@
       "tournamentIds": [
         "doral-ftm_doral_2022",
         "wagr-75430",
-        "wagr-159460",
         "wagr-224262",
         "wagr-75996",
         "wagr-229210",
@@ -2003727,7 +2004147,6 @@
         "wagr-263182",
         "wagr-256665",
         "wagr-257142",
-        "wagr-231013",
         "wagr-263691",
         "wagr-263172",
         "wagr-255596",
@@ -2004789,6 +2005208,10 @@
           {
             "sourceId": "doral",
             "key": "doral-2173820562"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496200688"
           }
         ]
       },
@@ -2004796,7 +2005219,8 @@
         "doral-ftm_doral_2022",
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
@@ -2004804,7 +2005228,8 @@
           "doral:doral-1298054352",
           "doral:doral-1594882976",
           "doral:doral-1874686242",
-          "doral:doral-2173820562"
+          "doral:doral-2173820562",
+          "doral:doral-2496200688"
         ],
         "mergedFromSources": [
           "doral"
@@ -2005879,8 +2006304,8 @@
       "aliases": [],
       "dob": null,
       "sex": null,
-      "nationality": null,
-      "country": null,
+      "nationality": "US",
+      "country": "US",
       "region": null,
       "club": null,
       "sources": {
@@ -2005888,16 +2006313,22 @@
           {
             "sourceId": "doral",
             "key": "doral-1298073309"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280316"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2022"
+        "doral-ftm_doral_2022",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-1298073309"
+          "doral:doral-1298073309",
+          "doral:doral-2496280316"
         ],
         "mergedFromSources": [
           "doral"
@@ -2008435,20 +2008866,26 @@
           {
             "sourceId": "doral",
             "key": "doral-2173559382"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166630"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1594846267",
           "doral:doral-1874680359",
-          "doral:doral-2173559382"
+          "doral:doral-2173559382",
+          "doral:doral-2496166630"
         ],
         "mergedFromSources": [
           "doral"
@@ -2009201,20 +2009638,26 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304456"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284719"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1594941679",
           "doral:doral-1875120433",
-          "doral:doral-2174304456"
+          "doral:doral-2174304456",
+          "doral:doral-2496284719"
         ],
         "mergedFromSources": [
           "doral"
@@ -2009242,6 +2009685,10 @@
             "key": "doral-2174304447"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277461"
+          },
+          {
             "sourceId": "hjgt",
             "key": "hjgt-253263"
           }
@@ -2009250,6 +2009697,7 @@
       "tournamentIds": [
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "hjgt-hjgt1_2026"
       ],
       "_match": {
@@ -2009257,6 +2009705,7 @@
         "evidence": [
           "doral:doral-1594941732",
           "doral:doral-2174304447",
+          "doral:doral-2496277461",
           "hjgt:hjgt-253263"
         ],
         "mergedFromSources": [
@@ -2010038,20 +2010487,26 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292872"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277476"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1595460008",
           "doral:doral-1875207575",
-          "doral:doral-2174292872"
+          "doral:doral-2174292872",
+          "doral:doral-2496277476"
         ],
         "mergedFromSources": [
           "doral"
@@ -2010205,6 +2010660,10 @@
             "key": "doral-1595459969"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277472"
+          },
+          {
             "sourceId": "egr",
             "key": "michael (m) mccormack|GB"
           }
@@ -2010212,6 +2010671,7 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
+        "doral-ftm_doral_2026",
         "egr-egr3818",
         "egr-egr3680"
       ],
@@ -2010219,6 +2010679,7 @@
         "confidence": "probable",
         "evidence": [
           "doral:doral-1595459969",
+          "doral:doral-2496277472",
           "egr:michael (m) mccormack|GB"
         ],
         "mergedFromSources": [
@@ -2010429,20 +2010890,26 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292805"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277455"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1595459961",
           "doral:doral-1875207531",
-          "doral:doral-2174292805"
+          "doral:doral-2174292805",
+          "doral:doral-2496277455"
         ],
         "mergedFromSources": [
           "doral"
@@ -2010805,7 +2011272,6 @@
         "wagr-272052",
         "wagr-255106",
         "wagr-231054",
-        "wagr-231013",
         "wagr-271591",
         "wagr-268101",
         "wagr-259958",
@@ -2011415,13 +2011881,11 @@
         "wagr-231054",
         "wagr-221488",
         "wagr-233543",
-        "wagr-231013",
         "wagr-254444",
         "wagr-223676",
         "wagr-73768",
         "wagr-265929",
         "wagr-231649",
-        "wagr-221460",
         "wagr-221392",
         "wagr-221209",
         "wagr-227122",
@@ -2011770,7 +2012234,6 @@
         "dgv-dgv_490002281733",
         "wagr-256737",
         "wagr-233448",
-        "wagr-221460",
         "wagr-234367",
         "wagr-233589",
         "wagr-76117",
@@ -2012297,7 +2012760,6 @@
         "wagr-229872",
         "wagr-223347",
         "wagr-227790",
-        "wagr-221460",
         "wagr-235822"
       ],
       "hcpHistory": [
@@ -2013687,6 +2014149,10 @@
             "key": "doral-1875208875"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280327"
+          },
+          {
             "sourceId": "optimist",
             "key": "optimist-12930396176544467922"
           }
@@ -2013695,6 +2014161,7 @@
       "tournamentIds": [
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026",
         "optimist-optimist3_2026"
       ],
       "_match": {
@@ -2013702,6 +2014169,7 @@
         "evidence": [
           "doral:doral-1594947164",
           "doral:doral-1875208875",
+          "doral:doral-2496280327",
           "optimist:optimist-12930396176544467922"
         ],
         "mergedFromSources": [
@@ -2013883,6 +2014351,10 @@
             "key": "doral-2174321412"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280315"
+          },
+          {
             "sourceId": "england",
             "key": "rebecca del sol-gonzalez|GB"
           },
@@ -2013924,6 +2014396,7 @@
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "england-england_english-girls-u16-u14-2025_div1",
         "faldo-faldo12_2026",
         "egtc-egtc_2026",
@@ -2013974,6 +2014447,7 @@
           "doral:doral-1594947167",
           "doral:doral-1875208871",
           "doral:doral-2174321412",
+          "doral:doral-2496280315",
           "england:rebecca del sol-gonzalez|GB",
           "faldo:faldo-13257190620759363531",
           "egtc:egtc-gb48738116",
@@ -2014298,20 +2014772,26 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321424"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280339"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2023",
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1594947168",
           "doral:doral-1874712092",
-          "doral:doral-2174321424"
+          "doral:doral-2174321424",
+          "doral:doral-2496280339"
         ],
         "mergedFromSources": [
           "doral"
@@ -2017037,6 +2017517,10 @@
             "key": "doral-2174304466"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284711"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12843476098092120394"
           }
@@ -2017045,6 +2017529,7 @@
       "tournamentIds": [
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026"
       ],
       "_match": {
@@ -2017052,6 +2017537,7 @@
         "evidence": [
           "doral:doral-1875120429",
           "doral:doral-2174304466",
+          "doral:doral-2496284711",
           "fm:fm-12843476098092120394"
         ],
         "mergedFromSources": [
@@ -2017188,6 +2017674,10 @@
             "key": "doral-2174304504"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284717"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12843476098092120402"
           }
@@ -2017196,6 +2017686,7 @@
       "tournamentIds": [
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026"
       ],
       "_match": {
@@ -2017203,6 +2017694,7 @@
         "evidence": [
           "doral:doral-1875120437",
           "doral:doral-2174304504",
+          "doral:doral-2496284717",
           "fm:fm-12843476098092120402"
         ],
         "mergedFromSources": [
@@ -2017503,18 +2017995,24 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304415"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277477"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1875207520",
-          "doral:doral-2174304415"
+          "doral:doral-2174304415",
+          "doral:doral-2496277477"
         ],
         "mergedFromSources": [
           "doral"
@@ -2018401,15 +2018899,14 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2024",
-        "wagr-262770",
         "wagr-259395",
-        "wagr-231013",
         "wagr-235509",
         "wagr-235227",
         "wagr-259955",
         "wagr-258656",
         "wagr-258855",
-        "wagr-235283"
+        "wagr-235283",
+        "doral-ftm_doral_2025"
       ],
       "_match": {
         "confidence": "strong",
@@ -2018477,8 +2018974,7 @@
         "irlanda-irl-11137655570226510043_2025",
         "irlanda-irl-11143769019092334642_2025",
         "irlanda-irl-11158217067717491087_2025",
-        "wagr-256697",
-        "wagr-231013"
+        "wagr-256697"
       ],
       "_match": {
         "confidence": "strong",
@@ -2018610,7 +2019106,6 @@
         "wagr-224085",
         "wagr-227505",
         "wagr-251980",
-        "wagr-231013",
         "wagr-256476",
         "wagr-228021"
       ],
@@ -2018749,7 +2019244,6 @@
         "wagr-234429",
         "wagr-233314",
         "wagr-275347",
-        "wagr-231013",
         "wagr-229146",
         "wagr-263436",
         "wagr-231410",
@@ -2019030,7 +2019524,6 @@
         "wagr-256480",
         "wagr-256665",
         "wagr-257142",
-        "wagr-231013",
         "wagr-231649",
         "wagr-233285",
         "wagr-232169",
@@ -2019210,6 +2019703,10 @@
             "key": "doral-2174292859"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277468"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-9736050052891180332"
           }
@@ -2019218,6 +2019715,7 @@
       "tournamentIds": [
         "doral-ftm_doral_2024",
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2023"
       ],
       "_match": {
@@ -2019225,6 +2019723,7 @@
         "evidence": [
           "doral:doral-1875206830",
           "doral:doral-2174292859",
+          "doral:doral-2496277468",
           "uaworlds:uaworlds-9736050052891180332"
         ],
         "mergedFromSources": [
@@ -2019889,16 +2020388,22 @@
           {
             "sourceId": "doral",
             "key": "doral-1874691472"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496202065"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2024"
+        "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-1874691472"
+          "doral:doral-1874691472",
+          "doral:doral-2496202065"
         ],
         "mergedFromSources": [
           "doral"
@@ -2020175,18 +2020680,24 @@
           {
             "sourceId": "doral",
             "key": "doral-2173568090"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496200689"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1874686240",
-          "doral:doral-2173568090"
+          "doral:doral-2173568090",
+          "doral:doral-2496200689"
         ],
         "mergedFromSources": [
           "doral"
@@ -2020934,18 +2021445,24 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321445"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285727"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1874712074",
-          "doral:doral-2174321445"
+          "doral:doral-2174321445",
+          "doral:doral-2496285727"
         ],
         "mergedFromSources": [
           "doral"
@@ -2021173,18 +2021690,24 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321409"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280313"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
           "doral:doral-1875208885",
-          "doral:doral-2174321409"
+          "doral:doral-2174321409",
+          "doral:doral-2496280313"
         ],
         "mergedFromSources": [
           "doral"
@@ -2021206,16 +2021729,22 @@
           {
             "sourceId": "doral",
             "key": "doral-1875208883"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280333"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2024"
+        "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-1875208883"
+          "doral:doral-1875208883",
+          "doral:doral-2496280333"
         ],
         "mergedFromSources": [
           "doral"
@@ -2021418,16 +2021947,22 @@
           {
             "sourceId": "doral",
             "key": "doral-1875208860"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280328"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2024"
+        "doral-ftm_doral_2024",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-1875208860"
+          "doral:doral-1875208860",
+          "doral:doral-2496280328"
         ],
         "mergedFromSources": [
           "doral"
@@ -2022593,16 +2023128,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2173564609"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166636"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2173564609"
+          "doral:doral-2173564609",
+          "doral:doral-2496166636"
         ],
         "mergedFromSources": [
           "doral"
@@ -2022812,6 +2023353,10 @@
             "key": "doral-2173605231"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496284704"
+          },
+          {
             "sourceId": "optimist",
             "key": "optimist-9726042337515178794"
           },
@@ -2022827,6 +2023372,7 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "optimist-optimist1_2023",
         "optimist-optimist1_2024",
         "optimist-optimist1_2025"
@@ -2022835,6 +2023381,7 @@
         "confidence": "probable",
         "evidence": [
           "doral:doral-2173605231",
+          "doral:doral-2496284704",
           "optimist:optimist-9726042337515178794",
           "optimist:optimist-10787869870662912700",
           "optimist:optimist-11843130501793614388"
@@ -2023247,16 +2023794,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304460"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277456"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174304460"
+          "doral:doral-2174304460",
+          "doral:doral-2496277456"
         ],
         "mergedFromSources": [
           "doral"
@@ -2023398,16 +2023951,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304462"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277469"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174304462"
+          "doral:doral-2174304462",
+          "doral:doral-2496277469"
         ],
         "mergedFromSources": [
           "doral"
@@ -2023431,6 +2023990,10 @@
             "key": "doral-2174304467"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277491"
+          },
+          {
             "sourceId": "fm",
             "key": "fm-12843476098394109955"
           },
@@ -2023442,6 +2024005,7 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fm-ftm_fm_2026",
         "hjgt-hjgt1_2026"
       ],
@@ -2023449,6 +2024013,7 @@
         "confidence": "probable",
         "evidence": [
           "doral:doral-2174304467",
+          "doral:doral-2496277491",
           "fm:fm-12843476098394109955",
           "hjgt:hjgt-279744"
         ],
@@ -2023761,16 +2024326,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174304474"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277490"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174304474"
+          "doral:doral-2174304474",
+          "doral:doral-2496277490"
         ],
         "mergedFromSources": [
           "doral"
@@ -2024189,6 +2024760,10 @@
             "key": "doral-2174292860"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496277459"
+          },
+          {
             "sourceId": "fsga",
             "key": "fsga-2329147999"
           }
@@ -2024196,12 +2024771,14 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "fsga-fsga_2026"
       ],
       "_match": {
         "confidence": "probable",
         "evidence": [
           "doral:doral-2174292860",
+          "doral:doral-2496277459",
           "fsga:fsga-2329147999"
         ],
         "mergedFromSources": [
@@ -2024411,9 +2024988,8 @@
         "doral-ftm_doral_2025",
         "optimist-optimist2_2023",
         "wagr-259238",
-        "wagr-262770",
-        "wagr-259955",
         "wagr-271310",
+        "wagr-259955",
         "wagr-258656"
       ],
       "_match": {
@@ -2024475,16 +2025051,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292846"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277449"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174292846"
+          "doral:doral-2174292846",
+          "doral:doral-2496277449"
         ],
         "mergedFromSources": [
           "doral"
@@ -2024619,16 +2025201,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292818"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277451"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174292818"
+          "doral:doral-2174292818",
+          "doral:doral-2496277451"
         ],
         "mergedFromSources": [
           "doral"
@@ -2024916,11 +2025504,16 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292856"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277450"
           }
         ]
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "wagr-271185",
         "wagr-271279",
         "wagr-274268",
@@ -2024929,7 +2025522,8 @@
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174292856"
+          "doral:doral-2174292856",
+          "doral:doral-2496277450"
         ],
         "mergedFromSources": [
           "doral"
@@ -2024995,16 +2025589,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292847"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277478"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174292847"
+          "doral:doral-2174292847",
+          "doral:doral-2496277478"
         ],
         "mergedFromSources": [
           "doral"
@@ -2025088,16 +2025688,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174292890"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277494"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174292890"
+          "doral:doral-2174292890",
+          "doral:doral-2496277494"
         ],
         "mergedFromSources": [
           "doral"
@@ -2025288,16 +2025894,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2173570637"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496202853"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2173570637"
+          "doral:doral-2173570637",
+          "doral:doral-2496202853"
         ],
         "mergedFromSources": [
           "doral"
@@ -2025359,6 +2025971,10 @@
             "key": "doral-2173568085"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496202062"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-12897937398788292085"
           }
@@ -2025366,12 +2025982,14 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2026"
       ],
       "_match": {
         "confidence": "probable",
         "evidence": [
           "doral:doral-2173568085",
+          "doral:doral-2496202062",
           "uaworlds:uaworlds-12897937398788292085"
         ],
         "mergedFromSources": [
@@ -2025846,16 +2026464,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2173820578"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496200691"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2173820578"
+          "doral:doral-2173820578",
+          "doral:doral-2496200691"
         ],
         "mergedFromSources": [
           "doral"
@@ -2026358,16 +2026982,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321430"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280318"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174321430"
+          "doral:doral-2174321430",
+          "doral:doral-2496280318"
         ],
         "mergedFromSources": [
           "doral"
@@ -2026389,16 +2027019,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321425"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285716"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174321425"
+          "doral:doral-2174321425",
+          "doral:doral-2496285716"
         ],
         "mergedFromSources": [
           "doral"
@@ -2026460,6 +2027096,10 @@
             "key": "doral-2174321426"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496285723"
+          },
+          {
             "sourceId": "uaworlds",
             "key": "uaworlds-9736173180879404156"
           },
@@ -2026475,6 +2027115,7 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "uaworlds-uaworlds_2023",
         "uaworlds-uaworlds_2024",
         "uaworlds-uaworlds_2025"
@@ -2026483,6 +2027124,7 @@
         "confidence": "probable",
         "evidence": [
           "doral:doral-2174321426",
+          "doral:doral-2496285723",
           "uaworlds:uaworlds-9736173180879404156",
           "uaworlds:uaworlds-10791346596290264487",
           "uaworlds:uaworlds-11851596705491352633"
@@ -2026605,6 +2027247,10 @@
             "key": "doral-2174321428"
           },
           {
+            "sourceId": "doral",
+            "key": "doral-2496280331"
+          },
+          {
             "sourceId": "optimist",
             "key": "optimist-11900571112586644301"
           }
@@ -2026612,12 +2027258,14 @@
       },
       "tournamentIds": [
         "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026",
         "optimist-optimist2_2025"
       ],
       "_match": {
         "confidence": "probable",
         "evidence": [
           "doral:doral-2174321428",
+          "doral:doral-2496280331",
           "optimist:optimist-11900571112586644301"
         ],
         "mergedFromSources": [
@@ -2026672,16 +2027320,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174321433"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285721"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174321433"
+          "doral:doral-2174321433",
+          "doral:doral-2496285721"
         ],
         "mergedFromSources": [
           "doral"
@@ -2027131,16 +2027785,22 @@
           {
             "sourceId": "doral",
             "key": "doral-2174300887"
+          },
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280325"
           }
         ]
       },
       "tournamentIds": [
-        "doral-ftm_doral_2025"
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
       ],
       "_match": {
         "confidence": "strong",
         "evidence": [
-          "doral:doral-2174300887"
+          "doral:doral-2174300887",
+          "doral:doral-2496280325"
         ],
         "mergedFromSources": [
           "doral"
@@ -2027565,6 +2028225,1709 @@
         "confidence": "strong",
         "evidence": [
           "doral:doral-2174300925"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xb5ff5a46d5",
+      "canonicalName": "Andres Rabago",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "MX",
+      "country": "MX",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496185787"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496185787"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x2b98307267",
+      "canonicalName": "Ashar Gill",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496185788"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496185788"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xe5bf7fa160",
+      "canonicalName": "Facundo Bull",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166631"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496166631"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xb3db9868ca",
+      "canonicalName": "Moises Asis",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "MX",
+      "country": "MX",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166634"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496166634"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x6b77679715",
+      "canonicalName": "Jacob Lukatsky",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496166635"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496166635"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x9992d9628d",
+      "canonicalName": "Nolan Leonard",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284701"
+          },
+          {
+            "sourceId": "uajt",
+            "key": "uajt-11785303451955657776"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uajt-uajt_2025"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496284701",
+          "uajt:uajt-11785303451955657776"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uajt"
+        ]
+      }
+    },
+    {
+      "id": "x29ec9b1be2",
+      "canonicalName": "Ishaan Catone",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284707"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496284707"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x55c33d7869",
+      "canonicalName": "Palmer Vetri",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284712"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496284712"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xd2c27c1566",
+      "canonicalName": "Rafa Butnaru",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "RO",
+      "country": "RO",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284721"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496284721"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x8d55948c28",
+      "canonicalName": "Parker Heaton",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284715"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496284715"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x552545e9ef",
+      "canonicalName": "Arthur Brault",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496284720"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-9726042337481624342"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "optimist-optimist1_2023"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496284720",
+          "optimist:optimist-9726042337481624342"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x1bf71d0768",
+      "canonicalName": "Henry Barry",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277457"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-10791374682054491208"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uaworlds-uaworlds_2024"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496277457",
+          "uaworlds:uaworlds-10791374682054491208"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uaworlds"
+        ]
+      }
+    },
+    {
+      "id": "x69765a5124",
+      "canonicalName": "Lukas Vandervennet",
+      "aliases": [],
+      "dob": "2010-11-05",
+      "sex": "M",
+      "nationality": "BE",
+      "country": "BE",
+      "region": null,
+      "club": "ROYAL LATEM GOLF CLUB ",
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277487"
+          },
+          {
+            "sourceId": "england",
+            "key": "lukas vandervennet|BE"
+          },
+          {
+            "sourceId": "faldo",
+            "key": "faldo-13063186692515598148"
+          },
+          {
+            "sourceId": "hjgt",
+            "key": "hjgt-278427"
+          },
+          {
+            "sourceId": "egr",
+            "key": "lukas vandervennet|BE"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb40666849"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb43308863"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb43845838"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb43965892"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb43965922"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb45201978"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49070483"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb46611736"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49291443"
+          },
+          {
+            "sourceId": "rbgf",
+            "key": "rbgf-gb49315092"
+          },
+          {
+            "sourceId": "scottishgolf",
+            "key": "scottishgolf-sg1276557"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "england-england_mcgregor-trophy-2026",
+        "faldo-faldo10_2026",
+        "hjgt-hjgt1_2026",
+        "egr-egr8836",
+        "egr-egr8830",
+        "egr-egr9910",
+        "egr-egr8822",
+        "egr-egr8816",
+        "egr-egr8812",
+        "egr-egr8810",
+        "egr-egr8569",
+        "egr-egr7978",
+        "egr-egr7972",
+        "egr-egr7976",
+        "egr-egr7962",
+        "egr-egr7944",
+        "egr-egr7719",
+        "egr-egr12078",
+        "egr-egr11731",
+        "egr-egr11761",
+        "egr-egr11758",
+        "egr-egr11756",
+        "egr-egr11735",
+        "egr-egr12234",
+        "egr-egr12210",
+        "egr-egr11402",
+        "rbgf-4841160",
+        "rbgf-4841323",
+        "rbgf-4841330",
+        "rbgf-4841337",
+        "rbgf-4841426",
+        "rbgf-5256741",
+        "rbgf-5355829",
+        "rbgf-5387007",
+        "rbgf-5765319",
+        "rbgf-5766682",
+        "scottishgolf-57806"
+      ],
+      "hcpHistory": [
+        {
+          "date": "2026-08-04",
+          "hcpExact": 1.3,
+          "source": "rbgf",
+          "label": "National Juniors Championship"
+        },
+        {
+          "date": "2026-07-28",
+          "hcpExact": 1,
+          "source": "rbgf",
+          "label": "Junior Open Oudenaarde 54 Holes 18+9+9+18 (27-27)"
+        },
+        {
+          "date": "2026-07-20",
+          "hcpExact": 0.7,
+          "source": "rbgf",
+          "label": "Junior Open Arlon 54 Holes 18+9 + 9 +18"
+        },
+        {
+          "date": "2026-04-08",
+          "hcpExact": -0.1,
+          "source": "rbgf",
+          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
+        },
+        {
+          "date": "2025-09-21",
+          "hcpExact": 1.1,
+          "source": "rbgf",
+          "label": "Junior Masters"
+        },
+        {
+          "date": "2025-08-05",
+          "hcpExact": 0,
+          "source": "rbgf",
+          "label": "National Juniors Championship"
+        },
+        {
+          "date": "2025-07-28",
+          "hcpExact": 0.3,
+          "source": "rbgf",
+          "label": "Oudenaarde Junior Open 54 Holes 27+27"
+        },
+        {
+          "date": "2025-07-22",
+          "hcpExact": 0.5,
+          "source": "rbgf",
+          "label": "Durbuy Junior Open 54 Holes 27+27"
+        },
+        {
+          "date": "2025-07-07",
+          "hcpExact": 1.6,
+          "source": "rbgf",
+          "label": "Rigenée Junior Open"
+        },
+        {
+          "date": "2025-04-15",
+          "hcpExact": 1.1,
+          "source": "rbgf",
+          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
+        }
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277487",
+          "england:lukas vandervennet|BE",
+          "faldo:faldo-13063186692515598148",
+          "hjgt:hjgt-278427",
+          "egr:lukas vandervennet|BE",
+          "rbgf:rbgf-gb40666849",
+          "rbgf:rbgf-gb43308863",
+          "rbgf:rbgf-gb43845838",
+          "rbgf:rbgf-gb43965892",
+          "rbgf:rbgf-gb43965922",
+          "rbgf:rbgf-gb45201978",
+          "rbgf:rbgf-gb49070483",
+          "rbgf:rbgf-gb46611736",
+          "rbgf:rbgf-gb49291443",
+          "rbgf:rbgf-gb49315092",
+          "scottishgolf:scottishgolf-sg1276557",
+          "dob:2010-11-05"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "england",
+          "faldo",
+          "hjgt",
+          "egr",
+          "rbgf",
+          "scottishgolf"
+        ]
+      }
+    },
+    {
+      "id": "x6b304f5c67",
+      "canonicalName": "Andrew Burstad",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277473"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277473"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x2961c3e6f2",
+      "canonicalName": "Luke Edgar",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277465"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "wagr-276475",
+        "wagr-271568",
+        "wagr-271310"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277465"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xa4ddd9dc3d",
+      "canonicalName": "Waldo Aguasvivaa Arias",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "DO",
+      "country": "DO",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277466"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277466"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x17d83bf920",
+      "canonicalName": "Tucker Pierce",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277475"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277475"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xa40dde16fa",
+      "canonicalName": "Ryan Glover",
+      "aliases": [],
+      "dob": null,
+      "sex": "M",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277480"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-9736050052958289234"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-12898269832344010193"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-11872286935567338073"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-11872286345512651673"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uaworlds-uaworlds_2023",
+        "uaworlds-uaworlds_2026",
+        "optimist-optimist3_2025"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496277480",
+          "uaworlds:uaworlds-9736050052958289234",
+          "uaworlds:uaworlds-12898269832344010193",
+          "optimist:optimist-11872286935567338073",
+          "optimist:optimist-11872286345512651673"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uaworlds",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x94c452166c",
+      "canonicalName": "Tom Ruhanen",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277488"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277488"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x3435e78265",
+      "canonicalName": "Lorenzo Benedini Cavalli",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "IT",
+      "country": "IT",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277497"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277497"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x20e3b413b7",
+      "canonicalName": "Diego Downs",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "PA",
+      "country": "PA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277493"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277493"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xf4cc616c84",
+      "canonicalName": "George Morales",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "DO",
+      "country": "DO",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277496"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277496"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x6e28c74d50",
+      "canonicalName": "Beckett Freid",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277463"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277463"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x0d4b384abc",
+      "canonicalName": "Mateo Heiras Hernandez",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "MX",
+      "country": "MX",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277452"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277452"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xa8a1ba79cd",
+      "canonicalName": "Pablo Mejia",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "CO",
+      "country": "CO",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496277495"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496277495"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x729206f21a",
+      "canonicalName": "Regina Gonzalez Vega",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "MX",
+      "country": "MX",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496202855"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-12897937398821846524"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uaworlds-uaworlds_2026"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496202855",
+          "uaworlds:uaworlds-12897937398821846524"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uaworlds"
+        ]
+      }
+    },
+    {
+      "id": "x751b946190",
+      "canonicalName": "Kathya Ximena Leon Rojo",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "MX",
+      "country": "MX",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496202854"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496202854"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xfb451ab06c",
+      "canonicalName": "Ivanna Asis",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "MX",
+      "country": "MX",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496202063"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496202063"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xed4dec0967",
+      "canonicalName": "Emma Suarez",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "BO",
+      "country": "BO",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496200693"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-12904512490133552350"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uaworlds-uaworlds_2026"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496200693",
+          "uaworlds:uaworlds-12904512490133552350"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uaworlds"
+        ]
+      }
+    },
+    {
+      "id": "x251455278c",
+      "canonicalName": "Ria Nenavath",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496200694"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-12904524109899136343"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uaworlds-uaworlds_2026"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496200694",
+          "uaworlds:uaworlds-12904524109899136343"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uaworlds"
+        ]
+      }
+    },
+    {
+      "id": "x46a4b9d1ac",
+      "canonicalName": "Caroline Cordish",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496200692"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496200692"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x53bc7dcdc3",
+      "canonicalName": "Jewel Triesch",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285715"
+          },
+          {
+            "sourceId": "uajt",
+            "key": "uajt-11785271981656538521"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-12904551370962533655"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uajt-uajt_2025",
+        "uaworlds-uaworlds_2026"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496285715",
+          "uajt:uajt-11785271981656538521",
+          "uaworlds:uaworlds-12904551370962533655"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uajt",
+          "uaworlds"
+        ]
+      }
+    },
+    {
+      "id": "x6bbfed23cf",
+      "canonicalName": "Avery McGuire",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285718"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496285718"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xd362d732f2",
+      "canonicalName": "Gweneth Arumainayagam",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "CA",
+      "country": "CA",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285722"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496285722"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x4032de1614",
+      "canonicalName": "Hailey Yap",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285720"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496285720"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xbb4786eaa0",
+      "canonicalName": "Isabella Camargo Pedraza",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "CO",
+      "country": "CO",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285724"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496285724"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x7427269a73",
+      "canonicalName": "Bruna Garcia",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "BR",
+      "country": "BR",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496285725"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496285725"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xac341fcabe",
+      "canonicalName": "Chloe Ng",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "SG",
+      "country": "SG",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280330"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496280330"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "xa0ba3de56e",
+      "canonicalName": "Olivia Hartman",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280332"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496280332"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x22bc519c36",
+      "canonicalName": "Danielle Hernandez",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280335"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496280335"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x2e331b5a7c",
+      "canonicalName": "Naomi Raymundo",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "countries": [
+        "MX",
+        "US"
+      ],
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280334"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-10791093123963452510"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-11840548775611366406"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-12898267683753065867"
+          },
+          {
+            "sourceId": "optimist",
+            "key": "optimist-11872288132588145327"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uaworlds-uaworlds_2024",
+        "uaworlds-uaworlds_2025",
+        "uaworlds-uaworlds_2026",
+        "optimist-optimist3_2025"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496280334",
+          "uaworlds:uaworlds-10791093123963452510",
+          "uaworlds:uaworlds-11840548775611366406",
+          "uaworlds:uaworlds-12898267683753065867",
+          "optimist:optimist-11872288132588145327"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uaworlds",
+          "optimist"
+        ]
+      }
+    },
+    {
+      "id": "x56c17e8956",
+      "canonicalName": "Lauren Patullo",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280338"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496280338"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x977da2ca76",
+      "canonicalName": "Maddie Grace Johnson",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280336"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496280336"
+        ],
+        "mergedFromSources": [
+          "doral"
+        ]
+      }
+    },
+    {
+      "id": "x3bbef187d7",
+      "canonicalName": "Arley Jennings",
+      "aliases": [],
+      "dob": null,
+      "sex": "F",
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280326"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-9736173180879404155"
+          },
+          {
+            "sourceId": "uaworlds",
+            "key": "uaworlds-10791346596290264485"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026",
+        "uaworlds-uaworlds_2023",
+        "uaworlds-uaworlds_2024"
+      ],
+      "_match": {
+        "confidence": "probable",
+        "evidence": [
+          "doral:doral-2496280326",
+          "uaworlds:uaworlds-9736173180879404155",
+          "uaworlds:uaworlds-10791346596290264485"
+        ],
+        "mergedFromSources": [
+          "doral",
+          "uaworlds"
+        ]
+      }
+    },
+    {
+      "id": "xc80d65a3f9",
+      "canonicalName": "Riley Wilfong",
+      "aliases": [],
+      "dob": null,
+      "sex": null,
+      "nationality": "US",
+      "country": "US",
+      "region": null,
+      "club": null,
+      "sources": {
+        "_secondary": [
+          {
+            "sourceId": "doral",
+            "key": "doral-2496280323"
+          }
+        ]
+      },
+      "tournamentIds": [
+        "doral-ftm_doral_2026"
+      ],
+      "_match": {
+        "confidence": "strong",
+        "evidence": [
+          "doral:doral-2496280323"
         ],
         "mergedFromSources": [
           "doral"
@@ -2133260,211 +2135623,6 @@
           "england",
           "egr",
           "ggcondados"
-        ]
-      }
-    },
-    {
-      "id": "x69765a5124",
-      "canonicalName": "Lukas Vandervennet",
-      "aliases": [],
-      "dob": "2010-11-05",
-      "sex": "M",
-      "nationality": "BE",
-      "country": "BE",
-      "region": null,
-      "club": "ROYAL LATEM GOLF CLUB ",
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "england",
-            "key": "lukas vandervennet|BE"
-          },
-          {
-            "sourceId": "faldo",
-            "key": "faldo-13063186692515598148"
-          },
-          {
-            "sourceId": "hjgt",
-            "key": "hjgt-278427"
-          },
-          {
-            "sourceId": "egr",
-            "key": "lukas vandervennet|BE"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb40666849"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb43308863"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb43845838"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb43965892"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb43965922"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb45201978"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49070483"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb46611736"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49291443"
-          },
-          {
-            "sourceId": "rbgf",
-            "key": "rbgf-gb49315092"
-          },
-          {
-            "sourceId": "scottishgolf",
-            "key": "scottishgolf-sg1276557"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "england-england_mcgregor-trophy-2026",
-        "faldo-faldo10_2026",
-        "hjgt-hjgt1_2026",
-        "egr-egr8836",
-        "egr-egr8830",
-        "egr-egr9910",
-        "egr-egr8822",
-        "egr-egr8816",
-        "egr-egr8812",
-        "egr-egr8810",
-        "egr-egr8569",
-        "egr-egr7978",
-        "egr-egr7972",
-        "egr-egr7976",
-        "egr-egr7962",
-        "egr-egr7944",
-        "egr-egr7719",
-        "egr-egr12078",
-        "egr-egr11731",
-        "egr-egr11761",
-        "egr-egr11758",
-        "egr-egr11756",
-        "egr-egr11735",
-        "egr-egr12234",
-        "egr-egr12210",
-        "egr-egr11402",
-        "rbgf-4841160",
-        "rbgf-4841323",
-        "rbgf-4841330",
-        "rbgf-4841337",
-        "rbgf-4841426",
-        "rbgf-5256741",
-        "rbgf-5355829",
-        "rbgf-5387007",
-        "rbgf-5765319",
-        "rbgf-5766682",
-        "scottishgolf-57806"
-      ],
-      "hcpHistory": [
-        {
-          "date": "2026-08-04",
-          "hcpExact": 1.3,
-          "source": "rbgf",
-          "label": "National Juniors Championship"
-        },
-        {
-          "date": "2026-07-28",
-          "hcpExact": 1,
-          "source": "rbgf",
-          "label": "Junior Open Oudenaarde 54 Holes 18+9+9+18 (27-27)"
-        },
-        {
-          "date": "2026-07-20",
-          "hcpExact": 0.7,
-          "source": "rbgf",
-          "label": "Junior Open Arlon 54 Holes 18+9 + 9 +18"
-        },
-        {
-          "date": "2026-04-08",
-          "hcpExact": -0.1,
-          "source": "rbgf",
-          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
-        },
-        {
-          "date": "2025-09-21",
-          "hcpExact": 1.1,
-          "source": "rbgf",
-          "label": "Junior Masters"
-        },
-        {
-          "date": "2025-08-05",
-          "hcpExact": 0,
-          "source": "rbgf",
-          "label": "National Juniors Championship"
-        },
-        {
-          "date": "2025-07-28",
-          "hcpExact": 0.3,
-          "source": "rbgf",
-          "label": "Oudenaarde Junior Open 54 Holes 27+27"
-        },
-        {
-          "date": "2025-07-22",
-          "hcpExact": 0.5,
-          "source": "rbgf",
-          "label": "Durbuy Junior Open 54 Holes 27+27"
-        },
-        {
-          "date": "2025-07-07",
-          "hcpExact": 1.6,
-          "source": "rbgf",
-          "label": "Rigenée Junior Open"
-        },
-        {
-          "date": "2025-04-15",
-          "hcpExact": 1.1,
-          "source": "rbgf",
-          "label": "Junior Open Vlaanderen - Wallonie 54 Holes 27+27"
-        }
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "england:lukas vandervennet|BE",
-          "faldo:faldo-13063186692515598148",
-          "hjgt:hjgt-278427",
-          "egr:lukas vandervennet|BE",
-          "rbgf:rbgf-gb40666849",
-          "rbgf:rbgf-gb43308863",
-          "rbgf:rbgf-gb43845838",
-          "rbgf:rbgf-gb43965892",
-          "rbgf:rbgf-gb43965922",
-          "rbgf:rbgf-gb45201978",
-          "rbgf:rbgf-gb49070483",
-          "rbgf:rbgf-gb46611736",
-          "rbgf:rbgf-gb49291443",
-          "rbgf:rbgf-gb49315092",
-          "scottishgolf:scottishgolf-sg1276557",
-          "dob:2010-11-05"
-        ],
-        "mergedFromSources": [
-          "england",
-          "faldo",
-          "hjgt",
-          "egr",
-          "rbgf",
-          "scottishgolf"
         ]
       }
     },
@@ -2273760,37 +2275918,6 @@
       }
     },
     {
-      "id": "x9992d9628d",
-      "canonicalName": "Nolan Leonard",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uajt",
-            "key": "uajt-11785303451955657776"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uajt-uajt_2025"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "uajt:uajt-11785303451955657776"
-        ],
-        "mergedFromSources": [
-          "uajt"
-        ]
-      }
-    },
-    {
       "id": "x68e59f6678",
       "canonicalName": "Madden Hahn",
       "aliases": [],
@@ -2279395,44 +2281522,6 @@
         ],
         "mergedFromSources": [
           "uajt"
-        ]
-      }
-    },
-    {
-      "id": "x53bc7dcdc3",
-      "canonicalName": "Jewel Triesch",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uajt",
-            "key": "uajt-11785271981656538521"
-          },
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-12904551370962533655"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uajt-uajt_2025",
-        "uaworlds-uaworlds_2026"
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "uajt:uajt-11785271981656538521",
-          "uaworlds:uaworlds-12904551370962533655"
-        ],
-        "mergedFromSources": [
-          "uajt",
-          "uaworlds"
         ]
       }
     },
@@ -2291602,55 +2293691,6 @@
       }
     },
     {
-      "id": "xa40dde16fa",
-      "canonicalName": "Ryan Glover",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-9736050052958289234"
-          },
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-12898269832344010193"
-          },
-          {
-            "sourceId": "optimist",
-            "key": "optimist-11872286935567338073"
-          },
-          {
-            "sourceId": "optimist",
-            "key": "optimist-11872286345512651673"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uaworlds-uaworlds_2023",
-        "uaworlds-uaworlds_2026",
-        "optimist-optimist3_2025"
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "uaworlds:uaworlds-9736050052958289234",
-          "uaworlds:uaworlds-12898269832344010193",
-          "optimist:optimist-11872286935567338073",
-          "optimist:optimist-11872286345512651673"
-        ],
-        "mergedFromSources": [
-          "uaworlds",
-          "optimist"
-        ]
-      }
-    },
-    {
       "id": "x3c3d84e7ef",
       "canonicalName": "Oliver Tanguay",
       "aliases": [],
@@ -2295136,43 +2297176,6 @@
       }
     },
     {
-      "id": "x3bbef187d7",
-      "canonicalName": "Arley Jennings",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-9736173180879404155"
-          },
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-10791346596290264485"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uaworlds-uaworlds_2023",
-        "uaworlds-uaworlds_2024"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "uaworlds:uaworlds-9736173180879404155",
-          "uaworlds:uaworlds-10791346596290264485"
-        ],
-        "mergedFromSources": [
-          "uaworlds"
-        ]
-      }
-    },
-    {
       "id": "x4171cd38ab",
       "canonicalName": "Donatella Barboza",
       "aliases": [],
@@ -2297564,37 +2299567,6 @@
         "confidence": "strong",
         "evidence": [
           "uaworlds:uaworlds-10791374682054491186"
-        ],
-        "mergedFromSources": [
-          "uaworlds"
-        ]
-      }
-    },
-    {
-      "id": "x1bf71d0768",
-      "canonicalName": "Henry Barry",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-10791374682054491208"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uaworlds-uaworlds_2024"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "uaworlds:uaworlds-10791374682054491208"
         ],
         "mergedFromSources": [
           "uaworlds"
@@ -2300962,56 +2302934,6 @@
         "mergedFromSources": [
           "uaworlds",
           "egr"
-        ]
-      }
-    },
-    {
-      "id": "x2e331b5a7c",
-      "canonicalName": "Naomi Raymundo",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-10791093123963452510"
-          },
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-11840548775611366406"
-          },
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-12898267683753065867"
-          },
-          {
-            "sourceId": "optimist",
-            "key": "optimist-11872288132588145327"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uaworlds-uaworlds_2024",
-        "uaworlds-uaworlds_2025",
-        "uaworlds-uaworlds_2026",
-        "optimist-optimist3_2025"
-      ],
-      "_match": {
-        "confidence": "probable",
-        "evidence": [
-          "uaworlds:uaworlds-10791093123963452510",
-          "uaworlds:uaworlds-11840548775611366406",
-          "uaworlds:uaworlds-12898267683753065867",
-          "optimist:optimist-11872288132588145327"
-        ],
-        "mergedFromSources": [
-          "uaworlds",
-          "optimist"
         ]
       }
     },
@@ -2308261,37 +2310183,6 @@
       }
     },
     {
-      "id": "x729206f21a",
-      "canonicalName": "Regina Gonzalez Vega",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "MX",
-      "country": "MX",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-12897937398821846524"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uaworlds-uaworlds_2026"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "uaworlds:uaworlds-12897937398821846524"
-        ],
-        "mergedFromSources": [
-          "uaworlds"
-        ]
-      }
-    },
-    {
       "id": "xcda4be4cc5",
       "canonicalName": "Maria Victoria Jimenez Gonzalez",
       "aliases": [],
@@ -2308471,37 +2310362,6 @@
         "confidence": "strong",
         "evidence": [
           "uaworlds:uaworlds-12904524109899136341"
-        ],
-        "mergedFromSources": [
-          "uaworlds"
-        ]
-      }
-    },
-    {
-      "id": "x251455278c",
-      "canonicalName": "Ria Nenavath",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "US",
-      "country": "US",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-12904524109899136343"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uaworlds-uaworlds_2026"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "uaworlds:uaworlds-12904524109899136343"
         ],
         "mergedFromSources": [
           "uaworlds"
@@ -2308781,37 +2310641,6 @@
         "confidence": "strong",
         "evidence": [
           "uaworlds:uaworlds-12904512490167106809"
-        ],
-        "mergedFromSources": [
-          "uaworlds"
-        ]
-      }
-    },
-    {
-      "id": "xed4dec0967",
-      "canonicalName": "Emma Suarez",
-      "aliases": [],
-      "dob": null,
-      "sex": "F",
-      "nationality": "BO",
-      "country": "BO",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "uaworlds",
-            "key": "uaworlds-12904512490133552350"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "uaworlds-uaworlds_2026"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "uaworlds:uaworlds-12904512490133552350"
         ],
         "mergedFromSources": [
           "uaworlds"
@@ -2958884,37 +2960713,6 @@
       }
     },
     {
-      "id": "x552545e9ef",
-      "canonicalName": "Arthur Brault",
-      "aliases": [],
-      "dob": null,
-      "sex": "M",
-      "nationality": "CA",
-      "country": "CA",
-      "region": null,
-      "club": null,
-      "sources": {
-        "_secondary": [
-          {
-            "sourceId": "optimist",
-            "key": "optimist-9726042337481624342"
-          }
-        ]
-      },
-      "tournamentIds": [
-        "optimist-optimist1_2023"
-      ],
-      "_match": {
-        "confidence": "strong",
-        "evidence": [
-          "optimist:optimist-9726042337481624342"
-        ],
-        "mergedFromSources": [
-          "optimist"
-        ]
-      }
-    },
-    {
       "id": "xf07f1c9e6b",
       "canonicalName": "Beckham Mcpeck",
       "aliases": [],
@@ -3126761,15 +3128559,15 @@
     }
   ],
   "stats": {
-    "total": 44147,
+    "total": 44181,
     "droppedNoTourn": 36105,
-    "strong": 37580,
-    "probable": 6567,
+    "strong": 37606,
+    "probable": 6575,
     "manual": 0,
-    "strongMerges": 20092,
-    "probableMerges": 24855,
+    "strongMerges": 20102,
+    "probableMerges": 24964,
     "manualMerges": 784,
-    "collisionMerges": 274,
+    "collisionMerges": 275,
     "collisionSplits": 94,
     "vetosEgr": 136
   }

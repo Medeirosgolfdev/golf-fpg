@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:27:40.968Z",
+  "generatedAt": "2026-12-29T15:42:47.712Z",
   "series": [
     {
       "id": "rfeg-circuit",
@@ -17377,6 +17377,25 @@
       "editionsCount": 9
     },
     {
+      "id": "doral-jr-classic",
+      "label": "First Tee Miami Doral Jr. Classic",
+      "sourceId": "doral",
+      "tournamentIds": [
+        "doral-ftm_doral_2018",
+        "doral-ftm_doral_2019",
+        "doral-ftm_doral_2020",
+        "doral-ftm_doral_2021",
+        "doral-ftm_doral_2022",
+        "doral-ftm_doral_2023",
+        "doral-ftm_doral_2024",
+        "doral-ftm_doral_2025",
+        "doral-ftm_doral_2026"
+      ],
+      "firstDate": "2018-12-19",
+      "lastDate": "2026-12-19",
+      "editionsCount": 9
+    },
+    {
       "id": "fgg-junior-cup",
       "label": "Galicia Junior Cup",
       "sourceId": "fcg",
@@ -19882,24 +19901,6 @@
       ],
       "firstDate": "2026-05-02",
       "lastDate": "2026-10-04",
-      "editionsCount": 8
-    },
-    {
-      "id": "doral-jr-classic",
-      "label": "First Tee Miami Doral Jr. Classic",
-      "sourceId": "doral",
-      "tournamentIds": [
-        "doral-ftm_doral_2018",
-        "doral-ftm_doral_2019",
-        "doral-ftm_doral_2020",
-        "doral-ftm_doral_2021",
-        "doral-ftm_doral_2022",
-        "doral-ftm_doral_2023",
-        "doral-ftm_doral_2024",
-        "doral-ftm_doral_2025"
-      ],
-      "firstDate": "2018-12-19",
-      "lastDate": "2025-12-19",
       "editionsCount": 8
     },
     {
@@ -30161,6 +30162,21 @@
       "editionsCount": 5
     },
     {
+      "id": "junior-orange-bowl",
+      "label": "JOB (Junior Orange Bowl)",
+      "sourceId": "job",
+      "tournamentIds": [
+        "job-orangebowl_2023",
+        "job-orangebowl_2024",
+        "job-orangebowl_2025",
+        "job-orangebowl_2026",
+        "job-orangebowl_2027"
+      ],
+      "firstDate": "2023-01-03",
+      "lastDate": "2027-01-03",
+      "editionsCount": 5
+    },
+    {
       "id": "european-young-masters",
       "label": "European Young Masters",
       "sourceId": "eym",
@@ -37329,20 +37345,6 @@
       "editionsCount": 4
     },
     {
-      "id": "junior-orange-bowl",
-      "label": "JOB (Junior Orange Bowl)",
-      "sourceId": "job",
-      "tournamentIds": [
-        "job-orangebowl_2023",
-        "job-orangebowl_2024",
-        "job-orangebowl_2025",
-        "job-orangebowl_2026"
-      ],
-      "firstDate": "2023-01-03",
-      "lastDate": "2026-01-03",
-      "editionsCount": 4
-    },
-    {
       "id": "egr-audi-junior-tour-masters",
       "label": "Audi Junior Tour Masters",
       "sourceId": "egr",
@@ -38292,20 +38294,6 @@
       ],
       "firstDate": "2022-09-30",
       "lastDate": "2025-10-03",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-first-tee-miami-doral-junior-classic",
-      "label": "First Tee Miami Doral Junior Classic",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-262770",
-        "wagr-231013",
-        "wagr-221460",
-        "wagr-159460"
-      ],
-      "firstDate": "2022-12-21",
-      "lastDate": "2025-12-21",
       "editionsCount": 4
     },
     {
@@ -39373,6 +39361,20 @@
       "editionsCount": 4
     },
     {
+      "id": "wagr-massachusetts-junior-amateur-championship",
+      "label": "Massachusetts Junior Amateur Championship",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271310",
+        "wagr-235033",
+        "wagr-225122",
+        "wagr-75922"
+      ],
+      "firstDate": "2022-08-02",
+      "lastDate": "2026-08-04",
+      "editionsCount": 4
+    },
+    {
       "id": "wagr-connecticut-junior-amateur",
       "label": "Connecticut Junior Amateur",
       "sourceId": "wagr",
@@ -39482,20 +39484,6 @@
       ],
       "firstDate": "2022-01-10",
       "lastDate": "2026-01-12",
-      "editionsCount": 4
-    },
-    {
-      "id": "wagr-massachusetts-junior-amateur-championship",
-      "label": "Massachusetts Junior Amateur Championship",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271310",
-        "wagr-235033",
-        "wagr-225122",
-        "wagr-75922"
-      ],
-      "firstDate": "2022-08-02",
-      "lastDate": "2026-08-04",
       "editionsCount": 4
     },
     {
@@ -115695,6 +115683,17 @@
       "editionsCount": 1
     },
     {
+      "id": "wagr-new-england-junior-amateur-invitational-boys",
+      "label": "New England Junior Amateur Invitational - Boys",
+      "sourceId": "wagr",
+      "tournamentIds": [
+        "wagr-271568"
+      ],
+      "firstDate": "2026-08-17",
+      "lastDate": "2026-08-17",
+      "editionsCount": 1
+    },
+    {
       "id": "wagr-open-umgs",
       "label": "OPEN UMGS",
       "sourceId": "wagr",
@@ -115802,17 +115801,6 @@
       ],
       "firstDate": "2023-08-09",
       "lastDate": "2023-08-09",
-      "editionsCount": 1
-    },
-    {
-      "id": "wagr-new-england-junior-amateur-invitational-boys",
-      "label": "New England Junior Amateur Invitational - Boys",
-      "sourceId": "wagr",
-      "tournamentIds": [
-        "wagr-271568"
-      ],
-      "firstDate": "2026-08-17",
-      "lastDate": "2026-08-17",
       "editionsCount": 1
     },
     {
