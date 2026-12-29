@@ -234,6 +234,7 @@ export const C = {
     pessoal:        "#39ff14",   /* neon verde — pessoal (intencional) */
     ferias:         "#a3e635",   /* lima — Férias */
     treino:         "#10b981",   /* esmeralda — Campo / Treino */
+    psicologo:      "#00acc1",   /* turquesa vivo — Psicólogo: cor própria, separada do Campo / Treino (pedido dela, 29/12/2026) */
     colonias:       "#374151",   /* cinzento escuro — Colónias (sem animação) */
     escola:         "#94a3b8",   /* cinzento-azulado — calendário escolar (pano de fundo) */
     irma_bad:       "#ff1493",   /* rosa-choque — Maria Antónia (irmã). Cor própria, a gritar, e NUNCA esbatida: é família. */

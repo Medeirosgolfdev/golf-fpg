@@ -53,7 +53,7 @@ const FICHEIROS = [
     titulo: "Golfe — Manuel",
     descricao: "Provas de golfe do Manuel: CGSS, academia júnior, Drive, FPG e internacionais.",
     aceita: (calId, grupo) => ["CGSS", "JUNIOR", "DRIVE", "FPG"].includes(grupo)
-      || calId === "treino" || calId === "drive_final" || calId.startsWith("dest_"),
+      || calId === "treino" || calId === "psicologo" || calId === "drive_final" || calId.startsWith("dest_"),
   },
   {
     nome: "andebol.ics",

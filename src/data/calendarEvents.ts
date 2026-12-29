@@ -85,6 +85,7 @@ export const CAL_DEFS: CalDef[] = [
   { id: "irma_bad",       name: "🏸 Maria Antónia (irmã)", group: "DESTAQUE", color: C.cal.irma_bad },
   { id: "andebol",        name: "🤾 Andebol",              group: "DESTAQUE", color: C.cal.andebol },
   { id: "treino",         name: "⛳ Campo / Treino",       group: "DESTAQUE", color: C.cal.treino },
+  { id: "psicologo",      name: "🧠 Psicólogo",            group: "DESTAQUE", color: C.cal.psicologo },
   { id: "ferias",         name: "🏖 Férias",               group: "DESTAQUE", color: C.cal.ferias },
   { id: "colonias",       name: "🏕 Colónias",             group: "DESTAQUE", color: C.cal.colonias },
 
@@ -693,10 +694,12 @@ export const EVENTS: CalEvent[] = [
   ev("treino",         "⛳ Treino — Terras da Comporta",           new Date(2026,8,4),  "Terras da Comporta - Torre", "Treino"),
   ev("viag_paris_set", "✈ TP1695 LIS → FNC 22:20–00:10 (+1)",     new Date(2026,8,6),  "TAP", ""),
 
-  // Novembro — sessões com o Dr. Luís Almeida (psicólogo do golfe), marcadas
-  // pelo Calendly. Ficam em «Campo / Treino»: é treino mental, e assim entram
-  // no golfe.ics sem calId novo.
-  ev("treino",         "🧠 Psicólogo — Dr. Luís Almeida 19:00–19:45", new Date(2026,10,11), "Online (Google Meet)", "Sessão online"),
-  ev("treino",         "🧠 Psicólogo — Dr. Luís Almeida 19:00–19:45", new Date(2026,10,25), "Online (Google Meet)", "Sessão online"),
+  // Sessões do psicólogo — categoria e cor próprias desde 29/12/2026 (pedido
+  // dela; antes estavam em «Campo / Treino»). Seguem no golfe.ics.
+  ev("psicologo",      "🧠 Psicólogo — Dr. Luís Almeida 19:00–19:45", new Date(2026,10,11), "Online (Google Meet)", "Sessão online"),
+  ev("psicologo",      "🧠 Psicólogo — Dr. Luís Almeida 19:00–19:45", new Date(2026,10,25), "Online (Google Meet)", "Sessão online"),
+  ev("psicologo",      "🧠 Psicólogo — Dr. Luís Almeida 12:00",       new Date(2026,11,29), "Online", "Sessão online"),
+  ev("psicologo",      "🧠 Psicólogo — Dr. Luís Almeida 18:30–19:00", new Date(2027,0,6),   "Online (Google Meet)", "Sessão online"),
+  ev("psicologo",      "🧠 Psicólogo — Dr. Luís Almeida 18:30–19:00", new Date(2027,0,27),  "Online (Google Meet)", "Sessão online"),
 ];
 
