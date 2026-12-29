@@ -61,9 +61,9 @@ const RankingNotas = ({ year }: { year: string | number }) => {
       {notas.map((n, i) => (
         <div
           key={i}
-          className={"pja-aviso " + (n.tipo === "info" ? "info" : "warn")}
+          className={"pja-aviso " + (n.tipo === "fora" ? "warn" : "info")}
         >
-          <span className="u-fs-fs-14 u-lh-1_25">{n.tipo === "info" ? "📅" : "⚠️"}</span>
+          <span className="u-fs-fs-14 u-lh-1_25">{n.tipo === "final" ? "🏁" : n.tipo === "info" ? "📅" : "⚠️"}</span>
           <span>
             <b className="u-d-block u-fs-fs-13 u-mb-2px">{n.titulo}</b>
             <span className="muted u-fs-fs-12">{n.texto}</span>

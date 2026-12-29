@@ -92,12 +92,26 @@ export function isDriveTourFinal(name) {
   return /Drive\s+Tour/i.test(name || "") && /\bfinal\b/i.test(name || "");
 }
 
+/** Épocas encerradas: ano → último dia que conta (o último da Grande Final). */
+export const PJA_EPOCAS_FECHADAS = {
+  "2026": "2026-11-29", // Grande Final, Terras da Comporta · Dunas (192/10028, 28–29/11)
+};
+
+/** A classificação desse ano é final? Numa época fechada valem os inscritos da
+ *  lista desse ano, sem olhar à etiqueta "PJA" (que passa a ser a dos membros
+ *  da época seguinte). */
+export function epocaFechada(year) {
+  return !!PJA_EPOCAS_FECHADAS[String(year)];
+}
+
 /** Um torneio conta para o ranking PJA? (regras partilhadas por nome/tcode/ano)
  *  Regras específicas da app (torneios `_manual` com `_origin === "PJA"`,
  *  exclusão do Santo da Serra por ccode) ficam no wrapper da FPGPage. */
 export function isPJACore(t) {
   const name = t.name || "";
   const year = (t.date || "").slice(0, 4);
+  // Época encerrada: nada do que se jogue depois da Grande Final conta para esse ano.
+  if (epocaFechada(year) && t.date.slice(0, 10) > PJA_EPOCAS_FECHADAS[year]) return false;
   if (/PJA/i.test(name)) return true;
   // (sem `??` de propósito — o ficheiro corre cru em browsers antigos)
   const tcodes = String(t.tcode == null ? "" : t.tcode).split("+").filter(Boolean);
@@ -147,11 +161,17 @@ export function isPJACore(t) {
  *  dizer coisas diferentes uma da outra.
  *
  *  - `ano`   — época a que a nota pertence.
- *  - `tipo`  — "fora" (prova do calendário que NÃO conta) · "info".
+ *  - `tipo`  — "fora" (prova do calendário que NÃO conta) · "info" · "final" (época encerrada).
  *  - `ate`   — data ISO a partir da qual a nota deixa de ser mostrada (para as
  *              notas de agenda não ficarem no site depois de a prova passar).
  */
 export const PJA_NOTAS = [
+  {
+    ano: "2026",
+    tipo: "final",
+    titulo: "Classificação final de 2026",
+    texto: "A época terminou com a Grande Final, a 28 e 29 de Novembro (Terras da Comporta · Dunas).",
+  },
   {
     ano: "2026",
     tipo: "fora",

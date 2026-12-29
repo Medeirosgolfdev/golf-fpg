@@ -17,11 +17,13 @@ export function isGFTournament(t: PJATournLike): boolean;
 export function getTournMultiplier(t: PJATournLike): number;
 export function classifyPJAEvent(t: PJATournLike): PJAEventType;
 export function isDriveTourFinal(name: string | null | undefined): boolean;
+export const PJA_EPOCAS_FECHADAS: Record<string, string>;
+export function epocaFechada(year: string | number): boolean;
 export function isPJACore(t: PJATournLike): boolean;
 
 export interface PJANota {
   ano: string;
-  tipo: "fora" | "info";
+  tipo: "fora" | "info" | "final";
   titulo: string;
   texto: string;
   /** Data ISO a partir da qual a nota deixa de ser mostrada. */

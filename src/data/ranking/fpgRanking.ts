@@ -24,7 +24,7 @@ import type { PlayersDB } from "../../ui/tournamentPrimitives";
 import { escalaoAtDate } from "../../utils/format";
 import { temCartao } from "../../utils/classificacao";
 import {
-  pjaPts, isGFTournament, getTournMultiplier, classifyPJAEvent,
+  pjaPts, isGFTournament, getTournMultiplier, classifyPJAEvent, epocaFechada,
 } from "../../../ranking-pja/pja-rules.mjs";
 import { soma, somaDe } from "../../utils/mathUtils";
 
@@ -596,6 +596,8 @@ export function buildRankRows(yearTournaments: Tournament[], opts: BuildRankRows
   if (applyMembershipMode) {
     rows = rows.filter(r => {
       if (!r.fedCode) return false;
+      // Época fechada: valem os inscritos desse ano, mesmo que já tenham saído do PJA.
+      if (epocaFechada(year)) return !!yearMembers?.includes(r.fedCode);
       const db = playersDB[r.fedCode];
       const tags = (db as any)?.tags || [];
       return Array.isArray(tags) && tags.includes("PJA");

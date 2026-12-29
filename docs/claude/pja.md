@@ -26,6 +26,11 @@ multiplicadores, pontos) vivem numa fonte ÚNICA: `ranking-pja/pja-rules.mjs`**
 ⚠ **Alterar regras do ranking SEMPRE em `pja-rules.mjs`** — nunca duplicar nos
 consumidores (aconteceu 2026-08-12: o Amendoeira World Kids foi adicionado só
 à FPGPage e a standalone ficou sem ele). Testes: `src/data/__tests__/pjaRules.test.ts`.
+**Época de 2026 ENCERRADA** (29/12/2026, ela: «podes fechar o ranking de 2026; acabou com a prova do
+dunas»): `PJA_EPOCAS_FECHADAS` no `pja-rules.mjs` — nada depois de 29/11/2026 conta, os jogadores são os
+da lista `pja-members.json["2026"]` (sem olhar à etiqueta PJA) e as duas páginas dizem «Classificação
+final». Abrir 2027 = lista de membros de 2027 + o ano no `ranking-pja/index.html`.
+
 ⚠ **`PJA_TCODES` é match por tcode SEM ccode** — não adicionar tcodes que a FPG
 reutilize (ex: 10604-10606 = Amendoeira 2026 E Clube de Belas 2025 → o
 Amendoeira entra por NOME em `isPJACore`, não por tcode).

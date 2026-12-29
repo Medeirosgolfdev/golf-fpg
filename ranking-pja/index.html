@@ -268,7 +268,7 @@
   <div id="vista-provas" hidden></div>
   <div id="vista-egr" hidden></div>
   <div id="vista-ranking">
-  <p class="sub">Atualizado em tempo real a partir dos resultados oficiais. <span id="upd"></span></p>
+  <p class="sub">Classificação final, calculada a partir dos resultados oficiais.</p>
   <div class="rules">
     Pontuação: <b>par = 25 pts</b>, −1 por pancada acima do par, +1 por pancada abaixo (mín. 0).
     Contam as <b>14 melhores voltas</b> do ano: quem jogar mais do que isso fica com as melhores 14 e as restantes não somam (aparecem <span style="opacity:.35">esbatidas</span> nas pontuações detalhadas).
@@ -333,7 +333,7 @@ window.addEventListener("hashchange", function () { mostrar(vistaDoEndereco()); 
    fonte única ./pja-rules.mjs — o MESMO ficheiro que a app principal
    (golf-fpg.vercel.app) importa. Alterar regras lá; aqui só vive o motor de
    agregação e a UI. */
-import { pjaPts, isGFTournament, getTournMultiplier, classifyPJAEvent, isPJACore, notasPJA } from "./pja-rules.mjs";
+import { pjaPts, isGFTournament, getTournMultiplier, classifyPJAEvent, isPJACore, notasPJA, epocaFechada } from "./pja-rules.mjs";
 window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a correr
 (function (global) {
   "use strict";
@@ -418,7 +418,7 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
     var memberSet=new Set((members||[]).map(String));
     memberSet.forEach(function(fed){if(map[fed])return;var db=playersDB[fed];if(!db)return;var es=(db.dob?escalaoAtDate(db.dob):null)||db.escalao||"";
       map[fed]={fed:fed,name:db.name||fed,club:clubShort(db),escalao:es,sex:db.sex||"",results:{},rounds:[],total:0,voltas:0};});
-    var rows=Object.keys(map).map(function(k){return map[k];}).filter(function(r){if(!r.fed||!memberSet.has(r.fed))return false;var db=playersDB[r.fed];var tags=(db&&db.tags)||[];return Array.isArray(tags)&&tags.indexOf("PJA")!==-1;});
+    var rows=Object.keys(map).map(function(k){return map[k];}).filter(function(r){if(!r.fed||!memberSet.has(r.fed))return false;if(epocaFechada(YEAR))return true;var db=playersDB[r.fed];var tags=(db&&db.tags)||[];return Array.isArray(tags)&&tags.indexOf("PJA")!==-1;});
     rows.sort(function(a,b){return b.total-a.total||a.name.localeCompare(b.name,"pt");});
     var used={};rows.forEach(function(r){Object.keys(r.results).forEach(function(rk){used[rk]=true;});});
     cols=cols.filter(function(c){return c.rounds.some(function(rd){return used[rd.roundKey];});});
@@ -529,8 +529,8 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
       return 'Não conta para o ranking: <b>'+esc(n.titulo)+'</b> — '+esc(n.texto);}).join("<br>");
     var notas=todas.filter(function(n){return n.tipo!=="fora";});
     box.innerHTML=notas.map(function(n){
-      return '<div class="nota '+(n.tipo==="info"?"info":"")+'">'
-           + '<span class="ic">'+(n.tipo==="info"?"📅":"⚠️")+'</span>'
+      return '<div class="nota '+(n.tipo==="fora"?"":"info")+'">'
+           + '<span class="ic">'+(n.tipo==="final"?"🏁":n.tipo==="info"?"📅":"⚠️")+'</span>'
            + '<span><b>'+esc(n.titulo)+'</b><span class="tx">'+esc(n.texto)+'</span></span></div>';
     }).join("");
   }
@@ -554,7 +554,6 @@ window.__pjaBooted = true;  // sinal para o watchdog: módulo importado e a corr
     state.tabs=["Geral"].concat(["Sub-12","Sub-14","Sub-16","Sub-18+"].filter(function(e){return present[e];}));
     var pedido=lerRanking();if(pedido.esc&&state.tabs.indexOf(pedido.esc)>=0)state.active=pedido.esc;if(pedido.detalhe==="1")state.showDetail=true;
     renderAll();renderLegend();
-    document.getElementById("upd").textContent="Última atualização da página: "+new Date().toLocaleString("pt-PT");
   });
 })();
 </script>

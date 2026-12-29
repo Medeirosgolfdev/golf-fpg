@@ -7,7 +7,7 @@
 import { describe, it, expect } from "vitest";
 import {
   PJA_TCODES, pjaPts, isGFTournament, getTournMultiplier,
-  classifyPJAEvent, isPJACore, PJA_NOTAS, notasPJA,
+  classifyPJAEvent, isPJACore, PJA_NOTAS, notasPJA, epocaFechada,
 } from "../../../ranking-pja/pja-rules.mjs";
 
 describe("isPJACore", () => {
@@ -86,6 +86,17 @@ describe("isPJACore", () => {
   });
 });
 
+describe("época de 2026 encerrada com a Grande Final (Dunas, 28–29/11/2026)", () => {
+  it("a Final conta; nada depois dela conta para 2026; 2027 fica aberta", () => {
+    expect(epocaFechada("2026")).toBe(true);
+    expect(epocaFechada(2027)).toBe(false);
+    expect(isPJACore({ name: "PJA Race to Dunas", tcode: "10028", date: "2026-11-28" })).toBe(true);
+    expect(isPJACore({ name: "PJA Torneio de Natal", tcode: "1", date: "2026-12-12" })).toBe(false);
+    expect(isPJACore({ name: "1º Torneio Drive Tour Sul", tcode: "2", date: "2026-11-30" })).toBe(false);
+    expect(isPJACore({ name: "1º Torneio Drive Tour Sul", tcode: "2", date: "2027-02-07" })).toBe(true);
+  });
+});
+
 describe("classifyPJAEvent", () => {
   it("distingue os 3 Greatgolf 2026 por tcode", () => {
     expect(classifyPJAEvent({ name: "Greatgolf Junior Open 2026", tcode: "10294" })).toBe("GG_MAIN");
@@ -153,7 +164,7 @@ describe("PJA_NOTAS — o que o público lê", () => {
     expect(titulos("2026-08-31").some(t => /Torre/.test(t))).toBe(true);
     expect(titulos("2026-09-05").some(t => /Torre/.test(t))).toBe(true);   // no próprio dia ainda aparece
     expect(titulos("2026-09-07").some(t => /Torre/.test(t))).toBe(false);  // passou
-    expect(titulos("2026-12-31")).toHaveLength(1);                          // a "fora" não expira
+    expect(titulos("2026-12-31")).toHaveLength(2);                          // a "fora" e a "final" não expiram
   });
 
   it("só devolve notas do ano pedido", () => {
