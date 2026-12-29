@@ -29,8 +29,8 @@ export const SIM_NAMED_PLAYERS: SimNamedPlayer[] = [
 /** Região dos regionais "perto de nós" (campo `region` do players.json). */
 export const SIM_REGION = "Madeira";
 
-/** Espelho do COHORT de scripts/build-percurso-path.js — os 18 rapazes cujo
- *  percurso a /analise-percurso-juniores segue. Um teste compara as listas. */
+/** Os 18 rapazes que chegaram a scratch até aos 16 (lista fixa, Setembro/2026):
+ *  grupo «Percurso dos juniores» do selector. */
 export const PERCURSO_COHORT_FEDS = [
   "40452", "31831", "41294", "40682", "34186", "40534", "37010", "42205", "40112",
   "39701", "45340", "42845", "40115", "35404", "36638", "37152", "42908", "35849",

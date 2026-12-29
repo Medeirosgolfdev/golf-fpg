@@ -130,3 +130,37 @@ Sem react-window, de propósito.
   - Cada ronda: `{ circuito, torneioId, torneioNome, data, ronda, teeTime, startHole, campo, jogadorScore, companheiros[] }` (era `manuelScore` até 23/11/2026).
 - **Draws em falta de um jogador:** `node scripts/scrape-manuel-missing-draws.js --fed 49085,48971,…` (sem `--fed` = o Manuel; `--dry-run` só lista). Lê a cobertura FPG do ficheiro de Draws de cada um, junta os torneios sem draw (sem repetidos, sem o 007 CGSS, que não publica), mete-os no `fpg-admissions-scope.json` com a data real, chama o `scrape-fpg-admissions-draws-node.js` (cookies das inscrições) e regenera os Draws. Os que continuam sem draw **saem outra vez do scope** (senão o workflow do fim-de-semana pedia-os sempre). 1.ª corrida para 10 jogadores a 23/11/2026 (678 torneios).
 - **Voltas de treino (practice round): registo à mão** (Mariana, 19/11/2026: «o que eu quero é ficar com o registo de quem vai dando voltas»). Uma entrada em `manuel-draws-overrides.json` → `intl`, com `ronda: 0`, `torneioId` `usk-<t>-pr` (USKids) ou `<prova>-pr`, `torneioNome` «… — Practice Round», `data`, `campo`, `fonte` e `companheiros` [{ nome, pais }]. Depois `node scripts/pairings-build.js`. **Ficam junto do torneio** (ela: «deveria ficar tudo junto… as voltas de treino com o torneio»): o `pairings-build` dá à volta `<id>-pr` o id, nome, circuito e campo do torneio `<id>` (marca `treino: true`), e ela aparece como «PR» no mesmo cartão, antes da R1 (vista «Por torneio»); sem pairings do torneio fica sozinha. Não se faz aba no torneio para a volta de treino (ela não quer).
+
+### `/analise-percurso-juniores.html` — evolução de um jogador (29/12/2026)
+
+Página solta em `public/`, **100 % gerada**: `scripts/build-analise-percurso.js` escreve a linha
+`const D={…}` (contas em `scripts/lib/percurso-juniores.js`, com testes) e a página só desenha. Corre no
+`update-data`. ⛔ Números, datas e frases saem dos dados; à mão só a `LISTA` do script (os 27 que a Mariana
+escolheu, com nome curto e cor).
+
+- **Nível = mediana do SD oficial** em 18 buracos de competição (últimas 20; por ano civil na comparação por
+  idade). Escolhido por teste com 508 rapazes: aos 12 antecipa o nível aos 14 melhor do que o índice (0,86 vs
+  0,83) e aos 15 também (0,72 vs 0,66); volume e regularidade não acrescentam nada a quem já tem o nível.
+- **Perguntas:** evolui (e para a idade)? · ritmo certo? · onde perde pancadas? · aproxima-se dos rivais?
+  Mais os cartões (formato original, com mais informação), o gráfico do volume e a tabela única por idade.
+- ⛔ **Com nomes, só a `LISTA`** — os rivais de quem está nela também saem só dela. Pôr lá «quem partiu do mesmo nível» de entre
+  todos trouxe miúdos que ela não conhece: «não quero isso». Os outros (incluindo `data-archive/players`) contam só,
+  sem nome, para o «melhor do que x %» da idade.
+- «Onde perde pancadas?» em pancadas acima do par **por volta** (4 par 3, 10 par 4, 4 par 5), ele ao lado dos outros na
+  mesma idade. ⛔ Sem «mediana», «a lista» nem valores por buraco à vista: ela não os entendeu.
+- ⛔ **Nada repetido** («leitura precisa e rápida»): um número aparece num sítio só; linha de cartão sem valor não se
+  mostra; o nome é sempre «volta típica» (não «nível»); «+» = o escolhido esteve melhor, no cartão e nos rivais.
+- Handicap (com a mudança), voltas 9/18, provas, internacionais e EDS numa **tabela única** (jogadores nas linhas, idades nas colunas), sem
+  deslizar para o lado: em três tabelas havia «muito espaço perdido». Uma cor por tipo de número, com legenda por cima; a
+  versão cinzenta com «25 · 10 · 8 · 0» não era óbvia. Cada número tem lugar fixo e, se falta, fica em branco; cores = pills do site.
+- ⛔ **Prova = `mesmaProva()`**: dia seguido **e** mesmo nome/dia (D2 depois de D1). Só pelos dias, Venice Open + Miramar
+  davam ao Manuel uma prova de «4 voltas» que nunca jogou. EDS não são provas; `modif_type` 2/3 (acertos de handicap e
+  transferências de clube) vêm com 18 buracos mas não são voltas.
+- ⛔ **Cartões: usar `cartoesDoJogador()`**, nunca o `scorecards.json` inteiro — traz cartões de outras pessoas e
+  relançados (123 a mais no Manuel). Contam os que o WHS cita e têm o nº dele. Volta lançada duas vezes conta uma.
+  No estrangeiro (código `999999`) a mesma chave junta provas diferentes: `mesmoTorneio()` confirma pelo campo.
+- O ano comparado (rivais, «Voltas em…») é o último com ≥ 8 voltas do jogador (`focos[fed].ano`), não o corrente.
+- Notas e textos à largura da tabela, sem `max-width`.
+- Vitórias só do mesmo tee; diferença de nível em todas as voltas em comum. `?fed=` escolhe o jogador.
+- As `extra_rounds` contam para o volume, nunca para o nível.
+- Saíram o Aquapor, o percurso até scratch (`build-percurso-path.js`).

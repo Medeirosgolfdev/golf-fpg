@@ -174,13 +174,9 @@ jobs:
           # Calendário dos jogadores de referência, só juniores
           # (public/data/classificacoes.json → /FPG/classificacoes)
           corre scripts/build-classificacoes.js
-          # Página estática /analise-percurso-juniores.html — regenera o bloco
-          # de dados `const P` a partir de output/{fed}/whs.json (exit 2 = sem mudanças)
+          # Página estática /analise-percurso-juniores.html — regenera a linha
+          # `const D` com output/ e data-archive/players (exit 2 = sem mudanças)
           corre scripts/build-analise-percurso.js
-          # Mesma página, bloco `const PATH` — percurso de torneios até scratch
-          # dos 18 rapazes da coorte, com o detalhe por jogador que a tabela
-          # mostra ao expandir uma linha (exit 2 = sem mudanças)
-          corre scripts/build-percurso-path.js
           # Modalidade de cada torneio (Stroke Play / Medal Net / Stableford Net)
           # pela lista de torneios de cada clube, gateway público, um pedido de
           # cada vez → pill no cabeçalho da prova e o «Scorecard» abre nela.
@@ -238,15 +234,15 @@ jobs:
           #     2026-09-06). SEM isto a tabela ficava no runner.
           #   - public/player-stats.json      → enrich-players.js  ⚠ SEM /data/
           #   - public/data/hcp-history.json  → enrich-players.js (evolução de HCP)
-          #   - public/analise-percurso-juniores.html → build-analise-percurso.js +
-          #     build-percurso-path.js — GERADO: regenera-se se o main avançar
+          #   - public/analise-percurso-juniores.html → build-analise-percurso.js
+          #     — GERADO: regenera-se se o main avançar
           #   - public/data/away-courses.json / master-courses.json → extract-courses.js
           #   - players.json (raiz)           → pipeline.js (sync step)
           # Bug histórico (2026-04-22): o path era "public/data/player-stats.json",
           # mas enrich-players.js escreve "public/player-stats.json" (sem /data/).
           bash scripts/ci/push-generated.sh -m "data: update FPG WHS+scorecards $(date +'%Y-%m-%d %H:%M')" \
             -g public/analise-percurso-juniores.html \
-            -r 'node scripts/build-analise-percurso.js' -r 'node scripts/build-percurso-path.js' \
+            -r 'node scripts/build-analise-percurso.js' \
             -- output/ 'public/data/*/analysis/' public/data/players.json \
                public/data/cross-data.json public/player-stats.json public/data/hcp-history.json \
                public/data/away-courses.json public/data/master-courses.json \

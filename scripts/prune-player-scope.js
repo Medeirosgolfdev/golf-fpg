@@ -12,8 +12,8 @@
  * gratuito (email da Vercel a 100%).
  *
  * REGRA (decidida com a utilizadora):
- *   • MANTÉM sempre: Manuel, a coorte curada dos 18 rapazes que a página
- *     /analise-percurso-juniores usa, e quem tem tag `PJA` ou
+ *   • MANTÉM sempre: Manuel, a coorte dos 18 rapazes do grupo «Percurso
+ *     dos juniores» do /simulador, e quem tem tag `PJA` ou
  *     `inscrito-nacional`.
  *   • MANTÉM juniores com voltas nos últimos 12 meses e índice dentro do tecto do
  *     escalão (LIMITES abaixo) — o universo competitivo em que o Manuel joga.
@@ -49,8 +49,8 @@ const LIMITES = { "Sub-10": 36, "Sub-12": 25, "Sub-14": 15, "Sub-16": 10, "Sub-1
 /* Índice não estabelecido: a FPG guarda 99 / ≥54 em quem ainda não tem. */
 const HCP_SEM_INDICE = 54;
 
-/* A coorte dos 18 de scripts/build-percurso-path.js — se sair daqui, a página
- * /analise-percurso-juniores fica sem os dados que a constroem. */
+/* A coorte dos 18 (PERCURSO_COHORT_FEDS em src/constants/simuladorPlayers.ts):
+ * o grupo «Percurso dos juniores» do /simulador precisa dos dados deles. */
 const COORTE_PERCURSO = [
   "40452", "31831", "41294", "40682", "34186", "40534", "37010", "42205", "40112",
   "39701", "45340", "42845", "40115", "35404", "36638", "37152", "42908", "35849",

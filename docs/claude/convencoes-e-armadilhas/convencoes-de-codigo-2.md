@@ -76,8 +76,8 @@
     inscrição.
     Antes era um differential "de campo" sem handicap (9 buracos × 2); a Mariana
     preferiu o SD que cada um obteve de facto. O `--cap-over-par` saiu. O
-    `build-analise-percurso.js` faz uma média descritiva dos 8 melhores SD
-    oficiais por idade — não é conta de handicap e fica lá.
+    `build-analise-percurso.js` usa a mediana dos SD oficiais em competição
+    (`scripts/lib/percurso-juniores.js`) — não é conta de handicap e fica lá.
 - **Máxima globalização** — definições partilhadas (constantes, formatação, CSS) devem viver em módulos globais (`constants/`, `utils/`, `App.css`), nunca duplicadas por página. Se duas páginas usam o mesmo valor, extrair para um módulo partilhado.
 - **Escalões são definidos por torneio** — cada organizador define os age groups conforme o número de inscritos (9-10, 10-11, etc.). Não existe uma lista global de escalões. Filtros de UI como `ESCALOES_DESTAQUE_USKIDS` são específicos da página onde são usados. O que existe (22/10/2026) é a tabela única de SINÓNIMOS — `src/data/model/escalao.ts` (`escalaoCanon`/`escaloesCanon`): «Sub 10» = «Sub-10» = «U10» = «S10» = «Benjamín» = «10 and Under»… (ver «Modelo comum», abaixo).
 - **Cores de tees são da FPG** — `teeColors.ts` define cores específicas das marcações de tees (Vermelhas, Amarelas, etc.) conforme a federação. Não alterar nem "corrigir" esses hex — são intencionais.

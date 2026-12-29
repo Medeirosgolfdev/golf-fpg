@@ -81,9 +81,8 @@ percurso do Manuel. Regra decidida em 2026-09-06 (constantes no topo do script):
 | Sub-16 | ≤ 10 |
 | Sub-18 | ≤ 5 |
 
-Mais, sempre e independentemente do índice: o Manuel, a **coorte dos 18** de
-`build-percurso-path.js` (sem ela a `/analise-percurso-juniores` fica sem
-dados) e quem tem tag `PJA`, `inscrito-nacional` ou `simulador` (`TAGS_FIXAS`). Sai quem for adulto sem
+Mais, sempre e independentemente do índice: o Manuel, a **coorte dos 18**
+(`PERCURSO_COHORT_FEDS`, o grupo «Percurso dos juniores» do /simulador) e quem tem tag `PJA`, `inscrito-nacional` ou `simulador` (`TAGS_FIXAS`). Sai quem for adulto sem
 essas tags, quem não jogou no ano corrente, e quem está acima do tecto ou sem
 índice estabelecido (≥54).
 
