@@ -55,3 +55,9 @@ export function resumoJogado(scores: readonly Num[], pars: readonly Num[] | null
 export function parDosJogados(scores: readonly Num[], pars: readonly Num[] | null | undefined, from = 0, to = scores.length): number {
   return resumoJogado(scores, pars, from, to).par;
 }
+
+/** Total − par, só quando há os dois. Quem não tem nenhuma volta com cartão ficava com
+ *  «−72» no Resumo (0 − 72: Louis Goodman, Quinta do Lago Junior Open, 29/12/2026). */
+export function grossMenosPar(gross: number | null | undefined, par: number | null | undefined): number | null {
+  return gross && par ? gross - par : null;
+}

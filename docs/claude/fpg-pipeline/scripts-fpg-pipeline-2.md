@@ -157,6 +157,10 @@ inteira nos dois escalões. ⚠ O dropdown `DpClassif` da página tem as classif
 («Stroke Play U21», «Strokeplay U16», «U16 Girls»), mas a `ClassifLST` devolve sempre os 60
 com `classiforder`/`Classi` diferentes — não serve para filtrar.
 
+**Cartão que a FPG deixa de dar (29/12/2026, 962/10086):** com a prova a decorrer, a FPG recriou o registo de dois
+jogadores (outro `scoreId`): os totais ficaram, os cartões passaram a vir vazios. O `scrape-classif-node.js` vai buscá-los
+ao `scoreId` da lista da R1 (`outroScoreId`); se nem aí, guarda os que já tinha (`manterCartoes`, `scripts/lib/fpg-classif.js`) se o nome for único na prova e as voltas somarem o total actual.
+
 **Drives futuros AUTO-DESCOBERTOS (2026-07-10):** sem config manual — dois
 mecanismos em cadeia: (1) o `INCLUDE_RX` da Fonte 3 do
 `scrape-fpg-admissions-draws-node.js` ganhou `/\bdrive\s+(tour\b|chall)/i` (prefixo "chall": a FPG abrevia os nomes longos)

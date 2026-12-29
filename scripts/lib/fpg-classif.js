@@ -103,4 +103,49 @@ function lugarEhFinal(players) {
   return !players.some((p) => !fim.has(p) && parsePos(p.pos) != null && parsePos(p.pos) <= atras);
 }
 
-module.exports = { PAGE_SIZE, corpoClassif, queryClassif, posDoRegisto, idadeSexoDoRegisto, isNS, parsePos, lugarEhFinal };
+/**
+ * A FPG às vezes responde OK com ZERO cartões a um jogador que ontem os tinha
+ * (962/10086, 29/12/2026: Dan Rowley e Adrien Serck). O cartão guardado fica,
+ * mas só se as voltas guardadas somarem o total que a classificação de agora dá —
+ * se o total mudou, o cartão antigo já não serve. Casa-se pelo NOME (único na
+ * prova, nas duas leituras) e não pelo `scoreId`: foi por a FPG ter recriado o
+ * registo, com outro `scoreId`, que o cartão deixou de vir.
+ * Altera `novos`; devolve quantos cartões repôs.
+ */
+function manterCartoes(novos, antigos) {
+  const unico = (lista, nome) => {
+    const iguais = (lista || []).filter((p) => p.name === nome);
+    return iguais.length === 1 ? iguais[0] : null;
+  };
+  let n = 0;
+  for (const p of novos || []) {
+    if (p.roundScores?.length || !temCartao(p.grossTotal) || !unico(novos, p.name)) continue;
+    const a = unico(antigos, p.name);
+    if (!a?.roundScores?.length) continue;
+    if (a.roundScores.reduce((s, r) => s + (r.gross || 0), 0) !== p.grossTotal) continue;
+    for (const [k, v] of Object.entries(a)) if (p[k] == null) p[k] = v;
+    p.roundScores = a.roundScores;
+    n++;
+  }
+  return n;
+}
+
+/**
+ * A que voltas pertencem os `n` cartões que a FPG devolveu. O pedido agregado traz-os
+ * por ordem mas sem dizer a volta: quem só tem cartão da R3 (962/10086, Dan Rowley,
+ * 29/12/2026) ficava com ele na R1. As voltas lêem-se do `gross_r1…r4` do registo
+ * agregado; se não baterem com o número de cartões, fica 1..n.
+ */
+function voltasDosCartoes(registo, n) {
+  const com = [1, 2, 3, 4].filter((v) => !["", "-"].includes(String(registo?.[`gross_r${v}`] ?? "").trim()));
+  return com.length === n ? com : Array.from({ length: n }, (_, i) => i + 1);
+}
+
+/** O `scoreId` que a lista de uma volta dá a quem tem este nome (só se for único nela). */
+function outroScoreId(registosVolta, nome, atual) {
+  const iguais = (registosVolta || []).filter((r) => r.player_name === nome);
+  const id = iguais.length === 1 ? String(iguais[0].score_id ?? "") : "";
+  return id && id !== "0" && id !== String(atual) ? id : null;
+}
+
+module.exports = { PAGE_SIZE, corpoClassif, queryClassif, posDoRegisto, idadeSexoDoRegisto, isNS, parsePos, lugarEhFinal, manterCartoes, voltasDosCartoes, outroScoreId };

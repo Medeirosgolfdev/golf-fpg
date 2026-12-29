@@ -38,7 +38,7 @@
 const fs = require("fs");
 const { writeAtomic } = require("./lib/atomic-write");
 const path = require("path");
-const { corpoClassif, queryClassif, posDoRegisto, idadeSexoDoRegisto, isNS: isNSRegisto, lugarEhFinal } = require("./lib/fpg-classif");
+const { corpoClassif, queryClassif, posDoRegisto, idadeSexoDoRegisto, isNS: isNSRegisto, lugarEhFinal, manterCartoes, voltasDosCartoes, outroScoreId } = require("./lib/fpg-classif");
 
 /** Provas de várias voltas cuja classificação agregada falhou (não gravadas). */
 const FALHAS_AGREGADA = [];
@@ -504,6 +504,7 @@ async function processOneIsolado(spec, idx, total) {
   // "A" falhasse, ficava em silêncio o `pos` da R1 como se fosse o final.
   // Tenta-se 3 vezes; se falhar, a prova fica como estava em disco e volta a
   // pedir-se na próxima corrida — e o aviso aparece no resumo do workflow.
+  const registoAgregado = new Map();
   if (nRounds > 1) {
     let agg = null;
     for (let tentativa = 1; tentativa <= 3; tentativa++) {
@@ -519,6 +520,7 @@ async function processOneIsolado(spec, idx, total) {
       return null;
     }
     t.players = agg.records.map(mapPlayer);
+    for (const r of agg.records) registoAgregado.set(String(r.score_id), r);
     t.playerCount = t.players.length;
   }
 
@@ -533,7 +535,13 @@ async function processOneIsolado(spec, idx, total) {
     }
 
     if (nRounds > 1) {
-      const recs = await fetchScorecardAggregate(p.scoreId, t.ccode, t.tcode);
+      let recs = await fetchScorecardAggregate(p.scoreId, t.ccode, t.tcode);
+      if (!recs?.length) {
+        // A agregada pode ter outro registo do jogador, sem cartões: os cartões estão
+        // no registo da lista da R1 (962/10086, 29/12/2026).
+        const id = outroScoreId(recs1, p.name, p.scoreId);
+        if (id) recs = await fetchScorecardAggregate(id, t.ccode, t.tcode);
+      }
       if (recs?.length > 0) {
         const sc0 = recs[0];
         if (!p.fedCode && sc0.federated_code) {
@@ -541,10 +549,11 @@ async function processOneIsolado(spec, idx, total) {
           p.teeName = sc0.tee_name; p.teeColorId = sc0.tee_color_id;
           p.parTotal = sc0.par_total; p.nholes = sc0.nholes; p.course = sc0.course_description;
         }
+        const voltas = voltasDosCartoes(registoAgregado.get(String(p.scoreId)), recs.length);
         recs.forEach((sc, i) => {
           const hd = extractHoleData(sc);
           p.roundScores.push({
-            round: i + 1, gross: sc.gross_total, ...hd, ...extractPcc(sc),
+            round: voltas[i], gross: sc.gross_total, ...hd, ...extractPcc(sc),
             courseRating: sc.course_rating, slope: sc.slope,
             teeName: sc.tee_name, teeColorId: sc.tee_color_id,
           });
@@ -582,6 +591,15 @@ async function processOneIsolado(spec, idx, total) {
       p.toPar = parRonda != null ? sumGross - parRonda * p.roundScores.length : null;
     }
     await sleep(DELAY_MS);
+  }
+  // Quem foi lido antes de se conhecer o par do campo (o 1.º da lista, sem federado
+  // FPG) ficou sem ±par: agora que os cartões estão todos lidos, preenche-se.
+  // (29/12/2026, 962/10087: o vencedor do U14 ficava sem ±par.)
+  const parFinal = nRounds > 1 ? parDoTorneio(t) : null;
+  if (parFinal != null) {
+    for (const p of t.players) {
+      if (p.toPar == null && p.roundScores.length > 1) p.toPar = p.grossTotal - parFinal * p.roundScores.length;
+    }
   }
   // Várias voltas: o lugar gravado tem de ser o final (`lugarEhFinal`, a regra da
   // interface). Há provas em que a própria FPG só classificou a R1 apesar dos
@@ -659,6 +677,8 @@ async function runPool(items, workerFn, concurrency) {
         preserved++;
         continue;
       }
+      const repostos = manterCartoes(fresh.players, prev.players);
+      if (repostos) console.log(`[classif] ${k}: ${repostos} cartão(ões) que a FPG deixou de dar — ficam os guardados`);
       byKey.set(k, fresh);
       updated++;
     }

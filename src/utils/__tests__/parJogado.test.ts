@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { resumoJogado, parDosJogados } from "../parJogado";
+import { resumoJogado, parDosJogados, grossMenosPar } from "../parJogado";
 
 const par = [4, 4, 3, 5, 4, 4, 3, 5, 4, 4, 4, 3, 5, 4, 4, 3, 5, 4]; // 72
 
@@ -29,5 +29,18 @@ describe("parJogado", () => {
     expect(resumoJogado([5, 4], [4, null]).toPar).toBeNull();
     expect(resumoJogado([5, 4], null).toPar).toBeNull();
     expect(resumoJogado([5, 4], [4, null]).pancadas).toBe(9);
+  });
+});
+
+describe("grossMenosPar", () => {
+  it("sem pancadas ou sem par não há ±par", () => {
+    expect(grossMenosPar(null, 72)).toBeNull();
+    expect(grossMenosPar(0, 72)).toBeNull();
+    expect(grossMenosPar(undefined, undefined)).toBeNull();
+    expect(grossMenosPar(147, null)).toBeNull();
+  });
+  it("com os dois, a diferença (igual ao par = 0)", () => {
+    expect(grossMenosPar(208, 216)).toBe(-8);
+    expect(grossMenosPar(72, 72)).toBe(0);
   });
 });

@@ -60,6 +60,7 @@ import { EscPill } from "../ui/PillBadge";
 import { displayFed } from "../utils/fedKeys";
 import { MUTED } from "./tableCells";
 import { somaDe } from "../utils/mathUtils";
+import { grossMenosPar } from "../utils/parJogado";
 
 /* ══════════════════════════════════════════════════════════════
    TIPOS SORT
@@ -261,8 +262,8 @@ export function MultiRoundLeaderboard({
       const ri = parseInt(sortKey.slice(4), 10);
       const ra = a.rounds[ri];
       const rb = b.rounds[ri];
-      const sa = ra?.gross != null ? ra.gross - (ra.parPerRound ?? 0) : null;
-      const sb = rb?.gross != null ? rb.gross - (rb.parPerRound ?? 0) : null;
+      const sa = grossMenosPar(ra?.gross, ra?.parPerRound);
+      const sb = grossMenosPar(rb?.gross, rb?.parPerRound);
       return compareNullsLast(sa, sb, d);
     }
     // SD por ronda específica: "sd:0", "sd:1", ... (índice 0-based da ronda)
@@ -307,7 +308,7 @@ export function MultiRoundLeaderboard({
       case "gross": return compareNullsLast(a.gross, b.gross, d);
       case "toPar": {
         // O ±par da linha quando existe (fontes com ±par próprio); senão gross − par.
-        const tp = (r: RowWithPos) => r.toPar ?? (r.gross != null ? r.gross - (r.parTotal ?? 0) : null);
+        const tp = (r: RowWithPos) => r.toPar ?? grossMenosPar(r.gross, r.parTotal);
         return compareNullsLast(tp(a), tp(b), d);
       }
       case "sd":        return compareNullsLast(a.rounds[0]?.sd, b.rounds[0]?.sd, d);
@@ -471,8 +472,8 @@ export function MultiRoundLeaderboard({
           </thead>
           <tbody>
             {visibleSorted.map((row, idx) => {
-              // Sem ±par nem par total (fonte sem par) → «–», nunca gross − 0.
-              const tp = row.toPar != null ? row.toPar : row.parTotal ? (row.gross ?? 0) - row.parTotal : null;
+              // Sem ±par, sem par total ou sem pancadas → «–» (nunca gross − 0 nem 0 − par).
+              const tp = row.toPar ?? grossMenosPar(row.gross, row.parTotal);
               const isInc = row.isIncomplete && !row.isWD && !row.isCut;  // ronda ainda por jogar
               const isWD  = !!row.isWD;                     // desistiu
               const isCut = !!row.isCut && !row.isWD;       // eliminado no cut
@@ -598,7 +599,7 @@ export function MultiRoundLeaderboard({
                             ))}
                           </React.Fragment>
                         );
-                        const rtp = rd.parPerRound ? (rd.gross ?? 0) - rd.parPerRound : null;
+                        const rtp = grossMenosPar(rd.gross, rd.parPerRound);
                         return (
                           <React.Fragment key={r}>
                             <td className="lb-rnd">{rd.gross}{rd.buracos != null && <span title={`${rd.buracos} buracos jogados`}> ·{rd.buracos}b</span>}</td>
