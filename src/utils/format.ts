@@ -490,19 +490,34 @@ export function escalaoAtDate(
   return "Super Sénior";
 }
 
-/** Escalão de HOJE no vocabulário do players.json (Sub-10 … Sub-18, Absoluto dos 19 aos
- *  49, Sénior). Calcula-se ao abrir o site: muda à meia-noite de 31/12, sem esperar que o
- *  ficheiro seja regravado (29/12/2026). Sem data de nascimento → null. */
-export function escalaoDeHoje(dob: string | null | undefined, hoje: string = todayIso()): string | null {
-  const e = escalaoAtDate(dob, hoje);
+/** O ano em curso (Lisboa), visto UMA vez ao abrir o site. */
+const ANO_EM_CURSO = Number(todayIso().slice(0, 4));
+
+/** O escalão fica definido a 1 de Janeiro e não muda durante o ano (Mariana, 01/01/2027):
+ *  calcula-se uma vez por ano de nascimento e reutiliza-se, em vez de jogador a jogador. */
+const _escaloesDoAno = new Map<string, string | null>();
+function escalaoDoAno(dob: string | null | undefined, ano: string | number): string | null {
+  const nasc = yearOfDate(dob), a = yearOfDate(ano);
+  if (nasc == null || a == null) return null;
+  const k = `${nasc}|${a}`;
+  let e = _escaloesDoAno.get(k);
+  if (e === undefined) _escaloesDoAno.set(k, e = escalaoAtDate(String(nasc), a));
+  return e;
+}
+
+/** Escalão deste ano no vocabulário do players.json (Sub-10 … Sub-18, Absoluto dos 19 aos
+ *  49, Sénior). Muda a 1 de Janeiro, sem esperar que o ficheiro seja regravado (29/12/2026).
+ *  Sem data de nascimento → null. */
+export function escalaoDeHoje(dob: string | null | undefined, hoje: string | number = ANO_EM_CURSO): string | null {
+  const e = escalaoDoAno(dob, hoje);
   if (!e) return null;
   if (e === "Sub 21" || e === "Sub 24") return "Absoluto";
   return e === "Super Sénior" ? "Sénior" : e.replace("Sub ", "Sub-");
 }
 
 /** O mesmo nos códigos do cadastro da FPG (`age_level`: "SUB14", "MidAmateur", "Senior"…). */
-export function ageLevelDeHoje(dob: string | null | undefined, hoje: string = todayIso()): string | null {
-  const e = escalaoAtDate(dob, hoje);
+export function ageLevelDeHoje(dob: string | null | undefined, hoje: string | number = ANO_EM_CURSO): string | null {
+  const e = escalaoDoAno(dob, hoje);
   if (!e) return null;
   if (e === "Absoluto") return "MidAmateur";
   if (e === "Sénior") return "Senior";
@@ -512,7 +527,7 @@ export function ageLevelDeHoje(dob: string | null | undefined, hoje: string = to
 /** Contagem «voltas este ano» que vem JÁ FEITA num ficheiro gerado: só vale se o ficheiro
  *  (ou a última volta do jogador) for do ano de hoje. A 1 de Janeiro fica a zeros, sem
  *  esperar que o ficheiro seja regravado (01/01/2027). */
-export function rondasDesteAno(n: number | null | undefined, ate: string | null | undefined, hoje: string = todayIso()): number {
+export function rondasDesteAno(n: number | null | undefined, ate: string | null | undefined, hoje: string | number = ANO_EM_CURSO): number {
   return yearOfDate(ate) === yearOfDate(hoje) ? n ?? 0 : 0;
 }
 
