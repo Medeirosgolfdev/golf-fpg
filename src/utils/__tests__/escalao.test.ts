@@ -20,7 +20,7 @@
  *     Super Sénior ...... 70+     (FPG: "SuperSenior")
  */
 import { describe, it, expect } from "vitest";
-import { escalaoAtDate, escalaoDeHoje, ageLevelDeHoje, ageAtDate, anoEscalao, birthYearOf } from "../format";
+import { escalaoAtDate, escalaoDeHoje, ageLevelDeHoje, rondasDesteAno, ageAtDate, anoEscalao, birthYearOf } from "../format";
 
 describe("escalaoAtDate — regra FPG year-based (year − yearOfBirth)", () => {
   describe("casos óbvios year-based", () => {
@@ -213,5 +213,17 @@ describe("escalão de hoje — muda à meia-noite de 31/12 (29/12/2026)", () => 
   it("sem data de nascimento → null (fica o que está gravado)", () => {
     expect(escalaoDeHoje("", "2027-01-01")).toBeNull();
     expect(ageLevelDeHoje(null, "2027-01-01")).toBeNull();
+  });
+});
+
+describe("rondasDesteAno — a contagem do ano volta a zero a 1 de Janeiro", () => {
+  it("vale quando o ficheiro (ou a última volta) é deste ano", () => {
+    expect(rondasDesteAno(69, "2026-12-21", "2026-12-31")).toBe(69);
+    expect(rondasDesteAno(2, "2027-01-03T12:11:26.796Z", "2027-01-04")).toBe(2);
+  });
+  it("fica a zero quando é do ano passado ou não há data", () => {
+    expect(rondasDesteAno(69, "2026-12-21", "2027-01-01")).toBe(0);
+    expect(rondasDesteAno(5, null, "2027-01-01")).toBe(0);
+    expect(rondasDesteAno(null, "2027-01-01", "2027-01-01")).toBe(0);
   });
 });

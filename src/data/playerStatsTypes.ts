@@ -5,6 +5,7 @@
  * Used by: CompararJogadores (badges, rankings), JogadoresPage (sidebar alerts)
  */
 import { cachedFetchJson, memoAsync } from "./fetchCache";
+import { rondasDesteAno } from "../utils/format";
 
 export interface PlayerStats {
   lastRoundDate: string | null;
@@ -53,6 +54,8 @@ const _load = memoAsync<PlayerStatsDb>(
   async () => {
     const db = await cachedFetchJson<PlayerStatsDb>("/player-stats.json");
     if (!db) console.warn("player-stats.json not found — sidebar enhancements disabled");
+    // O ficheiro conta as voltas do ano em que foi gerado: sem volta neste ano → 0.
+    for (const ps of Object.values(db ?? {})) ps.roundsCurrentYear = rondasDesteAno(ps.roundsCurrentYear, ps.lastRoundDate);
     return db ?? {};
   },
   { fallback: (e) => { console.warn("Failed to load player-stats.json:", e); return {}; } },

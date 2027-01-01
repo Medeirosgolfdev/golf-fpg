@@ -13,7 +13,7 @@
 import type { Player, PlayersDb } from "./types";
 import { cachedFetchJson } from "./fetchCache";
 import { fixMojibake } from "../utils/fixEncoding";
-import { ageLevelDeHoje } from "../utils/format";
+import { ageLevelDeHoje, rondasDesteAno } from "../utils/format";
 
 /* ── Formato bruto do JSON (snake_case da API FPG) ──────────── */
 export interface FederadoRaw {
@@ -150,6 +150,7 @@ export function loadFederados(): Promise<FederadosFile> {
         if (f.acronym) f.acronym = fixMojibake(f.acronym);
         if (f.country) f.country = fixMojibake(f.country);
         f.age_level = ageLevelDeHoje(f.birthdate) ?? f.age_level;
+        f.rounds_current_year = rondasDesteAno(f.rounds_current_year, data.generated);
       }
       _cache = data;
       _loading = null;

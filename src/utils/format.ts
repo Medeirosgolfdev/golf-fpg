@@ -509,6 +509,13 @@ export function ageLevelDeHoje(dob: string | null | undefined, hoje: string = to
   return e === "Super Sénior" ? "SuperSenior" : e.replace("Sub ", "SUB");
 }
 
+/** Contagem «voltas este ano» que vem JÁ FEITA num ficheiro gerado: só vale se o ficheiro
+ *  (ou a última volta do jogador) for do ano de hoje. A 1 de Janeiro fica a zeros, sem
+ *  esperar que o ficheiro seja regravado (01/01/2027). */
+export function rondasDesteAno(n: number | null | undefined, ate: string | null | undefined, hoje: string = todayIso()): number {
+  return yearOfDate(ate) === yearOfDate(hoje) ? n ?? 0 : 0;
+}
+
 /* ═══════ Name Display ═══════ */
 
 /** Partículas que ficam em minúsculas no meio de nomes (de, da, van, etc.) */

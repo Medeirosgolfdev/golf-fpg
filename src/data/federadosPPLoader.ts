@@ -23,6 +23,7 @@
  */
 
 import { cachedFetchJson } from "./fetchCache";
+import { rondasDesteAno } from "../utils/format";
 
 /* ── Dump de federados P&P (federados-pp.json) ───────────────────── */
 export interface FederadoPP {
@@ -70,6 +71,7 @@ export function loadFederadosPP(): Promise<FederadosPPFile | null> {
     .then(data => {
       _ppLoading = null;
       if (!data || !Array.isArray(data.players)) return null;
+      for (const p of data.players) p.roundsYear = rondasDesteAno(p.roundsYear, data.generated);
       _ppCache = data;
       _ppByFed = new Map(data.players.map(p => [String(p.fed), p]));
       return data;
